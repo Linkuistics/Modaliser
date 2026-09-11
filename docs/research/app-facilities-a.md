@@ -165,9 +165,10 @@ transport and peer errors into the language's own error model, and — the day
 subscriptions are added (§3.2) — an inbound-callback story. The cost is
 per-language and roughly constant in the number of facilities; the native
 alternative is per-language **and** per-facility. If the contract is **native**,
-the adapter *is* the runtime, and every candidate language in
-`configuration-runtimes-k4` pays for the whole surface again. This is the one place where the facilities
-question and the language question are genuinely coupled, and it argues for
+the adapter *is* the runtime, and every candidate language surveyed in
+[the runtimes survey](configuration-runtimes-a.md) pays for the whole surface
+again. This is the one place where the facilities question and the language
+question are genuinely coupled, and it argues for
 keeping the outward contract semantic even if nothing else changes.
 
 ---
@@ -368,8 +369,9 @@ facilities at all. Whether the companion pattern is acceptable as *the* answer f
 in-app facilities, given it means one install per controlled app. Whether the
 four ceremony items in §1.1 are worth DSL changes.
 
-**For design (`configuration-design-k5`).** Which side of §3.1's fork to take —
-procedures inward or data everywhere. What enforces the decision-free contract on
+**For design** — taken up in
+[`docs/specs/configuration-exploration.md`](../specs/configuration-exploration.md).
+Which side of §3.1's fork to take — procedures inward or data everywhere. What enforces the decision-free contract on
 a channel the greps cannot see. Whether capability negotiation is added now or
 deferred. Where subscriptions sit, given `parts` deliberately left the door open.
 

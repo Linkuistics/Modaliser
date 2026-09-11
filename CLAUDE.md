@@ -243,6 +243,13 @@ replacement is avoided except for structural change. Blocks (`blocks/*`) pair a 
   terminal-detection) is ground-truthed against the `.sld` sources; `docs/how-to/`
   holds task recipes; `docs/adr/` records decisions and `docs/specs/` describes how
   areas work. Update the relevant doc when you change the surface it documents.
+  `docs/research/` is the exception to "source of truth": it holds cited surveys
+  and their shared baseline, each pinned to the revision it inspected and each
+  explicitly *not* a decision. Read it as evidence and provenance, never as a
+  statement of current behaviour, and don't refresh it against drift — a survey
+  is correct for its stated revision or it is superseded by a new one. A spec
+  there marked **PROPOSED / EXPLORATORY** amends no ADR and is not permission
+  to implement.
 - **Tests mirror sources** under `Tests/ModaliserTests/`, covering both Swift units and
   end-to-end Scheme evaluation (`*LibraryTests`, `ConfigDslTests`, `EndToEndSchemeModalTests`).
   Scheme library behaviour is exercised by loading it through a real LispKit context, so
