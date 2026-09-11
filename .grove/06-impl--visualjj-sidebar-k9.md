@@ -1,0 +1,113 @@
+# visualjj-sidebar-k9
+
+## Goal
+
+Add a visible top-level `v` / `VisualJJ` action to the VSCode overlay that opens
+and focuses VisualJJ's sidebar in the current window, including repeated use.
+Deliver the library operation, shipped composition, live composition adoption,
+and evidence together as one working increment.
+
+## Context
+
+- Planning producer: `visualjj-sidebar-k5`. The human supplied the key,
+  placement, and purpose; another requirements interview is unnecessary.
+- `Sources/Modaliser/Scheme/lib/modaliser/apps/vscode.sld` owns the operation;
+  `Sources/Modaliser/Scheme/examples/vscode.scm` owns the shipped key and label.
+  Use the intended exported name `focus-visualjj` (`code:focus-visualjj`). Keep
+  any user-chosen VSCode chord in configuration, consistent with ADR-0021.
+- The live `~/.config/modaliser/config.scm` imports the library as `code:` and
+  explicitly includes `app-trees/com.microsoft.VSCode.scm`, which defines
+  `vscode-screen`. Re-read that include and the current screen before editing;
+  the user may change them between sessions. Update the included screen with a
+  minimal patch, preserving its strict-focus Explorer chord, Grove Leaf cleanup,
+  editor cycling, panels, and the separate general Apps screen's VSCode launcher.
+  Editing only the example or mirrored `sys/` files does not update this screen.
+- Installed evidence at planning time: VisualJJ 0.35.1's manifest at
+  `~/.vscode/extensions/visualjj.visualjj-0.35.1-darwin-arm64/package.json`
+  contributes activity-bar container `visualjj` and webview `visualjj.isl`,
+  visible when `!config.visualjj.showMainViewInPanel`. It declares no keybindings.
+- The intended exact command is `visualjj.isl.focus`. VSCode's shipped
+  `out/vs/workbench/workbench.desktop.main.js` registers a default
+  `<view-id>.focus` command in `registerFocusViewAction`, calling
+  `openView(view-id, !preserveFocus)`. Recheck the installed/guest version's
+  registration and the actual effect. The command id is grounded; delivery
+  from Modaliser and unavailable-view behavior still need implementation and
+  real-editor evidence. `visualjj.open-isl` can open an editor panel and does
+  not establish the requested sidebar behavior.
+- Graph access failed during planning: the CLI refused to start alongside an
+  incompatible active generation. No graph generation or coverage was verified.
+  These are bounded direct-source pointers, not exhaustive graph findings.
+
+## Done when
+
+- The operation is exported and the shipped and live VSCode screens bind
+  `(key "v" "VisualJJ" ...)` at top level. It is a fire-and-exit action. `v`
+  remains disjoint from every static key and every provider's single and leader
+  pools, including promoted leaders when a panel has more than five items.
+- Dispatch reaches the exact view-focus command in the initiating window and
+  leaves the sidebar visible and focused when pressed again. Establish how the
+  command is reached before writing the operation; reuse the existing
+  input/configuration facilities where they suffice. If a custom VSCode
+  keybinding is needed, document and supply that narrow prerequisite for the
+  example, patch only the necessary live entry after checking conflicts, and
+  verify it from the integrated terminal as well as the editor. A guessed chord
+  or unverified fuzzy palette match is not a working implementation.
+- VisualJJ absent or disabled produces a clear unavailable outcome and no
+  unrelated action. Never auto-install or enable it. With
+  `visualjj.showMainViewInPanel=true`, leave the setting intact and explain that
+  sidebar use requires the user to select sidebar mode; do not open an editor
+  panel as a substitute. A verified native VSCode notification may supply the
+  explanation. Do not silently change settings, relocate other views, or invoke
+  any Jujutsu repository operation. A silently ignored command is insufficient.
+- No companion protocol or runtime change is assumed. If source and guest
+  evidence establish that existing facilities cannot deliver the contract,
+  record the specific limitation and cut only the newly necessary bounded
+  design work before proceeding. Do not add arbitrary command passthrough or
+  reopen the rejected companion live-install migration.
+- The existing load checks pass:
+  `ConfigDslTests.exampleConfigsLoadWithoutErrors` and
+  `ConfigDslTests.defaultConfigSchemeLoadsWithoutErrors`. Extend the existing
+  operation export check in `ModaliserAppsVscodeLibraryTests` for the new
+  symbol. Check the live composition and its includes against the new library
+  in a temporary, inert configuration environment before applying it; never
+  boot the user's live `root.scm` to test a config.
+- Reuse `jump-list-validate-composition` / `jump-list-compose-providers` with
+  canned enumeration to verify the composed screen's static key and promoted
+  leader cases. Inspect its rendered row and bound action without invoking a
+  real keyboard thunk. Existing load tests establish import/closure validity;
+  they do not alone establish the new row or dynamic key disjointness.
+- Pure verification stays inert. `(modaliser input)` can post real keystrokes;
+  never call its native thunks from host tests. Use caller-supplied recording
+  functions, as the existing `editor-cycler` tests do, for any new sequencing or
+  failure behavior that needs a test. Run `swift test --filter ConfigDslTests`,
+  the affected VSCode/jump-list suites, and
+  `scripts/check-decision-free.sh` / `scripts/check-portable-surface.sh`.
+- Load `using-testanyware` before any GUI check. Create and pin an isolated
+  clone owned by this session, exercise only that clone, and stop only that
+  clone when finished. Use disposable repositories and guest-owned editor
+  profiles. Never drive or restart the user's desktop, editor, terminals, or
+  running Groves to verify the action.
+- In that guest, run Modaliser with the changed configuration and use the actual
+  overlay action: confirm the visible `v` / `VisualJJ` row, activate from an
+  editor, activate from an integrated terminal, and invoke again while VisualJJ
+  has focus. Start at least one case with the sidebar hidden. With two editor
+  windows, confirm the initiating window receives focus and the other is
+  unchanged. Observe sidebar visibility and keyboard focus, not only command
+  return or a screenshot of an already-open view.
+- The guest matrix also covers VisualJJ absent, disabled, and panel preference
+  enabled; capture each outcome and verify settings remain unchanged. Record
+  editor/extension versions, results, and evidence paths. Pure tests or source
+  inspection alone do not retire the real-editor acceptance requirement.
+- Apply the narrow live composition change only once the installed Modaliser
+  library can resolve the new export; editing a config to name an unavailable
+  bundled operation would break its next load. Follow the existing delivery
+  workflow as needed, preserve unrelated user configuration, and leave VSCode
+  restart timing to the user. Report what is installed and what is active
+  separately if activation remains user-controlled.
+
+## Notes
+
+This is the only new product increment. The operation and its only requested
+binding are not independently useful handoffs, so keep them together. The
+implementation may decompose if concrete command-delivery evidence reveals a
+larger change; do not prebuild such machinery on speculation.

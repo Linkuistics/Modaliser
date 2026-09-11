@@ -38,8 +38,11 @@ stopped. The current installer and release-facing restart instructions remain.
 
 ## Remaining work
 
-visualjj-sidebar-k5 owns the independent sidebar addition. Its planning session
-cuts the smallest complete implementation increment. The original companion
+visualjj-sidebar-k9 delivers the independent sidebar addition planned by
+visualjj-sidebar-k5. The operation, shipped example, live composition adoption,
+and isolated real-editor checks form one complete implementation increment:
+neither an unbound operation nor a row naming an unavailable operation is a
+working handoff. The original companion
 requirements/research/contract tasks remain as completed historical work; the
 unperformed migration, lifecycle design, and implementation planning are
 abandoned on the human's instruction.

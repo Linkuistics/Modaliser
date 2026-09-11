@@ -53,3 +53,38 @@ VSCode overlay that activates the VisualJJ sidebar in the current window.
 
 Keep this a small independently usable increment. The user supplied the key,
 placement, and purpose; another requirements interview is unnecessary.
+
+## Decisions (running log)
+
+The smallest independently useful increment is the complete sidebar action:
+operation, shipped example, live composition adoption, and verification. Neither
+an unbound operation nor a row whose operation is unavailable delivers the
+requested behavior, so these stay in one implementation leaf. No additional
+grove or module-shaped intermediate leaf earns a working handoff.
+
+The live composition is the user-owned
+`~/.config/modaliser/app-trees/com.microsoft.VSCode.scm`, explicitly included by
+`config.scm`, which already imports the VSCode library with the `code:` prefix.
+It is not loaded from the shipped example or the `sys/` mirror. Its current
+three jump alphabets omit `v`; preserve their assignments and the customized
+Explorer and Grove Leaf operations.
+
+The intended command is `visualjj.isl.focus`, exposed through a library
+operation named `focus-visualjj`. This target is derived from installed VisualJJ
+0.35.1's `visualjj.isl` view contribution and VSCode's
+`registerFocusViewAction`: its default id is `<view-id>.focus` and its handler
+calls `openView(view-id, !preserveFocus)`. This is source evidence, not a GUI
+result or an established delivery mechanism from Modaliser. The implementation
+must verify exact dispatch and repeated focus in its own testanyware clone.
+The manifest gates the view on `!config.visualjj.showMainViewInPanel`; the
+sidebar action must explain unavailability in panel mode rather than changing
+that preference or falling back to the editor-opening command.
+
+The graph CLI refused startup because an incompatible generation is active.
+Project, generation, and coverage could not be established; all planning
+evidence is bounded direct source reading. Do not stop other graph sessions.
+
+No separate planning review is warranted for one bounded leaf implementing the
+human's supplied key and behavior. The unresolved command-delivery and GUI
+questions are named acceptance work in that leaf, not asserted properties of
+the plan.
