@@ -85,11 +85,16 @@ function makeEnv(peer: string, log: (message: string) => void): PeerEnv {
           preview: options.preview,
         }),
       ),
+    // Explicit preview preserves the tab instead of using the workbench default.
+    // https://github.com/microsoft/vscode/blob/1.136.0/src/vscode-dts/vscode.d.ts#L886-L912
     showNotebookDocument: (document, options) =>
       Promise.resolve(
         vscode.window.showNotebookDocument(
           document as vscode.NotebookDocument,
-          { viewColumn: options.viewColumn as vscode.ViewColumn },
+          {
+            viewColumn: options.viewColumn as vscode.ViewColumn,
+            preview: options.preview,
+          },
         ),
       ),
     log,

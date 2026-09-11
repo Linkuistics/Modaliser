@@ -1,4 +1,14 @@
-# all-editor-selection-k10
+# all-editor-selection-k10 — brief
+
+## Decomposition
+
+The existing notebook activation has an independently reproducible await race.
+Fix that first in notebook-selection-races-k16. all-tab-activation-k17 then owns
+the complete all-type activation path and current-state contract; the positional
+command's active-group dependency needs source verification rather than a token
+table edit. all-editor-delivery-k18 owns the isolated real-editor acceptance and
+uniquely versioned installation. These remain one user outcome; no child alone
+establishes that every editor is selectable in the installed companion.
 
 ## Goal
 
@@ -35,4 +45,3 @@ matter what kind of editor it is.” Deliver and verify the working fix.
 - Deliver the updated companion through the retained installation workflow;
   distinguish installed bytes from active behavior and leave VSCode restart to
   the user. Do not reopen the rejected no-restart migration.
-

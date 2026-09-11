@@ -81,7 +81,7 @@ export interface PeerEnv {
   ): Promise<unknown>;
   showNotebookDocument(
     document: unknown,
-    options: { viewColumn: number },
+    options: { viewColumn: number; preview: boolean },
   ): Promise<unknown>;
 
   /** A refusal is silent on the wire, so this log is the only trace a refused

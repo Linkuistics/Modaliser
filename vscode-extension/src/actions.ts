@@ -187,8 +187,19 @@ export async function focusEditor(
     return;
   }
   if (kind === "notebook") {
+    const input = live.input;
     const document = await env.openNotebookDocument(uri);
-    await env.showNotebookDocument(document, { viewColumn });
+    // Loading yields to tab/group/focus changes. As with conditional closure,
+    // refuse a replaced target and read positional options only after the await.
+    if (!env.focused() || liveTab(env.tabGroups(), live) !== live ||
+        live.input !== input || tabUri(live.input) !== uri) {
+      refuse(env, "focus-editor", token, "window or tab changed during notebook loading");
+      return;
+    }
+    await env.showNotebookDocument(document, {
+      viewColumn: live.group.viewColumn,
+      preview: live.isPreview,
+    });
     return;
   }
   if (kind === "custom") {

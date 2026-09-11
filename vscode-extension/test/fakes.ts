@@ -126,7 +126,7 @@ export class FakeEnv implements PeerEnv {
     viewColumn: number;
     preview: boolean;
   }[] = [];
-  readonly showNotebookCalls: { document: unknown; viewColumn: number }[] = [];
+  readonly showNotebookCalls: { document: unknown; viewColumn: number; preview: boolean }[] = [];
   readonly logs: string[] = [];
 
   focused(): boolean {
@@ -172,7 +172,7 @@ export class FakeEnv implements PeerEnv {
   }
   async showNotebookDocument(
     document: unknown,
-    options: { viewColumn: number },
+    options: { viewColumn: number; preview: boolean },
   ): Promise<unknown> {
     this.showNotebookCalls.push({ document, ...options });
     return {};

@@ -159,6 +159,112 @@ describe("focus-editor", () => {
     assert.equal(env.showTextCalls.length, 0);
   });
 
+  // Each mutation happens while document loading is pending. Removing the
+  // post-load checks would reveal a closed/replaced tab or a background window;
+  // retaining pre-load options would select the wrong group or preview state.
+  for (const change of ["focus", "closed", "replaced", "input"] as const) {
+    it(`refuses notebook activation after ${change} changes during loading`, async () => {
+      const env = new FakeEnv();
+      const group = env.group(1);
+      const input = new TabInputNotebook({ fsPath: "/p/book.ipynb" }, "jupyter");
+      const tab = group.add(new FakeTab("book.ipynb", input));
+      const registry = new TokenRegistry();
+      const token = buildParts(env, registry).editors[0]!.token;
+      let finish!: (document: unknown) => void;
+      env.openNotebookDocument = () => new Promise((resolve) => { finish = resolve; });
+
+      const activation = focusEditor(env, registry, token);
+      assert.equal(env.showNotebookCalls.length, 0);
+      switch (change) {
+        case "focus": env.isFocused = false; break;
+        case "closed": group.remove(tab); break;
+        case "replaced":
+          group.remove(tab);
+          group.add(new FakeTab("book.ipynb", input));
+          break;
+        case "input":
+          tab.input = new TabInputNotebook({ fsPath: "/p/other.ipynb" }, "jupyter");
+          break;
+      }
+      finish({ notebook: input.uri });
+      await activation;
+
+      assert.deepEqual(env.showNotebookCalls, []);
+      assert.deepEqual(env.showTextCalls, []);
+      assert.deepEqual(env.openWithCalls, []);
+      assert.match(env.logs.join("\n"), /changed during notebook loading/);
+    });
+  }
+
+  for (const change of ["reorder", "move"] as const) {
+    it(`uses the notebook's current group after a ${change} during loading`, async () => {
+      const env = new FakeEnv();
+      const left = env.group(1);
+      const right = env.group(2);
+      const input = new TabInputNotebook({ fsPath: "/p/book.ipynb" }, "jupyter");
+      const tab = left.add(new FakeTab("book.ipynb", input));
+      if (change === "reorder") right.add(new FakeTab("book.ipynb", input));
+      const registry = new TokenRegistry();
+      const token = buildParts(env, registry).editors[0]!.token;
+      let finish!: (document: unknown) => void;
+      env.openNotebookDocument = () => new Promise((resolve) => { finish = resolve; });
+
+      const activation = focusEditor(env, registry, token);
+      if (change === "reorder") {
+        left.viewColumn = 2;
+        right.viewColumn = 1;
+      } else {
+        left.remove(tab);
+        right.add(tab);
+      }
+      const document = { notebook: input.uri };
+      finish(document);
+      await activation;
+
+      assert.equal(env.showNotebookCalls.length, 1);
+      assert.equal(env.showNotebookCalls[0]!.document, document);
+      assert.equal(env.showNotebookCalls[0]!.viewColumn, 2);
+    });
+  }
+
+  for (const preview of [true, false]) {
+    it(`forwards notebook preview=${preview} read after loading`, async () => {
+      const env = new FakeEnv();
+      const input = new TabInputNotebook({ fsPath: "/p/book.ipynb" }, "jupyter");
+      const tab = env.group(1).add(new FakeTab("book.ipynb", input));
+      tab.isActive = true;
+      tab.isPreview = !preview;
+      const registry = new TokenRegistry();
+      const token = buildParts(env, registry).editors[0]!.token;
+      let finish!: (document: unknown) => void;
+      env.openNotebookDocument = () => new Promise((resolve) => { finish = resolve; });
+
+      const activation = focusEditor(env, registry, token);
+      tab.isPreview = preview;
+      const document = { notebook: input.uri };
+      finish(document);
+      await activation;
+
+      assert.deepEqual(env.showNotebookCalls, [{ document, viewColumn: 1, preview }]);
+    });
+  }
+
+  it("does not reveal a notebook when document loading rejects", async () => {
+    const env = new FakeEnv();
+    env.group(1).add(new FakeTab("book.ipynb",
+      new TabInputNotebook({ fsPath: "/p/book.ipynb" }, "jupyter")));
+    const registry = new TokenRegistry();
+    const token = buildParts(env, registry).editors[0]!.token;
+    let fail!: (error: Error) => void;
+    env.openNotebookDocument = () => new Promise((_resolve, reject) => { fail = reject; });
+
+    const activation = focusEditor(env, registry, token);
+    const error = new Error("notebook provider unavailable");
+    fail(error);
+    await assert.rejects(activation, (received: unknown) => received === error);
+    assert.deepEqual(env.showNotebookCalls, []);
+  });
+
   it("activates a custom editor through vscode.openWith, live column and all", async () => {
     const env = new FakeEnv();
     const group = env.group(2);

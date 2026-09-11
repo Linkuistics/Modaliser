@@ -121,7 +121,7 @@ identity-preserving:
 | input kind | `path` | `token` | activation |
 |---|---|---|---|
 | `TabInputText` | `uri.fsPath` | yes | `window.showTextDocument(uri, {viewColumn: LIVE.group.viewColumn, preview: LIVE.isPreview})` |
-| `TabInputNotebook` | `uri.fsPath` | yes | `workspace.openNotebookDocument(uri)` then `window.showNotebookDocument(doc, {viewColumn: LIVE.group.viewColumn})` |
+| `TabInputNotebook` | `uri.fsPath` | yes | `workspace.openNotebookDocument(uri)`, revalidate the live target, then `window.showNotebookDocument(doc, {viewColumn: LIVE.group.viewColumn, preview: LIVE.isPreview})` |
 | `TabInputCustom` | `uri.fsPath` | yes | `commands.executeCommand("vscode.openWith", uri, LIVE.input.viewType, {viewColumn: LIVE.group.viewColumn, preview: LIVE.isPreview})` |
 | `TabInputWebview` | `null` | no | no resource of any kind to name |
 | `TabInputTextDiff`, `TabInputNotebookDiff` | `null` | no | two URIs and no single one; reopening would need `vscode.diff`, which constructs a new comparison rather than revealing this tab |
@@ -147,6 +147,17 @@ group)* names exactly the pressed tab.
 `preview: false` would *pin* a preview tab, so pressing the label of a row that is
 already active would change the workbench — which the requirements say it must
 not. Passing the tab's own current state activates without editing it.
+
+**Notebook loading is an asynchronous boundary.** After
+`openNotebookDocument` resolves, the companion rechecks window focus, membership
+of the exact `Tab` object, and unchanged input/URI identity before showing the
+document. A closed tab replaced by another on the same resource fails that
+identity check. A surviving tab that moved or whose group was reordered uses its
+current column; its preview flag is also read after loading. Explicit notebook
+preview is supported by the minimum VSCode 1.136.0
+[API declarations](https://github.com/microsoft/vscode/blob/1.136.0/src/vscode-dts/vscode.d.ts#L886-L912).
+These checks close the companion's local load-to-show gap, not the remaining
+extension-host/workbench RPC race described under the focus gate.
 
 **A custom editor was ruled out here and is now in, and the build is what
 changed it.** This table read `TabInputCustom` → no token for two revisions, on
@@ -1207,6 +1218,12 @@ repository operations, or opening a substitute editor panel.
   loss, and no background-window notification steals focus
 
 ## Test seams
+
+Notebook activation has deferred-load tests through `focusEditor`/`PeerEnv`:
+focus loss, closure, same-resource replacement and changed input refuse the show;
+group reorder/move and preview changes use the surviving tab's current options.
+A rejected load never requests a reveal. These are inert call-level checks;
+real-editor notebook acceptance remains part of the all-editor selection work.
 
 Grove cleanup is checked through `dispatch`/`PeerEnv` fakes (local text/custom
 tabs, duplicate groups, metadata outcomes, unsupported inputs, stale/wrong-kind
