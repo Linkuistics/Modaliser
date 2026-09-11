@@ -1,0 +1,9 @@
+{
+  "command": "cat /tmp/k26-tabs.json",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "{\n  \"version\": \"1.137.0\",\n  \"groups\": [\n    {\n      \"column\": 1,\n      \"active\": true,\n      \"tabs\": [\n        {\n          \"index\": 0,\n          \"label\": \"alpha.txt\",\n          \"active\": false,\n          \"kinds\": [\n            \"TabInputText\"\n          ]\n        },\n        {\n          \"index\": 1,\n          \"label\": \"Release Notes: 1.137.0\",\n          \"active\": true,\n          \"kinds\": [\n            \"TabInputWebview\"\n          ]\n        }\n      ]\n    }\n  ]\n}",
+  "timed_out": false
+}

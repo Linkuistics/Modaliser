@@ -33,7 +33,10 @@ focused the next internal link. The root cause is not established.
 ## Notes
 ## Decomposition
 webview-focus-diagnosis-k27 establishes the reproducible native focus failure
-and discriminating keyboard/DOM controls. webview-focus-recovery-k28 owns the
-remaining cause isolation and verified recovery within the accepted contract.
+and discriminating keyboard/DOM controls. webview-focus-recovery-k28 captured
+native focus/load ordering and the missing public readiness boundary; no
+supported automatic recovery was established. webview-native-focus-acceptance-k29
+owns the explicit human acceptance decision. See docs/research/webview-focus-recovery.md
+for original-byte controls, guest traces and source correspondence.
 See docs/research/webview-initial-focus.md. The diagnosis does not close the
 keyboard-focus criterion, and no native-focus exception has been accepted.

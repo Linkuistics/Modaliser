@@ -18,8 +18,10 @@ fresh version. Each acceptance leaf owns and stops its own isolated clone.
 Core acceptance exposed an unproved first-focus outcome for the release-notes
 webview. webview-initial-focus-k26 now owns diagnosis and recovery. Its diagnosis
 reproduces failure with native navigation and fresh native tab clicks; immediate
-extra group focus did not fix it. webview-focus-recovery-k28 owns a verified
-recovery or explicit acceptance treatment; no keyboard-focus exception is accepted.
+extra group focus did not fix it. webview-focus-recovery-k28 traced the native
+focus/load failure without establishing a supported automatic recovery.
+webview-native-focus-acceptance-k29 owns explicit human acceptance treatment;
+no keyboard-focus exception is accepted. See docs/research/webview-focus-recovery.md.
 See docs/research/webview-initial-focus.md. Text, text-diff and
 editor-grid terminal keyboard probes passed; a webview that had previously
 received a body click also passed. See docs/research/editor-overlay-acceptance.md.

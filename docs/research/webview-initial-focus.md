@@ -3,8 +3,10 @@
 `webview-focus-diagnosis-k27`, 2026-09-11, reproduces the release-notes keyboard
 failure with both Modaliser and native VSCode navigation. Correct tab selection
 does not establish inner-document focus. **Webview acceptance remains open.**
-`webview-focus-recovery-k28` owns cause isolation and a supported recovery, or
-explicit human acceptance treatment if a native limitation cannot be recovered.
+`webview-focus-recovery-k28` subsequently captured the native ordering failure;
+see [recovery investigation](webview-focus-recovery.md).
+`webview-native-focus-acceptance-k29` owns the explicit human decision about the
+documented native limitation; no supported automatic recovery was established.
 No production code, version identity or host installation changed.
 
 ## Subjects and reproduction

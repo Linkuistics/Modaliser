@@ -1,0 +1,9 @@
+{
+  "command": "sw_vers; /usr/libexec/PlistBuddy -c \"Print CFBundleShortVersionString\" \"/Applications/Modaliser.app/Contents/Info.plist\"; /usr/libexec/PlistBuddy -c \"Print CFBundleShortVersionString\" \"/Applications/Visual Studio Code.app/Contents/Info.plist\"; plutil -extract commit raw \"/Applications/Visual Studio Code.app/Contents/Resources/app/product.json\"; cat /tmp/k26-tabs.json; shasum -a 256 /tmp/trace.mjs /Users/admin/.config/modaliser/config.scm",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\n4.0.0\n1.137.0\n645f29cc3176500b4b5762ba887cf2a7f0ffdf2c\n{\n  \"version\": \"1.137.0\",\n  \"groups\": [\n    {\n      \"column\": 1,\n      \"active\": true,\n      \"tabs\": [\n        {\n          \"index\": 0,\n          \"label\": \"alpha.txt\",\n          \"active\": false,\n          \"kinds\": [\n            \"TabInputText\"\n          ]\n        },\n        {\n          \"index\": 1,\n          \"label\": \"Release Notes: 1.137.0\",\n          \"active\": true,\n          \"kinds\": [\n            \"TabInputWebview\"\n          ]\n        }\n      ]\n    }\n  ]\n}2c0c64305f4b57546c357d825aa6fd63dec0c9e8c10a520247fb268034c7915d  /tmp/trace.mjs\n6bb2ee954f6b1265efced25dbb7868416377c7529ce740bd36a6115574f9b205  /Users/admin/.config/modaliser/config.scm",
+  "timed_out": false
+}
