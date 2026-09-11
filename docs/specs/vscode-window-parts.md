@@ -1135,8 +1135,8 @@ side because the check does.
   the peer that minted it rather than to a pointer read a second time.
 - ADR-0028 — how the extension reaches a user's machine, and why installing it
   is offered rather than performed.
-- [Companion installation](companion-installation.md) — the required live-install
-  outcome, lifecycle boundaries, and unresolved migration from the shipped entry.
+- [Companion installation](companion-installation.md) — the installation outcome,
+  user-controlled restart, and distinction between disk state and active behavior.
 - ADR-0020 — the socket transport this reuses, and why a socket is an
   integration boundary rather than a workaround.
 - ADR-0021 — no library authors a key, a label or an alphabet.

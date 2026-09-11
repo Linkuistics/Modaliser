@@ -1,9 +1,11 @@
 # Live installation of the VSCode companion: platform and migration evidence
 
-Research date: 2026-09-11. This survey supplies evidence for the companion live
-installation design; it does not adopt an implementation or relax the requirement
-that windows, shared extension hosts, other extensions, terminals, and Groves
-continue running. A brief interruption of companion service is allowed.
+Research date: 2026-09-11. This survey investigated installation under a proposed
+requirement that windows, shared extension hosts, other extensions, terminals,
+and Groves continue running. The human has since withdrawn that requirement as
+disproportionate to the benefit. The source findings remain useful; the
+[packaging decision][local-packaging] retains installation followed by a
+user-controlled VSCode restart. No live-reload implementation is adopted.
 
 The decisive finding is a **legacy migration gap**. Native installation can feed
 new extensions into a running editor. A companion-owned loader could replace its
@@ -37,8 +39,8 @@ The argument and its limits are in “Legacy migration” below.
   allocator, and application-discovery functions.
 - **Runtime evidence:** none collected in a real editor by this survey. No VM,
   editor install, restart, debugger injection, or internal mutation was performed.
-  The experiments below remain acceptance work, including the native CLI's
-  behavior across already open windows.
+  The experiments below were proposed to test the native CLI's behavior across
+  already open windows; they are no longer commissioned acceptance work.
 
 ## Native installation: what reaches an existing window
 
@@ -280,16 +282,18 @@ No primary source was found documenting a supported single-active-extension
 reload that disposes an arbitrary legacy extension's subscriptions while its
 shared host continues. The positive evidence above is stronger than that search
 silence: the relevant public interface, registry veto, and actual legacy
-ownership are all identified. The design session must expose this exact conflict
-if it cannot establish another compliant mechanism. At the survey boundary, a
+ownership are all identified. A design promising uninterrupted upgrades must
+resolve this conflict. At the survey boundary, a
 one-time restart, a legacy peer left running under a new namespace, or
-fresh-install-only delivery was not an authorized substitute. The later approved
-coexistence exception is recorded under "Design handoff and adoption" below;
-the source finding remains unchanged.
+fresh-install-only delivery was not an authorized substitute. The current
+choice to accept a user-controlled restart is recorded under "Design handoff
+and adoption" below; the source finding remains unchanged.
 
 ## Smallest decisive real-editor experiments
 
-These experiments are **specified, not run**. Before any of them, load
+These experiments are **specified, not run, and no longer commissioned**. They
+record what would need evidence if uninterrupted upgrades were reconsidered.
+Before any such experiment, load
 `using-testanyware`, create a clone owned by that experiment, and run all GUI,
 installation, process observation, and socket probes inside it. Stop only that
 clone when finished. Never use the developer's live VSCode, sockets, or Groves.
@@ -338,41 +342,22 @@ real-editor evidence.
 The [companion packaging decision][local-packaging] adopts this survey's
 correction to the startup-only premise and its separation of disk installation
 from live replacement. [Companion installation](../specs/companion-installation.md)
-records the agreed behavioral contract and the still-unresolved runtime mechanism.
-[Legacy companion migration keeps the host running](../adr/legacy-companion-migration-keeps-the-host-running.md)
-records the human's approval of temporary legacy coexistence and the requirement
-to test it. The survey's legacy-disposal finding remains valid; the accepted
-requirement changed. No complete reload architecture has been adopted.
+records the retained installation flow: copy the requested payload and let the
+user restart VSCode when convenient. The packaging decision rejects the added
+migration and reload lifecycle as disproportionate to avoiding that accepted
+restart, and records what would justify reconsidering it.
 
-For experiment L, apply that exception: continuing legacy responses and old
-pointer writes are expected and must be observed explicitly; new routing must
-remain independent. Establish how later windows avoid starting another legacy
-instance. The original immediate-disposal criteria still apply to later owned
-runtime replacements, not to that first resident legacy instance. No experiment
-result is claimed by this adoption note.
+The human initially allowed investigation of temporary legacy coexistence, then
+withdrew the no-restart requirement. The isolated migration session stopped at
+guest preflight: no editor was installed, no extension fixture was built, and no
+F/L behavior was measured. Its owned testanyware clone was stopped. There is no
+runtime evidence for a separate successor, namespace handoff, or later-window
+legacy suppression, and none is required to retain the existing installer.
 
-The design consumer must settle the legacy conflict before treating a stable
-loader as a deliverable solution. The remaining concrete decisions are:
-
-- Supported editor/profile/user-data coverage and how to enumerate or otherwise
-  account for open windows, including an absent or wedged companion. The existing
-  focused-pointer protocol names one peer, not the complete set of windows.
-- Separate package version, immutable payload identity, selected disk build, and
-  runtime acknowledgment; define per-window partial success and retry.
-- Ownership of the stable entry, runtime compatibility, payload publication,
-  in-flight work, subscription teardown, pointer claims, and non-recurring peer
-  identities under repeated same-host reload.
-- Preserve explicit installation consent and app-bundled/source-checkout entry
-  points. Put packaging changes and runtime changes behind the agreed seams.
-
-No architecture is adopted by this survey, and no new ADR is warranted yet.
-As a mechanism is settled, the design must reconcile [the packaging ADR][local-packaging],
-[protocol exposure][local-protocol], [peer addressing][local-peer], the
-[window-parts spec][local-spec], and the companion glossary as it adopts findings.
-The packaging decision now removes the blanket startup-only explanation without
-promising that the current copy installer provides live replacement, with the
-two-way survey/ADR bridge above. Release-facing restart instructions
-must change only with the implementation and editor evidence that replace them.
+The source constraints on active replacement remain valid at the inspected
+baseline. A future live-reload proposal would still need to establish migration,
+profile/window coverage, runtime identity, teardown, publication, and retry.
+Those questions are research boundaries, not outstanding work for this design.
 
 Search silence remains explicit: no production migration proof was found for
 the hot-reload libraries; no primary evidence established the native CLI's

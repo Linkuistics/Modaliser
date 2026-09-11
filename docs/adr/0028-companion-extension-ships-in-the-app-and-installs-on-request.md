@@ -1,12 +1,11 @@
 # The companion extension ships inside the app and installs only when asked
 
-This decision records the current payload delivery and consent boundary. The
-current installer does not yet meet the [live-install contract](../specs/companion-installation.md),
-whose first legacy migration still needs runtime evidence. The
-[approved legacy exception](legacy-companion-migration-keeps-the-host-running.md)
-preserves running hosts while allowing temporary legacy coexistence. A restart
-instruction in the current product is a limitation to remove, not an accepted fallback for that
-contract.
+This decision records the payload delivery and consent boundary. Installation
+retains the copy-and-restart flow: the user can restart VSCode at a convenient
+point to load the installed code. Avoiding that restart does not justify a
+separate migration and reload lifecycle, given that editor updates and other
+ordinary work already require restarts. [Companion installation](../specs/companion-installation.md)
+describes the resulting behavior and its limits.
 
 ## Context
 
@@ -136,9 +135,10 @@ Modaliser never writes there on its own initiative, in any circumstance.**
   comes back after a Modaliser upgrade — which is precisely the case the script's
   header calls out as manual and easy to forget. This answers disk installation
   only. It cannot distinguish changed builds with the same version or confirm
-  replacement in existing windows; hiding the retry action on this predicate is
-  a gap against the live-install contract. The existing `parts` reply also lacks
-  the requested-build acknowledgment needed to close it.
+  replacement in existing windows. Those are limits of the disk check, not
+  promises made by the install row. The existing `parts` reply carries no
+  requested-build acknowledgment; loading the installed code remains the user's
+  restart step.
 
 - **The library never knows where the payload is; the host installs the path.**
   `(modaliser apps vscode)` is portable-tree code and cannot name
@@ -234,9 +234,9 @@ Modaliser never writes there on its own initiative, in any circumstance.**
 - **Consent is the act, and it is enumerated before it happens.** The confirm
   dialog names the source directory, the destination, the earlier versions that
   will be removed, and the current installer's restart instruction — the kitty
-  dialog's shape. That instruction does not establish that every first install
-  needs a restart, and cannot remain the recovery policy of the live-install
-  design. Because the act is not kitty's act, it names two further
+  dialog's shape. The user chooses when to restart; the installer does not do it
+  automatically. That instruction does not establish that every first install
+  technically needs a restart. Because the act is not kitty's act, it names two further
   things kitty has no need to: that what is being installed is **extension code
   which activates in every VSCode window**, and that **a plain `brew uninstall`
   leaves it behind** — only `brew uninstall --zap`, or removing the directory by
@@ -366,6 +366,19 @@ Modaliser never writes there on its own initiative, in any circumstance.**
   explains its capabilities and limits. Native installation alone still does not
   settle active legacy migration.
 
+- **Guarantee installation and upgrades without restarting VSCode.** Rejected
+  because the migration, reload ownership, and per-window verification cost is
+  disproportionate to avoiding a restart the user accepts. The
+  [source investigation](../research/companion-live-install-a.md#legacy-migration-the-missing-capability)
+  found that the shipped active companion lacks a complete handoff hook. A
+  separate successor would add a second identity, independent routing, temporary
+  legacy retention, and an owned update lifecycle, all still requiring runtime
+  evidence. Keep the existing installer and user-controlled restart instead.
+  **Reopen if** a concrete need makes uninterrupted companion upgrades worth
+  that lifecycle cost, or VSCode supplies a supported single-extension
+  replacement mechanism that materially reduces it. No real-editor migration
+  experiment established feasibility.
+
 ## Consequences
 
 - **The extension's upgrade cadence is now Modaliser's.** An extension-only fix
@@ -396,9 +409,8 @@ Modaliser never writes there on its own initiative, in any circumstance.**
 - **The current release instructions include a restart.**
   Copy `examples/vscode.scm` into `config.scm` (the screen is preference and is
   not seeded — ADR-0019, ADR-0021), relaunch Modaliser, press the row, confirm,
-  restart VSCode. This is the published copy-install workflow, not the accepted
-  live-install outcome. Change those release-facing instructions together with
-  the replacement implementation and isolated-editor evidence, not ahead of them.
+  restart VSCode when convenient. This is the accepted installation workflow;
+  installation itself leaves the choice and timing of the restart to the user.
 
 - **The `.app` grows by the compiled extension**, roughly 136 KB. The extension
   declares no runtime dependencies, so there is no `node_modules` to vendor and
@@ -416,9 +428,7 @@ Modaliser never writes there on its own initiative, in any circumstance.**
 - ADR-0023 — the inert-by-default outward seams the install write goes through.
 - `docs/RELEASING.md` — the release runbook the npm requirement lands in.
 - `docs/specs/vscode-window-parts.md` — how the area works.
-- [Companion installation](../specs/companion-installation.md) — the required live
-  outcome and unresolved first migration.
-- [Legacy companion migration keeps the host running](legacy-companion-migration-keeps-the-host-running.md)
-  — the approved first-migration exception and its evidence obligations.
+- [Companion installation](../specs/companion-installation.md) — the installation
+  outcome, restart step, and distinction between disk state and active behavior.
 - [Platform and migration evidence](../research/companion-live-install-a.md) —
   native discovery, active replacement, and the shipped lifecycle's limits.

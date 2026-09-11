@@ -1,6 +1,14 @@
 # companion-live-install-k4
 
-## Goal
+## Scope decision
+
+The human withdrew the no-restart requirement during companion-live-migration-k7
+and asked to continue. This implementation planning is abandoned; retain the
+current installation and user-controlled VSCode restart. The separate VisualJJ
+sidebar request remains live. The original charter below records the rejected
+work, not pending acceptance criteria.
+
+## Original goal
 
 Turn companion-live-install-k3's settled design into the smallest useful,
 dependency-ordered implementation increments delivering the root brief's live

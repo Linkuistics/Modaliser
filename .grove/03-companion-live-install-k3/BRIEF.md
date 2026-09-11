@@ -2,6 +2,22 @@
 
 ## Goal
 
+Close the live-install design path on the human's decision to keep the existing
+installation and user-controlled VSCode restart. The original design charter
+below is no longer an active requirement.
+
+## Done when
+
+- The packaging decision and installation spec describe the retained flow, and
+  the unused legacy-coexistence decision and its citations are reconciled.
+- The experiment's owned VM is stopped, with no real-editor migration success
+  claimed. The remaining migration/lifecycle leaves and their planning consumer
+  are abandoned on the human's instruction.
+- The root brief preserves the independent VisualJJ request and its testanyware
+  verification requirement. No production change is needed for this closeout.
+
+## Original goal
+
 Design companion installation and replacement that meets the root brief's
 no-window/no-shared-host-restart contract, using companion-live-install-k2's
 evidence. Deliver the minimum coherent durable design/ADR changes needed for
@@ -15,13 +31,16 @@ companion-live-install-k4 to plan implementation.
   ADR-0028's current restart assumption is not a permitted fallback.
 - The no-restart boundary includes an already active legacy companion as well as
   later updates. First installation alone is not the requested outcome.
-- The human approved the first-migration exception in
-  `docs/adr/legacy-companion-migration-keeps-the-host-running.md`. Immediate
+- The human approved a first-migration exception during the original design.
+  Its record was removed when the no-restart requirement was withdrawn; the
+  current installation choice is in
+  `docs/adr/0028-companion-extension-ships-in-the-app-and-installs-on-request.md`.
+  Under that earlier charter, immediate
   disposal of the resident legacy instance is no longer required; namespace
   isolation, honest coexistence reporting, eventual cessation of new legacy
   activations, and all other no-restart/targeting requirements still apply.
 
-## Done when
+## Original done when
 
 - The design names the installation/activation path, ownership of reload, how
   existing windows discover and acknowledge the requested build, and how later
@@ -111,3 +130,9 @@ cut implementation leaves in this design session.
   completes the contract/exception child; a focused design experiment uses
   testanyware to establish migration feasibility, and the following design child
   settles the full reload lifecycle before the existing planning consumer.
+- The human then withdrew the no-restart requirement as overkill, accepting
+  ordinary VSCode restarts, and asked to continue. Keep the current installer;
+  abandon companion-live-migration-k7, companion-live-install-k8, and
+  companion-live-install-k4. The experiment stopped at guest preflight without
+  an editor install or runtime measurement; its owned VM was stopped. The root
+  brief and durable installation documents carry the retained boundary forward.

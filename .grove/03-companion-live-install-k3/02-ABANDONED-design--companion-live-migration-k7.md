@@ -1,6 +1,24 @@
 # companion-live-migration-k7
 
-## Goal
+## Decisions (running log)
+
+- The human withdrew the no-restart requirement: "Actually, this is overkill.
+  There are many reasons to restart VSCode, including VSCode updates. Let's not
+  worry about this." Their subsequent "please continue" authorizes closing out
+  this direction. Abandon the migration experiment, the remaining lifecycle
+  design, and its implementation-planning consumer; retain the existing
+  restart-based installation and the independent VisualJJ request.
+- The experiment stopped at testanyware preflight. TestAnyware 2.1.0 reported
+  healthy prerequisites and created the owned `modaliser-migration-k7` clone
+  from `testanyware-golden-macos-tahoe`. Its guest was macOS 26.5 (25F71), with
+  no VSCode installed. No extension fixture was built, no editor was launched,
+  and no migration result was measured. The owned clone was stopped successfully.
+- Fold the current installation boundary into the existing packaging decision
+  and installation spec; remove the unused legacy-coexistence decision. This
+  closes the abandoned design path without claiming its original acceptance
+  criteria passed. No lifecycle artifact remains to send for review.
+
+## Original goal
 
 Use the approved testanyware experiment to establish a concrete first-migration
 mechanism: install a distinguishable successor in already open VSCode windows,
@@ -13,7 +31,9 @@ design boundary for companion-live-install-k8; do not begin production changes.
 - The human approved: "Allow the limited legacy exception and test it." This is
   authorization to perform the isolated experiment, not a request for another
   approval before starting it. The exact exception is in
-  `docs/adr/legacy-companion-migration-keeps-the-host-running.md`.
+  the then-current legacy-coexistence decision. That exception has since been
+  removed from the current ADR set; the retained installation choice is in
+  `docs/adr/0028-companion-extension-ships-in-the-app-and-installs-on-request.md`.
 - Read `docs/specs/companion-installation.md` and experiments F/L in
   `docs/research/companion-live-install-a.md`, applying the later adoption note
   to L: old sockets and old pointer writes may continue, but new routing may

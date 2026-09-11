@@ -13,9 +13,12 @@ runtime mechanism that has not been demonstrated.
   lifecycle design. The original node's full Done when still binds its subtree.
 - The parent brief preserves this session's running decision log, including the
   human's "Allow the limited legacy exception and test it" response.
-- Durable artifacts are `docs/specs/companion-installation.md`,
-  `docs/adr/legacy-companion-migration-keeps-the-host-running.md`, the corrected
-  companion packaging decision, and the research adoption bridge.
+- The delivered artifacts were the installation contract, legacy-coexistence
+  decision, corrected packaging decision, and research adoption bridge. The
+  later human withdrawal of the no-restart requirement removed the coexistence
+  decision and revised `docs/specs/companion-installation.md` and
+  `docs/adr/0028-companion-extension-ships-in-the-app-and-installs-on-request.md`
+  in place. This leaf records the completed earlier contract work.
 
 ## Done when
 

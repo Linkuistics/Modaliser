@@ -1,6 +1,13 @@
 # companion-live-install-k8
 
-## Goal
+## Scope decision
+
+The human withdrew the no-restart requirement during companion-live-migration-k7
+and asked to continue. This lifecycle design is abandoned; retain the current
+installation and user-controlled VSCode restart. The original charter below is
+preserved as the work that was considered and rejected.
+
+## Original goal
 
 Complete the companion live-install design from companion-live-migration-k7's
 real-editor evidence. Settle the stable entry, owned runtime replacement,
