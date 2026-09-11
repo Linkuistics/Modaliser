@@ -24,12 +24,18 @@ host, other extensions, terminals, and running Groves must remain undisturbed.
   while an old companion is still serving requests.
 - Reload preserves the existing peer/token targeting contract: an old row must
   never act on a different window or part after replacement. Focus-pointer
-  ownership, listener disposal, and repeated reloads are verified.
+  ownership, listener disposal, and repeated reloads are verified, with only the
+  approved first-migration legacy exception below.
 - The real-editor checks below establish the no-restart property. Relevant
   automated tests pass, and the ADRs, glossary, installed README, release-facing
   instructions, and installer messages describe the resulting behavior.
 
 ## Decomposition
+
+The user also requested a top-level `v` / `VisualJJ` action on the VSCode overlay
+that activates the VisualJJ sidebar. This independent addition is carried by
+visualjj-sidebar-k5 and is part of this Grove's completion check. Its GUI
+verification follows the same testanyware-only rule below.
 
 The requirements and interruption boundary are settled in plan-k1. The mechanism
 needs evidence before design: VSCode can add extensions live, but its native
@@ -38,13 +44,34 @@ Resolve native installation, companion-owned reload, and migration from the
 currently shipped activation-only companion before cutting implementation work.
 
 - companion-live-install-k2 establishes platform and migration evidence.
-- companion-live-install-k3 establishes the durable design from that evidence.
+- companion-live-install-k3 establishes the durable design from that evidence;
+  its subtree now separates the agreed contract, the approved testanyware
+  migration experiment, and the final lifecycle design.
 - companion-live-install-k4 cuts working implementation increments from the
   settled design, with real-editor verification explicitly owned.
 
 Keep the next increment small, but do not close this workstream on fresh
 installation alone. A working upgrade of the existing companion is part of the
 same user-facing outcome.
+
+## Approved first-migration exception
+
+After the supported-mechanism evidence showed that the shipped resident entry
+has no complete shutdown hook, the human approved: "Allow the limited legacy
+exception and test it." Only that existing legacy instance may retain its socket
+and focus subscription until its host exits naturally. New Modaliser routing
+must use the separately installed successor's independent namespace and must not
+fall back to the legacy pointer. Old rows keep their original peer/token binding.
+Later owned updates still require complete teardown; no editor/window/shared-host
+restart is authorized. The experiment must also establish how later windows
+avoid starting a new legacy instance. This exception changes the original
+immediate-disposal condition only; it does not count as runtime evidence.
+
+The durable decision is
+`docs/adr/legacy-companion-migration-keeps-the-host-running.md`; the contract is
+`docs/specs/companion-installation.md`. Run companion-live-migration-k7's isolated
+testanyware experiment before companion-live-install-k8 adopts the final
+lifecycle mechanism and companion-live-install-k4 plans implementation.
 
 ## Pointers
 
@@ -56,6 +83,11 @@ same user-facing outcome.
 - ADR-0026 and ADR-0027, plus `docs/specs/vscode-window-parts.md`: the bounded
   companion protocol, window addressing, and peer/token contracts.
 - ADR-0023: outward effects stay behind inert-by-default test seams.
+- `docs/adr/legacy-companion-migration-keeps-the-host-running.md`: the human's
+  approved legacy exception, which overrides the original disposal condition
+  only for the first resident legacy instance.
+- `docs/specs/companion-installation.md`: the durable live-install contract and
+  its current evidence boundary.
 - Glossary: VSCode companion extension, Companion payload, Peer, Token,
   Last-focused pointer file.
 - Current install flow: `scripts/install-vscode-extension.sh`,
@@ -115,7 +147,7 @@ shipped companion currently exposes activation/deactivation wiring and no
 companion-owned reload lifecycle; migrating that running version needs its own
 proof.
 
-Promote the settled behavioral contract into the area's durable design/decision
-documents before the Grove is removed; this brief is the current handoff, not a
-second permanent specification. Do not change release instructions to promise
-live reload before the implementation and real-editor evidence support it.
+The settled behavioral contract and first-migration exception now live in the
+durable spec and decision above. Keep them current as the experiments settle the
+mechanism. Do not change release instructions to promise live reload before the
+implementation and real-editor evidence support it.

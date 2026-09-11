@@ -1,5 +1,13 @@
 # The companion extension ships inside the app and installs only when asked
 
+This decision records the current payload delivery and consent boundary. The
+current installer does not yet meet the [live-install contract](../specs/companion-installation.md),
+whose first legacy migration still needs runtime evidence. The
+[approved legacy exception](legacy-companion-migration-keeps-the-host-running.md)
+preserves running hosts while allowing temporary legacy coexistence. A restart
+instruction in the current product is a limitation to remove, not an accepted fallback for that
+contract.
+
 ## Context
 
 The VSCode companion extension (ADR-0026) is installed by a script of its own,
@@ -35,19 +43,25 @@ own.
   *Modaliser*-install time, when VSCode may not be present and the user has not
   asked for it, and `brew uninstall` would not take it away again.
 
-- **VSCode scans `~/.vscode/extensions` at startup only.** An install performed
-  in response to a keypress cannot repair the press that provoked it. The user
-  must restart VSCode, and therefore must be told.
+- **Installed bytes and active code are different facts.** VSCode 1.137.0 can
+  discover newly installed extensions while running, including native
+  installation events and externally added extension directories. Its inspected
+  extension service nevertheless refuses removal once activation has started.
+  The current copy installer obtains no per-window acknowledgment of the code
+  serving requests. Neither copying a payload nor a successful native install
+  therefore establishes replacement of an already active companion. See the
+  [platform evidence](../research/companion-live-install-a.md#native-installation-what-reaches-an-existing-window)
+  and the pinned [active-removal guard](https://github.com/microsoft/vscode/blob/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/src/vs/workbench/services/extensions/common/abstractExtensionService.ts#L370-L404).
 
 - **Modaliser cannot tell "not installed" from "not reachable".** ADR-0026
   records that every miss — absent, not yet activated, disabled for the profile,
   a stale pointer, a crashed host — ends at `unix-socket-request` returning
   `#f`. Any trigger built on that signal fires on transient misses.
 
-Together the last two rule out a *silent* install: it cannot be both silent and
-useful, because the user has to be told to restart in any case. They do not rule
-out an install that acts on its own and then says so, which is a live option
-priced among the rejected ones below rather than one this record can dismiss.
+An unreachable peer cannot justify an automatic installation, and a successful
+disk write cannot justify a claim of live activation. The explicit-request
+decision below rests on consent; it does not depend on a startup-only discovery
+assumption.
 
 **The operation's *shape* is an established house pattern. The *act* it
 performs is not.** `apps/kitty.sld`, `apps/iterm.sld` and `apps/alacritty.sld`
@@ -114,14 +128,17 @@ Modaliser never writes there on its own initiative, in any circumstance.**
   every user in a six-item menu, it cannot retire itself, and it would put a
   VSCode-specific decision into the host bootstrap.
 
-- **The row retires itself on a path test, not a socket probe.** The bundled
+- **The current row retires itself on a disk test.** The bundled
   payload carries the version this build ships, and `companion-installed?` asks
   whether `~/.vscode/extensions/<publisher>.<name>-<version>` exists for exactly
-  that version. An *older* installed copy reads as not-installed, so the row
+  that version with its completion marker. An *older* installed copy reads as
+  not-installed, so the row
   comes back after a Modaliser upgrade — which is precisely the case the script's
-  header calls out as manual and easy to forget. This is deliberately not built
-  on the `parts` reply: that signal cannot distinguish absent from unreachable,
-  and a property that must hold is made structural here rather than asserted.
+  header calls out as manual and easy to forget. This answers disk installation
+  only. It cannot distinguish changed builds with the same version or confirm
+  replacement in existing windows; hiding the retry action on this predicate is
+  a gap against the live-install contract. The existing `parts` reply also lacks
+  the requested-build acknowledgment needed to close it.
 
 - **The library never knows where the payload is; the host installs the path.**
   `(modaliser apps vscode)` is portable-tree code and cannot name
@@ -216,8 +233,10 @@ Modaliser never writes there on its own initiative, in any circumstance.**
 
 - **Consent is the act, and it is enumerated before it happens.** The confirm
   dialog names the source directory, the destination, the earlier versions that
-  will be removed, and the fact that VSCode must be restarted — the kitty
-  dialog's shape. Because the act is not kitty's act, it names two further
+  will be removed, and the current installer's restart instruction — the kitty
+  dialog's shape. That instruction does not establish that every first install
+  needs a restart, and cannot remain the recovery policy of the live-install
+  design. Because the act is not kitty's act, it names two further
   things kitty has no need to: that what is being installed is **extension code
   which activates in every VSCode window**, and that **a plain `brew uninstall`
   leaves it behind** — only `brew uninstall --zap`, or removing the directory by
@@ -273,11 +292,11 @@ Modaliser never writes there on its own initiative, in any circumstance.**
   on transient misses.
 
   *Install-then-notify* is not. This decision's own path test (above) is exactly
-  the reliable trigger that shape needs — install the bundled version when it is
-  not present, then tell the user to restart VSCode. It is not silent, it
-  repairs every later press, and it costs the user **one action fewer** than
-  offer → confirm → restart. The offer therefore does not *dominate* it; the
-  choice between them is a judgement, and this record makes it as one.
+  a trigger for missing installed bytes — install the bundled version when it is
+  not present, then report the disk outcome and remaining activation work. It
+  does not guarantee later presses succeed, because installation and activation
+  differ. It saves the explicit install request, so the choice is still a
+  judgment about consent rather than an impossibility of automatic delivery.
 
   It is rejected anyway, on the two things it cannot give back: it writes
   executable code into another application the user never asked it to touch, and
@@ -341,7 +360,11 @@ Modaliser never writes there on its own initiative, in any circumstance.**
   committed build artifact that nothing verifies. Worth stating explicitly that
   bundling does **not** reintroduce it — the payload is produced during
   `build-app.sh` and never enters the repository — so the fourth of the original
-  four reasons survives this decision untouched.
+  four reasons survives this decision untouched. A VSIX built from source during
+  packaging is a different option and is not rejected by this decision; the
+  [native-install evidence](../research/companion-live-install-a.md#first-install-versions-and-publication)
+  explains its capabilities and limits. Native installation alone still does not
+  settle active legacy migration.
 
 ## Consequences
 
@@ -370,11 +393,12 @@ Modaliser never writes there on its own initiative, in any circumstance.**
   the script does today, and it is a gap rather than a decision — a variant-aware
   destination is a later question if anyone hits it.
 
-- **A fresh cask user's path to the panels is several steps and stays that way.**
+- **The current release instructions include a restart.**
   Copy `examples/vscode.scm` into `config.scm` (the screen is preference and is
   not seeded — ADR-0019, ADR-0021), relaunch Modaliser, press the row, confirm,
-  restart VSCode. Every step but the last two was already required to have the
-  screen at all, and the release notes carry the sequence.
+  restart VSCode. This is the published copy-install workflow, not the accepted
+  live-install outcome. Change those release-facing instructions together with
+  the replacement implementation and isolated-editor evidence, not ahead of them.
 
 - **The `.app` grows by the compiled extension**, roughly 136 KB. The extension
   declares no runtime dependencies, so there is no `node_modules` to vendor and
@@ -392,3 +416,9 @@ Modaliser never writes there on its own initiative, in any circumstance.**
 - ADR-0023 — the inert-by-default outward seams the install write goes through.
 - `docs/RELEASING.md` — the release runbook the npm requirement lands in.
 - `docs/specs/vscode-window-parts.md` — how the area works.
+- [Companion installation](../specs/companion-installation.md) — the required live
+  outcome and unresolved first migration.
+- [Legacy companion migration keeps the host running](legacy-companion-migration-keeps-the-host-running.md)
+  — the approved first-migration exception and its evidence obligations.
+- [Platform and migration evidence](../research/companion-live-install-a.md) —
+  native discovery, active replacement, and the shipped lifecycle's limits.

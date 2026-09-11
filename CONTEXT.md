@@ -744,8 +744,10 @@ identity (`<publisher>.<name>-<version>`) stamped beside it in
 `ModaliserCompanion.id` and the sweep-and-copy script in
 `ModaliserCompanion.install.sh`. _Payload_, not _bundle_ or _resource_, because
 the point of the word is that it is **carried rather than run**: nothing in it
-is loaded by Modaliser, and it becomes live only when the user confirms a copy
-into `~/.vscode/extensions` (ADR-0028). Note it is *not* under ADR-0019's
+is loaded by Modaliser, and the user must request its installation into VSCode
+(ADR-0028). Installed bytes and live behavior are different facts: a confirmed
+copy alone does not establish activation or replacement in running windows.
+Note it is *not* under ADR-0019's
 exact-mirror invariant, which stops at `Scheme/`: the payload is compiled by the
 step immediately before the copy, so its freshness is structural rather than
 checked. Source: `apps/vscode.sld` (`install-companion!`,

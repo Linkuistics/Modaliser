@@ -281,9 +281,11 @@ reload that disposes an arbitrary legacy extension's subscriptions while its
 shared host continues. The positive evidence above is stronger than that search
 silence: the relevant public interface, registry veto, and actual legacy
 ownership are all identified. The design session must expose this exact conflict
-if it cannot establish another compliant mechanism. A one-time restart, a legacy
-peer left running under a new namespace, or fresh-install-only delivery is not an
-authorized substitute.
+if it cannot establish another compliant mechanism. At the survey boundary, a
+one-time restart, a legacy peer left running under a new namespace, or
+fresh-install-only delivery was not an authorized substitute. The later approved
+coexistence exception is recorded under "Design handoff and adoption" below;
+the source finding remains unchanged.
 
 ## Smallest decisive real-editor experiments
 
@@ -333,6 +335,22 @@ real-editor evidence.
 
 ## Design handoff and adoption
 
+The [companion packaging decision][local-packaging] adopts this survey's
+correction to the startup-only premise and its separation of disk installation
+from live replacement. [Companion installation](../specs/companion-installation.md)
+records the agreed behavioral contract and the still-unresolved runtime mechanism.
+[Legacy companion migration keeps the host running](../adr/legacy-companion-migration-keeps-the-host-running.md)
+records the human's approval of temporary legacy coexistence and the requirement
+to test it. The survey's legacy-disposal finding remains valid; the accepted
+requirement changed. No complete reload architecture has been adopted.
+
+For experiment L, apply that exception: continuing legacy responses and old
+pointer writes are expected and must be observed explicitly; new routing must
+remain independent. Establish how later windows avoid starting another legacy
+instance. The original immediate-disposal criteria still apply to later owned
+runtime replacements, not to that first resident legacy instance. No experiment
+result is claimed by this adoption note.
+
 The design consumer must settle the legacy conflict before treating a stable
 loader as a deliverable solution. The remaining concrete decisions are:
 
@@ -348,12 +366,12 @@ loader as a deliverable solution. The remaining concrete decisions are:
   points. Put packaging changes and runtime changes behind the agreed seams.
 
 No architecture is adopted by this survey, and no new ADR is warranted yet.
-The design must reconcile [the packaging ADR][local-packaging],
+As a mechanism is settled, the design must reconcile [the packaging ADR][local-packaging],
 [protocol exposure][local-protocol], [peer addressing][local-peer], the
 [window-parts spec][local-spec], and the companion glossary as it adopts findings.
-In particular, remove the blanket startup-only explanation without promising
-that the current copy installer provides live replacement. Add the two-way
-survey/ADR bridge when a finding is adopted. Release-facing restart instructions
+The packaging decision now removes the blanket startup-only explanation without
+promising that the current copy installer provides live replacement, with the
+two-way survey/ADR bridge above. Release-facing restart instructions
 must change only with the implementation and editor evidence that replace them.
 
 Search silence remains explicit: no production migration proof was found for
