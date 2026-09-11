@@ -5,7 +5,9 @@ and keyboard focus for text, text diff and editor-grid terminal tabs. Release
 notes selection reaches the correct tab, but its initial keyboard focus remains
 unproved. **This is partial acceptance, not completed all-editor delivery.**
 `webview-initial-focus-k26` owns that finding before the remaining provider,
-group/preview and installation leaves complete.
+group/preview and installation leaves complete. Its
+[follow-up diagnosis](webview-initial-focus.md) reproduces the failure with
+native navigation and fresh native tab clicks; recovery remains open in k28.
 
 ## Subjects and isolation
 

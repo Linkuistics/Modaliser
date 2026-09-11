@@ -1,4 +1,4 @@
-# webview-initial-focus-k26
+# webview-initial-focus-k26 — brief
 
 
 ## Goal
@@ -31,3 +31,9 @@ focused the next internal link. The root cause is not established.
   only the owned clone. Keep host delivery with k25.
 
 ## Notes
+## Decomposition
+webview-focus-diagnosis-k27 establishes the reproducible native focus failure
+and discriminating keyboard/DOM controls. webview-focus-recovery-k28 owns the
+remaining cause isolation and verified recovery within the accepted contract.
+See docs/research/webview-initial-focus.md. The diagnosis does not close the
+keyboard-focus criterion, and no native-focus exception has been accepted.

@@ -16,7 +16,11 @@ companion-editor-installation-k25 reconciles the whole matrix and delivers a
 fresh version. Each acceptance leaf owns and stops its own isolated clone.
 
 Core acceptance exposed an unproved first-focus outcome for the release-notes
-webview. webview-initial-focus-k26 runs next to resolve it. Text, text-diff and
+webview. webview-initial-focus-k26 now owns diagnosis and recovery. Its diagnosis
+reproduces failure with native navigation and fresh native tab clicks; immediate
+extra group focus did not fix it. webview-focus-recovery-k28 owns a verified
+recovery or explicit acceptance treatment; no keyboard-focus exception is accepted.
+See docs/research/webview-initial-focus.md. Text, text-diff and
 editor-grid terminal keyboard probes passed; a webview that had previously
 received a body click also passed. See docs/research/editor-overlay-acceptance.md.
 This is partial acceptance only, with no host delivery or fresh version yet.
