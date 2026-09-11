@@ -285,6 +285,70 @@ struct ConfigDslTests {
 
     // MARK: - Migrated bundled config renders as panels (config-migration-k8)
 
+    /// Run the authored composition with canned enumeration, including every
+    /// promoted leader. Never invoke native keyboard actions or window readers.
+    @Test func vscodeVisualjjRowAndCrowdedComposition() throws {
+        let engine = try loadAllModules()
+        guard let schemePath = engine.schemeDirectoryPath else { throw SchemeTestError.noSchemeDir }
+        let source = try String(contentsOfFile: schemePath + "/examples/vscode.scm", encoding: .utf8)
+        try checkVisualjjComposition(engine, source: source)
+    }
+
+    /// Opt-in delivery check of a TEMPORARY copy of config.scm and its includes.
+    /// The caller supplies the copy, never the live root.scm or native bootstrap.
+    @Test func copiedDeliveryConfigLoadsWithVisualjj() throws {
+        guard let path = ProcessInfo.processInfo.environment["MODALISER_TEST_CONFIG_COPY"] else { return }
+        let engine = try loadAllModules()
+        try checkVisualjjComposition(engine, source: String(contentsOfFile: path, encoding: .utf8))
+    }
+
+    private func checkVisualjjRow(_ engine: SchemeEngine) throws {
+        try engine.evaluate("""
+          (define jj-row (find-child
+            (configuration-tree-ref (modaliser:configuration) "com.microsoft.VSCode") "v"))
+          """)
+        #expect(try engine.evaluate("(command? jj-row)") == .true)
+        #expect(try engine.evaluate("(node-label jj-row)") == .makeString("VisualJJ"))
+        #expect(try engine.evaluate("(node-next jj-row)") == .false)
+        #expect(try engine.evaluate("(eq? (node-action jj-row) code:focus-visualjj)") == .true)
+    }
+
+    private func checkVisualjjComposition(_ engine: SchemeEngine, source: String) throws {
+        let projects = (1...8).map {
+            "((text . \"Project\($0)\") (icon . \"com.microsoft.VSCode\") (windowId . \($0)) (ownerPid . 123))"
+        }.joined(separator: " ")
+        let terminals = (1...8).map {
+            "((\"token\" . \($0)) (\"name\" . \"t\($0)\") (\"active\" . #f))"
+        }.joined(separator: " ")
+        let editors = (9...16).map {
+            "((\"token\" . \($0)) (\"label\" . \"e\($0)\") (\"active\" . #f) (\"dirty\" . #f) (\"group\" . 1))"
+        }.joined(separator: " ")
+        try engine.evaluate("""
+          (define fixture-projects '\( "(" + projects + ")" ))
+          (define fixture-parts '(("protocol" . 1) ("focused" . #t) ("peer" . "/tmp/fixture.sock")
+            ("terminals" . #(\(terminals))) ("editors" . #(\(editors)))))
+          """)
+        var inert = source
+        for (provider, fixture) in [("project", "fixture-projects"), ("terminal", "fixture-parts"), ("editor", "fixture-parts")] {
+            let call = "(code:\(provider)-provider"
+            #expect(source.components(separatedBy: call).count == 2)
+            inert = inert.replacingOccurrences(of: call, with: call + " 'enumerate (lambda () \(fixture))")
+        }
+        try engine.evaluate(inert)
+        try checkVisualjjRow(engine)
+        try engine.evaluate("""
+          (define combined ((fsm-state-provider "com.microsoft.VSCode") "com.microsoft.VSCode"))
+          (define provided-keys (map (lambda (e) (alist-ref e 'trigger)) (alist-ref combined 'edges)))
+          """)
+        #expect(try engine.evaluate("(length provided-keys)") == .fixnum(15))
+        #expect(try engine.evaluate("(member \"v\" provided-keys)") == .false)
+        // Promoted leaders are resting states with their own outgoing keys.
+        #expect(try engine.evaluate("""
+          (>= (length (filter (lambda (s) (pair? (alist-ref s 'edges)))
+                             (alist-ref combined 'states))) 3)
+          """) == .true)
+    }
+
     /// The bundled global tree, migrated to the layout DSL, contributes a
     /// panel-grid SCREEN whose grid is the authored panels — and a command
     /// stays reachable by its original key through the (transparent) panel, so

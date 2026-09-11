@@ -144,6 +144,10 @@ export class FakeEnv implements PeerEnv {
   workspace(): string | null {
     return this.workspacePath;
   }
+  async visualjjAvailable(): Promise<boolean> { return true; }
+  visualjjPanelPreference(): unknown { return false; }
+  async focusVisualjj(): Promise<unknown> { return undefined; }
+  inform(_message: string): void {}
   classify(input: unknown) {
     return classifyTabInput(FakeVscode, input);
   }

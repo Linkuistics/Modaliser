@@ -42,7 +42,7 @@ reaches a user's machine.
 
 ## What it exposes, exactly
 
-Four methods, and the set is the security surface — a
+Five methods, and the set is the security surface — a
 `commands.executeCommand` passthrough is one line and would turn this into a
 remote control for the workbench, so it is not here and does not become here
 without a recorded decision.
@@ -53,9 +53,10 @@ without a recorded decision.
 | `focus-terminal` | `{"token": N}` | **nothing** |
 | `focus-editor` | `{"token": N}` | **nothing** |
 | `close-editor-if-missing` | `{"token": N}` | **nothing** |
+| `focus-visualjj` | `{}` | **nothing** |
 
 Newline-delimited JSON, one `{"id","method","params"}` message per connection.
-The three action methods are *notifications*: nothing comes back, and a refusal
+The four action methods are *notifications*: nothing comes back, and a refusal
 therefore leaves no trace on the wire — the **Modaliser Companion** output
 channel is where a refused press says why.
 
@@ -119,3 +120,19 @@ hand against a real window, because a fake passes them and a real window can
 fail them: the same file open in two editor groups with the groups reordered
 (each row must activate its own tab), and a preview tab that is already active
 (pressing its label must change nothing, not pin it).
+
+## VisualJJ sidebar action
+
+The example's top-level `v` / `VisualJJ` row opens and focuses the fixed
+`visualjj.isl` view. No VSCode shortcut setup is needed. The active peer advertises
+`focus-visualjj` in the optional `parts.capabilities` array; protocol 1 and the
+existing row identities are unchanged. Installed bytes alone do not advertise
+support: restart VSCode when convenient after installing the updated companion.
+
+The peer checks the registered view command and the effective, unscoped
+`visualjj.showMainViewInPanel` preference in its own focused window. Missing or
+disabled VisualJJ, panel mode, and failed reads/dispatch get informational
+notifications. The action never changes settings, enables an extension, moves a
+view, or performs a repository operation. User relocation is respected; normal
+sidebar placement with panel mode off is the supported sidebar configuration.
+A successful send does not acknowledge actual view focus.

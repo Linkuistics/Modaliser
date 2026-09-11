@@ -83,7 +83,9 @@ struct ModaliserAppsVscodePartPanelsTests {
     /// gates — not by parsing the fixture directly, which would test the
     /// fixture rather than the library.
     private func bindParts(_ engine: SchemeEngine, _ reply: String) throws {
-        let peer = "/Users/someone/.config/modaliser/vscode/vs-abc.sock"
+        let envelope = try JSONSerialization.jsonObject(with: Data(reply.utf8)) as? [String: Any]
+        let result = envelope?["result"] as? [String: Any]
+        let peer = result?["peer"] as? String ?? "/tmp/no-peer.sock"
         let pointer = try pointerFile(naming: peer)
         try engine.evaluate("""
           (code:current-vscode-socket-pointer-path \(schemeString(pointer)))

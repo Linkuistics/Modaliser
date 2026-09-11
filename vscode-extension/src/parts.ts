@@ -3,7 +3,7 @@
 
 import type { PeerEnv, TabLike, TerminalLike } from "./peerEnv";
 import type { EditorRow, PartsResult, TerminalRow } from "./protocol";
-import { PROTOCOL_VERSION } from "./protocol";
+import { METHOD_FOCUS_VISUALJJ, PROTOCOL_VERSION } from "./protocol";
 import type { TokenRegistry } from "./registry";
 import { ACTIONABLE_TAB_KINDS, isTerminalTab, tabPath } from "./tabKind";
 
@@ -66,6 +66,7 @@ export function buildParts(env: PeerEnv, registry: TokenRegistry): PartsResult {
 
   return {
     protocol: PROTOCOL_VERSION,
+    capabilities: [METHOD_FOCUS_VISUALJJ],
     focused: env.focused(),
     peer: env.peer,
     workspace: env.workspace(),

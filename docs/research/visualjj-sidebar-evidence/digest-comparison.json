@@ -1,0 +1,125 @@
+[
+  {
+    "before": "editor-before",
+    "after": "editor-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": true
+  },
+  {
+    "before": "terminal-before",
+    "after": "terminal-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": true
+  },
+  {
+    "before": "two-windows-before",
+    "after": "two-windows-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json",
+      "/tmp/k15-second/.vscode/settings.json"
+    ],
+    "before_timed_out": true,
+    "after_timed_out": true
+  },
+  {
+    "before": "user-panel-before",
+    "after": "user-panel-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": true
+  },
+  {
+    "before": "workspace-sidebar-before",
+    "after": "workspace-sidebar-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": true
+  },
+  {
+    "before": "workspace-panel-before",
+    "after": "workspace-panel-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": false
+  },
+  {
+    "before": "absent-before",
+    "after": "absent-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": false
+  },
+  {
+    "before": "disabled-before",
+    "after": "disabled-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json",
+      "/tmp/k15-extensions/visualjj.visualjj-0.35.1-darwin-arm64/package.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": false
+  },
+  {
+    "before": "missing-companion-before",
+    "after": "missing-companion-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": false
+  },
+  {
+    "before": "old-companion-before",
+    "after": "old-companion-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": false,
+    "after_timed_out": false
+  },
+  {
+    "before": "editor-after",
+    "after": "repeat-after",
+    "matched_paths": [
+      "/tmp/k15-user/User/settings.json",
+      "/tmp/k15-user/User/keybindings.json",
+      "/tmp/k15-project/.vscode/settings.json"
+    ],
+    "before_timed_out": true,
+    "after_timed_out": false
+  }
+]

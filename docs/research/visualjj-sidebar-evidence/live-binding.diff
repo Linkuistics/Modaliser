@@ -1,0 +1,10 @@
+--- /Users/antony/Library/Caches/Modaliser/visualjj-k15-backup/com.microsoft.VSCode.scm	2026-09-11 21:13:35.016285478 +1000
++++ /Users/antony/.config/modaliser/app-trees/com.microsoft.VSCode.scm	2026-09-11 21:13:35.017182007 +1000
+@@ -161,6 +161,7 @@
+     ;; ctrl+alt+i bindings are still in keybindings.json if either is
+     ;; ever wanted back — on a key outside all three pools.
+     (key "e" "Explorer" (λ () (send-keystroke '(ctrl alt) "e")))
++    (key "v" "VisualJJ" code:focus-visualjj)
+ 
+     ;; The chords VSCode shares with every other editor — no library
+     ;; needed for these. Same keys as app-trees/dev.zed.Zed.scm, so the

@@ -146,3 +146,12 @@ visualjj-unavailable-feedback-k12 settled the bounded companion addition and
 capability-based compatibility flow. One in-session adversarial review found
 no material defect; action-time window ownership was clarified explicitly.
 Implementation and guest acceptance remain in visualjj-sidebar-action-k13.
+
+visualjj-sidebar-delivery-k15 delivers the operation, both bindings, companion
+1.3.0, live installation and full sidebar outcome matrix. The durable report is
+`docs/research/visualjj-sidebar-delivery.md`. Its explicit evidence boundaries
+are guest F6 input adaptation, normal sidebar placement/onboarding focus, and
+reported hash-command timeouts with complete matching output. The owned clone
+is stopped. Host activation awaits user relaunch/restart; installation is not
+an active-support claim. This node's charter is satisfied; the delivery pointer
+and activation distinction are promoted to the root brief.

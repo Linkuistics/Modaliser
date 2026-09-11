@@ -5,13 +5,13 @@
 // connection — the envelope ADR-0020 established for herdr, reused unchanged
 // because Modaliser's JSON handling is already shaped for it.
 //
-// Four methods and no more. `parts` is a query and is answered; the three action
+// Five methods and no more. `parts` is a query and is answered; the four action
 // methods are NOTIFICATIONS and are answered with nothing at all — not an
 // `{"ok": …}`, not an error envelope (ADR-0014: no caller consumes an
 // acknowledgement, so waiting for one spends the eval thread's time, and the
 // keyboard tap's, on a value that is discarded).
 //
-// There is deliberately no method that runs a workbench command. The set is
+// Only fixed internal view commands are available; no caller selects one. The set is
 // enumerated and accepted in ADR-0026; growing it needs a reason recorded
 // there, because a `commands.executeCommand` passthrough is one line and would
 // turn this into a remote control for the workbench.
@@ -25,12 +25,14 @@ export const METHOD_PARTS = "parts";
 export const METHOD_FOCUS_TERMINAL = "focus-terminal";
 export const METHOD_FOCUS_EDITOR = "focus-editor";
 export const METHOD_CLOSE_EDITOR_IF_MISSING = "close-editor-if-missing";
+export const METHOD_FOCUS_VISUALJJ = "focus-visualjj";
 
 /** The methods that answer nothing. */
 export const NOTIFICATION_METHODS: ReadonlySet<string> = new Set([
   METHOD_FOCUS_TERMINAL,
   METHOD_FOCUS_EDITOR,
   METHOD_CLOSE_EDITOR_IF_MISSING,
+  METHOD_FOCUS_VISUALJJ,
 ]);
 
 export interface TerminalRow {
@@ -69,6 +71,7 @@ export interface EditorRow {
 
 export interface PartsResult {
   readonly protocol: number;
+  readonly capabilities: readonly string[];
   /** `window.state.focused`. Modaliser discards a reply whose value is false,
    *  so a stale pointer yields an empty listing rather than a neighbouring
    *  project's terminals. */

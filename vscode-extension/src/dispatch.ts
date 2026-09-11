@@ -1,18 +1,19 @@
 // One line in, at most one line out
 // (docs/specs/vscode-window-parts.md, decision 2).
 //
-// This is the whole method table, and it is deliberately four entries long.
+// This is the whole method table, and it is deliberately five entries long.
 // A `commands.executeCommand` passthrough is one line and would turn a bounded
 // question-answering peer into a remote control for the workbench; ADR-0026
 // enumerates exactly what this surface exposes and accepts, so if another
 // method is ever wanted, that record is what has to change first.
 //
-// `parts` is answered. The three action methods are answered with NOTHING — not
+// `parts` is answered. The four action methods are answered with NOTHING — not
 // an `{"ok": …}`, not an error envelope — so `dispatch` returns null for them
 // and the caller writes nothing (ADR-0014).
 
 import { closeEditorIfMissing, focusEditor, focusTerminal } from "./actions";
 import { buildParts } from "./parts";
+import { focusVisualjj } from "./visualjj";
 import type { PeerEnv } from "./peerEnv";
 import type { WireRequest } from "./protocol";
 import {
@@ -20,6 +21,7 @@ import {
   METHOD_CLOSE_EDITOR_IF_MISSING,
   METHOD_FOCUS_TERMINAL,
   METHOD_PARTS,
+  METHOD_FOCUS_VISUALJJ,
 } from "./protocol";
 import type { TokenRegistry } from "./registry";
 
@@ -89,6 +91,14 @@ export async function dispatch(
           await closeEditorIfMissing(env, registry, tokenOf(request.params));
         } catch (error) {
           env.log(`close-editor-if-missing failed: ${String(error)}`);
+        }
+        return null;
+
+      case METHOD_FOCUS_VISUALJJ:
+        try {
+          await focusVisualjj(env);
+        } catch (error) {
+          env.log(`focus-visualjj failed: ${String(error)}`);
         }
         return null;
 

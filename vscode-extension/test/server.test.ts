@@ -133,3 +133,20 @@ describe("the socket server", () => {
     await peer.close();
   });
 });
+
+it("VisualJJ sends zero reply bytes on success and failed availability", async () => {
+  for (const failure of [false, true]) {
+    const env = new FakeEnv();
+    let focused = 0;
+    let explained = 0;
+    env.visualjjAvailable = async () => { if (failure) throw new Error("unavailable"); return true; };
+    env.focusVisualjj = async () => { focused++; };
+    env.inform = () => { explained++; };
+    const peer = await listening(env, new TokenRegistry());
+    try {
+      assert.equal(await request(peer.socketPath, JSON.stringify({ method: "focus-visualjj" })), null);
+      assert.equal(focused, failure ? 0 : 1);
+      assert.equal(explained, failure ? 1 : 0);
+    } finally { await peer.close(); }
+  }
+});

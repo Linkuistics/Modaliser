@@ -407,6 +407,7 @@
           ;; (vscode-parts) → the `parts` RESULT object, or #f. Impure:
           ;; reads the pointer file and does one round-trip.
           vscode-parts
+          focus-visualjj
 
           ;; ── The Terminal and Editor panels (vscode-part-panels-k7) ──
           ;; The same jump-label shape the Projects panel has, one level
@@ -1329,7 +1330,30 @@
                          (log "vscode: parts — the peer's window is not"
                               " focused; discarding the reply")
                          #f)
+                        ((not (and (string? (json-ref result "peer"))
+                                   (not (string=? (json-ref result "peer") ""))
+                                   (string=? (json-ref result "peer") peer)))
+                         (log "vscode: parts — reply peer does not match the dialed socket")
+                         #f)
                         (else result))))))))
+
+    ;; A fresh action-time read, never a panel's visit snapshot. Keep its
+    ;; answering peer even if the focus pointer changes during delivery.
+    (define (focus-visualjj)
+      (define (explain message)
+        (log "vscode: focus-visualjj — " message)
+        (dialog-info message))
+      (let ((parts (guard (ex (else #f)) (vscode-parts))))
+        (cond
+          ((not parts)
+           (explain "VisualJJ is unavailable because Modaliser could not reach a compatible companion in the focused VSCode window. Check that the companion is enabled; after installing or updating it, restart VSCode when convenient."))
+          ((let ((capabilities (json-ref parts "capabilities")))
+             (not (and (vector? capabilities)
+                       (member "focus-visualjj" (vector->list capabilities)))))
+           (explain "This VSCode window's companion does not support the VisualJJ action. Install or update Modaliser Companion if needed, then restart VSCode when convenient."))
+          ((not (guard (ex (else #f))
+                  (vscode-notify (json-ref parts "peer") "focus-visualjj" '())))
+           (explain "The VisualJJ request could not be delivered to that VSCode window. Try again with the window focused.")))))
 
     ;; ─── The Terminal and Editor panels ─────────────────────────────
     ;;

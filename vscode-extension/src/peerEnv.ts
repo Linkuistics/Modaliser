@@ -52,6 +52,12 @@ export interface PeerEnv {
   activeTerminal(): TerminalLike | undefined;
   workspace(): string | null;
 
+  /** Fixed VisualJJ accessors; no caller-selected command or setting. */
+  visualjjAvailable(): Promise<boolean>;
+  visualjjPanelPreference(): unknown;
+  focusVisualjj(): Promise<unknown>;
+  inform(message: string): void;
+
   /** `classifyTabInput` closed over the real `vscode` namespace. */
   classify(input: unknown): TabKind;
 

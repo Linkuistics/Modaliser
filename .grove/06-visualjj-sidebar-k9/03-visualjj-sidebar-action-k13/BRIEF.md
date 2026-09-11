@@ -54,3 +54,12 @@ visualjj-sidebar-delivery-k15 delivers the entire VisualJJ increment and its
 acceptance matrix together. No VisualJJ acceptance is claimed by the baseline.
 Do not import the later browser-tab increment or its release/version changes;
 all-editor-selection-k10 remains the owner of that independent concern.
+
+Delivery is complete in visualjj-sidebar-delivery-k15. The bounded notification,
+exact-command adapter, peer/capability checks, example/live compositions and
+installation have automated and isolated-editor evidence in
+`docs/research/visualjj-sidebar-delivery.md`. The one fresh reviewer identified
+an adapter-test gap, now resolved. The clone is stopped. App metadata remains
+the branch's development 4.0.0; installed companion is 1.3.0. Host activation is
+left to user relaunch/restart. Promote this evidence pointer through
+visualjj-sidebar-k9 to the root; no implementation work remains in this node.

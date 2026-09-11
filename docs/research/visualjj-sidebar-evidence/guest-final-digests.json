@@ -1,0 +1,9 @@
+{
+  "command": "exec shasum -a 256 /tmp/k15-user/User/settings.json /tmp/k15-user/User/keybindings.json /tmp/k15-project/.vscode/settings.json /tmp/k15-project/probe.txt /tmp/k15-second/second.txt /Applications/Modaliser.app/Contents/Resources/Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/vscode.sld /Applications/Modaliser.app/Contents/Resources/ModaliserCompanion/out/src/visualjj.js",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "d7dec96208a9ca3e6e99b7b1b875a36ef2b1ff7ebf1de2c80c13d122afc13fde  /tmp/k15-user/User/settings.json\n37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570  /tmp/k15-user/User/keybindings.json\n20a4d172d2ef45a2eb31648e2fadb7b0da57a6a920fd97d8e34e8bfdb70b007a  /tmp/k15-project/.vscode/settings.json\n50a68ca49566090775b1179de4dde04cc35e3c3c2004d7408f018922024c306d  /tmp/k15-project/probe.txt\na814cb4eaf6e93cef4a35195fa69b24dd511272d539b0759c88d475e26a99e1b  /tmp/k15-second/second.txt\n025fb9863daac96a40a2d2a28ddd885be59a14c843253ed0cbd8419ff945a36b  /Applications/Modaliser.app/Contents/Resources/Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/vscode.sld\nd71d4a5e39d3be62414d77bc41359a6d6687de6a454277494f22812bcc71f113  /Applications/Modaliser.app/Contents/Resources/ModaliserCompanion/out/src/visualjj.js",
+  "timed_out": false
+}

@@ -212,6 +212,7 @@
     ;; still exported (`code:toggle-terminal`, `code:focus-editor`) if
     ;; you want either back; move a pool key out of the way first.
     (key "e" "Explorer" code:focus-explorer)
+    (key "v" "VisualJJ" code:focus-visualjj)
 
     ;; The chords VSCode shares with every other editor — no library
     ;; needed for these, exactly as `examples/chrome.scm` shows.

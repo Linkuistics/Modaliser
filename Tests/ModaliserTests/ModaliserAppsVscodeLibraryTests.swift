@@ -52,6 +52,7 @@ struct ModaliserAppsVscodeLibraryTests {
         #expect(try engine.evaluate("(procedure? code:focus-choice)") == .true)
         #expect(try engine.evaluate("(procedure? code:toggle-terminal)") == .true)
         #expect(try engine.evaluate("(procedure? code:focus-explorer)") == .true)
+        #expect(try engine.evaluate("(procedure? code:focus-visualjj)") == .true)
         #expect(try engine.evaluate("(procedure? code:focus-editor)") == .true)
         #expect(try engine.evaluate("(procedure? code:previous-editor)") == .true)
         #expect(try engine.evaluate("(procedure? code:next-editor)") == .true)

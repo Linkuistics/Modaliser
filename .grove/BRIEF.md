@@ -42,11 +42,16 @@ The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
 text/notebook/custom-only restriction while preserving exact-tab identity.
 
-visualjj-sidebar-k9 delivers the independent sidebar addition planned by
-visualjj-sidebar-k5. The operation, shipped example, live composition adoption,
-and isolated real-editor checks form one complete implementation increment:
-neither an unbound operation nor a row naming an unavailable operation is a
-working handoff. The original companion
+visualjj-sidebar-k9 delivered the independent sidebar addition planned by
+visualjj-sidebar-k5, including the operation, shipped example, live composition,
+installation and isolated real-editor checks. See
+`docs/research/visualjj-sidebar-delivery.md` and its adjacent evidence directory.
+Companion 1.3.0 preserves cleanup and adds the fixed VisualJJ capability; do not
+reuse its identity for different bytes in all-editor-selection-k10. The installed
+app is a local development build retaining branch metadata 4.0.0; the previous
+4.4.0 app is backed up. Host processes were not restarted: the user must relaunch
+Modaliser and restart VSCode when convenient to activate installed bytes.
+The owned acceptance clone is stopped. The original companion
 requirements/research/contract tasks remain as completed historical work; the
 unperformed migration, lifecycle design, and implementation planning are
 abandoned on the human's instruction.

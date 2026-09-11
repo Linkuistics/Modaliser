@@ -1,0 +1,9 @@
+{
+  "command": "shasum -a 256 /tmp/k15-user/User/settings.json /tmp/k15-user/User/keybindings.json /tmp/k15-project/.vscode/settings.json",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "d7dec96208a9ca3e6e99b7b1b875a36ef2b1ff7ebf1de2c80c13d122afc13fde  /tmp/k15-user/User/settings.json\n37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570  /tmp/k15-user/User/keybindings.json\nd3fd699392ac08e913408167f4e9e3c1bc08ebb117995f0ac06a1b50079eef06  /tmp/k15-project/.vscode/settings.json",
+  "timed_out": false
+}
