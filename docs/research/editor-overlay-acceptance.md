@@ -2,12 +2,16 @@
 
 `editor-overlay-acceptance-k22`, 2026-09-11, establishes real overlay selection
 and keyboard focus for text, text diff and editor-grid terminal tabs. Release
-notes selection reaches the correct tab, but its initial keyboard focus remains
-unproved. **This is partial acceptance, not completed all-editor delivery.**
-`webview-initial-focus-k26` owns that finding before the remaining provider,
-group/preview and installation leaves complete. Its
+notes selection reaches the correct tab, but this run did not establish initial
+keyboard focus. **This is partial acceptance, not completed all-editor delivery.**
+`webview-initial-focus-k26` resolved that finding through diagnosis and explicit
+human acceptance. Its
 [follow-up diagnosis](webview-initial-focus.md) reproduces the failure with
-native navigation and fresh native tab clicks; recovery remains open in k28.
+native navigation and fresh native tab clicks. The
+[recovery investigation](webview-focus-recovery.md) established later native
+refocus without a supported automatic remedy; the human accepted the bounded
+[Release Notes limitation](webview-focus-recovery.md#accepted-treatment) in k29.
+Provider, group/preview and final-byte installation checks remain open.
 
 ## Subjects and isolation
 
@@ -133,9 +137,12 @@ type discriminator.
 
 ## Remaining acceptance
 
-`webview-initial-focus-k26` must isolate native DOM focus versus overlay handoff
-and observation behavior for the unprimed webview. No runtime fix or universal
-native-focus exception was established here. `provider-editor-acceptance-k23`
+`webview-initial-focus-k26` traced the native recreation focus failure, and the
+human accepted the observed Release Notes limitation in k29. Preserve the
+initial-failure and later-native-focus controls under the
+[current-state scenario](../specs/vscode-window-parts.md#scenario-release-notes-recreates-its-webview);
+that bounded exception does not turn these initial probes into passes or
+complete the remaining matrix. `provider-editor-acceptance-k23`
 owns custom/notebook/notebook-diff and available unknown kinds;
 `editor-group-acceptance-k24` owns duplicate resources, group/slot changes,
 empty/many groups, multiple windows, preview controls and latency;

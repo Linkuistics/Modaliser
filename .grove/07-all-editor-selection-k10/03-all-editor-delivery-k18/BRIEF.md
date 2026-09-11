@@ -15,14 +15,17 @@ editor-group-acceptance-k24 covers groups, previews and stale selectors;
 companion-editor-installation-k25 reconciles the whole matrix and delivers a
 fresh version. Each acceptance leaf owns and stops its own isolated clone.
 
-Core acceptance exposed an unproved first-focus outcome for the release-notes
-webview. webview-initial-focus-k26 now owns diagnosis and recovery. Its diagnosis
-reproduces failure with native navigation and fresh native tab clicks; immediate
-extra group focus did not fix it. webview-focus-recovery-k28 traced the native
-focus/load failure without establishing a supported automatic recovery.
-webview-native-focus-acceptance-k29 owns explicit human acceptance treatment;
-no keyboard-focus exception is accepted. See docs/research/webview-focus-recovery.md.
-See docs/research/webview-initial-focus.md. Text, text-diff and
+webview-initial-focus-k26 resolved the release-notes acceptance question through
+native reproduction, focus/load tracing and the human's explicit decision in
+webview-native-focus-acceptance-k29: "Accept this release-notes limitation and
+continue delivery (Recommended)". Correct saved group/slot/name selection
+remains required. The observed native loss of immediate inner keyboard focus
+when Release Notes creates or recreates its webview is accepted; a later
+explicit native Focus Active Editor Group action may be needed. Other webviews,
+other editor types and the VisualJJ sidebar retain their focus requirements.
+No supported automatic recovery was established or added. See
+docs/research/webview-focus-recovery.md and docs/research/webview-initial-focus.md.
+Text, text-diff and
 editor-grid terminal keyboard probes passed; a webview that had previously
 received a body click also passed. See docs/research/editor-overlay-acceptance.md.
 This is partial acceptance only, with no host delivery or fresh version yet.
@@ -40,8 +43,9 @@ previous build/install and VM workflow. The root brief forbids host GUI testing.
   unknown kinds available in the installed editor, editor-grid terminals,
   duplicate resources in different groups, changed tab/group order, closed
   targets, preview preservation, selection from a terminal and another window.
-- Drive the actual overlay action and verify final keyboard focus and the saved
-  group/slot/name, including duplicates with `revealIfOpen` both enabled and
+- Drive the actual overlay action and verify the saved group/slot/name and
+  keyboard focus, applying only the accepted Release Notes exception and its
+  controls below. Include duplicates with `revealIfOpen` both enabled and
   disabled, empty groups and more than eight groups. Ordinary previews stay
   previews; record native transient-preview normalization with previews disabled
   and normal group restoration separately. The human accepts race conditions and
@@ -60,6 +64,19 @@ universal no-substitute criterion. A saved slot/name mismatch stops; same-name
 replacement is a match. Verify a tab already selected from a terminal-panel
 starting focus, editor-grid terminals in both listings, and an unknown-kind case
 only when a real fixture is available (keep fake-only coverage labelled).
+
+## Agreed test seams
+
+k29 retains the existing inert extension seams for dispatch/sequencing and the
+actual overlay in an owned TestAnyware clone for native behavior. For Release
+Notes, retain never-body-clicked and recreated-webview cases, native-navigation
+controls and discriminating keyboard probes. Record correct saved group/slot/name
+selection, any accepted initial focus failure, and successful later explicit
+native group focus on the visible webview separately. No body click is a
+substitute for that later native-focus control. k25 must apply this distinction
+to its final delivery bytes; k23/k24 and the rest of k25's matrix remain live.
+The exception supplies no general native-focus waiver and no production retry
+or readiness mechanism.
 
 ## Implementation handoff
 

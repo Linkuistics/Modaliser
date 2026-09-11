@@ -63,6 +63,17 @@ group-local navigation also handles duplicate resources without the indexed
 command's editor-service redirection. Implementation is recorded below; delivery
 remains live.
 
+webview-native-focus-acceptance-k29 records the human's explicit acceptance of
+the observed native Release Notes focus limitation and instruction to continue
+delivery. Correct saved group/slot/name selection is still required, while a
+newly created or recreated Release Notes webview may need a later explicit
+native Focus Active Editor Group action before its contents receive keys.
+This exception is independent of the race agreement and does not extend to
+other webviews, editor types or the VisualJJ sidebar. The current spec records
+the agreed isolated overlay/native-navigation and keyboard-probe controls.
+Final-byte verification and the remaining acceptance matrix stay with
+all-editor-delivery-k18; the exception is not a claim of completed delivery.
+
 ## Activation implementation
 
 all-tab-activation-k17 is complete: source investigation, approved contract and

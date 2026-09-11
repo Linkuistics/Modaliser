@@ -46,6 +46,14 @@ all-editor-delivery-k18 owns real-editor acceptance and fresh-version delivery.
 The human accepts changes between discovery and action as a best-effort boundary
 under the position/name check; see the all-editor brief and current-state spec.
 
+In webview-native-focus-acceptance-k29 the human accepted the observed native
+Release Notes focus limitation and asked to continue delivery: the correct tab
+is selected, but its contents may need a later explicit native focus action.
+This is the bounded exception in `docs/specs/vscode-window-parts.md`; other
+editor-focus requirements and the isolated acceptance controls remain binding.
+The remaining matrix and fresh-version installation stay with
+all-editor-delivery-k18.
+
 visualjj-sidebar-k9 delivered the independent sidebar addition planned by
 visualjj-sidebar-k5, including the operation, shipped example, live composition,
 installation and isolated real-editor checks. See

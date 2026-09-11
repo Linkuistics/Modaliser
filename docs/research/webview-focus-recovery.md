@@ -1,10 +1,13 @@
 # Webview recreation focus limitation
 
 `webview-focus-recovery-k28`, 2026-09-11, isolated a native VSCode focus failure
-in a fresh owned VM. **No supported automatic recovery was established, and
-webview keyboard-focus acceptance remains open.** The human decision is
-`webview-native-focus-acceptance-k29`. No companion runtime, version identity,
-host installation, or activation contract changed.
+in a fresh owned VM. **No supported automatic recovery was established.** In
+`webview-native-focus-acceptance-k29` the human accepted the observed Release
+Notes limitation and asked to continue delivery; the bounded
+[acceptance treatment](#accepted-treatment) is now in the current-state spec.
+The investigation changed no companion runtime, version identity or host
+installation. The subsequent decision changes acceptance of immediate inner
+focus for Release Notes only; it does not establish completed delivery.
 
 ## What the controls establish
 
@@ -100,9 +103,29 @@ reliable automatic retry. This is a bounded API/source finding, not proof that
 every possible native command composition is impossible. Arbitrary sleeps,
 repeated focus loops, DOM scripting, body clicks, and replacing VSCode's internals
 are outside the accepted production solution. No guessed workaround was added.
-The native failure is now concrete enough to ask the human whether delivery
-may retain it, or whether immediate inner keyboard focus must remain a blocking
-criterion pending a supported upstream remedy. Neither answer has been assumed.
+The native failure supplied the evidence for the human's acceptance decision
+below; it did not itself authorize changing the focus criterion.
+
+## Accepted treatment
+
+On 2026-09-12 the human answered the proposed exception and verification scope:
+"Accept this release-notes limitation and continue delivery (Recommended)".
+The [current-state scenario](../specs/vscode-window-parts.md#scenario-release-notes-recreates-its-webview)
+accepts the observed native loss of immediate inner keyboard focus when the
+built-in Release Notes webview is created or recreated. Correct saved
+group/slot/name selection remains required; a later explicit native Focus
+Active Editor Group action on the visible webview may be needed before keys
+reach its contents. The exception does not extend to other webviews, editor
+types or the VisualJJ sidebar and is independent of the earlier race agreement.
+
+The human retained isolated TestAnyware overlay/native-navigation and
+keyboard-probe controls. Final delivery verification must record the initial
+focus result and successful later native refocus separately, using the final
+versioned bytes. The retained k27/k28 evidence supports this bounded acceptance,
+not a new passing immediate-focus test or a universal readiness guarantee.
+No additional GUI run or runtime workaround was part of the scope decision.
+Fresh identity, the remaining acceptance matrix and host installation remain
+with the delivery work.
 
 ## Probe fidelity and verification limits
 

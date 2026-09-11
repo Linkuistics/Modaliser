@@ -169,6 +169,19 @@ command sequencing; the wire continues to accept only a token. The
 records the checked minimum version, installed source, command behavior and
 limits. Real keyboard focus remains a real-editor acceptance test.
 
+**The built-in Release Notes webview has one accepted native-focus limitation.**
+When VSCode creates or recreates its content, the saved tab can be selected
+while its inner document does not receive keys. Delivery accepts this observed
+failure of immediate inner focus: the user may need a later explicit native
+Focus Active Editor Group action once the webview is visible. Correct
+group/slot/name selection remains required. This exception is confined to
+Release Notes; other webviews, other editor types and the VisualJJ sidebar
+retain their keyboard-focus requirements. It is separate from the accepted
+read-to-act races and adds no automatic retry, delay, DOM manipulation or
+VSCode patch. The [native focus investigation](../research/webview-focus-recovery.md)
+records the controls on VSCode 1.137.0/macOS 26.5, their limits and the human's
+acceptance; it does not establish a focus result for every version or provider.
+
 ### 2. The wire protocol: one query, bounded notifications, and no command passthrough
 
 Newline-delimited JSON over a Unix-domain stream socket, one message per
@@ -1014,6 +1027,14 @@ effort across concurrent workbench changes and may visit intermediate tabs.
 - **WHEN** the target tab is selected but the terminal panel has keyboard focus
 - **THEN** focus moves to the editor group without navigating to another tab
 
+#### Scenario: Release Notes recreates its webview
+
+- **WHEN** selecting the built-in Release Notes tab creates or recreates its
+  webview and the saved group/slot/name still matches
+- **THEN** that tab is selected; the observed native loss of immediate inner
+  keyboard focus is accepted, and the user may need a later explicit native
+  Focus Active Editor Group action to send keys to its visible contents
+
 #### Scenario: ordinary preview
 - **WHEN** an ordinary preview tab is selected with previews enabled
 - **THEN** it remains a preview; the action does not deliberately pin or unpin it
@@ -1261,6 +1282,19 @@ For ordinary preview preservation, use a discriminating control: an untouched
 preview must be replaced by the next file opened in its group; repeat after
 selecting its row. A screenshot or a pre-pinned tab cannot establish this.
 Observe keyboard focus with a harmless input appropriate to the editor type.
+
+For the accepted Release Notes limitation, retain the agreed isolated
+overlay/native-navigation and keyboard-probe controls. Use a never-body-clicked
+webview, including navigation away and back that recreates its content. Record
+the saved group/slot/name, the immediate keyboard outcome and the outcome after
+a later explicit native Focus Active Editor Group action on the visible webview.
+The intended tab and later inner keyboard focus must be demonstrated; an
+accepted initial focus failure is recorded as that limitation, never as a
+passing immediate-focus probe. A selected-tab flag alone does not establish
+inner focus. Keep editor versions and original-byte controls with the evidence,
+and recheck the bounded exception when verifying the final delivery bytes.
+Existing inert extension seams continue to cover dispatch and sequencing;
+this acceptance decision adds no test seam or production workaround.
 
 The row fixtures include actionable webview/diff/unknown and editor-terminal
 rows, a terminal with no cwd, multiple groups, a folderless workspace, and an

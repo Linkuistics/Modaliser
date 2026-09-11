@@ -2,12 +2,17 @@
 
 `webview-focus-diagnosis-k27`, 2026-09-11, reproduces the release-notes keyboard
 failure with both Modaliser and native VSCode navigation. Correct tab selection
-does not establish inner-document focus. **Webview acceptance remains open.**
+does not establish inner-document focus.
 `webview-focus-recovery-k28` subsequently captured the native ordering failure;
 see [recovery investigation](webview-focus-recovery.md).
-`webview-native-focus-acceptance-k29` owns the explicit human decision about the
-documented native limitation; no supported automatic recovery was established.
-No production code, version identity or host installation changed.
+`webview-native-focus-acceptance-k29` records the human's acceptance of the
+observed Release Notes limitation and instruction to continue delivery; see the
+[accepted treatment](webview-focus-recovery.md#accepted-treatment) and
+[current-state scenario](../specs/vscode-window-parts.md#scenario-release-notes-recreates-its-webview).
+No supported automatic recovery was established. The initial focus failures
+below remain failures; the decision accepts that bounded native behavior and
+retains the isolated controls. No production code, version identity or host
+installation changed.
 
 ## Subjects and reproduction
 
@@ -107,9 +112,12 @@ preload source was also read locally.
 These paths support investigating asynchronous focus versus recreation. They
 do **not** establish which precise callback loses focus in these runs: no event
 trace was captured. Nor does one native command's completion establish inner DOM
-readiness through the public Tab API. The next leaf must investigate that seam
-and observer/timing effects before choosing a recovery. No fixed delay, repeated
-focus loop, DOM scripting or body-click workaround is approved for production.
+readiness through the public Tab API. The subsequent
+[recovery investigation](webview-focus-recovery.md) traced that seam and bounded
+observer effects with original-byte controls, without establishing supported
+automatic recovery. The human accepted the observed limitation as described
+above. No fixed delay, repeated focus loop, DOM scripting or body-click
+workaround is approved for production.
 
 ## Evidence limits and verification
 
