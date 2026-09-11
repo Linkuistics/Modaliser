@@ -1,4 +1,4 @@
-# all-tab-activation-k17
+# all-tab-activation-k17 — brief
 
 
 ## Goal
@@ -40,3 +40,12 @@ Graph startup failed in the creating session due to an incompatible active
 generation; no graph coverage established. Reattempt startup then source fallback.
 Do not reuse companion 1.3.0 identity for delivered changed bytes. Delivery owns
 the final version/build/install and isolated real-editor matrix.
+
+## Decomposition
+
+The positional command has a workbench-side identity gap and returns before
+editor loading completes. This requires a contract decision before dispatch
+implementation. tab-activation-source-evidence-k19 records and replays the
+installed handler; tab-activation-contract-k20 resolves the supported mechanism
+and any human trade-off; all-tab-dispatch-k21 implements that decision. The
+original completion criteria above remain this node's obligations.

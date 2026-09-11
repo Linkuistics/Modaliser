@@ -1,0 +1,57 @@
+{
+  "version": "1.137.0",
+  "commit": "645f29cc3176500b4b5762ba887cf2a7f0ffdf2c",
+  "inputs": [
+    {
+      "path": "/Users/antony/Development/Modaliser/docs/research/evidence/tab-activation-source/replay.mjs",
+      "sha256": "7d57c9bcd82116e34472b6990518b5ad3739f8a331992bad68ee3b139a881087"
+    },
+    {
+      "path": "/Applications/Visual Studio Code.app/Contents/Resources/app/package.json",
+      "sha256": "7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd"
+    },
+    {
+      "path": "/Applications/Visual Studio Code.app/Contents/Resources/app/product.json",
+      "sha256": "3bdb8d24b383ababbf50319aec7042a60642dc12d2723439494d5a6b77e32669"
+    },
+    {
+      "path": "/Applications/Visual Studio Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+      "sha256": "e04cb8ec68016ccf4557690a2c8c908c3534614af1abe4c5c557157548169d78"
+    }
+  ],
+  "unchangedAfterRun": true,
+  "results": [
+    {
+      "scenario": "stable",
+      "selected": [
+        "target"
+      ]
+    },
+    {
+      "scenario": "reorder",
+      "selected": [
+        "other"
+      ]
+    },
+    {
+      "scenario": "replace",
+      "selected": [
+        "other"
+      ]
+    },
+    {
+      "scenario": "active-group",
+      "selected": [
+        "other"
+      ]
+    },
+    {
+      "scenario": "no-pane",
+      "selected": []
+    },
+    {
+      "scenario": "pending-load-after-command-await",
+      "loaded": false
+    }
+  ]
+}
