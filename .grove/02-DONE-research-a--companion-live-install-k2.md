@@ -57,3 +57,33 @@ use an isolated clone for any real VSCode experiment. Never install into, reload
 or otherwise drive the user's live editor or Groves. Stop only the clone created
 for this work when finished. Do not mutate VSCode internals or inject through a
 debugger while investigating what supported mechanisms can do.
+
+## Decisions (running log)
+
+- Pin platform observations to VSCode 1.137.0 commit
+  `645f29cc3176500b4b5762ba887cf2a7f0ffdf2c`, confirmed by reading the installed
+  app's manifests; inspect the matching upstream source without driving the
+  user's editor. Separate source-supported behavior from VM acceptance evidence.
+- The graph CLI cannot start because another pre-coordination or unverified
+  generation is active. Use direct reads of the bounded installation, activation,
+  socket, and focus-pointer sources; project, generation, and coverage remain
+  unverified. Do not stop other sessions to repair the graph service.
+- Native installation and live replacement are separate findings. The pinned
+  editor watches new extension directories and profile metadata, correcting the
+  startup-only premise in ADR-0028; active identity removal is still refused.
+  Same-version profile keys are not build-content identities.
+- The evaluated supported mechanisms cannot retire the active shipped 1.0.0
+  companion's focus subscription under the no-window/no-host-restart boundary.
+  Report this bounded incompatibility to companion-live-install-k3; do not weaken
+  the contract, invent a legacy hook, or adopt a second identity as a proven migration.
+- This leaf supplies source evidence and decisive experiment specifications.
+  Real-editor acceptance remains unperformed and explicitly assigned downstream;
+  no VM or editor is launched by this survey.
+
+## Deliverable
+
+`docs/research/companion-live-install-a.md` records the pinned source evidence,
+native installation/profile paths, stable-loader prior art and failure modes,
+bounded legacy incompatibility, and the F/L/U/R isolated-editor experiments.
+The design consumer is companion-live-install-k3; no implementation or product
+contract change is adopted by this research leaf.
