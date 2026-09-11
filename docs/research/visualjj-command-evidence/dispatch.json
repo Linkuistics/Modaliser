@@ -1,0 +1,9 @@
+{
+  "command": "find /tmp/visualjj-user/logs -type f -name \"*.log\" -exec grep -H \"visualjj.isl.focus\" {} \\;",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "/tmp/visualjj-user/logs/20260911T101028/window1/renderer.log:2026-09-11 10:11:22.396 [info] [KeybindingService]: \\ From 1 keybinding entries, matched visualjj.isl.focus, when: no when condition, source: user.\n/tmp/visualjj-user/logs/20260911T101028/window1/renderer.log:2026-09-11 10:11:22.396 [info] [KeybindingService]: + Invoking command visualjj.isl.focus.",
+  "timed_out": false
+}

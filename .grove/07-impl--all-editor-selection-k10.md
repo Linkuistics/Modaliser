@@ -1,0 +1,38 @@
+# all-editor-selection-k10
+
+## Goal
+
+Make every editor row selectable regardless of its editor type, as requested:
+“The editor list still doesn't allow me to select all the editors. It shouldn't
+matter what kind of editor it is.” Deliver and verify the working fix.
+
+## Context
+
+- Reported during visualjj-sidebar-k9; externalised because this changes editor
+  selection independently of the VisualJJ sidebar action.
+- Direct source evidence: `vscode-extension/src/tabKind.ts` restricts
+  `ACTIONABLE_TAB_KINDS` to text, notebook, and custom; webview, text-diff,
+  notebook-diff, and unknown rows have no action token. `actions.ts` implements
+  only those three activation branches. This is an explicit restriction, also
+  documented in `docs/specs/vscode-window-parts.md`, rather than missing labels.
+- Graph startup failed with an incompatible active generation. No generation
+  or coverage was established; use graph if available, otherwise source.
+
+## Done when
+
+- Every listed editor type can be selected, including webviews and diff editors;
+  do not merely mint tokens for actions that remain unsupported. Investigate
+  editor-grid terminals too in light of the human's all-editor-types requirement.
+- Preserve the exact existing tab, group, preview state, and window; stale or
+  closed targets must never select another tab. Recheck positions at activation
+  if using positional workbench commands. Verify framework choices against the
+  installed VSCode source and exercise asynchronous/race boundaries.
+- Update the current-state spec and comments which prescribe inert rows, and
+  add failing-then-passing coverage through the existing inert extension seams.
+- Use an owned testanyware clone for real-editor checks, including webview,
+  diff, custom, notebook, duplicate resources in different groups, changed tab
+  order, and selection from a terminal. Never drive the user's desktop.
+- Deliver the updated companion through the retained installation workflow;
+  distinguish installed bytes from active behavior and leave VSCode restart to
+  the user. Do not reopen the rejected no-restart migration.
+

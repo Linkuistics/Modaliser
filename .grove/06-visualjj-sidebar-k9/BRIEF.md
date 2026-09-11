@@ -1,4 +1,4 @@
-# visualjj-sidebar-k9
+# visualjj-sidebar-k9 — brief
 
 ## Goal
 
@@ -111,3 +111,15 @@ This is the only new product increment. The operation and its only requested
 binding are not independently useful handoffs, so keep them together. The
 implementation may decompose if concrete command-delivery evidence reveals a
 larger change; do not prebuild such machinery on speculation.
+
+## Decisions (running log)
+
+The human's all-editor-types selection report is a separate product concern.
+Created all-editor-selection-k10 with the explicit actionable-kind restriction
+found in the companion source and the requirement to remove it end to end.
+
+Exact-command delivery was tested in an owned guest and fails the required
+explanation when panel preference is true. The parent is decomposed at that
+concrete limitation: command evidence, bounded unavailable-feedback design,
+then the complete sidebar increment. The original Done when above remains
+binding; none of its overlay acceptance is waived by the evidence child.
