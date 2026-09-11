@@ -1,0 +1,9 @@
+{
+  "command": "sw_vers; defaults read /Applications/Modaliser.app/Contents/Info CFBundleShortVersionString; shasum -a 256 \"/Applications/Visual Studio Code.app/Contents/Resources/app/package.json\" \"/Applications/Visual Studio Code.app/Contents/Resources/app/product.json\" /Applications/Modaliser.app/Contents/MacOS/Modaliser /Applications/Modaliser.app/Contents/Resources/Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/vscode.sld",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\n4.0.0\n7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd  /Applications/Visual Studio Code.app/Contents/Resources/app/package.json\n3bdb8d24b383ababbf50319aec7042a60642dc12d2723439494d5a6b77e32669  /Applications/Visual Studio Code.app/Contents/Resources/app/product.json\n36cbaae05c90ada47f425eca31bf404e4a32f023f55e8a21df7b9feaaeae207d  /Applications/Modaliser.app/Contents/MacOS/Modaliser\n025fb9863daac96a40a2d2a28ddd885be59a14c843253ed0cbd8419ff945a36b  /Applications/Modaliser.app/Contents/Resources/Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/vscode.sld",
+  "timed_out": false
+}

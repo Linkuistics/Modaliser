@@ -1,9 +1,25 @@
-# all-editor-delivery-k18
+# all-editor-delivery-k18 — brief
 
 
 ## Goal
 Verify the all-type editor selection fix in an owned testanyware clone and
 deliver a uniquely versioned companion through the retained installation flow.
+
+## Decomposition
+
+The clean golden image requires fresh editor/app setup, and the matrix spans
+independent provider and group/preview fixtures. editor-overlay-acceptance-k22
+establishes the core native kinds and reproducible setup;
+provider-editor-acceptance-k23 covers provider-backed kinds;
+editor-group-acceptance-k24 covers groups, previews and stale selectors;
+companion-editor-installation-k25 reconciles the whole matrix and delivers a
+fresh version. Each acceptance leaf owns and stops its own isolated clone.
+
+Core acceptance exposed an unproved first-focus outcome for the release-notes
+webview. webview-initial-focus-k26 runs next to resolve it. Text, text-diff and
+editor-grid terminal keyboard probes passed; a webview that had previously
+received a body click also passed. See docs/research/editor-overlay-acceptance.md.
+This is partial acceptance only, with no host delivery or fresh version yet.
 
 
 
