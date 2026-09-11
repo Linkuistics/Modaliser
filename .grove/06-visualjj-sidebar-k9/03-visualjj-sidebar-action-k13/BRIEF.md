@@ -1,4 +1,4 @@
-# visualjj-sidebar-action-k13
+# visualjj-sidebar-action-k13 — brief
 
 ## Goal
 
@@ -37,3 +37,20 @@ adoption, and full acceptance evidence required by the parent brief.
   effective disablement, absent VisualJJ, absent companion, and old active
   companion after newer bytes have been installed. A restart needed to load
   those guest cases is permitted only in the owned clone.
+
+## Decisions (running log)
+
+Live preflight found an actual delivery dependency: the included VSCode screen
+calls `code:close-editor-if-missing!` and `grove:task-path?`, while this branch
+has neither. The installed app bundles companion 1.1.0 and the installed VSCode
+extension is also 1.1.0; this checkout still has 1.0.0. The released cleanup
+increment is commit `104b81d2`, already in v4.4.0 on the other history line.
+Installing this branch as-is would regress the user's preserved Grove cleanup.
+
+Decompose at that concrete prerequisite: visualjj-delivery-baseline-k14 brings
+the shipped cleanup source and tests into this branch and reconciles the
+overlapping protocol documents without losing decision 10. Then
+visualjj-sidebar-delivery-k15 delivers the entire VisualJJ increment and its
+acceptance matrix together. No VisualJJ acceptance is claimed by the baseline.
+Do not import the later browser-tab increment or its release/version changes;
+all-editor-selection-k10 remains the owner of that independent concern.

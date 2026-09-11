@@ -691,7 +691,9 @@ state is written on a 60-second idle flush, and the accessibility tree shows
 only what is currently drawn (ADR-0026). _Avoid_ "editor" bare when the
 distinction from the *editor group* matters — a window may hold several groups,
 each with its own tab strip. The listing spans all of them, and a row carries
-its group without the listing making a group navigable. Source:
+its group without the listing making a group navigable. Scheme targets retain
+the full backing `path` separately from the shortened display detail, allowing
+callers to select resources for conditional missing-file cleanup. Source:
 `apps/vscode.sld` (`editor-rows`).
 
 **Editor listing** — the **Editor tab**s of the *frontmost* VSCode window as
@@ -726,7 +728,8 @@ the whole reason the source changed. Source: `apps/vscode.sld`
 *inside* the app (see **Companion payload**), one instance per VSCode window,
 answering a bounded set of window operations over a
 Unix-domain socket: what is open in this window, focus this terminal, focus this
-editor, and open/focus the VisualJJ sidebar with unavailable-view feedback.
+editor, close a clean local text/custom tab whose backing file is definitely
+missing, and open/focus the VisualJJ sidebar with unavailable-view feedback.
 It exists because VSCode's extension API is the only surface carrying
 what is open *inside* a window, and its host is an ordinary Node process that
 can hold a socket (ADR-0020's transport, ADR-0026's decision). Modaliser finds the

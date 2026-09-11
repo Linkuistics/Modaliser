@@ -274,6 +274,23 @@ one; the extension logs its reason on its own side. This is the same bargain
 `jump-list`'s inert rows already make — the requirement is that a label activates
 its own part *or nothing*, and both halves of that are satisfied without a reply.
 
+**`close-editor-if-missing`** — params `{"token": N}` — is also a notification.
+It resolves an editor token in this peer, requires a live clean text/custom tab
+whose actual URI has scheme `file`, and calls `workspace.fs.stat` on that URI.
+Only a `FileSystemError` with code `FileNotFound` permits closing. Success from
+stat, permission errors, missing providers and every other uncertain failure
+retain the tab. Labels such as “Deleted” and terminal filename markers are not
+evidence of absence. Notebooks, diffs, untitled and virtual resources are refused.
+
+After stat completes, the peer rechecks focus, membership by tab identity, input
+identity and dirty state, then calls `tabGroups.close(liveTab, true)` with no
+intervening await. Clean pinned tabs are eligible, and duplicate tabs in separate
+groups are addressed individually. Close failures/refusals log locally and send
+no reply. No saving, discarding, file mutation or path-addressed close is exposed.
+The host's ordinary dirty-close protection remains; the extension cannot promise
+an atomic no-prompt close across the extension-host boundary. API source, matching
+the minimum supported version: [VSCode 1.136.0 declarations](https://github.com/microsoft/vscode/blob/1.136.0/src/vscode-dts/vscode.d.ts).
+
 **`focus-visualjj`** is a notification with no arguments selecting a target,
 command, setting, or message. It ignores `params`; the ordinary empty-params
 request uses the existing encoder. It answers nothing on the wire. Its destination
@@ -281,7 +298,8 @@ comes from a fresh `parts` reply advertising the capability, and its window
 checks and local explanations are specified in decision 10.
 
 **There is deliberately no caller-selected workbench command.** The complete
-method set is `parts`, `focus-terminal`, `focus-editor`, and `focus-visualjj`;
+method set is `parts`, `focus-terminal`, `focus-editor`, `close-editor-if-missing`,
+and `focus-visualjj`;
 its exposure is enumerated in the companion-source decision. The directory
 holding the sockets and the pointer file is created mode `0700`.
 
@@ -295,6 +313,13 @@ their listings. New Modaliser versions retain listings from old protocol-1
 peers but do not send an unadvertised notification. The new companion payload
 needs a new extension version so the existing installation offer can detect it;
 installed bytes alone never establish that a window serves the new capability.
+
+Conditional closure ships in companion 1.1.0 without changing protocol 1's
+existing meanings. An older peer can still list and focus; cleanup failure does
+not gate file reveal. Install the updated companion through the existing
+confirm-and-provision flow, then restart VSCode. Adopt the updated Grove Leaf
+example and imports in the user-owned config; the mirrored example is a reference,
+not an automatic config migration.
 
 **The read has a per-request timeout of 200 ms, and the budget that matters is the
 whole come-to-rest.** Only `parts` waits, so a screen's exposure is
@@ -551,12 +576,31 @@ seam shape `(modaliser muxes herdr-socket)` established for a socket peer.
   either listing lands, and where the presentation rules go: which fields become
   `text` and which `detail`, path shortening, and the `TabInputTerminal` exclusion
   and `token: null` rules from decision 1.
+  Editor targets also retain the full backing `path`, separate from `detail`.
 - **`(terminal-source)`** / **`(editor-source)`** — impure, each
   `(… -rows (vscode-parts))`.
 - **`(focus-terminal! target)`** / **`(focus-editor-tab! target)`** — impure:
   one `focus-terminal` / `focus-editor` **notification** to the target's own peer,
   carrying the target's token. Nothing is waited for and nothing is returned; a
   target whose token is `null` has no action at all (decision 1).
+- **`(close-editor-if-missing! target)`** — one token-only notification to the
+  target's own peer. Inert and snapshot-dirty targets are skipped; the peer owns
+  the authoritative live checks. Each send is best effort and waits for no
+  resource check or close acknowledgement.
+
+The shipped **Grove Leaf** composition captures `vscode-parts` once, obtains
+its workspace (falling back to the existing focused-workspace lookup if the peer
+is unavailable), and selects targets with `(grove:task-path? path worktree)`.
+This pure Grove facility recognises current task filenames under that workspace's
+own `.grove/`: `NN-[DONE-|ABANDONED-]<session-kind>--<slug>-k<key>.md`,
+including nested directories and DONE/ABANDONED names. It rejects
+ordinary markdown, sibling workspace prefixes and paths with traversal segments,
+and requires no existing directory. Neither library imports the other.
+The composition sends selected targets before asking for the live leaf, so cleanup
+also runs when no live task remains or `.grove/` was removed. It then preserves
+the existing async reveal/explorer follow-up or no-live-leaf message. A `parts`
+read has the existing bounded budget; no Scheme wait covers stat or close.
+
 - **`(terminal-provider …)`** / **`(editor-provider …)`** — the **Edge
   provider**s a screen binds, each taking `'single-alphabet`, `'leader-alphabet`
   and `'second-alphabet` from the user with **none defaulted** (ADR-0021), an
@@ -954,6 +998,23 @@ unavailable cases are verified with the actual overlay in an isolated editor.
 
 ## Requirements
 
+### Requirement: Grove Leaf cleans only deleted task tabs in its initiating window
+
+Invoking the example's Grove Leaf SHALL attempt cleanup across the initiating
+window's groups before live-leaf lookup. It SHALL retain the current-task reveal
+and explorer follow-up, or the existing no-live-leaf message. Cleanup SHALL still
+be attempted when the grove has no live leaf or its directory no longer exists.
+
+Only task-shaped paths in this workspace's own `.grove/` tree are selected.
+Clean missing text/custom Markdown tabs, including pinned tabs and duplicate
+resources in several groups, are eligible. Existing files (including existing
+DONE files), dirty tabs, unrelated deleted files, BRIEF.md, other workspaces,
+untitled/virtual resources and diff editors SHALL remain open. Definite absence
+and post-await live checks follow decision 2. A stale target, a peer that lost
+focus, an uncertain filesystem result or any cleanup failure SHALL not cause
+redirection, saving, discarding, or a synchronous wait for closure on the Scheme
+evaluation thread.
+
 ### Requirement: the Editor listing lists the frontmost window's tabs
 
 The Editor listing SHALL contain one row per editor tab of the frontmost VSCode
@@ -1146,6 +1207,15 @@ repository operations, or opening a substitute editor panel.
   loss, and no background-window notification steals focus
 
 ## Test seams
+
+Grove cleanup is checked through `dispatch`/`PeerEnv` fakes (local text/custom
+tabs, duplicate groups, metadata outcomes, unsupported inputs, stale/wrong-kind
+tokens, close failure, and focus/dirty/membership changes during a pending stat).
+Scheme tests use the actual example operation, a canned parts query, recording
+notifications and asynchronous shell callbacks, plus the pure task-path facility.
+They check workspace containment, peer binding, cleanup without a live leaf and
+reveal/follow-up ordering. These are call-level tests, not evidence that a live
+VSCode tab closed; no live-editor cleanup effect is claimed from them.
 
 One seam per new surface, each as high as it goes, and none of them reaching a
 live VSCode.
