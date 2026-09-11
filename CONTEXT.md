@@ -703,9 +703,9 @@ one level in: that one lists windows, this one lists what is open inside one.
 Display-only, and it renders the assignment its **Edge provider** already took,
 so rows and live labels cannot disagree — the same contract the **Project
 listing** and the **Strip listing** hold, and all three share the lowering
-(`jump-list.sld`). A listed tab is not necessarily an actionable one: a kind VSCode
-offers no identity-preserving activation for is shown, consumes its label, and does
-nothing when pressed. _Avoid_ ordering it by anything but strip order: unlike the
+(`jump-list.sld`). Every input kind is actionable, including editor-grid terminals;
+selection checks the saved strip position and name within the originating group.
+_Avoid_ ordering it by anything but strip order: unlike the
 **Project listing**, whose enumeration returns stacking order and therefore had
 to be sorted to be learnable, the tab strip's order is the order the user sees.
 Source:
@@ -786,16 +786,11 @@ outlived what it addressed. _Avoid_ treating a peer as a window: an extension
 host restart leaves the window and replaces the peer, which is exactly the case
 non-recurring names exist for. Source: `docs/adr/0027-…`.
 
-**Token** (VSCode) — the integer a **Peer** mints for one terminal or one editor
-tab of its own window, from a single counter that is never reset and is shared by
-both kinds. It is only half an address; the other half is the peer. A `parts` call
-*prunes* the token map rather than replacing it, so a live part keeps its token
-however many times the window is read — which is what lets two panels on one
-screen each read without invalidating the other's labels. _Avoid_ reading a token
-as a handle that fails safely on its own: a stale one is refused by a membership
-check at act time, and a wrong-kind one by a kind tag, neither of which the lookup
-would have caught by itself. Source: `vscode-extension/src/registry.ts`,
-`docs/specs/vscode-window-parts.md`.
+**Token** (VSCode) — a never-recycled integer naming one **Peer**'s terminal
+object or saved editor selector (originating group, strip position and name);
+the peer and token together address the row's target. _Avoid_ treating an editor
+token as atomic tab identity: selection uses the accepted position/name check;
+the original listed tab is retained separately for conditional cleanup.
 
 **Workspace** (VSCode) — the folder a VSCode window is rooted at, as a real
 absolute **path**. The counterpart to **Project**, which is the same folder's

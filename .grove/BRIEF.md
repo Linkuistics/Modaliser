@@ -40,7 +40,9 @@ stopped. The current installer and release-facing restart instructions remain.
 
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
-text/notebook/custom-only restriction while preserving exact-tab identity.
+text/notebook/custom-only restriction using the accepted position-and-name
+activation check. The human accepts changes between discovery and action as a
+best-effort boundary; see the all-editor brief and current-state spec.
 
 visualjj-sidebar-k9 delivered the independent sidebar addition planned by
 visualjj-sidebar-k5, including the operation, shipped example, live composition,

@@ -116,8 +116,12 @@ through the peer that answered the read.**
 - **A part-action refusal is silent.** An action carries no reply (ADR-0026), so
   a press refused for a stale token, the wrong kind, or a window that has lost focus is
   indistinguishable from one that worked, from Modaliser's side. The requirement is
-  that a label activates its own part *or nothing*; both halves hold without a
-  reply, and the extension logs its reason on its own side.
+  peer-bound delivery and a current target check; the extension logs refusal on
+  its own side. Editor activation uses a saved position/name selector and
+  accepts the remaining discovery-to-action race. A never-recycled token names
+  that immutable selector, not an atomic workbench operation. The original tab
+  remains available for conditional cleanup's stronger checks; see the
+  [window-parts contract](../specs/vscode-window-parts.md#4-identity-across-the-readact-gap-is-a-peer-plus-a-never-recycled-token).
 
   The VisualJJ action also carries no wire reply but supplies local
   unavailable-view feedback in the addressed window. A window that has lost

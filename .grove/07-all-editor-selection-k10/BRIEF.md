@@ -33,10 +33,15 @@ matter what kind of editor it is.” Deliver and verify the working fix.
 - Every listed editor type can be selected, including webviews and diff editors;
   do not merely mint tokens for actions that remain unsupported. Investigate
   editor-grid terminals too in light of the human's all-editor-types requirement.
-- Preserve the exact existing tab, group, preview state, and window; stale or
-  closed targets must never select another tab. Recheck positions at activation
-  if using positional workbench commands. Verify framework choices against the
-  installed VSCode source and exercise asynchronous/race boundaries.
+- Use the saved strip index and exact name within the originating peer/group.
+  At activation, stop if the slot is absent or its name differs. Do not search
+  for a moved tab by name. The human explicitly accepts races between discovery
+  and action and considers `(index, name)` sufficient identification.
+- Select all types under stable conditions without resource-based reopening,
+  tab/group relocation or deliberate pin/unpin operations. Preserve ordinary
+  preview behavior; native focus can restore group geometry or normalize
+  transient previews when previews are disabled. Verify framework choices
+  against the manifest minimum and installed VSCode source.
 - Update the current-state spec and comments which prescribe inert rows, and
   add failing-then-passing coverage through the existing inert extension seams.
 - Use an owned testanyware clone for real-editor checks, including webview,
@@ -45,3 +50,14 @@ matter what kind of editor it is.” Deliver and verify the working fix.
 - Deliver the updated companion through the retained installation workflow;
   distinguish installed bytes from active behavior and leave VSCode restart to
   the user. Do not reopen the rejected no-restart migration.
+
+## Accepted activation contract
+
+tab-activation-contract-k20 records the human's simplification: "We shouldn't
+be too concerned about race conditions or VSCode changing between Modaliser
+finding the editors and then acting on that information," followed by
+"(index, name) would be enough for identification ... if x[index].name != name,
+just stop." This replaces the earlier universal no-substitute requirement.
+The contract is now in `docs/specs/vscode-window-parts.md`; its fixed native
+group-local navigation also handles duplicate resources without the indexed
+command's editor-service redirection. Implementation and delivery remain live.

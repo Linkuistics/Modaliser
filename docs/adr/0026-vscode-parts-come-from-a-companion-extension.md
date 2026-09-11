@@ -124,9 +124,10 @@ ADR-0027.
   Nothing else: no document contents, no settings enumeration or mutation, no
   file writes, no reach outside the one window, and no way for a *caller* to
   name a workbench command.
-  The extension fixes the commands it uses internally: `vscode.openWith` behind
-  editor activation, and `visualjj.isl.focus` behind the no-argument VisualJJ
-  action. The latter reads only the effective panel preference and presence of
+  The extension fixes the commands it uses internally: native group/editor
+  navigation and group focus behind editor activation, and `visualjj.isl.focus`
+  behind the no-argument VisualJJ action. The latter reads only the effective
+  panel preference and presence of
   that command, without exposing either a command list or a settings reader to
   the caller. Two boundaries make that enumeration the whole of it — the
   method set above, and the socket directory, which is
@@ -187,6 +188,19 @@ ADR-0027.
   structural reason and not by discipline.
 
 ## Considered options
+
+- **Restrict editor actions to resource-bearing input kinds, or require atomic
+  tab identity before supporting every kind.** Rejected because the required
+  outcome is selection of every editor type, and a saved position/name check
+  with best-effort race handling is sufficient. The companion keeps the token
+  wire and uses native group-local navigation, which may visit intermediate
+  tabs. The indexed command is not the chosen shortcut: beyond its accepted
+  race limitation, its editor-service path can redirect to a duplicate in
+  another group and its promise does not await loading. See the
+  [source evidence](../research/vscode-tab-activation-boundary.md) and the
+  [activation contract](../specs/vscode-window-parts.md#1-the-row-source-is-a-companion-extension-and-it-reads-the-model).
+  **Reopen if** native traversal's visible intermediate focus or latency becomes
+  unacceptable, or a supported direct tab-selection operation appears.
 
 - **A companion command reached through a configured VSCode shortcut.** This
   can host the same bounded availability checks and avoids a socket method.

@@ -26,18 +26,18 @@ over a Unix-domain socket.**
 Everything Modaliser wants to know is in VSCode's extension API and nowhere
 else it can reach: `window.terminals` gives every terminal with its name whether
 or not the panel is shown, and `window.tabGroups` gives every editor tab with
-its label, its real URI and its group. So Modaliser stops trying to read VSCode
-from outside and instead runs a small peer *inside* it, answering a bounded set
-of questions over the transport ADR-0020 already built for herdr.
+its label and group, plus a URI when its input provides one. A small peer inside
+VSCode answers these bounded questions over the transport ADR-0020 established
+for herdr.
 
 The **Editor listing** is the editor tabs of the frontmost VSCode window as
 overlay rows, in on-screen order. The **Terminal listing** is that window's
 terminals, in VSCode's own order. Each row carries a **Jump label**; pressing
 one hands **back to the peer that drew the row** a **token** that peer minted,
-so the row and what it does come from one snapshot and cannot disagree — the
-contract the Project listing and the **Strip listing** already hold. Both halves
-of that are load-bearing: the token says *which part*, and the peer says *which
-window*, and a target that carried only the token would be an integer several
+so the row and its activation selector come from one snapshot. Editor activation
+uses the position-and-name check below; it is best effort when VSCode changes
+between discovery and action. The token says *which target*, and the peer says
+*which window*; a target carrying only the token would be an integer several
 windows answer to.
 
 ADR-0026 records why this source and not the accessibility tree, the stored
@@ -96,104 +96,78 @@ shipped `vscode.d.ts` (VSCode 1.136.2), not from documentation:
 | the window's workspace | `workspace.workspaceFolders[0].uri.fsPath`, `null` in a window with no folder open |
 | the peer's own identity | the socket path this extension instance is listening on |
 
-**A terminal moved into the editor area is a terminal, not an editor.** VSCode
-lets a terminal be dragged into the editor grid, where it appears both in
-`window.terminals` and as a tab whose `input` is a `TabInputTerminal`. Listed
-naively it would take two rows and two jump labels for one thing. So a tab whose
-input is a `TabInputTerminal` is **excluded from the editor listing**; it is
-already in the terminal listing, where the action works.
+**Every editor tab receives an action token, regardless of input kind.** The
+Editor listing includes text, notebook, custom, webview, text-diff,
+notebook-diff, terminal and unrecognised inputs. Input classification determines
+the optional path display, never whether the row can be selected.
 
-**A tab that cannot be focused is listed without a token.** Such a tab is a real
-open editor and is shown, but it gets `token: null` and no action. That is
-`jump-list`'s own existing test for whether a row earns an edge: the row still
-renders and still consumes its label, so an unfocusable tab cannot renumber the
-labels below it. Listing it and refusing to act is honest; omitting it would make
-the panel disagree with the tab strip the user is looking at.
+| input | path display | activation |
+|---|---|---|
+| text, notebook, custom with a single URI | the URI's filesystem path when available | saved position and name |
+| webview, text-diff, notebook-diff, unrecognised input | `null` | saved position and name |
+| terminal in the editor grid | `null` | saved position and name |
 
-**Which tabs those are is decided per input kind, and the decision is the
-activation operation — not the presence of a URI.** `TabGroups` offers `close`
-and nothing else: there is no reveal-this-`Tab` call, so activating a tab means
-naming a *per-kind* API operation, and a kind with no operation that reaches the
-tab it was pressed on cannot honour the SHALL that a label activates its own part
-or nothing. So a token is minted only for the kinds whose activation is both specified and
-identity-preserving:
+An editor-grid terminal also remains in the Terminal listing. These are two
+ways to reach it, through the tab strip or through the terminal object. Do not
+guess a tab-to-terminal correspondence from names, which need not be unique.
 
-| input kind | `path` | `token` | activation |
-|---|---|---|---|
-| `TabInputText` | `uri.fsPath` | yes | `window.showTextDocument(uri, {viewColumn: LIVE.group.viewColumn, preview: LIVE.isPreview})` |
-| `TabInputNotebook` | `uri.fsPath` | yes | `workspace.openNotebookDocument(uri)`, revalidate the live target, then `window.showNotebookDocument(doc, {viewColumn: LIVE.group.viewColumn, preview: LIVE.isPreview})` |
-| `TabInputCustom` | `uri.fsPath` | yes | `commands.executeCommand("vscode.openWith", uri, LIVE.input.viewType, {viewColumn: LIVE.group.viewColumn, preview: LIVE.isPreview})` |
-| `TabInputWebview` | `null` | no | no resource of any kind to name |
-| `TabInputTextDiff`, `TabInputNotebookDiff` | `null` | no | two URIs and no single one; reopening would need `vscode.diff`, which constructs a new comparison rather than revealing this tab |
-| `TabInputTerminal` | — | — | not an editor row at all (below) |
-| an input kind this extension does not know | `null` | no | unknown by construction |
+**The activation selector is the originating group, the zero-based index within
+that group's strip, and the exact displayed tab name.** Capture it when drawing
+the row and keep it immutable behind the token. At activation, find the same
+group in the peer's current groups and read its current tabs. If the saved slot
+does not exist or its label differs from the saved name, stop. Do not search for
+the name elsewhere or silently refresh the saved index. The group is a peer-local
+reference; the displayed column is not its identity, so a group reorder need
+not redirect the selector.
 
-**`LIVE` is the `Tab` object the token resolved to, read at activation time, and
-that word is doing all the work.** Both operations reveal a *resource in a column*
-rather than a tab, so the column has to identify the pressed tab at the moment the
-call is made — and `ViewColumn` is an **ordinal position**, not a group's identity:
-closing a group, adding one to the left, or moving a group renumbers the columns
-under a snapshot that has already been taken. A recorded column is therefore a
-coordinate that goes stale in a way that fails *invisibly*: with the same file open
-in two groups, the pressed row's column can now hold the other group — activating
-the other row's tab — and with the recorded column gone entirely,
-`showTextDocument` creates the column and a new editor in it, activating a part
-that did not exist when the rows were drawn. Reading `LIVE.group.viewColumn`
-through the resolved `Tab` costs nothing and closes both: `Tab.group` is a live
-reference, and one URI cannot be open twice in one group, so *(resource, current
-group)* names exactly the pressed tab.
+This is the accepted best-effort identification rule. Equal names at the same
+position are considered a match, including a replacement with the same name.
+There is no atomic check across the extension-host/workbench boundary and no
+requirement to prevent every concurrent change. Basic focus, wrong-kind,
+missing-group and position/name checks remain useful. Public input-wrapper
+object identity is not checked: VSCode can recreate that wrapper during the
+very activation being requested.
 
-`LIVE.isPreview` is the same discipline applied to a smaller thing. A hard
-`preview: false` would *pin* a preview tab, so pressing the label of a row that is
-already active would change the workbench — which the requirements say it must
-not. Passing the tab's own current state activates without editing it.
+**Activation uses fixed native navigation commands, independent of tab type.**
+First focus the selector's group by bounded group navigation. Then navigate
+within that group to the saved index, checking its name before further steps.
+Group-local navigation opens the selected existing input directly in its group
+and awaits that operation. It avoids the resource-resolution and duplicate-group
+redirection of the indexed editor-service command. If the tab is already
+selected, explicitly focus the active editor group so keyboard focus leaves the
+terminal panel or sidebar.
 
-**Notebook loading is an asynchronous boundary.** After
-`openNotebookDocument` resolves, the companion rechecks window focus, membership
-of the exact `Tab` object, and unchanged input/URI identity before showing the
-document. A closed tab replaced by another on the same resource fails that
-identity check. A surviving tab that moved or whose group was reordered uses its
-current column; its preview flag is also read after loading. Explicit notebook
-preview is supported by the minimum VSCode 1.136.0
-[API declarations](https://github.com/microsoft/vscode/blob/1.136.0/src/vscode-dts/vscode.d.ts#L886-L912).
-These checks close the companion's local load-to-show gap, not the remaining
-extension-host/workbench RPC race described under the focus gate.
+The adapter uses only the fixed commands for next/previous group,
+next/previous editor in group, and focus active editor group. Traverse group
+identities without assuming that the API's group-array order equals native
+navigation order. Bound each traversal by the group or tab count when it starts;
+use the shorter tab direction when the current selection is known. Refresh the
+live reading after each command; stop on a missing target, name mismatch,
+observed focus loss, failure or lack of progress. When a command has settled
+before the API update arrives, wait briefly for the relevant tab/group event
+and re-read, rather than issuing an unchecked next step.
 
-**A custom editor was ruled out here and is now in, and the build is what
-changed it.** This table read `TabInputCustom` → no token for two revisions, on
-the reading that `vscode.openWith` *opens by resource and view type* rather than
-revealing the pressed tab. Both halves of that turned out to be wrong on
-contact:
+Native navigation may briefly focus intermediate groups and tabs and costs up
+to one traversal of each. It does not explicitly create, move, close or reopen
+tabs by resource. Ordinary previews retain their preview state and pinned tabs
+stay pinned under normal preview-enabled behavior. VSCode still owns focus
+effects: it can expand or restore a group, and can pin a transient editor when
+previews are disabled. Do not try to reverse those native effects by changing
+settings or unpinning tabs.
 
-- **The reopen condition was already met, and unmissably.** It was written as
-  "if a custom editor is ever something the human keeps on screen and wants a
-  label for". The human's own `settings.json` carries
-  `"workbench.editorAssociations": {"*.md": "vscode.markdown.preview.editor"}`,
-  so **every markdown file is a `TabInputCustom`** — including every grove task
-  file, which is the case the Editor listing most exists to reach. Built to the
-  old table, the panel's headline case was a panel of inert rows; that is how
-  this was found, on the first `parts` reply off a real window.
-- **The objection does not survive the shipped registration.**
-  `vscode.openWith(resource, viewId, columnOrOptions)` takes the same
-  `TextDocumentShowOptions` object `showTextDocument` does — read out of
-  `extensionHostProcess.js` (1.136.2), not from documentation. So it is
-  identity-preserving by *exactly* the argument that admitted text tabs: one
-  `(resource, viewType)` pair cannot be open twice in one group, so *(resource,
-  viewType, current group)* names the pressed tab, and `LIVE.isPreview` rides
-  along the same way. The `LIVE` discipline below therefore applies to all
-  three actionable kinds, unchanged.
+Only one editor-navigation command is pending per peer. Keep at most the latest
+waiting editor selection, and stop an older traversal after its current command
+settles when a newer selection is waiting. A timeout or a tab's active flag is
+not proof that a pending load completed; never release the command worker on
+that basis. Already-issued work cannot be cancelled by this adapter, and no
+delayed corrective focus is issued for an obsolete request.
 
-It is also the "bounded internal call to one named command per kind" this
-paragraph contemplated rather than the prohibited generic passthrough — and the
-extension keeps that structural rather than promised: the seam its activation
-code calls is `openWith(uri, viewType, options)`, not `executeCommand(id,
-…args)`, so there is no shape a command id could be routed through. The wire's
-editor activation method still takes a token rather than a command identifier.
-The separate VisualJJ method below also fixes its command internally.
-
-**Reopen if** a *diff* is ever something the human keeps on screen and wants a
-label for — that one is still out, and for the reason that has not changed:
-`vscode.diff` constructs a new comparison rather than revealing this tab.
+The existing injected peer interface exposes one bounded editor-activation
+operation taking the saved selector. Its adapter owns native navigation and
+command sequencing; the wire continues to accept only a token. The
+[activation source evidence](../research/vscode-tab-activation-boundary.md)
+records the checked minimum version, installed source, command behavior and
+limits. Real keyboard focus remains a real-editor acceptance test.
 
 ### 2. The wire protocol: one query, bounded notifications, and no command passthrough
 
@@ -261,29 +235,22 @@ and it refuses three ways, all silently:
   notification is handled, so a peer switch between the read and the press focuses
   nothing rather than acting in a window the human has left. This narrows the
   window in which acting is wrong; it does not close it (decision 4);
-- **the token is not in its map**, or is in it but names an object the window no
-  longer holds — a closed tab or terminal;
+- **the token is not in its map**, the saved editor group/slot/name no longer
+  matches, or the terminal object is no longer live;
 - **the token names the other kind** — the map's entries carry their kind, and the
   method checks it, so this is one lookup and the same code path as a stale token
   (decision 4).
 
-**Both methods verify membership, and for the same reason.** `focus-editor`
-resolves the token to a `Tab` and checks it is still present in
-`window.tabGroups.all`; `focus-terminal` resolves the token to a `Terminal` and
-checks it is still present in `window.terminals`, then calls `Terminal.show(false)`.
-The check cannot be skipped on either side, because the map is pruned only when
-`parts` is called (decision 4) and a press arrives with no `parts` in between — so
-between the read and the press a closed part's token is still mapped, and "not in
-the map" is not yet the same thing as "gone". The shipped API promises nothing
-about `show()` on a disposed terminal, so resting on it would be resting on
-unspecified behaviour rather than on a contract. `focus-editor` then runs the
-resolved tab's kind-specific activation from decision 1's table.
+`focus-editor` resolves the saved selector and applies decision 1's current
+position/name check and navigation. `focus-terminal` resolves a terminal object,
+checks current membership in `window.terminals`, and calls `Terminal.show(false)`.
+The map is pruned only when `parts` is read, so a successful token lookup alone
+is not evidence that its target is still usable.
 
 **Refusal is silent by construction, and that is the cost of the shape.** Nothing
 comes back, so a refused press is indistinguishable to Modaliser from a delivered
-one; the extension logs its reason on its own side. This is the same bargain
-`jump-list`'s inert rows already make — the requirement is that a label activates
-its own part *or nothing*, and both halves of that are satisfied without a reply.
+one; the extension logs its reason on its own side. The peer checks the saved selector before dispatch, but the notification is
+not an acknowledgement of keyboard focus or an atomic identity guarantee.
 
 **`close-editor-if-missing`** — params `{"token": N}` — is also a notification.
 It resolves an editor token in this peer, requires a live clean text/custom tab
@@ -474,81 +441,33 @@ the **peer's**, because the peer is the only party that can read the window's ow
 focus state at all — the notification is refused when `window.state.focused` is
 false (decision 2).
 
-**The check narrows the race; it does not close it, and the design says so rather
-than claiming atomicity it does not have.** Three gaps survive, none of them
-Modaliser's to close: the extension host reads a `window.state` replica pushed to
-it from the renderer, so the boolean can be briefly stale in either direction; the
-socket read is a callback on the event loop decision 9 describes as shared and
-unboundedly delayable, so *arrives* and *is handled* are not the same instant; and
-the activation itself is asynchronous, so focus can move between a true check and
-the reveal that follows it. The worst outcome of losing that race is a **focus
-steal** — a window the human has just left pulling itself forward — which is
-recoverable, visible, and something the human can only cause by switching windows
-in the same tenth of a second as their own keypress. What the check does buy is the
-elimination of the *systematic* case: a modal left open across a deliberate window
-switch no longer acts in the abandoned window. Note the residue is strictly
-smaller than the one Modaliser could achieve on its own, which is why the check
-still belongs here.
+**The focus check is best effort.** Window state and tab state are extension-host
+replicas; the workbench can change before a native command acts. That remaining
+race is accepted. The peer never redirects a notification to another peer.
 
-Within one peer, the extension allocates tokens from a **counter that is never
-reset** and keeps token → live object.
+Within one peer, terminals and editors share one never-reset token counter and
+a kind tag. A token is never recycled or rebound to a different saved selector.
+Terminal entries retain their terminal object. An editor entry retains the
+immutable activation selector from decision 1 and the original listed tab for
+conditional cleanup.
 
-**A `parts` call prunes the map; it never replaces it.** On each call the
-extension mints tokens for objects it has not seen, keyed on object identity, and
-drops only the entries whose object is no longer among the window's terminals or
-tabs. Replacing the map wholesale would be wrong for a reason that is invisible
-until two panels exist: the screen's two providers each call `parts`, so the
-second call would invalidate the tokens the first panel's rows were just drawn
-with, and every label on that panel would silently do nothing. Pruning leaves a
-live object's token alone however many times `parts` is called, and still lets a
-closed tab's token go stale — which is the behaviour the requirements ask for.
+A repeated `parts` read may reuse an editor token only when the listed tab,
+group, index and name are unchanged. A changed selector gets a new token.
+Prune obsolete entries without replacing the whole map: two panels reading
+unchanged state must not invalidate each other's tokens. Keeping only the
+current selector per live tab is sufficient; obsolete selectors may be refused.
 
-**Pruning keys on object identity, and for `Tab` that rests on an implementation
-detail rather than on the API.** `Terminal` is a stable object and the API says as
-much. For `Tab` the shipped declarations promise only that `close()` invalidates
-one; nothing there says a `Tab` object survives a structural change to the tab
-model. It does in the pinned version — the extension host memoises each API `Tab`
-and reconciles by a stable internal tab id, so dirty, pinned, active and moved
-updates reuse the wrapper, which the review chain verified in that version's
-source. Treat it as a **stated assumption with a fallback**, not a guarantee: if a
-future VSCode re-materialises `Tab` objects, identity-keyed pruning drops live
-entries on the next `parts` and *the second panel's labels stop working* while
-nothing else looks wrong. The fallback is to key on a value rather than a
-reference — the tab's URI plus its group — and the extension's own fixtures are
-where this is pinned, because it is invisible from Modaliser's side.
+Editor activation applies the saved slot/name rule, not an exact-input identity
+test. Conditional cleanup still requires the original listed tab to remain live
+and still performs its metadata, input and dirty-state checks. A same-named
+replacement that can satisfy the activation rule must not become the object
+closed by an old cleanup token. Terminal activation likewise retains its
+object-membership check.
 
-Four consequences, and they are the contract:
-
-- a token can **never** be recycled onto a different terminal or tab *of that
-  window*, so an action is either right or a no-op;
-- a token whose object has gone away is refused: the map is pruned on the next
-  `parts`, and until then the *membership check* on the way to acting catches it
-  (decision 2) — "not in the map" alone would be a claim about a map that is only
-  swept when something else happens to call it;
-- terminals and editors allocate from the **same** counter and share one map, so a
-  terminal token handed to `focus-editor` resolves — and is refused because each
-  entry carries its **kind** and each method checks it. One counter, one lookup,
-  one refusal path, and a kind tag: the tag is what makes cross-kind refusal the
-  same code path as a stale token rather than a claim that the lookup will
-  helpfully fail;
-- a peer is never *handed* a token another window minted, because the address
-  came out of the same reply as the token — which is why the counter needs no
-  global uniqueness, and equally why widening it to a UUID would not have been a
-  fix: the defect a bare token has is that it is not an address, not that it is
-  short.
-
-This is the invariant the accessibility design reached for its element handles,
-carried across unchanged. Why the third bullet is not pedantry: the alternative
-was two independently numbered spaces, both handing out `3`, so the same integer
-would be live in both at once and a kind confusion would land on a real object of
-the other kind instead of being refused. One counter removes the *collision*; the
-kind tag is what turns a wrong-kind token into a refusal.
-
-**A consequence outside this spec:** the one-never-reset-counter change to
-`AccessibilityLibrary` that the earlier design required is **not needed**. It
-existed only because a second reader would have opened a second handle space in
-that library; with no such reader, `ax-find-elements` is again the only space and
-its reset harms nothing.
+Peer addressing, immutable selectors, wrong-kind refusal and observed mismatch
+refusal are separate guarantees. They do not imply that a native navigation
+command cannot act on changed workbench state. Tests must exercise those checks
+without asserting atomicity or introducing a second identity protocol.
 
 ### 5. The Scheme surface in `(modaliser apps vscode)`
 
@@ -585,15 +504,16 @@ seam shape `(modaliser muxes herdr-socket)` established for a socket peer.
   reply → **Terminal target**s / **Editor target**s, **each carrying the reply's
   `peer` path alongside its token**. This is where every behavioural test of
   either listing lands, and where the presentation rules go: which fields become
-  `text` and which `detail`, path shortening, and the `TabInputTerminal` exclusion
-  and `token: null` rules from decision 1.
+  `text` and which `detail`, and path shortening. All tab types, including
+  editor-grid terminals, remain rows with action tokens (decision 1).
   Editor targets also retain the full backing `path`, separate from `detail`.
 - **`(terminal-source)`** / **`(editor-source)`** — impure, each
   `(… -rows (vscode-parts))`.
 - **`(focus-terminal! target)`** / **`(focus-editor-tab! target)`** — impure:
   one `focus-terminal` / `focus-editor` **notification** to the target's own peer,
   carrying the target's token. Nothing is waited for and nothing is returned; a
-  target whose token is `null` has no action at all (decision 1).
+  legacy target whose token is `null` has no action; the current companion
+  supplies tokens for every editor input kind.
 - **`(close-editor-if-missing! target)`** — one token-only notification to the
   target's own peer. Inert and snapshot-dirty targets are skipped; the peer owns
   the authoritative live checks. Each send is best effort and waits for no
@@ -1029,8 +949,8 @@ evaluation thread.
 ### Requirement: the Editor listing lists the frontmost window's tabs
 
 The Editor listing SHALL contain one row per editor tab of the frontmost VSCode
-window — across every editor group in it, in on-screen order — and no rows from
-any other window.
+window, in the API's group order and each group's strip order, and no rows from
+another peer.
 
 #### Scenario: several tabs open
 - **WHEN** the frontmost VSCode window has three editor tabs open
@@ -1038,8 +958,8 @@ any other window.
 
 #### Scenario: the editor is split
 - **WHEN** the frontmost window has two editor groups, of two and three tabs
-- **THEN** the listing shows five rows — the left group's tabs, then the
-  right's — and does not mark where one group ends
+- **THEN** the listing shows five rows in API group order and strip order
+  within each group, without marking where one group ends
 
 #### Scenario: another window has tabs too
 - **WHEN** a second VSCode window is open with different tabs
@@ -1048,13 +968,12 @@ any other window.
 #### Scenario: a terminal has been moved into the editor area
 - **WHEN** the frontmost window has two file tabs and one terminal in the
   editor grid
-- **THEN** the Editor listing shows two rows, and that terminal appears once,
-  in the Terminal listing
+- **THEN** the Editor listing shows three actionable rows; the terminal also
+  remains reachable through its Terminal listing row
 
-#### Scenario: a tab that cannot be focused
-- **WHEN** the frontmost window has a webview or a diff tab open
-- **THEN** the listing shows a row for it, that row has no action, and the
-  labels of the rows below it are unchanged
+#### Scenario: input kinds do not gate activation
+- **WHEN** the frontmost window has a webview, diff or unrecognised input open
+- **THEN** the listing includes its row with an action token
 
 #### Scenario: the window has no folder open
 - **WHEN** the frontmost VSCode window was opened with no folder and has two
@@ -1080,47 +999,48 @@ window, whether or not the terminal panel is shown.
 - **WHEN** the frontmost window has no terminals
 - **THEN** the listing is empty and no error is raised
 
-### Requirement: a label activates the part its row was read from
+### Requirement: a label selects its saved editor position and name
 
-Pressing a row's **Jump label** SHALL activate the terminal or editor whose row
-it is, or nothing at all. It SHALL never activate a different one, whatever has
-changed in the window since the rows were drawn.
+Pressing an editor row's **Jump label** SHALL select the saved position in its
+originating group when that position still has the saved name. A missing group,
+missing slot or name mismatch SHALL stop the operation. Activation is best
+effort across concurrent workbench changes and may visit intermediate tabs.
 
 #### Scenario: press an editor label
-- **WHEN** the user presses the label on the row reading `beta.txt`
-- **THEN** `beta.txt` becomes the active editor in that window
-
-#### Scenario: press a terminal label
-- **WHEN** the user presses the label on the row reading `zsh`
-- **THEN** that terminal is shown and focused
+- **WHEN** the row for `beta.txt` is pressed and its saved slot still matches
+- **THEN** native navigation selects that slot in the originating group
 
 #### Scenario: the row is already active
-- **WHEN** the user presses the label of the row that is already active
-- **THEN** nothing changes and nothing is reported — including when that row is a
-  preview tab, which stays a preview tab
+- **WHEN** the target tab is selected but the terminal panel has keyboard focus
+- **THEN** focus moves to the editor group without navigating to another tab
 
-#### Scenario: the same file is open in two editor groups
-- **WHEN** one file is open in two groups, both rows are drawn, and the groups are
-  then reordered
-- **THEN** each row still activates its own tab, and neither activates the other's
-  nor opens a new editor
+#### Scenario: ordinary preview
+- **WHEN** an ordinary preview tab is selected with previews enabled
+- **THEN** it remains a preview; the action does not deliberately pin or unpin it
 
-#### Scenario: the part was closed after the rows were drawn
-- **WHEN** the user presses the label of a row whose tab or terminal has since
-  been closed
-- **THEN** nothing is activated and no error is raised
+#### Scenario: duplicate resources in different groups
+- **WHEN** the same file is open in two groups and its row's saved slot matches
+- **THEN** selection ends in that row's originating group, including after a
+  group reorder and when VSCode is configured to reveal already-open files
 
-#### Scenario: a token belonging to the other kind
-- **WHEN** `focus-editor` is given a token minted for a terminal
-- **THEN** it refuses it exactly as it refuses a stale token, and focuses
-  nothing
+#### Scenario: reordered, renamed or closed tab
+- **WHEN** a saved slot is absent or now contains a different label
+- **THEN** the peer stops; it does not search another position for that name
 
-#### Scenario: another window took focus after the rows were drawn
-- **WHEN** the rows were read from window A, focus then moved to window B, and
-  the user presses a row's label
-- **THEN** nothing in window B is activated, whatever tokens window B has minted
-  — the notification reaches window A, which refuses it because it is no longer
-  focused
+#### Scenario: same-name replacement
+- **WHEN** a still-valid token resolves and a different tab with the same label
+  occupies the saved slot
+- **THEN** it satisfies the accepted position/name check
+
+#### Scenario: overlapping editor selections
+- **WHEN** another row is pressed while a navigation command is pending
+- **THEN** the latest waiting request replaces any older waiting request; the
+  current command settles before further navigation starts
+
+Terminal labels SHALL show their live terminal object after a membership check.
+Wrong-kind or unknown tokens SHALL be refused. A notification SHALL always go
+to its originating peer; an observed loss of window focus SHALL stop dispatch.
+These checks do not claim atomicity across VSCode's asynchronous boundary.
 
 ### Requirement: a miss produces no rows, never wrong rows
 
@@ -1219,11 +1139,23 @@ repository operations, or opening a substitute editor panel.
 
 ## Test seams
 
-Notebook activation has deferred-load tests through `focusEditor`/`PeerEnv`:
-focus loss, closure, same-resource replacement and changed input refuse the show;
-group reorder/move and preview changes use the surviving tab's current options.
-A rejected load never requests a reveal. These are inert call-level checks;
-real-editor notebook acceptance remains part of the all-editor selection work.
+All-type activation is tested through the existing injected peer interface and
+the actual navigation adapter with inert VSCode objects and commands. The adapter
+test exercises the same operation used by the notification handler; exposing
+general command identifiers on the wire is unnecessary.
+
+Cover every input kind, same-label replacements, mismatched or missing slots,
+renames, group reorders and removals, duplicate resources, empty groups and more
+than eight groups. Include input-wrapper replacement during an ordinary active
+update, an already-active target reached from a terminal, unchanged repeated
+`parts` reads, and immutable saved selectors after a new snapshot.
+
+Hold native navigation promises pending to test one-command sequencing and the
+latest waiting request. Exercise delayed API updates, command rejection, lack
+of progress, and an observed focus loss before a further command. A pending
+command remains pending even if the tab becomes active or a local wait expires.
+Do not recreate the obsolete notebook open-then-show path solely to retain its
+tests; carry its useful await-boundary cases to the native navigation seam.
 
 Grove cleanup is checked through `dispatch`/`PeerEnv` fakes (local text/custom
 tabs, duplicate groups, metadata outcomes, unsupported inputs, stale/wrong-kind
@@ -1308,61 +1240,29 @@ that no substitute editor or layout relocation appeared. An unchanged screenshot
 alone does not establish keyboard focus, and a green fake cannot establish any
 of these editor effects.
 
-**What no seam here can reach, stated so nobody mistakes a green suite for a
-working panel.** Every offline seam above asserts the *call* — which bytes went to
-which peer, which arguments an activation was built from — and none asserts the
-*effect*, because the effect is VSCode's. So decision 1's per-kind activation
-table, the part of this design most likely to be wrong and the part the review
-already caught once, is confirmed only against a real editor. The two cases to
-drive by hand, because they are the ones a fake passes and a real window fails:
-**the same file open in two editor groups** (each row must activate its own tab,
-after the groups have been reordered), and **a preview tab that is already active**
-(pressing its label must change nothing, not pin it). Both are in the build leaves'
-`Done when`; neither is a suite's to hold.
+**Real-editor acceptance uses an owned testanyware clone.** Offline tests establish
+call arguments and sequencing; they cannot establish native keyboard focus or
+rendering. Drive text, custom, notebook, webview, text-diff, notebook-diff,
+unrecognised inputs where a real fixture is available, and editor-grid terminals
+through the actual overlay. Keep a fake-only unknown-kind case labelled as such.
 
-**Both were driven against a real focused window, and how to do it again.**
-Verified 2026-09-10 against VSCode 1.137.0, along with the two focus-gated
-claims of decision 3 — the pointer file naming the focused window's socket and
-following focus between windows, and `focused` true in exactly the focused
-peer's reply and false in every other at the same moment. The two-group case
-was checked for a text tab **and** for a markdown tab, which is the
-custom-editor (`vscode.openWith`) branch and the common path wherever
-`workbench.editorAssociations` maps `*.md` to `vscode.markdown.preview.editor`;
-the reactivated markdown tab was confirmed still rendering as Markdown Preview,
-so `openWith` preserves the editor's identity rather than falling back to a text
-view. Nothing failed, so nothing here changed.
+Exercise a terminal-panel starting focus, an already-selected tab, duplicate
+resources with `revealIfOpen` both enabled and disabled, reordered groups,
+empty groups, more than eight groups, changed slot/name refusal, and repeated
+selection. Observe that the intended group and tab end selected and that no
+resource-based duplicate, tab move or group creation was requested. Native focus
+may restore group geometry. Include a transient preview with previews disabled
+to record VSCode's native pinning behavior separately from an ordinary preview.
 
-None of it needs the developer's own desktop. A focused window is the one thing
-a locked or unattended machine cannot supply — `window.state.focused` is
-key-window state, so it reads false for every window while the screen is locked
-even though the *application* is still frontmost, and that is a screen-lock
-reading (`CGSSessionScreenIsLocked`), not a defect. Driving it inside an
-isolated guest VM removes the human from the loop entirely: install the built
-extension by copying `package.json` and `out/src` into the guest's
-`~/.vscode/extensions/`, disable the editor's AI features (`chat.disableAIFeatures`,
-`github.copilot.enable` all-false) or the chat panel swallows the keystrokes, and
-probe each peer with `nc -U` exactly as `scripts/measure-parts.js` does.
+For ordinary preview preservation, use a discriminating control: an untouched
+preview must be replaced by the next file opened in its group; repeat after
+selecting its row. A screenshot or a pre-pinned tab cannot establish this.
+Observe keyboard focus with a harmless input appropriate to the editor type.
 
-**The trap in the preview case, which nearly passed as a defect.** A preview tab
-is not observable through a `parts` row — `EditorRow` carries `active` and
-`dirty`, not `isPreview` — so the check has to be behavioural: a preview tab is
-*replaced* by the next file opened into its group, a pinned one is not. Produce
-it with a **single click in the Explorer**, never with Quick Open:
-`workbench.editor.enablePreviewFromQuickOpen` has defaulted to false since VSCode
-1.44, so `cmd-p` yields a pinned tab and the replacement observable silently
-stops discriminating. Run the control every time — press nothing, open a second
-file, and confirm the first is replaced — because a tab that survives proves the
-press pinned it only once you know an untouched tab would not have survived.
-
-**A control the fixtures must supply.** Write the `parts` fixture set with the
-awkward rows present, or the rules in decision 1 are untested and an
-implementation that ignores them passes everything: an inert tab kind (must be
-listed, must have `token: null`), a `TabInputTerminal` tab (must not appear among
-the editors), a terminal with no `cwd`, tabs in two different `group`s, a
-`workspace` of `null` (paths must come out unshortened rather than crashing or
-being dropped), and a reply whose `focused` is false (must be discarded whole).
-The last of those is the one most likely to be left out, because it is the only
-fixture whose correct handling is to produce nothing.
+The row fixtures include actionable webview/diff/unknown and editor-terminal
+rows, a terminal with no cwd, multiple groups, a folderless workspace, and an
+unfocused reply. Retain compatibility tests for legacy `token: null` rows;
+they are not the expected output of the new companion.
 
 **And one the extension's own fixtures must supply**, for the same reason: a
 notification arriving while `window.state.focused` is false must be refused. That

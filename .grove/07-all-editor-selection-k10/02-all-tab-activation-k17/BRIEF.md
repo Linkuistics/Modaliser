@@ -3,7 +3,8 @@
 
 ## Goal
 Make every editor row selectable, including webviews, diff/unknown types and
-editor-grid terminals, preserving exact existing tab identity and preview state.
+editor-grid terminals, using the saved strip position and exact name within the
+originating group. Preserve ordinary native preview behavior and tab ownership.
 
 
 
@@ -25,12 +26,12 @@ behavior, RPC races, group identity and limits, against installed source.
 - All listed types have working bounded activation, not merely non-null tokens.
 - Establish editor-grid terminal behavior and remove the current exclusion if
   needed to satisfy the human's editor-list requirement.
-- Exercise stale/closed/replaced targets, duplicate resources, reordered tabs and
-  groups, pending command/load boundaries, focus loss and overlapping requests
-  through inert seams; never select a substitute tab after an observed change.
-- Resolve the residual extension-host/workbench race honestly; a post-action
-  check cannot undo an incorrect activation. Do not claim atomic identity from
-  positional arguments without evidence.
+- Exercise missing/mismatched slots, same-name replacement, duplicate resources,
+  reordered groups, pending native commands, observed focus loss and overlapping
+  requests through inert seams. Do not require an atomic workbench check.
+- Follow the human's accepted best-effort contract: `(index, name)` is sufficient;
+  stop if the current slot's name differs. No workbench injection or additional
+  concurrency model is needed. Native navigation may visit intermediate tabs.
 - Update current-state spec, comments, fixtures and all affected consumers.
 - Source-verify framework decisions and preserve the bounded wire protocol.
 - Automated checks pass; carry exact VM acceptance needs to all-editor-delivery-k18.
@@ -48,4 +49,15 @@ editor loading completes. This requires a contract decision before dispatch
 implementation. tab-activation-source-evidence-k19 records and replays the
 installed handler; tab-activation-contract-k20 resolves the supported mechanism
 and any human trade-off; all-tab-dispatch-k21 implements that decision. The
-original completion criteria above remain this node's obligations.
+accepted completion criteria above remain this node's obligations.
+
+## Settled design
+
+tab-activation-contract-k20 incorporates the human's explicit relaxation of the
+race requirement and position/name identification rule. Read the current-state
+spec's decisions 1, 2 and 4. Use fixed group-local navigation, not
+`openEditorAtIndex`: the latter can choose a duplicate in another group under
+`revealIfOpen`, and does not await loading. All types receive tokens; immutable
+selectors and the original cleanup Tab share the existing editor token entry.
+Keep the basic worker bounded and do not compare public input-wrapper identity
+on activation. Ordinary native focus/preview effects are documented in the spec.
