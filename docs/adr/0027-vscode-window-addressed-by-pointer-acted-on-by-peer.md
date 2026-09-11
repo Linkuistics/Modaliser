@@ -38,6 +38,12 @@ through the peer that answered the read.**
   name the same peer *because the act's address came out of the read* — not because
   they agreed to read the same pointer twice.
 
+  The fixed VisualJJ action needs no token, but follows the same addressing
+  rule. It takes its own fresh `parts` reading at the action press, requires the
+  reply's peer to equal the dialed path and advertise support, then sends only
+  to that peer. It never borrows a listing snapshot or re-resolves the pointer
+  for delivery. A failed send never redirects to another peer.
+
 - **A socket path is never reused.** Because a target *is* a socket path plus a
   token, a path returning to service under a new extension instance would be an
   address that outlived what it addressed — and the new instance's counter starts
@@ -107,11 +113,17 @@ through the peer that answered the read.**
 
 ## Consequences
 
-- **A refusal is silent.** An action carries no reply (ADR-0026), so a press
-  refused for a stale token, the wrong kind, or a window that has lost focus is
+- **A part-action refusal is silent.** An action carries no reply (ADR-0026), so
+  a press refused for a stale token, the wrong kind, or a window that has lost focus is
   indistinguishable from one that worked, from Modaliser's side. The requirement is
   that a label activates its own part *or nothing*; both halves hold without a
   reply, and the extension logs its reason on its own side.
+
+  The VisualJJ action also carries no wire reply but supplies local
+  unavailable-view feedback in the addressed window. A window that has lost
+  focus logs its refusal without opening a notification or restoring focus.
+  Modaliser reports missing support or delivery failure before that boundary;
+  neither report means an installed payload has become active.
 
 - **The pointer file is one small piece of shared mutable state**, written by
   whichever window last took focus and outliving the process that wrote it. Every

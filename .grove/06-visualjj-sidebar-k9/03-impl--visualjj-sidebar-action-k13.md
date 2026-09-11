@@ -8,6 +8,13 @@ adoption, and full acceptance evidence required by the parent brief.
 ## Context
 
 - Implement the bounded outcome of visualjj-unavailable-feedback-k12.
+- Read `docs/specs/vscode-window-parts.md`, decision 10 and its VisualJJ test
+  seams, plus `docs/research/visualjj-command-delivery.md` for pinned API
+  evidence. Update the existing protocol/source comments and extension README
+  alongside the runtime, replacing their three-method description with the
+  specified bounded addition. Bump the companion package version and lockfile
+  identity so the retained install offer can detect the new payload; do not
+  infer active support from a successful copy.
 - The parent's Done when is the full contract, including export
   `focus-visualjj`, top-level `v` / `VisualJJ`, collision checks, inert load
   checks, delivery order, and the real-editor testanyware matrix.
@@ -21,4 +28,12 @@ adoption, and full acceptance evidence required by the parent brief.
   overwrite unrelated edits. Never load the user's live root in a test.
 - Install the resolving library before adding the live binding. Report installed
   versus active behavior separately and leave VSCode restart to the user.
-
+- Add capability/notification and failure-matrix tests through existing Scheme
+  query/notify/dialog seams and extension `PeerEnv`, then run `npm test` with
+  the parent's affected Swift and composition checks. Keep the fixed view
+  command behind a narrow adapter. No keyboard delivery prerequisite is needed.
+- In the owned guest, record keyboard focus with a harmless webview navigation
+  key, in addition to screenshots. Exercise user/workspace preference overrides,
+  effective disablement, absent VisualJJ, absent companion, and old active
+  companion after newer bytes have been installed. A restart needed to load
+  those guest cases is permitted only in the owned clone.

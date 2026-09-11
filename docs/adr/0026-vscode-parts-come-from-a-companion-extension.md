@@ -93,7 +93,7 @@ ADR-0027.
   available later without a protocol change.
 
 - **The method set is bounded and is not `commands.executeCommand`.** `parts`,
-  `focus-terminal`, `focus-editor`, and nothing else. A passthrough would make
+  `focus-terminal`, `focus-editor`, and `focus-visualjj`. A passthrough would make
   the socket a remote control for the whole workbench, and the trade-off being
   accepted here is only as good as the enumeration of what it *does* expose to
   anything running as the user:
@@ -104,23 +104,27 @@ ADR-0027.
   | every terminal's name and, where shell integration reports one, its cwd | yes | — |
   | every open editor's label, file path, dirty and active flags, and editor group | yes | — |
   | whether this window is the focused one | yes | — |
+  | whether this active peer implements the bounded VisualJJ action | yes | — |
   | showing and focusing any terminal in that window | — | yes |
   | activating any actionable editor tab in that window | — | yes |
+  | opening/focusing the fixed VisualJJ view, or explaining its unavailability in this window | — | yes |
 
-  Nothing else: no document contents, no settings, no file writes, no reach
-  outside the one window, and no way for a *caller* to name a workbench command.
-  The extension runs exactly one itself — `vscode.openWith`, which is how a
-  custom-editor tab is activated — behind an interface that takes a resource and
-  a view type rather than a command id, so "the socket cannot run a command" is a
-  property of the shape rather than a promise about the contents. Two boundaries make that enumeration
-  the whole of it — the method set above, and the socket directory, which is
+  Nothing else: no document contents, no settings enumeration or mutation, no
+  file writes, no reach outside the one window, and no way for a *caller* to
+  name a workbench command.
+  The extension fixes the commands it uses internally: `vscode.openWith` behind
+  editor activation, and `visualjj.isl.focus` behind the no-argument VisualJJ
+  action. The latter reads only the effective panel preference and presence of
+  that command, without exposing either a command list or a settings reader to
+  the caller. Two boundaries make that enumeration the whole of it — the
+  method set above, and the socket directory, which is
   created mode **0700** so the sockets and the last-focused pointer are not even
   listable by another user on the machine. The residual exposure is accepted on
   the same terms as herdr's (ADR-0020), with the surface deliberately smaller;
   what is *new* against herdr is a list of the human's open file paths and their
   workspace root, which is why it is enumerated rather than summarised.
 
-- **Actions name a token the extension minted, never an index or a path.** The
+- **Part actions name a token the extension minted, never an index or a path.** The
   extension allocates from a counter that is **never reset** and keeps
   token → live object, pruned rather than replaced on each read, so a token names
   at most one thing for its window's lifetime and stays valid for as long as that
@@ -131,12 +135,38 @@ ADR-0027.
   one. A token is scoped to the peer that minted it and is not an address on its
   own — ADR-0027.
 
+- **The VisualJJ action is fixed and explains its unavailable cases.** A
+  [verified view-focus experiment](../research/visualjj-command-delivery.md)
+  established that the exact command silently returns when VisualJJ's panel
+  preference makes the sidebar inactive. A keyboard wrapper cannot report that
+  outcome. The peer therefore checks its window's command registration and
+  effective panel preference, then either invokes the fixed view-focus command
+  or shows an informational VSCode notification. It never installs or enables
+  VisualJJ, changes settings, relocates a view, opens a substitute editor panel,
+  or invokes a repository operation. Checking registration instead of the
+  caller's extension registry also works across local/remote extension-host
+  placement; `isActive` is not an enablement test. The spec retains the limits:
+  command completion does not acknowledge keyboard focus or current view
+  placement, and asynchronous focus races are not closed by a preflight.
+
+  An optional `parts` capability advertises that this active peer implements
+  the action, allowing the client to explain an older companion before sending
+  a notification it would ignore. This is additive under protocol 1: existing
+  listings and token semantics do not change. The capability is independent of
+  VisualJJ's current availability. The client reads one peer at the action
+  press and addresses that same peer, which checks focus again before acting.
+
 - **An action is a notification, not a request.** Nothing consumes an
   acknowledgement, so nothing waits for one (ADR-0014): the focus methods are put
   on the socket with `unix-socket-send` and the peer answers nothing. Only `parts`
   waits, and it waits on a bounded budget rather than herdr's 1000 ms ceiling,
   because a screen performs one read per panel and the tap's tolerance is spent on
   the total.
+
+  VisualJJ does not add an action acknowledgment: its peer supplies local
+  feedback, while Modaliser reports pre-delivery misses through its existing
+  asynchronous information dialog. Sending bytes is not reported as successful
+  focus. No retry or keyboard fallback can redirect a failed action.
 
 - **The transport is the one ADR-0020 already built.** Newline-delimited JSON,
   one request per connection, `unix-socket-request` owning the framing, the
@@ -145,6 +175,23 @@ ADR-0027.
   structural reason and not by discipline.
 
 ## Considered options
+
+- **A companion command reached through a configured VSCode shortcut.** This
+  can host the same bounded availability checks and avoids a socket method.
+  It also requires a matching chord in both applications, conflict checks and
+  reliable delivery from the integrated terminal. The existing socket already
+  supplies addressing and inert test seams, and its additive capability gives a
+  specific unsupported-companion outcome without relying on VSCode's generic
+  unknown-command error. The socket route is chosen on that total integration
+  cost, not because a registered wrapper command is impossible. **Reopen if**
+  such a companion command and shared delivery convention become an established
+  prerequisite for other requested operations.
+
+- **A raw view-focus chord, or disk-based preflight.** The former has the
+  measured silent panel-preference failure. The latter cannot establish the
+  initiating window's effective preference or enablement. **Reopen the raw
+  chord if** the view-focus command itself acquires the required explanations;
+  disk state alone cannot answer a window-local runtime question.
 
 - **Read the accessibility tree.** A complete design, written and reviewed, and
   rejected on what reading a *rendering* costs rather than on any defect in the

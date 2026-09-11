@@ -47,6 +47,12 @@ A screen carrying more than one labelled panel composes its providers through a
 new merge in `(modaliser jump-list)` that **raises** on a collision the engine
 would otherwise resolve first-wins.
 
+The same peer supplies the bounded **VisualJJ sidebar action**: open and focus
+its sidebar view, or explain why it is unavailable in this window. This is an
+explicit action, so a missing companion produces feedback even though a missing
+listing still produces no rows. The [companion-source decision](../adr/0026-vscode-parts-come-from-a-companion-extension.md)
+records the scope; decision 10 specifies the behavior.
+
 ## Decisions
 
 ### 1. The row source is a companion extension, and it reads the model
@@ -171,14 +177,14 @@ paragraph contemplated rather than the prohibited generic passthrough — and th
 extension keeps that structural rather than promised: the seam its activation
 code calls is `openWith(uri, viewType, options)`, not `executeCommand(id,
 …args)`, so there is no shape a command id could be routed through. The wire's
-method set is still three methods; ADR-0026's enumeration of the exposure is
-unchanged except that "activate a tab" now reaches one more kind of tab.
+editor activation method still takes a token rather than a command identifier.
+The separate VisualJJ method below also fixes its command internally.
 
 **Reopen if** a *diff* is ever something the human keeps on screen and wants a
 label for — that one is still out, and for the reason that has not changed:
 `vscode.diff` constructs a new comparison rather than revealing this tab.
 
-### 2. The wire protocol: one query, two notifications, and no command passthrough
+### 2. The wire protocol: one query, bounded notifications, and no command passthrough
 
 Newline-delimited JSON over a Unix-domain stream socket, one message per
 connection — the peer closing after it responds, or after it reads a message that
@@ -196,6 +202,7 @@ is:
 { "protocol": 1,
   "focused": true,
   "peer": "/Users/…/…/vscode-3f9c.sock",
+  "capabilities": ["focus-visualjj"],
   "workspace": "/Users/…/Modaliser",
   "terminals": [ {"token": 12, "name": "zsh", "cwd": "/Users/…", "active": true} ],
   "editors":   [ {"token": 13, "label": "fsm.sld", "path": "/Users/…/fsm.sld",
@@ -204,8 +211,13 @@ is:
 
 `peer` is the socket path this extension instance is listening on, and it is what
 binds every row of this reply to the window that minted it (decision 4).
-`workspace` is `null` in a window with no folder open; every other field is
-present in every reply.
+`workspace` is `null` in a window with no folder open. `capabilities` is an
+optional array of strings; its absence means no advertised optional operation.
+The other fields are present in every reply. An exact `focus-visualjj` entry
+means this active peer implements that notification and its feedback contract,
+not that VisualJJ is installed, enabled, or in sidebar mode. Unknown entries
+are ignored. A non-array or an array containing non-string values is unusable
+for capability detection, without invalidating otherwise valid listing rows.
 
 `terminals` is in `window.terminals` order. `editors` is `window.tabGroups.all`'s
 order, and within each group its own `tabs` order.
@@ -262,17 +274,27 @@ one; the extension logs its reason on its own side. This is the same bargain
 `jump-list`'s inert rows already make — the requirement is that a label activates
 its own part *or nothing*, and both halves of that are satisfied without a reply.
 
-**There is deliberately no method that runs a workbench command**, and what the
-bounded set does expose — every field of the reply above, plus the ability to
-focus a terminal or activate a tab in the focused window — is enumerated and
-accepted in ADR-0026. The spec's normative share of it: three methods, this exact
-set, and the directory holding the sockets and the pointer file is created mode
-`0700`.
+**`focus-visualjj`** is a notification with no arguments selecting a target,
+command, setting, or message. It ignores `params`; the ordinary empty-params
+request uses the existing encoder. It answers nothing on the wire. Its destination
+comes from a fresh `parts` reply advertising the capability, and its window
+checks and local explanations are specified in decision 10.
+
+**There is deliberately no caller-selected workbench command.** The complete
+method set is `parts`, `focus-terminal`, `focus-editor`, and `focus-visualjj`;
+its exposure is enumerated in the companion-source decision. The directory
+holding the sockets and the pointer file is created mode `0700`.
 
 **The reply carries a protocol version and Modaliser checks it.** Modaliser and
 the extension are installed separately and can skew. A `protocol` that is not
 the version this Modaliser understands is treated as an unreachable peer: empty
 listing, log line, no attempt to interpret fields whose meaning is not agreed.
+The optional capability adds no new meaning to an existing field, so this
+addition retains protocol 1. Older Modaliser versions ignore it and retain
+their listings. New Modaliser versions retain listings from old protocol-1
+peers but do not send an unadvertised notification. The new companion payload
+needs a new extension version so the existing installation offer can detect it;
+installed bytes alone never establish that a window serves the new capability.
 
 **The read has a per-request timeout of 200 ms, and the budget that matters is the
 whole come-to-rest.** Only `parts` waits, so a screen's exposure is
@@ -756,10 +778,11 @@ normally, with `workspace: null` and unshortened paths (decision 3). An empty
 listing there would have been a silent narrowing of the requirements rather than
 a degradation.
 
-An action has no failure path of its own to enumerate, because it has no reply:
-every refusal — stale token, wrong kind, a window that is no longer focused — is
-the peer declining to act, and what the human sees is that nothing happened
-(decision 2).
+The two token-based part actions have no client-visible failure reply: a stale
+token, wrong kind, or lost focus makes the peer decline and log (decision 2).
+The explicit VisualJJ action has a stronger feedback contract (decision 10);
+its notifications remain silent on the wire, but its peer explains an
+unavailable view locally.
 
 What the screen does about an empty listing is the screen's call, and the screen
 is the user's. A panel that renders no rows is the default; a configuration that
@@ -836,6 +859,98 @@ the one key the ban cannot cover. This is not new with the socket: the Projects
 panel's cold accessibility sweep is the same order and predates it. It is listed
 because a reader who finds the screen unresponsive under a held leader should
 recognise the mechanism rather than suspect the transport.
+
+### 10. The VisualJJ sidebar action checks and explains inside its own window
+
+`focus-visualjj` is a zero-argument Scheme operation. The user's composition
+selects its key, label, and placement; the shipped VSCode screen uses top-level
+`v` / `VisualJJ`. It is a terminal action: capture is released before it runs.
+There is no additional VSCode shortcut prerequisite and no synthetic keystroke
+or command-palette fallback.
+
+**Find one peer, then keep it.** The operation takes one fresh `parts` reading
+at the action press, using the existing pointer and query seam. It does not
+borrow either listing's per-Visit snapshot. The initiating window is the
+focused VSCode window for this action's reading. In addition to the protocol
+and `focused` checks, the accepted reply must carry a nonempty `peer` equal to
+the socket path dialed. Preserve that relation in the shared `parts` reader;
+never validate it by rereading the pointer. A malformed or mismatched peer is
+an unusable reply, not an address to follow.
+
+If the reply advertises the exact capability, send `focus-visualjj` once to
+that peer. It needs no token because its target is a fixed view. The read
+retains the 200 ms ceiling, the send retains its bounded connect/write, and
+neither waits for a workbench command or for the user to dismiss a message.
+There is no new probe on overlay entry. A pointer change, failed send, or peer
+restart never causes a retry against another window.
+
+**Pre-delivery explanations belong to Modaliser.** Use its existing asynchronous
+information dialog after capture has been released, and log the reason:
+
+| Observation | Explanation and action |
+|---|---|
+| Missing pointer, no reply, rejected focus/protocol/peer, malformed result | “VisualJJ is unavailable because Modaliser could not reach a compatible companion in the focused VSCode window. Check that the companion is enabled; after installing or updating it, restart VSCode when convenient.” No notification is sent. |
+| Valid protocol-1 reply without a usable `focus-visualjj` capability | “This VSCode window's companion does not support the VisualJJ action. Install or update Modaliser Companion if needed, then restart VSCode when convenient.” No notification is sent. |
+| Notify runner reports failure | “The VisualJJ request could not be delivered to that VSCode window. Try again with the window focused.” No retry is made. |
+
+These are reachability or active-capability statements, never claims that
+VisualJJ or the companion is absent from disk. They offer no automatic install,
+enable, restart, or settings change. A successful send says only that the
+transport accepted the request; it produces no success message.
+
+**The peer reads the live window, not installed extension directories.** On a
+`focus-visualjj` notification it performs the following bounded sequence:
+
+1. Refuse and log if its window is not focused. Do not raise a notification in
+   a window the user has left or focus another window to explain the refusal.
+2. Ask the workbench's registered command list whether `visualjj.isl.focus`
+   exists. This is a narrow boolean accessor over `commands.getCommands(true)`,
+   not a list exposed to the socket caller. After that await, check focus again.
+3. If the command is absent, show a VSCode information notification: “VisualJJ
+   sidebar is unavailable in this window. Check that VisualJJ is installed and
+   enabled for this profile or workspace.” Absence and disablement share this
+   outcome; neither is diagnosed individually. A failed availability read
+   instead says that availability could not be checked.
+4. Read `visualjj.showMainViewInPanel` through the window's effective workspace
+   configuration with **no resource or language scope**. This matches the
+   configuration context used by the view's visibility condition. A raw user
+   settings file, an arbitrary first workspace folder, or the active editor's
+   resource is not that value. Use the declared false default when unset;
+   reject an unexpected non-boolean value with an explanatory notification.
+5. If true, show: “VisualJJ is set to open in an editor panel. To use its
+   sidebar, turn off ‘VisualJJ: Show main view in panel’ in this window's
+   effective settings.” Do not execute a view command or provide a settings
+   mutation button.
+6. With focus still true and the preference false, call only
+   `visualjj.isl.focus`, with focus preservation disabled. No other asynchronous
+   work may intervene after these final checks. Never call `visualjj.open-isl`,
+   a view-move/reset command, or a Jujutsu operation. A synchronous throw or a
+   rejected command dispatch produces an unavailable notification and log if
+   the window is still focused; after focus loss, log only.
+
+Notifications are informational and have no action buttons. Do not await their
+dismissal. The extension's existing dispatcher catches failures and writes no
+reply bytes for this method, on successful and failing paths alike.
+
+Do not use `extensions.getExtension('visualjj.visualjj')` as the availability
+gate: the stable lookup is restricted to the caller's extension host, whereas
+the companion is a UI extension and VisualJJ is a workspace extension. Nor is
+`isActive=false` evidence of disablement. The workbench owns the contributed
+view command before the view has to be opened. The [command-delivery evidence](../research/visualjj-command-delivery.md)
+pins these platform facts and the effective configuration scope.
+
+**The effect still needs an editor observation.** Registration and a resolved
+command-dispatch promise do not acknowledge a visible, keyboard-focused view.
+The focus handler discards its asynchronous reveal result. The supported
+sidebar configuration is the VisualJJ view in a sidebar with its panel
+preference false; user relocation is respected, never repaired by this action.
+The peer cannot establish a third-party view's current placement or keyboard
+focus through the public extension API. A concurrent layout/configuration
+change or extension-host failure can still defeat a delivered request; there
+is no success claim, retry, or compensating focus restore. The residual
+asynchronous focus race accepted in the [peer-addressing decision](../adr/0027-vscode-window-addressed-by-pointer-acted-on-by-peer.md)
+also remains. Normal sidebar placement, stable availability, and the explicit
+unavailable cases are verified with the actual overlay in an isolated editor.
 
 ## Requirements
 
@@ -987,6 +1102,49 @@ already declares, or one of their states collides with a registered state id.
   in argument order
 
 
+### Requirement: VisualJJ opens in the initiating window or explains unavailability
+
+The VisualJJ action SHALL reveal and keyboard-focus its sidebar in the
+initiating window under the sidebar configuration above, including repeated
+use, and SHALL explain absent/disabled views and panel preference without
+changing settings, installing/enabling extensions, relocating views, invoking
+repository operations, or opening a substitute editor panel.
+
+#### Scenario: editor, terminal, hidden sidebar, and repeated use
+
+- **WHEN** the actual overlay action is invoked from an editor, from an
+  integrated terminal, with the sidebar hidden, or while VisualJJ already has
+  focus
+- **THEN** the sidebar is visible and receives keyboard focus; another editor
+  window remains unchanged, and repeat use never toggles it closed
+
+#### Scenario: VisualJJ is absent or disabled
+
+- **WHEN** either condition is effective in the initiating window
+- **THEN** its VSCode notification explains unavailability and the need to check
+  installation/enablement, with no unrelated action
+
+#### Scenario: an effective override selects an editor panel
+
+- **WHEN** the effective panel preference is true, including a workspace value
+  overriding the user value
+- **THEN** its VSCode notification explains choosing sidebar mode, the setting
+  remains true, and no editor panel is opened as a substitute
+
+#### Scenario: missing or old active companion
+
+- **WHEN** no compatible peer can be read, or it lacks the capability even
+  though a newer payload has been copied to disk
+- **THEN** Modaliser explains the reachability or active-support problem and
+  the user-controlled restart step; no speculative notification or chord fires
+
+#### Scenario: focus changes during delivery
+
+- **WHEN** the pointer changes after the read, or the peer observes loss of
+  focus before handling the request or after its asynchronous availability read
+- **THEN** no request is redirected, no focus command runs after an observed
+  loss, and no background-window notification steals focus
+
 ## Test seams
 
 One seam per new surface, each as high as it goes, and none of them reaching a
@@ -1031,6 +1189,37 @@ live VSCode.
   an assertion. Nothing in the Swift test suite reaches the extension.
 - **The shipped example config is load-tested** by the existing example-loading
   test, so a composed screen that stops composing is a red suite.
+
+**VisualJJ reuses these seams.** Canned query replies and recording notify
+runners exercise the public `focus-visualjj` operation: old/new capability
+combinations, incompatible protocol, false focus, malformed or mismatched
+peer, changed pointer, and failed send. Record its fallback messages through
+the existing dialog runner; the shell and socket paths remain inert by default.
+Assert at most one query and one send to the answering peer, no send on rejection,
+and no fallback keyboard emission. An older protocol-1 reply must still render
+both listings, and a new reply's capability must not renumber either listing.
+
+On the extension side, extend the existing `PeerEnv` seam with narrow accessors
+for the one preference, availability of the one view command, its fixed focus
+call, and informational notification. There is no generic command executor or
+configuration updater in this addition. Fakes drive absent command, panel
+preference true/false/unexpected, read/dispatch failure, and focus/preference
+changes across the asynchronous availability read. Assert the exact fixed
+command through the adapter and zero reply bytes through the socket seam,
+including failures. A malicious command/view/setting parameter can never select
+another target or side effect. No test imports a live VSCode runtime or emits a
+native keystroke.
+
+The real-editor VisualJJ matrix must use an owned testanyware clone, the changed
+Modaliser operation and composition, and the actual overlay action. Observe the
+visible row, keyboard focus with a harmless navigation key inside the webview,
+hidden-sidebar reveal, repeat use, initiating-window ownership, absent/disabled
+notifications, effective user/workspace preference overrides, and missing/old
+active companion feedback. Record editor/extension versions and evidence paths.
+Compare settings and keybindings before/after each measured action, and observe
+that no substitute editor or layout relocation appeared. An unchanged screenshot
+alone does not establish keyboard focus, and a green fake cannot establish any
+of these editor effects.
 
 **What no seam here can reach, stated so nobody mistakes a green suite for a
 working panel.** Every offline seam above asserts the *call* — which bytes went to
@@ -1116,9 +1305,10 @@ side because the check does.
   listing offers no way to focus a group as such, and does not separate them
   visually unless a renderer chooses to. Note this is narrower than the earlier
   exclusion, which was forced by the source not carrying group structure at all.
-- **Anything the extension could do but is not asked to.** Running workbench
-  commands, opening files, editing settings, reading document contents. The
-  method set is three methods, and it grows only with a reason recorded here.
+- **Anything the extension could do but is not asked to.** Running
+  caller-selected workbench commands, opening arbitrary files, editing settings, reading
+  document contents. The fixed VisualJJ focus action is the bounded addition
+  specified above; its method accepts no caller-selected command or setting.
 - **How the extension reaches a machine.** Not this spec's. ADR-0028 decides it
   and it is built: `build-app.sh` builds the extension into the app bundle, and
   Modaliser copies it into `~/.vscode/extensions` only when the user asks,

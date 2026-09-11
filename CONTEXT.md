@@ -724,19 +724,26 @@ the whole reason the source changed. Source: `apps/vscode.sld`
 
 **VSCode companion extension** — the small VSCode extension Modaliser ships
 *inside* the app (see **Companion payload**), one instance per VSCode window,
-answering three questions over a
+answering a bounded set of window operations over a
 Unix-domain socket: what is open in this window, focus this terminal, focus this
-editor. It exists because VSCode's extension API is the only surface carrying
+editor, and open/focus the VisualJJ sidebar with unavailable-view feedback.
+It exists because VSCode's extension API is the only surface carrying
 what is open *inside* a window, and its host is an ordinary Node process that
 can hold a socket (ADR-0020's transport, ADR-0026's decision). Modaliser finds the
 instance to *read* through a **last-focused pointer file** the extension itself
 writes, and then addresses every *action* to the instance that answered, whose
 socket path the reply carries — so a row can only ever reach the window it was
 drawn from (ADR-0027). _Avoid_ calling it a plugin or a server: it is a peer on an
-established transport, and its method set is bounded on purpose — three methods,
-and no way for a caller to name a workbench command (it runs exactly one itself,
-`vscode.openWith`, behind an interface that takes a resource and a view type
-rather than a command id). Source: `docs/specs/vscode-window-parts.md`.
+established transport, and its method set is bounded on purpose, with no way for
+a caller to name a workbench command. Source: `docs/specs/vscode-window-parts.md`.
+
+**VisualJJ sidebar action** — the explicit operation that opens and
+keyboard-focuses VisualJJ's sidebar view in the initiating VSCode window, or
+explains its unavailability. Distinct from VisualJJ's editor-panel mode, which
+the action never selects as a substitute. The companion's advertised support
+means its active code implements this operation; it says nothing about VisualJJ
+being installed, enabled, or configured for the sidebar. _Avoid_: treating a
+delivered request or resolved command as an acknowledgment of visible focus.
 
 **Companion payload** — the built **VSCode companion extension** as it sits
 inside `Modaliser.app`: `Contents/Resources/ModaliserCompanion/`, with its

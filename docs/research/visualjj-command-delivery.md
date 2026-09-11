@@ -76,10 +76,46 @@ integrated terminal, repeated keyboard focus, hidden sidebar, second-window,
 absent-extension, and disabled-extension cases remain required by the parent
 brief. Modaliser's pure suites were not run for this documentation-only boundary.
 
-Design the smallest operation that can explain absence, disablement, and panel
-preference in the initiating window without changing settings, installing or
-enabling VisualJJ, opening a substitute editor, or allowing arbitrary command
-passthrough. Preserve the accepted companion installation and user-controlled
-restart workflow. Then deliver the operation, example, live adoption, and full
-guest matrix together. The original acceptance contract remains in
-`visualjj-sidebar-k9`.
+The bounded design is now in the [window-parts specification](../specs/vscode-window-parts.md#10-the-visualjj-sidebar-action-checks-and-explains-inside-its-own-window)
+and the [companion-source decision](../adr/0026-vscode-parts-come-from-a-companion-extension.md).
+It adds one fixed notification, advertised by an optional active-peer
+capability; VSCode explains unavailable views and Modaliser explains missing
+delivery/support. The [peer-addressing decision](../adr/0027-vscode-window-addressed-by-pointer-acted-on-by-peer.md)
+keeps the query and action on the same peer. The retained install-and-user-restart
+flow is unchanged. Implementation, composition, live adoption, and the full
+guest matrix still belong together; this record does not establish those effects.
+
+## API checks supporting the design
+
+These are source findings against the same pinned VSCode commit, not additional
+guest results. The installed VisualJJ manifest declares `extensionKind:
+["workspace"]`; Modaliser Companion declares UI placement. Stable
+[`extensions.getExtension`](https://github.com/microsoft/vscode/blob/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/src/vs/workbench/api/common/extHost.api.impl.ts#L602-L645)
+searches the caller's host registry. Its cross-host form requires a proposed
+API. An undefined result therefore cannot safely diagnose absence from the
+window, particularly in a remote workspace. `isActive` describes activation,
+not whether a contributed view can be opened.
+
+[`commands.getCommands`](https://github.com/microsoft/vscode/blob/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/src/vs/workbench/api/common/extHostCommands.ts#L324-L332)
+asks the workbench for command registrations; its `true` argument only filters
+underscore-prefixed names, leaving `visualjj.isl.focus` visible. The design
+uses that exact registration as its availability check, without exporting the
+list. The [view-focus registration](https://github.com/microsoft/vscode/blob/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/src/vs/workbench/services/views/browser/viewsService.ts#L557-L602)
+places the view's condition on its palette menu and keybinding, rather than
+turning the handler into an unavailable-view explanation. Registration alone
+therefore still needs the panel-preference check.
+
+The [configuration context reader](https://github.com/microsoft/vscode/blob/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/src/vs/platform/contextkey/browser/contextKeyService.ts#L150-L174)
+resolves `config.visualjj.showMainViewInPanel` with an unscoped configuration
+read. The matching public configuration read supplies no URI or language
+scope; reading the active editor or first folder would ask a different
+question. The [enabled-extension filter](https://github.com/microsoft/vscode/blob/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/src/vs/workbench/services/extensions/common/abstractExtensionService.ts#L1457-L1492)
+excludes effectively disabled contributions during extension registration.
+The absent/disabled guest cases must verify the actual window after the chosen
+enablement state has taken effect; a disk-only change is not evidence of that.
+
+The registered focus command calls asynchronous `openView` without returning
+its result. Neither a successful command dispatch nor a delivered notification
+acknowledges keyboard focus. Stable sidebar placement and the required failure
+cases remain editor acceptance observations, with the existing asynchronous
+focus race documented rather than hidden behind a successful promise.

@@ -107,6 +107,24 @@ and evidence together as one working increment.
 
 ## Notes
 
+The bounded delivery design is in
+`docs/specs/vscode-window-parts.md`, decision 10, and the reconciled
+companion-source and peer-addressing ADRs. Use the capability-advertised
+`focus-visualjj` notification through the existing socket seams. The fixed
+operation takes its own fresh `parts` reading at the action press, and neither
+the example nor the live composition needs a VSCode chord. The implementation
+child owns the companion/runtime change, a new payload version, export and
+compositions, live adoption, and all editor acceptance together. The prior
+“no companion change assumed” clause was a design constraint; the measured
+keyboard-only gap and the compared alternatives now justify this bounded change.
+
+Use workbench command registration, not a host-local `getExtension` or
+`isActive`, for the exact view's availability. Read the effective unscoped
+window preference. Public APIs do not acknowledge the actual view placement
+or keyboard focus: the action respects user relocation and does not reset it;
+the normal-sidebar matrix must prove the effect. No completed overlay case is
+inferred from the design or earlier visibility control.
+
 This is the only new product increment. The operation and its only requested
 binding are not independently useful handoffs, so keep them together. The
 implementation may decompose if concrete command-delivery evidence reveals a
@@ -123,3 +141,8 @@ explanation when panel preference is true. The parent is decomposed at that
 concrete limitation: command evidence, bounded unavailable-feedback design,
 then the complete sidebar increment. The original Done when above remains
 binding; none of its overlay acceptance is waived by the evidence child.
+
+visualjj-unavailable-feedback-k12 settled the bounded companion addition and
+capability-based compatibility flow. One in-session adversarial review found
+no material defect; action-time window ownership was clarified explicitly.
+Implementation and guest acceptance remain in visualjj-sidebar-action-k13.
