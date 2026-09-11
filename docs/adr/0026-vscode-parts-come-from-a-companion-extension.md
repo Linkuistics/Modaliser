@@ -139,14 +139,16 @@ ADR-0027.
 
 - **Part actions name a token the extension minted, never an index or a path.** The
   extension allocates from a counter that is **never reset** and keeps
-  token → live object, pruned rather than replaced on each read, so a token names
-  at most one thing for its window's lifetime and stays valid for as long as that
-  thing does. An action whose token has gone stale does nothing. This is the same
-  invariant, and the same reasoning, that the accessibility design reached for its
-  element handles: the row and what it does come from one snapshot and cannot
-  disagree, and a target that has gone away yields no action rather than the wrong
-  one. A token is scoped to the peer that minted it and is not an address on its
-  own — ADR-0027.
+  terminal objects and immutable editor selectors behind those tokens. An editor
+  selector captures the originating group, strip index and exact label; the
+  original Tab is retained separately for conditional cleanup. Unchanged reads
+  reuse tokens, while changed selectors mint new ones and obsolete entries may
+  be pruned. An activation checks the current saved slot/name, accepting a
+  same-name replacement under the best-effort contract; cleanup still requires
+  the original Tab. A token is never rebound, but need not remain valid for the
+  lifetime of a moved or renamed tab. A token is scoped to the peer that minted
+  it and is not an address on its own — the
+  [peer-addressing decision](0027-vscode-window-addressed-by-pointer-acted-on-by-peer.md).
 
 - **The VisualJJ action is fixed and explains its unavailable cases.** A
   [verified view-focus experiment](../research/visualjj-command-delivery.md)

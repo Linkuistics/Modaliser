@@ -70,3 +70,44 @@ real-editor acceptance. Native traversal may focus intervening tabs, restore
 group geometry, and normalize transient previews when previews are disabled.
 Ordinary preview preservation, final target/group selection and actual keyboard
 focus must be checked in the owned testanyware clone.
+
+## Decisions (running log)
+
+- Follow the approved contract without reopening design: first replace token and
+  listing expectations, then exercise the production navigation adapter with inert
+  services, wire dispatch, and reconcile consumers. Keep one task commit including
+  retirement. Graph startup remains unavailable (unverified active generation);
+  discovery uses direct source reads.
+- Editor entries retain the original Tab for cleanup and a frozen selector for
+  activation. A changed selector prunes the old entry and mints a new token; an
+  unchanged two-panel read reuses it. No wire change is needed.
+- The adapter owns one pending native command and one latest waiting request.
+  Superseding a request cancels further traversal/event waiting, never the await
+  of an already issued native command. A 100 ms post-command observation window
+  accommodates delayed API events; observed window focus loss is latched for the
+  traversal. Command choices were re-read in official 1.136.0 editorActions.ts.
+- The one bounded reviewer found a valid queued-request focus-loss gap: focus
+  lost and regained while an older native command was pending was forgotten by
+  the waiting request. A regression reproduced three commands where only the
+  already-issued one was allowed. Track focus from enqueue through settlement,
+  disposing listeners for replaced waiters and completed requests. This specific
+  fix is covered by the executable seam; no second review is needed. The reviewer
+  reported no other actionable findings in the bounded adapter/token review.
+
+## Verification
+
+- `npm test` in `vscode-extension`: 134 tests passed, including all input kinds
+  through dispatch, immutable tokens, native navigation and cleanup regressions.
+- `swift test --filter 'ModaliserAppsVscode|ModaliserVscodeGrove'`: 104 tests in
+  seven suites passed. Current pathless editor tokens and same-named terminal
+  rows keep independent actions; older protocol-1 null-token rows remain inert.
+- Digests before and after matched for Sources, Tests, scripts, docs, Swift
+  manifests/dependency checkouts, extension source/tests/manifests and installed
+  Node dependencies. Test/build outputs were excluded from the source digest.
+- In a scratch copy of compiled output, replacing the native-command await
+  with a timeout race made the pending-command/latest-request test fail on early
+  settlement. Production output was not modified. The three original listing
+  regressions and fourteen dispatch regressions were also observed failing before
+  their implementations; queued focus loss failed before its fix.
+- Delivery handoff is recorded in all-editor-delivery-k18. No GUI or installation
+  action was performed; keyboard focus and native preview effects remain there.

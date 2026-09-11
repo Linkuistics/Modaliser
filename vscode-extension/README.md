@@ -61,8 +61,8 @@ therefore leaves no trace on the wire — the **Modaliser Companion** output
 channel is where a refused press says why.
 
 An action is refused, silently, when this window is not focused, when the
-token names nothing, when it names a part that has since closed, or when it
-names the other kind of part.
+token names nothing, when its saved editor group/slot/name no longer matches, when its terminal
+object has closed, or when it names the other kind of part.
 
 `close-editor-if-missing` additionally requires a clean local `file` text or
 custom tab. It checks the live backing URI with `workspace.fs.stat` and closes
@@ -108,18 +108,28 @@ Everything with behaviour in it is written against the `PeerEnv` interface in
 module that imports `vscode` at runtime. That is what makes the tests worth
 having, so keep decisions out of `extension.ts`.
 
+Editor rows include every input kind and editor-grid terminals. Their tokens
+retain the originating group, strip index and exact label from listing time.
+Activation refuses a missing or renamed slot and accepts a same-name replacement;
+cleanup still requires the original Tab. Changed selectors get new tokens.
+
 The tab-kind classifier takes the `vscode` namespace as an *argument* for the
 same reason: the kinds are runtime classes, `instanceof` is the only way to
-tell them apart, and importing the module would have made the per-kind
-activation table — the part of this design most likely to be wrong — the one
-part no test could reach.
+tell them apart. Classification supplies optional display paths and cleanup
+eligibility; it does not gate activation.
 
-**What no test here can reach.** Every test asserts the *call*; none asserts
-the *effect*, because the effect is VSCode's. Two cases have to be driven by
-hand against a real window, because a fake passes them and a real window can
-fail them: the same file open in two editor groups with the groups reordered
-(each row must activate its own tab), and a preview tab that is already active
-(pressing its label must change nothing, not pin it).
+The production editor adapter uses bounded native group and tab navigation. It
+awaits each command, then allows up to 100 ms for API events to reflect progress.
+Only the latest waiting request is kept; it takes over after an already-issued
+command settles. Native traversal can focus intermediate tabs. It does not reopen
+resources or deliberately move/pin tabs.
+
+Inert tests cover selector checks, sequencing, failure and call routing. Real
+keyboard focus, ordinary previews, group geometry and all editor providers need
+an owned testanyware clone. See the acceptance matrix in
+[the window-parts spec](../docs/specs/vscode-window-parts.md). Never run those
+checks against the user's desktop. The all-editor delivery leaf owns the new
+companion version, build, installation and user-controlled restart.
 
 ## VisualJJ sidebar action
 

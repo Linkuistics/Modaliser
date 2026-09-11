@@ -52,10 +52,8 @@ export interface TerminalRow {
 }
 
 export interface EditorRow {
-  /** Null for a tab of a kind with no specified, identity-preserving
-   *  activation (decision 1's table). The row is still listed and still
-   *  consumes its jump label, so an unfocusable tab cannot renumber the labels
-   *  below it. */
+  /** Current peers mint tokens for every editor kind. Null remains readable
+   *  for older protocol-1 peers whose rows did not all support activation. */
   readonly token: number | null;
   /** `Tab.label`. */
   readonly label: string;

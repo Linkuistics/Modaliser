@@ -19,7 +19,7 @@ import Testing
 /// **The fixture carries the awkward rows on purpose.** Written with happy
 /// rows only, an implementation that ignored every rule in decision 1 would
 /// pass everything here. So it holds: a terminal with no `cwd`, an editor tab
-/// with `token: null` (the inert kind), tabs in two different groups, and a
+/// with `token: null` (an older protocol-1 peer), tabs in two different groups, and a
 /// path that does not lie under the workspace. The `focused: false` and
 /// `workspace: null` cases get fixtures of their own — the first is the one
 /// most likely to be left out, because it is the only one whose correct
@@ -28,10 +28,8 @@ import Testing
 /// **What no seam here can reach.** Every assertion below is about the *call*
 /// — which bytes went to which peer, which target a label was lowered onto —
 /// and none is about the *effect*, because the effect is VSCode's. The
-/// per-kind activation table lives in the extension and is tested in its own
-/// project; the two cases a fake passes and a real window fails (one file open
-/// in two editor groups after a reorder, and an already-active preview tab)
-/// are driven by hand and are in this leaf's `Done when`.
+/// native navigation adapter lives in the extension and is tested there. Real
+/// keyboard focus and native preview effects require an owned testanyware clone.
 @Suite("(modaliser apps vscode) part panels")
 struct ModaliserAppsVscodePartPanelsTests {
 
@@ -178,7 +176,7 @@ struct ModaliserAppsVscodePartPanelsTests {
               """) == .true)
     }
 
-    /// A tab of a kind with no specified activation arrives with `token: null`
+    /// An older protocol-1 peer may send `token: null` for some editor kinds
     /// and is **listed**, marked inert. Omitting it would make the panel
     /// disagree with the tab strip the human is looking at, and would renumber
     /// every label below it.
@@ -192,6 +190,34 @@ struct ModaliserAppsVscodePartPanelsTests {
         #expect(try engine.evaluate("(alist-ref (caddr E) 'token)") == .false)
         // And the rows that do have tokens are not inert.
         #expect(try engine.evaluate("(alist-ref (car E) 'inert)") == .false)
+    }
+
+    /// Current peers give pathless editors tokens too. An editor-grid terminal
+    /// and a panel terminal can have the same name without sharing identity.
+    @Test func aPathlessEditorAndSameNamedTerminalKeepIndependentActions() throws {
+        let engine = try loaded()
+        let reply = Self.partsReply.replacingOccurrences(
+            of: #""token":null,"label":"Release Notes""#,
+            with: #""token":5,"label":"zsh""#)
+        try bindParts(engine, reply)
+        try engine.evaluate("""
+          (define E (caddr (code:editor-rows PARTS)))
+          (define T (car (code:terminal-rows PARTS)))
+          (define sent '())
+          (code:current-vscode-notify-runner
+            (lambda (peer method params)
+              (set! sent (cons (list peer method (cdr (assoc "token" params))) sent)) #t))
+          (code:focus-editor-tab! E)
+          (code:focus-terminal! T)
+          """)
+        #expect(try engine.evaluate("(alist-ref E 'inert)") == .false)
+        #expect(try engine.evaluate("(equal? (alist-ref E 'text) (alist-ref T 'text))") == .true)
+        #expect(
+            try engine.evaluate("""
+              (equal? sent
+                (list (list (json-ref PARTS "peer") "focus-terminal" 1)
+                      (list (json-ref PARTS "peer") "focus-editor" 5)))
+              """) == .true)
     }
 
     /// An inert row earns no edge and no state, and **renumbers nothing**:

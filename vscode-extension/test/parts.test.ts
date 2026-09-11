@@ -53,7 +53,7 @@ describe("parts", () => {
     );
   });
 
-  it("mints a token for the three actionable kinds and null for the rest", () => {
+  it("mints a token for every input kind", () => {
     const env = new FakeEnv();
     const group = env.group(1);
     group.add(textTab("fsm.sld", "/p/fsm.sld"));
@@ -94,7 +94,7 @@ describe("parts", () => {
     );
     assert.deepEqual(
       reply.editors.map((e) => e.token !== null),
-      [true, true, true, false, false, false, false],
+      [true, true, true, true, true, true, true],
     );
     // `path` follows the URI: the diff kinds carry two and therefore report
     // none, and a webview has no resource of any kind.
@@ -104,7 +104,7 @@ describe("parts", () => {
     );
   });
 
-  it("excludes a terminal dragged into the editor grid from the editors", () => {
+  it("lists editor-grid terminals independently of same-named terminal rows", () => {
     const env = new FakeEnv();
     const group = env.group(1);
     group.add(textTab("fsm.sld", "/p/fsm.sld"));
@@ -112,9 +112,8 @@ describe("parts", () => {
     env.terminal("zsh");
 
     const reply = buildParts(env, new TokenRegistry());
-    // One thing, one row, one label — it is already in the terminal listing,
-    // where the action works.
-    assert.deepEqual(reply.editors.map((e) => e.label), ["fsm.sld"]);
+    // Names cannot join two independent API surfaces.
+    assert.deepEqual(reply.editors.map((e) => e.label), ["fsm.sld", "zsh"]);
     assert.deepEqual(reply.terminals.map((t) => t.name), ["zsh"]);
   });
 

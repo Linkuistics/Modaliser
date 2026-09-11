@@ -132,3 +132,15 @@ describe("close-editor-if-missing through dispatch", () => {
     }
   });
 });
+
+it("an old cleanup token never closes a same-name replacement accepted by activation", async () => {
+  const { env, tab, registry, send } = setup();
+  const token = buildParts(env, registry).editors[0]!.token;
+  tab.group.remove(tab);
+  const replacement = tab.group.add(new FakeTab(tab.label, tab.input));
+  await dispatch(env, registry, JSON.stringify({ method: "focus-editor", params: { token } }));
+  assert.equal(replacement.isActive, true);
+  await send();
+  assert.deepEqual(env.stats, []);
+  assert.deepEqual(env.closes, []);
+});

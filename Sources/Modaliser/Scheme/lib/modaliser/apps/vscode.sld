@@ -1476,15 +1476,10 @@
     ;; PARTS → Editor targets, in `tabGroups.all` order and within each
     ;; group its own `tabs` order. Pure.
     ;;
-    ;; The peer has already dropped a terminal dragged into the editor
-    ;; grid from this list — it is a terminal, listed once, in the
-    ;; terminal listing, where the action works — so there is no
-    ;; filtering to do here. What DOES arrive is the inert row: a tab of
-    ;; a kind with no specified, identity-preserving activation carries
-    ;; `token: null` (spec decision 1). It is listed, it consumes its
-    ;; label, and it has no action — so an unfocusable tab cannot
-    ;; renumber the labels below it, and the panel cannot disagree with
-    ;; the tab strip the human is looking at.
+    ;; Current peers include every input kind, including editor-grid terminals.
+    ;; The terminal listing remains independent: names cannot join the two API
+    ;; surfaces. Older protocol-1 peers may still send token:null; keep those
+    ;; rows inert without renumbering later labels.
     ;;
     ;; The detail is the WHOLE workspace-relative path, not its
     ;; directory half. `Tab.label` is usually the basename but VSCode

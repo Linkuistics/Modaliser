@@ -38,3 +38,25 @@ universal no-substitute criterion. A saved slot/name mismatch stops; same-name
 replacement is a match. Verify a tab already selected from a terminal-panel
 starting focus, editor-grid terminals in both listings, and an unknown-kind case
 only when a real fixture is available (keep fake-only coverage labelled).
+
+## Implementation handoff
+
+all-tab-dispatch-k21 implements `vscode-extension/src/editorActivation.ts`, bound
+by `extension.ts` and exercised unchanged with inert services. `focus-editor`
+now resolves immutable selectors stored beside the original cleanup Tab. Every
+input kind receives a token, including terminal tabs; terminal rows remain
+independent. An unchanged second `parts` call reuses tokens; changed selectors
+are pruned and reminted. Old cleanup tokens never close same-name replacements.
+
+The adapter uses group-local next/previous tab navigation, traverses group
+identities using next-group navigation, and explicitly focuses already-selected
+tabs. It keeps one native command pending and the latest waiting request. A
+100 ms observation window starts only after command settlement; neither events
+nor that timeout release a pending load. Focus loss from enqueue onward cancels
+further work even if focus returns before the request reaches the worker.
+
+The manifest still carries 1.3.0 because this leaf owns the fresh delivery
+identity. No changed bytes were installed and no GUI was driven by k21. Measure
+traversal latency and whether real API updates fit the observation window, in
+addition to the existing matrix. Terminal-panel keyboard focus, native previews,
+provider loading and auxiliary/group geometry remain real-editor evidence needs.

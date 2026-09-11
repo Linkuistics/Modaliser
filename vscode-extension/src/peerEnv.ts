@@ -36,9 +36,14 @@ export interface TabLike {
   readonly isActive: boolean;
   readonly isDirty: boolean;
   readonly isPreview: boolean;
-  /** A LIVE reference, not a recorded column. `group.viewColumn` is read
-   *  through this at activation time; see `actions.ts` for why. */
+  /** Current owning group, also captured by editor selectors at listing time. */
   readonly group: TabGroupLike;
+}
+
+export interface EditorSelector {
+  readonly group: TabGroupLike;
+  readonly index: number;
+  readonly name: string;
 }
 
 export interface PeerEnv {
@@ -65,24 +70,7 @@ export interface PeerEnv {
   isFileNotFound(error: unknown): boolean;
   closeTab(tab: TabLike, preserveFocus: boolean): Promise<boolean>;
 
-  showTextDocument(
-    uri: unknown,
-    options: { viewColumn: number; preview: boolean },
-  ): Promise<unknown>;
-  openNotebookDocument(uri: unknown): Promise<unknown>;
-  /** `vscode.openWith`, and NOT a general `executeCommand`. Narrowing the
-   *  seam to the one operation is what keeps "no method runs a workbench
-   *  command" structural rather than a promise: there is no shape here that
-   *  another method could route an arbitrary command id through. */
-  openWith(
-    uri: unknown,
-    viewType: string,
-    options: { viewColumn: number; preview: boolean },
-  ): Promise<unknown>;
-  showNotebookDocument(
-    document: unknown,
-    options: { viewColumn: number; preview: boolean },
-  ): Promise<unknown>;
+  activateEditor(selector: EditorSelector): Promise<void>;
 
   /** A refusal is silent on the wire, so this log is the only trace a refused
    *  press leaves anywhere (ADR-0027). */

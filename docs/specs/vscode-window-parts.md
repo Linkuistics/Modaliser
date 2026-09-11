@@ -1154,6 +1154,9 @@ Hold native navigation promises pending to test one-command sequencing and the
 latest waiting request. Exercise delayed API updates, command rejection, lack
 of progress, and an observed focus loss before a further command. A pending
 command remains pending even if the tab becomes active or a local wait expires.
+The adapter's post-command event window is 100 ms. Window focus loss is tracked
+from request enqueue through settlement, so a waiting request also stops after
+an observed loss, even if focus returns before the preceding command completes.
 Do not recreate the obsolete notebook open-then-show path solely to retain its
 tests; carry its useful await-boundary cases to the native navigation seam.
 

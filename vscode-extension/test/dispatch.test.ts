@@ -48,7 +48,8 @@ describe("dispatch", () => {
     const token = buildParts(env, registry).editors[0]!.token;
 
     assert.equal(await dispatch(env, registry, line("focus-editor", { token })), null);
-    assert.equal(env.showTextCalls.length, 1);
+    assert.equal(env.groups[0]!.tabs[0]!.isActive, true);
+    assert.equal(env.navigation.keyboardFocus, "editor");
   });
 
   it("stays silent on a refused notification too", async () => {
@@ -63,7 +64,7 @@ describe("dispatch", () => {
     const env = new FakeEnv();
     const registry = new TokenRegistry();
     assert.equal(await dispatch(env, registry, JSON.stringify({ id: 1, method: "focus-editor" })), null);
-    assert.equal(env.showTextCalls.length, 0);
+    assert.deepEqual(env.navigation.calls, []);
   });
 
   it("answers an unknown method with an error rather than a timeout", async () => {

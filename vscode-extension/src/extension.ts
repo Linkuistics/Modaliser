@@ -35,6 +35,7 @@ import { realPointerFs, writePointer } from "./pointer";
 import { TokenRegistry } from "./registry";
 import { createServer } from "./server";
 import { realSweepDeps, sweepRefusedSockets } from "./sweep";
+import { editorActivationAdapter } from "./editorActivation";
 import { visualjjAdapter } from "./visualjjAdapter";
 import { classifyTabInput } from "./tabKind";
 
@@ -53,6 +54,7 @@ function makeEnv(peer: string, log: (message: string) => void): PeerEnv {
       vscode.window.activeTerminal as unknown as TerminalLike | undefined,
     workspace: () => vscode.workspace.workspaceFolders?.[0]?.uri.fsPath ?? null,
     ...visualjjAdapter(vscode, log),
+    ...editorActivationAdapter(vscode, log),
     // The classifier is handed the real namespace here and fakes in the
     // tests; see tabKind.ts for why the table is injected rather than
     // imported.
@@ -65,38 +67,6 @@ function makeEnv(peer: string, log: (message: string) => void): PeerEnv {
     // https://github.com/microsoft/vscode/blob/1.136.0/src/vscode-dts/vscode.d.ts#L18133-L18142
     closeTab: (tab, preserveFocus) =>
       Promise.resolve(vscode.window.tabGroups.close(tab as vscode.Tab, preserveFocus)),
-    showTextDocument: (uri, options) =>
-      Promise.resolve(
-        vscode.window.showTextDocument(uri as vscode.Uri, {
-          viewColumn: options.viewColumn as vscode.ViewColumn,
-          preview: options.preview,
-        }),
-      ),
-    openNotebookDocument: (uri) =>
-      Promise.resolve(vscode.workspace.openNotebookDocument(uri as vscode.Uri)),
-    // The fixed custom-editor command, named here and nowhere
-    // else. Read out of the shipped registration rather than documentation:
-    // `vscode.openWith(resource, viewId, columnOrOptions)` takes the same
-    // `TextDocumentShowOptions` object `showTextDocument` does.
-    openWith: (uri, viewType, options) =>
-      Promise.resolve(
-        vscode.commands.executeCommand("vscode.openWith", uri, viewType, {
-          viewColumn: options.viewColumn as vscode.ViewColumn,
-          preview: options.preview,
-        }),
-      ),
-    // Explicit preview preserves the tab instead of using the workbench default.
-    // https://github.com/microsoft/vscode/blob/1.136.0/src/vscode-dts/vscode.d.ts#L886-L912
-    showNotebookDocument: (document, options) =>
-      Promise.resolve(
-        vscode.window.showNotebookDocument(
-          document as vscode.NotebookDocument,
-          {
-            viewColumn: options.viewColumn as vscode.ViewColumn,
-            preview: options.preview,
-          },
-        ),
-      ),
     log,
   };
 }

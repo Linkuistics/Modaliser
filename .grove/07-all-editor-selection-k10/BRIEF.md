@@ -60,4 +60,19 @@ finding the editors and then acting on that information," followed by
 just stop." This replaces the earlier universal no-substitute requirement.
 The contract is now in `docs/specs/vscode-window-parts.md`; its fixed native
 group-local navigation also handles duplicate resources without the indexed
-command's editor-service redirection. Implementation and delivery remain live.
+command's editor-service redirection. Implementation is recorded below; delivery
+remains live.
+
+## Activation implementation
+
+all-tab-activation-k17 is complete: source investigation, approved contract and
+all-tab-dispatch-k21 supply the all-type native adapter, immutable selectors,
+cleanup protections, updated consumers and automated checks (134 extension and
+104 VSCode-related Swift tests). `editorActivation.ts` is bound by `extension.ts`;
+the inert tests exercise that same adapter. Observed focus loss cancels active
+and waiting requests, and a pending command never yields the worker on timeout.
+
+The remaining work is all-editor-delivery-k18: its body carries the adapter and
+100 ms post-command observation-window details for real-editor acceptance. It
+owns the fresh companion version and retained installation flow. The manifest
+has not been bumped and no changed bytes have been installed by k21.

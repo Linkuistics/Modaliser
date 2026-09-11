@@ -66,7 +66,7 @@ describe("the token registry", () => {
     );
   });
 
-  it("keys on object identity, so a moved tab keeps its token", () => {
+  it("mints a new token when a listed tab moves to another group", () => {
     const env = new FakeEnv();
     const registry = new TokenRegistry();
     const left = env.group(1);
@@ -78,11 +78,8 @@ describe("the token registry", () => {
     right.add(tab);
     const after = buildParts(env, registry).editors[0]!.token;
 
-    // This is the stated assumption in registry.ts's header made visible: the
-    // host memoises each API `Tab` and reuses the wrapper across a structural
-    // change. If a future VSCode re-materialises them, THIS is the test that
-    // fails, rather than a label quietly going inert in the second panel.
-    assert.equal(after, before);
+    assert.notEqual(after, before);
+    assert.equal(registry.lookup(before, "editor"), undefined);
     assert.equal(registry.size, 1);
   });
 
@@ -115,3 +112,27 @@ describe("the token registry", () => {
     }
   });
 });
+
+for (const mutation of ["index", "name", "input", "column", "preview"] as const) {
+  it(`keeps token meaning immutable across a ${mutation} change`, () => {
+    const env = new FakeEnv();
+    const group = env.group(1);
+    const tab = group.add(textTab("saved", "/p/a"));
+    group.add(textTab("other", "/p/b"));
+    const registry = new TokenRegistry();
+    const token = buildParts(env, registry).editors[0]!.token;
+    const selector = registry.editorSelector(token)!;
+    if (mutation === "index") group.tabs.reverse();
+    if (mutation === "name") tab.label = "new";
+    if (mutation === "input") tab.input = { refreshed: true };
+    if (mutation === "column") group.viewColumn = 7;
+    if (mutation === "preview") tab.isPreview = true;
+    const rows = buildParts(env, registry).editors;
+    assert.deepEqual(selector, { group, index: 0, name: "saved" });
+    assert.equal(Object.isFrozen(selector), true);
+    const changed = mutation === "index" || mutation === "name";
+    const next = rows.find((row) => row.label === tab.label)!.token;
+    assert.equal(next === token, !changed);
+    assert.equal(registry.lookup(token, "editor"), changed ? undefined : tab);
+  });
+}

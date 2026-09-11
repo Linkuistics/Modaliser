@@ -5,7 +5,7 @@ import type { PeerEnv, TabLike, TerminalLike } from "./peerEnv";
 import type { EditorRow, PartsResult, TerminalRow } from "./protocol";
 import { METHOD_FOCUS_VISUALJJ, PROTOCOL_VERSION } from "./protocol";
 import type { TokenRegistry } from "./registry";
-import { ACTIONABLE_TAB_KINDS, isTerminalTab, tabPath } from "./tabKind";
+import { tabPath } from "./tabKind";
 
 /** Every tab of every group, flattened in `tabGroups.all` order and, within
  *  each group, its own `tabs` order. */
@@ -21,7 +21,8 @@ function allTabs(groups: readonly { readonly tabs: readonly TabLike[] }[]): TabL
 
 export function buildParts(env: PeerEnv, registry: TokenRegistry): PartsResult {
   const terminals = env.terminals();
-  const tabs = allTabs(env.tabGroups());
+  const groups = env.tabGroups();
+  const tabs = allTabs(groups);
 
   // Prune before minting. The map then holds only objects this window still
   // has — and, crucially, every OTHER live object keeps the token it already
@@ -41,27 +42,18 @@ export function buildParts(env: PeerEnv, registry: TokenRegistry): PartsResult {
   );
 
   const editorRows: EditorRow[] = [];
-  for (const tab of tabs) {
-    const kind = env.classify(tab.input);
-    // A terminal in the editor grid is a terminal, not an editor: it is
-    // already a row in the listing above, where the action works.
-    if (isTerminalTab(kind)) {
-      continue;
+  for (const group of groups) {
+    for (const [index, tab] of group.tabs.entries()) {
+      const kind = env.classify(tab.input);
+      editorRows.push({
+        token: registry.tokenFor(tab, "editor", { group, index, name: tab.label }),
+        label: tab.label,
+        path: tabPath(kind, tab.input),
+        active: tab.isActive,
+        dirty: tab.isDirty,
+        group: tab.group.viewColumn,
+      });
     }
-    editorRows.push({
-      // A kind with no specified activation is LISTED and gets no token. It
-      // still renders and still consumes its jump label, so it cannot
-      // renumber the labels below it, and the panel cannot disagree with the
-      // tab strip the human is looking at.
-      token: ACTIONABLE_TAB_KINDS.has(kind)
-        ? registry.tokenFor(tab, "editor")
-        : null,
-      label: tab.label,
-      path: tabPath(kind, tab.input),
-      active: tab.isActive,
-      dirty: tab.isDirty,
-      group: tab.group.viewColumn,
-    });
   }
 
   return {

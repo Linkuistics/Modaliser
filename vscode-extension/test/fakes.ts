@@ -13,6 +13,8 @@
 
 import type { TabGroupLike, TabLike, TerminalLike } from "../src/peerEnv";
 import type { PeerEnv } from "../src/peerEnv";
+import { editorActivationAdapter } from "../src/editorActivation";
+import { FakeNavigation } from "./navigationFake";
 import { classifyTabInput } from "../src/tabKind";
 
 export class TabInputText {
@@ -95,18 +97,12 @@ export class FakeTab implements TabLike {
   group!: FakeTabGroup;
   isPinned = true;
   constructor(
-    readonly label: string,
+    public label: string,
     public input: unknown,
     public isActive = false,
     public isDirty = false,
     public isPreview = false,
   ) {}
-}
-
-export interface ShowTextCall {
-  uri: unknown;
-  viewColumn: number;
-  preview: boolean;
 }
 
 /** A `PeerEnv` over mutable fakes, recording every activation. */
@@ -118,15 +114,8 @@ export class FakeEnv implements PeerEnv {
   activeTerminalRef: FakeTerminal | undefined;
   workspacePath: string | null = "/Users/someone/Project";
 
-  readonly showTextCalls: ShowTextCall[] = [];
-  readonly openNotebookCalls: unknown[] = [];
-  readonly openWithCalls: {
-    uri: unknown;
-    viewType: string;
-    viewColumn: number;
-    preview: boolean;
-  }[] = [];
-  readonly showNotebookCalls: { document: unknown; viewColumn: number; preview: boolean }[] = [];
+  readonly navigation = new FakeNavigation(this);
+  readonly activateEditor = editorActivationAdapter(this.navigation, (message) => this.log(message)).activateEditor;
   readonly logs: string[] = [];
 
   focused(): boolean {
@@ -150,32 +139,6 @@ export class FakeEnv implements PeerEnv {
   inform(_message: string): void {}
   classify(input: unknown) {
     return classifyTabInput(FakeVscode, input);
-  }
-  async showTextDocument(
-    uri: unknown,
-    options: { viewColumn: number; preview: boolean },
-  ): Promise<unknown> {
-    this.showTextCalls.push({ uri, ...options });
-    return {};
-  }
-  async openNotebookDocument(uri: unknown): Promise<unknown> {
-    this.openNotebookCalls.push(uri);
-    return { notebook: uri };
-  }
-  async openWith(
-    uri: unknown,
-    viewType: string,
-    options: { viewColumn: number; preview: boolean },
-  ): Promise<unknown> {
-    this.openWithCalls.push({ uri, viewType, ...options });
-    return {};
-  }
-  async showNotebookDocument(
-    document: unknown,
-    options: { viewColumn: number; preview: boolean },
-  ): Promise<unknown> {
-    this.showNotebookCalls.push({ document, ...options });
-    return {};
   }
   log(message: string): void {
     this.logs.push(message);
