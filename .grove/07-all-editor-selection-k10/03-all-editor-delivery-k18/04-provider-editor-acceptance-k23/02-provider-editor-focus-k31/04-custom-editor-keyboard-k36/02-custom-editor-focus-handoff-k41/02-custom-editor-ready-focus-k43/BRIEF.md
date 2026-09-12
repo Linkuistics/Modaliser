@@ -94,3 +94,11 @@ effective action through the overlay, including binding and bounded completion.
 It adds a planning leaf only after that design is concrete. The original goal
 and acceptance criteria above remain this node's obligations; k44 is not a
 custom-editor acceptance pass. The owned `custom-ready-k43` clone is stopped.
+
+Within k45, k46 establishes native image target/action controls: setting the
+image web area's `AXFocused` restores trusted Space scrolling in hidden and
+recreated failures without changing zoom. The setter's immediate read can remain
+false. The native target lives outside the group subtree, and no companion
+peer/group binding or automatic overlay handoff is established. See
+`docs/research/custom-image-native-target.md`. k45 remains live with
+`custom-image-peer-handoff-k47`; the owned `custom-native-k45` clone is stopped.

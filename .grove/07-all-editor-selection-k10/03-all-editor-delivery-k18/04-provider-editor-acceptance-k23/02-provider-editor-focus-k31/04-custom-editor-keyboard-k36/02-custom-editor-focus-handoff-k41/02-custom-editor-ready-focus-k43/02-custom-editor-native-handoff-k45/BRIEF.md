@@ -1,4 +1,4 @@
-# custom-editor-native-handoff-k45
+# custom-editor-native-handoff-k45 — brief
 
 
 ## Goal
@@ -54,3 +54,36 @@ Preserve Integrated Browser's passing page-reading controls and notebook-diff's
 separate out-of-scope cell-focus remedy. k44's `custom-ready-k43` clone is stopped;
 create and explicitly pin a new owned clone. The existing k22 app archive and
 k41 fixture archive, original companion hash and guest setup recipe are retained.
+
+## Decisions (running log)
+
+- Own and explicitly pin TestAnyware clone `custom-native-k45`. Reuse the
+  immutable k22 app and k41 original companion fixtures for native controls.
+  Graph startup fails with the incompatible active-generation diagnostic;
+  no project, generation or coverage is established. Use bounded source reads
+  without stopping other sessions.
+- Compare native accessibility focus and targeted pointer actions using the
+  diagnosed input-destination probe. Immediate pre/post-navigation focus is
+  already disproved as a reliable remedy. Any earned handoff must demonstrate
+  actual-overlay delivery and preserve image zoom/content. The existing inert
+  activation seam owns later sequencing verification; a formal model cannot
+  establish native image key delivery.
+- Electron's native accessibility activation exposes an `Image Preview`
+  `AXWebArea` and its image. Activation alone does not repair the next hidden
+  overlay selection. Setting that web area's `AXFocused` restores trusted Space
+  delivery and 441 pixels of scrolling in the first hidden-image control,
+  without changing zoom. The setter returns success before its immediate
+  focused read changes. This is a separately invoked native control, not an
+  automatic overlay handoff. The native webview is outside the tab-group
+  subtree; its title alone establishes neither peer nor group identity.
+
+## Decomposition
+
+Native target/action verification and the cross-peer handoff are separate
+evidence needs: the native webview is outside the group subtree, while the
+companion holds the accepted saved selector. `custom-image-native-target-k46`
+finishes the native action controls and their current-spec boundary.
+`custom-image-peer-handoff-k47` owns the supported join and automatic
+actual-overlay delivery, then implementation planning once earned. This node
+retains every original completion condition above; a native control does not
+complete custom-editor acceptance.

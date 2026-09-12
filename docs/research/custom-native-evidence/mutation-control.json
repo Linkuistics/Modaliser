@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "controls": [
+    {
+      "name": "hidden-self-after-runtime.json",
+      "rejectedFor": "unexpected trusted Space count in image"
+    },
+    {
+      "name": "hidden-self-after-runtime.json",
+      "rejectedFor": "trusted Space target must be BODY"
+    },
+    {
+      "name": "recreated-self-repeat-ax-read.json",
+      "rejectedFor": "later native focus not observed"
+    },
+    {
+      "name": "hidden-self-ax-action.json",
+      "rejectedFor": "stale native action record"
+    },
+    {
+      "name": "hidden-self-before-tabs.json",
+      "rejectedFor": "wrong initial selected tab"
+    },
+    {
+      "name": "hidden-self-selected-runtime.json",
+      "rejectedFor": "misclassified restoration control"
+    },
+    {
+      "name": "hidden-self-ax-command.json",
+      "rejectedFor": "unexpected native launcher outcome"
+    },
+    {
+      "name": "hidden-self-after-runtime.json",
+      "rejectedFor": "'2' !== '1'"
+    },
+    {
+      "name": "hidden-self-ax-action.json",
+      "rejectedFor": "wrong native action window"
+    },
+    {
+      "name": "recreated-self-repeat-ax-read.json",
+      "rejectedFor": "wrong native read window"
+    },
+    {
+      "name": "recreated-self-repeat-ax-read.json",
+      "rejectedFor": "required native focus reading missing"
+    },
+    {
+      "name": "hidden-self-*-parts.json",
+      "rejectedFor": "wrong fixture selectors"
+    }
+  ]
+}

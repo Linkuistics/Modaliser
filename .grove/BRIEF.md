@@ -77,6 +77,16 @@ the overlay. See `docs/research/custom-editor-input-targeting.md`. No custom
 remedy is adopted. The owned k41/k43 clones are stopped, and production source
 and host installations remain unchanged.
 
+k46 establishes an effective native image focus control: setting the image web
+area's `AXFocused` restores trusted Space scrolling in observed hidden and
+recreated failures with zoom unchanged. This is not automatic overlay delivery.
+The exposed webview is outside the native group subtree, so k45 remains live
+with `custom-image-peer-handoff-k47` for originating peer/window/group binding
+and the bounded handoff. See `docs/research/custom-image-native-target.md` for
+the controls, delayed focus observation and launcher-timeout qualifications.
+The owned k45 clone is stopped; no production remedy or host installation is
+claimed.
+
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
 text/notebook/custom-only restriction from the installed companion. Source

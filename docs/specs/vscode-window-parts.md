@@ -219,6 +219,23 @@ universal, and the internal native focus branch is not established. Readiness
 alone must not be treated as input delivery. Diagnostic document access is not
 an adopted production observation of provider content.
 
+**Native image focus has an effective isolated control, with binding still
+unresolved.** Setting `AXFocused` on the content's native image web area restores
+trusted Space scrolling in observed hidden and recreated failures without
+changing zoom or the pre-key scroll position. The immediate native read can
+remain false after the setter returns success; a later native focus reading
+and actual key delivery are separate evidence. Other repeat controls were
+already focused before the native action and establish preserved behavior only.
+The [native target evidence](../research/custom-image-native-target.md) records
+both classes and the launcher timeouts, which are not command-completion proof.
+
+The exposed webview sits outside the native tab-group subtree. A known Code
+PID, focused-window title and generic image title do not bind a companion
+peer's saved group selector to that target. The listing continues to come from
+the companion model. No native focus action is wired into the overlay yet;
+automatic delivery needs a supported join to the originating native window,
+group and current selected content, including split/duplicate/window controls.
+
 Any subsequent handoff stays inside the existing bounded editor-activation
 operation. It must carry the original peer/group/slot/name through every await,
 revalidate the selected target before another effect, and stop on focus loss,
@@ -1394,16 +1411,25 @@ handoff. A supported observation/action pair still needs repeated actual-overlay
 proof before implementation planning. Keep content readiness, input destination
 and default scrolling separate in that acceptance.
 
-Native accessibility remains a candidate for focus targeting after selection;
-the companion's model remains the only listing source. Electron's documented
-accessibility activation has exposed notebook-diff content in an isolated
-diagnostic, but no focus-action or owning-window/group handoff has been
-established. The [target-discovery evidence](../research/provider-accessibility-targets.md)
-records that boundary. Notebook cell-focus remediation is outside this delivery;
-this discovery does not make a generic AX remedy a prerequisite for browser,
-custom-editor or loading acceptance. A settable focus attribute or discovered
-rectangle alone must not be treated as keyboard delivery or an adopted
-production remedy.
+Native accessibility is a focus-targeting candidate; the companion's model
+remains the only listing source. The
+[notebook target discovery](../research/provider-accessibility-targets.md)
+establishes no notebook focus action, and its cell-focus remedy remains outside
+this delivery. The [image target controls](../research/custom-image-native-target.md)
+separately establish an effective native image-focus request and a later native
+focus observation, with trusted key effects. They do not establish an
+owning-peer/window/group handoff. Preserve the original-byte baseline, the
+accessibility-enabled failure, already-focused controls, and hidden/recreated
+restoration controls as distinct evidence.
+
+Before adopting that native action, test the supported native target binding
+with duplicate image names/resources, split groups and another window, then
+exercise automatic repeated delivery through the actual overlay. Check that
+the native action itself preserves zoom and scroll position. Completion must
+re-read the same current target; setter success, a settable field or a discovered
+rectangle is insufficient. Observation expiry must not release an unsettled
+command. Neither this candidate nor notebook discovery requires a generic AX
+mechanism for the passing browser or for loading measurements.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,

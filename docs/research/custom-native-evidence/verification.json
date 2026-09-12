@@ -1,0 +1,98 @@
+{
+  "verified": true,
+  "trials": [
+    {
+      "label": "base-group",
+      "action": "group",
+      "runtimeObserved": false,
+      "visualScrollExpected": true
+    },
+    {
+      "label": "base-hidden",
+      "action": "overlay",
+      "runtimeObserved": false,
+      "visualScrollExpected": true
+    },
+    {
+      "label": "ax-hidden",
+      "action": "overlay",
+      "runtimeObserved": true,
+      "visualScrollExpected": false,
+      "yBefore": 1429,
+      "yAfter": 1429,
+      "trustedKeyDestination": "workbench BODY"
+    },
+    {
+      "label": "ax-control-self",
+      "action": "ax-self",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "nativeProcessReportedComplete": true,
+      "restoredFromUnfocused": false,
+      "yBefore": 1429,
+      "yAfter": 1870,
+      "trustedKeyDestination": "image BODY"
+    },
+    {
+      "label": "hidden-self",
+      "action": "ax-self",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "nativeProcessReportedComplete": true,
+      "restoredFromUnfocused": true,
+      "yBefore": 988,
+      "yAfter": 1429,
+      "trustedKeyDestination": "image BODY"
+    },
+    {
+      "label": "hidden-self-repeat",
+      "action": "ax-self",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "nativeProcessReportedComplete": true,
+      "restoredFromUnfocused": false,
+      "yBefore": 988,
+      "yAfter": 1429,
+      "trustedKeyDestination": "image BODY"
+    },
+    {
+      "label": "hidden-application",
+      "action": "ax-application",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "nativeProcessReportedComplete": false,
+      "nativeFocusObservedBeforeKey": true,
+      "restoredFromUnfocused": false,
+      "yBefore": 988,
+      "yAfter": 1429,
+      "trustedKeyDestination": "image BODY"
+    },
+    {
+      "label": "recreated-self",
+      "action": "ax-self",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "nativeProcessReportedComplete": true,
+      "nativeFocusObservedBeforeKey": true,
+      "restoredFromUnfocused": false,
+      "yBefore": 960,
+      "yAfter": 1401,
+      "trustedKeyDestination": "image BODY"
+    },
+    {
+      "label": "recreated-self-repeat",
+      "action": "ax-self",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "nativeProcessReportedComplete": false,
+      "nativeFocusObservedBeforeKey": true,
+      "restoredFromUnfocused": true,
+      "yBefore": 960,
+      "yAfter": 1401,
+      "trustedKeyDestination": "image BODY"
+    }
+  ],
+  "localFiles": 68,
+  "guestFiles": 158,
+  "originalCompanionFiles": 33
+}
