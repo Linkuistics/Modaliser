@@ -1,4 +1,4 @@
-# custom-native-storage-recovery-k67
+# custom-native-storage-recovery-k67 — brief
 
 
 ## Goal
@@ -81,3 +81,14 @@ This is the remaining storage half of k65, not implementation planning. Native
 AX completion is k62's; workbench command confinement is k63's. No shipping
 bridge, installation, custom waiver or host GUI tests. Any needed GUI evidence
 uses and stops only a new owned, explicitly pinned TestAnyware clone.
+
+## Decomposition
+
+custom-native-storage-commits-k76 defines the intact-store commit mechanism and
+temporary-storage interruption controls. custom-native-storage-commits-k78 reviews
+it before custom-native-storage-repair-k77 consumes it. The latter owns genuine first use
+versus all-marker loss, unavailable/corrupt-store repair, cross-boot recovery and
+the exact recovery/exclusion assumptions, then cuts its own review. This is a
+design split, not implementation planning. All original completion conditions
+above remain this node's obligations; process-crash atomicity does not complete
+damaged-store recovery or certify native quiescence.

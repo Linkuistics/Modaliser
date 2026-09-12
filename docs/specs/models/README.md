@@ -414,6 +414,13 @@ effect is established by these artifacts.
 
 ## What remains outside these models
 
+The separate [storage experiment](../../research/custom-native-storage-commits.md)
+now exercises a complete-image candidate against temporary SQLite files,
+including same-boot child-writer interruption, physical position reuse and two-peer
+provisional admission. Its native witnesses and serial runtime are supplied
+premises. It is not composed with these Quint models and does not change their
+atomic-commit assumption or establish initialization, repair or power-loss safety.
+
 - Actual OS process-lifetime observation, exclusive-lease implementation,
   durable storage, record corruption and real shutdown/reload integration.
   The separate [headless peer evidence](../../research/custom-native-peer-retirement.md)

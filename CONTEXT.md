@@ -828,6 +828,12 @@ that begin or attachment never committed to any transport buffer, made after
 permanently disabling initiation. A successor cannot recover it from missing
 replies and instead needs valid durable phase evidence and predecessor exclusion.
 
+**Store epoch** (native editor transaction) — the identity of one enrolled set
+of durable executor obligations. Distinct from a boot identity, executor instance
+or record revision: replacing the set is a recovery decision, while ordinary
+commits advance its revision. See the candidate
+[storage contract](docs/specs/vscode-native-editor-storage.md).
+
 **Local no-attachment retirement** (native editor transaction) — the durable
 terminal disposition of an opening whose attachment cannot escape, after joining
 owned storage and stream work. It requires durable capacity reclamation but no

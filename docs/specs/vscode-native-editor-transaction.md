@@ -30,6 +30,9 @@ The [peer-retirement design](#peer-lifetime-binding-and-terminal-reclamation)
 now specifies a same-boot kernel witness and request-time terminal sweep, with
 separate [headless evidence](../research/custom-native-peer-retirement.md).
 It requires integration into the actual companion/runtime.
+The [intact-store persistence candidate](vscode-native-editor-storage.md) specifies
+bounded SQLite image commits, expected-key/revision replacement, same-boot writer
+recovery and failure classification, with separate temporary-storage controls.
 First-use, missing-record and corrupt/unavailable-storage recovery remain
 unresolved design prerequisites. The terminal sweep assumes valid durable
 records; it cannot repair their loss. Physical command confinement and native
@@ -234,6 +237,10 @@ obligations. Reuse is not yet established, and a different classifier needs an
 explicit evidence-backed rationale. Neither classifier proves AX quiescence.
 
 ### Durable record and ordering
+
+The [storage contract](vscode-native-editor-storage.md) realizes the transitions
+below as complete-image transactions. Its process-crash controls do not certify
+power-loss ordering, the exclusive runtime lease or repair of lost records.
 
 The host stores one active reservation and a bounded table of recovery entries.
 Claim capacity while a reservation write is pending; persist the slot before

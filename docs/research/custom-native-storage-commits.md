@@ -1,0 +1,137 @@
+# Native editor storage commit experiment
+
+The [candidate storage design](../specs/vscode-native-editor-storage.md) uses one
+bounded image transaction for every record, role and capacity transition. This
+experiment tests that mechanism on temporary SQLite files. It is a design
+artifact, not a production runtime or a custom-image keyboard acceptance result.
+
+## Source basis and scope
+
+The configured connection uses DELETE rollback journaling, synchronous EXTRA and
+macOS fullfsync, checking the settings each time. SQLite distinguishes the
+last-commit durability of EXTRA from FULL in
+[its synchronization reference](https://www.sqlite.org/pragma.html#pragma_synchronous);
+[fullfsync](https://www.sqlite.org/pragma.html#pragma_fullfsync) requests the macOS
+flush operation. Neither a successful setting query nor these tests establishes
+that a particular device honored all barriers during power loss.
+
+[Atomic commit](https://www.sqlite.org/atomiccommit.html) describes rollback-journal
+recovery and its filesystem assumptions. The experiment never removes a hot
+journal. Normal open requires the existing database and expected epoch/boot;
+the separate `create_fixture` helper deliberately creates known-empty temporary
+fixtures and supplies no production enrollment or repair mechanism.
+
+SQLite's [transaction error rules](https://www.sqlite.org/lang_transaction.html)
+and [autocommit query](https://www.sqlite.org/c3ref/get_autocommit.html) motivate the
+three-way result classification. Only a joined rollback before COMMIT was
+attempted, followed by the exact old image, is credited as known no-commit here.
+An ambiguous result keeps the pending owner until reopened classification and a
+successful same-image seal; the original transition is never reissued.
+
+The run used Python 3.14.7 and its SQLite 3.53.4 library on macOS 26.6.2 arm64.
+The [report](custom-native-storage-commit-evidence/verification.json) records the
+exact SQLite source ID and SHA-256 identities of the executable model, tests,
+verifier and strict type-check configuration before and after measurement.
+This is the Python-linked SQLite build; it is not evidence that Modaliser's
+eventual native adapter links those same bytes.
+
+Graph discovery could not start because a pre-coordination or unverified
+generation was active. No graph project, generation, pagination or coverage was
+established, and no other session was stopped. Bounded source reads covered the
+named transaction/opening/admission artifacts and prior reviews. No claim about
+the rest of the production code follows.
+
+## Reproduce
+
+From the repository root on macOS, with Python 3.14 and pytest
+(9.0.3 in the measured run):
+
+```sh
+python3 docs/research/custom-native-storage-commit-evidence/verify_storage.py
+```
+
+The [verifier](custom-native-storage-commit-evidence/verify_storage.py) runs the
+[named traces](custom-native-storage-commit-evidence/test_storage.py), then copies
+the [storage model](custom-native-storage-commit-evidence/storage_model.py) into
+private temporary directories for each mutation. It requires a valid test run,
+no collection/setup errors or skips, the exact target case and the intended
+failure message. It syntax-checks each mutant and preserves the measured
+subjects. It runs each mutant's named case, not the entire suite for each mutant.
+
+The tests create only temporary databases and owned Python children. The killed
+writer sends a flushed boundary marker and kills its own process with SIGKILL;
+the parent checks both the signal exit and the exact marker before reopening.
+No desktop, accessibility call, companion socket or host installation is used.
+
+## Results and discriminators
+
+All 42 named cases pass. Thirteen mutations fail their named assertions.
+The report keeps every case and control, rather than totals alone.
+
+| Mechanism | Evidence |
+|---|---|
+| Atomic image commit | Reserve, Bind, promotion, arming, accounted completion, local retirement, receipt and deletion each kill the writer after BEGIN, after UPDATE and after COMMIT. Reopen yields the exact prior image before commit, or the expected new revision/phase after it. |
+| Actual rollback journal | The reserve child writes a 100,000-byte payload with a two-page cache, exercising multiple pages. This is not an injection inside SQLite's xWrite/xSync calls. |
+| Known no-commit | READONLY is induced on the owned connection; SQLITE_FULL is induced by its page ceiling. Tests assert the actual SQLite error code and preservation of the old image/capacity. These are not device-I/O failure injections. |
+| Lost/ambiguous result | Reserve and Bind exceptions after UPDATE and after COMMIT retain the pending owner and refuse later claims until joined classification and a successful same-image seal. A committed-but-unreported Reserve counts once. Cancellation then prevents attachment. |
+| Promotion and admission | Full Waiter retains its peer's hold through lost ACK, failed receipt deletion, failed promotion and pending promotion. A foreign claim records no simulated identify contact. Both serialized orderings of foreign versus replacement claim are exercised after old-waiter retirement/reclamation. |
+| Waiter-first recovery | Failed waiter deletion prevents Active recovery even with a completion certificate. Retrying deletion permits recovery; an uncertified Armed Active remains intact. The mutation tests this chosen order, not a claim that the order is necessary for native safety. |
+| Physical position reuse | Sixteen receipts fill all positions. Failed deletion leaves capacity occupied; successful deletion permits position zero to hold a different key. A late old-key deletion is rejected while the replacement is also terminal, so a phase mismatch cannot mask the identity check. |
+| Old callback image | An older revision/image cannot overwrite a successor. Its mutation changes the compare condition and is caught at the expected rejection. |
+| Snapshot fence | A pending Bind blocks snapshot construction; an earlier Partial requires Bind or joined stop. Full/Armed/Receipt remain represented until local retirement or reclamation. Actual begin-buffer issue remains a runtime check. |
+| Release evidence | Cross-boot/epoch mismatch, absent database, digest damage and unreadable bytes refuse. Live Full no-send uses local retirement, and armed recovery requires the supplied certificate. |
+
+The foreign-admission mutation removes the combined holder/waiter refusal;
+the model otherwise has overlapping guards. It demonstrates that a foreign
+provisional contact can escape if that combined check is removed, not that each
+guard is independently covered. Similarly, the snapshot tests inspect the
+storage-side fence and returned keys; they do not send begin frames or prove
+ordering against an independently scheduled native callback.
+
+An initial omitted-COMMIT mutation failed promotion setup before reaching the
+crash boundary. That result was rejected. The retained control starts with
+Reserve, so no earlier model COMMIT is needed, and fails the recovered revision
+assertion after the child's declared committed boundary. The verifier does not
+credit the earlier incidental failure.
+
+Extending lost-result checks from Bind to Reserve exposed double-counting of the
+same position as provisional and durable after COMMIT. The regression first
+failed with `2 == 1`; capacity now unions those claims by original key, and its
+retained mutation recreates that precise failure.
+
+The unchanged [admission/receiver verifier](../specs/models/verify-editor-admission.mjs)
+also passed in an isolated copy: 46 named traces, 23 mutation controls and two
+1,000-trace samples. Its generated report matched the existing
+[retained report](../specs/models/editor-admission-verification.json) byte for byte.
+Its existing witness limitations still apply. This rerun does not compose the
+two executable models or turn its atomic-commit premise into physical evidence.
+
+Ruff formatting/lint and strict Pyright checks apply to the experimental Python
+files. No production build or GUI suite is needed for this design-only change.
+
+## What this does not establish
+
+The storage model's exclusive serial owner, predecessor exclusion, process
+evidence and retirement/acknowledgement certificates are supplied premises.
+Identify contact and attachment are simulated; tickets derive from fixture
+revisions and native detail is opaque. It does not implement the actual socket
+binding, peer-issued tickets, full wire tuples, cancellation event source,
+descriptor retention or process lease. The request fixture refuses a replacement
+claim until the caller has performed the old waiter's retirement sequence; it
+does not implement the whole latest-selection queue.
+
+The tests do not inject OS/power failure, torn sectors, failed F_FULLFSYNC,
+journal-directory persistence loss, failed rollback, failure during the resolver's
+seal, lock-path replacement or concurrent Modaliser processes. The kill markers
+identify completed SQLite API calls, not internal journal-write phases. The
+successful seal path is checked; another ambiguous seal must remain owned and
+needs its own resolution/repair rule at adoption.
+
+Missing-all-state versus genuine first use, rollback to a valid older store,
+host enrollment/registration, byte-level production encodings, complete schema
+validation, peak journal allocation and actionable damaged/unavailable-store
+repair remain separate evidence needs. A valid checksum does not solve them.
+Earlier-boot Partial/Waiter is deliberately refused. Native AX completion and
+physical workbench-command confinement remain independent prerequisites.
+This experiment earns an intact-store candidate and review, not permanent
+refusal as a product policy, a shipping bridge or automatic keyboard delivery.

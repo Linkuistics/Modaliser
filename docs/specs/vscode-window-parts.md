@@ -322,6 +322,10 @@ they cannot evict an unresolved receipt. A separate composed admission/receiver
 abstraction contests these cases; the original opening slice remains narrower.
 Concrete storage/runtime checks remain required. First-use/corrupt-storage
 recovery remains unresolved.
+The [intact-store persistence candidate](vscode-native-editor-storage.md) now
+defines bounded SQLite image commits and same-boot interruption handling.
+Its [temporary-storage controls](../research/custom-native-storage-commits.md)
+do not establish cross-boot release, runtime exclusion or recovery of lost data.
 The sweep assumes valid durable records and cannot repair missing obligations.
 The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does
