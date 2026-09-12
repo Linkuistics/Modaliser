@@ -802,7 +802,9 @@ deciding when an assisted activation may begin. Admission is distinct from the
 companion accepting a request into its queue. The candidate's release and
 recovery contract releases native admission after durable native retirement;
 per-peer command draining and receipt acknowledgement are separate. Platform
-quiescence evidence remains a prerequisite; these terms imply no shipping protocol.
+quiescence evidence for both live writes and restart remains a prerequisite,
+along with usable storage/peer-reclamation recovery; these terms imply no
+shipping protocol.
 
 **Executor reservation / armed write** (native editor transaction) — the durable
 record preserving an invocation across Modaliser restart; a write is armed
@@ -822,6 +824,11 @@ inspection or proof of peer/window correspondence.
 **Attachment** (native editor transaction) — the executor acknowledging the
 complete peer/executor/request/activation tuple after admission. Distinct from
 receipt of the initial request, which authorizes no navigation.
+
+**Unattached waiter** (native editor transaction) — the latest accepted
+same-peer selection tracked for cancellation but barred from navigation until
+attachment and prior worker drain. It is distinct from the active invocation
+and consumes its own bounded recovery capacity.
 
 **Marker** (native editor transaction) — an activation's transient status-item
 identifier, observed in a native window to establish correspondence. Visibility

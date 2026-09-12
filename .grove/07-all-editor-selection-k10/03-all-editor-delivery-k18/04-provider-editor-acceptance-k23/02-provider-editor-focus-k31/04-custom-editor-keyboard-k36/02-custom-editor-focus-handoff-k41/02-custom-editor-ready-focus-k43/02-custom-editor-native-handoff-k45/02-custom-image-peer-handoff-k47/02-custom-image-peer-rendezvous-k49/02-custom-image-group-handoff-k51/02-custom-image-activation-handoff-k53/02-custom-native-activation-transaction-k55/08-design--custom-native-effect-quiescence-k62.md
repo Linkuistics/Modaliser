@@ -51,3 +51,15 @@ This is the native effect/lifetime question. k63 owns old workbench-command
 confinement across peer/window replacement. Neither task is implementation
 planning or the automatic image keyboard matrix; those remain downstream.
 Graph startup was unavailable in k60; re-establish or use bounded source reads.
+
+## Integration constraints
+Integration k64 makes the missing live path explicit. Cover each result class
+for preparation and focus, including successful return, late/absent confirmation,
+AX errors and live cancellation after durable arming but before issue. Specify
+the synchronized never-issued witness separately from crash uncertainty. Define
+quit/recovery behavior when no completion can be established. k57 must not issue
+either write before the dispositions are reviewed. If a barrier prevents an
+unlanded effect, extend the lifecycle model: its current certification cannot
+clear debt. Recheck truthful receipts and possible-work ownership, including
+mutation controls. Coordinate storage recovery with custom-native-recovery-storage-k65;
+no record reset is authorized by elapsed time or a model event.

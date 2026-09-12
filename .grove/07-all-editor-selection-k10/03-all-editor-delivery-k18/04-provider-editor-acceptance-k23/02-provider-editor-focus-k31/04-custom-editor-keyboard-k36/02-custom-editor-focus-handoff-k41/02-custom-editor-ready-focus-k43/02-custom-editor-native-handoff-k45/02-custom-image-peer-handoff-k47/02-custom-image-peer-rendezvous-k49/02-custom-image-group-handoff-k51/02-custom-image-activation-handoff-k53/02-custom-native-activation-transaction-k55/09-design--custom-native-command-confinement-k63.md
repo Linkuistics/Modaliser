@@ -49,3 +49,14 @@ against the source actually used rather than an arbitrary current version.
 k62 owns AX effect quiescence and executor-lifetime recovery. This leaf owns
 workbench-command effects only. k57 still owns the complete actual-overlay
 image matrix and any later implementation planning.
+
+## Integration constraints
+Integration k64 adds a specific adversarial interleaving: an old extension
+host dispatches focusNextGroup; its peer is replaced in the surviving window;
+the command lands after the successor's ready/public revalidation. The marker,
+selected image strip and native content route may remain unchanged while the
+active public group moves. Check both trusted Space and workbench-keybinding
+destination. A fresh route comparison is not an active-group check. Establish
+physical exclusion or a concrete command-drain fence before k57 consumes it.
+Dead-peer replay reclamation belongs to custom-native-recovery-storage-k65 and
+must not be confused with command completion.

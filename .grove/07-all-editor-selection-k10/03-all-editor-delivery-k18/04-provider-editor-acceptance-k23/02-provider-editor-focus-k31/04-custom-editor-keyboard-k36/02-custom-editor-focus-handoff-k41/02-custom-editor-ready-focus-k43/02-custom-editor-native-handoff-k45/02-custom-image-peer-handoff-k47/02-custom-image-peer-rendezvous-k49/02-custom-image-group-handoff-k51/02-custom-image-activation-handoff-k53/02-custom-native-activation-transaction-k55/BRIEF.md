@@ -101,3 +101,15 @@ the actual lifetime/effect completion witness for armed writes, and
 old commands across peer/window replacement or design the required drain fence.
 These are explicit prerequisites, not accepted indefinite refusal. k57 follows
 their reviewed contract and retains every runtime acceptance condition above.
+
+Integration `custom-native-executor-lifecycle-k64` classifies all k61 findings.
+It clarifies the attachment-gated waiter, native cross-contract verification,
+global-admission trade-off and model exclusions. Native completion remains
+missing on the live success path as well as crash/error paths: k62 must establish
+reviewed dispositions before k57 issues either write. k63 explicitly contests a
+late group-focus command in a replacement peer's surviving window.
+`custom-native-recovery-storage-k65` precedes them and owns a reviewed design
+for dead-peer terminal-slot reclamation and first-use/corrupt-storage recovery.
+The current indefinite refusal cases are unresolved prerequisites, not accepted
+availability costs. No automatic focus delivery or implementation planning is
+earned by integration.

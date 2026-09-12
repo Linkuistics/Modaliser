@@ -8,17 +8,29 @@ still owns shipped behavior and keyboard acceptance.
 
 The owner structure, restart record, preparation phase and outward contracts
 below replace the earlier executor-loss and global-acknowledgement rules.
-They require design review before runtime consumption.
+Review has exposed the adoption gaps below; the conditional rules must not be
+consumed as an executable end-to-end lifecycle until those gaps are resolved.
 
-The native platform question remains explicit: what proves that a possibly issued
-native effect has finished after an AX messaging error or executor death?
+The native platform question covers the ordinary live path as well as recovery:
+what proves completion for each preparation/focus result, including success,
+failed or late focus confirmation, AX messaging error and executor death?
 The [quiescence boundary](#quiescence-and-restart) specifies safe recovery when
 no write could escape or a terminal record exists, and refusal when an armed
 effect remains uncertified. A bounded evidence task must establish the missing
 completion mechanism before the actual-overlay experiment uses this path.
-This is an unresolved adoption prerequisite, not an accepted permanent loss of
-editor selection. Neither a model event named completion nor elapsed time
-supplies that evidence.
+No established live-write disposition is supplied by this candidate, even for a
+successful return. The automatic-overlay experiment MUST NOT exercise either
+write until reviewed result classes and recovery are established. Under the
+present rules an uncertified armed write blocks all participating editor sends,
+including legacy sends, across relaunch. This is an unresolved adoption
+prerequisite, not an accepted permanent loss of editor selection. Neither a model
+event named completion nor elapsed time supplies that evidence.
+
+The bounded recovery store also lacks a concrete old-peer-lifetime witness and
+a first-use/corrupt-storage recovery design. Terminal entries for replaced peers
+can therefore exhaust its capacity permanently under the present rules. Storage
+and peer reclamation require a separate reviewed design before runtime use;
+physical command confinement and native effect quiescence do not solve them.
 
 A separate evidence task must check the confinement of already-dispatched
 workbench commands across peer replacement: a stale callback can be prevented
@@ -64,8 +76,12 @@ lease is released by process death.
 
 These send rules apply when the experimental runtime is installed. A host that
 has never installed it keeps the existing notification behavior. Removing or
-replacing an installed runtime must join it first; changing the Scheme
-dependency to `#f` cannot bypass an occupied coordinator. Independent clients,
+replacing an installed runtime must join it first. This requires a host-owned
+registration retained independently of the Scheme dependency: participating
+editor sends consult it even when that dependency is `#f`, and an occupied or
+unresolved registration refuses. Only successful join and safe reservation
+retirement can uninstall it. A mutable parameter alone cannot enforce this
+rule. A bare engine still has inert query/notification runners. Independent clients,
 including older Modaliser versions, do not participate in this lease and remain
 outside its serialization guarantee, like manual workbench actions.
 
@@ -87,7 +103,16 @@ can return before-offer `done` for that unstarted waiter without a native receip
 Only when admitted does it become the durable active reservation and attach.
 An unrelated peer receives no such speculative dialog.
 
-The companion keeps its existing one-active/latest-waiting activation worker.
+The companion extends the existing one-active/latest-waiting activation worker
+with an attachment gate on its waiting slot; the current adapter cannot be used
+unchanged. Accepted assisted waiting requests are tracked for focus loss and
+local supersession, but cannot enter navigation until attachment and active
+worker drain have both occurred. Enqueueing the latest same-peer request cancels
+the active request locally as well as through the coordinator's cancel frame;
+neither action drains it. Replacing a waiter retires its unstarted dialog before
+accepting a replacement, so there is never a third live stream. Legacy requests
+use that same waiting slot and do not require attachment. A late attachment
+cannot revive a replaced or disconnected waiter.
 Legacy editor notifications enter that same worker. All navigation and layout
 commands remain owned until their actual promises settle; a timeout or receipt
 cannot release a pending command. After a native offer, legacy notifications
@@ -129,7 +154,14 @@ For different peers, the argument depends on workbench commands remaining
 addressed to their original window. A command may still change focus, so the
 successor must use its own fresh focused-window/marker/route checks and observed
 cancellation. There is no promise of an uninterrupted keyboard-focus interval
-across native UI races. A peer-generation change alone proves neither physical
+across native UI races. These checks do not observe the active public group after
+permit: a late
+`focusNextGroup` in a surviving window can leave the selected image strip and
+marker unchanged while moving the workbench's active group elsewhere. Native
+focus/Space success would not establish correct workbench-keybinding routing.
+The command evidence must cover that interleaving and either exclude it with
+physical evidence or supply a drain fence; fresh route checks alone do neither.
+A peer-generation change alone proves neither physical
 command completion nor confinement to a destroyed window. The executable model
 checks the old callback's bookkeeping destination; the platform evidence task
 must establish the physical boundary, including restart in a surviving window.
@@ -165,7 +197,12 @@ cannot authorize navigation or native work.
 For each native write, persist **armed** with its kind and captured application
 lifetime before the write can be committed to issue. Preparation and focus both
 use this rule. Never clear armed merely because the client-side function
-returned. Clear it only with the established completion disposition. A crash
+returned. Clear it only with the established completion disposition. The live
+executor's synchronized proof that issue never committed is another
+required disposition design: cancellation after arming must not require an
+external AX completion event for a call that never escaped. That rule and its
+model transition must be established in the quiescence work before use; an armed
+disk record alone cannot supply the live witness after a crash. A crash
 between persisting armed and issuing the call therefore refuses conservatively;
 a new executor must not guess that the write had not happened.
 
@@ -174,6 +211,11 @@ releasing admission. Replaying it never reissues navigation, preparation or
 focus. Atomic record replacement and durable ordering are obligations of the
 host contract; unreadable, missing-when-expected or inconsistent records refuse
 admission rather than being reset. No automatic record deletion is recovery.
+The storage layout must independently distinguish first initialization from
+loss of an expected record; a single absent file cannot do so. The current
+candidate has no corrupt-storage reset or defined peer-death observation.
+Their redesign must specify how progress resumes safely, rather than merely
+naming an evidence task or deleting the record.
 All native references die with their native invocation and are never restored
 from storage.
 
@@ -210,7 +252,11 @@ real barrier, covering both writes and deferred work in the target application.
 
 Graceful reload cancels the runtime and awaits native retirement before
 replacing the engine. Crash recovery uses the same record; no shutdown hook is
-assumed to run on a crash. OS/host restart with a corrupt or unavailable record,
+assumed to run on a crash. This candidate does not establish bounded graceful
+quit when a call or effect cannot drain; forced process exit would preserve the
+reservation, not complete it. A usable quit/recovery disposition is part of the
+quiescence prerequisite, not permission to wait forever in the shipped UI.
+OS/host restart with a corrupt or unavailable record,
 process-lifetime witness implementation, and recovery of an armed effect remain
 explicit evidence requirements. Do not advertise automatic crash recovery for
 those cases on the strength of the conditional table.
@@ -285,7 +331,13 @@ outcome**, never a companion claim that the executor is quiet.
 
 Retain at most 16 recovery slots in total, including the active reservation's
 reserved slot. Reserve capacity before beginning that activation. Each peer has
-at most one unresolved terminal entry. Full capacity refuses a new peer locally;
+at most one active dialog, one accepted unattached waiting dialog and one most
+recent retired receipt. Every accepted dialog, including the waiter, consumes
+reserved recovery capacity; a retired waiter's capacity is released only through
+the terminal acknowledgement rules. If replacing a waiter cannot reclaim its
+slot, refuse another acceptance instead of accumulating streams or records.
+An unresolved terminal entry must be replayed before admitting another active
+invocation for that peer. Full capacity refuses a new peer locally;
 it never evicts an unresolved entry or sends an unrecorded activation.
 The model uses a smaller capacity to exercise that refusal.
 
@@ -301,14 +353,15 @@ After `fully-retired`, or positive evidence that the **old peer lifetime** has
 ended, its entry can also be removed. Socket failure alone is not that evidence.
 Other peers neither wait for replay nor trigger retries for unrelated entries.
 A positively obsolete peer cannot receive work under its old never-reused
-socket identity. The companion retains only its active transaction and most
-recent retired receipt; a matching old replay after eviction is refused and
+socket identity. The companion retains its active transaction, at most one
+unattached waiter, and most recent retired receipt; a matching old replay after
+eviction is refused and
 cannot cancel the new transaction. Neither side needs unbounded history.
 
 ## Accessibility preparation and target binding
 
-Capture the current supported Code application lifetime from host workspace
-metadata when the admitted selection begins. This does not send an AX request
+Capture the current supported Code application lifetime from the host's
+running-application metadata when the admitted selection begins. This does not send an AX request
 to Code and is not a caller-supplied PID. Native window/marker queries belong
 after the offer. Before preparing, require Modaliser's existing accessibility
 trust, the same supported bundle/application lifetime still frontmost, and an
@@ -325,8 +378,12 @@ subsequent marker match refuses. This limited, process-wide effect is explicit;
 it is not represented as a read or as proven peer correspondence.
 
 The in-process native worker may attempt `AXManualAccessibility = true` once
-per invocation when required. Journal it before issue and charge it to the
-native budget. Retain the call across cancellation, socket loss and expiry.
+per invocation when no successful preparation is cached for that exact live
+application instance. A valid cache hit skips the write; a miss takes the owned
+preparation path before marker inspection. Marker absence is not the trigger.
+This conservative policy may repeat preparation after Modaliser relaunch even
+if Code remains prepared, and its repeated-write cost must be tested. Journal it
+before issue and charge it to the native budget. Retain the call across cancellation, socket loss and expiry.
 Successful preparation may be remembered in a single last-prepared-application
 entry for that exact live instance; an application change invalidates the entry.
 Never write false on
@@ -392,6 +449,21 @@ a record or touch accessibility. Existing query/notification seams stay intact.
 | `vscode-editor-lifetime-native` | Claim exclusive runtime lifetime; read/reserve/arm/retire the bounded executor record; return correlated durable-storage and verified-lifetime outcomes. No arbitrary file or PID operations exposed to ordinary callers. |
 | `vscode-editor-dialog-native` | Open to the supplied original peer; send/receive closed dialog or recovery frames asynchronously; bounded byte framing/backpressure, explicit EOF/error/cancel, and a joined close. Returns an opaque dialog handle. |
 | `vscode-image-focus-native` | Create an invocation-bound context; prepare, inspect, resolve/compare/focus, confirm, cancel and join through a closed operation set. Returns values/candidate identities and call-returned/quiescence outcomes, never reusable AX handles or caller-selected rectangles. |
+
+These are facets of one invocation-bound native runtime, not independent
+adapters communicating through Scheme. A shared native context binds the
+original tuple, cancellation cell, journal and stream EOF hook. The dialog's
+EOF handler updates that cell directly. The focus operation performs durable
+arming on the native worker before its final resolve/issue fence; it does not
+ask Scheme to perform blocking storage under the evaluation lock. Native storage
+failure prevents issue, and cancellation while arming is observed at the fence.
+
+Scheme's substituted runtime tests policy only. Separate Swift tests of this
+same shared context inject inert stream EOF, blocked journal completion and
+blocked AX calls to verify direct cancellation and durable-arm-before-issue,
+including delayed Scheme reentry. These cross-facet orderings are not proved by
+a Scheme fake or either ownership model. Host registration tests must also
+exercise setting the Scheme dependency to `#f` while the runtime is draining.
 
 The coordinator owns phase transitions, latest waiting selection, replay policy,
 deadlines and user-visible outcomes. Swift owns stream I/O, byte limits,
@@ -475,14 +547,20 @@ model and an extended lifecycle abstraction with two peers and bounded peer
 generations, executor crash/relaunch, durable reservations, independently pending effects, receipt
 capacity, preparation, expiry and explicit recovery. Their deterministic traces
 and mutation controls contest release on done, release on death/timeout,
-unrelated cancellation, stale identities, pending preparation and receipt loss.
+unrelated cancellation, stale identities, pending preparation and missing receipt
+delivery.
 
 The lifecycle model's `nativeCompleted` and `certifyQuiescence` are conditional
 environment facts. It can expose the unsafe consequence of clearing uncertainty
 on death; it cannot implement an OS witness, truthful disk durability,
 process-identity checks or workbench command confinement. Its callback
 destination check does not prove that an old command has no physical effect in
-a replacement peer's surviving window. Neither model supplies complete wire
+a replacement peer's surviving window. The same-peer attachment gate, replay
+capacity reservation for its waiter and
+admission-to-worker composition are excluded from both models. Verify those at
+the companion/runtime seam with deferred active commands, repeated replacement,
+focus loss before attachment, disconnect, late attachment and a full replay
+table. Neither model supplies complete wire
 phases, framing, route completeness, elapsed-time accuracy or keyboard effects.
 Sampled green results are not exhaustive verification or a liveness proof.
 
@@ -507,7 +585,11 @@ controlled work. Stop only that clone.
 No implementation planning is earned until the platform prerequisites and
 automatic observation/action work together. Adoption must reconcile the parent
 wire inventory and [companion-source decision](../adr/0026-vscode-parts-come-from-a-companion-extension.md),
-capability handling and fresh-version delivery. No production protocol, host
+capability handling and fresh-version delivery. Apply the ADR three-part test
+at adoption to the cross-relaunch reservation and its refusal/recovery cost,
+the process-wide persistent preparation write, and the global admission gate.
+Rework existing records where those decisions belong; no new ADR is adopted
+for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
 
 ## Alternatives considered
@@ -517,6 +599,16 @@ installation or additional Code permission is introduced by this design.
   replace one runtime dependency. It makes policy local and effect ownership
   inspectable, at the cost of a special framed adapter and a bounded durable
   record whose failure modes must be tested.
+- **Per-peer admission with a global slot only at offer**, rejected for this
+  candidate: it would allow several navigations and accepted dialogs before
+  choosing the single durable active reservation and requires a different
+  attachment/admission protocol. Admission before sending gives bounded ownership
+  and refuses foreign queue mutations early. Its cost is dropping other-window
+  selections throughout an invocation, including pre-offer navigation. Observed
+  window-focus cancellation is asynchronous and cannot retract issued work; it
+  is not sufficient to justify unrestricted legacy sends during native effects.
+  This choice does not accept permanent refusal from unresolved quiescence or
+  storage, and does not remove the separate command-confinement prerequisite.
 - **A monolithic native activation runner** would expose fewer primitive
   contracts, but move dialog/admission/replay policy out of Scheme and make
   policy tests depend on a Swift implementation. Keep the native atomic route

@@ -1,0 +1,157 @@
+{
+  "version": "0.32.0",
+  "subjects": [
+    {
+      "path": "editorExecutorLifecycle.qnt",
+      "sha256": "f4b8bb62976e90ebc691a657a1f89267289f79458d2181e1aa4269f09ff482ea"
+    },
+    {
+      "path": "editorExecutorLifecycle_test.qnt",
+      "sha256": "db5e7e572ed1345e31c75f7d82ed2045f60bc88a823708c9c63bf6885d1075ff"
+    },
+    {
+      "path": "verify-editor-executor.mjs",
+      "sha256": "021a2b453170270561ab177a2a3c3379555f5573bcd47807bcffc1305426e338"
+    }
+  ],
+  "passedTests": [
+    "boundedReceiptCapacityTest",
+    "busyDoesNotCancelUnrelatedSelectionTest",
+    "cannotCertifyUndeliveredEffectTest",
+    "cannotDrainPendingCommandTest",
+    "cannotEvictUnsettledRecordTest",
+    "cannotRepeatFocusTest",
+    "cannotRepeatOfferTest",
+    "certificateBeforeIssueDoesNotCoverLaterEffectTest",
+    "closedPeerDoesNotReleaseNativeTest",
+    "crashAfterArmingIsNotQuiescenceTest",
+    "evictedCompanionReceiptCannotChangeNewerHistoryTest",
+    "expiryCannotReleasePendingPreparationTest",
+    "foreignReceiptRefusedTest",
+    "lateOfferAfterEarlyNativeRetirementTest",
+    "latePermitAfterCancellationTest",
+    "laterExplicitSelectionReplaysReceiptTest",
+    "liveDisconnectedExecutorCannotBeReplacedTest",
+    "localCommandDrainIsSeparateTest",
+    "lostDoneDoesNotBlockOtherPeerTest",
+    "nativeReleaseRetainsReceiptTest",
+    "observedCancellationPreventsWriteTest",
+    "oldCommandCallbackKeepsNewPeerTest",
+    "pendingEffectOutlivesExecutorTest",
+    "pendingFocusOutlivesExecutorTest",
+    "permitWaitExpiryRetiresTest",
+    "preparationCancellationRetainsCallTest",
+    "replacedPeerAfterRetirementNeedsNoDoneTest",
+    "staleNativeCallbackCannotAffectSuccessorTest",
+    "timeoutReturnDoesNotSettleEffectTest",
+    "unarmedCrashRecoveryKeepsOriginalTupleTest"
+  ],
+  "simulations": [
+    {
+      "step": "step",
+      "samples": 10000,
+      "maxSteps": 100,
+      "seed": "0x60",
+      "witnesses": {
+        "witnessedAdmission": 9637,
+        "witnessedPreparation": 0,
+        "witnessedFocus": 0,
+        "witnessedUncertainReturn": 0,
+        "witnessedLateEffect": 0,
+        "witnessedRecovery": 2194,
+        "witnessedIndependentPeer": 1058,
+        "witnessedRetirement": 2546
+      }
+    },
+    {
+      "step": "steadyStep",
+      "samples": 1000,
+      "maxSteps": 100,
+      "seed": "0x60",
+      "witnesses": {
+        "witnessedAdmission": 1000,
+        "witnessedPreparation": 986,
+        "witnessedFocus": 897,
+        "witnessedUncertainReturn": 0,
+        "witnessedLateEffect": 0,
+        "witnessedRecovery": 0,
+        "witnessedIndependentPeer": 389,
+        "witnessedRetirement": 792
+      }
+    },
+    {
+      "step": "interruptionStep",
+      "samples": 1000,
+      "maxSteps": 100,
+      "seed": "0x60",
+      "witnesses": {
+        "witnessedAdmission": 1000,
+        "witnessedPreparation": 987,
+        "witnessedFocus": 0,
+        "witnessedUncertainReturn": 89,
+        "witnessedLateEffect": 667,
+        "witnessedRecovery": 375,
+        "witnessedIndependentPeer": 174,
+        "witnessedRetirement": 448
+      }
+    }
+  ],
+  "rejectedMutations": [
+    {
+      "mutation": "wait-for-done-globally",
+      "failingTest": "lostDoneDoesNotBlockOtherPeerTest"
+    },
+    {
+      "mutation": "cancel-unrelated-on-busy",
+      "failingTest": "busyDoesNotCancelUnrelatedSelectionTest"
+    },
+    {
+      "mutation": "forget-journal-on-restart",
+      "failingTest": "unarmedCrashRecoveryKeepsOriginalTupleTest"
+    },
+    {
+      "mutation": "death-settles-issued-effects",
+      "failingTest": "pendingEffectOutlivesExecutorTest"
+    },
+    {
+      "mutation": "timeout-settles-issued-effects",
+      "failingTest": "timeoutReturnDoesNotSettleEffectTest"
+    },
+    {
+      "mutation": "ignore-native-quiescence",
+      "failingTest": "expiryCannotReleasePendingPreparationTest"
+    },
+    {
+      "mutation": "ignore-observed-cancel",
+      "failingTest": "observedCancellationPreventsWriteTest"
+    },
+    {
+      "mutation": "accept-foreign-executor",
+      "failingTest": "foreignReceiptRefusedTest"
+    },
+    {
+      "mutation": "evict-live-record",
+      "failingTest": "cannotEvictUnsettledRecordTest"
+    },
+    {
+      "mutation": "unbounded-receipt-bookkeeping",
+      "failingTest": "boundedReceiptCapacityTest"
+    },
+    {
+      "mutation": "reuse-pre-issue-certificate",
+      "failingTest": "certificateBeforeIssueDoesNotCoverLaterEffectTest"
+    },
+    {
+      "mutation": "repeat-offer",
+      "failingTest": "cannotRepeatOfferTest"
+    },
+    {
+      "mutation": "release-without-durable-receipt",
+      "failingTest": "nativeReleaseRetainsReceiptTest"
+    },
+    {
+      "mutation": "assume-synchronous-retirement-knowledge",
+      "failingTest": "lateOfferAfterEarlyNativeRetirementTest"
+    }
+  ]
+}

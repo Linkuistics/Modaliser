@@ -296,9 +296,13 @@ replay for an isolated experiment. Native admission releases after durable local
 retirement, independently of the companion's acknowledgement; command draining
 and bounded replay remain per-peer. Its
 [review prerequisites](vscode-native-editor-transaction.md#review-prerequisites)
-still require review and platform evidence for possibly issued effects after
-executor death or AX errors, and for old workbench commands across peer
-replacement. The candidate specifies unarmed/terminal-record recovery,
+require reviewed completion dispositions for live writes (including success,
+late confirmation and cancellation after arming), recovery after death/errors,
+and physical command effects across peer replacement. Neither native write may
+be used in the automatic-overlay experiment before that evidence lands. Dead-peer
+receipt reclamation and first-use/corrupt-storage recovery also require a reviewed
+design; the present candidate can otherwise refuse all editor sends indefinitely.
+The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does
 not claim those remaining evidence questions are solved. Its companion activation retains
 the worker across outstanding
@@ -1542,7 +1546,9 @@ and supplies no image-focus acceptance or transport/lifecycle guarantee.
 
 The [transaction design](vscode-native-editor-transaction.md) adds per-peer worker
 and executor-lifecycle abstractions and an explicit runtime adoption boundary.
-Their checks do not implement the dialog, establish native correspondence,
+Their checks exclude the composition of admission, attachment-gated waiting
+and replay capacity; separate companion/runtime tests must cover that queue.
+They do not implement the dialog, establish native correspondence,
 measure the trial budget, prove workbench-command confinement or establish
 OS quiescence. Actual-overlay acceptance must exercise cancellation and lost
 settlement delivery as well as the image key effect. Unknown native settlement
@@ -1555,8 +1561,13 @@ trial deadlines provide no end-to-end latency guarantee. The lifecycle model
 checks abstract crash/relaunch, preparation ownership, expiry, native admission
 and bounded receipt recovery. Its completion/certification events are external
 assumptions, not OS evidence. Review the design and resolve those platform
-prerequisites before running the automatic native experiment. Cold-tree
-accessibility preparation is an owned, journaled write after the offer and
+prerequisites, including ordinary successful writes, before running the automatic
+native experiment. Resolve the receipt-table drain and storage-recovery design
+as well. Swift seam tests must cover shared native EOF cancellation, durable
+arming before issue and runtime uninstall joining independently of Scheme fakes.
+Fresh native route checks do not observe a late change to the active public
+group; command-confinement evidence must cover that surviving-window case.
+Cold-tree accessibility preparation is an owned, journaled write after the offer and
 before marker inspection; its process-wide persistence is part of the candidate
 adoption contract.
 

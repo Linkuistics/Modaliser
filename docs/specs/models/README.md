@@ -47,6 +47,9 @@ event or dedicated one-offer control in this worker model. The lifecycle
 abstraction below covers additional ownership questions; it does not make
 these exclusions disappear.
 
+The retained [worker report](editor-focus-verification.json) records the tool
+version, input hashes, named tests, samples and mutation results.
+
 All 22 named worker traces pass and all eight mutations are rejected.
 Seed `0x56`, TypeScript backend, at most 60 steps per sample:
 
@@ -91,6 +94,13 @@ effect. `lateEffect` may apply that effect without notifying an owner.
 distinct from those events. Its implementation is a platform prerequisite;
 the model does not derive it from an AX return code, process exit, socket loss
 or elapsed time. An armed-before-issue crash is conservative too.
+`certifyQuiescence` requires
+no pending call and no effect debt. It cannot express a barrier that cancels
+an undelivered effect: only completion or `lateEffect` clears that debt today.
+If platform evidence yields such a barrier, add its transition and contest
+`truthfulReceipts` and `ownsPossibleNative` before crediting the model for it.
+The live armed-but-never-issued cancellation disposition likewise remains
+conditional on certification here, not an implemented live witness.
 
 | Contract | Check surface |
 |---|---|
@@ -118,7 +128,19 @@ the physical confinement of a command already dispatched when an extension host
 restarts in a surviving window. That premise is part of the platform evidence
 work, not an accepted result of the green run.
 
+The cancellation invariant follows directly from `canIssue`/`liveNative`'s
+cancellation guard; the `ignore-observed-cancel` mutation contests that guard,
+not an independent cancellation channel. `liveDisconnectedExecutorCannotBeReplacedTest`
+illustrates the `restart` alive guard, which also refuses without disconnect;
+there is no mutation removing that guard, so this is not a falsification control
+for alive-but-disconnected recovery. Real lifetime/lease tests remain required.
+Receipt loss in this lifecycle abstraction is absent delivery, not a loss event.
+
 ### Verified run and sampling limits
+
+The retained [lifecycle report](editor-executor-verification.json) records the
+corresponding lifecycle run independently. Matching witness counts across models
+are not evidence of a shared run; compare their subjects, seeds and named results.
 
 All 30 named lifecycle traces pass and all 14 mutations are rejected.
 Seed `0x60`, TypeScript backend, at most 100 steps per sample:
@@ -169,6 +191,11 @@ independent.
 - Physical workbench command effects across window close/peer replacement,
   native application/marker/grid/link correspondence and AX preparation's
   persistent process-wide behavior.
+- The composition of admission, accepted-but-unattached latest-waiting dialogs,
+  waiter replay-slot reservations and peer-local replay. The worker queue model
+  does not contain these gates; the lifecycle model refuses an active same-peer
+  request. Neither verifies the composed queue. Deferred-command and framed
+  runtime seam tests must cover it before adoption.
 - Complete dialog framing/phase machines, callback queues and eval-lock reentry,
   the native cancellation/issue fence's implementation, milliseconds and
   observation-count budgets.

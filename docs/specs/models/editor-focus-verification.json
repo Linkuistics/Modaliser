@@ -1,0 +1,109 @@
+{
+  "version": "0.32.0",
+  "subjects": [
+    {
+      "path": "editorFocusOwnership.qnt",
+      "sha256": "e8eeaaaa63bbe9b027b156d7a90a1cb1fedc7079c4edb62f543ea3536cf6b2e8"
+    },
+    {
+      "path": "editorFocusOwnership_test.qnt",
+      "sha256": "699fb8dd81f0a7b40f81a528549ef30214ceb10c35df203cc818fd60df41d295"
+    },
+    {
+      "path": "verify-editor-focus.mjs",
+      "sha256": "c2b5c741fa9342acdbb73a0e68941ae400f962329c98e6c8560e4629409e087f"
+    }
+  ],
+  "passedTests": [
+    "cancelDuringRevalidationTest",
+    "cancellationBeforeOfferTest",
+    "cannotEnqueueAfterDisposeTest",
+    "cannotRetirePendingExecutorTest",
+    "cannotRetirePendingNativeTest",
+    "cannotRetirePendingNavigationTest",
+    "cannotSetAfterLocalCancelTest",
+    "cannotStartAlongsideOwnerTest",
+    "changedNativeCorrespondenceTest",
+    "disposalDrainsPendingWorkTest",
+    "duplicateReceiptDoesNotActTest",
+    "foreignSettlementRefusedTest",
+    "latestWaitingRequestTest",
+    "lostSettlementReceiptTest",
+    "observedNativeCancellationStopsSetterTest",
+    "pendingSetterSurvivesCancellationTest",
+    "permitCancellationRaceTest",
+    "readyIsNotSettlementTest",
+    "staleReceiptCannotReleaseNewOwnerTest",
+    "successfulFocusLifecycleTest",
+    "timeoutRetainsNavigationTest",
+    "waitingFocusLossIsStickyTest"
+  ],
+  "simulations": [
+    {
+      "step": "step",
+      "samples": 10000,
+      "maxSteps": 60,
+      "seed": "0x56",
+      "witnesses": {
+        "witnessedOffer": 10,
+        "witnessedRevalidation": 1,
+        "witnessedPermit": 1,
+        "witnessedEffect": 0,
+        "witnessedDrain": 8,
+        "witnessedLostReceipt": 5,
+        "witnessedReceipt": 10,
+        "witnessedRetirement": 2457
+      }
+    },
+    {
+      "step": "steadyStep",
+      "samples": 1000,
+      "maxSteps": 60,
+      "seed": "0x56",
+      "witnesses": {
+        "witnessedOffer": 1000,
+        "witnessedRevalidation": 911,
+        "witnessedPermit": 897,
+        "witnessedEffect": 897,
+        "witnessedDrain": 71,
+        "witnessedLostReceipt": 0,
+        "witnessedReceipt": 897,
+        "witnessedRetirement": 910
+      }
+    }
+  ],
+  "rejectedMutations": [
+    {
+      "mutation": "release-pending-navigation",
+      "failingTest": "cannotRetirePendingNavigationTest"
+    },
+    {
+      "mutation": "release-pending-native",
+      "failingTest": "cannotRetirePendingNativeTest"
+    },
+    {
+      "mutation": "ignore-native-cancellation",
+      "failingTest": "cannotSetAfterLocalCancelTest"
+    },
+    {
+      "mutation": "accept-stale-request",
+      "failingTest": "staleReceiptCannotReleaseNewOwnerTest"
+    },
+    {
+      "mutation": "accept-foreign-peer",
+      "failingTest": "foreignSettlementRefusedTest"
+    },
+    {
+      "mutation": "accept-foreign-executor",
+      "failingTest": "foreignSettlementRefusedTest"
+    },
+    {
+      "mutation": "forget-waiting-focus-loss",
+      "failingTest": "waitingFocusLossIsStickyTest"
+    },
+    {
+      "mutation": "keep-oldest-waiting",
+      "failingTest": "latestWaitingRequestTest"
+    }
+  ]
+}
