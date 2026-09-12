@@ -1,4 +1,4 @@
-# custom-native-activation-transaction-k55
+# custom-native-activation-transaction-k55 — brief
 
 
 ## Goal
@@ -45,3 +45,31 @@ The k53-owned clone is stopped. Targeted clicks remain authorized with content
 effects verified; no fixed readiness delay, custom waiver or extra Code
 accessibility-permission requirement is adopted. A model may help contest the
 chosen transaction's ordering, but cannot establish its real native key effect.
+
+## Decisions (running log)
+
+- Adopt the mandated design leaf and the existing companion activation as the
+  selection owner. Graph startup fails with an incompatible active generation;
+  no project, generation or coverage is established. Use bounded source reads
+  without stopping another session. The working copy starts empty at k54.
+- The current socket consumes one line and closes; the notification runner
+  cannot consume a completion handoff. The activation adapter retains pending
+  navigation, but has no native exchange or disposal operation. A new exchange
+  must explicitly distinguish cancellation from settlement, including a lost
+  settlement reply. A transport deadline cannot release a remotely issued effect.
+- Separate the independently checkable transaction contract from automatic native
+  keyboard delivery. Complete the contract and ordering checks in the first
+  child; the second retains the original actual-overlay matrix, owned-VM use,
+  native compatibility/availability checks and planning only after delivery proof.
+  No native experiment or host installation has run in this contract slice.
+
+## Decomposition
+
+`custom-native-transaction-contract-k56` specifies and checks the ownership
+contract. Its revised attachment/admission protocol is reviewed by
+`custom-native-transaction-contract-k58` before
+`custom-native-transaction-overlay-k57` exercises it in the actual
+companion and Modaliser, retaining every native acceptance condition above.
+The contract is independently inspectable; its model supplies no keyboard
+effect or production protocol. The parent remains live until the runtime
+observation/action and its bounded lifecycle are established together.

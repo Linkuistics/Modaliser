@@ -290,8 +290,14 @@ authorized Code installation could behave differently; this design does not add
 that permission requirement. The demonstrated overlay hook runs before sending
 the selection notification and performs no focus action. It is not a completion
 handoff, and neither that hook nor its diagnostic files become the transport.
-The request-owned exchange with Modaliser, including cancellation and a final
-selector check before a native effect, remains to be established end to end.
+The [native transaction design](vscode-native-editor-transaction.md) specifies
+an asynchronous dialog and terminal-only settlement replay for an isolated
+experiment. Its companion activation retains the worker across outstanding
+native work, including uncertain delivery. Cancellation cannot retract an
+already-issued setter or synchronously revoke a permit in another process.
+That candidate and its ownership model do not establish automatic keyboard
+delivery or adopt a shipping wire method. The exchange and native effect remain
+to be established together through the actual overlay.
 
 Any subsequent handoff stays inside the existing bounded editor-activation
 operation. It must carry the original peer/group/slot/name through every await,
@@ -1525,6 +1531,14 @@ an agent-launched control alone does not cover that actor. The current control
 has no target resolver, native setter, terminal-start probe or Space effect,
 and supplies no image-focus acceptance or transport/lifecycle guarantee.
 
+The [transaction design](vscode-native-editor-transaction.md) adds independent
+ownership traces and an explicit runtime adoption boundary. Its abstract model
+does not implement the dialog, establish native correspondence, measure the
+trial observation budget, or prove that a real executor is quiescent when it
+sends a receipt. Actual-overlay acceptance must exercise cancellation and lost
+settlement delivery as well as the image key effect. An unknown remote settlement
+keeps the activation occupied; a timeout is not a successful drain.
+
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,
 empty groups, more than eight groups, changed slot/name refusal, and repeated
@@ -1618,6 +1632,8 @@ side because the check does.
   is offered rather than performed.
 - [Companion installation](companion-installation.md) — the installation outcome,
   user-controlled restart, and distinction between disk state and active behavior.
+- [Native editor focus transaction](vscode-native-editor-transaction.md) — the
+  unshipped handoff design, ownership checks and remaining runtime acceptance.
 - ADR-0020 — the socket transport this reuses, and why a socket is an
   integration boundary rather than a workaround.
 - ADR-0021 — no library authors a key, a label or an alphabet.
