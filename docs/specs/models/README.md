@@ -11,6 +11,7 @@ Run from the repository root with Quint 0.32.0 and Node:
 ```sh
 node docs/specs/models/verify-editor-focus.mjs
 node docs/specs/models/verify-editor-executor.mjs
+node docs/specs/models/verify-editor-opening.mjs
 ```
 
 Each verifier typechecks its model, enumerates and checks every named
@@ -200,7 +201,68 @@ current peer. Each must fail its named behavioral trace. The sweep mutation
 anchor is scoped to the guard, so it does not rewrite the independently stated
 reclamation invariant.
 
-## What remains outside both models
+## Opening retirement
+
+[editorOpeningRetirement.qnt](editorOpeningRetirement.qnt) isolates the
+[opening retirement contract](../vscode-native-editor-transaction.md#opening-retirement).
+It starts after successful identity capture, claims capacity before starting
+reservation, and separates storage commitment from begin/acceptance/attachment
+delivery. Begin bytes may arrive after local close and reclamation; the peer can
+then accept only an unattached activation. Tuple persistence may finish after
+cancellation, while its send fence still prevents attachment.
+
+The model has three never-reused symbolic opening keys, up to three executor
+lifetimes, two recovery slots and one admitted opening at a time. The production
+capacity remains 16. Each key fixes its original owner; the activation identity
+is abstracted by acceptance plus Full durable state. It is plain Quint grouped
+ownership state with delivery events, following the other abstractions, not a
+second implementation of the dialog. It neither models nor composes the
+same-peer waiter/active queue.
+Admission and reclamation are separate operations here; the mandatory
+sweep-before-replay-before-capacity policy remains a runtime seam check. The
+capacity trace deliberately fills local-retired slots before reclaiming one,
+as a storage-bound control, not a prediction that an eligible sweep would refuse.
+
+| Contract | Discriminating traces |
+|---|---|
+| Reserve before begin; cancellation does not settle a pending write | `reserveBeforeBeginTest`, `expiryDuringReserveTest`, `pendingReserveCannotRetireTest` |
+| Local retirement needs no companion activation or receipt | `localRetirementIsNotAReceiptTest`, `lostAcceptanceRetiresWithoutReceiptTest`, `uncertainBeginMayArriveAfterReclaimTest` |
+| Durable tuple and a live send fence precede attachment | `attachmentNeedsDurableTupleTest`, `cancellationDuringTupleWriteTest`, `cancellationFencesAttachmentTest` |
+| Attachment uncertainty cannot use local retirement | `issuedAttachmentCannotRetireLocallyTest`, `cancellationCannotRecallAttachmentTest` |
+| A successor cannot recover the live no-send witness from Full | `partialCrashRetirementTest`, `fullTupleCrashCannotRecoverLiveWitnessTest`, `crashDuringTupleWriteTest` |
+| Recovery needs predecessor exclusion and settled storage | `disconnectDoesNotPermitTakeoverTest`, `crashAloneDoesNotAuthorizeRecoveryTest`, `pendingReserveBlocksRestartTest` |
+| Durable retirement and reclamation precede owner/capacity release | `retirementMustCommitBeforeReleaseTest`, `retirementFailureRetainsOwnershipTest`, `reclaimMustCommitBeforeCapacityReuseTest`, `boundedCapacityIncludesLocalRetirementsTest` |
+| Old keys and owners cannot mutate successors | `lateAcceptanceCannotBindSuccessorTest`, `successorIdentityIsForeignReceiptTest`, `staleCompletionCannotModifySuccessorTest` |
+
+The [opening report](editor-opening-verification.json) records 34 passing named
+traces, 12 rejected mutations and unchanged subject digests. Each mutation runs
+the entire deterministic suite, retaining its failed and passing test names;
+the named failure must occur without a parse/type/unset-state error. Mutation
+coverage is bounded to these mechanisms, not every possible defect.
+
+Sampled checks use Quint 0.32.0's TypeScript backend, seed `0x70` and at most
+80 steps: 5,000 broad traces and 1,000 steady traces. Broad sampling reaches
+local retirement 87 times and reclamation twice, but never attachment or a
+native receipt. The steady subset reaches attachment 983 times and a receipt
+246 times; it omits crash and permits cancellation only after attachment.
+Deterministic traces supply live expiry, lost acceptance and tuple-write race
+evidence that those sampling distributions cannot establish. The
+`witnessedRestartWithRetirement` predicate means both events occurred, not that
+retirement happened after restart; the ordered recovery tests establish that
+case. `witnessedCancelledFullTuple` reports a state, not how it was reached.
+
+Storage completion is a truthful atomic commit event and may happen after
+expiry/crash. Known failed retirement/reclamation leaves the old valid record;
+ambiguous storage remains owned. Exact predecessor exclusion and serialization
+of writes across crash are external assumptions, not detectors implemented by
+this model. Full-tuple recovery is unarmed here because the slice stops before
+native offers: it does not relax either earlier model's effect-debt rules.
+The provisional-only known no-commit path, identity captures, corrupt/lost
+records, real stream joins, callback fencing and waiter composition still need
+the storage/runtime seam checks. A green model cannot establish their physical
+atomicity or durability.
+
+## What remains outside these models
 
 - Actual OS process-lifetime observation, exclusive-lease implementation,
   durable storage, record corruption and real shutdown/reload integration.
@@ -227,11 +289,11 @@ reclamation invariant.
 
 The lifecycle abstraction includes an expiry event, not a real clock. The
 worker model still supplies latest-waiting and focus-loss-history checks;
-the lifecycle model does not reimplement that queue. Neither model gives
+the lifecycle model does not reimplement that queue. None of these models gives
 a liveness proof, exhaustive model checking or automatic keyboard acceptance.
 No-op refusal/replay inputs can extend a stalled sample to its step limit;
 a 100-step trace is not evidence of 100 steps of useful progress.
 
 Change the relevant abstraction before crediting it for a changed ownership
 rule, then rerun its verifier. Keep exclusions and native evidence work explicit
-in the design. Do not infer that the two green models are a verified composition.
+in the design. Do not infer that separate green models are a verified composition.

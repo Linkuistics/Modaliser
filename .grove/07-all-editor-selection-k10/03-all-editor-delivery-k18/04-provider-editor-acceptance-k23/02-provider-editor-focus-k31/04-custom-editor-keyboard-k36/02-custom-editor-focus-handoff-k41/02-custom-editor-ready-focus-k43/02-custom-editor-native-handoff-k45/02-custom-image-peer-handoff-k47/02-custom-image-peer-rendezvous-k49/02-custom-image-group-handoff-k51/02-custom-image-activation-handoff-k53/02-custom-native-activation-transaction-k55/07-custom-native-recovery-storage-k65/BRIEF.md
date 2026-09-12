@@ -85,3 +85,11 @@ design review before storage consumption. It owns reservation retirement when
 expiry/storage completion or crash occurs without an assigned activation tuple;
 initialization and damaged-record mechanics remain k67. The candidate keeps
 this unresolved case explicit instead of claiming opening deadlines finish it.
+
+k70 now defines local no-attachment retirement, with separate bounded opening
+checks, before storage consumption. The live native send fence and a successor's
+valid partial-record evidence are distinct; Full after crash retains receipt
+recovery. custom-native-opening-retirement-k71 reviews that design immediately
+before k67. Actual journal durability, stream/callback fencing and waiter/active
+composition remain assigned to k67/k57; no native completion or keyboard proof
+is supplied by these conditional rules.

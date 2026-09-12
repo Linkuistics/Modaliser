@@ -6,7 +6,7 @@ Modaliser's native context, proving automatic image keyboard delivery and bounde
 refusal/settlement behavior before adopting the protocol or planning delivery.
 
 ## Context
-Consume the current `docs/specs/vscode-native-editor-transaction.md` and both
+Consume the current `docs/specs/vscode-native-editor-transaction.md` and the
 ownership abstractions' limits. k60 specifies a Scheme coordinator, in-process
 native worker, durable original-tuple recovery, per-peer drain/replay and owned
 accessibility preparation. k61 reviews it; k62 supplies the platform effect/
@@ -32,6 +32,12 @@ in-process actor or completion mechanism.
   native runtime seam: both deadlines, malformed/wrong/late replies, captures
   and EOF on the same descriptor, crash before begin on either side of durable
   reservation, and active/waiter/opening capacity with deferred commands.
+  Exercise k70's native begin/attachment send fence with delayed Scheme callbacks,
+  late reserve/tuple writes and begin accepted after local retirement. Prove
+  no activation can navigate before attachment, unattached EOF/cancel needs no
+  receipt, and retiring a waiter cannot release its active predecessor's slot.
+  Show live local retirement without executor restart, Full crash receipt
+  recovery under the old tuple, and bounded refusal until old peer streams drain.
   Bind the actual extension host's listener/accepted socket without descriptor
   transfer using Modaliser's intended in-process runtime. Reload the extension
   host in a surviving Code window; omit the old terminal acknowledgement and

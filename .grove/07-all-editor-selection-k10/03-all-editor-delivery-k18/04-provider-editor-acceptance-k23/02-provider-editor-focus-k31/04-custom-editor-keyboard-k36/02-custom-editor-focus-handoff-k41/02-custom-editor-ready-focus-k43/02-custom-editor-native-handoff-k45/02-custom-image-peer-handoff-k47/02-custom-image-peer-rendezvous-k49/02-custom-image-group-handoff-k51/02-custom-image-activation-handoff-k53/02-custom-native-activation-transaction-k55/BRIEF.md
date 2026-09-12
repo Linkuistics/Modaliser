@@ -135,3 +135,9 @@ The narrow k69 review additionally identifies a reservation completing after
 pre-begin expiry with no activation tuple. custom-native-opening-retirement-k70
 and its required review precede k67; neither the opening tables nor the
 unchanged models establish retirement of that record.
+
+k70 supplies that local no-attachment retirement contract and a separate bounded
+opening abstraction; custom-native-opening-retirement-k71 reviews it before k67.
+Storage and runtime consumers retain concrete ordering/fence/queue checks, while
+k62/k63 retain executor/native quiescence and physical command drain. This
+producer and its model do not adopt the protocol or earn automatic delivery.

@@ -9,9 +9,10 @@ unavailable executor storage without forgetting possibly issued native work.
 
 ## Context
 Consume custom-native-opening-retirement-k70 and its required design review
-before choosing the storage representation for pre-begin reservations. k69
-exposes a live expiry/storage-completion case with no companion activation
-identity; do not presume the complete-tuple terminal receipt solves it.
+before choosing the storage representation for pre-begin reservations. The
+candidate now distinguishes partial reservations, full tuples and local-retired
+openings. k70's separate abstraction assumes valid serialized journal commits;
+it does not implement them or compose the active/waiting queue.
 
 Consume the parent k65 charter, the reviewed custom-native-peer-retirement-k66
 contract and the candidate native transaction spec. Its terminal sweep assumes a
@@ -21,6 +22,12 @@ valid bounded store and does not repair lost or inconsistent records.
 - Distinguish genuine initialization from loss of expected storage, including
   loss of every local marker. Specify bounded layout, record identity, atomic
   reserve/arm/terminal/release ordering, interrupted commits and write failures.
+- Realize k70's exact-key/expected-phase reserve, tuple binding, local retirement
+  and capacity reclamation with single-writer ordering across crash. Hold
+  capacity for writes in progress; never retire over an unresolved earlier
+  write. Verify known no-commit versus ambiguous completion, local-retired
+  reclamation without a peer request, and Full after a crash taking receipt
+  recovery even when the predecessor never actually sent attachment.
 - Provide a concrete recovery procedure and exact quiescence assumptions for
   corrupt/unavailable state. Neither erase/reset unknown obligations nor accept
   permanent loss of editor selection. State the recovery actor, exclusion of

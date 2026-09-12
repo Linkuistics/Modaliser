@@ -35,15 +35,13 @@ unresolved design prerequisites. The terminal sweep assumes valid durable
 records; it cannot repair their loss. Physical command confinement and native
 effect quiescence do not solve storage recovery.
 
-The opening also exposes a pre-begin reservation gap: storage may finish after
-expiry closed the stream, while the executor remains alive and no companion
-activation identity exists. The complete-tuple terminal receipt and recovery
-rules requiring predecessor exit do not define retirement of that record. The bounded
-design custom-native-opening-retirement-k70 must establish live retirement and
-crash recovery for this phase, followed by review before k67 consumes it.
-Retain the reservation meanwhile; neither silent deletion nor requiring an
-executor restart is an accepted final recovery policy. The opening phase table
-does not by itself complete this lifecycle. Neither ownership model covers it.
+The [opening retirement contract](#opening-retirement) covers reservation
+completion after expiry, uncertain begin delivery and lost acceptance without
+requiring a healthy executor to exit. It distinguishes local no-attachment
+retirement from complete-tuple receipt recovery. Its separate bounded abstraction
+contests that ordering; storage durability and synchronized runtime fences remain
+required seam checks. This producer requires design review before the storage
+design consumes it. First-use and damaged-storage recovery remain separate gaps.
 
 A separate evidence task must check the confinement of already-dispatched
 workbench commands across peer replacement: a stale callback can be prevented
@@ -114,6 +112,11 @@ replace the active durable reservation. Before admission it can only wait or
 cancel; disconnect retires it without navigation or native work. The companion
 can return before-offer `done` for that unstarted waiter without a native receipt.
 Only when admitted does it become the durable active reservation and attach.
+All accepted but unattached activations, including the active slot, follow the
+same no-navigation retirement on disconnect or observed cancellation. They
+require no native receipt. An attachment already sent is a different host-side
+case even if the companion has not received it; the opening rules below govern
+that uncertainty.
 An unrelated peer receives no such speculative dialog.
 
 The companion extends the existing one-active/latest-waiting activation worker
@@ -139,7 +142,8 @@ The native slot is released only after:
 2. no native client call remains live (through actual return or exact executor
    exit), and every potentially outstanding native effect has an established
    completion disposition; and
-3. its terminal receipt is retained durably, under the original tuple.
+3. its terminal receipt is retained durably, under the original tuple, or the
+   no-attachment local retirement below is durably committed.
 
 Neither delivery of that receipt nor companion `done` is a release condition.
 Receipt delivery and the companion's remaining drain belong to that peer.
@@ -183,9 +187,10 @@ conflicting work; do not silently promote the model's assumption to a guarantee.
 
 ## Quiescence and restart
 
-Every invocation carries a never-reused executor identity, request identity and
-original peer. The companion adds a never-reused activation identity. The
-complete tuple remains immutable even when a later executor delivers recovery.
+Every opening carries a never-reused executor identity, request identity and
+original peer: its **opening key**. The companion may add a never-reused
+activation identity. The opening key, and the complete tuple once assigned,
+remain immutable even when a later executor performs recovery.
 These are correlation values between cooperating local actors, not proof of
 liveness, quiescence, authorization or protection against another same-user
 program.
@@ -209,13 +214,15 @@ explicit evidence-backed rationale. Neither classifier proves AX quiescence.
 
 ### Durable record and ordering
 
-The host stores one active reservation and a bounded table of terminal replay
-entries. Reserve a replay slot before sending the operation's `begin` frame,
-including a same-peer waiter; the identity-only opening precedes reservation.
-For an admitted request, initially the durable reservation
-contains the peer/executor/request and `awaiting-acceptance`;
-persist the complete tuple before sending `attached`. A crash before attachment
-cannot authorize navigation or native work.
+The host stores one active reservation and a bounded table of recovery entries.
+Claim capacity while a reservation write is pending; persist the slot before
+sending the operation's `begin`, including a same-peer waiter. The identity-only
+opening precedes reservation. A **partial reservation** contains the opening
+key and bound peer process evidence, with no activation identity. It can mean
+begin was unsent, in flight or accepted with its reply lost. Persist the complete
+tuple before committing any `attached` send. A full tuple on disk means attachment
+may have escaped; merely having no recorded offer does not prove otherwise.
+No attached bytes may enter any output buffer before that durable transition.
 
 For each native write, persist **armed** with its kind and captured application
 lifetime before the write can be committed to issue. Preparation and focus both
@@ -229,11 +236,13 @@ disk record alone cannot supply the live witness after a crash. A crash
 between persisting armed and issuing the call therefore refuses conservatively;
 a new executor must not guess that the write had not happened.
 
-Persist the final terminal receipt before clearing the active reservation and
-releasing admission. Replaying it never reissues navigation, preparation or
-focus. Atomic record replacement and durable ordering are obligations of the
-host contract; unreadable, missing-when-expected or inconsistent records refuse
-admission rather than being reset. No automatic record deletion is recovery.
+Persist the final terminal receipt, or a justified local opening retirement,
+before clearing the active reservation and releasing admission. Only receipts
+are replayed, never navigation, preparation or focus. Atomic record replacement
+and durable ordering are obligations of the host contract; unreadable,
+missing-when-expected or inconsistent records refuse
+admission rather than being reset. Deletion without a justified retirement or
+acknowledgement is not recovery.
 The storage layout must independently distinguish first initialization from
 loss of an expected record; a single absent file cannot do so. The current
 candidate has no corrupt-storage reset. The peer witness below applies only to
@@ -243,6 +252,72 @@ naming an evidence task or deleting the record.
 All native references die with their native invocation and are never restored
 from storage.
 
+### Opening retirement
+
+One shared native context owns an opening key from capacity claim through
+storage, stream close and retirement, whether or not Scheme receives a callback.
+The context serializes begin/attachment issue against cancellation, expiry and
+close. Record commitment to send before enqueueing bytes to any transport
+buffer. Cancellation permanently disables both sends; issue that won first is
+already owned. A late storage completion or `accepted` callback cannot revive
+the context, allocate a successor's identity or bypass that fence.
+
+The live **no-send witness** is the synchronized observation, after disabling
+initiation, that the relevant send never committed. It is not a missing callback,
+socket error or absence of a tuple. No-begin implies no-attachment; an uncertain
+begin may still have a no-attachment witness. Joining stream work stops local
+senders and fences callbacks; it need not retract buffered begin bytes or prove
+the peer has processed EOF. Those bytes can only create an unattached activation.
+
+For local retirement, first stop initiation, close/join the stream and join every
+pending capture and journal operation for that key. Inspect the final valid
+record only after those joins. Never race a retirement/deletion write against an
+earlier reserve or tuple-binding write. Then use the applicable evidence:
+
+| Owned state and evidence | Disposition |
+|---|---|
+| No reservation was committed, with a known joined no-commit result and no begin send | Release provisional capacity only. No durable retirement record or companion receipt is invented. An ambiguous write result is not this case. |
+| Live executor; reserve completes after cancellation/expiry; begin provably unsent | Commit local no-attachment retirement under the opening key. No executor restart or peer response is required. |
+| Live executor; begin delivery uncertain or acceptance lost; attachment provably unsent | The same local retirement, whether or not the peer assigned an activation. Do not retry begin or fabricate that identity. |
+| Live executor; tuple-binding write completes after cancellation; attachment provably unsent | Join that write and retire locally with the original key and any learned activation. Full tuple persistence alone does not defeat the live witness. |
+| Successor; exact predecessor excluded, prior storage operations settled, valid partial reservation | Recover locally under the old opening key. Partial state proves attachment could not have been sent; it does **not** prove begin was unsent. No peer death or acknowledgement is required. |
+| Successor; full tuple, even if the predecessor crashed before actually sending attachment | Use complete-tuple recovery below. The live no-send witness did not survive; absence of an offer is insufficient. |
+| Live attachment may have committed | Use ordinary complete-tuple retirement and receipt replay. Close or elapsed time does not convert this into local opening retirement. |
+| Pending/ambiguous storage or lifetime exclusion, invalid record, or inconsistent key/phase | Retain ownership and capacity; report the specific failure. k67 owns storage resolution and repair; k62 owns executor exclusion. |
+
+**Local no-attachment retirement** is a durable terminal disposition of the
+opening key, not a `settled` wire receipt. It records that no attachment can
+ever escape this owner. An optional already-learned activation stays correlated
+but creates no receipt obligation. It releases only this opening's admission
+ownership; retiring an unattached waiter never releases another active owner's
+native slot. If begin reached the companion, its attachment gate prevents
+navigation, offer, marker creation and native work. Observed cancellation or EOF
+retires that unstarted activation without a receipt; a late attachment to the
+closed/replaced activation is refused. Host retirement does not assert the peer
+already observed EOF. A temporarily parked peer stream still counts against its
+two-stream limit, so subsequent openings may refuse until that peer drains it.
+There is no extra timeout that silently discards the latest healthy waiter.
+
+Commit this disposition before releasing admission, and durably reclaim its
+capacity before reuse. k67 may realize retirement and reclamation as one atomic
+transaction, or retain a local-retired record followed by durable reclamation.
+In the latter form it counts toward the 16-slot limit until reclaimed; the next
+explicit selection's local sweep removes it without peer probes or network
+replay. A crash after retirement resumes reclamation, never begin or attachment.
+Failure of retirement retains active ownership; failure of reclamation retains
+the occupied slot and refuses that selection. If no write ever committed, a
+known joined failure permits the provisional-only disposition above.
+
+The storage contract must enforce expected-key/expected-phase replacement,
+single-writer ordering including operations interrupted by crash, durable
+complete-tuple-before-attachment, and atomic capacity accounting with retirement
+and reclamation. A returned or abandoned write callback cannot be the ordering
+barrier. All callbacks carry the old key and runtime generation; already-fenced
+callbacks may drain but cannot write after retirement or mutate a reused slot.
+These are requirements for k67's concrete commit mechanism, not a claim that
+atomic rename, executor exit or a storage mock establishes durability. Lost or
+corrupt records cannot be interpreted as a partial reservation or an empty store.
+
 ### Executable recovery decisions
 
 On a later explicit selection, a newly claimed executor first reads the
@@ -251,9 +326,11 @@ accept a recovered original tuple.
 
 | Evidence | Action |
 |---|---|
-| Old executor still alive, or lifetime/lease observation uncertain | Refuse takeover. The live executor observes disconnect/cancellation, drains actual work, and retains its receipt for later replay. |
+| Old executor still alive, or lifetime/lease observation uncertain | Refuse takeover. The live executor handles its own opening retirement or complete-tuple drain/replay; a successor cannot supply its live no-send witness. |
+| Durable local-retired opening record | Reclaim its slot durably without any peer request. Never manufacture a tuple or replay it as a receipt. |
+| Exact predecessor exclusion, joined storage, valid partial reservation | Apply local no-attachment retirement under the original opening key, then durably reclaim capacity. |
 | Durable terminal receipt | Replay that identical receipt to its original peer. Native admission is already free; no native work is repeated. |
-| Exact predecessor exit, unarmed reservation, no potentially issued write | Retire the old invocation as `executor-lost`, persist the receipt under its original tuple, and release the native reservation. An abandoned in-process read cannot initiate further work after exit. |
+| Exact predecessor exit, full-tuple unarmed reservation, no potentially issued write | Retire the old invocation as `executor-lost`, persist the receipt under its original tuple, and release the native reservation. An abandoned in-process read cannot initiate further work after exit. |
 | Exact predecessor exit, armed reservation, independently established effect quiescence | Persist `executor-lost` for the original tuple, then release and replay. The new executor is only the delivery/recovery actor. |
 | Armed reservation with no such evidence, including an AX timeout return | Return `recovery-unavailable`, retain the reservation and old peer's outstanding handoff. No successor native work or fallback legacy send. |
 
@@ -307,7 +384,7 @@ or offer native work. Persisting the tuple and admitting it precede attachment.
 | `identify` | Modaliser | Fresh post-capture nonce on a provisionally admitted stream; no activation or receipt obligation. |
 | `identified` | Companion | Echo that nonce and this peer's address; await begin within the opening deadline, without entering the worker. |
 | `begin` | Modaliser | Identity validated twice and replay capacity reserved durably; request tuple assignment, not navigation. |
-| `accepted` | Companion | Tuple assigned and selection tracked; no navigation or target AX work. |
+| `accepted` | Companion | Tuple assigned and selection tracked; no navigation or target AX work. Disconnect/cancellation before attachment retires it without a native receipt. |
 | `attached` | Modaliser | Complete tuple retained durably and admitted to companion navigation; no target AX work yet. |
 | `offer` | Companion | Navigation settled and selector/layout validated; marker descriptor offered. Owned accessibility preparation and subsequent inspection may begin. |
 | `ready` | Modaliser | Preparation/inspection completed with one native candidate; no focus setter issued. |
@@ -330,15 +407,15 @@ companion work remains peer-owned.
 | Companion on an unopened native dialog | `identify` | Claim an available stream slot and echo once; if the two slots are occupied, close only this opening without touching active/waiting work. |
 | Executor awaiting identity | `identified` | Require the fresh nonce, original peer address, successful equal second capture and unexpired opening budget; only then reserve and send begin. |
 | Companion identified, awaiting begin | `begin` | Accept once on this same stream before its deadline; assign the tuple under existing active/waiting rules. |
-| Either side before begin | Wrong nonce/address, duplicate opening frame, begin before identified, malformed/oversize frame, or any other wrong-phase frame | Close this opening, log protocol refusal and release only its provisional ownership; never assign or revive an activation. |
-| Either side in the opening | EOF, cancellation, capture failure or opening expiry | Close and release provisional ownership; ignore late replies. Join pending local work and retain any persisted reservation under the unresolved pre-begin disposition below. |
+| Either side before begin | Wrong nonce/address, duplicate opening frame, begin before identified, malformed/oversize frame, or any other wrong-phase frame | Disable sends and close; log protocol refusal, join pending work and apply opening retirement. Never assign or revive an activation from the invalid frame. |
+| Either side in the opening | EOF, cancellation, capture failure or opening expiry | Disable sends, close and join local work; ignore late replies. Pending writes keep their owner/capacity. Apply opening retirement only after the required joins and evidence. |
 | Either live side, including before attachment | `cancel` | Cancel and drain; duplicates harmless. |
-| Executor awaiting acceptance | `accepted` | Retain tuple; attach only if still admitted and uncancelled. |
+| Executor awaiting acceptance | `accepted` | Bind the tuple durably; the synchronized attachment-send fence also requires this original opening to remain admitted and uncancelled after the write. |
 | Companion awaiting attachment | `attached` | Navigate only if still current and uncancelled. |
 | Executor attached without an offer | `offer` | Prepare/inspect only if still current and uncancelled. |
 | Companion offered, without ready | `ready` | Revalidate publicly; cancellation during the await prevents permit. |
 | Executor ready | `permit` | Fresh native resolution and one focus attempt if still eligible. |
-| Companion with an assigned tuple, before or after offer | `settled` | Accept matching terminal receipt, cancel further initiation and drain commands. |
+| Companion with an assigned tuple, before or after offer | `settled` | Accept matching terminal receipt, cancel further initiation and drain commands. An unattached activation can instead retire on cancellation/EOF without that receipt. |
 | Executor without an offer, or after settlement | `done` | Finish the dialog; this cannot settle a pending native call. |
 | Cancelled side | Matching late `attached`, `offer`, `ready`, `permit` | Consume without starting work. |
 | Retired tuple | Identical terminal duplicate | Acknowledge retained history only; never modify a successor. |
@@ -349,8 +426,8 @@ permit and focus attempt per stream.
 Other wrong-phase or duplicate action-bearing frames cancel/drain the live
 dialog; late-frame and terminal-idempotence rules take precedence.
 A conflicting terminal receipt is refused. Cancellation before acceptance
-closes the connection; a tuple learned later is retained only to settle, never
-to revive the selection.
+closes the connection; a tuple learned later may only drain or retire its old
+opening. It never authorizes attachment or revives selection.
 
 Frames are newline-delimited JSON, capped at 64 KiB of UTF-8 **bytes before
 decoding**. Reject oversize/malformed frames and bound queued delivery with
@@ -368,12 +445,15 @@ create a marker or grant a permit. Its closed replies echo the tuple:
 (mismatched or evicted state). `recovery-unavailable` is a **local runtime
 outcome**, never a companion claim that the executor is quiet.
 
-Retain at most 16 recovery slots in total, including the active reservation's
-reserved slot. Reserve capacity before beginning that activation. Each peer has
+Retain at most 16 recovery slots in total, including reservations in progress,
+the active reservation, unattached waiters, local-retired records awaiting durable
+reclamation and terminal receipts. Claim capacity before starting its write and
+persist it before begin. Each peer has
 at most one active dialog, one accepted unattached waiting dialog and one most
 recent retired receipt. Every accepted dialog, including the waiter, consumes
-reserved recovery capacity; a retired waiter's capacity is released only through
-the terminal acknowledgement rules. If replacing a waiter cannot reclaim its
+reserved recovery capacity. A provably never-attached waiter's capacity follows
+local opening retirement; attachment-possible work follows terminal receipt
+acknowledgement rules. If replacing a waiter cannot reclaim its
 slot, refuse another acceptance instead of accumulating streams or records.
 On an eligible explicit selection, first perform the bounded local terminal
 sweep below, then replay any remaining terminal entry for the selected original
@@ -442,9 +522,11 @@ Run the local terminal sweep, selected-peer replay and capacity preflight before
 opening; hold provisional admission while identifying. Cancellation closes the
 opening without begin. Crash/EOF after identified and before begin creates no
 companion activation. If reservation already persisted, retain it; closing the
-opening never silently deletes a durable obligation. Live retirement and crash
-recovery without an assigned activation identity remain the explicit k70
-prerequisite, distinct from the complete-tuple unarmed recovery table.
+opening never silently deletes a durable obligation. Apply
+[opening retirement](#opening-retirement) after joining local work: begin may
+have reached the companion even when no acceptance arrived. A valid partial
+record permits local recovery only after predecessor exclusion and storage
+settlement; a full tuple requires the separate recovery table.
 No native work is possible before the durable reservation and later offer.
 
 The concrete candidate uses `LOCAL_PEERTOKEN`, `PROC_PIDTBSDINFO` and
@@ -463,7 +545,9 @@ waiting for a server response, under the no-transfer condition. See the
 [source basis](../research/custom-native-peer-retirement.md#source-basis-and-rejected-shortcut).
 
 On each later explicit selection, inspect the valid bounded store locally
-before deciding capacity. For every durably terminal, unacknowledged entry,
+before deciding capacity. Local-retired openings are eligible for durable
+reclamation without a peer observation. For every terminal **receipt** entry
+still unacknowledged,
 the host checks its recorded positive PID and birth stamp in the **same boot**:
 
 | Observation for that recorded process | Reclamation evidence |
@@ -507,8 +591,9 @@ never
 becomes “the whole store is full of live peers.” This bounds initiated work, not
 kernel-call or disk latency.
 
-Only durably terminal entries can enter this sweep. Peer death never retires
-an active reservation, an armed write or a possible native effect. It never
+Only durably terminal entries can enter this sweep. Local opening retirement
+and peer-receipt reclamation carry their different evidence above. Peer death
+never retires an active reservation, an armed write or a possible native effect. It never
 settles an old workbench command. After deletion, a late frame still names its
 original never-reused peer/tuple; no receipt is delivered to the replacement.
 The exact storage transaction and initialization rules remain the separate
@@ -626,19 +711,22 @@ a record or touch accessibility. Existing query/notification seams stay intact.
 
 These are facets of one invocation-bound native runtime, not independent
 adapters communicating through Scheme. A shared native context binds the
-original tuple, cancellation cell, journal and stream EOF hook. The dialog's
-EOF handler updates that cell directly. The focus operation performs durable
+opening key, any subsequently assigned tuple, cancellation cell, journal and
+stream EOF hook. The dialog's EOF handler updates that cell directly. The focus
+operation performs durable
 arming on the native worker before its final resolve/issue fence; it does not
 ask Scheme to perform blocking storage under the evaluation lock. Native storage
 failure prevents issue, and cancellation while arming is observed at the fence.
 
+Begin and attachment use that same native context's cancellation/send fence;
+Scheme's delayed reentry cannot schedule an unguarded write or socket send.
 Scheme's substituted runtime tests policy only. Separate Swift tests of this
 same shared context inject both identity captures on the dialog-owned descriptor,
 inert stream EOF, blocked journal completion and
 blocked AX calls to verify direct cancellation and durable-arm-before-issue,
-including delayed Scheme reentry. These cross-facet orderings are not proved by
-a Scheme fake or either ownership model. Host registration tests must also
-exercise setting the Scheme dependency to `#f` while the runtime is draining.
+including delayed Scheme reentry. These concrete cross-facet orderings are not
+proved by a Scheme fake or an ownership abstraction. Host registration tests
+must also exercise setting the Scheme dependency to `#f` while the runtime is draining.
 
 The coordinator owns phase transitions, latest waiting selection, replay policy,
 deadlines and user-visible outcomes. Swift owns stream I/O, byte limits,
@@ -737,12 +825,22 @@ peer's entry. Its callback
 destination check does not prove that an old command has no physical effect in
 a replacement peer's surviving window. The identity-only opening, same-peer
 attachment gate, replay capacity reservation for its waiter and
-admission-to-worker composition are excluded from both models. Verify those at
+admission-to-worker composition are excluded from those two models. Verify those at
 the companion/runtime seam with deferred active commands, repeated replacement,
 focus loss before attachment, disconnect, late attachment and a full replay
 table. Neither model supplies complete wire
 phases, framing, route completeness, elapsed-time accuracy or keyboard effects.
 Sampled green results are not exhaustive verification or a liveness proof.
+
+A separate [opening abstraction](models/README.md#opening-retirement) checks
+reservation/tuple persistence racing cancellation and crash, uncertain begin,
+attachment commitment, local retirement, full-tuple receipt recovery and durable
+capacity reclamation. Its interruption traces and mutation controls include a
+late begin accepted after local reclamation, a full tuple whose live no-send
+witness cannot be recovered, and pending writes surviving expiry or crash.
+It assumes valid serialized storage and positive predecessor exclusion; it does
+not establish either. It does not compose the companion's active/waiting queue
+with admission, nor model identity challenge, capture, native offers or effects.
 
 At the runtime seam, use deferred command/native completions, local framed
 streams, a fake clock and temporary durable storage. Exercise interruption before
@@ -760,6 +858,14 @@ marker or native write before begin/attachment/offer as appropriate. Exercise
 crash after identified both before and after reservation, delayed reservation
 past expiry, and cancellation while capture/storage is pending: close prevents
 begin, joins retain pending work, and durable unarmed records survive.
+For a valid partial record, prove local retirement after joined completion
+without restarting the healthy executor or contacting the peer. Cover begin
+buffered but not yet accepted, lost acceptance and late acceptance after local
+reclamation. With a tuple write pending, cancellation must prevent attachment
+after the write finishes; after a crash, Full must instead take receipt recovery.
+Exercise each ordering in the actual native send fence with delayed Scheme
+callbacks. Prove no native receipt is required by an accepted unattached peer
+on EOF/cancel; distinguish that from an attachment already queued for delivery.
 With deferred active commands, fill active plus waiter and attempt a third
 identify; prove refusal preserves both and never grows the stream count.
 Retire/join the old waiter before its replacement opens; transfer the opening
@@ -768,10 +874,10 @@ if the executor disappears. Inject descriptor replacement/close between the
 lifetime and dialog facets; a successful first capture alone must not bind it.
 Check sweep-before-selected-peer-replay-before-capacity ordering with full and
 non-full temporary stores, empty/nonempty deletion batches and failed writes.
-These are separate required seam checks, not results of the headless echo
-fixture or either unchanged ownership model. k70 must supply and review the
-pre-begin retirement outcome before these crash/expiry checks can pass;
-durable mechanics remain k67.
+These remain required concrete seam checks. The headless echo fixture does not
+exercise them, and the separate opening abstraction supplies only conditional
+ordering evidence. Consume the reviewed opening retirement contract before
+testing its durable mechanics in k67 and its runtime integration in k57.
 
 The actual-runtime experiment must use a newly owned TestAnyware clone and the
 actual companion activation and in-process Modaliser actor. Prove repeated
@@ -802,6 +908,21 @@ for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
 
 ## Alternatives considered
+
+- **Retire never-attached openings locally**, chosen: the live send fence or a
+  valid partial record after predecessor exclusion proves no attachment can
+  escape. It avoids fabricating an activation or replaying a receipt to an
+  unknown tuple. It requires exact-key journal ordering and a shared native
+  fence; peer EOF may lag local retirement.
+- **Require executor exit or peer acknowledgement for every reserved opening**,
+  rejected: expiry while reservation persists would make an otherwise healthy
+  executor stop, and a begin that never arrived has no activation to acknowledge.
+  Neither condition is needed for proven no-attachment retirement. Full-tuple
+  crash recovery and possibly issued native effects keep their stronger rules.
+- **Add a query/abort protocol to recover a missing activation**, not selected:
+  delayed begin and bounded peer history would need another reconciliation
+  contract. The durable attachment gate already rules out effectful work for
+  partial reservations. Reopen only if runtime evidence defeats that boundary.
 
 - **Age-bounded terminal eviction**, rejected: elapsed age proves neither
   receipt acceptance nor exact peer retirement. Reconsider only with an

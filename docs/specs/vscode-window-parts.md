@@ -308,10 +308,13 @@ has explicit phase/refusal rules and independent deadlines on both sides,
 within the active/waiting two-stream limit. The candidate still requires
 actual-runtime binding and surviving-window extension-host reload checks,
 owned by custom-native-transaction-overlay-k57.
-First-use/corrupt-storage recovery remains an unresolved design prerequisite;
-pre-begin reservation retirement without a companion activation identity is
-also unresolved and assigned to custom-native-opening-retirement-k70 before
-storage design consumption.
+The [opening retirement contract](vscode-native-editor-transaction.md#opening-retirement)
+defines local durable retirement without a wire receipt when attachment cannot
+escape, including reservation completion after expiry and uncertain begin.
+A live no-send witness is distinct from a successor's valid partial-record
+evidence; full-tuple crash recovery still uses receipts. Its separate opening
+abstraction contests ordering, while design review and concrete storage/runtime
+checks remain required. First-use/corrupt-storage recovery remains unresolved.
 The sweep assumes valid durable records and cannot repair missing obligations.
 The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does

@@ -800,17 +800,35 @@ PID does not. Distinct from the peer address used to route a receipt, and from
 native-effect quiescence or workbench command drain.
 
 **Terminal sweep** (native editor transaction) — the bounded local examination
-of durable terminal receipts before selected-peer replay and capacity refusal
-on an explicit selection.
-Only acknowledged receipts or receipts for positively ended peer processes can
-be reclaimed. Unknown observations retain entries. It sends no unrelated
-network retries and cannot release an active or uncertain native reservation.
+of durable terminal entries before selected-peer replay and capacity refusal
+on an explicit selection. Local no-attachment retirements need no peer witness;
+receipts require acknowledgement or positive evidence that their peer process
+ended. Unknown observations retain receipts. Reclamation is durable before
+capacity reuse. The sweep sends no unrelated network retries and cannot release
+an active or uncertain native reservation.
 
 **Identity opening** (native editor transaction) — the bounded challenge and
 host-observed process binding on the eventual dialog, before a durable slot
 and begin. It shares the active/waiting stream limit but creates no activation
 or receipt obligation itself. Distinct from attachment and native permission;
 its phase and failure rules belong to the candidate transaction spec.
+
+**Opening key / partial reservation** (native editor transaction) — the original
+peer, executor identity and never-reused request identity correlate an opening
+before the companion assigns an activation. A partial durable record holds that
+key and peer process evidence without an activation identity; under the candidate
+ordering, it proves attachment was impossible, but not that begin was unsent.
+
+**No-send witness** (native editor transaction) — a live synchronized observation
+that begin or attachment never committed to any transport buffer, made after
+permanently disabling initiation. A successor cannot recover it from missing
+replies and instead needs valid durable phase evidence and predecessor exclusion.
+
+**Local no-attachment retirement** (native editor transaction) — the durable
+terminal disposition of an opening whose attachment cannot escape, after joining
+owned storage and stream work. It requires durable capacity reclamation but no
+invented activation or wire receipt, and is distinct from native-effect retirement
+and complete-tuple receipt replay.
 
 **Executor instance** (native editor transaction) — one Modaliser lifetime
 participating in the candidate native handoff, with native execution kept
