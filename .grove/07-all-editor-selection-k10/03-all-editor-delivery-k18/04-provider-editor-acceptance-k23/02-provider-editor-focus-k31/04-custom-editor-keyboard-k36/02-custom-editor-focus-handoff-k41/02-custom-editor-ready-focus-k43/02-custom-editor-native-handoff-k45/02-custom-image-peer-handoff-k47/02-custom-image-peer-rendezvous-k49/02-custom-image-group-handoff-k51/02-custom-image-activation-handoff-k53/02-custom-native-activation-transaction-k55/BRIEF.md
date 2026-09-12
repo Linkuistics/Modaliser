@@ -73,3 +73,7 @@ companion and Modaliser, retaining every native acceptance condition above.
 The contract is independently inspectable; its model supplies no keyboard
 effect or production protocol. The parent remains live until the runtime
 observation/action and its bounded lifecycle are established together.
+
+k58's review found lifecycle gaps the overlay experiment would build on;
+`custom-native-transaction-contract-k59` integrates those findings ahead of
+k57, which now sits at position 04.
