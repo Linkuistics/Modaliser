@@ -4,7 +4,10 @@
 2026-09-12. The notebook-diff failure has a concrete upstream cause: its editor
 pane inherits an empty focus method. A fresh isolated native control reproduces
 keyboard input remaining in the terminal. No production remedy is delivered by
-this diagnosis; provider focus acceptance remains open.
+this diagnosis. The later [browser focus audit](integrated-browser-focus.md#reassessment-and-delivery-scope)
+preserves the actual failure but removes notebook cell-focus remediation from
+this delivery on the human's priority and pruning request. Custom acceptance
+and loading measurement remain independent work.
 
 ## Pinned source path
 
@@ -89,7 +92,9 @@ returned the window shell but no notebook-cell target, both
 [after](provider-focus-evidence/diff-ax-accessibility.json) the accessibility
 toggle. These observations establish a limitation of this probe/setup, **not**
 that macOS accessibility can never expose the target. Chromium accessibility
-activation and direct AX queries remain untested. The earlier
+activation and direct AX queries were untested in this diagnosis. The later
+[target discovery](provider-accessibility-targets.md) establishes that discovery
+path, without a focus-action or selection-completion proof. The earlier
 [text-diff snapshot](provider-focus-evidence/ax-default.json) is setup evidence,
 not notebook-diff evidence.
 
@@ -107,7 +112,10 @@ together before adding a production click:
   selecting the originating VSCode window. The pointer path also needs the
   inert host-installed seam required by ADR-0023 before automated tests use it.
 
-This is the concrete design/implementation split allowed by k31. Design must
+These are conditional design obligations for a production click if one is
+chosen. Notebook cell-focus remediation was subsequently removed from this
+delivery in k38; these obligations do not create a dependency for another
+provider. Any future design must
 establish a supported target and the completion handoff, preserve saved
 peer/group/slot/name checks, account for focus loss and layout/content, and
 demonstrate a real target in an owned clone. It should test a supported native
@@ -133,17 +141,18 @@ same inputs. This suite is automated regression evidence, not GUI focus proof.
 All 134 tests in 12 suites passed. All 33 installed companion files in the guest
 hash record also matched the local manifest and compiled output byte for byte.
 
-`provider-focus-remedy-k34` owns the design and target proof;
-`provider-focus-remedy-k35` implements and verifies notebook-diff focus through
-the actual overlay. `custom-editor-keyboard-k36` establishes discriminating
-custom-editor keyboard effects through the overlay, including hidden/recreated
+`provider-focus-remedy-k34` closes with its native AX discovery preserved;
+notebook-focus-handoff-k39 and provider-focus-remedy-k35 are abandoned following
+the human's pruning request during k38. `custom-editor-keyboard-k36` establishes
+discriminating custom-editor keyboard effects through the overlay, including hidden/recreated
 content and terminal-panel starts. The image provider's
 [script](https://github.com/microsoft/vscode/blob/645f29cc3176500b4b5762ba887cf2a7f0ffdf2c/extensions/media-preview/media/imagePreview.js)
 restores scroll position and handles modifier keys; no custom keyboard trial
 was run here. Use distinct before/after scroll positions and allow rendering to
 settle; k30's unchanged Page Down screenshot remains inconclusive.
 
-The parent k31 remains live until these children deliver its full focus criteria.
+The parent k31 remains live for the independent custom-editor acceptance and
+preserves the measured notebook limitation under its revised scope.
 k32 still owns loading measurements; k25 still owns final versioned delivery.
 The Release Notes exception is unchanged. Graph startup again failed with an
 incompatible active generation; no graph project/generation/coverage was

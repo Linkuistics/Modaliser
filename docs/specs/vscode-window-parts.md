@@ -134,8 +134,8 @@ within that group to the saved index, checking its name before further steps.
 Group-local navigation opens the selected existing input directly in its group
 and awaits that operation. It avoids the resource-resolution and duplicate-group
 redirection of the indexed editor-service command. If the tab is already
-selected, explicitly focus the active editor group so keyboard focus leaves the
-terminal panel or sidebar.
+selected, explicitly focus the active editor group to request keyboard focus
+for its selected pane. Native focus behavior is verified separately below.
 
 The adapter uses only the fixed commands for next/previous group,
 next/previous editor in group, and focus active editor group. Traverse group
@@ -175,12 +175,31 @@ while its inner document does not receive keys. Delivery accepts this observed
 failure of immediate inner focus: the user may need a later explicit native
 Focus Active Editor Group action once the webview is visible. Correct
 group/slot/name selection remains required. This exception is confined to
-Release Notes; other webviews, other editor types and the VisualJJ sidebar
-retain their keyboard-focus requirements. It is separate from the accepted
-read-to-act races and adds no automatic retry, delay, DOM manipulation or
+Release Notes and supplies no evidence about another editor's focus. It is
+separate from the accepted read-to-act races and adds no automatic retry, delay, DOM manipulation or
 VSCode patch. The [native focus investigation](../research/webview-focus-recovery.md)
 records the controls on VSCode 1.137.0/macOS 26.5, their limits and the human's
 acceptance; it does not establish a focus result for every version or provider.
+
+**Integrated Browser uses the unchanged native activation path.** Its public
+tab input is `undefined` on the tested Code 1.137.0, so it supplies a real
+unrecognised-input case. Native group focus reaches its WebContentsView through
+the browser renderer's guarded focus handoff. Actual-overlay trials from freshly
+verified terminal input demonstrate page arrow-key scrolling for already-selected,
+hidden/shown and closed/recreated browser content. No browser-specific remedy,
+page click or new focus protocol is required. The
+[browser evidence](../research/integrated-browser-focus.md) pins installed and
+minimum-version source and records the final-byte/group/window checks still due.
+
+**Notebook-diff cell-focus remediation is outside this delivery.** The human
+does not use notebooks and requested pruning after the focus audit. Its row
+must still select the saved group/slot/name; the observed native cell-focus
+failure remains a documented limitation, not a passing keyboard probe or a
+delivered fix. Ordinary notebook cell focus passed separately. Target-discovery
+research is retained, but no notebook AX/pointer handoff is scheduled. This scope
+decision does not waive Integrated Browser, custom-editor, other webview or
+VisualJJ keyboard-focus acceptance. Reopen cell-focus design for a new user
+requirement or a demonstrated need in an in-scope editor.
 
 ### 2. The wire protocol: one query, bounded notifications, and no command passthrough
 
@@ -1025,21 +1044,29 @@ effort across concurrent workbench changes and may visit intermediate tabs.
 
 #### Scenario: the row is already active
 - **WHEN** the target tab is selected but the terminal panel has keyboard focus
-- **THEN** focus moves to the editor group without navigating to another tab
+- **THEN** native focus is requested for the editor group without navigating to
+  another tab, with the documented Release Notes and notebook-diff limits
 
 #### Scenario: Integrated Browser page focus
 
 - **WHEN** an Integrated Browser row is selected from terminal-panel focus and
   its saved group/slot/name still matches, including an already-selected tab
-  or a browser whose content was hidden and shown again
+  or a browser whose content was hidden/shown or closed/recreated
 - **THEN** the intended browser editor is selected and arrow keys scroll its
   page content for reading, without another user focus action or selecting
   a page element or text
-- **AND** the remedy does not activate links/buttons or edit page content;
+- **AND** selection does not activate links/buttons or edit page content;
   address-bar focus, a form-field caret, text selection, or terminal/workbench
   focus does not establish this scrolling outcome
 - **AND** this behavior has its own acceptance evidence; the Release Notes
   limitation does not apply to Integrated Browser
+
+#### Scenario: notebook-diff selection with the retained native limitation
+
+- **WHEN** a notebook-diff row's saved group/slot/name still matches
+- **THEN** native navigation selects that tab
+- **AND** the observed failure to transfer keyboard input into its cell editor
+  is recorded separately; notebook cell-focus remediation is outside this delivery
 
 #### Scenario: Release Notes recreates its webview
 
@@ -1282,7 +1309,9 @@ of these editor effects.
 call arguments and sequencing; they cannot establish native keyboard focus or
 rendering. Drive text, custom, notebook, webview, text-diff, notebook-diff,
 unrecognised inputs where a real fixture is available, and editor-grid terminals
-through the actual overlay. Keep a fake-only unknown-kind case labelled as such.
+through the actual overlay. Integrated Browser now supplies a real unrecognised
+input; do not carry the earlier unavailable-fixture gap forward. Mocks alone
+still cannot establish behavior for other unobserved kinds.
 
 **Integrated Browser is the user's priority editor.** Its actual input kind and
 focus behavior must be established using that built-in editor, not inferred
@@ -1296,16 +1325,30 @@ not the requirement or its acceptance probe. A separately labelled manual
 control may diagnose a failure but cannot supply the missing overlay behavior.
 Include terminal-panel starts, already-selected tabs and hidden/reopened
 content, with native-navigation controls and final-delivery-byte repeats.
-The user does not use notebooks; notebook investigation follows this browser
-case and supplies no evidence for it.
+The [retained browser trials](../research/integrated-browser-focus.md) pass on
+unchanged development bytes. Repeat them on final delivery bytes and retain
+split-group/window acceptance; one loaded ordinary page is not proof for
+arbitrary sites, key-intercepting pages, blank/error/loading content or versions.
+
+Before each keyboard-focus trial, establish the claimed starting surface using
+fresh, harmless input and capture its effect. For a terminal start, a visible
+stdin recorder plus an arrow sequence proves that keys reach it; the target
+page must not react to that control. After overlay selection, record the target's
+distinct key effect and absence of new terminal input. `activeTerminal`,
+`Tab.isActive`, window focus, an unchanged old marker or a lone DOM focus flag
+does not prove keyboard focus. Inspect the relevant editable/reading surface:
+an unfocused notebook renderer iframe does not imply an unfocused cell editor.
 
 Native accessibility remains a candidate for focus targeting after selection;
 the companion's model remains the only listing source. Electron's documented
 accessibility activation has exposed notebook-diff content in an isolated
 diagnostic, but no focus-action or owning-window/group handoff has been
 established. The [target-discovery evidence](../research/provider-accessibility-targets.md)
-records that boundary. A settable focus attribute or discovered rectangle alone
-must not be treated as keyboard delivery or an adopted production remedy.
+records that boundary. Notebook cell-focus remediation is outside this delivery;
+this discovery does not make a generic AX remedy a prerequisite for browser,
+custom-editor or loading acceptance. A settable focus attribute or discovered
+rectangle alone must not be treated as keyboard delivery or an adopted
+production remedy.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,
@@ -1353,6 +1396,10 @@ side because the check does.
 
 ## Out of scope
 
+- **Notebook-diff cell-focus remediation in this delivery.** Preserve actionable
+  rows and the measured native limitation described above. The user's browser
+  reading case works without the proposed notebook handoff; retain the discovery
+  evidence without carrying its rejected implementation chain as future work.
 - **Any use of the accessibility tree for these listings.** Rejected in
   ADR-0026, which records the evidence for the option and the condition that
   would reopen it. Neither `ax-tab-rows` nor `ax-press-handle` is built, and

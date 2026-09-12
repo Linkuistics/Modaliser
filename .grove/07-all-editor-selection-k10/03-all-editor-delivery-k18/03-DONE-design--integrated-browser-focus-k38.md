@@ -54,3 +54,46 @@ The prior Release Notes exception remains specific to Release Notes.
 The existing inert extension adapter is the first automated seam. Native GUI
 behavior requires an owned clone. Scope expansion is lazy: do not solve every
 browser/preview provider or notebook focus before delivering this browser case.
+
+## Decisions (running log)
+
+- Use the real Integrated Browser, a loopback reading fixture that observes
+  scroll/key events without steering focus, and the unchanged all-type adapter.
+  Its actual public tab input is `undefined` on Code 1.137.0; no exported
+  `TabInput` class matches it. Native source calls this UnknownInput.
+- The human challenged the starting-focus evidence: "Maybe you should verify
+  your focus detection?" Strengthen it with a visible terminal stdin recorder
+  immediately before each overlay action and an arrow-key negative control.
+  Active terminal/tab flags and unchanged old text do not prove keyboard focus.
+- The human also requested revisiting earlier working/failing assumptions and
+  pruning future work made unnecessary by corrected evidence. Audit those
+  premises against actual keyboard effects and the reading/scrolling goal;
+  do not carry speculative remedy work forward as an established need.
+- Fresh terminal stdin controls and page event/viewport evidence establish all
+  three browser overlay cases (already selected, hidden, closed/recreated) and
+  both native controls with unchanged guest subjects. Each five-Down-arrow
+  probe moved the page 200 pixels and sent no additional bytes to the terminal.
+  Retain the unchanged adapter; no browser focus remedy or planning leaf is
+  needed. k25 must repeat on final delivered bytes.
+- On the human's pruning request, remove the scheduled notebook handoff/remedy
+  leaves k39/k35 from this delivery; retain their actual native limitation and
+  notebook row-selection coverage. Custom focus was not demonstrated broken:
+  k36 is independent acceptance, and k32 measures selection progress rather
+  than waiting for an unselected notebook remedy or a 100 ms content-load bound.
+- The single fresh-context evidence audit was integrated: retain actual
+  notebook-diff key failures and Release Notes controls; distinguish the relevant
+  notebook cell editor from renderer iframe focus; remove custom/loading remedy
+  dependencies and stale claims that native AX discovery was untested. Reconcile
+  the earlier body-click restriction with the already granted pointer permission.
+- Durable evidence and current contract are in
+  `docs/research/integrated-browser-focus.md` and the window-parts spec. The
+  observation verifier passes all five trials; 141 guest files and 58 local
+  inputs are unchanged, with all 33 installed companion files matching the
+  compiled source payload. The owned clone is stopped. No production change,
+  new protocol/seam, formal model or ADR is needed for this scoped acceptance
+  and rejected delivery branch; final versioning/install remains k25.
+- Final reconciliation passes: diagnostic syntax and the observation verifier
+  pass, all 198 checked local document links resolve, and no production file
+  changed. k39/k35 are marked ABANDONED in place. k34 has no live leaf; its
+  revised scope and retained evidence are promoted through k31/k23/k18/k10/root.
+  k36/k32/k24/k25 remain live for their independent acceptance and delivery work.

@@ -2,8 +2,8 @@
 
 
 ## Goal
-Deliver keyboard focus for provider-backed editor selection, resolving the
-notebook-diff failure and establishing a discriminating custom-editor probe.
+Establish discriminating custom-editor keyboard acceptance and preserve the
+measured notebook results under the revised delivery scope.
 
 ## Context
 Consume `docs/research/provider-editor-acceptance.md` and its evidence from
@@ -22,17 +22,17 @@ clone; this does not authorize testing against the host desktop.
 ## Done when
 - Diagnose the provider focus path using pinned installed VSCode source and
   isolated native controls; preserve saved peer/group/slot/name behavior.
-- Implement a supported remedy, including a targeted click if needed and
-  reliable, and verify it through the actual overlay. Avoid guessing a universal
-  panel coordinate from a single fixture; account for content/layout and keep
-  inert automated seams for outward pointer reach.
-- Establish discriminating notebook-diff and custom-editor keyboard effects
-  from terminal-panel starting focus, and repeat after hiding/reopening as
-  appropriate. A manual click control is not proof that the overlay does it.
+- Establish a discriminating custom-editor key effect from freshly verified
+  terminal-panel input, including already-selected and hidden/recreated cases.
+  Remedy only a demonstrated in-scope defect at a supported, inertly testable
+  seam. A manual click control is not proof that the overlay performs it.
+- Preserve notebook and notebook-diff row-selection evidence and the actual
+  native notebook-diff cell-focus failure. Cell-focus remediation is outside
+  this delivery on the human's priority and pruning request during k38.
 - Rerun relevant automated and GUI checks, retain final-byte identities and
   immutable-subject evidence, and stop only the owned clone.
-- If the remedy needs a larger design/implementation split, decompose at that
-  seam. Do not extend the Release Notes exception to provider failures.
+- If a custom-editor remedy needs design work, externalize that concrete gap.
+  Do not infer a shared defect from notebook or Release Notes behavior.
 
 ## Notes
 Provider loading measurement follows in k32; host versioning/install stays k25.
@@ -51,22 +51,24 @@ Provider loading measurement follows in k32; host versioning/install stays k25.
 
 ## Decomposition
 
-The human subsequently clarified that they do not use notebooks and prioritize
-VSCode's Integrated Browser. `integrated-browser-focus-k38` precedes the provider
-subtree. k34 now contains the target-discovery evidence k37 and the remaining
-notebook-focus-handoff-k39 design; no notebook focus remedy has been delivered.
-Reuse browser work where applicable when this subtree resumes.
+The human does not use notebooks and prioritizes VSCode's Integrated Browser.
+During k38 they requested verified focus detection, reassessment of earlier
+claims, and pruning. All three browser overlay cases and both native controls
+pass with fresh terminal stdin controls and page arrow-key scrolling. See
+`docs/research/integrated-browser-focus.md`. No shared remedy is needed for it.
 
 `provider-focus-diagnosis-k33` delivers pinned source and native controls:
 NotebookTextDiffEditor inherits an empty focus method, and native group focus
 leaves Shift-Right in the terminal. See `docs/research/provider-focus-diagnosis.md`.
-The original implementation is larger than a local command adjustment: a
-host-side click needs a live target and selection-completion handoff, neither
-of which the current notification/AX probe establishes.
+A host-side click, if chosen, would need a live target and selection-completion
+handoff. That conditional design cost is not proof that every native alternative
+is unavailable, or that another provider requires that mechanism.
 
-`provider-focus-remedy-k34` settles that design and demonstrates target
-feasibility. `provider-focus-remedy-k35` implements it and verifies notebook-diff
-focus through the actual overlay. `custom-editor-keyboard-k36` supplies the
-independent custom-editor keyboard acceptance and fixes any demonstrated gap.
-These children retain the original Done when in full. k31 remains live; k32
-still owns loading measurements and k25 final installation.
+`provider-focus-remedy-k34` closes with k37's completed AX discovery preserved;
+its notebook-focus-handoff-k39 and downstream provider-focus-remedy-k35 are
+abandoned. The notebook-diff failure remains real and documented; its cell-focus
+remedy is removed from this delivery. Notebook row-selection coverage remains.
+`custom-editor-keyboard-k36` is independent acceptance: k30's unchanged Page Down
+viewport did not establish a custom focus defect. k31 remains live for that
+probe and any demonstrated custom gap; k32 owns loading measurement and k25
+final installation without a notebook-remedy dependency.

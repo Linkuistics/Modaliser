@@ -40,13 +40,26 @@ stopped. The current installer and release-facing restart instructions remain.
 
 The human clarified during provider-focus-remedy-k34: "I don't use notebooks
 at all, my prime concern is browser panels in the editors", identifying
-VSCode's Integrated Browser. `integrated-browser-focus-k38` now precedes the
-remaining provider subtree. Establish selection and page keyboard focus for
-that real editor; neither notebook evidence nor the Release Notes exception
-substitutes. Retain notebook work later without treating it as the priority.
+VSCode's Integrated Browser. `integrated-browser-focus-k38` establishes its
+real unknown input and passing page keyboard focus through the unchanged
+overlay adapter. Already-selected, hidden/shown and closed/recreated browser
+cases and both native controls pass with fresh terminal stdin controls, five
+page Down-arrow events and 200 pixels of scrolling. No browser remedy is needed.
 The browser focus outcome is to select editor panel X and immediately scroll
 its content with arrow keys to read it. Selecting page text or focusing a form
 field is not the requirement and does not demonstrate the requested outcome.
+
+The human then asked to verify focus detection, revisit working/failing
+assumptions and prune unnecessary future work. Notebook handoff design k39 and
+implementation k35 are abandoned; k34 closes with native AX discovery k37
+preserved. The notebook-diff failure was real, but its cell-focus remedy is
+removed from this delivery; notebook row selection remains required. Custom
+keyboard acceptance k36 remains independent because its earlier probe was
+inconclusive. Loading measurement k32 remains a bounded command/API-progress
+check, without a notebook-remedy dependency or 100 ms content-load requirement.
+See `docs/research/integrated-browser-focus.md`. k24 retains group/window checks
+including the browser; k25 repeats the browser cases on final versioned bytes
+and owns installation. No new host delivery occurred in k38.
 
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
@@ -59,8 +72,9 @@ under the position/name check; see the all-editor brief and current-state spec.
 In webview-native-focus-acceptance-k29 the human accepted the observed native
 Release Notes focus limitation and asked to continue delivery: the correct tab
 is selected, but its contents may need a later explicit native focus action.
-This is the bounded exception in `docs/specs/vscode-window-parts.md`; other
-editor-focus requirements and the isolated acceptance controls remain binding.
+This is the bounded exception in `docs/specs/vscode-window-parts.md`; it does
+not establish another editor's focus behavior. Other focus requirements and
+the separate notebook scope decision above retain their isolated controls.
 The remaining matrix and fresh-version installation stay with
 all-editor-delivery-k18.
 

@@ -8,11 +8,14 @@ deliver a uniquely versioned companion through the retained installation flow.
 ## Decomposition
 
 The human's priority is VSCode's Integrated Browser, and they do not use
-notebooks. `integrated-browser-focus-k38` was inserted ahead of the remaining
-provider subtree to establish that editor's selection and page keyboard focus.
-Any required browser implementation planning must also be inserted ahead of
-the provider subtree; do not return to notebook remediation before resolving
-the browser case. k25 repeats this acceptance against its final delivery bytes.
+notebooks. `integrated-browser-focus-k38` establishes its real unknown input
+and passing page keyboard focus through the unchanged overlay adapter, including
+already-selected, hidden/shown and closed/recreated content. Fresh terminal stdin
+controls verify starting focus; five Down keys then move the page 200 pixels
+without further focus actions or new terminal bytes. Both native controls pass.
+No browser remedy or planning leaf is needed. k25 repeats this acceptance on
+final delivery bytes; k24 retains browser split-group/window checks. See
+`docs/research/integrated-browser-focus.md`.
 For this browser, keyboard focus means that arrow keys scroll the page's
 content for reading after selecting editor panel X. Page element or text
 selection is not required and is not the acceptance probe.
@@ -31,9 +34,16 @@ selection, passing notebook cell focus, a notebook-diff focus failure reproduced
 with native commands and restored by a cell click, and an inconclusive custom
 image keyboard probe despite observed inner DOM focus. See
 `docs/research/provider-editor-acceptance.md`. `provider-editor-focus-k31`
-owns focus remediation and discriminating custom keyboard checks;
+owns independent custom keyboard checks and the retained notebook results;
 `provider-loading-observation-k32` owns measured loading and final provider
-acceptance. k23 remains live; no provider focus exception was granted.
+acceptance. During k38 the human requested verifying focus detection, revisiting
+earlier assumptions and pruning. Notebook handoff design k39 and implementation
+k35 are abandoned; k34 closes with k37's native AX discovery preserved.
+Notebook-diff's actual native cell-focus failure remains documented and its
+remedy is outside this delivery. Notebook row-selection coverage remains.
+Custom's earlier Page Down probe was inconclusive, not a demonstrated defect;
+k36 proceeds independently and k32 measures command/API timing without a remedy
+dependency or a 100 ms content-readiness requirement. k23 remains live.
 
 webview-initial-focus-k26 resolved the release-notes acceptance question through
 native reproduction, focus/load tracing and the human's explicit decision in
@@ -41,8 +51,9 @@ webview-native-focus-acceptance-k29: "Accept this release-notes limitation and
 continue delivery (Recommended)". Correct saved group/slot/name selection
 remains required. The observed native loss of immediate inner keyboard focus
 when Release Notes creates or recreates its webview is accepted; a later
-explicit native Focus Active Editor Group action may be needed. Other webviews,
-other editor types and the VisualJJ sidebar retain their focus requirements.
+explicit native Focus Active Editor Group action may be needed. This exception
+supplies no evidence for other webviews or editor types; their focus requirements
+and the separate notebook scope decision stand above.
 No supported automatic recovery was established or added. See
 docs/research/webview-focus-recovery.md and docs/research/webview-initial-focus.md.
 Text, text-diff and
@@ -64,9 +75,10 @@ previous build/install and VM workflow. The root brief forbids host GUI testing.
   duplicate resources in different groups, changed tab/group order, closed
   targets, preview preservation, selection from a terminal and another window.
 - Drive the actual overlay action and verify the saved group/slot/name and
-  keyboard focus, applying only the accepted Release Notes exception and its
-  controls below. Include duplicates with `revealIfOpen` both enabled and
-  disabled, empty groups and more than eight groups. Ordinary previews stay
+  keyboard focus, retaining the accepted Release Notes controls and the separate
+  notebook-diff cell-focus limitation above. Include duplicates with
+  `revealIfOpen` both enabled and disabled, empty groups and more than eight
+  groups. Ordinary previews stay
   previews; record native transient-preview normalization with previews disabled
   and normal group restoration separately. The human accepts race conditions and
   native traversal can visit intermediate tabs.
@@ -83,7 +95,10 @@ Follow tab-activation-contract-k20 and the current spec rather than the earlier
 universal no-substitute criterion. A saved slot/name mismatch stops; same-name
 replacement is a match. Verify a tab already selected from a terminal-panel
 starting focus, editor-grid terminals in both listings, and an unknown-kind case
-only when a real fixture is available (keep fake-only coverage labelled).
+using the real Integrated Browser fixture now established by k38. Other
+unobserved kinds remain unproved by mocks. Prove each claimed terminal start
+with fresh key input; a remembered active-terminal flag or unchanged old text
+does not establish focus.
 
 ## Agreed test seams
 

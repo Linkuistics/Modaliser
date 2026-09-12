@@ -1,37 +1,31 @@
 # provider-focus-remedy-k34 — brief
 
 ## Goal
-Establish a supported, target-aware provider focus remedy and its sequencing
-contract so implementation can deliver notebook-diff keyboard focus reliably.
+Preserve the completed notebook target discovery and close the unneeded
+cell-focus remedy path under the human's revised delivery scope.
 
 ## Context
 
-The human's later clarification prioritizes VSCode's Integrated Browser and
-says they do not use notebooks. `integrated-browser-focus-k38` is ahead of this
-subtree. The original notebook goal below remains unresolved, later work.
+The human prioritizes VSCode's Integrated Browser, does not use notebooks, and
+asked during k38 to verify focus detection, revisit working/failing assumptions,
+and prune unnecessary future work. Fresh terminal stdin controls and page
+scrolling establish that the browser needs no remedy. Notebook cell-focus
+remediation is removed from this delivery; it is not scheduled later work.
 Consume `docs/research/provider-focus-diagnosis.md`, the k30 baseline, and
 `docs/specs/vscode-window-parts.md`. The installed NotebookTextDiffEditor inherits
 an empty focus method. Current Scheme selection is a one-way peer notification;
 the host cannot know when native selection has settled. Initial TestAnyware AX
-snapshots expose no cell target, even after toggling screen-reader mode, but
-Chromium AX activation/direct AX queries have not been tested.
+snapshots exposed no cell target. k37 subsequently established direct native
+AX discovery after activation, but did not test a focus action or handoff.
 
 ## Done when
-- Verify candidate native focus operations or a targeted pointer remedy against
-  the installed and manifest-minimum source. Establish a real target in an owned
-  TestAnyware clone; source speculation alone does not settle feasibility.
-- Specify how selection completion reaches the pointer owner, or how a verified
-  native remedy avoids that handoff. Preserve originating peer/group/slot/name,
-  focus-loss cancellation and serialized activation semantics.
-- For a click, derive a live content target from layout and semantics; account
-  for split groups, scrolling/collapsed or empty content, hidden/recreated panes,
-  owning window and user focus changes. No universal guessed panel coordinate.
-- Specify inert default seams for outward native reach, and what happens when
-  no trustworthy target is available. Do not silently call selection-only success
-  keyboard-focus success or broaden the Release Notes exception.
-- Update the current-state design/spec where the decision settles; pass concrete
-  implementation and acceptance cases to k35. Retain source and GUI evidence,
-  immutable subjects, and stop only the owned clone.
+- Retain k37's native AX discovery and its unproved action/handoff boundary.
+- Record the actual notebook-diff native focus limitation without claiming a
+  remedy or an exhaustive rejection of every native alternative.
+- Prune k39 and downstream k35 on the human's pruning request, and promote the
+  revised scope to k31 and the delivery chain. Preserve notebook row selection.
+- Retain the stopped-clone and immutable-subject evidence. Reopen remedy design
+  only for a new user requirement or demonstrated need in an in-scope editor.
 
 ## Notes
 The human already authorizes mouse movement/clicking editor panels. Do not ask
@@ -54,9 +48,11 @@ manual control demonstrates feasibility, not delivered overlay behavior.
 
 ## Decomposition
 
-`provider-accessibility-targets-k37` preserves the bounded discovery evidence
-and the user's priority. `notebook-focus-handoff-k39` retains the original
-remedy contract, including a live action proof and the owning-window/serialized
-selection handoff; no part of that contract is closed by exposing a text area.
-Integrated Browser work runs first in `integrated-browser-focus-k38`, outside
-this subtree, and any applicable native reach should be reused here afterward.
+`provider-accessibility-targets-k37` delivered the bounded discovery evidence.
+`notebook-focus-handoff-k39` and downstream `provider-focus-remedy-k35` are
+abandoned under the revised scope; their original contracts remain in their
+terminal leaves. This closes provider-focus-remedy-k34 by removing the rejected
+remedy work, not by claiming that discovery delivered keyboard focus.
+`docs/research/integrated-browser-focus.md` records the audit and browser proof.
+k31 retains independent custom-editor acceptance, and k32 retains loading
+measurement; neither requires a notebook mechanism.

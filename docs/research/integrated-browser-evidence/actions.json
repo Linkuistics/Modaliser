@@ -1,0 +1,1624 @@
+{
+  "vm": "integrated-browser-k38",
+  "commandPrefix": "testanyware --vm integrated-browser-k38 --json",
+  "note": "Final trial actions only. started is the host timestamp before invoking each tool; gaps include pacing and read-only captures, not measured activation latency. Retains the failed recreated-after parts read and its successful retry.",
+  "actions": [
+    {
+      "started": "2026-09-12T04:32:01.288Z",
+      "args": "input type SELECTED",
+      "result": {
+        "chunk_id": "f7380b",
+        "wall_time_seconds": 0.71301125,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"chars\": 8,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"SELECTED\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:03.164Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "847858",
+        "wall_time_seconds": 0.00000275,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.243Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/selected-terminal-control.png",
+      "result": {
+        "chunk_id": "0f7ed7",
+        "wall_time_seconds": 0.000003,
+        "exit_code": 0,
+        "original_token_count": 41,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/selected-terminal-control.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.349Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/selected-before.png",
+      "result": {
+        "chunk_id": "bb3d28",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/selected-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.442Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/selected-before-terminal.jsonl",
+      "result": {
+        "chunk_id": "040b04",
+        "wall_time_seconds": 0.0000035,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 832,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.513Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/selected-before-tabs.json",
+      "result": {
+        "chunk_id": "d88e37",
+        "wall_time_seconds": 0.000002209,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.585Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "685c8e",
+        "wall_time_seconds": 0.000002166,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.702Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/selected-before-parts.json",
+      "result": {
+        "chunk_id": "3b665c",
+        "wall_time_seconds": 0.000002292,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.774Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/selected-before-events.jsonl",
+      "result": {
+        "chunk_id": "92c33d",
+        "wall_time_seconds": 0.00000275,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 8127,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-before-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:04.842Z",
+      "args": "input key f6",
+      "result": {
+        "chunk_id": "53df43",
+        "wall_time_seconds": 0.0000025,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:07.912Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/selected-overlay.png",
+      "result": {
+        "chunk_id": "6e4b9e",
+        "wall_time_seconds": 0.000002667,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/selected-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:08.034Z",
+      "args": "input key j",
+      "result": {
+        "chunk_id": "77d90d",
+        "wall_time_seconds": 0.000003708,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:11.109Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/selected-focused.png",
+      "result": {
+        "chunk_id": "1f619e",
+        "wall_time_seconds": 0.000002542,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/selected-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:11.233Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "952c5b",
+        "wall_time_seconds": 0.000002875,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:11.608Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "db583b",
+        "wall_time_seconds": 0.000002959,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:11.989Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "e469ac",
+        "wall_time_seconds": 0.000002458,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:12.393Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "96a77e",
+        "wall_time_seconds": 0.000002917,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:12.783Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "b348a8",
+        "wall_time_seconds": 0.000002417,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:14.173Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/selected-after.png",
+      "result": {
+        "chunk_id": "6e8e81",
+        "wall_time_seconds": 0.000003709,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/selected-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:14.291Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/selected-after-terminal.jsonl",
+      "result": {
+        "chunk_id": "7c7cb2",
+        "wall_time_seconds": 0.00000225,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 832,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:14.361Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/selected-after-tabs.json",
+      "result": {
+        "chunk_id": "0fa8f2",
+        "wall_time_seconds": 0.000002958,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:14.430Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "387512",
+        "wall_time_seconds": 0.000003167,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:14.564Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/selected-after-parts.json",
+      "result": {
+        "chunk_id": "a0dd3a",
+        "wall_time_seconds": 0.000002792,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:14.632Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/selected-after-events.jsonl",
+      "result": {
+        "chunk_id": "6ab96f",
+        "wall_time_seconds": 0.000002166,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 13835,\n  \"local\": \"docs/research/integrated-browser-evidence/selected-after-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:26.982Z",
+      "args": "input key p --modifiers cmd",
+      "result": {
+        "chunk_id": "5bb0fc",
+        "wall_time_seconds": 0.000740375,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:28.149Z",
+      "args": "input type alpha.txt",
+      "result": {
+        "chunk_id": "f6efe9",
+        "wall_time_seconds": 0.000003625,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:29.249Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "185d46",
+        "wall_time_seconds": 0.000003833,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:31.348Z",
+      "args": "input key p --modifiers cmd,shift",
+      "result": {
+        "chunk_id": "d458b8",
+        "wall_time_seconds": 0.000613625,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:32.520Z",
+      "args": "input type 'Terminal: Focus Terminal'",
+      "result": {
+        "chunk_id": "c61e85",
+        "wall_time_seconds": 0.316910083,
+        "exit_code": 0,
+        "original_token_count": 25,
+        "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:34.010Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "c540bc",
+        "wall_time_seconds": 0.000002916,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:35.616Z",
+      "args": "input type HIDDEN",
+      "result": {
+        "chunk_id": "d4fcda",
+        "wall_time_seconds": 0.523374167,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"chars\": 6,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"HIDDEN\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:37.309Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "134b95",
+        "wall_time_seconds": 0.000002708,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:38.388Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/hidden-before.png",
+      "result": {
+        "chunk_id": "1cf4b2",
+        "wall_time_seconds": 0.000002417,
+        "exit_code": 0,
+        "original_token_count": 38,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/hidden-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:38.486Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/hidden-before-terminal.jsonl",
+      "result": {
+        "chunk_id": "770599",
+        "wall_time_seconds": 0.0000025,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 1158,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:38.558Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/hidden-before-tabs.json",
+      "result": {
+        "chunk_id": "82e1a0",
+        "wall_time_seconds": 0.00000275,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:38.627Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "f5eac5",
+        "wall_time_seconds": 0.000001583,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:38.758Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/hidden-before-parts.json",
+      "result": {
+        "chunk_id": "0060bc",
+        "wall_time_seconds": 0.000001958,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:38.829Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/hidden-before-events.jsonl",
+      "result": {
+        "chunk_id": "d4f4a1",
+        "wall_time_seconds": 0.000002084,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 14172,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-before-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:38.898Z",
+      "args": "input key f6",
+      "result": {
+        "chunk_id": "d63a28",
+        "wall_time_seconds": 0.000002125,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:41.968Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/hidden-overlay.png",
+      "result": {
+        "chunk_id": "467725",
+        "wall_time_seconds": 0.000002459,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/hidden-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:42.090Z",
+      "args": "input key j",
+      "result": {
+        "chunk_id": "329c66",
+        "wall_time_seconds": 0.000002834,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:45.162Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/hidden-focused.png",
+      "result": {
+        "chunk_id": "ab17d2",
+        "wall_time_seconds": 0.000002583,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/hidden-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:45.285Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "cc24df",
+        "wall_time_seconds": 0.0000025,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:45.660Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "968572",
+        "wall_time_seconds": 0.000002584,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:46.058Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "b364c2",
+        "wall_time_seconds": 0.000002792,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:46.441Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "dc54e6",
+        "wall_time_seconds": 0.000002959,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:46.844Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "39e2dc",
+        "wall_time_seconds": 0.000002792,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:48.245Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/hidden-after.png",
+      "result": {
+        "chunk_id": "3badf1",
+        "wall_time_seconds": 0.000001417,
+        "exit_code": 0,
+        "original_token_count": 38,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/hidden-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:48.371Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/hidden-after-terminal.jsonl",
+      "result": {
+        "chunk_id": "b22a25",
+        "wall_time_seconds": 0.000002917,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 1158,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:48.442Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/hidden-after-tabs.json",
+      "result": {
+        "chunk_id": "388b82",
+        "wall_time_seconds": 0.000003833,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:48.511Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "908e62",
+        "wall_time_seconds": 0.000002584,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:48.647Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/hidden-after-parts.json",
+      "result": {
+        "chunk_id": "dddb7a",
+        "wall_time_seconds": 0.000001666,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:32:48.719Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/hidden-after-events.jsonl",
+      "result": {
+        "chunk_id": "e43b9a",
+        "wall_time_seconds": 0.000002208,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 19642,\n  \"local\": \"docs/research/integrated-browser-evidence/hidden-after-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:08.728Z",
+      "args": "input key w --modifiers cmd",
+      "result": {
+        "chunk_id": "ae026f",
+        "wall_time_seconds": 0.005123292,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "{\n  \"key\": \"w\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:10.903Z",
+      "args": "input key p --modifiers cmd,shift",
+      "result": {
+        "chunk_id": "30db5b",
+        "wall_time_seconds": 0.000002542,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:12.076Z",
+      "args": "input type 'Browser: Open Integrated Browser'",
+      "result": {
+        "chunk_id": "cb767c",
+        "wall_time_seconds": 0.420752458,
+        "exit_code": 0,
+        "original_token_count": 27,
+        "output": "{\n  \"chars\": 32,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Browser: Open Integrated Browser\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:13.672Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "02b591",
+        "wall_time_seconds": 0.000003167,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:15.251Z",
+      "args": "input type http://127.0.0.1:8765/reading",
+      "result": {
+        "chunk_id": "1c3449",
+        "wall_time_seconds": 0.104906208,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"chars\": 29,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"http://127.0.0.1:8765/reading\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:16.525Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "ad747b",
+        "wall_time_seconds": 0.00000275,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:19.124Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/recreated-loaded.png",
+      "result": {
+        "chunk_id": "3de8e4",
+        "wall_time_seconds": 0.000002167,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/recreated-loaded.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:19.250Z",
+      "args": "input key p --modifiers cmd",
+      "result": {
+        "chunk_id": "70a17e",
+        "wall_time_seconds": 0.000001584,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:20.423Z",
+      "args": "input type alpha.txt",
+      "result": {
+        "chunk_id": "1e2abb",
+        "wall_time_seconds": 0.000003583,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:21.522Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "39a86c",
+        "wall_time_seconds": 0.000003041,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:23.103Z",
+      "args": "input key p --modifiers cmd,shift",
+      "result": {
+        "chunk_id": "bc2a85",
+        "wall_time_seconds": 0.003819708,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:24.280Z",
+      "args": "input type 'Terminal: Focus Terminal'",
+      "result": {
+        "chunk_id": "9c3f7f",
+        "wall_time_seconds": 0.31951525,
+        "exit_code": 0,
+        "original_token_count": 25,
+        "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:25.773Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "5c4df4",
+        "wall_time_seconds": 0.000002958,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:27.368Z",
+      "args": "input type RECREATED",
+      "result": {
+        "chunk_id": "50fa29",
+        "wall_time_seconds": 0.829801458,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"RECREATED\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:29.365Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "b07bd5",
+        "wall_time_seconds": 0.000003459,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:30.448Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/recreated-before.png",
+      "result": {
+        "chunk_id": "5020f0",
+        "wall_time_seconds": 0.000002583,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/recreated-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:30.554Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/recreated-before-terminal.jsonl",
+      "result": {
+        "chunk_id": "c4b77b",
+        "wall_time_seconds": 0.00000325,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 1619,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:30.625Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/recreated-before-tabs.json",
+      "result": {
+        "chunk_id": "e533ed",
+        "wall_time_seconds": 0.000002375,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:30.691Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "27f513",
+        "wall_time_seconds": 0.0000015,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:30.832Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/recreated-before-parts.json",
+      "result": {
+        "chunk_id": "c71a56",
+        "wall_time_seconds": 0.00000225,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:30.900Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/recreated-before-events.jsonl",
+      "result": {
+        "chunk_id": "952ac5",
+        "wall_time_seconds": 0.00000225,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 20637,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-before-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:30.964Z",
+      "args": "input key f6",
+      "result": {
+        "chunk_id": "569f2b",
+        "wall_time_seconds": 0.000002208,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:34.028Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/recreated-overlay.png",
+      "result": {
+        "chunk_id": "80433f",
+        "wall_time_seconds": 0.000002209,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/recreated-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:34.156Z",
+      "args": "input key j",
+      "result": {
+        "chunk_id": "148f77",
+        "wall_time_seconds": 0.000003292,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:37.232Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/recreated-focused.png",
+      "result": {
+        "chunk_id": "cdf24e",
+        "wall_time_seconds": 0.000002375,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/recreated-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:37.355Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "99d1fc",
+        "wall_time_seconds": 0.000003375,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:37.727Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "07b2d8",
+        "wall_time_seconds": 0.0000045,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:38.119Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "422bac",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:38.510Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "da14aa",
+        "wall_time_seconds": 0.000002333,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:38.893Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "4e5203",
+        "wall_time_seconds": 0.000002875,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:40.276Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/recreated-after.png",
+      "result": {
+        "chunk_id": "ddc0c4",
+        "wall_time_seconds": 0.000002375,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/recreated-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:40.398Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/recreated-after-terminal.jsonl",
+      "result": {
+        "chunk_id": "1e9213",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 1619,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:40.464Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/recreated-after-tabs.json",
+      "result": {
+        "chunk_id": "29b282",
+        "wall_time_seconds": 0.000002375,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:40.527Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "5623ba",
+        "wall_time_seconds": 2.902552166,
+        "exit_code": 0,
+        "original_token_count": 73,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"Process timed out after 3s\",\n  \"stdout\": \"\",\n  \"timed_out\": true\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:56.513Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/recreated-after-terminal.jsonl",
+      "result": {
+        "chunk_id": "938661",
+        "wall_time_seconds": 0.000002916,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 1619,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:56.592Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/recreated-after-tabs.json",
+      "result": {
+        "chunk_id": "24ab36",
+        "wall_time_seconds": 0.000002458,
+        "exit_code": 0,
+        "original_token_count": 44,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:56.672Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "064318",
+        "wall_time_seconds": 0.000003208,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:56.811Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/recreated-after-parts.json",
+      "result": {
+        "chunk_id": "b276bc",
+        "wall_time_seconds": 0.000002417,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:56.880Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/recreated-after-events.jsonl",
+      "result": {
+        "chunk_id": "8e52a7",
+        "wall_time_seconds": 0.000002125,
+        "exit_code": 0,
+        "original_token_count": 48,
+        "output": "{\n  \"bytes\": 26198,\n  \"local\": \"docs/research/integrated-browser-evidence/recreated-after-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:56.950Z",
+      "args": "input key p --modifiers cmd,shift",
+      "result": {
+        "chunk_id": "9c3a1a",
+        "wall_time_seconds": 0.00000275,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:58.128Z",
+      "args": "input type 'Terminal: Focus Terminal'",
+      "result": {
+        "chunk_id": "73c380",
+        "wall_time_seconds": 0.3117135,
+        "exit_code": 0,
+        "original_token_count": 25,
+        "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:33:59.609Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "c290d8",
+        "wall_time_seconds": 0.000002916,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:01.204Z",
+      "args": "input type NATIVEGROUP",
+      "result": {
+        "chunk_id": "229fe2",
+        "wall_time_seconds": 1.049608875,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"chars\": 11,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"NATIVEGROUP\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:03.430Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "4b409f",
+        "wall_time_seconds": 0.000002834,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:04.517Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/native-group-before.png",
+      "result": {
+        "chunk_id": "a40f75",
+        "wall_time_seconds": 0.0000025,
+        "exit_code": 0,
+        "original_token_count": 40,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/native-group-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:04.627Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/native-group-before-terminal.jsonl",
+      "result": {
+        "chunk_id": "c6f76f",
+        "wall_time_seconds": 0.000002375,
+        "exit_code": 0,
+        "original_token_count": 50,
+        "output": "{\n  \"bytes\": 2170,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:04.699Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/native-group-before-tabs.json",
+      "result": {
+        "chunk_id": "316988",
+        "wall_time_seconds": 0.000002542,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:04.769Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "ee0902",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:04.908Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/native-group-before-parts.json",
+      "result": {
+        "chunk_id": "855930",
+        "wall_time_seconds": 0.000002541,
+        "exit_code": 0,
+        "original_token_count": 46,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:04.979Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/native-group-before-events.jsonl",
+      "result": {
+        "chunk_id": "fee50b",
+        "wall_time_seconds": 0.00000225,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 26651,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-before-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:05.048Z",
+      "args": "input key p --modifiers cmd,shift",
+      "result": {
+        "chunk_id": "f04bf0",
+        "wall_time_seconds": 0.000002417,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:06.217Z",
+      "args": "input type 'View: Focus Active Editor Group'",
+      "result": {
+        "chunk_id": "778fd9",
+        "wall_time_seconds": 0.5256675,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"chars\": 31,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Focus Active Editor Group\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:07.915Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "a7293d",
+        "wall_time_seconds": 0.00000275,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:11.009Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/native-group-focused.png",
+      "result": {
+        "chunk_id": "c59a81",
+        "wall_time_seconds": 0.000002959,
+        "exit_code": 0,
+        "original_token_count": 40,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/native-group-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:11.115Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "02f5ad",
+        "wall_time_seconds": 0.000002333,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:11.487Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "9d6e24",
+        "wall_time_seconds": 0.000002667,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:11.884Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "6d6e29",
+        "wall_time_seconds": 0.000003459,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:12.267Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "48dd9f",
+        "wall_time_seconds": 0.000003416,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:12.654Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "bf68d3",
+        "wall_time_seconds": 0.000004,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:14.052Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/native-group-after.png",
+      "result": {
+        "chunk_id": "99cb83",
+        "wall_time_seconds": 0.000002708,
+        "exit_code": 0,
+        "original_token_count": 40,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/native-group-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:14.180Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/native-group-after-terminal.jsonl",
+      "result": {
+        "chunk_id": "ea7d9c",
+        "wall_time_seconds": 0.000002542,
+        "exit_code": 0,
+        "original_token_count": 50,
+        "output": "{\n  \"bytes\": 2170,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:14.248Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/native-group-after-tabs.json",
+      "result": {
+        "chunk_id": "1dd510",
+        "wall_time_seconds": 0.000003125,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:14.317Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "187066",
+        "wall_time_seconds": 0.00000225,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:14.455Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/native-group-after-parts.json",
+      "result": {
+        "chunk_id": "0159c2",
+        "wall_time_seconds": 0.0000025,
+        "exit_code": 0,
+        "original_token_count": 46,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:14.522Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/native-group-after-events.jsonl",
+      "result": {
+        "chunk_id": "f29059",
+        "wall_time_seconds": 0.000002209,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 32597,\n  \"local\": \"docs/research/integrated-browser-evidence/native-group-after-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:44.670Z",
+      "args": "input key p --modifiers cmd",
+      "result": {
+        "chunk_id": "6ce218",
+        "wall_time_seconds": 0.00132125,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:45.841Z",
+      "args": "input type alpha.txt",
+      "result": {
+        "chunk_id": "52ceed",
+        "wall_time_seconds": 0.000002708,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:46.935Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "49b3c0",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:48.526Z",
+      "args": "input key p --modifiers cmd,shift",
+      "result": {
+        "chunk_id": "dbd5bf",
+        "wall_time_seconds": 0.000002708,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:49.705Z",
+      "args": "input type 'Terminal: Focus Terminal'",
+      "result": {
+        "chunk_id": "1e926c",
+        "wall_time_seconds": 0.317573958,
+        "exit_code": 0,
+        "original_token_count": 25,
+        "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:51.200Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "cce411",
+        "wall_time_seconds": 0.000002666,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:52.801Z",
+      "args": "input type NATIVENEXT",
+      "result": {
+        "chunk_id": "4d4905",
+        "wall_time_seconds": 0.937002459,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"chars\": 10,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"NATIVENEXT\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:54.920Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "d285bf",
+        "wall_time_seconds": 0.000002584,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:56.005Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/native-next-before.png",
+      "result": {
+        "chunk_id": "0caa9c",
+        "wall_time_seconds": 0.000002583,
+        "exit_code": 0,
+        "original_token_count": 40,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/native-next-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:56.109Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/native-next-before-terminal.jsonl",
+      "result": {
+        "chunk_id": "0d9676",
+        "wall_time_seconds": 0.000002708,
+        "exit_code": 0,
+        "original_token_count": 50,
+        "output": "{\n  \"bytes\": 2676,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:56.183Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/native-next-before-tabs.json",
+      "result": {
+        "chunk_id": "5a5dc4",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:56.259Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "633f3c",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:56.400Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/native-next-before-parts.json",
+      "result": {
+        "chunk_id": "cf2ea0",
+        "wall_time_seconds": 0.000002125,
+        "exit_code": 0,
+        "original_token_count": 46,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:56.469Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/native-next-before-events.jsonl",
+      "result": {
+        "chunk_id": "c413de",
+        "wall_time_seconds": 0.000002291,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 32934,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-before-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:56.538Z",
+      "args": "input key p --modifiers cmd,shift",
+      "result": {
+        "chunk_id": "8b23c5",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:57.716Z",
+      "args": "input type 'View: Open Next Editor in Group'",
+      "result": {
+        "chunk_id": "46c4b4",
+        "wall_time_seconds": 0.520933209,
+        "exit_code": 0,
+        "original_token_count": 26,
+        "output": "{\n  \"chars\": 31,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Open Next Editor in Group\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:34:59.408Z",
+      "args": "input key return",
+      "result": {
+        "chunk_id": "3ff0ec",
+        "wall_time_seconds": 0.000002833,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:02.507Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/native-next-focused.png",
+      "result": {
+        "chunk_id": "5bb02a",
+        "wall_time_seconds": 0.000002292,
+        "exit_code": 0,
+        "original_token_count": 40,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/native-next-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:02.627Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "5dae00",
+        "wall_time_seconds": 0.000002917,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:02.996Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "ffdd85",
+        "wall_time_seconds": 0.000002334,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:03.383Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "106e13",
+        "wall_time_seconds": 0.000003,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:03.769Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "80f8ca",
+        "wall_time_seconds": 0.000002583,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:04.159Z",
+      "args": "input key down",
+      "result": {
+        "chunk_id": "0a39c6",
+        "wall_time_seconds": 0.000002542,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:05.567Z",
+      "args": "screen capture -o docs/research/integrated-browser-evidence/native-next-after.png",
+      "result": {
+        "chunk_id": "dbdd93",
+        "wall_time_seconds": 0.00000275,
+        "exit_code": 0,
+        "original_token_count": 39,
+        "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"docs/research/integrated-browser-evidence/native-next-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:05.667Z",
+      "args": "file download /tmp/k38-terminal-events.jsonl docs/research/integrated-browser-evidence/native-next-after-terminal.jsonl",
+      "result": {
+        "chunk_id": "c12021",
+        "wall_time_seconds": 0.000002458,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 2676,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:05.738Z",
+      "args": "file download /tmp/k38-tabs.json docs/research/integrated-browser-evidence/native-next-after-tabs.json",
+      "result": {
+        "chunk_id": "a8fb0c",
+        "wall_time_seconds": 0.000002416,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 550,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:05.808Z",
+      "args": "file exec --timeout 3 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json'",
+      "result": {
+        "chunk_id": "a8fc47",
+        "wall_time_seconds": 0.000002375,
+        "exit_code": 0,
+        "original_token_count": 67,
+        "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k38-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:05.945Z",
+      "args": "file download /tmp/k38-parts.json docs/research/integrated-browser-evidence/native-next-after-parts.json",
+      "result": {
+        "chunk_id": "8c8b82",
+        "wall_time_seconds": 0.000002625,
+        "exit_code": 0,
+        "original_token_count": 45,
+        "output": "{\n  \"bytes\": 468,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    },
+    {
+      "started": "2026-09-12T04:35:06.012Z",
+      "args": "file download /tmp/k38-reading-events.jsonl docs/research/integrated-browser-evidence/native-next-after-events.jsonl",
+      "result": {
+        "chunk_id": "e4d75d",
+        "wall_time_seconds": 0.000002542,
+        "exit_code": 0,
+        "original_token_count": 49,
+        "output": "{\n  \"bytes\": 38642,\n  \"local\": \"docs/research/integrated-browser-evidence/native-next-after-events.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-reading-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+      }
+    }
+  ]
+}

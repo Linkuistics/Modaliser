@@ -12,9 +12,12 @@ Integrated Browser** is their priority. Their required outcome is to focus an
 editor panel and then scroll its content with arrow keys to read it, without
 selecting an element or text on the page. That requirement is recorded in the
 [window-parts spec](../specs/vscode-window-parts.md#scenario-integrated-browser-page-focus).
-Integrated Browser acceptance runs before further notebook work. No Integrated
-Browser fixture was exercised here; the notebook observations below cannot
-establish its focus or scrolling behavior.
+No Integrated Browser fixture was exercised here; the notebook observations
+below cannot establish its focus or scrolling behavior. The later
+[browser trials and focus audit](integrated-browser-focus.md) establish passing
+page scrolling through the unchanged adapter. On the human's pruning request,
+the notebook cell-focus remedy chain is removed from this delivery; these
+discovery results and the observed native limitation remain useful evidence.
 
 ## Supported discovery, and what it exposed
 
@@ -120,12 +123,14 @@ verified target action and explicit peer/group/window binding, asynchronous
 selection completion, cancellation and serialization. A formal model of that
 unselected mechanism would not establish the live keyboard effect.
 
-`integrated-browser-focus-k38` owns the priority browser's native/source and
-actual-overlay investigation, including arrow-key scrolling of ordinary page
-content. The existing inert extension adapter and owned-clone GUI checks remain
-the test seams; Release Notes retains only its bounded exception. Remaining
-notebook design is `notebook-focus-handoff-k39`; its parent k34 and downstream
-implementation remain live. No production tests were rerun for these
+`integrated-browser-focus-k38` establishes the priority browser's native/source
+and actual-overlay behavior, including arrow-key scrolling of ordinary page
+content with fresh terminal stdin controls. No remedy is needed for it. The
+existing inert extension adapter and owned-clone GUI checks remain the test
+seams; Release Notes retains its own bounded exception. Notebook design k39 and
+implementation k35 are abandoned on the human's pruning request; k34 closes
+with this discovery preserved. Custom acceptance and loading measurements have
+no notebook-remedy dependency. No production tests were rerun for these
 documentation and diagnostic changes, and no shipped focus behavior is claimed.
 
 Graph startup failed with an incompatible active generation. No graph project,

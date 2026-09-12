@@ -101,8 +101,11 @@ readiness boundary, and can return immediately when that progress is visible.
 No supported condition within those interfaces was found for scheduling a
 reliable automatic retry. This is a bounded API/source finding, not proof that
 every possible native command composition is impossible. Arbitrary sleeps,
-repeated focus loops, DOM scripting, body clicks, and replacing VSCode's internals
-are outside the accepted production solution. No guessed workaround was added.
+repeated focus loops, DOM scripting and replacing VSCode's internals were not
+adopted. Body clicks were outside this investigation's original production
+scope; the human subsequently authorized a targeted pointer/click remedy in
+k23. That permission does not demonstrate a working automatic remedy or replace
+the retained later native-focus control. No guessed workaround was added.
 The native failure supplied the evidence for the human's acceptance decision
 below; it did not itself authorize changing the focus criterion.
 

@@ -14,10 +14,12 @@ installed VSCode API/source before choosing real provider fixtures.
 ## Done when
 - Real custom, notebook and notebook-diff tabs receive and execute overlay rows;
   record originating group/slot/name, final active tab, keyboard focus and
-  provider-loading behavior against the 100 ms observation window.
-- Exercise an unknown kind only when a real fixture exists; explicitly label
-  unavailable/fake-only coverage. Do not claim every type from mocks.
-- Fix reproducible failures and rerun affected automated and real checks.
+  provider-loading behavior separately from the 100 ms API-progress window.
+  Retain the actual notebook-diff cell-focus limitation; its remedy is outside
+  this delivery following the human's priority and pruning request in k38.
+- Consume k38's real unknown-kind Integrated Browser evidence. Do not claim
+  every unobserved type from mocks or retain the obsolete unavailable-fixture gap.
+- Fix reproducible in-scope failures and rerun affected automated and real checks.
 - Record versions, immutable subjects, reproducible setup and evidence; stop
   only the clone this session owns. Leave host installation to k25.
 
@@ -28,11 +30,11 @@ panels if that fixes keyboard focus. This applies to the production focus remedy
 not merely a test control. Keep GUI experiments inside owned TestAnyware clones;
 it does not authorize driving the host desktop for acceptance testing.
 
-The first child records the baseline. `provider-editor-focus-k31` owns resolving
-the observed focus failures, including the permitted pointer/click approach;
+The first child records the baseline. `provider-editor-focus-k31` now owns
+independent custom-editor keyboard acceptance and the retained notebook results;
 `provider-loading-observation-k32` owns measured provider-loading/command/API
-timing and final provider acceptance after that remedy. Neither selection-only
-success nor a manually clicked control closes keyboard-focus delivery.
+timing and final provider reconciliation. Neither depends on a notebook remedy.
+Selection-only success or a manually clicked control is not keyboard delivery.
 
 ## Decisions (running log)
 
@@ -44,18 +46,23 @@ no project/generation/coverage was established, so use bounded source reads.
 The installed VSCode manifests contribute built-in image custom editors and
 the Jupyter notebook serializer. Prefer these real shipped providers to a fake
 tab fixture; record actual public API input classes with the existing read-only
-observer. Unknown coverage remains unavailable unless a real input is observed.
+observer. k38 subsequently observed the actual Integrated Browser input as
+`undefined`, supplying real unknown-kind selection and reading-focus evidence.
 
 The notebook passes selection and cell keyboard focus. The notebook diff selects
 the correct slot but leaves keyboard input in the terminal (Shift-Right writes
 an escape-sequence suffix; the subsequent DOM probe identifies the terminal
 textarea). This is a new failure outside the Release Notes exception. Decompose:
 this session establishes the provider baseline and native controls; subsequent
-children resolve focus failures and measure provider loading against the
-post-command observation window before provider acceptance can close.
+children were originally tasked with a remedy and loading measurements. The
+human's later browser priority and pruning request changed that scope below.
 
-k31 now decomposes at the target/selection-completion boundary established in
-`docs/research/provider-focus-diagnosis.md`: k33 records the empty upstream focus
-method and isolated native reproduction; k34 resolves the remedy design, k35
-implements notebook-diff overlay focus, and k36 delivers discriminating custom
-keyboard acceptance. The provider-focus requirement remains open.
+k33 records the empty upstream focus method and native reproduction; k37 records
+native AX discovery without an action/handoff proof. During k38 the human asked
+to revisit focus assumptions and prune unnecessary work. The browser passed all
+three overlay cases with fresh terminal controls, needing no remedy. k39/k35
+are abandoned and k34 closes with its evidence preserved. Notebook cell-focus
+remediation is removed from delivery; all notebook row-selection coverage stays.
+k36 retains the unresolved custom keyboard probe, independently of any remedy.
+k32 retains command/API timing, not a 100 ms content-load deadline. See
+`docs/research/integrated-browser-focus.md` for the audit and remaining matrix.

@@ -12,9 +12,13 @@ During this investigation the human explicitly permitted moving the mouse and
 clicking the target editor panel to fix focus. That permission is recorded in
 the [current-state spec](../specs/vscode-window-parts.md); a manually clicked
 control is not proof that the actual overlay implements that behavior.
-`provider-editor-focus-k31` owns remediation and discriminating keyboard checks.
-`provider-loading-observation-k32` owns measured loading/command/API timing and
-provider acceptance after the remedy. Final versioning and installation stay k25.
+The later [focus audit](integrated-browser-focus.md#reassessment-and-delivery-scope)
+preserves these measured results and revises the delivery scope on the human's
+browser priority and pruning request. Notebook cell-focus remedy work k39/k35
+is abandoned; notebook row selection and its actual native limitation remain.
+k31 retains independent custom keyboard acceptance and k32 retains measured
+loading/command/API timing, without a notebook-remedy dependency. Final versioning
+and installation stay k25.
 
 ## Subjects and isolation
 
@@ -151,12 +155,15 @@ measure the relevant boundaries, preserving uninstrumented/final-byte controls.
 No unknown input was observed among these fixtures. Real unknown-kind coverage
 is unavailable in this baseline; the inert unknown-kind test is fake-only.
 This is not a claim that the installed editor has no possible unknown input.
+The later [Integrated Browser trials](integrated-browser-focus.md) establish a
+real unknown input and passing page scrolling; the fixture gap is now resolved.
 
-k31 must resolve notebook-diff focus using the newly permitted pointer/click
-option if appropriate and establish a discriminating custom-editor key effect.
-The Release Notes exception does not waive either requirement. k32 then closes
-provider acceptance with measured loading and final provider controls. Group and
-preview cases remain k24; uniquely versioned delivery remains k25.
+k31 retains the independent discriminating custom-editor key probe; the human's
+later priority and pruning request removes notebook cell-focus remediation from
+this delivery. This records the failure without claiming it fixed. k32 closes
+provider reconciliation with measured command/API progress and provider controls;
+it does not require content to load within 100 ms. Group and preview cases remain
+k24; uniquely versioned delivery remains k25.
 
 Graph startup failed with the incompatible active-generation error. No graph
 project, generation or coverage was established. Bounded local source reads and
@@ -164,6 +171,7 @@ pinned upstream source were used without stopping other sessions.
 
 The follow-up [provider focus diagnosis](provider-focus-diagnosis.md) traces the
 installed notebook-diff pane to an empty inherited focus method and reproduces
-the native failure in a fresh clone. k31 is now a node: target/sequencing design,
-notebook-diff remedy implementation, and custom keyboard acceptance remain live.
-No production focus fix is claimed by that diagnosis.
+the native failure in a fresh clone. Native AX discovery was subsequently
+established in [k37](provider-accessibility-targets.md), without a focus action
+or completion handoff. k38 prunes that unneeded notebook remedy chain and keeps
+the independent custom probe. No production notebook fix is claimed.

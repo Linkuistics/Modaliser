@@ -19,19 +19,22 @@ matter what kind of editor it is.” Deliver and verify the working fix.
 ## Context
 
 The human clarified that they do not use notebooks and that VSCode's Integrated
-Browser is their prime concern. `integrated-browser-focus-k38` runs before
-remaining provider work. Its page focus needs its own real-editor evidence;
+Browser is their prime concern. `integrated-browser-focus-k38` establishes its
+actual unknown input and passing page arrow-key focus through the unchanged
+adapter, including already-selected, hidden/shown and closed/recreated content.
+Fresh terminal stdin controls and page viewport movement supply the evidence;
 neither the Release Notes exception nor notebook/custom results cover it.
 The requested browser focus is content-area arrow-key scrolling for reading,
 without first selecting an element or text on the page.
 
 - Reported during visualjj-sidebar-k9; externalised because this changes editor
   selection independently of the VisualJJ sidebar action.
-- Direct source evidence: `vscode-extension/src/tabKind.ts` restricts
+- Original source diagnosis, remedied by k21:
+  `vscode-extension/src/tabKind.ts` restricted
   `ACTIONABLE_TAB_KINDS` to text, notebook, and custom; webview, text-diff,
-  notebook-diff, and unknown rows have no action token. `actions.ts` implements
-  only those three activation branches. This is an explicit restriction, also
-  documented in `docs/specs/vscode-window-parts.md`, rather than missing labels.
+  notebook-diff, and unknown rows had no action token. `actions.ts` implemented
+  only those three activation branches. That explicit restriction was removed;
+  the current spec and implementation include every tab input kind.
 - Graph startup failed with an incompatible active generation. No generation
   or coverage was established; use graph if available, otherwise source.
 
@@ -80,6 +83,17 @@ other webviews, editor types or the VisualJJ sidebar. The current spec records
 the agreed isolated overlay/native-navigation and keyboard-probe controls.
 Final-byte verification and the remaining acceptance matrix stay with
 all-editor-delivery-k18; the exception is not a claim of completed delivery.
+
+During k38 the human requested verifying focus detection, revisiting prior
+assumptions and pruning unnecessary work. The browser needs no remedy. Notebook
+cell-focus handoff k39 and implementation k35 are abandoned; k34 closes with its
+native AX discovery preserved. The actual notebook-diff native focus failure
+remains documented, and its cell-focus remedy is outside this delivery because
+the human does not use notebooks. All notebook row-selection coverage stays.
+k36 independently resolves the inconclusive custom key probe, and k32 measures
+command/API progress without a notebook-remedy dependency or a 100 ms content
+readiness bound. See `docs/research/integrated-browser-focus.md`. k24 retains
+browser split-group/window checks and k25 repeats the browser cases on final bytes.
 
 ## Activation implementation
 

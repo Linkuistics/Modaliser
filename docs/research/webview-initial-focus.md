@@ -116,8 +116,12 @@ readiness through the public Tab API. The subsequent
 [recovery investigation](webview-focus-recovery.md) traced that seam and bounded
 observer effects with original-byte controls, without establishing supported
 automatic recovery. The human accepted the observed limitation as described
-above. No fixed delay, repeated focus loop, DOM scripting or body-click
-workaround is approved for production.
+above. No fixed delay, repeated focus loop or DOM scripting was adopted.
+The investigation's original no-body-click production restriction was later
+superseded by the human's explicit pointer/click authorization during k23;
+the [current spec](../specs/vscode-window-parts.md#test-seams) records that scope.
+No automatic click remedy was delivered, and a manual click does not replace
+the accepted later native-group-focus control for Release Notes.
 
 ## Evidence limits and verification
 
