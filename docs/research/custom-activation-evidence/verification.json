@@ -1,0 +1,133 @@
+{
+  "samples": [
+    {
+      "side": "agent",
+      "repeat": 1,
+      "pid": 963,
+      "roleError": 0,
+      "launcher": {
+        "started": 1789205814902,
+        "ended": 1789205815266
+      },
+      "sampleTimeMs": 1789205815274.8398
+    },
+    {
+      "side": "agent",
+      "repeat": 2,
+      "pid": 991,
+      "roleError": 0,
+      "launcher": {
+        "started": 1789206014878,
+        "ended": 1789206014904
+      },
+      "sampleTimeMs": 1789206014908.921
+    },
+    {
+      "side": "extension",
+      "repeat": 1,
+      "pid": 964,
+      "roleError": -25211,
+      "launcher": {
+        "started": 1789205815267,
+        "ended": 1789205815275
+      },
+      "sampleTimeMs": 1789205815328.002
+    },
+    {
+      "side": "extension",
+      "repeat": 2,
+      "pid": 984,
+      "roleError": -25211,
+      "launcher": {
+        "started": 1789205979426,
+        "ended": 1789205979434
+      },
+      "sampleTimeMs": 1789205979485.018
+    },
+    {
+      "side": "modaliser",
+      "repeat": 1,
+      "pid": 983,
+      "roleError": 0,
+      "launcher": {
+        "started": 1789205954207,
+        "ended": 1789205954215
+      },
+      "sampleTimeMs": 1789205954242.6318
+    },
+    {
+      "side": "modaliser",
+      "repeat": 2,
+      "pid": 989,
+      "roleError": 0,
+      "launcher": {
+        "started": 1789206014267,
+        "ended": 1789206014276
+      },
+      "sampleTimeMs": 1789206014298.3142
+    }
+  ],
+  "correlationAllowanceMs": 1000,
+  "mutations": [
+    "empty action ledger",
+    "contradictory agent parent",
+    "failed agent launcher",
+    "timed-out agent launcher",
+    "wrong clone",
+    "missing overlay action",
+    "missing companion action",
+    "native read failure",
+    "Code trust substitution",
+    "foreign target",
+    "foreign launcher",
+    "stale action",
+    "changed bytes",
+    "different helper"
+  ],
+  "unchangedCompanionFiles": 59,
+  "hostFiles": 73,
+  "guestFiles": 73,
+  "verifierSubjects": {
+    "docs/research/custom-activation-evidence/actions.jsonl": "a8983962ad1f5d2090b18a26a0e2765dce3c0e43456a90d1aab3d545ebcd5a9c",
+    "docs/research/custom-activation-evidence/after-guest.json": "fb849f6f590da2d47045e9dd3d22a1f1a83f8fdd1c25a72cbadbdb5bef997059",
+    "docs/research/custom-activation-evidence/after-host.json": "23af27b3a10b629ad86599e5b836e8a79a63087a2a6b4b6e28e218d0daf31e71",
+    "docs/research/custom-activation-evidence/agent-context.jsonl": "d5951752cf9199a742e316cc8d04d8331a37791a17b89e24f627c636dd111c00",
+    "docs/research/custom-activation-evidence/agent-trust.json": "79355814a19374560830a28e9485fbd494bd3178eca92768396f71edf7bd87f6",
+    "docs/research/custom-activation-evidence/before-guest.json": "489ab7acb3af3dccfd2225ae03f5db419e21732949096e6ea55f2dbf339a2efe",
+    "docs/research/custom-activation-evidence/before-host.json": "83274024eefd8ad4d40aba2ca131e6d61e208d47a171e7f9ee105aed28097cff",
+    "docs/research/custom-activation-evidence/clone-stop.json": "7719a47e17efcc6c37eabe4e651617f3d401ace0189db10201a5acf06adfdbff",
+    "docs/research/custom-activation-evidence/code-package.json": "7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd",
+    "docs/research/custom-activation-evidence/code-product.json": "3bdb8d24b383ababbf50319aec7042a60642dc12d2723439494d5a6b77e32669",
+    "docs/research/custom-activation-evidence/context-current.png": "37705ed091bf9998544befc4a8602abeab2dfbb4d44bf78dbf301e687cb7ed71",
+    "docs/research/custom-activation-evidence/context-current2.png": "df37364feb86f494a674d3dad3bc4ace6bd9d6c93f4f0da207cee014df53abfc",
+    "docs/research/custom-activation-evidence/context-overlay-ready.png": "d58bebf13afb534e7f05602860b8be47f24665262abfadfd2f4627b00bb4014e",
+    "docs/research/custom-activation-evidence/context-overlay-settled.png": "f6c24404998c7ee23f280c7e5cd857182cb2cadb81cbb54dfee467667e78d222",
+    "docs/research/custom-activation-evidence/context-overlay.png": "120cb47217d9ac760b1dcf6b6baea9dd5483c5c5c2e8a157a41ba9fb2d2270e0",
+    "docs/research/custom-activation-evidence/context-repeat-overlay.png": "5a9c34fe5b8e2585e9565cca7a3394c76cee7420e202f63b28382fbadccddfa6",
+    "docs/research/custom-activation-evidence/drive.mjs": "b5cbbb8a72a8781402927fcdc5b20ae07a5ecb79e71a78f8a100ffb236bc4860",
+    "docs/research/custom-activation-evidence/extension-context.jsonl": "4a46748455e9951b7f39da4afefc5bf2f749a71e88268162a295f66f010cd699",
+    "docs/research/custom-activation-evidence/extension-trust.json": "337a93c107de2aef11319874e74bd6d35458d89af2ad709a511beee78f690e17",
+    "docs/research/custom-activation-evidence/fixture/config.scm": "0d5fba30648754a1429856da6b47a4dd87523178bbd29e2a3876953ccf4d8241",
+    "docs/research/custom-activation-evidence/fixture/extension.js": "2282ea10cf8d23c32324ef5b9f14e7a9eb6bf3d4afd4f81a723a23bdfae65c22",
+    "docs/research/custom-activation-evidence/fixture/original-extension.js": "1bf1b1e90f058e05cf8f6f84ef5088ce21220b7a9eb66d4a2e1dbcb43a2f803c",
+    "docs/research/custom-activation-evidence/fixture/original-package.json": "828a04773af65a817205440492d8df333e07df409d02c9af60c262b9bdea2b00",
+    "docs/research/custom-activation-evidence/fixture/package.json": "58144efc5380f928e823d528205632b5fc079ea40c70a5131022cacf02c3b909",
+    "docs/research/custom-activation-evidence/fixture/settings.json": "173e82559b0f6452274c450680e4aef24c50b1c0798f1c5493e32de7eef6e0c8",
+    "docs/research/custom-activation-evidence/inventory.mjs": "6410f086cecae30049a060cfc88a043da3ff9239dd8cab58543652a5762fe3b3",
+    "docs/research/custom-activation-evidence/modaliser-context.jsonl": "f1981f60f6ad8b94a4ba715a0d9ad842dfb8ae2fa82e91423118a5206c7f5b09",
+    "docs/research/custom-activation-evidence/native-trust.swift": "daf81e0c4a14955d875a8601b07f441c22257ccd45b2800056835f60d4f89766",
+    "docs/research/custom-activation-evidence/overlay-repeat-trial.json": "92655e11fbf33029679e2d24176078b5770fa780192581e73b52e5e3436a7688",
+    "docs/research/custom-activation-evidence/overlay-trial.json": "708e8a1dce6546d1842afcf29c9dae36678a693332015986e8976b8756b95c95",
+    "docs/research/custom-activation-evidence/permissions-after.png": "600e79aae5b03f91faaaaf370bc3cee468b3a31f768d030e069de87b37aac31b",
+    "docs/research/custom-activation-evidence/prepare.mjs": "4c4dc384d390a5a9172f9baae71465f58e6d9c0c73862f1696c1b98b436987aa",
+    "docs/research/custom-activation-evidence/processes-and-os.json": "becfd501225c331077cd1d0d17ae358634976f9997d7ff96c3ab2a5383cab46c",
+    "docs/research/custom-activation-evidence/setup-accessibility-toggle.png": "1d9533826b7d30b08b2feefb771b4c641d6b45f27862f1db9d72162647752a77",
+    "docs/research/custom-activation-evidence/setup-accessibility.png": "c3a7b967f86f9716473c4b086fba86803297ed056f07a4418c1c76475e891bef",
+    "docs/research/custom-activation-evidence/setup-current.png": "e1dd82398fa596a92a4d28dd322a2b1eea71576860b151669bc0fd78fc63c6ff",
+    "docs/research/custom-activation-evidence/setup-launched.png": "6eb2c192346a004eb505ec835a969fff0325a2be4165205a2edbbd0609f9f337",
+    "docs/research/custom-activation-evidence/setup-reopen.png": "d9cf3efda7dffaf4a641351d13eee3c0407a4cb1e5d8380b67ce029e0ad21ea1",
+    "docs/research/custom-activation-evidence/setup-screen-recording.png": "0533f93a3b00f388b0791fe1d050d60d7893a32ba982ff6cae075aae9b7c3421",
+    "docs/research/custom-activation-evidence/setup-settings.png": "70f979e4e5fc73d16887fe3ff811242f5adc8b3b1297e387e4be9a3c7c2704a6",
+    "docs/research/custom-activation-evidence/verify.mjs": "deda58dc7db879c088c3bb717abce0893f34742f28f348f0594b82cb52dac3ce"
+  }
+}

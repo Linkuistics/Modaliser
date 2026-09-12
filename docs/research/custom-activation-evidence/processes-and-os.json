@@ -1,0 +1,9 @@
+{
+  "command": "ps -p 780,931,936 -o pid=,ppid=,comm=\nsw_vers",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "  780     1 /Applications/Visual Studio Code.app/Contents/MacOS/Code\n  931   780 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Plugin).app/Contents/MacOS/Code Helper (Plugin)\n  936     1 /Applications/Modaliser.app/Contents/MacOS/Modaliser\nProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71",
+  "timed_out": false
+}

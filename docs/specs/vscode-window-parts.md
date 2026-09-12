@@ -277,6 +277,22 @@ is wired into the overlay yet. Automatic delivery still needs an activation-owne
 composition of the window, current public-group and native-content observations,
 with repeated actual-overlay keyboard-delivery controls.
 
+**Native execution uses Modaliser's authorized context.** The
+[execution-context controls](../research/custom-native-execution.md) run the same
+helper through the actual overlay and through the companion. Modaliser's child
+can read Code's native application element; the extension-host child reports
+untrusted and an API-disabled read in the tested guest. Its read also prompts
+for Code accessibility permission. The earlier agent-launched native controls
+therefore cannot justify simply spawning their helper from the companion.
+Keep native observation and action in Modaliser's permission context, while the
+companion retains the saved selector and activation ownership. A separately
+authorized Code installation could behave differently; this design does not add
+that permission requirement. The demonstrated overlay hook runs before sending
+the selection notification and performs no focus action. It is not a completion
+handoff, and neither that hook nor its diagnostic files become the transport.
+The request-owned exchange with Modaliser, including cancellation and a final
+selector check before a native effect, remains to be established end to end.
+
 Any subsequent handoff stays inside the existing bounded editor-activation
 operation. It must carry the original peer/group/slot/name through every await,
 revalidate the selected target before another effect, and stop on focus loss,
@@ -1500,6 +1516,14 @@ Before adopting a handoff, establish compatibility and native availability under
 the actual activation, including hidden UI, other window/process configurations,
 replacement and stale observations. Retry-extended diagnostic samples establish
 no native readiness budget or command/API progress timing.
+
+The native execution controls distinguish the agent, companion and actual
+Modaliser overlay contexts using identical helper bytes. Preserve successful
+native reads separately from trust flags and permission prompts. Any automatic
+handoff must exercise the intended shipping actor with its actual permissions;
+an agent-launched control alone does not cover that actor. The current control
+has no target resolver, native setter, terminal-start probe or Space effect,
+and supplies no image-focus acceptance or transport/lifecycle guarantee.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,
