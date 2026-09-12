@@ -1,0 +1,37 @@
+{
+  "controlsPassed": true,
+  "results": [
+    {
+      "name": "stale-parts-sample",
+      "file": "observed-hidden-focused-parts.json",
+      "originalSHA256": "a20c7e93c26891f50b9a3dd659db9f55cadc687c43dc32a3969db323b1fa836e",
+      "mutatedSHA256": "79b64e6b94d106829270e209c046360a2edad5fe571dd1ca5fd5cbb596334f3b",
+      "exitCode": 1,
+      "rejectedFor": "Stale parts sample"
+    },
+    {
+      "name": "untrusted-workbench-event",
+      "file": "observed-hidden-after-runtime.json",
+      "originalSHA256": "2fedd997b1af38cab8608423795f45a23434ab137bf691a41f50d2846009f92f",
+      "mutatedSHA256": "eb50966b53586cd75d62ffdbecd0a70c3d95679897957c318462b0ae96d300ff",
+      "exitCode": 1,
+      "rejectedFor": "observed-hidden: unexpected trusted Space count in workbench"
+    },
+    {
+      "name": "non-body-workbench-target",
+      "file": "observed-hidden-after-runtime.json",
+      "originalSHA256": "2fedd997b1af38cab8608423795f45a23434ab137bf691a41f50d2846009f92f",
+      "mutatedSHA256": "dfc1a2b69005e2115b3f6951685d1837d20eb5534bc92b3d7552456451a58d32",
+      "exitCode": 1,
+      "rejectedFor": "observed-hidden: trusted Space target must be BODY"
+    },
+    {
+      "name": "modified-workbench-space",
+      "file": "observed-hidden-after-runtime.json",
+      "originalSHA256": "2fedd997b1af38cab8608423795f45a23434ab137bf691a41f50d2846009f92f",
+      "mutatedSHA256": "d65397cc213886ceab0420ccdd1ad47116fb0187ec42476419996eae045cc14a",
+      "exitCode": 1,
+      "rejectedFor": "observed-hidden: trusted Space must have no shift modifier"
+    }
+  ]
+}

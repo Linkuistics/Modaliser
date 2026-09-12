@@ -1,0 +1,3041 @@
+{
+  "sample": "observed-hidden-after",
+  "mode": "listen",
+  "results": [
+    {
+      "target": {
+        "id": "524D0C4648F34D47FBB0F54A3FA2FE0E",
+        "type": "page",
+        "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+        "title": "[Extension Development Host] focus.svg — k41-project"
+      },
+      "entries": [
+        {
+          "context": {
+            "id": 1,
+            "origin": "vscode-file://vscode-app",
+            "name": "",
+            "uniqueId": "-3904146956081249272.-1916740552005499945",
+            "auxData": {
+              "isDefault": true,
+              "type": "default",
+              "frameId": "524D0C4648F34D47FBB0F54A3FA2FE0E"
+            }
+          },
+          "result": {
+            "result": {
+              "type": "object",
+              "value": {
+                "document": true,
+                "time": 1789193970481,
+                "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                "ready": "complete",
+                "focused": true,
+                "active": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "agent-status-enabled unified-agents-bar",
+                  "role": null,
+                  "tabIndex": -1
+                },
+                "body": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "agent-status-enabled unified-agents-bar",
+                  "role": null,
+                  "tabIndex": -1
+                },
+                "scroll": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 900,
+                  "fullHeight": 900,
+                  "fullWidth": 1440
+                },
+                "image": {
+                  "complete": true,
+                  "width": 0,
+                  "height": 0,
+                  "zoom": "",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  }
+                },
+                "frames": [
+                  {
+                    "id": "",
+                    "title": "",
+                    "src": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9/index.html?id=43d12fea-975d-4ed4-b830-b47393ec7850&parentId=1&origin=f61cf122-72d8-43f8-93d9-11020d51a811&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                    "visible": "visible",
+                    "rect": {
+                      "x": 353,
+                      "y": 90,
+                      "width": 786,
+                      "height": 481,
+                      "top": 90,
+                      "right": 1139,
+                      "bottom": 571,
+                      "left": 353
+                    }
+                  }
+                ],
+                "events": [
+                  {
+                    "time": 1789193933084,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933084,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933137,
+                    "type": "keydown",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933146,
+                    "type": "keyup",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933190,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933195,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933245,
+                    "type": "keydown",
+                    "key": "L",
+                    "code": "KeyL",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933245,
+                    "type": "keyup",
+                    "key": "L",
+                    "code": "KeyL",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933295,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933311,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933347,
+                    "type": "keydown",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933362,
+                    "type": "keyup",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933400,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933412,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933453,
+                    "type": "keydown",
+                    "key": "C",
+                    "code": "KeyC",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933461,
+                    "type": "keyup",
+                    "key": "C",
+                    "code": "KeyC",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933506,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933506,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933559,
+                    "type": "keydown",
+                    "key": "T",
+                    "code": "KeyT",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933561,
+                    "type": "keyup",
+                    "key": "T",
+                    "code": "KeyT",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933611,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933611,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933664,
+                    "type": "keydown",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933679,
+                    "type": "keyup",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933716,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933728,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933770,
+                    "type": "keydown",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933780,
+                    "type": "keyup",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933822,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933831,
+                    "type": "keydown",
+                    "key": "ArrowDown",
+                    "code": "ArrowDown",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193933832,
+                    "type": "keyup",
+                    "key": "ArrowDown",
+                    "code": "ArrowDown",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193946443,
+                    "type": "keydown",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": false,
+                    "target": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193946445,
+                    "type": "keyup",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": false,
+                    "target": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193962912,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": false,
+                    "target": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193962964,
+                    "type": "keydown",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": false,
+                    "target": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193962980,
+                    "type": "keyup",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": false,
+                    "target": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193963016,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": false,
+                    "target": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193963825,
+                    "type": "keydown",
+                    "key": "F8",
+                    "code": "F8",
+                    "trusted": false,
+                    "target": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "IFRAME",
+                      "id": "",
+                      "classes": "webview ready",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193964648,
+                    "type": "keydown",
+                    "key": "F7",
+                    "code": "F7",
+                    "trusted": true,
+                    "target": {
+                      "tag": "DIV",
+                      "id": "",
+                      "classes": "native-edit-context",
+                      "role": "textbox",
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "DIV",
+                      "id": "",
+                      "classes": "native-edit-context",
+                      "role": "textbox",
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193964649,
+                    "type": "keyup",
+                    "key": "F7",
+                    "code": "F7",
+                    "trusted": true,
+                    "target": {
+                      "tag": "DIV",
+                      "id": "",
+                      "classes": "native-edit-context",
+                      "role": "textbox",
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "DIV",
+                      "id": "",
+                      "classes": "native-edit-context",
+                      "role": "textbox",
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965354,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965407,
+                    "type": "keydown",
+                    "key": "O",
+                    "code": "KeyO",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965414,
+                    "type": "keyup",
+                    "key": "O",
+                    "code": "KeyO",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965458,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965462,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965512,
+                    "type": "keydown",
+                    "key": "B",
+                    "code": "KeyB",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965512,
+                    "type": "keyup",
+                    "key": "B",
+                    "code": "KeyB",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965563,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965564,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965615,
+                    "type": "keydown",
+                    "key": "S",
+                    "code": "KeyS",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965628,
+                    "type": "keyup",
+                    "key": "S",
+                    "code": "KeyS",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965666,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965666,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965719,
+                    "type": "keydown",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965728,
+                    "type": "keyup",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965772,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965772,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965824,
+                    "type": "keydown",
+                    "key": "R",
+                    "code": "KeyR",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965828,
+                    "type": "keyup",
+                    "key": "R",
+                    "code": "KeyR",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965878,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965878,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965930,
+                    "type": "keydown",
+                    "key": "V",
+                    "code": "KeyV",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965945,
+                    "type": "keyup",
+                    "key": "V",
+                    "code": "KeyV",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965983,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193965983,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966036,
+                    "type": "keydown",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966045,
+                    "type": "keyup",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966089,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966089,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966140,
+                    "type": "keydown",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966145,
+                    "type": "keyup",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966192,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966195,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966245,
+                    "type": "keydown",
+                    "key": "H",
+                    "code": "KeyH",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966263,
+                    "type": "keyup",
+                    "key": "H",
+                    "code": "KeyH",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966298,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966298,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966350,
+                    "type": "keydown",
+                    "key": "I",
+                    "code": "KeyI",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966361,
+                    "type": "keyup",
+                    "key": "I",
+                    "code": "KeyI",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966403,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966403,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966456,
+                    "type": "keydown",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966461,
+                    "type": "keyup",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966507,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966511,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966562,
+                    "type": "keydown",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966562,
+                    "type": "keyup",
+                    "key": "D",
+                    "code": "KeyD",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966614,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966628,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966667,
+                    "type": "keydown",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966678,
+                    "type": "keyup",
+                    "key": "E",
+                    "code": "KeyE",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966718,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966718,
+                    "type": "keydown",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966771,
+                    "type": "keydown",
+                    "key": "N",
+                    "code": "KeyN",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966779,
+                    "type": "keyup",
+                    "key": "N",
+                    "code": "KeyN",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": true,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966824,
+                    "type": "keyup",
+                    "key": "Shift",
+                    "code": "ShiftLeft",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966847,
+                    "type": "keydown",
+                    "key": "ArrowDown",
+                    "code": "ArrowDown",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193966847,
+                    "type": "keyup",
+                    "key": "ArrowDown",
+                    "code": "ArrowDown",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193969579,
+                    "type": "keydown",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": true,
+                    "target": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789193969579,
+                    "type": "keyup",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": true,
+                    "target": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "target": {
+        "id": "3FC277AEF09D7B2DFE452B4D3BC582F1",
+        "type": "iframe",
+        "url": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9/index.html?id=43d12fea-975d-4ed4-b830-b47393ec7850&parentId=1&origin=f61cf122-72d8-43f8-93d9-11020d51a811&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+        "title": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9/index.html?id=43d12fea-975d-4ed4-b830-b47393ec7850&amp;parentId=1&amp;origin=f61cf122-72d8-43f8-93d9-11020d51a811&amp;swVersion=6&amp;extensionId=vscode.media-preview&amp;platform=electron&amp;vscode-resource-base-authority=vscode-resource.vscode-cdn.net&amp;parentOrigin=vscode-file%3A%2F%2Fvscode-app"
+      },
+      "entries": [
+        {
+          "context": {
+            "id": 10,
+            "origin": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9",
+            "name": "",
+            "uniqueId": "3117911540169198920.-1559516490592470043",
+            "auxData": {
+              "isDefault": true,
+              "type": "default",
+              "frameId": "02227AEDA901E02841576BAB7385DF09"
+            }
+          },
+          "result": {
+            "result": {
+              "type": "object",
+              "value": {
+                "document": true,
+                "time": 1789193970485,
+                "url": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9/index.html?id=43d12fea-975d-4ed4-b830-b47393ec7850&parentId=1&origin=f61cf122-72d8-43f8-93d9-11020d51a811&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                "ready": "complete",
+                "focused": false,
+                "active": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "body": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "scroll": {
+                  "x": 0,
+                  "y": 960,
+                  "width": 786,
+                  "height": 481,
+                  "fullHeight": 2400,
+                  "fullWidth": 771
+                },
+                "image": {
+                  "complete": true,
+                  "width": 400,
+                  "height": 2400,
+                  "zoom": "1",
+                  "rect": {
+                    "x": 185.5,
+                    "y": -960,
+                    "width": 400,
+                    "height": 2400,
+                    "top": -960,
+                    "right": 585.5,
+                    "bottom": 1440,
+                    "left": 185.5
+                  }
+                },
+                "frames": [],
+                "events": []
+              }
+            }
+          }
+        },
+        {
+          "context": {
+            "id": 9,
+            "origin": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9",
+            "name": "",
+            "uniqueId": "-7673954565636158792.-6841041282183165114",
+            "auxData": {
+              "isDefault": true,
+              "type": "default",
+              "frameId": "3FC277AEF09D7B2DFE452B4D3BC582F1"
+            }
+          },
+          "result": {
+            "result": {
+              "type": "object",
+              "value": {
+                "document": true,
+                "time": 1789193970486,
+                "url": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9/index.html?id=43d12fea-975d-4ed4-b830-b47393ec7850&parentId=1&origin=f61cf122-72d8-43f8-93d9-11020d51a811&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                "ready": "complete",
+                "focused": false,
+                "active": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "body": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "scroll": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 786,
+                  "height": 481,
+                  "fullHeight": 481,
+                  "fullWidth": 786
+                },
+                "image": null,
+                "frames": [
+                  {
+                    "id": "active-frame",
+                    "title": "undefined",
+                    "src": "vscode-webview://0o5bcd8e1a2d4nnd74il7iuj8ajmjhsp8a0s2ecgp9nsn86020t9/fake.html?id=43d12fea-975d-4ed4-b830-b47393ec7850",
+                    "visible": "visible",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 786,
+                      "height": 481,
+                      "top": 0,
+                      "right": 786,
+                      "bottom": 481,
+                      "left": 0
+                    }
+                  }
+                ],
+                "events": []
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

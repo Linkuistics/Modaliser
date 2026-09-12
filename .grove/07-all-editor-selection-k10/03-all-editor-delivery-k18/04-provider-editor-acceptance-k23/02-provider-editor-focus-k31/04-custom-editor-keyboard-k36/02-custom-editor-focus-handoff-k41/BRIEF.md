@@ -78,9 +78,12 @@ the native and actual-overlay matrix, rejection of the immediate pre/post-focus
 experiments, and the current spec's handoff constraints. See
 `docs/research/custom-editor-command-boundary.md`.
 
-`custom-editor-ready-focus-k43` establishes the missing readiness/target-focus
-boundary and supported effective action. It must distinguish default scrolling
-from inner focus and verify repeated hidden/recreated content. Once a design is
-earned, it externalizes implementation and acceptance decomposition to planning.
-No production source changed in k42. The owned clone `custom-focus-k41` is
-stopped; this node and k36 remain live.
+`custom-editor-ready-focus-k43` now separates the measured input-targeting
+diagnosis (k44) from the remaining supported native handoff design (k45).
+Hidden/recreated failures deliver trusted Space to the workbench BODY while the
+image is loaded and unfocused; visible-image controls deliver it to the image
+and scroll. See `docs/research/custom-editor-input-targeting.md`. k45 must earn
+an observation/action pair through repeated overlay use before externalizing
+implementation and acceptance decomposition to planning. No production remedy
+is adopted. The owned k41 and k43 clones are stopped; this node and k36 remain
+live.

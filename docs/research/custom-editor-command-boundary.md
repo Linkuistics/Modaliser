@@ -20,6 +20,11 @@ waiver, fixed readiness delay, or generic AX mechanism is adopted. Notebook-diff
 cell remediation remains outside delivery; the passing Integrated Browser
 controls remain independent.
 
+The subsequent [input-targeting study](custom-editor-input-targeting.md)
+distinguishes loaded image content from trusted-key delivery: hidden/recreated
+failures target the workbench BODY. A supported observation and effective focus
+action remain to be established in `custom-editor-native-handoff-k45`.
+
 ## Subjects and controls
 
 All GUI actions used the owned TestAnyware clone `custom-focus-k41`, now

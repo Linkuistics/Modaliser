@@ -1,0 +1,71 @@
+{
+  "verified": true,
+  "trials": [
+    {
+      "label": "base-group",
+      "action": "group",
+      "runtimeObserved": false,
+      "visualScrollExpected": true
+    },
+    {
+      "label": "base-hidden",
+      "action": "overlay",
+      "runtimeObserved": false,
+      "visualScrollExpected": true
+    },
+    {
+      "label": "base-repeat",
+      "action": "overlay",
+      "runtimeObserved": false,
+      "visualScrollExpected": false
+    },
+    {
+      "label": "observed-selected",
+      "action": "overlay",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "yBefore": 960,
+      "yAfter": 1401,
+      "trustedKeyDestination": "image BODY"
+    },
+    {
+      "label": "observed-hidden",
+      "action": "overlay",
+      "runtimeObserved": true,
+      "visualScrollExpected": false,
+      "yBefore": 960,
+      "yAfter": 960,
+      "trustedKeyDestination": "workbench BODY"
+    },
+    {
+      "label": "observed-recreated",
+      "action": "overlay",
+      "runtimeObserved": true,
+      "visualScrollExpected": false,
+      "yBefore": 960,
+      "yAfter": 960,
+      "trustedKeyDestination": "workbench BODY"
+    },
+    {
+      "label": "observed-recreated-repeat",
+      "action": "overlay",
+      "runtimeObserved": true,
+      "visualScrollExpected": false,
+      "yBefore": 519,
+      "yAfter": 519,
+      "trustedKeyDestination": "workbench BODY"
+    },
+    {
+      "label": "observed-group",
+      "action": "group",
+      "runtimeObserved": true,
+      "visualScrollExpected": true,
+      "yBefore": 519,
+      "yAfter": 960,
+      "trustedKeyDestination": "image BODY"
+    }
+  ],
+  "localFiles": 66,
+  "guestFiles": 157,
+  "originalCompanionFiles": 33
+}

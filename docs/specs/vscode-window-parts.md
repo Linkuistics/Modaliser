@@ -210,6 +210,15 @@ image can restore scrolling; that control is not automatic delivery. The
 [command-boundary evidence](../research/custom-editor-command-boundary.md)
 records runtime provider identity, command IDs, rejected experiments and limits.
 
+The [input-targeting controls](../research/custom-editor-input-targeting.md)
+distinguish this observed failure from loading: a complete image with scroll
+room remains unfocused while trusted Space reaches the workbench body. Visible
+image focus controls deliver the trusted event to the inner image document and
+scroll it. The failure also occurs after both tabs are recreated; it is not
+universal, and the internal native focus branch is not established. Readiness
+alone must not be treated as input delivery. Diagnostic document access is not
+an adopted production observation of provider content.
+
 Any subsequent handoff stays inside the existing bounded editor-activation
 operation. It must carry the original peer/group/slot/name through every await,
 revalidate the selected target before another effect, and stop on focus loss,
@@ -1374,6 +1383,16 @@ it. Distinguish inner focus, readiness and default key behavior before adopting
 a handoff; no custom-editor exception is granted. Retain repeated hide/show,
 already-selected and recreated controls on the eventual implementation, with
 fresh terminal input and no intervening manual focus action.
+
+The [runtime targeting controls](../research/custom-editor-input-targeting.md)
+now observe trusted Space in the workbench body during hidden/recreated image
+failures, while the loaded inner image remains unfocused and has scroll room.
+Compare trusted input with VSCode's untrusted forwarded copy, and retain both
+the pre-observer controls and fresh terminal controls after observer attachment.
+The passing visible-image controls establish a key effect, not a hidden-image
+handoff. A supported observation/action pair still needs repeated actual-overlay
+proof before implementation planning. Keep content readiness, input destination
+and default scrolling separate in that acceptance.
 
 Native accessibility remains a candidate for focus targeting after selection;
 the companion's model remains the only listing source. Electron's documented

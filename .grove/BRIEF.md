@@ -70,9 +70,12 @@ host delivery is claimed. The owned k36 clone is stopped.
 k42 supplies exact command/provider attribution and reproduces the image gap
 with native next-in-group. The immediate pre/post-navigation focus experiments
 do not reliably repair it. k41 is now a node with completed command-boundary
-design k42 and live custom-editor-ready-focus-k43. No custom remedy is adopted;
-see `docs/research/custom-editor-command-boundary.md`. The owned k41 clone is
-stopped, and production source and host installations remain unchanged.
+design k42 and live custom-editor-ready-focus-k43. Within k43, k44 diagnoses
+trusted Space reaching the workbench BODY despite loaded, unfocused image
+content; k45 owns the supported observation/action handoff still needed through
+the overlay. See `docs/research/custom-editor-input-targeting.md`. No custom
+remedy is adopted. The owned k41/k43 clones are stopped, and production source
+and host installations remain unchanged.
 
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit

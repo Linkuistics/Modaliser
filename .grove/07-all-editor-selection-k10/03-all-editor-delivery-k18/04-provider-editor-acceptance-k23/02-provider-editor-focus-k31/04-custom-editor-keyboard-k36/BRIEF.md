@@ -74,7 +74,10 @@ notebook-remedy dependency is introduced.
 k42 records exact native command IDs and runtime image viewType, reproduces
 the gap with native next-in-group, and rejects the tested immediate pre/post-
 navigation focus calls as reliable remedies. k41 decomposes into that completed
-command-boundary design and live custom-editor-ready-focus-k43, which owns the
-remaining target/readiness/default-key question and handoff design. See
-`docs/research/custom-editor-command-boundary.md`. Production source remains
-unchanged, the owned k41 clone is stopped, and custom acceptance remains open.
+command-boundary design and live custom-editor-ready-focus-k43. The latter now
+contains k44's runtime input-targeting diagnosis and k45's remaining supported
+handoff design. Hidden/recreated failures have loaded image content but deliver
+trusted Space to the workbench BODY; visible-image focus controls scroll. See
+`docs/research/custom-editor-input-targeting.md`. Production source remains
+unchanged, the owned k41/k43 clones are stopped, and custom acceptance remains
+open pending an effective supported observation/action pair.
