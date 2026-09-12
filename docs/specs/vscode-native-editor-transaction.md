@@ -26,11 +26,14 @@ including legacy sends, across relaunch. This is an unresolved adoption
 prerequisite, not an accepted permanent loss of editor selection. Neither a model
 event named completion nor elapsed time supplies that evidence.
 
-The bounded recovery store also lacks a concrete old-peer-lifetime witness and
-a first-use/corrupt-storage recovery design. Terminal entries for replaced peers
-can therefore exhaust its capacity permanently under the present rules. Storage
-and peer reclamation require a separate reviewed design before runtime use;
-physical command confinement and native effect quiescence do not solve them.
+The [peer-retirement design](#peer-lifetime-binding-and-terminal-reclamation)
+now specifies a same-boot kernel witness and request-time terminal sweep, with
+separate [headless evidence](../research/custom-native-peer-retirement.md).
+It requires design review and integration into the actual companion/runtime.
+First-use, missing-record and corrupt/unavailable-storage recovery remain
+unresolved design prerequisites. The terminal sweep assumes valid durable
+records; it cannot repair their loss. Physical command confinement and native
+effect quiescence do not solve storage recovery.
 
 A separate evidence task must check the confinement of already-dispatched
 workbench commands across peer replacement: a stale callback can be prevented
@@ -178,8 +181,10 @@ liveness, quiescence, authorization or protection against another same-user
 program.
 
 The runtime obtains process-lifetime identity and the exclusive lease itself.
-PID alone, an unchecked PID/start-time pair received over the wire, `kill(pid, 0)`,
-a new UUID, socket EOF and marker disappearance are insufficient. A lifetime
+PID alone, an unchecked PID/start-time pair received over the wire, a bare
+zero-signal existence check, a new UUID, socket EOF and marker disappearance are
+insufficient. The peer witness below binds its observations before relying on
+them; none of those observations establishes native effect completion. A lifetime
 probe must distinguish the exact old instance exiting from permission failure,
 observation failure and PID reuse; uncertain observations refuse recovery.
 A failed lease claim means the predecessor may still be alive. Do not terminate
@@ -213,8 +218,9 @@ host contract; unreadable, missing-when-expected or inconsistent records refuse
 admission rather than being reset. No automatic record deletion is recovery.
 The storage layout must independently distinguish first initialization from
 loss of an expected record; a single absent file cannot do so. The current
-candidate has no corrupt-storage reset or defined peer-death observation.
-Their redesign must specify how progress resumes safely, rather than merely
+candidate has no corrupt-storage reset. The peer witness below applies only to
+a valid, previously bound record. The remaining storage design must specify how
+progress resumes safely after missing or damaged records, rather than merely
 naming an evidence task or deleting the record.
 All native references die with their native invocation and are never restored
 from storage.
@@ -257,7 +263,8 @@ quit when a call or effect cannot drain; forced process exit would preserve the
 reservation, not complete it. A usable quit/recovery disposition is part of the
 quiescence prerequisite, not permission to wait forever in the shipped UI.
 OS/host restart with a corrupt or unavailable record,
-process-lifetime witness implementation, and recovery of an armed effect remain
+executor lifetime/lease verification, actual peer-binding integration, and
+recovery of an armed effect remain
 explicit evidence requirements. Do not advertise automatic crash recovery for
 those cases on the strength of the conditional table.
 
@@ -271,8 +278,9 @@ reservation allow an editor send. An uncertain dialog delivery is never retried
 as another begin or downgraded to a notification.
 
 The candidate `focus-editor-native` method carries token, executor identity and
-request identity on one asynchronous stream to the original peer. It is the
-only multi-frame exception; legacy methods retain their one-line behavior.
+request identity in its begin frame on one asynchronous stream to the original
+peer. Its identify/identified/begin opening belongs to that same operation,
+the only multi-frame exception; legacy methods retain their one-line behavior.
 Before attachment the companion may track cancellation but must not navigate
 or offer native work. Persisting the tuple and admitting it precede attachment.
 
@@ -287,8 +295,9 @@ or offer native work. Persisting the tuple and admitting it precede attachment.
 | `settled` | Modaliser | Durable terminal receipt: native invocation retired, including any preparation. Outcome is focus-observed, refusal, cancelled, expiry, native-error or executor-lost. |
 | `done` | Companion | Its commands and outstanding handoff have settled and the activation is retired; no keyboard-delivery claim. |
 
-The normal image sequence is `accepted → attached → offer → ready → permit →
-settled → done`. Preparation is an internal native phase after offer, with no
+After the identity-only opening exchange, the normal image sequence is
+`accepted → attached → offer → ready → permit → settled → done`.
+Preparation is an internal native phase after offer, with no
 extra permission frame. Non-image selection ends with `done` after navigation,
 without an offer; the executor then persists its no-native-work terminal record
 and releases admission. If that `done` is lost, disconnect or local cancellation
@@ -337,7 +346,8 @@ reserved recovery capacity; a retired waiter's capacity is released only through
 the terminal acknowledgement rules. If replacing a waiter cannot reclaim its
 slot, refuse another acceptance instead of accumulating streams or records.
 An unresolved terminal entry must be replayed before admitting another active
-invocation for that peer. Full capacity refuses a new peer locally;
+invocation for that peer. Before capacity refusal, perform the bounded local
+terminal sweep below. Capacity still full then refuses a new peer locally;
 it never evicts an unresolved entry or sends an unrecorded activation.
 The model uses a smaller capacity to exercise that refusal.
 
@@ -349,14 +359,110 @@ drain. The selection may wait only in that peer's bounded queue, with sticky
 focus-loss tracking. Receipt acceptance does not promise prompt navigation.
 
 A lost acceptance reply leaves the receipt retained; replay is idempotent.
-After `fully-retired`, or positive evidence that the **old peer lifetime** has
-ended, its entry can also be removed. Socket failure alone is not that evidence.
-Other peers neither wait for replay nor trigger retries for unrelated entries.
+After `fully-retired`, or the bound positive evidence below that the **old peer
+process** has ended, its terminal entry can also be removed. Socket failure
+alone is not that evidence. Other peers can trigger the local terminal sweep,
+but neither wait for network replay nor trigger retries for unrelated entries.
 A positively obsolete peer cannot receive work under its old never-reused
 socket identity. The companion retains its active transaction, at most one
 unattached waiter, and most recent retired receipt; a matching old replay after
 eviction is refused and
 cannot cancel the new transaction. Neither side needs unbounded history.
+
+### Peer lifetime binding and terminal reclamation
+
+A peer's never-reused socket address continues to route its receipts. Bind
+additional **peer process evidence** before sending an activation request:
+the local boot identity, the connected server's kernel audit token and its
+kernel-reported process birth stamp. The binding is owned by the native runtime
+and retained with every reserved slot; no PID, birth stamp or retirement claim
+supplied by a companion is trusted as that observation.
+
+The candidate dialog begins with an identity-only challenge. Capture the kernel
+identity first, then generate a fresh nonce and open `focus-editor-native` in
+its `identify` phase. The companion
+echoes that nonce and its own socket address in `identified`, without assigning
+an activation, entering the worker, navigating or creating a marker. Capture
+the kernel identity again and require both captures to agree and the returned
+address to equal the original row's peer. Each capture requires successful
+process metadata and audit-token validation; failed captures close the stream.
+Only then reserve durable capacity with that binding and send the operation's
+`begin` frame on the same stream. Reserve still precedes begin.
+The identity exchange has a 200 ms transport budget and the existing byte cap;
+it creates no receipt obligation. Admission and the two-stream bound include
+these opening exchanges, so a busy unrelated selection cannot open one.
+Run the local terminal sweep and capacity preflight before opening this stream;
+hold provisional admission while identifying. Cancellation closes that opening
+without sending begin. No native work is possible before the durable reservation.
+
+The concrete candidate uses `LOCAL_PEERTOKEN`, `PROC_PIDTBSDINFO` and
+successful `proc_pidpath_audittoken` validation at capture. The challenge is
+necessary because the socket token lookup consults the socket's last PID; a
+late lookup alone must not bind buffered old bytes to a reused PID. The
+cooperating companion must own its listener/accepted sockets in its extension
+host and never transfer them to another process. This is a compatibility
+condition to check in the actual runtime, not authentication against arbitrary
+same-user programs.
+
+On each later explicit selection, inspect the valid bounded store locally
+before deciding capacity. For every durably terminal, unacknowledged entry,
+the host checks its recorded positive PID and birth stamp in the **same boot**:
+
+| Observation for that recorded process | Reclamation evidence |
+|---|---|
+| A complete successful process-info read reports a different birth stamp at the recorded PID | The old process ended; the PID now denotes a different birth. |
+| The kernel's zero-signal check of that positive PID returns `ESRCH` | The PID is absent, so the previously bound process has ended. No signal is delivered. |
+| Matching birth metadata and a successful zero-signal check | Retain. A matching stamp is not assumed globally unique. |
+| Permission failure, incomplete metadata or another observation error, without either positive result above | Unknown; retain. |
+| Missing/invalid binding, unavailable boot identity or a different boot | Defer to storage/restart recovery; do not reinterpret the old PID in this boot. |
+
+Birth metadata is captured kernel state, not an executable name or a timestamp
+received over the wire. The design needs the implication “different birth means
+the old process ended”; it does not require equal birth stamps to prove identity.
+An indistinguishable successor therefore retains conservatively. An exec in the
+same process can retain too. Zombies may remain until reaped. A socket unlink,
+EOF, connection refusal, a new peer address, a marker change or a lost receipt
+acknowledgement supplies no retirement evidence.
+
+Do not use an `ESRCH` from the audit-token **path** query as the exit result:
+the inspected kernel also returns it for executable-vnode/path failures. That
+query is used only for positive validation while binding. In contrast, the
+inspected positive-PID zero-signal path distinguishes absence from denied access
+and does not perform signal delivery. Unsupported platform behavior makes the
+witness unavailable.
+
+Collect eligible deletions from at most 16 slots, with at most one process-info
+read and one zero-signal check per unacknowledged terminal entry. No network
+request, process termination, directory-wide search or autonomous retry occurs.
+Known receipt acceptance remains an independent deletion reason. Revalidate
+entry identities under the journal's serialized mutation contract and persist
+the deletion batch before reusing capacity. A failed write retains the original
+entries and refuses with storage failure; a partial/failed observation never
+becomes “the whole store is full of live peers.” This bounds initiated work, not
+kernel-call or disk latency.
+
+Only durably terminal entries can enter this sweep. Peer death never retires
+an active reservation, an armed write or a possible native effect. It never
+settles an old workbench command. After deletion, a late frame still names its
+original never-reused peer/tuple; no receipt is delivered to the replacement.
+The exact storage transaction and initialization rules remain the separate
+storage-recovery prerequisite.
+
+If capacity is still exhausted after that pass, refuse locally and identify
+whether retained entries await acknowledgements, belong to a not-proven-ended
+process, or have unavailable observations. Same-process peer renewal with lost
+acknowledgements can require the old extension host to exit; offer the existing
+user-controlled VSCode restart as that recovery step, never restart or signal
+it automatically. A later explicit selection repeats the local sweep. Storage
+failure instead reports the separate storage-recovery requirement. No permanent
+silent disabling of selection is accepted by this candidate.
+
+The [headless controls](../research/custom-native-peer-retirement.md) establish
+the process/socket seam in one boot, including 24 successive exited processes.
+They do not drive an actual extension-host reload or establish that the proposed
+identity exchange is wired into the real dialog. The actual-runtime experiment
+must check that binding and a surviving-window host reload. Neither observation
+certifies physical command drain or native quiescence.
 
 ## Accessibility preparation and target binding
 
@@ -446,7 +552,7 @@ a record or touch accessibility. Existing query/notification seams stay intact.
 
 | Contract | Responsibility and result |
 |---|---|
-| `vscode-editor-lifetime-native` | Claim exclusive runtime lifetime; read/reserve/arm/retire the bounded executor record; return correlated durable-storage and verified-lifetime outcomes. No arbitrary file or PID operations exposed to ordinary callers. |
+| `vscode-editor-lifetime-native` | Claim exclusive runtime lifetime; bind the connected peer's process evidence; read/reserve/arm/retire and sweep terminal slots in the bounded record; return correlated storage/lifetime outcomes. No arbitrary file or PID operations exposed to ordinary callers. |
 | `vscode-editor-dialog-native` | Open to the supplied original peer; send/receive closed dialog or recovery frames asynchronously; bounded byte framing/backpressure, explicit EOF/error/cancel, and a joined close. Returns an opaque dialog handle. |
 | `vscode-image-focus-native` | Create an invocation-bound context; prepare, inspect, resolve/compare/focus, confirm, cancel and join through a closed operation set. Returns values/candidate identities and call-returned/quiescence outcomes, never reusable AX handles or caller-selected rectangles. |
 
@@ -544,19 +650,24 @@ a custom-editor acceptance waiver.
 
 The [ownership checks](models/README.md) comprise the existing per-peer worker
 model and an extended lifecycle abstraction with two peers and bounded peer
-generations, executor crash/relaunch, durable reservations, independently pending effects, receipt
+generations, separate peer exit and unavailable lifetime observations, executor
+crash/relaunch, durable reservations, independently pending effects, receipt
 capacity, preparation, expiry and explicit recovery. Their deterministic traces
 and mutation controls contest release on done, release on death/timeout,
 unrelated cancellation, stale identities, pending preparation and missing receipt
-delivery.
+delivery. Address replacement alone no longer enables receipt reclamation;
+explicit requests sweep terminal entries before capacity testing. A deterministic
+trace exercises 20 replacements with every receipt acknowledgement omitted.
 
 The lifecycle model's `nativeCompleted` and `certifyQuiescence` are conditional
 environment facts. It can expose the unsafe consequence of clearing uncertainty
 on death; it cannot implement an OS witness, truthful disk durability,
-process-identity checks or workbench command confinement. Its callback
+process-identity checks or workbench command confinement. Peer-exit truth is
+also an external assumption: failed observations retain even an actually ended
+peer's entry. Its callback
 destination check does not prove that an old command has no physical effect in
-a replacement peer's surviving window. The same-peer attachment gate, replay
-capacity reservation for its waiter and
+a replacement peer's surviving window. The identity-only opening, same-peer
+attachment gate, replay capacity reservation for its waiter and
 admission-to-worker composition are excluded from both models. Verify those at
 the companion/runtime seam with deferred active commands, repeated replacement,
 focus loss before attachment, disconnect, late attachment and a full replay
@@ -593,6 +704,15 @@ for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
 
 ## Alternatives considered
+
+- **Reclaim on a new address or socket disappearance**, rejected: a peer can
+  close its listener and renew its address in the same process. The separate
+  live-process control retains it. Process-bound local observations buy safe
+  reclamation without adding network work for unrelated peers.
+- **Replay every stored receipt when capacity fills**, rejected: unreachable
+  peers would consume unrelated network retries, while a replacement address
+  still cannot acknowledge an old tuple. The bounded local sweep handles ended
+  peers; the existing targeted replay serves a still-live original peer.
 
 - **One Scheme coordinator with in-process native execution and durable
   terminal-only recovery**, chosen: callers keep one peer/token action and tests

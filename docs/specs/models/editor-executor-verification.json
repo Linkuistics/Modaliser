@@ -3,15 +3,15 @@
   "subjects": [
     {
       "path": "editorExecutorLifecycle.qnt",
-      "sha256": "f4b8bb62976e90ebc691a657a1f89267289f79458d2181e1aa4269f09ff482ea"
+      "sha256": "84ac00a03e1a3b0fb75304f41bd349b8ae5fd96b97a4709b477b0dde15ce79f2"
     },
     {
       "path": "editorExecutorLifecycle_test.qnt",
-      "sha256": "db5e7e572ed1345e31c75f7d82ed2045f60bc88a823708c9c63bf6885d1075ff"
+      "sha256": "60f335a331d35bc17ed7ba22198b2c6d7daef7aebdb4c9b476f33936e178b66b"
     },
     {
       "path": "verify-editor-executor.mjs",
-      "sha256": "021a2b453170270561ab177a2a3c3379555f5573bcd47807bcffc1305426e338"
+      "sha256": "ef0b42fabd0fa5478f2cdc562314d4c85243aa1245fbe2cfc99466025dcc3fff"
     }
   ],
   "passedTests": [
@@ -25,9 +25,11 @@
     "certificateBeforeIssueDoesNotCoverLaterEffectTest",
     "closedPeerDoesNotReleaseNativeTest",
     "crashAfterArmingIsNotQuiescenceTest",
+    "deadCurrentAddressIsRefusedTest",
     "evictedCompanionReceiptCannotChangeNewerHistoryTest",
     "expiryCannotReleasePendingPreparationTest",
     "foreignReceiptRefusedTest",
+    "fullTableReclaimsDeadBeforeRefusalTest",
     "lateOfferAfterEarlyNativeRetirementTest",
     "latePermitAfterCancellationTest",
     "laterExplicitSelectionReplaysReceiptTest",
@@ -37,14 +39,19 @@
     "nativeReleaseRetainsReceiptTest",
     "observedCancellationPreventsWriteTest",
     "oldCommandCallbackKeepsNewPeerTest",
+    "peerExitDoesNotSettleEffectTest",
     "pendingEffectOutlivesExecutorTest",
     "pendingFocusOutlivesExecutorTest",
     "permitWaitExpiryRetiresTest",
     "preparationCancellationRetainsCallTest",
     "replacedPeerAfterRetirementNeedsNoDoneTest",
+    "replacementAddressIsNotRetirementTest",
+    "socketLossDoesNotReclaimReceiptTest",
     "staleNativeCallbackCannotAffectSuccessorTest",
     "timeoutReturnDoesNotSettleEffectTest",
-    "unarmedCrashRecoveryKeepsOriginalTupleTest"
+    "twentyReplacementsWithLostReceiptsTest",
+    "unarmedCrashRecoveryKeepsOriginalTupleTest",
+    "unknownProbeRetainsFullTableTest"
   ],
   "simulations": [
     {
@@ -53,14 +60,16 @@
       "maxSteps": 100,
       "seed": "0x60",
       "witnesses": {
-        "witnessedAdmission": 9637,
+        "witnessedAdmission": 9656,
         "witnessedPreparation": 0,
         "witnessedFocus": 0,
         "witnessedUncertainReturn": 0,
         "witnessedLateEffect": 0,
-        "witnessedRecovery": 2194,
-        "witnessedIndependentPeer": 1058,
-        "witnessedRetirement": 2546
+        "witnessedRecovery": 1517,
+        "witnessedIndependentPeer": 697,
+        "witnessedRetirement": 1741,
+        "witnessedPeerExit": 9071,
+        "witnessedReclamation": 1254
       }
     },
     {
@@ -76,7 +85,9 @@
         "witnessedLateEffect": 0,
         "witnessedRecovery": 0,
         "witnessedIndependentPeer": 389,
-        "witnessedRetirement": 792
+        "witnessedRetirement": 792,
+        "witnessedPeerExit": 0,
+        "witnessedReclamation": 729
       }
     },
     {
@@ -86,13 +97,15 @@
       "seed": "0x60",
       "witnesses": {
         "witnessedAdmission": 1000,
-        "witnessedPreparation": 987,
+        "witnessedPreparation": 984,
         "witnessedFocus": 0,
         "witnessedUncertainReturn": 89,
-        "witnessedLateEffect": 667,
-        "witnessedRecovery": 375,
-        "witnessedIndependentPeer": 174,
-        "witnessedRetirement": 448
+        "witnessedLateEffect": 629,
+        "witnessedRecovery": 423,
+        "witnessedIndependentPeer": 199,
+        "witnessedRetirement": 482,
+        "witnessedPeerExit": 0,
+        "witnessedReclamation": 34
       }
     }
   ],
@@ -152,6 +165,26 @@
     {
       "mutation": "assume-synchronous-retirement-knowledge",
       "failingTest": "lateOfferAfterEarlyNativeRetirementTest"
+    },
+    {
+      "mutation": "new-address-proves-death",
+      "failingTest": "replacementAddressIsNotRetirementTest"
+    },
+    {
+      "mutation": "skip-request-sweep",
+      "failingTest": "fullTableReclaimsDeadBeforeRefusalTest"
+    },
+    {
+      "mutation": "ignore-probe-failure",
+      "failingTest": "unknownProbeRetainsFullTableTest"
+    },
+    {
+      "mutation": "sweep-uncertain-native",
+      "failingTest": "peerExitDoesNotSettleEffectTest"
+    },
+    {
+      "mutation": "request-dead-current-address",
+      "failingTest": "deadCurrentAddressIsRefusedTest"
     }
   ]
 }

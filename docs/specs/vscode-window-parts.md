@@ -299,9 +299,13 @@ and bounded replay remain per-peer. Its
 require reviewed completion dispositions for live writes (including success,
 late confirmation and cancellation after arming), recovery after death/errors,
 and physical command effects across peer replacement. Neither native write may
-be used in the automatic-overlay experiment before that evidence lands. Dead-peer
-receipt reclamation and first-use/corrupt-storage recovery also require a reviewed
-design; the present candidate can otherwise refuse all editor sends indefinitely.
+be used in the automatic-overlay experiment before that evidence lands. The
+candidate now defines a socket-bound peer-process witness and a bounded local
+terminal sweep before capacity refusal, with separate
+[headless controls](../research/custom-native-peer-retirement.md).
+That design still requires review and actual-runtime binding checks.
+First-use/corrupt-storage recovery remains an unresolved design prerequisite;
+the sweep assumes valid durable records and cannot repair missing obligations.
 The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does
 not claim those remaining evidence questions are solved. Its companion activation retains
@@ -1562,8 +1566,14 @@ checks abstract crash/relaunch, preparation ownership, expiry, native admission
 and bounded receipt recovery. Its completion/certification events are external
 assumptions, not OS evidence. Review the design and resolve those platform
 prerequisites, including ordinary successful writes, before running the automatic
-native experiment. Resolve the receipt-table drain and storage-recovery design
-as well. Swift seam tests must cover shared native EOF cancellation, durable
+native experiment. Review the request-time terminal sweep and kernel-bound peer
+evidence as well; resolve the separate storage-recovery design. The headless
+process/socket probe covers 24 successive exited peers with lost acknowledgements
+and conservative socket-absence handling. It does not drive an extension-host
+reload in a surviving Code window or exercise durable storage. The lifecycle
+model separately checks 20 lost-receipt replacements, unknown observations and
+retention of pending native effects after peer death.
+Swift seam tests must cover shared native EOF cancellation, durable
 arming before issue and runtime uninstall joining independently of Scheme fakes.
 Fresh native route checks do not observe a late change to the active public
 group; command-confinement evidence must cover that surviving-window case.

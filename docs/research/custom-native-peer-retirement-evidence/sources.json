@@ -1,0 +1,50 @@
+{
+  "revision": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea",
+  "sources": [
+    {
+      "path": "bsd/kern/proc_info.c",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/proc_info.c",
+      "sha256": "557092f14fbad3341100f59e0391d2e812c54b79a7404c89b2af97471ad67082"
+    },
+    {
+      "path": "bsd/kern/uipc_usrreq.c",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/uipc_usrreq.c",
+      "sha256": "c34d28100931762957c2cb2f3b7a2bef5fe078e4d9c1dca1c494345cbec0e12c"
+    },
+    {
+      "path": "libsyscall/wrappers/libproc/libproc.c",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/libsyscall/wrappers/libproc/libproc.c",
+      "sha256": "5c8a771427e04c5e1d55c4cdf5a077f3b52c5be4a091683b970084bfdda76df2"
+    },
+    {
+      "path": "bsd/kern/kern_proc.c",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/kern_proc.c",
+      "sha256": "34f745a213769ffa47b4edace6e3e158f654075def1b0fe50edf97f9bf53589d"
+    },
+    {
+      "path": "bsd/kern/kern_exec.c",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/kern_exec.c",
+      "sha256": "89531d33618b8361064236189212c3c96be1b32e098690b17802b6b15d932d1a"
+    },
+    {
+      "path": "bsd/kern/kern_fork.c",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/kern_fork.c",
+      "sha256": "73b578159deebc71434185d3638ab1468f995a19c882e1902d001994bb0391c3"
+    },
+    {
+      "path": "bsd/kern/kern_sig.c",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/kern_sig.c",
+      "sha256": "343742eb42c5b584c529d348f9772ce03ffedd3be9d986badd60692459b6acdf"
+    }
+  ],
+  "localSources": [
+    {
+      "path": "vscode-extension/src/extension.ts",
+      "sha256": "32a62f88dbcdb5bdddb8aee16cfe67f2b3f708da0b6cc1c597e110054cf4a68a"
+    },
+    {
+      "path": "vscode-extension/src/server.ts",
+      "sha256": "e117873d16ed717adb10e4a4bbfc368cb085a7d270c6a1001ee5337b756c773c"
+    }
+  ]
+}

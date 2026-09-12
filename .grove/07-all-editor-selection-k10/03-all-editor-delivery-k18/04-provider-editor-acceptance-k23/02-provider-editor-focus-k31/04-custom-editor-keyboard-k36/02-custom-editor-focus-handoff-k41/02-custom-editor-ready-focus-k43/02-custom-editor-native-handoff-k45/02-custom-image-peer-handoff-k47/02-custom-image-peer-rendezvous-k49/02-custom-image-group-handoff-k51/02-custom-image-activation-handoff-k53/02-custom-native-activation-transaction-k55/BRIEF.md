@@ -113,3 +113,13 @@ for dead-peer terminal-slot reclamation and first-use/corrupt-storage recovery.
 The current indefinite refusal cases are unresolved prerequisites, not accepted
 availability costs. No automatic focus delivery or implementation planning is
 earned by integration.
+
+k65 now separates peer retirement/reclamation from damaged-storage recovery.
+custom-native-peer-retirement-k66 supplies a kernel-bound same-boot witness,
+local terminal sweep and separate headless/model controls; its review is
+custom-native-peer-retirement-k68. custom-native-storage-recovery-k67 retains
+initialization, atomic durable ordering and actionable repair, with its own
+review required. Actual companion identity binding and surviving-window reload
+remain runtime checks; peer retirement certifies neither native-effect
+completion nor physical command drain. The k65 subtree remains ahead of
+k62/k63/k57, and no storage failure or permanent refusal has been waived.

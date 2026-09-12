@@ -1,4 +1,4 @@
-// Extends the ownership checks with two peer lifetimes and executor restart.
+// Extends the ownership checks with two peer slots and executor restart.
 // Abstract delivery events, not a wire implementation or OS liveness detector.
 // certifyQuiescence is a REQUIRED external fact, not a timer or process-exit
 // synonym. Its implementation remains an evidence prerequisite in the spec.
@@ -22,7 +22,11 @@ module editorExecutorLifecycle {
     peers: int -> Peer, jobs: int -> Job, reply: Reply,
     writes: List[(int, Call, bool)], delivered: Set[int],
     uncertainReturns: Set[int], recovered: Set[int],
+    endedPeers: Set[(int, int)], unknownPeers: Set[(int, int)], reclaimed: Set[int],
   }
+  // Exploration bounds; native probe separately exercises capacity 16.
+  pure val requestBound = 20
+  pure val generationBound = 21
   pure val emptyJob: Job = {
     peer: 0, generation: 0, executor: 0,
     attached: false, command: false, offered: false, outstanding: false,
@@ -36,12 +40,14 @@ module editorExecutorLifecycle {
     executor: 1, alive: true, dead: Set(), next: 0,
     slot: 0, diskSlot: 0, records: Set(),
     peers: Set(1, 2).mapBy(_ => { generation: 1, active: 0, recent: 0 }),
-    jobs: 0.to(4).mapBy(_ => emptyJob), reply: Idle,
+    jobs: 0.to(requestBound).mapBy(_ => emptyJob), reply: Idle,
     writes: List(), delivered: Set(), uncertainReturns: Set(), recovered: Set(),
+    endedPeers: Set(), unknownPeers: Set(), reclaimed: Set(),
   }
   pure def canAdmit(x: State, peer: int): bool = x.alive and
+    not(x.endedPeers.contains((peer, x.peers.get(peer).generation))) and
     x.slot == 0 and x.diskSlot == 0 and x.peers.get(peer).active == 0 and
-    x.records.size() < 2 and x.next < 4
+    x.records.size() < 2 and x.next < requestBound
   pure def admitted(x: State, peer: int): State = {
     val id = x.next + 1
     val p = x.peers.get(peer)
@@ -52,12 +58,29 @@ module editorExecutorLifecycle {
         executor: x.executor, retired: false }) }
   }
   // Busy is observable and changes no activation or cancellation state.
-  action request(peer: int): bool =
-    s' = if (canAdmit(s, peer)) admitted(s, peer) else { ...s, reply: Busy }
+  pure def canReclaim(x: State, id: int): bool = {
+    val j = x.jobs.get(id)
+    j.stored and (j.accepted or
+      (x.endedPeers.contains((j.peer, j.generation)) and
+       not(x.unknownPeers.contains((j.peer, j.generation)))))
+  }
+  // One bounded local sweep on an explicit request, before testing capacity.
+  // endedPeers is actual environment truth; unknownPeers models a failed probe.
+  // This is conditional OS evidence, not a detector implemented by Quint.
+  pure def swept(x: State): State = {
+    val eligible = x.records.filter(id => canReclaim(x, id))
+    { ...x, records: x.records.exclude(eligible),
+      reclaimed: x.reclaimed.union(eligible) }
+  }
+  action request(peer: int): bool = {
+    val x = swept(s)
+    s' = if (canAdmit(x, peer)) admitted(x, peer) else { ...x, reply: Busy }
+  }
   pure def currentPeer(x: State, id: int): bool = {
     val j = x.jobs.get(id)
     val p = x.peers.get(j.peer)
-    p.generation == j.generation and p.active == id
+    p.generation == j.generation and p.active == id and
+      not(x.endedPeers.contains((j.peer, j.generation)))
   }
   pure def liveNative(x: State, id: int): bool = {
     val j = x.jobs.get(id)
@@ -218,7 +241,8 @@ module editorExecutorLifecycle {
   pure def matches(x: State, peer: int, generation: int, actor: int, id: int): bool = {
     val j = x.jobs.get(id)
     val p = x.peers.get(peer)
-    j.stored and j.peer == peer and j.generation == generation and
+    j.stored and not(x.endedPeers.contains((peer, generation))) and
+      j.peer == peer and j.generation == generation and
       j.executor == actor and p.generation == generation and
       (p.active == id or p.recent == id)
   }
@@ -240,21 +264,31 @@ module editorExecutorLifecycle {
         ...p, recent: p.active, active: 0 }) },
     }
   }
-  // Positive peer-lifetime replacement, not EOF, idle timeout or ENOENT.
-  // Old command records and native obligations survive this observation.
+  // A new address says nothing about whether the old peer can still exist.
+  // Old command records and native obligations survive either event.
   action replacePeer(peer: int): bool = {
     val p = s.peers.get(peer)
     all {
-      p.generation < 3,
+      p.generation < generationBound,
       s' = { ...s, peers: s.peers.set(peer, {
         generation: p.generation + 1, active: 0, recent: 0 }) },
     }
   }
+  // Actual old-process retirement, separate from a new peer/address appearing.
+  // The detector may still be unavailable; this does not clear native debt.
+  action peerExited(peer: int, generation: int): bool = all {
+    generation > 0, generation <= s.peers.get(peer).generation,
+    not(s.endedPeers.contains((peer, generation))),
+    s' = { ...s, endedPeers: s.endedPeers.union(Set((peer, generation))) },
+  }
+  action probeUnavailable(peer: int, generation: int): bool =
+    s' = { ...s, unknownPeers: s.unknownPeers.union(Set((peer, generation))) }
+  action probeAvailable(peer: int, generation: int): bool =
+    s' = { ...s, unknownPeers: s.unknownPeers.exclude(Set((peer, generation))) }
   action evictReceipt(id: int): bool = all {
-    s.records.contains(id), s.jobs.get(id).stored,
-    s.jobs.get(id).accepted or
-      s.peers.get(s.jobs.get(id).peer).generation != s.jobs.get(id).generation,
-    s' = { ...s, records: s.records.exclude(Set(id)) },
+    s.records.contains(id), canReclaim(s, id),
+    s' = { ...s, records: s.records.exclude(Set(id)),
+      reclaimed: s.reclaimed.union(Set(id)) },
   }
   val boundedRecords = s.records.size() <= 2
   val ownsPossibleNative = 1.to(s.next).forall(id => {
@@ -271,8 +305,13 @@ module editorExecutorLifecycle {
     s.writes.foldl(true, (ok, write) => ok and not(write._3))
   val oneFocusPerRequest = 1.to(s.next).forall(id =>
     s.writes.select(w => w._1 == id and w._2 == Focusing).length() <= 1)
+  val onlyTerminalReclaimed = s.reclaimed.forall(id => {
+    val j = s.jobs.get(id)
+    j.stored and (j.accepted or s.endedPeers.contains((j.peer, j.generation)))
+  })
   val safety = boundedRecords and ownsPossibleNative and truthfulReceipts and
-    liveSlotRestored and noWriteAfterObservedCancel and oneFocusPerRequest
+    liveSlotRestored and noWriteAfterObservedCancel and oneFocusPerRequest and
+    onlyTerminalReclaimed
   val witnessedAdmission = s.next > 0
   val witnessedPreparation = s.writes.select(w => w._2 == Preparing).length() > 0
   val witnessedFocus = s.writes.select(w => w._2 == Focusing).length() > 0
@@ -283,6 +322,8 @@ module editorExecutorLifecycle {
     s.jobs.get(id).stored and not(s.jobs.get(id).accepted) and
       s.jobs.get(id).peer != s.jobs.get(s.slot).peer)
   val witnessedRetirement = 1.to(s.next).exists(id => s.jobs.get(id).stored)
+  val witnessedPeerExit = s.endedPeers.size() > 0
+  val witnessedReclamation = s.reclaimed.size() > 0
   action jobStep(id: int): bool = any {
     attach(id), navigate(id), commandSettled(id), offer(id),
     arm(id, Preparing), arm(id, Focusing), issue(id), read(id),
@@ -291,6 +332,9 @@ module editorExecutorLifecycle {
     certifyQuiescence(id), retireNative(id), evictReceipt(id),
     receipt(s.jobs.get(id).peer, s.jobs.get(id).generation, s.jobs.get(id).executor, id),
     receipt(1, 1, 3, id),
+    peerExited(s.jobs.get(id).peer, s.jobs.get(id).generation),
+    probeUnavailable(s.jobs.get(id).peer, s.jobs.get(id).generation),
+    probeAvailable(s.jobs.get(id).peer, s.jobs.get(id).generation),
   }
   action step = any {
     request(1), request(2), crash, restart,

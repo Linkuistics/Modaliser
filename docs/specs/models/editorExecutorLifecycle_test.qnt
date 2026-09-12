@@ -99,14 +99,19 @@ module editorExecutorLifecycle_test {
     .expect(s.peers.get(1).active == 1 and s.jobs.get(1).outstanding and safety)
 
   run closedPeerDoesNotReleaseNativeTest = preparing.then(replacePeer(1))
+    .then(peerExited(1, 1))
     .then(request(2)).expect(s.reply == Busy and s.diskSlot == 1)
     .then(cancel(1)).then(nativeCompleted(1)).then(retireNative(1))
     .then(receipt(1, 1, 1, 1)).expect(s.reply == Refused)
     .then(evictReceipt(1)).then(request(2)).expect(s.reply == Admitted and safety)
 
   run replacedPeerAfterRetirementNeedsNoDoneTest = retired.then(replacePeer(1))
+    .then(peerExited(1, 1))
     .then(evictReceipt(1)).then(request(2))
     .expect(s.reply == Admitted and s.records == Set(2) and safety)
+
+  run replacementAddressIsNotRetirementTest = retired.then(replacePeer(1))
+    .then(evictReceipt(1).fail())
 
   run laterExplicitSelectionReplaysReceiptTest = retired.then(request(1))
     .expect(s.reply == Busy).then(receipt(1, 1, 1, 1))
@@ -118,7 +123,7 @@ module editorExecutorLifecycle_test {
   run boundedReceiptCapacityTest = retired.then(request(2)).then(cancel(2))
     .then(retireNative(2)).then(replacePeer(1)).then(replacePeer(2))
     .then(request(1)).expect(s.reply == Busy and s.records == Set(1, 2))
-    .then(evictReceipt(1)).then(request(1))
+    .then(peerExited(1, 1)).then(evictReceipt(1)).then(request(1))
     .expect(s.reply == Admitted and s.records == Set(2, 3) and safety)
 
   run evictedCompanionReceiptCannotChangeNewerHistoryTest = retired
@@ -152,7 +157,43 @@ module editorExecutorLifecycle_test {
     .expect(safety)
 
   run oldCommandCallbackKeepsNewPeerTest = attached.then(navigate(1)).then(cancel(1))
-    .then(retireNative(1)).then(replacePeer(1)).then(evictReceipt(1))
+    .then(retireNative(1)).then(replacePeer(1)).then(peerExited(1, 1)).then(evictReceipt(1))
     .then(request(1)).then(attach(2)).then(commandSettled(1))
     .expect(s.peers.get(1).active == 2 and not(s.jobs.get(2).peerCancelled) and safety)
+
+  run socketLossDoesNotReclaimReceiptTest = retired.then(disconnect(1))
+    .then(replacePeer(1)).then(request(2))
+    .expect(s.records.contains(1) and not(s.jobs.get(1).accepted))
+    .then(evictReceipt(1).fail())
+
+  run fullTableReclaimsDeadBeforeRefusalTest = retired.then(request(2))
+    .then(cancel(2)).then(retireNative(2))
+    .then(replacePeer(1)).then(replacePeer(2))
+    .expect(s.records == Set(1, 2))
+    .then(peerExited(1, 1)).then(request(1))
+    .expect(s.reply == Admitted and s.records == Set(2, 3) and safety)
+
+  run unknownProbeRetainsFullTableTest = retired.then(request(2))
+    .then(cancel(2)).then(retireNative(2))
+    .then(replacePeer(1)).then(replacePeer(2))
+    .then(peerExited(1, 1)).then(probeUnavailable(1, 1)).then(request(1))
+    .expect(s.reply == Busy and s.records == Set(1, 2))
+    .then(probeAvailable(1, 1)).then(request(1))
+    .expect(s.reply == Admitted and s.records == Set(2, 3) and safety)
+
+  run peerExitDoesNotSettleEffectTest = focusing.then(peerExited(1, 1))
+    .then(replacePeer(1)).then(request(2))
+    .expect(s.reply == Busy and s.diskSlot == 1 and s.records == Set(1))
+    .expect(s.jobs.get(1).debt and s.jobs.get(1).pending == Focusing and safety)
+    .then(evictReceipt(1).fail())
+
+  run twentyReplacementsWithLostReceiptsTest = init.then(20.reps(i =>
+    request(1).expect(s.reply == Admitted and s.next == i + 1)
+      .then(attach(s.slot)).then(cancel(s.slot)).then(retireNative(s.slot))
+      .expect(s.records.size() == 1 and not(s.jobs.get(i + 1).accepted) and safety)
+      .then(peerExited(1, s.peers.get(1).generation)).then(replacePeer(1))
+  )).expect(s.next == 20 and s.reclaimed.size() == 19 and s.records == Set(20))
+
+  run deadCurrentAddressIsRefusedTest = init.then(peerExited(1, 1)).then(request(1))
+    .expect(s.reply == Busy and s.next == 0 and safety)
 }

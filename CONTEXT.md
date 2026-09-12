@@ -792,6 +792,19 @@ the peer and token together address the row's target. _Avoid_ treating an editor
 token as atomic tab identity: selection uses the accepted position/name check;
 the original listed tab is retained separately for conditional cleanup.
 
+**Peer process evidence** (native editor transaction) — host-observed process
+birth and kernel identity bound to a peer's connected socket through a fresh
+challenge, within one boot. It supplies conservative process-retirement evidence
+for terminal receipt reclamation; a new address, missing socket or peer-supplied
+PID does not. Distinct from the peer address used to route a receipt, and from
+native-effect quiescence or workbench command drain.
+
+**Terminal sweep** (native editor transaction) — the bounded local examination
+of durable terminal receipts before capacity refusal on an explicit selection.
+Only acknowledged receipts or receipts for positively ended peer processes can
+be reclaimed. Unknown observations retain entries. It sends no unrelated
+network retries and cannot release an active or uncertain native reservation.
+
 **Executor instance** (native editor transaction) — one Modaliser lifetime
 participating in the candidate native handoff, with native execution kept
 in-process. Its identity correlates work; it is not proof of process liveness,

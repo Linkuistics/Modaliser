@@ -40,11 +40,13 @@ process.stderr.write(`Checked ${passed.length} named executor lifecycle traces.\
 
 const witnesses = ['witnessedAdmission', 'witnessedPreparation', 'witnessedFocus',
   'witnessedUncertainReturn', 'witnessedLateEffect', 'witnessedRecovery',
-  'witnessedIndependentPeer', 'witnessedRetirement'];
+  'witnessedIndependentPeer', 'witnessedRetirement',
+  'witnessedPeerExit', 'witnessedReclamation'];
 const simulations = [];
 function simulate() {
 for (const [step, samples, required] of [
-  ['step', 10000, ['witnessedAdmission', 'witnessedRecovery', 'witnessedRetirement']],
+  ['step', 10000, ['witnessedAdmission', 'witnessedRecovery', 'witnessedRetirement',
+    'witnessedPeerExit', 'witnessedReclamation']],
   ['steadyStep', 1000, ['witnessedAdmission', 'witnessedPreparation',
     'witnessedFocus', 'witnessedIndependentPeer', 'witnessedRetirement']],
   ['interruptionStep', 1000, ['witnessedPreparation', 'witnessedUncertainReturn',
@@ -71,8 +73,8 @@ const mutations = [
   ['wait-for-done-globally', 'x.slot == 0 and x.diskSlot == 0 and',
     'x.jobs.keys().forall(id => not(x.jobs.get(id).stored) or x.jobs.get(id).accepted) and x.slot == 0 and x.diskSlot == 0 and',
     'lostDoneDoesNotBlockOtherPeerTest'],
-  ['cancel-unrelated-on-busy', 'else { ...s, reply: Busy }',
-    'else { ...s, reply: Busy, jobs: s.jobs.keys().mapBy(id => { ...s.jobs.get(id), peerCancelled: true }) }',
+  ['cancel-unrelated-on-busy', 'else { ...x, reply: Busy }',
+    'else { ...x, reply: Busy, jobs: x.jobs.keys().mapBy(id => { ...x.jobs.get(id), peerCancelled: true }) }',
     'busyDoesNotCancelUnrelatedSelectionTest'],
   ['forget-journal-on-restart', 'executor: s.executor + 1, slot: s.diskSlot',
     'executor: s.executor + 1, slot: 0, diskSlot: 0',
@@ -89,11 +91,10 @@ const mutations = [
     'observedCancellationPreventsWriteTest'],
   ['accept-foreign-executor', 'j.executor == actor and p.generation == generation and',
     'p.generation == generation and', 'foreignReceiptRefusedTest'],
-  ['evict-live-record', `s.records.contains(id), s.jobs.get(id).stored,
-    s.jobs.get(id).accepted or
-      s.peers.get(s.jobs.get(id).peer).generation != s.jobs.get(id).generation,`,
+  ['evict-live-record', 's.records.contains(id), canReclaim(s, id),',
     's.records.contains(id),', 'cannotEvictUnsettledRecordTest'],
-  ['unbounded-receipt-bookkeeping', 'x.records.size() < 2 and x.next < 4', 'x.next < 4',
+  ['unbounded-receipt-bookkeeping', 'x.records.size() < 2 and x.next < requestBound',
+    'x.next < requestBound',
     'boundedReceiptCapacityTest'],
   ['reuse-pre-issue-certificate', 'pending: j.armed, debt: true, certified: false',
     'pending: j.armed, debt: true', 'certificateBeforeIssueDoesNotCoverLaterEffectTest'],
@@ -109,6 +110,18 @@ const mutations = [
     `not(s.jobs.get(id).command), not(s.jobs.get(id).peerCancelled),
     not(s.jobs.get(id).offered), not(s.jobs.get(id).retired),`,
     'lateOfferAfterEarlyNativeRetirementTest'],
+  ['new-address-proves-death', 'x.endedPeers.contains((j.peer, j.generation)) and',
+    'x.peers.get(j.peer).generation != j.generation and',
+    'replacementAddressIsNotRetirementTest'],
+  ['skip-request-sweep', 'val x = swept(s)', 'val x = s',
+    'fullTableReclaimsDeadBeforeRefusalTest'],
+  ['ignore-probe-failure', 'not(x.unknownPeers.contains((j.peer, j.generation)))',
+    'true', 'unknownProbeRetainsFullTableTest'],
+  ['sweep-uncertain-native', 'j.stored and (j.accepted or\n      (x.endedPeers',
+    '(j.accepted or\n      (x.endedPeers', 'peerExitDoesNotSettleEffectTest'],
+  ['request-dead-current-address',
+    'not(x.endedPeers.contains((peer, x.peers.get(peer).generation))) and',
+    '', 'deadCurrentAddressIsRefusedTest'],
 ];
 const scratch = await mkdtemp(join(tmpdir(), 'modaliser-executor-lifecycle-'));
 const rejected = [];

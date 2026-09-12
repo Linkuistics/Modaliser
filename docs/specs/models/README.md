@@ -72,7 +72,7 @@ traces cover the interruption/lost-receipt paths it omits.
 
 [editorExecutorLifecycle.qnt](editorExecutorLifecycle.qnt) adds the native
 reservation and per-peer drain/replay separation. It uses two symbolic peers,
-up to three generations per peer, four distinct requests, up to three executor
+up to 21 generations per peer, 20 distinct requests, up to three executor
 lifetimes and two recovery slots. These are exploration bounds, not proposed
 production capacities. The design's recovery capacity is 16 slots.
 
@@ -111,7 +111,9 @@ conditional on certification here, not an implemented live witness.
 | Busy does not cancel another peer's selection | `busyDoesNotCancelUnrelatedSelectionTest` |
 | Correct old tuple on recovery; stale/foreign replies do not alter a successor | recovery, foreign-receipt, old-callback and evicted-history traces |
 | Preparation and focus stop after locally observed cancellation | `noWriteAfterObservedCancel`, pending preparation, late-permit and cancellation traces |
-| Bounded recovery storage without live-record eviction | `boundedRecords`, capacity and eviction traces |
+| Bounded recovery storage without live-record eviction | `boundedRecords`, `onlyTerminalReclaimed`, capacity and eviction traces |
+| Address replacement is distinct from process retirement | `replacementAddressIsNotRetirementTest`, socket-loss and unknown-probe traces |
+| Explicit selection reclaims ended peers before capacity refusal | `fullTableReclaimsDeadBeforeRefusalTest`, `twentyReplacementsWithLostReceiptsTest` |
 | At most one focus attempt | `oneFocusPerRequest`; repeated focus is refused |
 | A late offer may escape after private native retirement | `lateOfferAfterEarlyNativeRetirementTest`; the companion cannot read private executor state |
 
@@ -119,8 +121,12 @@ Native retirement writes the receipt and clears admission in one abstract
 transition; production must implement the ordered durable writes.
 Receipt acceptance does not drain a pending companion command. Replacing a
 peer generation invalidates callbacks' destinations but retains old command
-records and native obligations. It is **positive lifetime replacement**, not
-EOF or a missing socket.
+records and native obligations. It means **a new address appeared**, and no
+longer implies the old process ended. `peerExited` independently represents
+actual process retirement; `unknownPeers` represents unavailable observation.
+The explicit request's bounded sweep removes only terminal entries with receipt
+acceptance or an observable ended peer. It never clears the native reservation.
+The retirement fact is an environment assumption, not an OS detector.
 
 The model assumes commands remain directed to their original workbench/window.
 It checks that an old completion only updates its old record; it does not prove
@@ -142,19 +148,21 @@ The retained [lifecycle report](editor-executor-verification.json) records the
 corresponding lifecycle run independently. Matching witness counts across models
 are not evidence of a shared run; compare their subjects, seeds and named results.
 
-All 30 named lifecycle traces pass and all 14 mutations are rejected.
+All 37 named lifecycle traces pass and all 19 mutations are rejected.
 Seed `0x60`, TypeScript backend, at most 100 steps per sample:
 
 | Witness | `step`, 10,000 | `steadyStep`, 1,000 | `interruptionStep`, 1,000 |
 |---|---:|---:|---:|
-| Admission | 9,637 | 1,000 | 1,000 |
-| Preparation issued | 0 | 986 | 987 |
+| Admission | 9,656 | 1,000 | 1,000 |
+| Preparation issued | 0 | 986 | 984 |
 | Focus issued | 0 | 897 | 0 |
 | Uncertain client return | 0 | 0 | 89 |
-| Late effect | 0 | 0 | 667 |
-| Recovery | 2,194 | 0 | 375 |
-| Another peer admitted before acknowledgement | 1,058 | 389 | 174 |
-| Native retirement | 2,546 | 792 | 448 |
+| Late effect | 0 | 0 | 629 |
+| Recovery | 1,517 | 0 | 423 |
+| Another peer admitted before acknowledgement | 697 | 389 | 199 |
+| Native retirement | 1,741 | 792 | 482 |
+| Actual peer exit | 9,071 | 0 | 0 |
+| Terminal reclamation | 1,254 | 729 | 34 |
 
 No invariant violation was sampled. The broad set reaches **no native write**:
 early cancellation, peer replacement and repeated crashes dominate its paths.
@@ -164,7 +172,10 @@ enables disruption only after a write was reached; every transition is still a
 transition of the broad set. It reaches uncertain returns, late effects and
 recovery, but no focus write at this seed. Deterministic traces separately reach
 both preparation and focus pending across executor death and the uncertain
-focus-return path. Zero witness counts are not proof of unreachability.
+focus-return path. Peer exit is in the broad set; the focused interruption set
+does not include it. Its reclamations use receipt acceptance. Deterministic
+traces cover peer exit during a focus call and 20 sequential replaced peers
+with no receipt acceptance. Zero witness counts are not proof of unreachability.
 
 The model also initially prevented late offers by consulting the executor's
 private retirement bit in companion guards. The new deterministic trace failed,
@@ -181,10 +192,22 @@ Each is checked against its named discriminator. These are controls for those
 mechanisms, not exhaustive mutation coverage or proof that every invariant is
 independent.
 
+The replacement-address trace failed against the earlier model, which used a
+generation mismatch as permission to evict. Its mutation restores that mistake.
+Additional controls omit the explicit-request sweep, ignore failed lifetime
+observations, sweep a nonterminal native obligation, or admit a known ended
+current peer. Each must fail its named behavioral trace. The sweep mutation
+anchor is scoped to the guard, so it does not rewrite the independently stated
+reclamation invariant.
+
 ## What remains outside both models
 
 - Actual OS process-lifetime observation, exclusive-lease implementation,
   durable storage, record corruption and real shutdown/reload integration.
+  The separate [headless peer evidence](../../research/custom-native-peer-retirement.md)
+  probes a candidate process/socket seam; it does not turn `peerExited` into a
+  verified actual-companion event. Boot changes and broken storage remain
+  outside this model.
 - A supported quiescence witness for possibly issued AX effects, including
   deferred target-side work; no sampled result establishes that such a witness
   is implementable.
@@ -197,6 +220,7 @@ independent.
   request. Neither verifies the composed queue. Deferred-command and framed
   runtime seam tests must cover it before adoption.
 - Complete dialog framing/phase machines, callback queues and eval-lock reentry,
+  including the identity-only opening exchange and binding before reservation,
   the native cancellation/issue fence's implementation, milliseconds and
   observation-count budgets.
 - Focus observation, trusted key delivery, scrolling and unchanged image zoom.

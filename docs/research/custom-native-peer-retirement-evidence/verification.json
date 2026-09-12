@@ -1,0 +1,429 @@
+{
+  "subjects": {
+    "peer_lifetime.c": "175004af7bf49af4a3a19f67edc57987d9893e2854530dad572682603740f6d6",
+    "verify_peer_lifetime.py": "5716581efdd37af887667003ce7e430424e25d7f1b8ccaaf738f3949a06f13cd",
+    "verify-peer-lifetime.mjs": "53ef84830eb11ec5e3bcd1d8bceda4fd6633ebad0594aca51c1efbec5e91a090"
+  },
+  "observation": {
+    "system": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "boot": "CF038038-11DA-4C57-86FF-CBE9ED36E85F",
+    "node": "v26.8.2",
+    "subjects": {
+      "peer_lifetime.c": "175004af7bf49af4a3a19f67edc57987d9893e2854530dad572682603740f6d6",
+      "verify_peer_lifetime.py": "5716581efdd37af887667003ce7e430424e25d7f1b8ccaaf738f3949a06f13cd"
+    },
+    "capacity": 16,
+    "fullTable": {
+      "examined": 16,
+      "remaining": 0
+    },
+    "invalidBinding": "unknown",
+    "trials": [
+      {
+        "replacement": 1,
+        "pid": 54159,
+        "pidVersion": 1046363143,
+        "birth": [
+          1789216042,
+          73817
+        ],
+        "sweepExamined": 0,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "not-run"
+      },
+      {
+        "replacement": 2,
+        "pid": 54160,
+        "pidVersion": 1046363145,
+        "birth": [
+          1789216042,
+          109330
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 3,
+        "pid": 54161,
+        "pidVersion": 1046363147,
+        "birth": [
+          1789216042,
+          140585
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 4,
+        "pid": 54163,
+        "pidVersion": 1046363152,
+        "birth": [
+          1789216042,
+          168918
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 5,
+        "pid": 54164,
+        "pidVersion": 1046363154,
+        "birth": [
+          1789216042,
+          198618
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 6,
+        "pid": 54165,
+        "pidVersion": 1046363156,
+        "birth": [
+          1789216042,
+          228132
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 7,
+        "pid": 54166,
+        "pidVersion": 1046363158,
+        "birth": [
+          1789216042,
+          255925
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 8,
+        "pid": 54167,
+        "pidVersion": 1046363160,
+        "birth": [
+          1789216042,
+          285142
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 9,
+        "pid": 54168,
+        "pidVersion": 1046363162,
+        "birth": [
+          1789216042,
+          324040
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 10,
+        "pid": 54169,
+        "pidVersion": 1046363164,
+        "birth": [
+          1789216042,
+          353690
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 11,
+        "pid": 54170,
+        "pidVersion": 1046363166,
+        "birth": [
+          1789216042,
+          385926
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 12,
+        "pid": 54171,
+        "pidVersion": 1046363168,
+        "birth": [
+          1789216042,
+          418707
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 13,
+        "pid": 54172,
+        "pidVersion": 1046363170,
+        "birth": [
+          1789216042,
+          446797
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 14,
+        "pid": 54173,
+        "pidVersion": 1046363172,
+        "birth": [
+          1789216042,
+          477660
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 15,
+        "pid": 54174,
+        "pidVersion": 1046363174,
+        "birth": [
+          1789216042,
+          506668
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 16,
+        "pid": 54175,
+        "pidVersion": 1046363176,
+        "birth": [
+          1789216042,
+          535576
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 17,
+        "pid": 54176,
+        "pidVersion": 1046363178,
+        "birth": [
+          1789216042,
+          563886
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 18,
+        "pid": 54177,
+        "pidVersion": 1046363180,
+        "birth": [
+          1789216042,
+          593856
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 19,
+        "pid": 54178,
+        "pidVersion": 1046363182,
+        "birth": [
+          1789216042,
+          621905
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 20,
+        "pid": 54179,
+        "pidVersion": 1046363184,
+        "birth": [
+          1789216042,
+          649949
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 21,
+        "pid": 54180,
+        "pidVersion": 1046363186,
+        "birth": [
+          1789216042,
+          679334
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 22,
+        "pid": 54181,
+        "pidVersion": 1046363188,
+        "birth": [
+          1789216042,
+          708027
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 23,
+        "pid": 54182,
+        "pidVersion": 1046363190,
+        "birth": [
+          1789216042,
+          737223
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      },
+      {
+        "replacement": 24,
+        "pid": 54183,
+        "pidVersion": 1046363192,
+        "birth": [
+          1789216042,
+          766380
+        ],
+        "sweepExamined": 1,
+        "retainedAfterSweep": 0,
+        "live": "present",
+        "socketAbsent": "present",
+        "newAddressSameProcess": "present",
+        "afterExit": "ended",
+        "constructedPidReuse": "ended"
+      }
+    ],
+    "limits": [
+      "headless Node fixture, not a VSCode extension-host reload",
+      "PID reuse is a constructed boundary control, not real PID exhaustion",
+      "permission/observation failures are classifier inputs",
+      "terminal status and storage persistence are fixture assumptions",
+      "no AX effects, command drain, reboot or storage durability tested"
+    ]
+  },
+  "rejectedMutations": [
+    {
+      "mutation": "ignore-birth-change",
+      "expectedFailure": "constructed PID reuse was not detected"
+    },
+    {
+      "mutation": "ignore-kernel-absence",
+      "expectedFailure": "exited peer remained present/unknown"
+    },
+    {
+      "mutation": "error-proves-death",
+      "expectedFailure": "permission/observation error became retirement"
+    }
+  ]
+}
