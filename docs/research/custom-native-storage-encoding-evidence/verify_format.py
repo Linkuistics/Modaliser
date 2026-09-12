@@ -17,13 +17,51 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SUBJECTS = ("format_model.py", "test_format.py", "verify_format.py", "pyrightconfig.json")
-MUTATIONS = (
+SUBJECTS = (
+    "format_model.py",
+    "test_format.py",
+    "cache_model.py",
+    "test_cache.py",
+    "verify_format.py",
+    "pyrightconfig.json",
+)
+Mutation = tuple[str, str, str, tuple[tuple[str, str], ...]]
+MUTATIONS: tuple[Mutation, ...] = (
+    (
+        "cached-focus-tag",
+        "test_cached_cannot_be_a_focus_disposition",
+        "cached focus accepted",
+        (('self.focus.state != "Cached"', "True"),),
+    ),
+    (
+        "cached-is-a-write",
+        "test_cached_only_receipt_has_no_invocation_write",
+        "cached-only no-work receipt refused",
+        (
+            (
+                'writes = any(e.state not in ("Absent", "Cached") for e in effects)',
+                "writes = present",
+            ),
+        ),
+    ),
+    (
+        "reject-cached-focus-path",
+        "test_cached_preparation_phase_roundtrips[3-1-0-0]",
+        "cached preparation path refused",
+        (
+            (
+                'self.preparation.state in ("Accounted", "Cached"),\n'
+                '                "focus before preparation completion",',
+                'self.preparation.state == "Accounted",\n'
+                '                "focus before preparation completion",',
+            ),
+        ),
+    ),
     (
         "reuse-old-digest-domain",
         "test_digest_domain_has_independent_golden_vector",
         "versioned digest vector changed",
-        (('b"MDLSTR02"', 'b"MDLSTR01"'),),
+        (('b"MDLSTR03"', 'b"MDLSTR02"'),),
     ),
     (
         "ignore-same-application-binding",
@@ -41,7 +79,13 @@ MUTATIONS = (
         "unissued-focus-success",
         "test_receipt_cannot_claim_focus_without_completed_focus",
         "unissued focus became success",
-        (('self.preparation.state == self.focus.state == "Accounted"', "True"),),
+        (
+            (
+                'self.preparation.state in ("Accounted", "Cached")\n'
+                '                    and self.focus.state == "Accounted"',
+                "True",
+            ),
+        ),
     ),
     (
         "skip-image-extent",
@@ -167,6 +211,111 @@ MUTATIONS = (
     ),
 )
 
+CACHE_MUTATIONS: tuple[Mutation, ...] = (
+    (
+        "seed-on-error",
+        "test_cache_requires_success_and_durable_accounting[False]",
+        "failed preparation seeded cache",
+        (('self.returned.get("preparation") is True', "True"),),
+    ),
+    (
+        "seed-before-commit",
+        "test_cache_requires_success_and_durable_accounting[True]",
+        "uncommitted accounting seeded cache",
+        (
+            (
+                'self._stage(replace(updated, phase="Full"), "account-" + kind)',
+                'self._stage(replace(updated, phase="Full"), "account-" + kind)\n'
+                '        if kind == "preparation":\n            self.prepared = self.binding',
+            ),
+        ),
+    ),
+    (
+        "seed-after-cancellation",
+        "test_cancelled_completion_does_not_seed_cache",
+        "cancelled completion seeded cache",
+        (
+            (
+                "not self.cancelled\n                and self.record.executor == self.executor",
+                "self.record.executor == self.executor",
+            ),
+        ),
+    ),
+    (
+        "reuse-recaptured-cache",
+        "test_recapture_does_not_hit_old_preparation",
+        "recapture reused stale cache",
+        (
+            ("if self.prepared != binding:", "if self.prepared is None:"),
+            ("hit = self.prepared == self.binding", "hit = self.prepared is not None"),
+        ),
+    ),
+    (
+        "skip-pending-write-fence",
+        "test_uncertain_cache_trace_preserves_outcome_and_cancellation[False-cache]",
+        "retirement overtook uncertain storage",
+        (('require(self.pending is None, "storage pending")', "pass"),),
+    ),
+    (
+        "uncertainty-keeps-live-cache",
+        "test_uncertain_cache_trace_preserves_outcome_and_cancellation[True-cache]",
+        "uncertainty retained live cache",
+        (("if uncertain:\n            self.cancel()", "if uncertain:\n            pass"),),
+    ),
+    (
+        "seal-without-join",
+        "test_uncertain_cache_trace_preserves_outcome_and_cancellation[True-cache]",
+        "seal replaced writer join",
+        (('require(joined, "predecessor not joined")', "pass"),),
+    ),
+    (
+        "resolution-replays-cache",
+        "test_uncertain_cache_trace_preserves_outcome_and_cancellation[False-cache]",
+        "resolution replayed uncertain transition",
+        (
+            (
+                "resolved = replace(self.snapshot, revision=self.snapshot.revision + 1)",
+                "resolved = replace(pending.after, revision=self.snapshot.revision + 1)",
+            ),
+        ),
+    ),
+    (
+        "stored-label-seeds-successor",
+        "test_successor_retains_cached_provenance_but_no_live_cache[Absent]",
+        "successor recreated preparation cache",
+        (
+            (
+                "successor.position = self.position",
+                "successor.prepared = self.record.preparation.application\n"
+                "        successor.position = self.position",
+            ),
+        ),
+    ),
+    (
+        "issue-from-cached",
+        "test_cached_entry_cannot_replace_prior_preparation_or_be_retried",
+        "cached tag allowed preparation issue",
+        (
+            (
+                'effect.state == "Armed" and kind not in self.issued',
+                'effect.state in ("Armed", "Cached") and kind not in self.issued',
+            ),
+        ),
+    ),
+    (
+        "account-on-return",
+        "test_cache_requires_success_and_durable_accounting[True]",
+        "call return fabricated native certificate",
+        (("self.world.evidence.get((record.key, kind)) == disposition", "True"),),
+    ),
+    (
+        "accounted-is-focus-observed",
+        "test_focus_observation_is_separate_from_accounted_focus",
+        "accounting fabricated focus observation",
+        (("not self.cancelled and self.focus_observed", "not self.cancelled"),),
+    ),
+)
+
 
 def inventory(root: Path) -> dict[str, str]:
     return {name: hashlib.sha256((root / name).read_bytes()).hexdigest() for name in SUBJECTS}
@@ -189,7 +338,9 @@ def assertion_line(source: str, marker: str) -> int:
     return lines[0]
 
 
-def intended_failure(case: ET.Element, name: str, marker: str, line: int) -> bool:
+def intended_failure(
+    case: ET.Element, name: str, marker: str, line: int, test_file: str = "test_format.py"
+) -> bool:
     failures = case.findall("failure")
     if (
         case.get("name") != name
@@ -201,7 +352,8 @@ def intended_failure(case: ET.Element, name: str, marker: str, line: int) -> boo
     text = failures[0].text or ""
     return (
         f"AssertionError: {marker}" in text
-        and re.search(rf"(?m)(?:^|[/\\])test_format\.py:{line}: AssertionError", text) is not None
+        and re.search(rf"(?m)(?:^|[/\\]){re.escape(test_file)}:{line}: AssertionError", text)
+        is not None
     )
 
 
@@ -252,21 +404,21 @@ def verify() -> None:
                 "stderr": result.stderr,
             }
         )
-    source = (ROOT / "format_model.py").read_text()
-    tests = (ROOT / "test_format.py").read_text()
-    collected = run(ROOT, ["--collect-only", "-q", "test_format.py"])
+    collected = run(ROOT, ["--collect-only", "-q", "test_format.py", "test_cache.py"])
     if collected.returncode != 0:
         raise RuntimeError(collected.stdout + collected.stderr)
     expected = sorted(
         line.split("::", 1)[1]
         for line in collected.stdout.splitlines()
-        if line.startswith("test_format.py::")
+        if line.startswith(("test_format.py::", "test_cache.py::"))
     )
     controls: list[dict[str, str | int | bool]] = []
     with tempfile.TemporaryDirectory(prefix="modaliser-format-") as temporary:
         scratch = Path(temporary)
         baseline_xml = scratch / "baseline.xml"
-        baseline = run(ROOT, ["-q", "test_format.py", f"--junitxml={baseline_xml}"])
+        baseline = run(
+            ROOT, ["-q", "test_format.py", "test_cache.py", f"--junitxml={baseline_xml}"]
+        )
         if baseline.returncode != 0:
             raise RuntimeError(baseline.stdout + baseline.stderr)
         cases = read_cases(baseline_xml)
@@ -274,7 +426,16 @@ def verify() -> None:
             case.find("failure") is not None for case in cases
         ):
             raise RuntimeError("baseline does not cover every collected case")
-        for name, case_name, marker, substitutions in MUTATIONS:
+        all_mutations = [
+            ("format_model.py", "test_format.py", name, case, marker, substitutions)
+            for name, case, marker, substitutions in MUTATIONS
+        ] + [
+            ("cache_model.py", "test_cache.py", name, case, marker, substitutions)
+            for name, case, marker, substitutions in CACHE_MUTATIONS
+        ]
+        for source_file, test_file, name, case_name, marker, substitutions in all_mutations:
+            source = (ROOT / source_file).read_text()
+            tests = (ROOT / test_file).read_text()
             mutant = scratch / name
             mutant.mkdir()
             for subject in SUBJECTS:
@@ -288,22 +449,24 @@ def verify() -> None:
                     raise RuntimeError(f"mutation subject drift: {name}: {old}")
                 changed = changed.replace(old, new)
             ast.parse(changed)
-            (mutant / "format_model.py").write_text(changed)
+            (mutant / source_file).write_text(changed)
             mutant_before = inventory(mutant)
             xml = scratch / f"{name}.xml"
-            result = run(mutant, ["-q", f"test_format.py::{case_name}", f"--junitxml={xml}"])
+            result = run(mutant, ["-q", f"{test_file}::{case_name}", f"--junitxml={xml}"])
             failed = read_cases(xml)
             line = assertion_line(tests, marker)
             if (
                 result.returncode != 1
                 or len(failed) != 1
-                or not intended_failure(failed[0], case_name, marker, line)
+                or not intended_failure(failed[0], case_name, marker, line, test_file)
             ):
                 raise RuntimeError(
                     f"mutation missed its assertion: {name}\n{result.stdout}\n{result.stderr}"
                 )
-            wrong_line = intended_failure(failed[0], case_name, marker, line + 1)
-            wrong_message = intended_failure(failed[0], case_name, "unrelated failure", line)
+            wrong_line = intended_failure(failed[0], case_name, marker, line + 1, test_file)
+            wrong_message = intended_failure(
+                failed[0], case_name, "unrelated failure", line, test_file
+            )
             if (
                 wrong_line
                 or wrong_message
@@ -314,6 +477,8 @@ def verify() -> None:
             controls.append(
                 {
                     "mutation": name,
+                    "source_file": source_file,
+                    "test_file": test_file,
                     "case": case_name,
                     "assertion": marker,
                     "line": line,
@@ -343,11 +508,14 @@ def verify() -> None:
         "cases": [{"case": name, "outcome": "passed"} for name in expected],
         "controls": controls,
         "quality_checks": quality,
-        "scope": "Fixed encoding, bounded abstract application capture and temporary SQLite "
-        "format validation only. Process-owned allocator lifetime is assumed; retained-side "
+        "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/"
+        "commit/recovery traces and temporary SQLite format validation. Cache traces use "
+        "atomic before/after images through the codec, independent simulated native debt, "
+        "truthful certificates and resolved seal/exclusion/join inputs; they are not SQLite "
+        "fault injection or exhaustive exploration. Process-owned allocator lifetime is assumed; "
+        "retained-side "
         "observation flag changes are unmodeled. No AppKit capture/equality observation, "
-        "cache-transition "
-        "recovery, companion receiver, peak journal/"
+        "companion receiver, peak journal/"
         "allocator bound, hot-journal fault injection, production codec, enrollment, path lease, "
         "cross-boot discharge, native certificate or GUI acceptance.",
     }

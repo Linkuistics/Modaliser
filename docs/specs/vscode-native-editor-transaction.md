@@ -46,8 +46,10 @@ cells and closed receipt projection. Its codec and temporary-file controls
 establish structural validation, not authority to assert native completion.
 Application bindings now have a host-owned capture namespace, separate from
 socket-peer kernel evidence; their bounded fixture assumes truthful AppKit
-observations. Cache-hit persistence and the companion receipt-reader seam still
-need their separate semantics design before the complete format is consumed.
+observations. Cache-hit persistence now has explicit Cached transitions and
+bounded ownership traces, pending their design review. The companion receipt-
+reader seam still needs its separate semantics design before the complete
+format is consumed.
 Peak journal and total-allocation bounds remain required before publication.
 Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
 recovery remain unresolved design prerequisites. The terminal sweep assumes
@@ -450,7 +452,7 @@ accept a recovered original tuple.
 | Exact predecessor exclusion, joined storage, valid partial reservation within the established boot/durability scope | Apply local no-attachment retirement under the original opening key, then durably reclaim capacity. |
 | The same evidence, valid Full Waiter | Retire/reclaim locally before recovering the Active record; never clear its admission or emit a waiter receipt. |
 | Durable terminal receipt | Replay that identical receipt to its original peer. Native admission is already free; no native work is repeated. |
-| Exact predecessor exit, Full Active unarmed reservation, no potentially issued write | Retire the old invocation as `executor-lost`, persist the receipt under its original tuple, and release the native reservation. This includes promotion or binding committed before an unsent attachment. An abandoned in-process read cannot initiate further work after exit. |
+| Exact predecessor exit, valid Full Active unarmed reservation, no unaccounted potentially issued write | Retire the old invocation as `executor-lost`, persist the receipt under its original tuple, and release the native reservation. This includes promotion or binding committed before an unsent attachment and Cached preparation with Absent or durably discharged focus. Preserve both cells; a stored cache tag creates no live cache. An abandoned in-process read cannot initiate further work after exit. |
 | Exact predecessor exit, armed reservation, independently established effect quiescence | Persist `executor-lost` for the original tuple, then release and replay. The new executor is only the delivery/recovery actor. |
 | Armed reservation with no such evidence, including an AX timeout return | Return `recovery-unavailable`, retain the reservation and old peer's outstanding handoff. No successor native work or fallback legacy send. |
 
@@ -913,30 +915,63 @@ subsequent marker match refuses. This limited, process-wide effect is explicit;
 it is not represented as a read or as proven peer correspondence.
 
 The in-process native worker may attempt `AXManualAccessibility = true` once
-per invocation when no successful preparation is cached for that exact live
-application instance. A valid cache hit skips the write; a miss takes the owned
-preparation path before marker inspection. Marker absence is not the trigger.
+per invocation when no successful preparation is cached for that complete
+binding and its still-valid capture. A valid cache hit skips the write; a miss
+takes the owned preparation path before marker inspection. Marker absence is
+not the trigger.
 This conservative policy may repeat preparation after Modaliser relaunch even
 if Code remains prepared, and its repeated-write cost must be tested. Journal it
 before issue and charge it to the native budget. Retain the call across cancellation, socket loss and expiry.
 Successful preparation may be remembered in a single last-prepared-application
-entry keyed by its complete binding and valid capture; an application change
-invalidates the entry. Unavailable or unsupported observations also drop reuse,
-and alternating live Code processes displace one another in this single entry.
-Each return can therefore cost cold preparation. Cache design and runtime
-acceptance must measure these repeated writes, including alternating processes.
+entry keyed by its complete binding and valid capture. Seed it only after this
+invocation actually issued preparation, obtained a positive result, established
+independent native completion, and received known durable Accounted publication.
+The invocation must still be uncancelled and its capture eligible at publication.
+Accounted after an error, NotIssued, Cached, a returned call, or a SQLite seal
+cannot seed it. Successful preparation remains reusable even if later marker
+matching refuses, provided capture validity and cancellation have not changed.
+
+An application change invalidates the entry. Unavailable or unsupported
+observations also drop reuse, and alternating live Code processes displace one
+another in this single entry.
+Each return can therefore cost cold preparation. Cancellation, disposal and
+uncertain storage completion conservatively discard live preparation reuse;
+late successful completion may still require durable accounting, but never
+warms the cache for another invocation. This costs additional cold preparations
+after interruption. Invalidating the entry does not remove an invocation's
+binding or effect debt. Engine replacement may retain the process-owned capture
+allocator; disposal still clears preparation reuse. A successor process always
+starts cold. Runtime acceptance must measure these repeated writes, including
+alternating processes and interruptions.
 Never write false on
 cancellation, disposal or normal completion: preparation persists for the
 target process and other accessibility clients may depend on it. The runtime
 experiment must confirm that persistence and repeated/cold-tree behavior.
 A preparation error is not a prompt for additional Code accessibility permission.
 
-The current fixed storage encoding cannot yet represent this cache-hit path:
-it requires Accounted preparation before focus but only defines entry by arming
-a write. This remains an unresolved format prerequisite; a valid application
-binding is not preparation evidence and a cache hit is not permission to invent
-a completion disposition. Preserve the cache
-policy pending a reviewed reconciliation of persistence and retirement.
+On a hit after offer, durably record Cached preparation under the current
+invocation's binding before inspecting the marker or advancing to ready/focus.
+Recheck capture/cache validity and cancellation before continuing after that
+commit. Cached is provenance for a skipped write, not an armed or completed
+preparation by this invocation. It never overwrites an existing preparation
+disposition and cannot itself seed a cache. On loss of eligibility or an
+uncertain commit, cancel and retain the exact durable outcome; do not recapture,
+repeat preparation or resume the old invocation after resolution. The
+[storage transition contract](vscode-native-editor-storage.md#cached-preparation-transitions)
+defines the exact field combinations, commit outcomes and successor retirement.
+The existing admission gate still prevents any cache use from overtaking prior
+unretired native work. The cache introduces no claim that a native effect ended.
+
+Always preparing was considered as an alternative to the Cached disposition.
+It would remove cache state but repeat a persistent process-wide write on every
+selection, without removing the need to arm, account, cancel and recover that
+write. Keep the existing single-entry policy and pay for one cache-publication
+commit on each hit instead of the cold Arm/account pair. Both still pay the
+ordinary focus and retirement commits. This is a reversible candidate trade-off,
+not a new adoption decision. The bounded model counts one preparation for four
+stable selections and four for four alternating captures; it measures simulated
+requests, not AX latency, actual accessibility persistence or SQLite I/O. Those
+costs remain in the real-runtime acceptance matrix.
 
 After navigation and group-focus settlement, the companion validates window
 focus, active public group, saved slot/name and image kind. It reads the fixed
@@ -1105,8 +1140,15 @@ AppKit nor proves metadata freshness, actual application equality or native
 completion. Runtime acceptance must exercise those comparisons in the intended
 Modaliser actor, including termination/PID-change observations and loss of the
 retained entry, and verify host ownership of the namespace/allocator across
-engine replacement; no test on serialized bytes earns live cache authority. Existing
-cache transition, native quiescence and actual-overlay obligations remain.
+engine replacement; no test on serialized bytes earns live cache authority.
+The [cache traces](../research/custom-native-storage-encoding.md#cache-transition-model)
+separate success from call return and certified accounting, preserve Cached
+through cancellation and both outcomes of storage interruption, and retain
+armed focus through successor recovery. They supply no native certificate,
+deployed writer/lease, full receiver or automatic-overlay evidence; those
+obligations remain. Actual runtime checks must also cover repeated stable,
+alternating, invalidated and interrupted captures, never restoring reuse from
+stored tags or treating simulator write counts as native measurements.
 
 The [ownership checks](models/README.md) comprise the existing per-peer worker
 model and an extended lifecycle abstraction with two peers and bounded peer

@@ -21,7 +21,7 @@ SLOT_BYTES = 512
 IMAGE_BYTES = 8192
 MAX_RECEIPT = 1024
 APPLICATION_ID = 0x4D444C31
-FORMAT_VERSION = 2
+FORMAT_VERSION = 3
 MAX_REVISION = 2**63 - 2
 PHASES = ("Empty", "Partial", "Full", "Armed", "LocalRetired", "Receipt")
 ROLES = ("None", "Active", "Waiter")
@@ -42,7 +42,7 @@ OUTCOMES = (
     "native-error",
     "executor-lost",
 )
-EFFECTS = ("Absent", "Armed", "NotIssued", "Accounted")
+EFFECTS = ("Absent", "Armed", "NotIssued", "Accounted", "Cached")
 PROCESS = struct.Struct(">8IQI")
 ZERO_EFFECT = bytes(48)
 SCHEMA = (
@@ -268,10 +268,12 @@ class Record:
                     "foreign application binding",
                 )
         present = any(e.state != "Absent" for e in effects)
+        writes = any(e.state not in ("Absent", "Cached") for e in effects)
         armed = sum(e.state == "Armed" for e in effects)
+        require(self.focus.state != "Cached", "cached focus")
         if self.focus.state != "Absent":
             require(
-                self.preparation.state == "Accounted",
+                self.preparation.state in ("Accounted", "Cached"),
                 "focus before preparation completion",
             )
             require(
@@ -314,12 +316,13 @@ class Record:
                 "receipt role/outcome",
             )
             require(
-                self.retirement == ("NativeQuiescent" if present else "NoNativeWork"),
+                self.retirement == ("NativeQuiescent" if writes else "NoNativeWork"),
                 "receipt evidence",
             )
             if self.outcome == "focus-observed":
                 require(
-                    self.preparation.state == self.focus.state == "Accounted",
+                    self.preparation.state in ("Accounted", "Cached")
+                    and self.focus.state == "Accounted",
                     "focus outcome evidence",
                 )
 
@@ -467,7 +470,7 @@ class Snapshot:
 
 def digest(epoch: bytes, boot: bytes, revision: int, image: bytes) -> bytes:
     value = hashlib.sha256()
-    for part in (b"MDLSTR02", epoch, boot, struct.pack(">Q", revision), image):
+    for part in (b"MDLSTR03", epoch, boot, struct.pack(">Q", revision), image):
         value.update(part)
     return value.digest()
 

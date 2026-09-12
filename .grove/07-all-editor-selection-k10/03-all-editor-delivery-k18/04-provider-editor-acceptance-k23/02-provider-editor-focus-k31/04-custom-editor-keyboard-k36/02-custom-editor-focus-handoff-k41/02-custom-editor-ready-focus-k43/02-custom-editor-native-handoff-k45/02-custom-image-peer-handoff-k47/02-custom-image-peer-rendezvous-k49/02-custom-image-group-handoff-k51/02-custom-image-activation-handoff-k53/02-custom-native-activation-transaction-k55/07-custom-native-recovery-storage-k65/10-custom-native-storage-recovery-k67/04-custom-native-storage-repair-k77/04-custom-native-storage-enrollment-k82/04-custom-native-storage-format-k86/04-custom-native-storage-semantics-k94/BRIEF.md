@@ -7,9 +7,9 @@ companion's receipt state before allocation consumes it.
 ## Context
 Integration custom-native-storage-encoding-k93 derives the transition and
 identity gaps from k92's committed review. Read its classifications and the
-current storage/transaction specs plus encoding experiment. The codec currently
-requires Accounted preparation before focus, while a valid cache hit skips the
-write. Application metadata capture has no canonical audit-token mapping.
+current storage/transaction specs plus encoding experiment. At decomposition,
+the codec required Accounted preparation before focus, while a valid cache hit
+skipped the write. Application metadata capture had no canonical binding mapping.
 The receipt reader borrows a host Record/LocalRetired phase for companion state.
 
 ## Done when
@@ -69,3 +69,20 @@ Every resulting integration precedes the next consumer. The original same-stem
 review requirement is discharged through these actual producer handles, not a
 review of this process brief. Neither k95 nor k91 consumes a partially completed
 subtree. Every original condition above remains this node's obligation.
+
+## Cache handoff
+
+custom-native-storage-cache-k97 supplies an explicit preparation-only Cached
+state in experimental format 3, using the reviewed complete application binding.
+It defines live reuse, durable publication and retirement, cancellation,
+invalidation, uncertain completion and same-boot successor handling. Finite
+codec-backed ownership traces keep simulated native debt independent of call
+return and exercise both old/new publication outcomes. They do not supply a
+native witness, actual SQLite cache-transition fault injection, enrollment
+exclusion or runtime-cost evidence. The frozen report retains prior controls.
+
+custom-native-storage-cache-k101 reviews that candidate before
+custom-native-storage-receivers-k98; any resulting integration also precedes
+k98. k98 retains the companion receiver seam and whole-subtree reconciliation,
+followed by its required review before k95 or k91 consumes the artifacts. This
+parent and its ancestors remain live with the boundaries above intact.

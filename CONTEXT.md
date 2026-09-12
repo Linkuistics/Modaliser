@@ -901,8 +901,9 @@ refuses new captures without recycling identities or clearing stored effects.
 **Preparation cache hit** (native editor transaction) — reuse of successful
 preparation for the complete binding of a still-valid capture, skipping this
 invocation's preparation write. It is not an armed or completed write by this invocation;
-its persistence and retirement representation remain unresolved in the candidate
-fixed storage format.
+the candidate stores it as **Cached** preparation under the invocation's binding.
+That provenance survives retirement but cannot populate a successor's live cache,
+certify another invocation's effect, or stand in for a focus completion witness.
 
 **Attachment** (native editor transaction) — the executor acknowledging the
 complete peer/executor/request/activation tuple after admission. Distinct from

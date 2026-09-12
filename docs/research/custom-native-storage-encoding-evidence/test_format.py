@@ -158,6 +158,54 @@ def test_padding_is_not_an_extension_channel() -> None:
     assert refused(lambda: decode_image(raw)), "unknown padding accepted"
 
 
+@pytest.mark.parametrize(
+    "phase,focus,retirement,outcome",
+    [(2, 0, 0, 0), (3, 1, 0, 0), (2, 2, 0, 0), (2, 3, 0, 0)]
+    + [(5, 0, 4, outcome) for outcome in range(2, 7)]
+    + [(5, focus, 5, outcome) for focus in (2, 3) for outcome in range(2, 7)]
+    + [(5, 3, 5, 1)],
+)
+def test_cached_preparation_phase_roundtrips(
+    phase: int, focus: int, retirement: int, outcome: int
+) -> None:
+    raw = image_for(
+        literal_record(phase, retirement=retirement, outcome=outcome, preparation=4, focus=focus)
+    )
+    assert not refused(lambda: decode_image(raw)), "cached preparation path refused"
+    assert encode_image(decode_image(raw)) == raw
+
+
+def test_cached_cannot_be_a_focus_disposition() -> None:
+    raw = image_for(literal_record(2, preparation=3, focus=4))
+    assert refused(lambda: decode_image(raw)), "cached focus accepted"
+
+
+@pytest.mark.parametrize(
+    "record",
+    [
+        literal_record(1, preparation=4),
+        literal_record(2, 2, preparation=4),
+        literal_record(3, preparation=4),
+        literal_record(4, retirement=1, preparation=4),
+        literal_record(5, retirement=4, outcome=1, preparation=4),
+    ],
+    ids=["partial", "waiter", "armed-without-write", "local-retired", "success-without-focus"],
+)
+def test_cached_invalid_phase_or_role_refuses(record: bytes) -> None:
+    assert refused(lambda: decode_image(image_for(record)))
+
+
+def test_cached_only_receipt_has_no_invocation_write() -> None:
+    raw = image_for(literal_record(5, retirement=4, outcome=3, preparation=4))
+    assert not refused(lambda: decode_image(raw)), "cached-only no-work receipt refused"
+    assert refused(lambda: decode_image(change(raw, 2, b"\x05")))
+
+
+def test_cached_focus_still_needs_its_completed_write() -> None:
+    raw = image_for(literal_record(5, retirement=5, outcome=1, preparation=4, focus=2))
+    assert refused(lambda: decode_image(raw)), "cached unissued focus became success"
+
+
 def test_application_binding_has_canonical_bytes() -> None:
     raw = image_for(literal_record(2, preparation=3, focus=3))
     assert not refused(lambda: decode_image(raw)), "canonical application binding refused"
@@ -190,9 +238,9 @@ def test_same_binding_guard_rejects_distinct_ordinals() -> None:
 
 
 def test_digest_domain_has_independent_golden_vector() -> None:
-    # OpenSSL SHA-256 over literal MDLSTR02, 16 'e', 16 'b', BE uint64 7,
+    # OpenSSL SHA-256 over literal MDLSTR03, 16 'e', 16 'b', BE uint64 7,
     # and 8192 zero bytes. No codec helper generated the expected digest.
-    expected = bytes.fromhex("1c4c519a1a2f377e8fe2afd6daa6137dd523f372ccbe130660eb2e1f0e139d73")
+    expected = bytes.fromhex("b082c0eba9730f2183dac62fcc1d057f48233b9fdd44731b295d6a26775f58cd")
     assert digest(b"e" * 16, b"b" * 16, 7, bytes(8192)) == expected, (
         "versioned digest vector changed"
     )
@@ -466,7 +514,7 @@ def test_real_database_roundtrip(tmp_path: Path) -> None:
     assert read_store(path, expected.epoch, expected.boot) == expected
     with sqlite3.connect(path) as db:
         assert db.execute("PRAGMA page_size").fetchone() == (4096,)
-        assert db.execute("PRAGMA user_version").fetchone() == (2,)
+        assert db.execute("PRAGMA user_version").fetchone() == (3,)
 
 
 def test_old_store_version_refuses_without_modification(tmp_path: Path) -> None:
@@ -481,6 +529,19 @@ def test_old_store_version_refuses_without_modification(tmp_path: Path) -> None:
     )
     with pytest.raises(InvalidFormat, match="^format version$"):
         read_store(path, expected.epoch, expected.boot)
+    assert hashlib.sha256(path.read_bytes()).digest() == before
+
+
+def test_pre_cache_version_refuses_without_modification(tmp_path: Path) -> None:
+    path = tmp_path / "pre-cache.sqlite"
+    expected = full_snapshot()
+    create_fixture(path, expected)
+    with sqlite3.connect(path) as db:
+        db.execute("PRAGMA user_version=2")
+    before = hashlib.sha256(path.read_bytes()).digest()
+    assert refused(lambda: read_store(path, expected.epoch, expected.boot)), (
+        "pre-cache format accepted"
+    )
     assert hashlib.sha256(path.read_bytes()).digest() == before
 
 
@@ -513,7 +574,7 @@ def test_valid_wrong_page_size_refused_without_modification(tmp_path: Path) -> N
 @pytest.mark.parametrize(
     "sql",
     [
-        "PRAGMA user_version=3",
+        "PRAGMA user_version=4",
         "PRAGMA application_id=0",
         "CREATE TABLE extra(x)",
         "CREATE INDEX extra ON durable(revision)",
