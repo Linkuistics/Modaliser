@@ -20,6 +20,13 @@ k31 retains independent custom keyboard acceptance and k32 retains measured
 loading/command/API timing, without a notebook-remedy dependency. Final versioning
 and installation stay k25.
 
+The later [custom image trials](custom-editor-keyboard.md) establish Space as a
+discriminating key: already-selected/reselected cases pass, while three hidden
+overlay selections show no scroll effect. One selection after resetting both
+tabs also passes. Custom acceptance remains incomplete; k41 owns diagnosis and
+supported handoff design. These observations replace the unresolved Page Down
+probe without assigning the ineffective keys a destination or claiming a fix.
+
 ## Subjects and isolation
 
 All GUI actions and guest diagnostic execution used the owned, explicitly pinned

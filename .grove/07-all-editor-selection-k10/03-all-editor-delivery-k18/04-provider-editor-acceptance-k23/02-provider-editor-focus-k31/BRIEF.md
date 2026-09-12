@@ -72,3 +72,11 @@ remedy is removed from this delivery. Notebook row-selection coverage remains.
 viewport did not establish a custom focus defect. k31 remains live for that
 probe and any demonstrated custom gap; k32 owns loading measurement and k25
 final installation without a notebook-remedy dependency.
+
+k40 now supplies discriminating Space-scroll evidence in
+`docs/research/custom-editor-keyboard.md`: already-selected/reselected passes,
+three hidden-image overlay no-effect outcomes, and one passing selection after
+both tabs were reset. Selectors and fresh terminal controls pass throughout;
+missing scrolling does not locate the key. k36 decomposes into completed
+evidence k40 and live diagnosis/handoff design k41. No custom remedy or waiver
+is claimed; k31 remains live for that concrete gap. The owned k36 clone is stopped.

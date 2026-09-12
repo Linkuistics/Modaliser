@@ -95,6 +95,12 @@ command/API progress without a notebook-remedy dependency or a 100 ms content
 readiness bound. See `docs/research/integrated-browser-focus.md`. k24 retains
 browser split-group/window checks and k25 repeats the browser cases on final bytes.
 
+k40 replaces the inconclusive custom probe with discriminating Space-scroll
+evidence, including three hidden-image overlay no-effect outcomes and passing
+already-selected/reselected controls. k36 remains live with k41 diagnosis and
+supported handoff design; see `docs/research/custom-editor-keyboard.md`. No
+custom exception, notebook-remedy dependency or production fix is claimed.
+
 ## Activation implementation
 
 all-tab-activation-k17 is complete: source investigation, approved contract and

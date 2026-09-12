@@ -1339,6 +1339,16 @@ distinct key effect and absence of new terminal input. `activeTerminal`,
 does not prove keyboard focus. Inspect the relevant editable/reading surface:
 an unfocused notebook renderer iframe does not imply an unfocused cell editor.
 
+The [custom image trials](../research/custom-editor-keyboard.md) replace the
+earlier inconclusive Page Down probe with visible Space scrolling at 100% zoom.
+Already-selected/reselected image cases pass, but three hidden-image overlay
+selections show no scroll effect despite correct selectors and no new terminal
+bytes. One selection after closing/reopening both tabs passes; recreation is not
+a proved remedy. Custom keyboard acceptance remains incomplete. The missing
+effect does not identify the key's destination, and palette query text does not
+prove the native control's dispatched command ID. Diagnose those boundaries
+before adopting a supported handoff; no custom-editor exception is granted.
+
 Native accessibility remains a candidate for focus targeting after selection;
 the companion's model remains the only listing source. Electron's documented
 accessibility activation has exposed notebook-diff content in an isolated

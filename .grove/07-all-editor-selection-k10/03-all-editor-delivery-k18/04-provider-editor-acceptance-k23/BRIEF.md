@@ -66,3 +66,10 @@ remediation is removed from delivery; all notebook row-selection coverage stays.
 k36 retains the unresolved custom keyboard probe, independently of any remedy.
 k32 retains command/API timing, not a 100 ms content-load deadline. See
 `docs/research/integrated-browser-focus.md` for the audit and remaining matrix.
+
+k40 replaces the inconclusive custom probe with discriminating Space-scroll
+evidence: already-selected/reselected cases pass, three hidden overlay selections
+show no effect, and the first selection after resetting both tabs passes. See
+`docs/research/custom-editor-keyboard.md` for controls and attribution limits.
+k36 remains live with k41 diagnosis/handoff design; this is neither a custom
+acceptance pass nor a notebook-remedy dependency. No production source changed.

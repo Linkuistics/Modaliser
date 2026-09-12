@@ -45,6 +45,13 @@ Custom's earlier Page Down probe was inconclusive, not a demonstrated defect;
 k36 proceeds independently and k32 measures command/API timing without a remedy
 dependency or a 100 ms content-readiness requirement. k23 remains live.
 
+k40's discriminating Space-scroll trials now show three hidden-image overlay
+no-effect outcomes alongside already-selected/reselected passes and one passing
+selection after both tabs were reset. Custom acceptance remains incomplete;
+k36 decomposes into evidence k40 and diagnosis/handoff design k41. See
+`docs/research/custom-editor-keyboard.md` for controls and attribution limits.
+No production change or host delivery occurred; the owned clone is stopped.
+
 webview-initial-focus-k26 resolved the release-notes acceptance question through
 native reproduction, focus/load tracing and the human's explicit decision in
 webview-native-focus-acceptance-k29: "Accept this release-notes limitation and

@@ -61,6 +61,12 @@ See `docs/research/integrated-browser-focus.md`. k24 retains group/window checks
 including the browser; k25 repeats the browser cases on final versioned bytes
 and owns installation. No new host delivery occurred in k38.
 
+k40 now establishes a discriminating custom-image Space probe, with three hidden
+overlay selections showing no scroll effect and already-selected/reselected
+controls passing. k36 remains live with k41 diagnosis/handoff design; see
+`docs/research/custom-editor-keyboard.md`. No custom waiver, production fix or
+host delivery is claimed. The owned k36 clone is stopped.
+
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
 text/notebook/custom-only restriction from the installed companion. Source

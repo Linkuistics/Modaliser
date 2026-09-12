@@ -1,0 +1,2279 @@
+[
+  {
+    "started": "2026-09-12T05:03:11.054Z",
+    "cmd": "testanyware input click 1025 378 --vm custom-editor-k36 --json",
+    "chunk_id": "d4f2f3",
+    "wall_time_seconds": 0.000002792,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"button\": \"left\",\n  \"count\": 1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"x\": 1025,\n  \"y\": 378\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:12.338Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-recording.png' --vm custom-editor-k36 --json",
+    "chunk_id": "0f3713",
+    "wall_time_seconds": 0.000002292,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-recording.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:17.552Z",
+    "cmd": "testanyware input click 1273 266 --vm custom-editor-k36 --json",
+    "chunk_id": "e4113d",
+    "wall_time_seconds": 0.000002583,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"button\": \"left\",\n  \"count\": 1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"x\": 1273,\n  \"y\": 266\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:18.630Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-reopen.png' --vm custom-editor-k36 --json",
+    "chunk_id": "e0bf1f",
+    "wall_time_seconds": 0.000002292,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-reopen.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:27.523Z",
+    "cmd": "testanyware input click 970 483 --vm custom-editor-k36 --json",
+    "chunk_id": "34d427",
+    "wall_time_seconds": 0.000003291,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"button\": \"left\",\n  \"count\": 1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"x\": 970,\n  \"y\": 483\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:28.607Z",
+    "cmd": "testanyware file exec 'open \"/Applications/Visual Studio Code.app\"' --vm custom-editor-k36 --json",
+    "chunk_id": "c133f6",
+    "wall_time_seconds": 0.000002334,
+    "exit_code": 0,
+    "original_token_count": 45,
+    "output": "{\n  \"command\": \"open \\\"/Applications/Visual Studio Code.app\\\"\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:29.756Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "0cb145",
+    "wall_time_seconds": 0.00131825,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:30.624Z",
+    "cmd": "testanyware input type 'View: Keep Editor' --vm custom-editor-k36 --json",
+    "chunk_id": "667f77",
+    "wall_time_seconds": 0.30691575,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"chars\": 17,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Keep Editor\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:32.098Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "9dfc23",
+    "wall_time_seconds": 0.000002083,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:33.668Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "290e52",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:34.554Z",
+    "cmd": "testanyware input type 'Terminal: Create New Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "41ebec",
+    "wall_time_seconds": 0.407721125,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"chars\": 29,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Create New Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:36.125Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "88c19b",
+    "wall_time_seconds": 0.000003625,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:37.710Z",
+    "cmd": "testanyware input type 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-terminal-probe.mjs' --vm custom-editor-k36 --json",
+    "chunk_id": "2aeae3",
+    "wall_time_seconds": 3.105631,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"chars\": 113,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-terminal-probe.mjs\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:40.978Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "a06ecc",
+    "wall_time_seconds": 0.00000325,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:42.553Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "a13697",
+    "wall_time_seconds": 0.000003542,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:42.712Z",
+    "cmd": "testanyware input type 'focus.svg' --vm custom-editor-k36 --json",
+    "chunk_id": "53c5dd",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"focus.svg\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:43.782Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "768dc6",
+    "wall_time_seconds": 0.000002959,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:45.864Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-image.png' --vm custom-editor-k36 --json",
+    "chunk_id": "52e438",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-image.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:53.595Z",
+    "cmd": "testanyware input click 1447 975 --vm custom-editor-k36 --json",
+    "chunk_id": "259317",
+    "wall_time_seconds": 0.0000035,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"button\": \"left\",\n  \"count\": 1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"x\": 1447,\n  \"y\": 975\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:03:54.377Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-zoom.png' --vm custom-editor-k36 --json",
+    "chunk_id": "7927c7",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 45,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/setup-zoom.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:02.247Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "313958",
+    "wall_time_seconds": 0.000002791,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:02.320Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "cacd60",
+    "wall_time_seconds": 0.000002583,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:02.389Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "863257",
+    "wall_time_seconds": 0.000002375,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:02.458Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "25931e",
+    "wall_time_seconds": 0.000002042,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:04.332Z",
+    "cmd": "testanyware input key home --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "7e1c8d",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 24,
+    "output": "{\n  \"key\": \"home\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:05.318Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-home.png' --vm custom-editor-k36 --json",
+    "chunk_id": "347be6",
+    "wall_time_seconds": 0.000002333,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-home.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:05.426Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "d8ace1",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:05.494Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "678e8e",
+    "wall_time_seconds": 0.00000375,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:05.562Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "eb4419",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:06.627Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-down.png' --vm custom-editor-k36 --json",
+    "chunk_id": "63d050",
+    "wall_time_seconds": 0.000002167,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-down.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:13.649Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "e8369f",
+    "wall_time_seconds": 0.001654875,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:14.516Z",
+    "cmd": "testanyware input type 'View: Focus Active Editor Group' --vm custom-editor-k36 --json",
+    "chunk_id": "185b51",
+    "wall_time_seconds": 0.512980875,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"chars\": 31,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Focus Active Editor Group\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:16.193Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "ed43fe",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:17.770Z",
+    "cmd": "testanyware input key pageup --vm custom-editor-k36 --json",
+    "chunk_id": "6c00b7",
+    "wall_time_seconds": 0.000002667,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"pageup\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:19.052Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-native-pageup.png' --vm custom-editor-k36 --json",
+    "chunk_id": "7115ef",
+    "wall_time_seconds": 0.000002417,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-native-pageup.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:19.156Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "0917cf",
+    "wall_time_seconds": 0.000004709,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:20.429Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-native-space.png' --vm custom-editor-k36 --json",
+    "chunk_id": "004b3c",
+    "wall_time_seconds": 0.000003042,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-native-space.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:38.119Z",
+    "cmd": "testanyware input key space --modifiers shift --vm custom-editor-k36 --json",
+    "chunk_id": "7c06c5",
+    "wall_time_seconds": 0.000001791,
+    "exit_code": 0,
+    "original_token_count": 24,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:39.304Z",
+    "cmd": "testanyware input key space --modifiers shift --vm custom-editor-k36 --json",
+    "chunk_id": "af7b1b",
+    "wall_time_seconds": 0.000003875,
+    "exit_code": 0,
+    "original_token_count": 24,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:04:40.486Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-reset.png' --vm custom-editor-k36 --json",
+    "chunk_id": "10ba58",
+    "wall_time_seconds": 0.000002375,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/explore-reset.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:22.347Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "040381",
+    "wall_time_seconds": 0.000002542,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:23.232Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "3a6bf8",
+    "wall_time_seconds": 0.304363792,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:24.703Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "62eb52",
+    "wall_time_seconds": 0.000003833,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:26.278Z",
+    "cmd": "testanyware input type 'SELECTED' --vm custom-editor-k36 --json",
+    "chunk_id": "db97c5",
+    "wall_time_seconds": 0.727570041,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"chars\": 8,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"SELECTED\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:27.169Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "dc69f8",
+    "wall_time_seconds": 0.000002416,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:28.242Z",
+    "cmd": "testanyware file exec 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "a3c71c",
+    "wall_time_seconds": 0.000004667,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:28.384Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "d76b69",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:28.456Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "b96c90",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:28.524Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "c57d37",
+    "wall_time_seconds": 0.000002375,
+    "exit_code": 0,
+    "original_token_count": 56,
+    "output": "{\n  \"bytes\": 416,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:28.593Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "125d60",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:28.688Z",
+    "cmd": "testanyware input key f6 --vm custom-editor-k36 --json",
+    "chunk_id": "faf83a",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:31.762Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-overlay.png' --vm custom-editor-k36 --json",
+    "chunk_id": "f6e914",
+    "wall_time_seconds": 0.000002291,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:31.871Z",
+    "cmd": "testanyware input key j --vm custom-editor-k36 --json",
+    "chunk_id": "a6865c",
+    "wall_time_seconds": 0.000002584,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:34.944Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "8bf883",
+    "wall_time_seconds": 0.000002292,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:35.054Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "7261c8",
+    "wall_time_seconds": 0.000002375,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:36.627Z",
+    "cmd": "testanyware file exec 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "0d8e1b",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:36.773Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "6c63c2",
+    "wall_time_seconds": 0.000002542,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:36.841Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "bb4af1",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:36.910Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "c368a0",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 56,
+    "output": "{\n  \"bytes\": 416,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:36.977Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "5c7819",
+    "wall_time_seconds": 0.000002459,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/selected-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:46.583Z",
+    "cmd": "testanyware input key space --modifiers shift --vm custom-editor-k36 --json",
+    "chunk_id": "49cbbc",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 24,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:47.963Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-target-baseline.png' --vm custom-editor-k36 --json",
+    "chunk_id": "86ecd8",
+    "wall_time_seconds": 0.000002167,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-target-baseline.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:48.070Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "163814",
+    "wall_time_seconds": 0.000003291,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:48.239Z",
+    "cmd": "testanyware input type 'alpha.txt' --vm custom-editor-k36 --json",
+    "chunk_id": "e06cdc",
+    "wall_time_seconds": 0.000003084,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:49.311Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "9cf8f3",
+    "wall_time_seconds": 0.00000325,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:50.394Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "610e8f",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:51.277Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "6d9257",
+    "wall_time_seconds": 0.31105275,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:52.753Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "8ce61e",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:54.325Z",
+    "cmd": "testanyware input type 'HIDDEN' --vm custom-editor-k36 --json",
+    "chunk_id": "ce2c0c",
+    "wall_time_seconds": 0.52450925,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"chars\": 6,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"HIDDEN\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:55.010Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "f5944a",
+    "wall_time_seconds": 0.000002458,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:56.084Z",
+    "cmd": "testanyware file exec 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "993901",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:56.217Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "e8c5ca",
+    "wall_time_seconds": 0.000002958,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:56.289Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "db53c8",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:56.360Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "8efedd",
+    "wall_time_seconds": 0.000002417,
+    "exit_code": 0,
+    "original_token_count": 56,
+    "output": "{\n  \"bytes\": 742,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:56.432Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "849586",
+    "wall_time_seconds": 0.00000225,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:56.533Z",
+    "cmd": "testanyware input key f6 --vm custom-editor-k36 --json",
+    "chunk_id": "ea5c77",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:59.612Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-overlay.png' --vm custom-editor-k36 --json",
+    "chunk_id": "4222db",
+    "wall_time_seconds": 0.000002958,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:05:59.722Z",
+    "cmd": "testanyware input key j --vm custom-editor-k36 --json",
+    "chunk_id": "fa992b",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:02.797Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "d2d546",
+    "wall_time_seconds": 0.000011709,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:02.896Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "f1c7d7",
+    "wall_time_seconds": 0.000002542,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:04.478Z",
+    "cmd": "testanyware file exec 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "612dc9",
+    "wall_time_seconds": 0.000003209,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:04.619Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "ab2792",
+    "wall_time_seconds": 0.000002583,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:04.685Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "b54dee",
+    "wall_time_seconds": 0.000003875,
+    "exit_code": 0,
+    "original_token_count": 51,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:04.757Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "a0e1c4",
+    "wall_time_seconds": 0.0000035,
+    "exit_code": 0,
+    "original_token_count": 56,
+    "output": "{\n  \"bytes\": 742,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:04.827Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "b532b0",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:14.531Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "4a9211",
+    "wall_time_seconds": 0.000002333,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:16.104Z",
+    "cmd": "testanyware file exec 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "2d861b",
+    "wall_time_seconds": 10.000866667,
+    "session_id": 38923,
+    "original_token_count": 0,
+    "output": ""
+  },
+  {
+    "started": "2026-09-12T05:06:31.221Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-second-key.png' --vm custom-editor-k36 --json",
+    "chunk_id": "4232d5",
+    "wall_time_seconds": 0.000002375,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-second-key.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:47.028Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "4b67d9",
+    "wall_time_seconds": 0.000002583,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:47.910Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "029fd0",
+    "wall_time_seconds": 0.311198084,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:49.389Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "e3a7ae",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:50.968Z",
+    "cmd": "testanyware input type 'NATIVEGROUP' --vm custom-editor-k36 --json",
+    "chunk_id": "443cc3",
+    "wall_time_seconds": 1.042628667,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 11,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"NATIVEGROUP\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:52.172Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "27da30",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:53.250Z",
+    "cmd": "testanyware file exec 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "827a83",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:53.389Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "00efd8",
+    "wall_time_seconds": 0.000002167,
+    "exit_code": 0,
+    "original_token_count": 54,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:53.461Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "e01d6c",
+    "wall_time_seconds": 0.000002709,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:53.529Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "7a28c7",
+    "wall_time_seconds": 0.000002584,
+    "exit_code": 0,
+    "original_token_count": 58,
+    "output": "{\n  \"bytes\": 1293,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:53.601Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "b2d790",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:53.698Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "1447c8",
+    "wall_time_seconds": 0.000002958,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:54.578Z",
+    "cmd": "testanyware input type 'View: Focus Active Editor Group' --vm custom-editor-k36 --json",
+    "chunk_id": "c7b521",
+    "wall_time_seconds": 0.52224475,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"chars\": 31,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Focus Active Editor Group\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:56.268Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "ac9559",
+    "wall_time_seconds": 0.00000325,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:57.845Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "857dcb",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:57.950Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "f7e656",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:59.528Z",
+    "cmd": "testanyware file exec 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "823eca",
+    "wall_time_seconds": 0.000002709,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:59.672Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "095f05",
+    "wall_time_seconds": 0.000001917,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:59.744Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "a51e5e",
+    "wall_time_seconds": 0.000002292,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:59.815Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "72c8bc",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 1293,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:06:59.883Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "0ec2aa",
+    "wall_time_seconds": 0.000002667,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-group-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:14.345Z",
+    "cmd": "testanyware input key space --modifiers shift --vm custom-editor-k36 --json",
+    "chunk_id": "edaecb",
+    "wall_time_seconds": 0.000001958,
+    "exit_code": 0,
+    "original_token_count": 24,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:15.530Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-target-baseline.png' --vm custom-editor-k36 --json",
+    "chunk_id": "0241f8",
+    "wall_time_seconds": 0.000002791,
+    "exit_code": 0,
+    "original_token_count": 50,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-target-baseline.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:15.636Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "3eb505",
+    "wall_time_seconds": 0.000003042,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:15.811Z",
+    "cmd": "testanyware input type 'alpha.txt' --vm custom-editor-k36 --json",
+    "chunk_id": "584fe8",
+    "wall_time_seconds": 0.000003209,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:16.882Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "854761",
+    "wall_time_seconds": 0.000003166,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:17.961Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "dc5ab3",
+    "wall_time_seconds": 0.000002917,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:18.844Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "bd10a3",
+    "wall_time_seconds": 0.312052625,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:20.323Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "fe1c10",
+    "wall_time_seconds": 0.000002708,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:21.894Z",
+    "cmd": "testanyware input type 'NATIVENEXT' --vm custom-editor-k36 --json",
+    "chunk_id": "ba5d26",
+    "wall_time_seconds": 0.945547666,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 10,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"NATIVENEXT\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:23.001Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "bacba0",
+    "wall_time_seconds": 0.000003916,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:24.074Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "ea7faa",
+    "wall_time_seconds": 4.907243375,
+    "exit_code": 0,
+    "original_token_count": 73,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"Process timed out after 5s\",\n  \"stdout\": \"\",\n  \"timed_out\": true\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:35.632Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "4be4e7",
+    "wall_time_seconds": 0.000001542,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:35.763Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "de161b",
+    "wall_time_seconds": 0.000002666,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:35.834Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "2c14f8",
+    "wall_time_seconds": 0.000003,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:35.902Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "b4113b",
+    "wall_time_seconds": 0.000002541,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 1799,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:35.971Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "391067",
+    "wall_time_seconds": 0.000001875,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:36.077Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "6c585b",
+    "wall_time_seconds": 0.000002791,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:36.959Z",
+    "cmd": "testanyware input type 'View: Open Next Editor in Group' --vm custom-editor-k36 --json",
+    "chunk_id": "cf43f9",
+    "wall_time_seconds": 0.51864725,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"chars\": 31,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Open Next Editor in Group\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:38.650Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "ace0e3",
+    "wall_time_seconds": 0.000002917,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:40.234Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "8de23c",
+    "wall_time_seconds": 0.000002667,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:40.337Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "b0efc7",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:41.914Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "8d8d21",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:42.052Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "93d8a1",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:42.125Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "dc061d",
+    "wall_time_seconds": 0.000002167,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:42.194Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "9df336",
+    "wall_time_seconds": 0.000002583,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 1799,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:42.266Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "137ef8",
+    "wall_time_seconds": 0.000002958,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/native-next-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:50.959Z",
+    "cmd": "testanyware input key space --modifiers shift --vm custom-editor-k36 --json",
+    "chunk_id": "7d8852",
+    "wall_time_seconds": 0.000001584,
+    "exit_code": 0,
+    "original_token_count": 24,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:52.133Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-target-baseline.png' --vm custom-editor-k36 --json",
+    "chunk_id": "e9e2cb",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 50,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-target-baseline.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:52.242Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "5e3ce2",
+    "wall_time_seconds": 0.000002416,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:52.421Z",
+    "cmd": "testanyware input type 'alpha.txt' --vm custom-editor-k36 --json",
+    "chunk_id": "e7e72f",
+    "wall_time_seconds": 0.000002791,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:53.500Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "af3d18",
+    "wall_time_seconds": 0.000004542,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:54.571Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "027dc6",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:55.454Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "79fad8",
+    "wall_time_seconds": 0.314119792,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:56.940Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "39902f",
+    "wall_time_seconds": 0.000003916,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:58.518Z",
+    "cmd": "testanyware input type 'HIDDENREPEAT' --vm custom-editor-k36 --json",
+    "chunk_id": "260da9",
+    "wall_time_seconds": 1.156090875,
+    "exit_code": 0,
+    "original_token_count": 22,
+    "output": "{\n  \"chars\": 12,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"HIDDENREPEAT\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:07:59.835Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "a7cde8",
+    "wall_time_seconds": 0.000003292,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:00.915Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "8a3eea",
+    "wall_time_seconds": 0.000002583,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:01.057Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "e0f3a1",
+    "wall_time_seconds": 0.000002792,
+    "exit_code": 0,
+    "original_token_count": 54,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:01.128Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "b013af",
+    "wall_time_seconds": 0.000003,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:01.201Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "edf5e0",
+    "wall_time_seconds": 0.000002959,
+    "exit_code": 0,
+    "original_token_count": 58,
+    "output": "{\n  \"bytes\": 2395,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:01.274Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "279aba",
+    "wall_time_seconds": 0.000003,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:01.373Z",
+    "cmd": "testanyware input key f6 --vm custom-editor-k36 --json",
+    "chunk_id": "39e416",
+    "wall_time_seconds": 0.000003125,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:04.459Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-overlay.png' --vm custom-editor-k36 --json",
+    "chunk_id": "527365",
+    "wall_time_seconds": 0.000003459,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:04.569Z",
+    "cmd": "testanyware input key j --vm custom-editor-k36 --json",
+    "chunk_id": "2443a7",
+    "wall_time_seconds": 0.000003375,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:07.643Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "9eda93",
+    "wall_time_seconds": 0.000002333,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:07.744Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "7d03cc",
+    "wall_time_seconds": 0.00000375,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:09.326Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "98d393",
+    "wall_time_seconds": 0.000002584,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:09.462Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "d16059",
+    "wall_time_seconds": 0.000002958,
+    "exit_code": 0,
+    "original_token_count": 54,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:09.530Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "41f0e9",
+    "wall_time_seconds": 0.000002208,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:09.597Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "98013f",
+    "wall_time_seconds": 0.000002208,
+    "exit_code": 0,
+    "original_token_count": 58,
+    "output": "{\n  \"bytes\": 2395,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:09.673Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "aea22c",
+    "wall_time_seconds": 0.000003125,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-repeat-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:18.741Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "1c270e",
+    "wall_time_seconds": 0.000002541,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:19.627Z",
+    "cmd": "testanyware input type 'View: Close Editor' --vm custom-editor-k36 --json",
+    "chunk_id": "d38a9a",
+    "wall_time_seconds": 0.306148042,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"chars\": 18,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Close Editor\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:21.096Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "7e515d",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:22.675Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed.png' --vm custom-editor-k36 --json",
+    "chunk_id": "a03c25",
+    "wall_time_seconds": 0.000003583,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:22.793Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "bda3cc",
+    "wall_time_seconds": 4.90495425,
+    "exit_code": 0,
+    "original_token_count": 73,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"Process timed out after 5s\",\n  \"stdout\": \"\",\n  \"timed_out\": true\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:40.864Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "0174af",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:41.005Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "edd05a",
+    "wall_time_seconds": 0.000001541,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 278,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:41.078Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "5d88a3",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 115,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:41.146Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "3c8a91",
+    "wall_time_seconds": 0.000003083,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 2395,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-closed-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:41.219Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "098c54",
+    "wall_time_seconds": 0.000003,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:41.398Z",
+    "cmd": "testanyware input type 'alpha.txt' --vm custom-editor-k36 --json",
+    "chunk_id": "55b466",
+    "wall_time_seconds": 0.000003041,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:42.475Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "a12a3f",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:43.551Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "127860",
+    "wall_time_seconds": 0.000003417,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:44.435Z",
+    "cmd": "testanyware input type 'View: Keep Editor' --vm custom-editor-k36 --json",
+    "chunk_id": "1f83b7",
+    "wall_time_seconds": 0.314112875,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"chars\": 17,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"View: Keep Editor\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:45.922Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "f5f9bd",
+    "wall_time_seconds": 0.000003042,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:47.500Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "2af0d1",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:47.680Z",
+    "cmd": "testanyware input type 'focus.svg' --vm custom-editor-k36 --json",
+    "chunk_id": "5df656",
+    "wall_time_seconds": 0.000002959,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"focus.svg\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:48.759Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "c3c75f",
+    "wall_time_seconds": 0.000003292,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:08:50.852Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-open.png' --vm custom-editor-k36 --json",
+    "chunk_id": "6ddf5a",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 46,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-open.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:03.273Z",
+    "cmd": "testanyware input click 1447 975 --vm custom-editor-k36 --json",
+    "chunk_id": "dc8b2d",
+    "wall_time_seconds": 0.000003791,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"button\": \"left\",\n  \"count\": 1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"x\": 1447,\n  \"y\": 975\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:03.951Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "715d17",
+    "wall_time_seconds": 0.000002792,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:04.023Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "deef61",
+    "wall_time_seconds": 0.000004292,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:04.100Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "e94001",
+    "wall_time_seconds": 0.00000225,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:04.172Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "9b8797",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:05.449Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-target-baseline.png' --vm custom-editor-k36 --json",
+    "chunk_id": "f9491d",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 49,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-target-baseline.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:05.551Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "eb77ab",
+    "wall_time_seconds": 0.000002459,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:05.730Z",
+    "cmd": "testanyware input type 'alpha.txt' --vm custom-editor-k36 --json",
+    "chunk_id": "9d73f1",
+    "wall_time_seconds": 0.000002667,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:06.808Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "437bff",
+    "wall_time_seconds": 0.000002667,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:07.886Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "634d10",
+    "wall_time_seconds": 0.000002958,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:08.774Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "b5aa1d",
+    "wall_time_seconds": 0.321197042,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:10.269Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "d968f8",
+    "wall_time_seconds": 0.000003375,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:11.868Z",
+    "cmd": "testanyware input type 'RECREATED' --vm custom-editor-k36 --json",
+    "chunk_id": "3b2cb8",
+    "wall_time_seconds": 0.843460708,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"RECREATED\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:12.878Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "e790a1",
+    "wall_time_seconds": 0.000003417,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:13.958Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "87115f",
+    "wall_time_seconds": 4.914213666,
+    "exit_code": 0,
+    "original_token_count": 73,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"Process timed out after 5s\",\n  \"stdout\": \"\",\n  \"timed_out\": true\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:24.391Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "8bd889",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:24.534Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "e58c34",
+    "wall_time_seconds": 0.000001458,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:24.604Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "333d1d",
+    "wall_time_seconds": 0.000003125,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:24.677Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "347a5b",
+    "wall_time_seconds": 0.000003458,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 2856,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:24.747Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "32e493",
+    "wall_time_seconds": 0.000002541,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:24.849Z",
+    "cmd": "testanyware input key f6 --vm custom-editor-k36 --json",
+    "chunk_id": "2e942e",
+    "wall_time_seconds": 0.000003083,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:27.927Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-overlay.png' --vm custom-editor-k36 --json",
+    "chunk_id": "3c6c1a",
+    "wall_time_seconds": 0.000002791,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:28.036Z",
+    "cmd": "testanyware input key j --vm custom-editor-k36 --json",
+    "chunk_id": "1f79f8",
+    "wall_time_seconds": 0.000003666,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:31.109Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "4b9cc8",
+    "wall_time_seconds": 0.000002541,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:31.214Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "094901",
+    "wall_time_seconds": 0.000003041,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:32.789Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "6693f1",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:32.943Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "8d2cf5",
+    "wall_time_seconds": 0.0000035,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:33.015Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "778955",
+    "wall_time_seconds": 0.00000225,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:33.085Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "93efff",
+    "wall_time_seconds": 0.000002792,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 2856,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:33.151Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "6f57ce",
+    "wall_time_seconds": 0.000003,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/recreated-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:56.811Z",
+    "cmd": "testanyware input key space --modifiers shift --vm custom-editor-k36 --json",
+    "chunk_id": "7195ba",
+    "wall_time_seconds": 0.000001791,
+    "exit_code": 0,
+    "original_token_count": 24,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:57.982Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-target-baseline.png' --vm custom-editor-k36 --json",
+    "chunk_id": "7b7162",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 50,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-target-baseline.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:58.089Z",
+    "cmd": "testanyware input key p --modifiers cmd --vm custom-editor-k36 --json",
+    "chunk_id": "f1cd9b",
+    "wall_time_seconds": 0.000003125,
+    "exit_code": 0,
+    "original_token_count": 23,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:58.263Z",
+    "cmd": "testanyware input type 'alpha.txt' --vm custom-editor-k36 --json",
+    "chunk_id": "0e94b3",
+    "wall_time_seconds": 0.000002959,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 9,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"alpha.txt\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:09:59.341Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "12282e",
+    "wall_time_seconds": 0.000002584,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:00.429Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "3d7c87",
+    "wall_time_seconds": 0.000002459,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:01.306Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "951a24",
+    "wall_time_seconds": 0.309697583,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:02.779Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "fd94f2",
+    "wall_time_seconds": 0.000002208,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:04.368Z",
+    "cmd": "testanyware input type 'HIDDENCENTER' --vm custom-editor-k36 --json",
+    "chunk_id": "0cccab",
+    "wall_time_seconds": 1.141291584,
+    "exit_code": 0,
+    "original_token_count": 22,
+    "output": "{\n  \"chars\": 12,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"HIDDENCENTER\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:05.672Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "30f752",
+    "wall_time_seconds": 0.00000425,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:06.756Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "43d8a6",
+    "wall_time_seconds": 0.000002333,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:06.893Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "c7764d",
+    "wall_time_seconds": 0.000002708,
+    "exit_code": 0,
+    "original_token_count": 54,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:06.965Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "f0cf99",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:07.033Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "9c64ca",
+    "wall_time_seconds": 0.0000025,
+    "exit_code": 0,
+    "original_token_count": 58,
+    "output": "{\n  \"bytes\": 3452,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:07.105Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "fefffa",
+    "wall_time_seconds": 0.000002208,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:07.205Z",
+    "cmd": "testanyware input key f6 --vm custom-editor-k36 --json",
+    "chunk_id": "e0b4c2",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:10.277Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-overlay.png' --vm custom-editor-k36 --json",
+    "chunk_id": "d86a60",
+    "wall_time_seconds": 0.000002792,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:10.390Z",
+    "cmd": "testanyware input key j --vm custom-editor-k36 --json",
+    "chunk_id": "31af3c",
+    "wall_time_seconds": 0.000002917,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:13.476Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "38473f",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:13.588Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "6cb5e9",
+    "wall_time_seconds": 0.000003125,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:15.163Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "0be629",
+    "wall_time_seconds": 0.000002542,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:15.309Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "f62c82",
+    "wall_time_seconds": 0.000003209,
+    "exit_code": 0,
+    "original_token_count": 54,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:15.376Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "700066",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:15.445Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "f4b137",
+    "wall_time_seconds": 0.000002667,
+    "exit_code": 0,
+    "original_token_count": 58,
+    "output": "{\n  \"bytes\": 3452,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:15.513Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "46e8a9",
+    "wall_time_seconds": 0.000003667,
+    "exit_code": 0,
+    "original_token_count": 48,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/hidden-center-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:29.921Z",
+    "cmd": "testanyware input key p --modifiers cmd,shift --vm custom-editor-k36 --json",
+    "chunk_id": "54b6ea",
+    "wall_time_seconds": 0.000913708,
+    "exit_code": 0,
+    "original_token_count": 26,
+    "output": "{\n  \"key\": \"p\",\n  \"modifiers\": [\n    \"cmd\",\n    \"shift\"\n  ],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:30.790Z",
+    "cmd": "testanyware input type 'Terminal: Focus Terminal' --vm custom-editor-k36 --json",
+    "chunk_id": "6b33aa",
+    "wall_time_seconds": 0.306346791,
+    "exit_code": 0,
+    "original_token_count": 25,
+    "output": "{\n  \"chars\": 24,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"Terminal: Focus Terminal\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:32.262Z",
+    "cmd": "testanyware input key return --vm custom-editor-k36 --json",
+    "chunk_id": "1164ec",
+    "wall_time_seconds": 0.000002417,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"return\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:33.835Z",
+    "cmd": "testanyware input type 'RESELECTED' --vm custom-editor-k36 --json",
+    "chunk_id": "0e5307",
+    "wall_time_seconds": 0.935858875,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"chars\": 10,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"text\": \"RESELECTED\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:34.934Z",
+    "cmd": "testanyware input key down --vm custom-editor-k36 --json",
+    "chunk_id": "1e76dc",
+    "wall_time_seconds": 0.000003458,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"down\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:36.007Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "6751f7",
+    "wall_time_seconds": 0.000002625,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:36.142Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "322f03",
+    "wall_time_seconds": 0.000003375,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:36.217Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "961972",
+    "wall_time_seconds": 0.000002875,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:36.296Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "e34653",
+    "wall_time_seconds": 0.000001209,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 3958,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:36.340Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before.png' --vm custom-editor-k36 --json",
+    "chunk_id": "662198",
+    "wall_time_seconds": 0.00000275,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-before.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:36.440Z",
+    "cmd": "testanyware input key f6 --vm custom-editor-k36 --json",
+    "chunk_id": "7c4783",
+    "wall_time_seconds": 0.000002833,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"f6\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:39.513Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-overlay.png' --vm custom-editor-k36 --json",
+    "chunk_id": "c93918",
+    "wall_time_seconds": 0.000003042,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-overlay.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:39.623Z",
+    "cmd": "testanyware input key j --vm custom-editor-k36 --json",
+    "chunk_id": "e60579",
+    "wall_time_seconds": 0.000003417,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "{\n  \"key\": \"j\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:42.692Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-focused.png' --vm custom-editor-k36 --json",
+    "chunk_id": "52c338",
+    "wall_time_seconds": 0.000002708,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-focused.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:42.792Z",
+    "cmd": "testanyware input key space --vm custom-editor-k36 --json",
+    "chunk_id": "77a30e",
+    "wall_time_seconds": 0.000003833,
+    "exit_code": 0,
+    "original_token_count": 21,
+    "output": "{\n  \"key\": \"space\",\n  \"modifiers\": [],\n  \"ok\": true,\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:44.367Z",
+    "cmd": "testanyware file exec --timeout 5 'env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "67c146",
+    "wall_time_seconds": 0.000002458,
+    "exit_code": 0,
+    "original_token_count": 67,
+    "output": "{\n  \"command\": \"env ELECTRON_RUN_AS_NODE=1 \\\"/Applications/Visual Studio Code.app/Contents/MacOS/Code\\\" /tmp/k38-read-parts.mjs > /tmp/k36-parts.json\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:44.526Z",
+    "cmd": "testanyware file download '/tmp/k36-parts.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after-parts.json' --vm custom-editor-k36 --json",
+    "chunk_id": "fcab8f",
+    "wall_time_seconds": 0.000002917,
+    "exit_code": 0,
+    "original_token_count": 53,
+    "output": "{\n  \"bytes\": 490,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after-parts.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k36-parts.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:44.596Z",
+    "cmd": "testanyware file download '/tmp/k38-tabs.json' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after-tabs.json' --vm custom-editor-k36 --json",
+    "chunk_id": "85acce",
+    "wall_time_seconds": 0.00000225,
+    "exit_code": 0,
+    "original_token_count": 52,
+    "output": "{\n  \"bytes\": 586,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after-tabs.json\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-tabs.json\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:44.666Z",
+    "cmd": "testanyware file download '/tmp/k38-terminal-events.jsonl' '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after-terminal.jsonl' --vm custom-editor-k36 --json",
+    "chunk_id": "08f126",
+    "wall_time_seconds": 0.000002291,
+    "exit_code": 0,
+    "original_token_count": 57,
+    "output": "{\n  \"bytes\": 3958,\n  \"local\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after-terminal.jsonl\",\n  \"ok\": true,\n  \"remote\": \"/tmp/k38-terminal-events.jsonl\",\n  \"schema_version\": \"1.0\"\n}\n"
+  },
+  {
+    "started": "2026-09-12T05:10:44.740Z",
+    "cmd": "testanyware screen capture -o '/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after.png' --vm custom-editor-k36 --json",
+    "chunk_id": "74ad4d",
+    "wall_time_seconds": 0.000003292,
+    "exit_code": 0,
+    "original_token_count": 47,
+    "output": "{\n  \"height\": 1080,\n  \"ok\": true,\n  \"path\": \"/Users/antony/Development/Modaliser/docs/research/custom-editor-evidence/reselected-after.png\",\n  \"schema_version\": \"1.0\",\n  \"width\": 1920\n}\n"
+  }
+]
