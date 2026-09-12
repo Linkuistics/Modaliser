@@ -3,8 +3,8 @@
 This is the intact-store persistence candidate for the
 [native editor transaction](vscode-native-editor-transaction.md). It does not
 adopt that protocol. Initialization, loss of every local marker, damaged-store
-repair and the exclusive runtime lease remain adoption prerequisites. An absent
-database is never evidence that the runtime was never installed.
+repair, routine boot rollover and the exclusive runtime lease remain adoption
+prerequisites. An absent database is never evidence that the runtime was never installed.
 
 ## Representation and interface
 
@@ -55,7 +55,9 @@ loss is a repair case, not permission to choose the epoch found in a file.
 The native storage owner shares the exclusive executor runtime's lifetime.
 One serial context owns the SQLite connection, provisional role/capacity claims,
 pending write, immutable before/after images, and cancellation/send fences.
-It serializes claims before identity contact, including legacy admission checks.
+It enforces atomic role/capacity claims before identity contact, including legacy
+admission checks. Scheme decides admission and dialog policy over those native
+outcomes; it cannot bypass a native refusal.
 SQLite's writer lock alone does not provide the executor lease, protect against
 path replacement, or prove that an earlier native effect ended.
 
@@ -75,7 +77,11 @@ flush mechanism. These choices follow SQLite's
 and [fullfsync contract](https://www.sqlite.org/pragma.html#pragma_fullfsync).
 Use one main database, no attached databases, WAL, memory journal or writable
 schema, and no automatic migration. The proposed main-file ceiling is 1024
-4-KiB pages. Journal space and temporary memory need their own admission/preflight
+4-KiB pages. Deployment schema validation must check `page_size=4096` before
+using that ceiling, and enrollment must explicitly create that page size. The
+experiment currently assumes the linked SQLite default and does not verify it;
+wrong-page-size rejection remains a deployment control. Journal space and
+temporary memory need their own admission/preflight
 bounds; `journal_size_limit` would not bound an in-flight journal.
 
 The rollback journal is part of the store. Open the existing database read/write
@@ -136,9 +142,19 @@ a Reserve committed before result delivery still holds one position, not two.
 |---|---|
 | Validation refused before transaction mutation | No commit; preserve the existing image. Release only this operation's provisional claim, if any. |
 | No COMMIT attempted, rollback known complete, and intact reopened image equals the expected before image | Known no-commit. A failed reserve releases only provisional capacity; failed Bind/promotion/retirement/deletion retains the old durable state. |
-| Native COMMIT returned success, notification delayed or lost | Native owner retains the committed result independently of notification. Cancellation still fences later issue. A successor reads the committed phase; it cannot reconstruct the live no-send witness. |
-| COMMIT error, interrupted result delivery, or any uncertain outcome | Keep ownership and capacity, stop further issue, finalize/join the old connection, and resolve before any subsequent transition. Neither a timeout nor a false `in_transaction` value proves no commit. |
+| Native COMMIT returned success, notification delayed or lost | Native owner retains the committed result independently of notification. If the native owner still knows success, this is not ambiguity merely because notification is missing; existing cancellation still fences later issue. A successor reads the committed phase; it cannot reconstruct the live no-send witness. |
+| COMMIT error, interrupted result delivery, or any uncertain outcome | Keep ownership and capacity, make cancellation sticky for this opening, finalize/join the old connection, and resolve before any subsequent transition. Classification as committed never revives this opening; a later explicit selection needs a new opening. Neither a timeout nor a false `in_transaction` value proves no commit. |
 | Missing, malformed, changed-epoch, wrong-boot, inconsistent or inaccessible state | Retain the uncertainty and enter explicit retry/repair. Never recreate empty state. |
+
+The experimental owner conservatively retains every exception raised by its
+owned `finish`, including validation before BEGIN and a zero-row conditional
+update. Its first table row is exercised only before an owned write exists; it
+does not implement the early-validation release optimization for owned writes.
+An oversized proposed image therefore takes the resolution route, adds a seal
+revision and cancels the opening despite no original mutation. Runtime adoption
+must distinguish certified pre-mutation refusal from uncertainty as above;
+never clear ownership for a generic storage/validation exception that could
+instead describe damaged existing state.
 
 For a live ambiguous outcome, reopen under the same exclusive lease, letting
 SQLite finish recovery. Compare with the complete expected before and after
@@ -154,6 +170,11 @@ SQLite can roll back a whole transaction for some errors and leave it active for
 others. Its [transaction error rules](https://www.sqlite.org/lang_transaction.html)
 and [autocommit query](https://www.sqlite.org/c3ref/get_autocommit.html) are inputs
 to joining the connection, not substitutes for outcome classification.
+This candidate does not retry COMMIT on BUSY. Its sole serial connection has no
+competing reader/writer and no unfinished statements at COMMIT, so that source
+of BUSY is excluded by the experiment premises, not by the zero busy timeout.
+An unexpected COMMIT error still takes the sticky-cancellation route, even when
+SQLite would permit retry; this deliberately sacrifices that selection.
 
 After process death, exact predecessor exclusion and the runtime lease must be
 established separately. SQLite recovery joins the filesystem transaction; it
@@ -176,6 +197,18 @@ an earlier-boot image, including an empty one. It cannot use Partial or Waiter
 to release admission after power loss. The stronger synchronization settings
 are prerequisites for that future argument, not a claim that a process-kill
 experiment tested device caches, directory persistence or OS failure.
+
+Routine boot rollover is a required startup path distinct from damaged-store
+repair. Its design must cover a store independently established as intact and
+current, holding no records, only LocalRetired records, or Partial records, without
+requiring user repair merely because the boot changed. Preserve Partial until
+its disposition is justified; matching an epoch alone does not establish
+freshness or prove that a later Bind was never lost. Old Full/Armed records and
+unacknowledged Receipts require explicit cross-boot completion/discharge rules;
+the same-boot peer witness cannot erase them. Rollover must preserve obligations
+across interruption. If automatic rollover cannot be justified, state its exact
+user cost and resolve that adoption gap; ordinary refusal is not its design.
+The present experiment implements no rollover, even for an empty store.
 
 Cross-boot adoption must establish the exact deployed SQLite/VFS and storage
 barriers for Bind/promotion-before-attachment and arm-before-issue, initial
@@ -208,6 +241,11 @@ and cross-row updates for at most 16 records; revisit if measured latency at
 the real runtime is unacceptable. Per-record files plus renamed admission
 metadata require a second commit protocol across files, so are not selected.
 Neither alternative solves total storage loss or supplies native quiescence.
+DELETE is chosen over WAL to keep the recovery file set to the main database
+and rollback journal, avoiding WAL/checkpoint and shared-memory sidecars in the
+repair contract; this gives up WAL reader/writer concurrency that a sole serial
+owner does not need. It is not a claim that WAL with FULL lacks durability;
+see SQLite's [WAL trade-offs](https://www.sqlite.org/wal.html).
 
 The shipping library/configuration boundary and inert native dependency remain
 governed by [decision-free libraries](../adr/0021-decision-free-libraries.md) and

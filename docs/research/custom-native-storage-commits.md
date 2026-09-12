@@ -8,7 +8,11 @@ artifact, not a production runtime or a custom-image keyboard acceptance result.
 ## Source basis and scope
 
 The configured connection uses DELETE rollback journaling, synchronous EXTRA and
-macOS fullfsync, checking the settings each time. SQLite distinguishes the
+macOS fullfsync, checking those three settings each time. The fixture assumes
+the linked SQLite default page size; it neither sets nor verifies 4096-byte
+pages. Explicit page-size enrollment/validation and a wrong-page-size control
+remain deployment requirements before the proposed page ceiling is relied on.
+SQLite distinguishes the
 last-commit durability of EXTRA from FULL in
 [its synchronization reference](https://www.sqlite.org/pragma.html#pragma_synchronous);
 [fullfsync](https://www.sqlite.org/pragma.html#pragma_fullfsync) requests the macOS
@@ -26,7 +30,11 @@ and [autocommit query](https://www.sqlite.org/c3ref/get_autocommit.html) motivat
 three-way result classification. Only a joined rollback before COMMIT was
 attempted, followed by the exact old image, is credited as known no-commit here.
 An ambiguous result keeps the pending owner until reopened classification and a
-successful same-image seal; the original transition is never reissued.
+successful same-image seal; the original transition is never reissued. Resolution
+permanently cancels that opening even when it finds the write committed. A later
+explicit selection needs a new opening after existing obligations are discharged.
+The probe does not retry COMMIT errors; its sole serial connection excludes
+competing readers/writers, but unexpected errors still take this costly path.
 
 The run used Python 3.14.7 and its SQLite 3.53.4 library on macOS 26.6.2 arm64.
 The [report](custom-native-storage-commit-evidence/verification.json) records the
@@ -55,7 +63,10 @@ The [verifier](custom-native-storage-commit-evidence/verify_storage.py) runs the
 the [storage model](custom-native-storage-commit-evidence/storage_model.py) into
 private temporary directories for each mutation. It requires a valid test run,
 no collection/setup errors or skips, the exact target case and the intended
-failure message. It syntax-checks each mutant and preserves the measured
+failure message and exact failure source line identified by a unique assertion
+marker. It normalizes object addresses before retaining observations. Separate
+verifier controls reject a wrong line, an unrelated assertion and a missing
+location. It syntax-checks each mutant and preserves the measured
 subjects. It runs each mutant's named case, not the entire suite for each mutant.
 
 The tests create only temporary databases and owned Python children. The killed
@@ -65,16 +76,20 @@ No desktop, accessibility call, companion socket or host installation is used.
 
 ## Results and discriminators
 
-All 42 named cases pass. Thirteen mutations fail their named assertions.
-The report keeps every case and control, rather than totals alone.
+All 48 named cases pass: 43 storage traces and five verifier checks. Thirteen
+mutations fail at their named source assertions.
+The report keeps every case and control, rather than totals alone. A second
+run reproduced every named result and the complete normalized report byte for
+byte, with all measured subject digests still matching the current files.
 
 | Mechanism | Evidence |
 |---|---|
 | Atomic image commit | Reserve, Bind, promotion, arming, accounted completion, local retirement, receipt and deletion each kill the writer after BEGIN, after UPDATE and after COMMIT. Reopen yields the exact prior image before commit, or the expected new revision/phase after it. |
 | Actual rollback journal | The reserve child writes a 100,000-byte payload with a two-page cache, exercising multiple pages. This is not an injection inside SQLite's xWrite/xSync calls. |
+| Owned validation refusal | An oversized Reserve is claimed before encoding rejects it in `finish`. The owner retains the pending claim and resolves the unchanged image with an extra revision/seal and sticky cancellation. This is conservative resolution, not the failure table's early-validation release. Pre-ownership refusal has no pending claim; runtime adoption still owes certified early-refusal release. |
 | Known no-commit | READONLY is induced on the owned connection; SQLITE_FULL is induced by its page ceiling. Tests assert the actual SQLite error code and preservation of the old image/capacity. These are not device-I/O failure injections. |
-| Lost/ambiguous result | Reserve and Bind exceptions after UPDATE and after COMMIT retain the pending owner and refuse later claims until joined classification and a successful same-image seal. A committed-but-unreported Reserve counts once. Cancellation then prevents attachment. |
-| Promotion and admission | Full Waiter retains its peer's hold through lost ACK, failed receipt deletion, failed promotion and pending promotion. A foreign claim records no simulated identify contact. Both serialized orderings of foreign versus replacement claim are exercised after old-waiter retirement/reclamation. |
+| Lost/ambiguous result | Reserve and Bind exceptions after UPDATE and after COMMIT retain the pending owner and refuse later claims until joined classification and a successful same-image seal. A committed-but-unreported Reserve counts once. Sticky cancellation then prevents attachment even when classification is committed. |
+| Promotion and admission | Full Waiter retains its peer's hold through lost ACK, failed receipt deletion, failed promotion and pending promotion. A foreign claim behind an owned pending operation records no simulated identify contact because the serial-context guard excludes it. The committed Waiter separately enforces its peer's hold. Both serialized orderings of foreign versus replacement claim are exercised after old-waiter retirement/reclamation. |
 | Waiter-first recovery | Failed waiter deletion prevents Active recovery even with a completion certificate. Retrying deletion permits recovery; an uncertified Armed Active remains intact. The mutation tests this chosen order, not a claim that the order is necessary for native safety. |
 | Physical position reuse | Sixteen receipts fill all positions. Failed deletion leaves capacity occupied; successful deletion permits position zero to hold a different key. A late old-key deletion is rejected while the replacement is also terminal, so a phase mismatch cannot mask the identity check. |
 | Old callback image | An older revision/image cannot overwrite a successor. Its mutation changes the compare condition and is caught at the expected rejection. |
@@ -83,16 +98,21 @@ The report keeps every case and control, rather than totals alone.
 
 The foreign-admission mutation removes the combined holder/waiter refusal;
 the model otherwise has overlapping guards. It demonstrates that a foreign
-provisional contact can escape if that combined check is removed, not that each
-guard is independently covered. Similarly, the snapshot tests inspect the
+claim can reach simulated contact behind a committed Waiter if that combined
+check is removed, not that each guard is independently covered. Provisional
+Reserve contact blocks every new operation through pending-write exclusion.
+Coordinator reentry while identity contact is awaited remains a concrete runtime
+control; neither of these traces establishes that interleaving. Similarly, the
+snapshot tests inspect the
 storage-side fence and returned keys; they do not send begin frames or prove
 ordering against an independently scheduled native callback.
 
 An initial omitted-COMMIT mutation failed promotion setup before reaching the
 crash boundary. That result was rejected. The retained control starts with
 Reserve, so no earlier model COMMIT is needed, and fails the recovered revision
-assertion after the child's declared committed boundary. The verifier does not
-credit the earlier incidental failure.
+assertion after the child's declared committed boundary. The verifier now
+requires both the recovered revision expression and its exact
+source line, so a child-exit or boundary-marker failure cannot earn this control.
 
 Extending lost-result checks from Bind to Reserve exposed double-counting of the
 same position as provisional and durable after COMMIT. The regression first
@@ -131,7 +151,10 @@ Missing-all-state versus genuine first use, rollback to a valid older store,
 host enrollment/registration, byte-level production encodings, complete schema
 validation, peak journal allocation and actionable damaged/unavailable-store
 repair remain separate evidence needs. A valid checksum does not solve them.
-Earlier-boot Partial/Waiter is deliberately refused. Native AX completion and
+Earlier-boot images, including empty ones, are deliberately refused. Automatic
+routine boot rollover is a separate required startup design, including retained
+Partial obligations and cross-boot receipt discharge; it is not covered by
+calling every reboot a repair case. Native AX completion and
 physical workbench-command confinement remain independent prerequisites.
 This experiment earns an intact-store candidate and review, not permanent
 refusal as a product policy, a shipping bridge or automatic keyboard delivery.

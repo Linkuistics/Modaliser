@@ -13,6 +13,15 @@ complete original storage requirements. Existing SQLite recovery of an intact
 database does not detect rollback to an older valid copy or establish quiescence.
 
 ## Done when
+- Design routine boot rollover before damaged-store repair: intact empty,
+  LocalRetired-only and Partial-containing stores must have an automatic startup
+  route under explicitly established freshness/durability or quiescence premises.
+  Retain Partial until justified disposition; do not infer no-send from its phase
+  if Bind could have been lost. Specify old Full/Armed and unacknowledged Receipt
+  handling, including the cross-boot discharge evidence absent from the same-boot
+  peer witness. Exercise interrupted rollover with obligations preserved. If it
+  cannot be automatic, state the exact user cost and resolve the adoption gap;
+  refusing every reboot is not completion of this requirement.
 - Distinguish positively established initialization, missing-when-expected state
   and indistinguishable all-marker loss. An absent file cannot prove virgin use;
   no ordinary open may create an empty store or reset unknown obligations.
@@ -22,7 +31,7 @@ database does not detect rollback to an older valid copy or establish quiescence
   Coordinate evidence with k62/k63 without assuming their unresolved results.
 - Provide concrete user-visible retry/repair steps for inaccessible storage,
   failed waiter/receipt deletion, corruption, missing state and previous-boot
-  records. Preserve data until a justified epoch transition; no perpetual-refusal
+  records that cannot take the justified routine rollover path. Preserve data until a justified epoch transition; no perpetual-refusal
   waiver, blind deletion, stale backup rollback or assertion that process exit
   alone certifies an issued AX effect.
 - Establish or refuse cross-power-loss release inference explicitly. Exercise
@@ -33,7 +42,9 @@ database does not detect rollback to an older valid copy or establish quiescence
 - Complete the commit candidate's deployment boundaries: a failed/ambiguous
   same-image seal retains its own before/after outcome and must resolve without
   replaying the original operation; a failed rollback is not known no-commit.
-  Verify complete schema/identity encodings, peak journal/allocation bounds,
+  Verify complete schema/identity encodings, explicit 4096-byte page creation
+  and validation before applying the 1024-page ceiling (with a valid 1-KiB-page
+  wrong-format control), peak journal/allocation bounds,
   initialization publication and protection against lock/store path replacement.
   The k76 probe checks only a successful seal and refuses uncertain repair.
 - Reconcile the durable storage/transaction/parent specs, glossary and models.

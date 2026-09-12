@@ -5,15 +5,15 @@
   "sqlite": "3.53.4",
   "sqlite_source_id": "2026-07-24 19:02:57 bf7c7f30031888f4e796e429ab3978879485813aaca6f641c7b33e4e09459bcc",
   "subjects_before": {
-    "storage_model.py": "30cb186ccde68c3aa3cc68facbacded03751a27392b2f7a52d1d1564f7c6de75",
-    "test_storage.py": "6a24e8fd8f39eb0eea0419e054a64feab59645742a9791b4155f2adeb602bca5",
-    "verify_storage.py": "40d93e1bea4f9b01463bccc5cffdc83d2ed17fb6bb18b7e0897c452197b93d36",
+    "storage_model.py": "2b649bfed3972afd81da555cf7ef0a759611cd3c4b47bee8a3edff118fa6eec8",
+    "test_storage.py": "3ad22cf3ef6811f7933ca338bb82483ede595a245f5ad0f66af3b3679d9ce824",
+    "verify_storage.py": "a6d7e064ea38dd7fa8441f4f31813cf1897845f2cbe19322fc4965746613c23a",
     "pyrightconfig.json": "74ef2c46a96592b65c9942e21ae43f3c5a4ab86722a9aebd23bb5f62ec4c4a77"
   },
   "subjects_after": {
-    "storage_model.py": "30cb186ccde68c3aa3cc68facbacded03751a27392b2f7a52d1d1564f7c6de75",
-    "test_storage.py": "6a24e8fd8f39eb0eea0419e054a64feab59645742a9791b4155f2adeb602bca5",
-    "verify_storage.py": "40d93e1bea4f9b01463bccc5cffdc83d2ed17fb6bb18b7e0897c452197b93d36",
+    "storage_model.py": "2b649bfed3972afd81da555cf7ef0a759611cd3c4b47bee8a3edff118fa6eec8",
+    "test_storage.py": "3ad22cf3ef6811f7933ca338bb82483ede595a245f5ad0f66af3b3679d9ce824",
+    "verify_storage.py": "a6d7e064ea38dd7fa8441f4f31813cf1897845f2cbe19322fc4965746613c23a",
     "pyrightconfig.json": "74ef2c46a96592b65c9942e21ae43f3c5a4ab86722a9aebd23bb5f62ec4c4a77"
   },
   "tests": {
@@ -58,73 +58,92 @@
     "test_live_no_send_requires_local_retirement": "passed",
     "test_snapshot_waits_for_older_partial_bind_or_joined_stop": "passed",
     "test_failed_promotion_keeps_waiter_role_and_hold": "passed",
-    "test_missing_corrupt_wrong_epoch_and_boot_refuse": "passed"
+    "test_missing_corrupt_wrong_epoch_and_boot_refuse": "passed",
+    "test_owned_validation_refusal_uses_conservative_resolution": "passed",
+    "test_verifier_normalizes_addresses_and_retains_failure_line": "passed",
+    "test_verifier_rejects_unrelated_failure[assert 0 == (0 + 1)\\ntest_storage.py:123:-True]": "passed",
+    "test_verifier_rejects_unrelated_failure[assert 0 == (0 + 1)\\ntest_storage.py:122:-False]": "passed",
+    "test_verifier_rejects_unrelated_failure[assert child.returncode == -9\\ntest_storage.py:123:-False]": "passed",
+    "test_verifier_rejects_unrelated_failure[assert 0 == (0 + 1)-False]": "passed"
   },
   "mutations": [
     {
       "mutation": "count-committed-reserve-twice",
       "target": "test_ambiguous_result_holds_ownership_until_join_classify_seal[reserve-committed]",
-      "observed": "assert 2 == 1\n +  where 2 = held()\n +    where held = <storage_model.Runtime object at 0x1074286e0>.held"
+      "failure_line": 289,
+      "observed": "assert 2 == 1\n +  where 2 = held()\n +    where held = <storage_model.Runtime object at <address>>.held\ntest_storage.py:289:"
     },
     {
       "mutation": "foreign-provisional-behind-waiter",
       "target": "test_waiter_hold_lost_ack_failed_delete_and_promotion",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 70,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:70:"
     },
     {
       "mutation": "promote-before-receipt-deletion",
       "target": "test_waiter_hold_lost_ack_failed_delete_and_promotion",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 72,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:72:"
     },
     {
       "mutation": "delete-without-acknowledgement",
       "target": "test_waiter_hold_lost_ack_failed_delete_and_promotion",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 75,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:75:"
     },
     {
       "mutation": "old-image-overwrites-new-revision",
       "target": "test_old_revision_cannot_replace_successor",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 166,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:166:"
     },
     {
       "mutation": "reuse-slot-without-original-key",
       "target": "test_capacity_and_reused_physical_slot_reject_old_key",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 154,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:154:"
     },
     {
       "mutation": "snapshot-overtakes-pending-bind",
       "target": "test_bind_completion_after_stop_fences_attachment_and_snapshot",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 56,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:56:"
     },
     {
       "mutation": "omit-full-from-retained-snapshot",
       "target": "test_snapshot_waits_for_older_partial_bind_or_joined_stop",
-      "observed": "AssertionError: assert [] == ['a']\n  \n  Right contains one more item: 'a'\n  Use -v to get more diff"
+      "failure_line": 319,
+      "observed": "AssertionError: assert [] == ['a']\n  \n  Right contains one more item: 'a'\n  Use -v to get more diff\ntest_storage.py:319:"
     },
     {
       "mutation": "active-recovery-before-waiter-deletion",
       "target": "test_waiter_reclamation_failure_stops_active_recovery",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 125,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:125:"
     },
     {
       "mutation": "retire-uncertified-armed-active",
       "target": "test_waiter_reclamation_failure_stops_active_recovery",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 129,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:129:"
     },
     {
       "mutation": "cross-boot-release-inference",
       "target": "test_missing_corrupt_wrong_epoch_and_boot_refuse",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.InvalidStore'>"
+      "failure_line": 344,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.InvalidStore'>\ntest_storage.py:344:"
     },
     {
       "mutation": "live-no-send-creates-receipt",
       "target": "test_live_no_send_requires_local_retirement",
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>"
+      "failure_line": 301,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:301:"
     },
     {
       "mutation": "acknowledge-without-commit",
       "target": "test_killed_writer_recovers_whole_old_or_new_image[committed-reserve]",
-      "observed": "AssertionError: assert 0 == (0 + 1)\n +  where 0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision\n +  and   0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision"
+      "failure_line": 228,
+      "observed": "AssertionError: assert 0 == (0 + 1)\n +  where 0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision\n +  and   0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision\ntest_storage.py:228:"
     }
   ],
   "limits": "Named SQLite transaction/process-kill traces only. No internal xSync faults, power loss, actual native lease/effect evidence, peer wire, first-use enrollment, all-marker loss repair, or general concurrent-runtime proof."

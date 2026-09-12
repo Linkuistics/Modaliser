@@ -53,7 +53,7 @@ def test_bind_completion_after_stop_fences_attachment_and_snapshot(runtime: Runt
     runtime.finish()
     runtime.start("bind", "a")
     runtime.stop("a")
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: snapshot-overtakes-pending-bind
         runtime.retained("peer-a")
     runtime.finish()
     assert not runtime.attachable("a")
@@ -67,12 +67,12 @@ def test_waiter_hold_lost_ack_failed_delete_and_promotion(runtime: Runtime) -> N
     full(runtime, "b")
     runtime.start("receipt", "a", witness=True)
     runtime.finish()
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: foreign-provisional-behind-waiter
         runtime.claim("foreign", "peer-b")
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: promote-before-receipt-deletion
         runtime.start("promote", "b")
     assert runtime.retained("peer-a") == ["a", "b"]
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: delete-without-acknowledgement
         runtime.start("delete", "a")
     runtime.start("delete", "a", witness=True)
     assert runtime.finish(fail=True) == "no-commit"
@@ -122,11 +122,11 @@ def test_waiter_reclamation_failure_stops_active_recovery(runtime: Runtime) -> N
     full(runtime, "b")
     recovered = Runtime(Store(runtime.store.path), recovering=True)
     recovered.recover_waiter(fail_delete=True)
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: active-recovery-before-waiter-deletion
         recovered.recover_active(certified=True)
     assert recovered.store.read().find("a").phase == "Armed"
     recovered.recover_waiter()
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: retire-uncertified-armed-active
         recovered.recover_active(certified=False)
     recovered.recover_active(certified=True)
     assert recovered.store.read().find("a").phase == "Receipt"
@@ -151,7 +151,7 @@ def test_capacity_and_reused_physical_slot_reject_old_key(runtime: Runtime) -> N
     runtime.start("receipt", "replacement", witness=True)
     runtime.finish()
     assert runtime.store.read().slots[0].key == "replacement"
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: reuse-slot-without-original-key
         runtime.start("delete", "key-0", witness=True)
     assert runtime.store.read().slots[0].key == "replacement"
 
@@ -163,7 +163,7 @@ def test_old_revision_cannot_replace_successor(runtime: Runtime) -> None:
     runtime.start("delete", "a")
     runtime.finish()
     full(runtime, "replacement")
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: old-image-overwrites-new-revision
         runtime.store.commit(old, old)
     assert runtime.store.read().find("replacement").phase == "Full"
 
@@ -225,7 +225,7 @@ r.finish(checkpoint=checkpoint)
     if boundary != "committed":
         assert after == before
     else:
-        assert after.revision == before.revision + 1
+        assert after.revision == before.revision + 1  # control: acknowledge-without-commit
         phases = {
             "reserve": "Partial",
             "bind": "Full",
@@ -286,7 +286,7 @@ def test_ambiguous_result_holds_ownership_until_join_classify_seal(
     with pytest.raises(Refused):
         runtime.claim("foreign", "peer-b")
     assert not runtime.attachable("a")
-    assert runtime.held() == 1
+    assert runtime.held() == 1  # control: count-committed-reserve-twice
     expected = "committed" if boundary == "committed" else "no-commit"
     assert runtime.resolve() == expected
     assert not runtime.attachable("a")
@@ -298,7 +298,7 @@ def test_ambiguous_result_holds_ownership_until_join_classify_seal(
 
 def test_live_no_send_requires_local_retirement(runtime: Runtime) -> None:
     full(runtime, "a")
-    with pytest.raises(Refused):
+    with pytest.raises(Refused):  # control: live-no-send-creates-receipt
         runtime.start("receipt", "a", witness=True)
     retire(runtime, "a")
 
@@ -315,7 +315,8 @@ def test_snapshot_waits_for_older_partial_bind_or_joined_stop(runtime: Runtime) 
     with pytest.raises(Refused):
         runtime.retained("peer-a", opening="b")
     runtime.finish()
-    assert runtime.retained("peer-a", opening="b") == ["a"]
+    retained = runtime.retained("peer-a", opening="b")
+    assert retained == ["a"]  # control: omit-full-from-retained-snapshot
     retire(runtime, "a")
     assert runtime.retained("peer-a", opening="b") == []
 
@@ -340,7 +341,7 @@ def test_missing_corrupt_wrong_epoch_and_boot_refuse(tmp_path: Path) -> None:
     create_fixture(path)
     with pytest.raises(InvalidStore):
         Store(path, epoch="different").read()
-    with pytest.raises(InvalidStore):
+    with pytest.raises(InvalidStore):  # control: cross-boot-release-inference
         Store(path, boot="different").read()
     with sqlite3.connect(path) as db:
         db.execute("UPDATE durable SET digest = 'damaged'")
@@ -349,3 +350,46 @@ def test_missing_corrupt_wrong_epoch_and_boot_refuse(tmp_path: Path) -> None:
     path.write_bytes(os.urandom(4096))
     with pytest.raises((InvalidStore, sqlite3.Error)):
         Store(path).read()
+
+
+def test_owned_validation_refusal_uses_conservative_resolution(runtime: Runtime) -> None:
+    before = runtime.store.read()
+    runtime.claim("oversized", "peer-a", ballast="x" * 1_048_576)
+    with pytest.raises(InvalidStore, match="bounded image exceeded"):
+        runtime.finish()
+    assert runtime.pending is not None
+    assert runtime.held() == 1
+    assert runtime.store.read() == before
+    assert runtime.resolve() == "no-commit"
+    assert runtime.pending is None
+    assert runtime.held() == 0
+    assert runtime.store.read().revision == before.revision + 1
+    assert "oversized" in runtime.stopped
+    runtime.claim("new-opening", "peer-b")
+
+
+def test_verifier_normalizes_addresses_and_retains_failure_line() -> None:
+    from xml.etree.ElementTree import Element
+
+    from verify_storage import failure_record
+
+    failure = Element("failure", message="assert <Store object at 0x123abc> == None")
+    failure.text = "traceback\ntest_storage.py:123: AssertionError"
+    assert failure_record(failure) == (
+        "assert <Store object at <address>> == None\ntest_storage.py:123:"
+    )
+
+
+@pytest.mark.parametrize(
+    ("observed", "accepted"),
+    [
+        ("assert 0 == (0 + 1)\ntest_storage.py:123:", True),
+        ("assert 0 == (0 + 1)\ntest_storage.py:122:", False),
+        ("assert child.returncode == -9\ntest_storage.py:123:", False),
+        ("assert 0 == (0 + 1)", False),
+    ],
+)
+def test_verifier_rejects_unrelated_failure(observed: str, accepted: bool) -> None:
+    from verify_storage import failure_matches
+
+    assert failure_matches(observed, "== (0 + 1)", 123) is accepted

@@ -87,7 +87,8 @@ uses and stops only a new owned, explicitly pinned TestAnyware clone.
 custom-native-storage-commits-k76 defines the intact-store commit mechanism and
 temporary-storage interruption controls. custom-native-storage-commits-k78 reviews
 it before custom-native-storage-repair-k77 consumes it. The latter owns genuine first use
-versus all-marker loss, unavailable/corrupt-store repair, cross-boot recovery and
+versus all-marker loss, unavailable/corrupt-store repair, routine boot rollover
+separate from repair (including empty stores and old Receipts), and
 the exact recovery/exclusion assumptions, then cuts its own review. This is a
 design split, not implementation planning. All original completion conditions
 above remain this node's obligations; process-crash atomicity does not complete

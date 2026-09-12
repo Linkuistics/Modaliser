@@ -832,7 +832,8 @@ replies and instead needs valid durable phase evidence and predecessor exclusion
 of durable executor obligations. Distinct from a boot identity, executor instance
 or record revision: replacing the set is a recovery decision, while ordinary
 commits advance its revision. See the candidate
-[storage contract](docs/specs/vscode-native-editor-storage.md).
+[storage contract](docs/specs/vscode-native-editor-storage.md). A boot rollover
+is not by itself permission to replace that set or discard its obligations.
 
 **Local no-attachment retirement** (native editor transaction) — the durable
 terminal disposition of an opening whose attachment cannot escape, after joining

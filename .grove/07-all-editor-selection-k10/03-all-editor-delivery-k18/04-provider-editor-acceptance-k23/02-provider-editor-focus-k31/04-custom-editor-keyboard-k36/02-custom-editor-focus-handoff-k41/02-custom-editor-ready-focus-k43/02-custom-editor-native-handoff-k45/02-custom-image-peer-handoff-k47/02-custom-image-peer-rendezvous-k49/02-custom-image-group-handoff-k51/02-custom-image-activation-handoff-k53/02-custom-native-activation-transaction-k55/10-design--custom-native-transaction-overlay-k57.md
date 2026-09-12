@@ -38,6 +38,14 @@ Reuse k54's execution-context result; it does not itself prove the proposed
 in-process actor or completion mechanism.
 
 ## Done when
+- Exercise Scheme main-queue reentry while a native provisional Reserve awaits
+  identity contact: a foreign selection must be refused before any identify/send
+  despite delayed callbacks. Verify native atomic admission enforcement and
+  Scheme policy over its outcome. The storage experiment's pending-write guard
+  excludes this interleaving; its committed-Waiter mutation does not cover it.
+  Distinguish pre-mutation owned validation refusal (release only its provisional
+  claim without a seal) from ambiguous completion (sticky cancellation even if
+  committed, then a new opening for any later explicit selection).
 - Apply k75's admission clarification: a live/provisional Waiter or pending
   promotion holds the vacant Active position for its peer. Refuse foreign
   provisional claims before any peer send; cover lost ACK, failed receipt

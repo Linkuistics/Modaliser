@@ -326,6 +326,9 @@ The [intact-store persistence candidate](vscode-native-editor-storage.md) now
 defines bounded SQLite image commits and same-boot interruption handling.
 Its [temporary-storage controls](../research/custom-native-storage-commits.md)
 do not establish cross-boot release, runtime exclusion or recovery of lost data.
+Routine boot rollover remains an explicit startup prerequisite, distinct from
+damaged-store repair; even an empty earlier-boot store is refused by the current
+experiment. Previous-boot receipts still need justified discharge.
 The sweep assumes valid durable records and cannot repair missing obligations.
 The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does

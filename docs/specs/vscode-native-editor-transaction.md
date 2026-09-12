@@ -33,9 +33,9 @@ It requires integration into the actual companion/runtime.
 The [intact-store persistence candidate](vscode-native-editor-storage.md) specifies
 bounded SQLite image commits, expected-key/revision replacement, same-boot writer
 recovery and failure classification, with separate temporary-storage controls.
-First-use, missing-record and corrupt/unavailable-storage recovery remain
-unresolved design prerequisites. The terminal sweep assumes valid durable
-records; it cannot repair their loss. Physical command confinement and native
+Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
+recovery remain unresolved design prerequisites. The terminal sweep assumes
+valid durable records; it cannot repair their loss. Physical command confinement and native
 effect quiescence do not solve storage recovery.
 
 The [opening retirement contract](#opening-retirement) covers reservation
@@ -69,8 +69,11 @@ and notebook-diff scope remain in the parent spec.
 
 ## Owners and admission
 
-The Scheme `vscode-editor-activation-coordinator` owns admission and dialog
-policy. There is one coordinator per installed editor runtime, shared by all
+The Scheme `vscode-editor-activation-coordinator` decides admission and dialog
+policy over native reserve outcomes. The native serial owner enforces atomic
+role/capacity claims before identity contact, including legacy admission; Scheme
+cannot override refusal. There is one coordinator per installed editor runtime,
+shared by all
 VSCode operations in that Scheme engine. Its state comprises the current
 invocation, at most the latest waiting selection for that same peer, sticky
 cancellation, per-dialog phase, and bounded per-peer recovery entries.
@@ -241,6 +244,8 @@ explicit evidence-backed rationale. Neither classifier proves AX quiescence.
 The [storage contract](vscode-native-editor-storage.md) realizes the transitions
 below as complete-image transactions. Its process-crash controls do not certify
 power-loss ordering, the exclusive runtime lease or repair of lost records.
+Routine boot rollover, including empty stores and old unacknowledged receipts,
+remains a distinct required startup design; it is not ordinary user repair.
 
 The host stores one active reservation and a bounded table of recovery entries.
 Claim capacity while a reservation write is pending; persist the slot before
@@ -908,7 +913,9 @@ must also exercise setting the Scheme dependency to `#f` while the runtime is dr
 The coordinator owns phase transitions, latest waiting selection, replay policy,
 deadlines and user-visible outcomes. Swift owns stream I/O, byte limits,
 application/element references, synchronized cancellation/issue fencing,
-actual pending native calls, lifetime observation and durable record mechanics.
+actual pending native calls, lifetime observation and durable record mechanics,
+including atomic admission enforcement before identity contact. Scheme decides
+admission policy over those native outcomes.
 The native contracts reject operations for another runtime or tuple; Scheme
 cannot turn a late callback into a fresh native invocation.
 

@@ -7,6 +7,7 @@ import json
 import os
 import platform
 import py_compile
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -51,9 +52,20 @@ def pytest_run(directory: Path, output: Path, target: str = "") -> tuple[int, di
         name = test.attrib["name"]
         assert name not in records
         failure = test.find("failure")
-        records[name] = "passed" if failure is None else failure.attrib.get("message", "")
+        records[name] = "passed" if failure is None else failure_record(failure)
     assert records, result.stdout + result.stderr
     return result.returncode, records
+
+
+def failure_record(failure: ET.Element) -> str:
+    message = re.sub(r"0x[0-9a-fA-F]+", "<address>", failure.attrib.get("message", ""))
+    locations = re.findall(r"(?m)^test_storage\.py:\d+:", failure.text or "")
+    return message + "\n" + (locations[-1] if locations else "")
+
+
+def failure_matches(observed: str, message: str, line: int) -> bool:
+    body, _, location = observed.rpartition("\n")
+    return message in body and location == f"test_storage.py:{line}:"
 
 
 def main() -> None:
@@ -154,17 +166,23 @@ def main() -> None:
             'db.execute("COMMIT")',
             "pass  # omitted COMMIT",
             "test_killed_writer_recovers_whole_old_or_new_image[committed-reserve]",
-            "assert",
+            "== (0 + 1)",
         ),
     ]
+    test_lines = (DIRECTORY / "test_storage.py").read_text().splitlines()
     controls: list[dict[str, object]] = []
     with tempfile.TemporaryDirectory(prefix="modaliser-storage-check-") as temporary:
         work = Path(temporary)
         status, tests = pytest_run(DIRECTORY, work / "baseline.xml")
         assert status == 0 and all(value == "passed" for value in tests.values()), tests
-        print(f"Passed {len(tests)} storage traces.", flush=True)
+        print(f"Passed {len(tests)} named cases.", flush=True)
         for name, old, new, target, message in mutations:
             assert source.count(old) == 1, (name, source.count(old))
+            lines = [
+                i for i, text in enumerate(test_lines, 1) if text.endswith("# control: " + name)
+            ]
+            assert len(lines) == 1, (name, lines)
+            line = lines[0]
             mutant = work / name
             mutant.mkdir()
             changed = mutant / "storage_model.py"
@@ -172,8 +190,16 @@ def main() -> None:
             shutil.copyfile(DIRECTORY / "test_storage.py", mutant / "test_storage.py")
             py_compile.compile(str(changed), cfile=str(mutant / "syntax.pyc"), doraise=True)
             status, cases = pytest_run(mutant, work / (name + ".xml"), target)
-            assert status == 1 and target in cases and message in cases[target], (name, cases)
-            controls.append({"mutation": name, "target": target, "observed": cases[target]})
+            assert status == 1 and set(cases) == {target}, (name, cases)
+            assert failure_matches(cases[target], message, line), (name, line, cases)
+            controls.append(
+                {
+                    "mutation": name,
+                    "target": target,
+                    "failure_line": line,
+                    "observed": cases[target],
+                }
+            )
             print(f"Rejected {name} at its named assertion.", flush=True)
     after = digests()
     assert after == before, "measured subjects changed"

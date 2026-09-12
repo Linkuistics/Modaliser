@@ -382,6 +382,8 @@ class Runtime:
         disk_full: bool = False,
         checkpoint: Callable[[str], None] = lambda _: None,
     ) -> str:
+        # Even a pre-BEGIN validation exception stays owned here for resolve();
+        # early-refusal release is a deployment requirement, not modeled by this probe.
         p = self.pending
         if p is None:
             raise Refused("no owned write")
