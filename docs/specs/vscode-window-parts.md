@@ -313,12 +313,15 @@ defines local durable retirement without a wire receipt when attachment cannot
 escape, including reservation completion after expiry and uncertain begin.
 A live no-send witness is distinct from a successor's valid partial-record
 evidence within established boot/durability scope; an earlier-boot Partial
-requires power-loss ordering proof. Full-tuple crash recovery still prescribes
-receipts, but their discharge after unattached retirement and the durable
-active/waiter distinction remain unresolved admission/recovery prerequisites.
-Its separate opening abstraction assumes acknowledgement and one admitted
-opening; it does not verify those cases. Concrete storage/runtime checks remain
-required. First-use/corrupt-storage recovery remains unresolved.
+requires power-loss ordering proof. The candidate now persists Active/Waiter
+admission and atomic promotion: Full Waiter recovers locally, while Full Active
+uses receipt recovery after a crash. Its bounded receiver retains exact
+unattached-retired descriptors and accepts their first matching executor-lost
+receipt. Later openings carry retained-tuple snapshots and ordered tickets so
+they cannot evict an unresolved receipt. A separate composed admission/receiver
+abstraction contests these cases; the original opening slice remains narrower.
+Concrete storage/runtime checks remain required. First-use/corrupt-storage
+recovery remains unresolved.
 The sweep assumes valid durable records and cannot repair missing obligations.
 The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does
@@ -1600,10 +1603,14 @@ persist even with spare capacity; failure refuses the selection. The models
 abstract successful storage and do not establish those failure semantics.
 Pre-begin expiry after reservation storage completes uses the candidate's local
 retirement representation under its valid-storage assumptions; complete-tuple
-recovery cannot be presumed to cover it. Resolve receipt discharge and durable
-active/waiter recovery before storage consumption. The actual storage seam must
-establish tuple-before-attachment across power loss before using an earlier-boot
-Partial record to release admission.
+recovery cannot be presumed to cover it. The composed admission/receiver model
+adds conditional active/waiter recovery, first receipt after unattached retirement,
+retained snapshots, stale begin refusal and late command-drain/history ordering.
+Verify those rules at the storage/runtime seams, including promotion before
+attachment, acknowledgement then durable deletion, two descriptor cells,
+two streams, one retired receipt and the 16-slot store bound. The actual storage
+seam must establish tuple- and promotion-before-attachment across power loss
+before using an earlier-boot Partial or Waiter record to release admission.
 Fresh native route checks do not observe a late change to the active public
 group; command-confinement evidence must cover that surviving-window case.
 Cold-tree accessibility preparation is an owned, journaled write after the offer and

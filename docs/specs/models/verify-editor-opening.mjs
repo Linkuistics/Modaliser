@@ -39,6 +39,10 @@ assert.deepEqual(passed(testOutput), expected, testOutput);
 process.stderr.write(`Checked ${expected.length} opening traces.\n`);
 
 const mutations = [
+  ['live-no-send-receipt',
+    'if (j.owner == x.executor) j.attachIssued else x.excluded.contains(j.owner)',
+    'if (j.owner == x.executor) true else x.excluded.contains(j.owner)',
+    'liveFullNoSendCannotChooseReceiptTest'],
   ['begin-before-reservation', 'canSend(s, id), s.jobs.get(id).disk == Partial,',
     'canSend(s, id),', 'reserveBeforeBeginTest'],
   ['late-send-after-cancel', 'not(x.jobs.get(id).cancelled) and not(x.jobs.get(id).closed)',

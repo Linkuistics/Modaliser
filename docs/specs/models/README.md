@@ -12,6 +12,7 @@ Run from the repository root with Quint 0.32.0 and Node:
 node docs/specs/models/verify-editor-focus.mjs
 node docs/specs/models/verify-editor-executor.mjs
 node docs/specs/models/verify-editor-opening.mjs
+node docs/specs/models/verify-editor-admission.mjs
 ```
 
 Each verifier typechecks its model, enumerates and checks every named
@@ -222,12 +223,13 @@ same-peer waiter/active queue.
 one-admitted-opening slice, not a property of the composed design: a real
 waiter can hold Partial/Full while another opening is active. `canRetireLocal`
 requires the active key here, so waiter retirement cannot be expressed.
-`receipt` assumes an original-owner receipt can be acknowledged, even after
-unattached retirement; it does not establish a real receiver disposition or
-bounded history for that case. `canRetireNative` also permits a live Full
-no-send owner to choose a receipt, whereas the contract prescribes local
-retirement. These are unresolved recovery/composition gaps, not verified
-availability or a permitted alternative live disposition.
+`receipt` abstracts an original-owner acknowledgement, including after
+unattached retirement. Its concrete bounded receiver conditions are contested
+by the separate admission/receiver model below, not by this slice.
+`canRetireNative` now requires attachment issue from a live owner: Full with a
+live no-send witness must retire locally. The named
+`liveFullNoSendCannotChooseReceiptTest` and `live-no-send-receipt` mutation
+discriminate that mandatory disposition.
 Admission and reclamation are separate operations here; the mandatory
 sweep-before-replay-before-capacity policy remains a runtime seam check. The
 capacity trace deliberately fills local-retired slots before reclaiming one,
@@ -256,8 +258,8 @@ callback fencing against a reused physical capacity slot. That requires the
 storage/runtime seam. The report's named mutation targets, rather than every
 trace in this table, identify the controls seen to fail.
 
-The [opening report](editor-opening-verification.json) records 34 passing named
-traces, 12 rejected mutations and unchanged subject digests. Each mutation runs
+The [opening report](editor-opening-verification.json) records 35 passing named
+traces, 13 rejected mutations and unchanged subject digests. Each mutation runs
 the entire deterministic suite, retaining its failed and passing test names;
 the named failure must occur without a parse/type/unset-state error. Mutation
 coverage is bounded to these mechanisms, not every possible defect.
@@ -296,6 +298,92 @@ identify limit and failed begin/attached sends into a peer-closed stream are
 also excluded. Cross-boot Partial validity is a storage assumption, not a
 power-loss property checked by these events.
 
+## Admission and receiver recovery
+
+[editorAdmissionRecovery.qnt](editorAdmissionRecovery.qnt) composes the
+[durable admission](../vscode-native-editor-transaction.md#durable-admission-and-promotion)
+and [bounded receiver](../vscode-native-editor-transaction.md#bounded-receiver-retention-and-eviction)
+rules within one peer. It adds the same-peer waiter and a receiver that may
+refuse a receipt, rather than assuming acknowledgement. It uses four immutable
+keys/tickets, three executor lifetimes, two durable/provisional slots (16 in the
+contract), two peer descriptor cells/streams and one retired-receipt cell.
+Keys and opening tickets share ordered integers only in this abstraction;
+production keys remain opaque and the peer issues the ordering ticket.
+
+Host and receiver observations share one state record but have distinct fields.
+Send, delivery, persistent write initiation/commit, acknowledgement and deletion
+are separate transitions. Receiver acceptance reads only the tuple held in its
+cells/history, never the host's durable admission role. Unbounded `jobs` history
+over this finite key domain is ghost state for assertions; only `held`, `cells`
+and `history` count as the corresponding actor's retained records. It is not
+permission for an implementation to keep forgotten identities indefinitely.
+
+| Contract property | Named traces and discriminating controls |
+|---|---|
+| Full Active after EOF has a bounded first-receipt receiver; losing its ACK blocks new same-peer admission until retry/deletion | `firstRecoveredReceiptAfterEOFTest`, `lostAckBlocksNextSamePeerTest`, `identicalRetryThenDeletionTest`; `reject-first-retired-receipt`, `delete-without-ack` |
+| Conflicting, foreign and evicted/unknown receipts cannot change a successor | `conflictingReceiptRefusedTest`, `foreignReceiptRefusedTest`, `evictedReceiptCannotTouchSuccessorTest`, `unknownReceiptRefusedTest`; corresponding acceptance mutations |
+| An armed Active and Full Waiter recover separately; waiter retirement cannot release the Active slot or produce a second receipt | `waiterNeverReleasesArmedOwnerTest`, `fullWaiterNeverCreatesReceiptTest`, `waiterFirstThenActiveRecoveryTest`, `recoveryWaiterMustBeReclaimedFirstTest`; `forget-waiter-no-attachment-evidence`, `waiter-retirement-releases-active`, `retire-uncertified-effect`, `recover-active-before-waiter-reclamation` |
+| Promotion commits before attachment, preserves identity, and cannot overtake receipt reclamation | `promotionMustCommitBeforeAttachTest`, `committedPromotionCanAttachTest`, `promotionCannotOvertakeReceiptDeletionTest`; `attach-before-promotion-commit`, `promote-before-receipt-reclamation` |
+| Interrupted promotion is classified by its actual committed role; live cancellation still uses the no-send witness | `crashBeforePromotionTest`, `crashDuringPromotionCommitTest`, `promotionFailurePreservesWaiterTest`, `cancellationDuringPromotionTest`; the broader role/no-send controls exercise parts of this family |
+| Later begins retain unresolved tuples and cannot apply an older retention snapshot | `retainedActiveSurvivesWaiterReplacementTest`, `delayedOlderBeginCannotEvictNewFullTest`; `omit-retained-tuples`, `stale-begin-applies-retention` |
+| A late old command drain cannot overwrite a newer receipt; acceptance does not settle the command | `lateOldDrainCannotEvictNewReceiptTest`, `receiptAcceptanceDoesNotCompleteCommandTest`; `late-drain-overwrites-history` |
+| Reserve/Bind, cancellation, retirement and deletion retain ownership until commit | `reserveAfterExpiryTest`, `bindAfterCancelTest`, `pendingBindCannotRetireTest`, `retirementCommitPrecedesReleaseTest`, `deletionCommitPrecedesReuseTest`; pending-write and early-release mutations |
+| Durable capacity and peer streams are independently bounded | `capacityIncludesLocalRetiredTest`, `streamsRemainUntilPeerDrainTest`; `ignore-capacity`, `ignore-stream-bound` |
+
+`safety` checks retained storage/native owners, impossible waiter attachment,
+no effects from local retirement, the two independent capacity bounds and
+dischargeability of every unacknowledged legitimate host receipt in the modeled
+receiver. It also checks retention before possible receipt creation and at most
+one unreclaimed receipt for this peer. `receiptDischargeable` checks the actual cells/history, not an
+unconditionally successful receipt operation. The late-drain trace failed on
+the initial completion-ordered history and passes with ticket ordering.
+Deterministic tests also cover peer-first close and a buffered old attachment
+after waiter supersession. These last guards have no dedicated mutation; the
+report lists the exact mutation targets rather than claiming every test is one.
+
+Run `node docs/specs/models/verify-editor-admission.mjs` from the repository.
+The [retained report](editor-admission-verification.json) records Quint 0.32.0,
+45 passing named traces and 22 rejected, uniquely anchored mutations. Each
+mutation must typecheck and fail its named behavioral target; passing/failing
+test partitions must equal the complete test inventory. Assertion failures and
+disabled expected transitions count; parse/type/unset-state errors do not.
+The runner digests the model, test module and itself before and after execution.
+No model or verifier is edited during that measurement.
+
+Two runs sample 1,000 traces each, seed `0x73`, at most 100 steps. The broad
+`step` includes stop, peer-first EOF, write rejection and crash/recovery; it
+reaches waiters ten times, receipts three times, live local retirement six times
+and recovered local retirement 111 times. It reaches neither promotion, deletion
+nor arming. The `progressStep` subset excludes crash/write failure and early
+unprompted cancellation/EOF; it reaches promotion in all 1,000 traces, receipts
+215 times, deletion 126 times and arming once. Live local retirement occurs in
+978 traces; successor retirement is absent because that subset cannot crash.
+These are sampled witness counts, not probabilities or liveness evidence.
+The deterministic armed-Active/Full-Waiter trace supplies the recovery sequence
+that neither sampled distribution establishes. Repeated stop/certification/
+receipt actions may extend a stalled run; trace length does not prove progress.
+
+The model does **not** compose the complete earlier worker and executor-lifecycle
+machines. A single pending-command flag and conditional `certifyEffect` event
+contest their interaction with admission and history; they do not implement
+navigation, offers, permits or AX completion. Request abstracts a successful
+identity opening and ticket allocation with provisional reserve initiation.
+Excess identify frames, exact timers, invalid retained lists, ticket overflow,
+byte framing, callback scheduling, legacy/external actors, peer death/renewal
+and arbitrary cross-peer traffic remain separate seam/model obligations.
+The host refuses rather than autonomously promoting an old waiter after restart;
+that old waiter is locally retired before any later explicit selection.
+
+Truthful serialized journal completion, unchanged keys, safe comparison of
+opaque identities, a valid store, predecessor exclusion and established effect
+completion are assumptions. Pending writes may commit after crash but must
+settle before restart; exact-key physical slot reuse and stale write/callback
+fencing are not represented. Role-at-reserve and promotion are atomic events;
+the model cannot prove persistence, damaged-store repair or safe earlier-boot
+Partial/Waiter inference. The storage and runtime transition lists in the
+candidate spec retain those checks. No GUI, shipping protocol or native focus
+effect is established by these artifacts.
+
 ## What remains outside these models
 
 - Actual OS process-lifetime observation, exclusive-lease implementation,
@@ -310,11 +398,11 @@ power-loss property checked by these events.
 - Physical workbench command effects across window close/peer replacement,
   native application/marker/grid/link correspondence and AX preparation's
   persistent process-wide behavior.
-- The composition of admission, accepted-but-unattached latest-waiting dialogs,
-  waiter replay-slot reservations and peer-local replay. The worker queue model
-  does not contain these gates; the lifecycle model refuses an active same-peer
-  request. Neither verifies the composed queue. Deferred-command and framed
-  runtime seam tests must cover it before adoption.
+- Full composition of admission with the earlier worker and lifecycle machines.
+  The admission/receiver abstraction covers the bounded interactions listed
+  above; the older worker lacks those gates and the lifecycle model refuses an
+  active same-peer request. Deferred-command and framed runtime seam tests must
+  still establish the actual queue and callback implementation before adoption.
 - Complete dialog framing/phase machines, callback queues and eval-lock reentry,
   including the identity-only opening exchange and binding before reservation,
   the native cancellation/issue fence's implementation, milliseconds and

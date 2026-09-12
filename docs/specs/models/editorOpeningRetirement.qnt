@@ -110,7 +110,7 @@ module editorOpeningRetirement {
     val j = x.jobs.get(id)
     x.alive and x.active == id and j.disk == Full and journalIdle(x) and
     j.cancelled and j.closed and
-    (j.owner == x.executor or x.excluded.contains(j.owner))
+    (if (j.owner == x.executor) j.attachIssued else x.excluded.contains(j.owner))
   }
   action retireNative(id: int): bool = all {
     canRetireNative(s, id),

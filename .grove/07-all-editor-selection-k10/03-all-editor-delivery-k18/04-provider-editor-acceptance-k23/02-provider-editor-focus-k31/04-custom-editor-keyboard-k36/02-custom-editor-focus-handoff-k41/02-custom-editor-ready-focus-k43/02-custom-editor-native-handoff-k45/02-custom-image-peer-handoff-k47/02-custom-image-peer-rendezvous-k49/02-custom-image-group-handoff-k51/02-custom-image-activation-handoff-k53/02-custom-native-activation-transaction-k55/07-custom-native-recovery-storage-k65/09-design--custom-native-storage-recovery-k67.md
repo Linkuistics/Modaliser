@@ -8,11 +8,11 @@ unavailable executor storage without forgetting possibly issued native work.
 
 
 ## Context
-First consume custom-native-admission-recovery-k73 and its required design
-review. Integration custom-native-opening-retirement-k72 found that Full-tuple
-receipt discharge after unattached retirement and durable active/waiter
-distinction are not settled. Do not freeze the current phase vocabulary before
-that producer defines admission/promotion and two-record recovery.
+First consume custom-native-admission-recovery-k73 and its review
+custom-native-admission-recovery-k74, plus any resulting integration. The
+candidate now defines durable Active/Waiter roles, atomic promotion, recovery
+order and bounded receiver retention. Do not treat its abstract commits as
+the concrete persistence mechanism this leaf must establish.
 
 Consume custom-native-opening-retirement-k70 and its required design review
 before choosing the storage representation for pre-begin reservations. The
@@ -35,9 +35,21 @@ valid bounded store and does not repair lost or inconsistent records.
   reclamation without a peer request, and the reviewed k73 disposition after
   a crash before actual attachment. Realize its durable admission/promotion
   transitions and recovery ordering for active plus waiter.
-- Establish tuple-before-attachment persistence within the boot and across
-  power loss before allowing an earlier-boot Partial to authorize retirement.
-  Lost Bind with escaped attachment is an unsafe release, not just refusal.
+- Realize reserve-with-role/ticket, Bind preserving role, expected-key promotion
+  transferring the vacant Active position and clearing Waiter atomically, and
+  key-specific terminal release. On restart join every old write, retire/reclaim
+  valid Partial/Full Waiter before Active recovery, and preserve an uncertified
+  armed Active throughout. Cover promotion committed after crash versus known
+  no-commit; never infer role from record enumeration or current peer queue.
+- Serialize retained-tuple snapshots with Bind/local-retirement and begin issue;
+  include every same-peer Full/armed/receipt record until durable reclamation.
+  Acknowledgement precedes receipt deletion, and committed deletion precedes
+  same-peer admission/promotion. Exercise lost ACK, failed deletion, old callback
+  arrival and physical capacity-slot reuse with original-key rejection.
+- Establish tuple- and promotion-before-attachment persistence within the boot
+  and across power loss before allowing an earlier-boot Partial or Waiter to
+  authorize retirement. Lost Bind or promotion with escaped attachment is an
+  unsafe release, not just refusal.
   Without that proof, retain the record and use explicit storage/restart recovery.
 - Provide a concrete recovery procedure and exact quiescence assumptions for
   corrupt/unavailable state. Neither erase/reset unknown obligations nor accept

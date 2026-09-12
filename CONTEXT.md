@@ -820,8 +820,8 @@ key and peer process evidence without an activation identity; under the candidat
 ordering, it proves attachment was impossible, but not that begin was unsent.
 Successor use requires settled storage and predecessor exclusion within the
 same boot; an earlier-boot record needs separate power-loss ordering proof.
-Partial/Full alone does not yet distinguish durable waiter admission from the
-active reservation in the candidate design.
+Partial/Full is independent of the durable Active/Waiter admission role in the
+candidate design; only an Active record can authorize attachment.
 
 **No-send witness** (native editor transaction) — a live synchronized observation
 that begin or attachment never committed to any transport buffer, made after
@@ -870,7 +870,24 @@ receipt of the initial request, which authorizes no navigation.
 **Unattached waiter** (native editor transaction) — the latest accepted
 same-peer selection tracked for cancellation but barred from navigation until
 attachment and prior worker drain. It is distinct from the active invocation
-and consumes its own bounded recovery capacity.
+and consumes its own bounded recovery capacity. Its durable Waiter role survives
+tuple binding; atomic promotion changes it to Active before attachment.
+
+**Opening ticket** (native editor transaction) — a strictly increasing,
+never-reused value assigned by the companion to an identified stream. It orders
+begin frames and retained receipt history within that peer lifetime, including
+across executor replacement. It grants neither admission nor proof of liveness.
+
+**Retained-tuple snapshot** (native editor transaction) — the complete bounded
+set of this peer's Full, armed and receipt tuples still held durably by the host,
+carried by a later begin. It protects possible recovery recipients from eviction;
+local no-attachment retirements require no receiver acknowledgement.
+
+**Unattached-retired descriptor** (native editor transaction) — an exact tuple
+retained in a bounded companion dialog cell after cancellation or EOF retired
+its unstarted activation. It owns no work or stream, but can accept a first
+matching executor-lost receipt. It is distinct from an already accepted receipt
+retained for identical replay.
 
 **Marker** (native editor transaction) — an activation's transient status-item
 identifier, observed in a native window to establish correspondence. Visibility

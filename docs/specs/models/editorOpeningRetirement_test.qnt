@@ -71,6 +71,8 @@ module editorOpeningRetirement_test {
     .expect(s.jobs.get(1).disk == NativeReceipt and s.jobs.get(1).owner == 1 and safety)
   run fullTupleCrashCannotRecoverLiveWitnessTest = recoveredFull
     .expect(not(s.jobs.get(1).attachIssued)).then(retireLocal(1).fail())
+  run liveFullNoSendCannotChooseReceiptTest = bound.then(stop(1)).then(joinStream(1))
+    .then(retireNative(1).fail())
   run fullTupleRecoveryUsesOriginalOwnerTest = recoveredFull
     .then(retireNative(1)).then(completeWrite(1)).then(receipt(1, 1))
     .expect(s.jobs.get(1).owner == 1 and s.jobs.get(1).acknowledged and safety)

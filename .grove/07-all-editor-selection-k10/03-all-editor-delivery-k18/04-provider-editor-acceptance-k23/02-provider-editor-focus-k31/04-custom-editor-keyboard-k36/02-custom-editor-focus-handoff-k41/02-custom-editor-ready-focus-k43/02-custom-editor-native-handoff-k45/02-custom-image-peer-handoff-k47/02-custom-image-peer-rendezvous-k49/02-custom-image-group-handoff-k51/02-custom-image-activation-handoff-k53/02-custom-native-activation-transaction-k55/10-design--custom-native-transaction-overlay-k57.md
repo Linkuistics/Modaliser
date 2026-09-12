@@ -6,7 +6,8 @@ Modaliser's native context, proving automatic image keyboard delivery and bounde
 refusal/settlement behavior before adopting the protocol or planning delivery.
 
 ## Context
-Consume custom-native-admission-recovery-k73 and its required review before
+Consume custom-native-admission-recovery-k73 and its review
+custom-native-admission-recovery-k74 (plus any integration) before
 runtime recovery checks. Include first recovered receipt after unattached EOF
 retirement, lost acknowledgement/eviction, and crash with active plus Full
 same-peer waiter. Exercise the adopted durable promotion/attachment boundary,
@@ -37,6 +38,18 @@ Reuse k54's execution-context result; it does not itself prove the proposed
 in-process actor or completion mechanism.
 
 ## Done when
+- Exercise the reviewed admission/receiver composition at the shared native
+  context and real companion worker: reserve-with-role, Bind, atomic promotion,
+  crash on either side of commitment/send, and Full Waiter reclamation without
+  releasing an armed Active. Preserve the live no-send local disposition.
+- Freeze retained-tuple snapshots after prior Bind or local-retirement joins;
+  delay/reorder begin frames across streams and verify peer-issued ticket
+  rejection of stale snapshots. Cover first executor-lost after unattached EOF,
+  lost ACK, conflict, foreign/evicted tuples and failed durable deletion before
+  same-peer admission/promotion. Late old command drain must not overwrite newer
+  receipt history. Assert two descriptor cells, two live streams, one retired
+  receipt and 16 total host slots independently; test invalid retained lists,
+  ticket exhaustion and third-stream refusal without cancelling current work.
 - Exercise the normative identity-opening phase matrix at the companion/shared
   native runtime seam: both deadlines, malformed/wrong/late replies, captures
   and EOF on the same descriptor, crash before begin on either side of durable

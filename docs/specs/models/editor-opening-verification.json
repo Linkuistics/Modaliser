@@ -3,15 +3,15 @@
   "subjects": [
     {
       "path": "editorOpeningRetirement.qnt",
-      "sha256": "f4a96aeee9757ad058e73e62bd423b60490bc957c1cf1f270037bad7b6f01574"
+      "sha256": "04a349cc531fc22a8462a4decfd2a1e0eb037eabf88684a83af2aabc820add47"
     },
     {
       "path": "editorOpeningRetirement_test.qnt",
-      "sha256": "8d8d9e67708b04269dd6280a8850a859b62a8e911b42cad8665d03a5b025017e"
+      "sha256": "f1e713cb5e85b0d5080643d574f2866dc19555588bfe58962105d19f7e3a645a"
     },
     {
       "path": "verify-editor-opening.mjs",
-      "sha256": "bf0d28048e0da23e501445abca1b22ac32dbf0910a7b7a859a7a8a465a9f1349"
+      "sha256": "230618dfd7e921d27b7ec647e1bfa5a191979614996bf1ffaf4c204766c8fd8c"
     }
   ],
   "tests": [
@@ -33,6 +33,7 @@
     "issuedAttachmentCannotRetireLocallyTest",
     "lateAcceptanceCannotAttachTest",
     "lateAcceptanceCannotBindSuccessorTest",
+    "liveFullNoSendCannotChooseReceiptTest",
     "localRetirementIsNotAReceiptTest",
     "localRetirementSurvivesCrashTest",
     "lostAcceptanceRetiresWithoutReceiptTest",
@@ -51,6 +52,49 @@
     "uncertainBeginMayArriveAfterReclaimTest"
   ],
   "mutations": [
+    {
+      "name": "live-no-send-receipt",
+      "target": "liveFullNoSendCannotChooseReceiptTest",
+      "failures": [
+        "liveFullNoSendCannotChooseReceiptTest"
+      ],
+      "passed": [
+        "attachmentNeedsDurableTupleTest",
+        "boundedCapacityIncludesLocalRetirementsTest",
+        "cancellationCannotRecallAttachmentTest",
+        "cancellationDuringTupleWriteTest",
+        "cancellationFencesAttachmentTest",
+        "closedPeerRefusesLateAttachmentTest",
+        "crashAloneDoesNotAuthorizeRecoveryTest",
+        "crashDuringTupleWriteTest",
+        "crashWithReservePendingTest",
+        "disconnectDoesNotPermitTakeoverTest",
+        "disconnectDoesNotProveExitTest",
+        "expiredReserveCannotSendBeginTest",
+        "expiryDuringReserveTest",
+        "fullTupleCrashCannotRecoverLiveWitnessTest",
+        "fullTupleRecoveryUsesOriginalOwnerTest",
+        "issuedAttachmentCannotRetireLocallyTest",
+        "lateAcceptanceCannotAttachTest",
+        "lateAcceptanceCannotBindSuccessorTest",
+        "localRetirementIsNotAReceiptTest",
+        "localRetirementSurvivesCrashTest",
+        "lostAcceptanceRetiresWithoutReceiptTest",
+        "noNavigationBeforeAttachmentTest",
+        "partialCrashRetirementTest",
+        "pendingReserveBlocksRestartTest",
+        "pendingReserveCannotRetireTest",
+        "pendingTupleWriteCannotRetireTest",
+        "reclaimMustCommitBeforeCapacityReuseTest",
+        "reserveBeforeBeginTest",
+        "retirementFailureRetainsOwnershipTest",
+        "retirementMustCommitBeforeReleaseTest",
+        "staleCompletionCannotModifySuccessorTest",
+        "staleRetirementCannotModifySuccessorTest",
+        "successorIdentityIsForeignReceiptTest",
+        "uncertainBeginMayArriveAfterReclaimTest"
+      ]
+    },
     {
       "name": "begin-before-reservation",
       "target": "reserveBeforeBeginTest",
@@ -76,6 +120,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -117,6 +162,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -159,6 +205,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -202,6 +249,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -243,6 +291,7 @@
         "fullTupleRecoveryUsesOriginalOwnerTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -285,6 +334,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -329,6 +379,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -370,6 +421,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -412,6 +464,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -453,6 +506,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -496,6 +550,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",
@@ -538,6 +593,7 @@
         "issuedAttachmentCannotRetireLocallyTest",
         "lateAcceptanceCannotAttachTest",
         "lateAcceptanceCannotBindSuccessorTest",
+        "liveFullNoSendCannotChooseReceiptTest",
         "localRetirementIsNotAReceiptTest",
         "localRetirementSurvivesCrashTest",
         "lostAcceptanceRetiresWithoutReceiptTest",

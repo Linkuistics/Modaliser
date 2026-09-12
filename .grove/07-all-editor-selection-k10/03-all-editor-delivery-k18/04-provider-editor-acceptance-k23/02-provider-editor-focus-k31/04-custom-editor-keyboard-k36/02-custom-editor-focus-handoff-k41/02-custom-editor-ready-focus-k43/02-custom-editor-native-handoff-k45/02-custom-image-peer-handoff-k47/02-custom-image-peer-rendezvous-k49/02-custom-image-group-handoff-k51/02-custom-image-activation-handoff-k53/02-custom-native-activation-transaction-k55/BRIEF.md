@@ -141,3 +141,10 @@ opening abstraction; custom-native-opening-retirement-k71 reviews it before k67.
 Storage and runtime consumers retain concrete ordering/fence/queue checks, while
 k62/k63 retain executor/native quiescence and physical command drain. This
 producer and its model do not adopt the protocol or earn automatic delivery.
+
+k73 now supplies conditional durable admission and bounded receiver recovery,
+with k74 reviewing it before k67. The composed abstraction includes Full Waiter
+reclamation alongside an armed Active, first receipt after unattached retirement,
+retained snapshots and late command-drain/history ordering. Concrete storage
+persists with k67, native quiescence with k62 and command confinement with k63;
+k57 retains real stream/queue and actual-companion binding/reload checks.

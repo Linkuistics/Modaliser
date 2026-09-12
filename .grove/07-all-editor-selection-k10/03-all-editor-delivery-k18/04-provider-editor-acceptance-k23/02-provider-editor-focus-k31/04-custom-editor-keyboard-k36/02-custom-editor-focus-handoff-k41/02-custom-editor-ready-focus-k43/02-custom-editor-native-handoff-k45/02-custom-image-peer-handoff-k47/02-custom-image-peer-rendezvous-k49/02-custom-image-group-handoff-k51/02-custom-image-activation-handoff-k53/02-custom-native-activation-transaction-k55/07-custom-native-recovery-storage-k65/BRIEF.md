@@ -97,12 +97,15 @@ is supplied by these conditional rules.
 Integration custom-native-opening-retirement-k72 verifies two connected gaps:
 Full-tuple recovery lacks receipt discharge after unattached retirement, and
 durable records cannot distinguish a same-peer waiter from the active owner.
-custom-native-admission-recovery-k73 precedes k67 and must cut its same-stem
-design review before storage consumption. It owns bounded receiver retention,
-durable admission/promotion and the attachment-commitment alternative, including
-composed model evidence. These are unresolved prerequisites, not accepted
-permanent refusal. k67 retains actual storage ordering/repair and explicit
+custom-native-admission-recovery-k73 defines durable Active/Waiter roles and
+atomic promotion, bounded receiver descriptors/history, retained-tuple snapshots
+and peer-issued opening tickets. Its composed model contests two-record recovery,
+first receipts after unattached retirement, stale eviction and a late old command
+drain overwriting newer history. custom-native-admission-recovery-k74 reviews
+that candidate before k67 consumes it. k67 retains actual storage ordering/repair and explicit
 cross-boot Partial validity; k57 retains real stream/callback/queue checks.
 k62/k63 boundaries are unchanged. The opening README now limits its evidence
 to the one-admitted-opening slice and identifies uncovered guards, physical
-slot reuse, peer-first closure and sampled actor attribution.
+slot reuse, peer-first closure and sampled actor attribution; the separate
+admission/receiver model adds the bounded composition without claiming a complete
+worker/wire model.
