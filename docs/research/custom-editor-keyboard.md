@@ -1,5 +1,12 @@
 # Custom image keyboard evidence
 
+Follow-up: [custom image command and focus boundary](custom-editor-command-boundary.md)
+records exact native command IDs and runtime viewType, reproduces the failure
+with native next-in-group, and rules out the tested immediate pre/post-navigation
+focus calls as reliable remedies. Inner readiness and target focus remain the
+live design question in `custom-editor-ready-focus-k43`; the k40 observations
+and their original attribution limits below are preserved.
+
 `custom-editor-keyboard-evidence-k40`, decomposed from
 `custom-editor-keyboard-k36`, 2026-09-12. The real image custom editor has a
 discriminating keyboard probe: **Space scrolls the 100% image**, and Shift-Space

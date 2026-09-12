@@ -67,6 +67,13 @@ controls passing. k36 remains live with k41 diagnosis/handoff design; see
 `docs/research/custom-editor-keyboard.md`. No custom waiver, production fix or
 host delivery is claimed. The owned k36 clone is stopped.
 
+k42 supplies exact command/provider attribution and reproduces the image gap
+with native next-in-group. The immediate pre/post-navigation focus experiments
+do not reliably repair it. k41 is now a node with completed command-boundary
+design k42 and live custom-editor-ready-focus-k43. No custom remedy is adopted;
+see `docs/research/custom-editor-command-boundary.md`. The owned k41 clone is
+stopped, and production source and host installations remain unchanged.
+
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
 text/notebook/custom-only restriction from the installed companion. Source

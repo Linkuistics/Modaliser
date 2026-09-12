@@ -70,3 +70,11 @@ evidence. `custom-editor-focus-handoff-k41` owns diagnosis and supported handoff
 design, including exact native controls and any subsequent implementation and
 acceptance work it identifies. k36 and k31 remain live; no acceptance waiver or
 notebook-remedy dependency is introduced.
+
+k42 records exact native command IDs and runtime image viewType, reproduces
+the gap with native next-in-group, and rejects the tested immediate pre/post-
+navigation focus calls as reliable remedies. k41 decomposes into that completed
+command-boundary design and live custom-editor-ready-focus-k43, which owns the
+remaining target/readiness/default-key question and handoff design. See
+`docs/research/custom-editor-command-boundary.md`. Production source remains
+unchanged, the owned k41 clone is stopped, and custom acceptance remains open.

@@ -1,0 +1,12 @@
+{
+  "name": "k41-observer", "publisher": "fixture", "version": "0.0.1",
+  "engines": { "vscode": "^1.136.0" }, "main": "./observer.cjs",
+  "activationEvents": ["*"],
+  "contributes": { "keybindings": [
+    {"key": "f7", "command": "fixture.k41.terminal"},
+    {"key": "f8", "command": "fixture.k41.next"},
+    {"key": "f9", "command": "fixture.k41.group"},
+    {"key": "f10", "command": "fixture.k41.previous"},
+    {"key": "f11", "command": "fixture.k41.keep"}
+  ]}
+}

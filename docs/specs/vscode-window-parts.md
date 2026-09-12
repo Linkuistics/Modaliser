@@ -201,6 +201,25 @@ decision does not waive Integrated Browser, custom-editor, other webview or
 VisualJJ keyboard-focus acceptance. Reopen cell-focus design for a new user
 requirement or a demonstrated need in an in-scope editor.
 
+**Custom image focus needs a boundary beyond command settlement.** Exact native
+next-in-group and actual-overlay controls can select the saved image while
+Space produces no scroll. An immediate extra group-focus call after navigation
+and a group-focus call before navigation both fail repeated hidden-image
+controls. Neither is an adopted handoff. Later explicit focus of the visible
+image can restore scrolling; that control is not automatic delivery. The
+[command-boundary evidence](../research/custom-editor-command-boundary.md)
+records runtime provider identity, command IDs, rejected experiments and limits.
+
+Any subsequent handoff stays inside the existing bounded editor-activation
+operation. It must carry the original peer/group/slot/name through every await,
+revalidate the selected target before another effect, and stop on focus loss,
+supersession, mismatch or error. Pending commands retain the worker until they
+settle. Selection events and the 100 ms API-progress window do not establish
+inner content readiness. A new readiness or native target observation must be
+paired with a demonstrated keyboard effect through the actual overlay before
+its focus action is adopted; no fixed content-load delay or unbounded retry is
+specified. This adds no wire method or custom-editor acceptance exception.
+
 ### 2. The wire protocol: one query, bounded notifications, and no command passthrough
 
 Newline-delimited JSON over a Unix-domain stream socket, one message per
@@ -1345,9 +1364,16 @@ Already-selected/reselected image cases pass, but three hidden-image overlay
 selections show no scroll effect despite correct selectors and no new terminal
 bytes. One selection after closing/reopening both tabs passes; recreation is not
 a proved remedy. Custom keyboard acceptance remains incomplete. The missing
-effect does not identify the key's destination, and palette query text does not
-prove the native control's dispatched command ID. Diagnose those boundaries
-before adopting a supported handoff; no custom-editor exception is granted.
+effect does not identify the key's destination, and that earlier palette query
+text does not prove its dispatched command ID. The
+[later command controls](../research/custom-editor-command-boundary.md) capture
+runtime `imagePreview.previewEditor` and exact native IDs: next-in-group can
+reproduce the failure, while later group focus restores scrolling. Neither an
+immediate completion-focus call nor focus before traversal consistently repairs
+it. Distinguish inner focus, readiness and default key behavior before adopting
+a handoff; no custom-editor exception is granted. Retain repeated hide/show,
+already-selected and recreated controls on the eventual implementation, with
+fresh terminal input and no intervening manual focus action.
 
 Native accessibility remains a candidate for focus targeting after selection;
 the companion's model remains the only listing source. Electron's documented
