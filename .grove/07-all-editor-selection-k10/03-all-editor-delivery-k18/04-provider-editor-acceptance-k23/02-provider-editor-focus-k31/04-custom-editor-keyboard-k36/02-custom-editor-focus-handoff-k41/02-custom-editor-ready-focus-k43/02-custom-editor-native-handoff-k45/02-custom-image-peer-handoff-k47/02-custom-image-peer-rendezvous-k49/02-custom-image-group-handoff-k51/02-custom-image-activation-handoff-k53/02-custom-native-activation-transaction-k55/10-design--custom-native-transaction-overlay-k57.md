@@ -14,12 +14,31 @@ lifetime evidence and k63 the old-command confinement/drain boundary, including
 their later review/integration when needed. Do not substitute the model's
 completion events for those concrete prerequisites.
 
+Consume k65's peer-retirement/storage contracts, k68's review and k69's
+integration, plus k70's reviewed pre-begin retirement and k67's later reviewed
+storage design. This leaf owns the
+actual-companion socket/process binding and extension-host reload in a surviving
+window that the headless peer fixture does not establish. Report that evidence
+back to k65's retained runtime completion condition; do not close that condition
+on the strength of the process/socket simulation.
+
 No runtime bridge, status UI, native resolver or keyboard effect is implemented
 or accepted by these contracts. The production wire still has five methods.
 Reuse k54's execution-context result; it does not itself prove the proposed
 in-process actor or completion mechanism.
 
 ## Done when
+- Exercise the normative identity-opening phase matrix at the companion/shared
+  native runtime seam: both deadlines, malformed/wrong/late replies, captures
+  and EOF on the same descriptor, crash before begin on either side of durable
+  reservation, and active/waiter/opening capacity with deferred commands.
+  Bind the actual extension host's listener/accepted socket without descriptor
+  transfer using Modaliser's intended in-process runtime. Reload the extension
+  host in a surviving Code window; omit the old terminal acknowledgement and
+  prove a later explicit selection can reclaim only its durably terminal entry.
+  Retain listener-close-while-host-live and unknown-observation controls.
+  Qualify any delayed reaping or unsupported identity capture; neither peer
+  exit nor reclaiming its receipt substitutes for k62 quiescence or k63 drain.
 - Build an isolated end-to-end experiment at the existing activation/host seams.
   Keep the saved selector with the actual companion activation and native calls
   with Modaliser. Bind every marker, offer, permit and receipt to its original

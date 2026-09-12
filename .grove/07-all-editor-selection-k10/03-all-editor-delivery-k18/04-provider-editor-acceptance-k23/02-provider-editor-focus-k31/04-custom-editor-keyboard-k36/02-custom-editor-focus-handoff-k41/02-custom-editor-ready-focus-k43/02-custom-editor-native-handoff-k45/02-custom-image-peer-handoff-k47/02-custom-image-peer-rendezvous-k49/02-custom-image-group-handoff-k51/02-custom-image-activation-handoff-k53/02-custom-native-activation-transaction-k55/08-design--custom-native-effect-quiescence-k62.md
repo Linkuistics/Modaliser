@@ -63,3 +63,11 @@ unlanded effect, extend the lifecycle model: its current certification cannot
 clear debt. Recheck truthful receipts and possible-work ownership, including
 mutation controls. Coordinate storage recovery with custom-native-recovery-storage-k65;
 no record reset is authorized by elapsed time or a model event.
+
+For executor predecessor observation, evaluate reuse of the candidate's same-boot
+positive-absence/different-birth predicate rather than inventing a second death
+classifier. Its peer challenge binds a remote socket owner and is not an
+executor registration mechanism. Establish the executor's host-owned capture,
+durable binding and exclusive-lease ordering separately; k69 does not claim the
+peer probe proves those. Justify any different lifetime primitive with evidence
+and reconcile both consumers. Reuse never certifies pending AX effects.

@@ -35,6 +35,16 @@ unresolved design prerequisites. The terminal sweep assumes valid durable
 records; it cannot repair their loss. Physical command confinement and native
 effect quiescence do not solve storage recovery.
 
+The opening also exposes a pre-begin reservation gap: storage may finish after
+expiry closed the stream, while the executor remains alive and no companion
+activation identity exists. The complete-tuple terminal receipt and recovery
+rules requiring predecessor exit do not define retirement of that record. The bounded
+design custom-native-opening-retirement-k70 must establish live retirement and
+crash recovery for this phase, followed by review before k67 consumes it.
+Retain the reservation meanwhile; neither silent deletion nor requiring an
+executor restart is an accepted final recovery policy. The opening phase table
+does not by itself complete this lifecycle. Neither ownership model covers it.
+
 A separate evidence task must check the confinement of already-dispatched
 workbench commands across peer replacement: a stale callback can be prevented
 locally, but an extension-host restart does not cancel a command already sent
@@ -190,11 +200,19 @@ observation failure and PID reuse; uncertain observations refuse recovery.
 A failed lease claim means the predecessor may still be alive. Do not terminate
 it to make progress.
 
+For executor predecessors, custom-native-effect-quiescence-k62 must evaluate
+reuse of the same-boot positive-absence/different-birth observation predicate
+below. The peer's socket challenge is not executor registration: host-owned
+executor capture, durable binding and lease ordering remain that task's proof
+obligations. Reuse is not yet established, and a different classifier needs an
+explicit evidence-backed rationale. Neither classifier proves AX quiescence.
+
 ### Durable record and ordering
 
 The host stores one active reservation and a bounded table of terminal replay
-entries. Reserve a replay slot before sending an initial request, including a
-same-peer waiter. For an admitted request, initially the durable reservation
+entries. Reserve a replay slot before sending the operation's `begin` frame,
+including a same-peer waiter; the identity-only opening precedes reservation.
+For an admitted request, initially the durable reservation
 contains the peer/executor/request and `awaiting-acceptance`;
 persist the complete tuple before sending `attached`. A crash before attachment
 cannot authorize navigation or native work.
@@ -286,6 +304,9 @@ or offer native work. Persisting the tuple and admitting it precede attachment.
 
 | Phase | Sender | Meaning |
 |---|---|---|
+| `identify` | Modaliser | Fresh post-capture nonce on a provisionally admitted stream; no activation or receipt obligation. |
+| `identified` | Companion | Echo that nonce and this peer's address; await begin within the opening deadline, without entering the worker. |
+| `begin` | Modaliser | Identity validated twice and replay capacity reserved durably; request tuple assignment, not navigation. |
 | `accepted` | Companion | Tuple assigned and selection tracked; no navigation or target AX work. |
 | `attached` | Modaliser | Complete tuple retained durably and admitted to companion navigation; no target AX work yet. |
 | `offer` | Companion | Navigation settled and selector/layout validated; marker descriptor offered. Owned accessibility preparation and subsequent inspection may begin. |
@@ -295,8 +316,8 @@ or offer native work. Persisting the tuple and admitting it precede attachment.
 | `settled` | Modaliser | Durable terminal receipt: native invocation retired, including any preparation. Outcome is focus-observed, refusal, cancelled, expiry, native-error or executor-lost. |
 | `done` | Companion | Its commands and outstanding handoff have settled and the activation is retired; no keyboard-delivery claim. |
 
-After the identity-only opening exchange, the normal image sequence is
-`accepted → attached → offer → ready → permit → settled → done`.
+The normal image sequence is
+`identify → identified → begin → accepted → attached → offer → ready → permit → settled → done`.
 Preparation is an internal native phase after offer, with no
 extra permission frame. Non-image selection ends with `done` after navigation,
 without an offer; the executor then persists its no-native-work terminal record
@@ -306,6 +327,11 @@ companion work remains peer-owned.
 
 | Receiver/state | Input | Behavior |
 |---|---|---|
+| Companion on an unopened native dialog | `identify` | Claim an available stream slot and echo once; if the two slots are occupied, close only this opening without touching active/waiting work. |
+| Executor awaiting identity | `identified` | Require the fresh nonce, original peer address, successful equal second capture and unexpired opening budget; only then reserve and send begin. |
+| Companion identified, awaiting begin | `begin` | Accept once on this same stream before its deadline; assign the tuple under existing active/waiting rules. |
+| Either side before begin | Wrong nonce/address, duplicate opening frame, begin before identified, malformed/oversize frame, or any other wrong-phase frame | Close this opening, log protocol refusal and release only its provisional ownership; never assign or revive an activation. |
+| Either side in the opening | EOF, cancellation, capture failure or opening expiry | Close and release provisional ownership; ignore late replies. Join pending local work and retain any persisted reservation under the unresolved pre-begin disposition below. |
 | Either live side, including before attachment | `cancel` | Cancel and drain; duplicates harmless. |
 | Executor awaiting acceptance | `accepted` | Retain tuple; attach only if still admitted and uncancelled. |
 | Companion awaiting attachment | `attached` | Navigate only if still current and uncancelled. |
@@ -317,7 +343,9 @@ companion work remains peer-owned.
 | Cancelled side | Matching late `attached`, `offer`, `ready`, `permit` | Consume without starting work. |
 | Retired tuple | Identical terminal duplicate | Acknowledge retained history only; never modify a successor. |
 
-There is at most one attachment, offer, ready, permit and focus attempt.
+The opening-specific close rules precede the general cancel/drain rules.
+There is at most one identify, identified, begin, attachment, offer, ready,
+permit and focus attempt per stream.
 Other wrong-phase or duplicate action-bearing frames cancel/drain the live
 dialog; late-frame and terminal-idempotence rules take precedence.
 A conflicting terminal receipt is refused. Cancellation before acceptance
@@ -327,7 +355,9 @@ to revive the selection.
 Frames are newline-delimited JSON, capped at 64 KiB of UTF-8 **bytes before
 decoding**. Reject oversize/malformed frames and bound queued delivery with
 backpressure; no unbounded callback queue. The legacy 5 s idle timeout applies
-only to legacy connections and incomplete initial frames. Accepted navigation
+only to legacy connections and incomplete initial frames. A completed identify
+starts the companion's separate opening deadline below; it does not leave an
+untimed identified stream. Accepted navigation
 may outlast it. Phase cancellation/expiry cannot time out a pending promise
 into settlement.
 
@@ -345,9 +375,12 @@ recent retired receipt. Every accepted dialog, including the waiter, consumes
 reserved recovery capacity; a retired waiter's capacity is released only through
 the terminal acknowledgement rules. If replacing a waiter cannot reclaim its
 slot, refuse another acceptance instead of accumulating streams or records.
+On an eligible explicit selection, first perform the bounded local terminal
+sweep below, then replay any remaining terminal entry for the selected original
+peer, then test capacity before opening. Busy/admission checks still prevent
+unrelated network sends. Replay never targets entries for unrelated peers.
 An unresolved terminal entry must be replayed before admitting another active
-invocation for that peer. Before capacity refusal, perform the bounded local
-terminal sweep below. Capacity still full then refuses a new peer locally;
+invocation for that peer. Capacity still full then refuses a new peer locally;
 it never evicts an unresolved entry or sends an unrecorded activation.
 The model uses a smaller capacity to exercise that refusal.
 
@@ -388,12 +421,31 @@ address to equal the original row's peer. Each capture requires successful
 process metadata and audit-token validation; failed captures close the stream.
 Only then reserve durable capacity with that binding and send the operation's
 `begin` frame on the same stream. Reserve still precedes begin.
-The identity exchange has a 200 ms transport budget and the existing byte cap;
-it creates no receipt obligation. Admission and the two-stream bound include
-these opening exchanges, so a busy unrelated selection cannot open one.
-Run the local terminal sweep and capacity preflight before opening this stream;
-hold provisional admission while identifying. Cancellation closes that opening
-without sending begin. No native work is possible before the durable reservation.
+The executor starts a 200 ms monotonic opening budget before the first capture;
+it must validate the reply, finish reservation and send begin before expiry.
+The companion independently starts a 200 ms deadline when it receives a complete
+identify and requires a complete begin before expiry. Neither timer resets on
+bytes or duplicate frames. These bound initiation and parked-stream ownership,
+not a blocked kernel or storage call; expiry prevents a later begin and joins
+any local pending work. Log identity mismatch, protocol refusal, transport loss,
+capture unavailability, cancellation, expiry or storage failure distinctly.
+No new refusal frame or receipt is introduced for an unstarted opening.
+
+On each side, native openings, active dialogs and accepted unattached waiters
+share a total limit of two live streams; opening-to-accepted transfers the same
+slot. A retired receipt is history, not a live stream. With active and waiter
+both present, the coordinator must retire/join the old unstarted waiter before
+opening its replacement. The companion refuses an excess identify without
+cancelling either existing dialog. Identifying alone never enqueues, supersedes
+or navigates. Admission prevents a busy unrelated selection from opening.
+Run the local terminal sweep, selected-peer replay and capacity preflight before
+opening; hold provisional admission while identifying. Cancellation closes the
+opening without begin. Crash/EOF after identified and before begin creates no
+companion activation. If reservation already persisted, retain it; closing the
+opening never silently deletes a durable obligation. Live retirement and crash
+recovery without an assigned activation identity remain the explicit k70
+prerequisite, distinct from the complete-tuple unarmed recovery table.
+No native work is possible before the durable reservation and later offer.
 
 The concrete candidate uses `LOCAL_PEERTOKEN`, `PROC_PIDTBSDINFO` and
 successful `proc_pidpath_audittoken` validation at capture. The challenge is
@@ -403,6 +455,12 @@ cooperating companion must own its listener/accepted sockets in its extension
 host and never transfer them to another process. This is a compatibility
 condition to check in the actual runtime, not authentication against arbitrary
 same-user programs.
+
+In the inspected XNU, an accepted socket inherits the listener's last-owner
+PID at creation; ownership updates apply to the socket used by that process.
+Thus capture before the challenge can observe the listener owner without
+waiting for a server response, under the no-transfer condition. See the
+[source basis](../research/custom-native-peer-retirement.md#source-basis-and-rejected-shortcut).
 
 On each later explicit selection, inspect the valid bounded store locally
 before deciding capacity. For every durably terminal, unacknowledged entry,
@@ -420,7 +478,12 @@ Birth metadata is captured kernel state, not an executable name or a timestamp
 received over the wire. The design needs the implication “different birth means
 the old process ended”; it does not require equal birth stamps to prove identity.
 An indistinguishable successor therefore retains conservatively. An exec in the
-same process can retain too. Zombies may remain until reaped. A socket unlink,
+same process can retain too: the kernel's exec branch preserves the start stamp.
+With the probe's process-info argument zero, zombies yield no birth metadata;
+a successful zero-signal check then classifies them as unknown, not matching
+birth. They remain until reaped. Timely reclamation therefore depends on the
+launcher reaping exited hosts, which k57 must observe rather than assume.
+A socket unlink,
 EOF, connection refusal, a new peer address, a marker change or a lost receipt
 acknowledgement supplies no retirement evidence.
 
@@ -436,8 +499,11 @@ read and one zero-signal check per unacknowledged terminal entry. No network
 request, process termination, directory-wide search or autonomous retry occurs.
 Known receipt acceptance remains an independent deletion reason. Revalidate
 entry identities under the journal's serialized mutation contract and persist
-the deletion batch before reusing capacity. A failed write retains the original
-entries and refuses with storage failure; a partial/failed observation never
+every nonempty deletion batch on that selection, even when capacity was not
+full, before replay or reusing capacity. An empty batch requires no deletion
+write. A failed write retains the original entries and refuses that selection
+with storage failure even if spare capacity existed; a partial/failed observation
+never
 becomes “the whole store is full of live peers.” This bounds initiated work, not
 kernel-call or disk latency.
 
@@ -461,7 +527,9 @@ The [headless controls](../research/custom-native-peer-retirement.md) establish
 the process/socket seam in one boot, including 24 successive exited processes.
 They do not drive an actual extension-host reload or establish that the proposed
 identity exchange is wired into the real dialog. The actual-runtime experiment
-must check that binding and a surviving-window host reload. Neither observation
+custom-native-transaction-overlay-k57 owns checking that binding and a
+surviving-window host reload, including listener ownership and no descriptor
+transfer. Neither observation
 certifies physical command drain or native quiescence.
 
 ## Accessibility preparation and target binding
@@ -565,7 +633,8 @@ ask Scheme to perform blocking storage under the evaluation lock. Native storage
 failure prevents issue, and cancellation while arming is observed at the fence.
 
 Scheme's substituted runtime tests policy only. Separate Swift tests of this
-same shared context inject inert stream EOF, blocked journal completion and
+same shared context inject both identity captures on the dialog-owned descriptor,
+inert stream EOF, blocked journal completion and
 blocked AX calls to verify direct cancellation and durable-arm-before-issue,
 including delayed Scheme reentry. These cross-facet orderings are not proved by
 a Scheme fake or either ownership model. Host registration tests must also
@@ -683,8 +752,36 @@ capacity exhaustion, old peer replacement, lost acknowledgements and explicit
 recovery. Include early settlement, late attachment/permit after cancellation,
 all recovery replies and navigation silent beyond the legacy idle timeout.
 
+Opening checks at the same companion/runtime seam must cover both actors'
+deadlines with a fake clock, begin before identified, a second identify,
+duplicate identified, wrong nonce/address, a reply after expiry, failed or
+unequal captures, and EOF between captures. Assert no activation, worker entry,
+marker or native write before begin/attachment/offer as appropriate. Exercise
+crash after identified both before and after reservation, delayed reservation
+past expiry, and cancellation while capture/storage is pending: close prevents
+begin, joins retain pending work, and durable unarmed records survive.
+With deferred active commands, fill active plus waiter and attempt a third
+identify; prove refusal preserves both and never grows the stream count.
+Retire/join the old waiter before its replacement opens; transfer the opening
+slot on acceptance and prove expiry releases a parked identified stream even
+if the executor disappears. Inject descriptor replacement/close between the
+lifetime and dialog facets; a successful first capture alone must not bind it.
+Check sweep-before-selected-peer-replay-before-capacity ordering with full and
+non-full temporary stores, empty/nonempty deletion batches and failed writes.
+These are separate required seam checks, not results of the headless echo
+fixture or either unchanged ownership model. k70 must supply and review the
+pre-begin retirement outcome before these crash/expiry checks can pass;
+durable mechanics remain k67.
+
 The actual-runtime experiment must use a newly owned TestAnyware clone and the
 actual companion activation and in-process Modaliser actor. Prove repeated
+socket/process binding to the actual extension host, including reload in a
+surviving Code window and a later explicit selection reclaiming its terminal
+receipt after a lost acknowledgement. Include listener loss while the host
+lives as a retain control; report peer retirement separately from k62 native
+quiescence and k63 physical command drain. k57 owns these runtime checks and
+must satisfy the actual-runtime condition inherited from k65 and retained by k55.
+Prove repeated
 hidden/shown, already-selected and recreated image delivery from fresh terminal
 input: trusted Space reaches the image, it scrolls, no terminal bytes appear and
 zoom stays unchanged. Preserve original bytes and separate native controls;
@@ -698,13 +795,25 @@ automatic observation/action work together. Adoption must reconcile the parent
 wire inventory and [companion-source decision](../adr/0026-vscode-parts-come-from-a-companion-extension.md),
 capability handling and fresh-version delivery. Apply the ADR three-part test
 at adoption to the cross-relaunch reservation and its refusal/recovery cost,
-the process-wide persistent preparation write, and the global admission gate.
+the process-wide persistent preparation write, the global admission gate, and
+socket-bound kernel process evidence for terminal reclamation.
 Rework existing records where those decisions belong; no new ADR is adopted
 for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
 
 ## Alternatives considered
 
+- **Age-bounded terminal eviction**, rejected: elapsed age proves neither
+  receipt acceptance nor exact peer retirement. Reconsider only with an
+  independently safe retirement condition; time alone never deletes obligations.
+- **Add kernel unique-ID/version observation**, not selected for this candidate:
+  the inspected process-info API exposes a stronger comparison key, but the
+  current one-way retirement predicate is sufficient for the tested exited-peer
+  cases and conservatively retains indistinguishable successors or same-process
+  exec. A unique ID alone does not make exec a process death; using a version
+  change as retirement would require a justified incarnation boundary and
+  fresh binding controls. Reopen if k57 shows the conservative retention prevents
+  required recovery; do not silently replace the checked birth/absence rule.
 - **Reclaim on a new address or socket disappearance**, rejected: a peer can
   close its listener and renew its address in the same process. The separate
   live-process control retains it. Process-bound local observations buy safe

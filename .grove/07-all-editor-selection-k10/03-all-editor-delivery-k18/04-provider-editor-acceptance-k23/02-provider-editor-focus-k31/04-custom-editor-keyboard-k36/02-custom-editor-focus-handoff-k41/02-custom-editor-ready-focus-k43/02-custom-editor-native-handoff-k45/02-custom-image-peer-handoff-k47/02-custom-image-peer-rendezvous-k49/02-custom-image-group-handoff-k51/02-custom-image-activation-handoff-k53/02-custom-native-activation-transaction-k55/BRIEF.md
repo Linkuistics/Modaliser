@@ -123,3 +123,15 @@ review required. Actual companion identity binding and surviving-window reload
 remain runtime checks; peer retirement certifies neither native-effect
 completion nor physical command drain. The k65 subtree remains ahead of
 k62/k63/k57, and no storage failure or permanent refusal has been waived.
+
+k69 repairs the identity-opening phase contract and explicitly assigns
+actual-companion process binding and surviving-window extension-host reload
+to k57. k65's headless evidence does not meet that runtime condition; this
+parent retains it through k57 after the conditional storage/lifetime contracts
+are reviewed. Storage design k67, native quiescence k62 and physical command
+drain k63 retain their independent boundaries.
+
+The narrow k69 review additionally identifies a reservation completing after
+pre-begin expiry with no activation tuple. custom-native-opening-retirement-k70
+and its required review precede k67; neither the opening tables nor the
+unchanged models establish retirement of that record.

@@ -11,10 +11,13 @@ its decisions and the current transaction spec. The conditional model's
 replacePeer event is not a concrete old-peer-lifetime witness.
 
 ## Done when
-- Define and verify positive evidence for retiring the exact old peer lifetime,
-  including extension-host reload in a surviving window, lost acknowledgements,
-  socket absence and PID reuse. An incoming replacement address alone is not
-  death evidence. Keep this distinct from k63's physical command drain.
+- Define and verify positive evidence for retiring the exact old peer lifetime
+  through source/headless controls, including the surviving-parent replacement
+  shape, lost acknowledgements, socket absence and PID reuse. Assign the actual
+  extension-host reload in a surviving window and companion binding checks to
+  k57 under k55; those checks remain required before runtime adoption.
+  An incoming replacement address alone is not death evidence. Keep this
+  distinct from k63's physical command drain.
 - Show how a later explicit selection can reclaim terminal entries for dead
   peers before capacity refusal, with bounded work and no unrelated network
   retries. Cover more than 16 successive replacements with lost receipts.
@@ -65,3 +68,20 @@ records, cross-boot behavior and actionable recovery with exact quiescence
 assumptions. It must cut its own same-stem producer review. The whole subtree
 precedes k62/k63/k57; all original completion conditions above remain live until
 both reviewed designs are delivered. No implementation planning is earned.
+
+Integration custom-native-peer-retirement-k69 assigns the actual-companion
+binding and surviving-window extension-host reload check to the downstream
+runtime experiment custom-native-transaction-overlay-k57. The first Done when
+bullet now separates this node's conditional process/socket design from that
+runtime acceptance. The latter is explicitly retained in k55 and k57 and must
+not be reported as delivered when this storage subtree completes. The reviewed
+conditional contract can feed k67/k62/k63 before the runtime experiment;
+at subtree close, preserve the outstanding k55/k57 pointer without adding a
+duplicate experiment or a dependency cycle.
+
+k69's one narrow review exposes a distinct pre-begin retirement gap.
+custom-native-opening-retirement-k70 precedes k67 and must cut its same-stem
+design review before storage consumption. It owns reservation retirement when
+expiry/storage completion or crash occurs without an assigned activation tuple;
+initialization and damaged-record mechanics remain k67. The candidate keeps
+this unresolved case explicit instead of claiming opening deadlines finish it.

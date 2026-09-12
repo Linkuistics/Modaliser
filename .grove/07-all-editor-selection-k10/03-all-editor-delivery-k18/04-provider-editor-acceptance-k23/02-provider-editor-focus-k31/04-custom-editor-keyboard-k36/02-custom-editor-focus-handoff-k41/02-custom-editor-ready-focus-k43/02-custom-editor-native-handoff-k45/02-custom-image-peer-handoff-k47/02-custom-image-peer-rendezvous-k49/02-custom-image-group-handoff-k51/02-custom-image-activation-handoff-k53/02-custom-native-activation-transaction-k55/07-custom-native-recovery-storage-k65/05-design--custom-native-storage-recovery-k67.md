@@ -8,6 +8,11 @@ unavailable executor storage without forgetting possibly issued native work.
 
 
 ## Context
+Consume custom-native-opening-retirement-k70 and its required design review
+before choosing the storage representation for pre-begin reservations. k69
+exposes a live expiry/storage-completion case with no companion activation
+identity; do not presume the complete-tuple terminal receipt solves it.
+
 Consume the parent k65 charter, the reviewed custom-native-peer-retirement-k66
 contract and the candidate native transaction spec. Its terminal sweep assumes a
 valid bounded store and does not repair lost or inconsistent records.

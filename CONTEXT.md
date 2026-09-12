@@ -800,10 +800,17 @@ PID does not. Distinct from the peer address used to route a receipt, and from
 native-effect quiescence or workbench command drain.
 
 **Terminal sweep** (native editor transaction) — the bounded local examination
-of durable terminal receipts before capacity refusal on an explicit selection.
+of durable terminal receipts before selected-peer replay and capacity refusal
+on an explicit selection.
 Only acknowledged receipts or receipts for positively ended peer processes can
 be reclaimed. Unknown observations retain entries. It sends no unrelated
 network retries and cannot release an active or uncertain native reservation.
+
+**Identity opening** (native editor transaction) — the bounded challenge and
+host-observed process binding on the eventual dialog, before a durable slot
+and begin. It shares the active/waiting stream limit but creates no activation
+or receipt obligation itself. Distinct from attachment and native permission;
+its phase and failure rules belong to the candidate transaction spec.
 
 **Executor instance** (native editor transaction) — one Modaliser lifetime
 participating in the candidate native handoff, with native execution kept

@@ -21,6 +21,11 @@ The proposed binding therefore captures kernel identity, generates a fresh
 challenge, checks its response, then captures and compares identity again.
 The server must own its sockets without transferring them. See
 [the socket implementation](https://github.com/apple-oss-distributions/xnu/blob/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/uipc_usrreq.c).
+The accepted socket inherits the listener's last-owner PID in
+[socket creation](https://github.com/apple-oss-distributions/xnu/blob/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/uipc_socket2.c);
+[owner updates](https://github.com/apple-oss-distributions/xnu/blob/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/uipc_socket.c)
+write the socket used by the calling process. Under the no-transfer condition,
+the first capture need not wait for a response to observe the listener owner.
 The headless server uses Node's ordinary Unix-domain socket listener, as the
 companion does; it asserts the captured PID equals its owned child PID.
 
@@ -37,7 +42,8 @@ metadata, initialized on process creation; an exec can retain it. The detector
 only needs unequal stamps at the same PID to exclude the old process. It does
 not assume stamps are globally unique, so equal stamps conservatively retain.
 See [process creation](https://github.com/apple-oss-distributions/xnu/blob/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/kern_fork.c)
-and the process-info source above.
+whose `in_exec` branch copies the parent's start stamp, and the process-info
+source above. The copy is in `kern_fork.c`, not `kern_exec.c`.
 
 For an already bound **positive PID**, the inspected zero-signal path returns
 `ESRCH` when neither a live process nor a zombie occupies it, returns denied
@@ -46,8 +52,18 @@ absence observation without requiring PID non-reuse: a reused PID either has a
 different birth or is conservatively retained. It supplies no native-effect
 completion. See the
 [signal implementation](https://github.com/apple-oss-distributions/xnu/blob/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/kern_sig.c).
-The similarly named audit-token signal function was not used: its inspected
-implementation rejects signal zero.
+The similarly named audit-token signal function was not used:
+[`psignal_by_audit_token` in proc_info.c](https://github.com/apple-oss-distributions/xnu/blob/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/bsd/kern/proc_info.c#L3564-L3575),
+reached through `proc_signal_with_audittoken`, rejects signal zero.
+
+The probe passes argument zero to `PROC_PIDTBSDINFO`, so its birth read excludes
+zombies. A zombie's successful zero-signal check combined with that unavailable
+birth read classifies as unknown and retains the entry. This is a source-derived
+case, not a native zombie trial. Reclamation after exit depends on reaping;
+the owned fixture reaps promptly, while actual extension-host reaping still
+needs observation. The same process-info source exposes unique-ID and version
+queries; the candidate's [alternatives](../specs/vscode-native-editor-transaction.md#alternatives-considered)
+record why they do not replace the tested conservative predicate here.
 
 Local source fallback read the companion's `activate`/teardown and socket
 `createServer`, plus the two existing ownership models and their verifiers.
@@ -87,6 +103,7 @@ isolates the retirement predicate.
 | Listener closed and pathname absent, child still alive | Retain in all 24 trials. |
 | New address in the same child process | Same kernel identity; retain the old entry in all 24 trials. |
 | Child exited and reaped | Positive absence; eligible for reclamation in all 24 trials. |
+| Zombie, not yet reaped | Source-derived unknown/retain; not exercised by this native fixture. |
 | Later explicit selection | Local sweep removes the prior ended peer before reserving the next slot. |
 | Full table of 16 captured, exited processes | Examine 16 entries and retain none. |
 | Current live PID paired with a prior real birth stamp | Detect the mismatch in 23 constructed PID-reuse controls. |
@@ -105,6 +122,11 @@ PID reuse was constructed at the observation seam; this short run did not
 exhaust the OS PID namespace. Permission failures were injected classifier
 inputs, not an experiment changing host permissions. The “retain” result is
 conservative, not a universal proof that the original program still executes.
+No real `EPERM` was produced. The 16-entry native pass contains only processes
+already exited and reaped; it is not a mixed live/ended/unknown sweep. Each
+successive replacement examines at most one prior entry. Mixed retention is
+checked only in the capacity-two lifecycle model, including
+`unknownProbeRetainsFullTableTest`, not in a native full-capacity pass.
 The table and its terminal status are in-memory fixtures, not a durable-store
 implementation. The complete nonce/address vocabulary, boot guard and
 pre-reservation ordering still need the actual runtime's framing/seam checks.
@@ -134,16 +156,22 @@ successful durable mutation; disk failure is outside this slice.
 
 ## Remaining design and runtime obligations
 
-The existing runtime seam must test identity negotiation before reservation,
-late or wrong nonce/address replies, EOF between captures, a crash before
-begin/attachment, simultaneous active/waiting openings, and release of a
-cancelled unstarted opening. None of those complete wire/queue compositions
-is supplied by the two ownership models.
+The normative [Validation contract](../specs/vscode-native-editor-transaction.md#validation-and-adoption-boundary)
+owns the opening phase/deadline, descriptor-capture and active/waiting stream
+checks, including crashes around reservation and the sweep/replay ordering.
+These are required future checks, not results of the echo fixture. Neither
+ownership model supplies those complete wire/queue compositions or disk failures.
+In particular, expiry can precede completion of reservation storage while no
+companion activation identity exists. Live retirement and crash recovery for
+that record require the separate custom-native-opening-retirement-k70 design
+and review before k67; the headless binding run establishes neither.
 
 Actual-companion checks must bind the extension host in Modaliser's intended
 runtime and exercise host reload in a surviving Code window. The headless
 parent/child control illustrates that lifetime shape, but does not perform that
-reload. Old workbench commands can still affect a surviving window after peer
+reload. The live experiment custom-native-transaction-overlay-k57 owns those
+checks and the corresponding k65/k55 runtime condition. Old workbench commands
+can still affect a surviving window after peer
 death; reclamation never certifies their drain.
 
 First initialization, missing/corrupt/unavailable records, atomic persisted

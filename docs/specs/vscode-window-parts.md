@@ -303,9 +303,16 @@ be used in the automatic-overlay experiment before that evidence lands. The
 candidate now defines a socket-bound peer-process witness and a bounded local
 terminal sweep before capacity refusal, with separate
 [headless controls](../research/custom-native-peer-retirement.md).
-That design still requires review and actual-runtime binding checks.
+Its [identity opening](vscode-native-editor-transaction.md#dialog-and-recovery-surface)
+has explicit phase/refusal rules and independent deadlines on both sides,
+within the active/waiting two-stream limit. The candidate still requires
+actual-runtime binding and surviving-window extension-host reload checks,
+owned by custom-native-transaction-overlay-k57.
 First-use/corrupt-storage recovery remains an unresolved design prerequisite;
-the sweep assumes valid durable records and cannot repair missing obligations.
+pre-begin reservation retirement without a companion activation identity is
+also unresolved and assigned to custom-native-opening-retirement-k70 before
+storage design consumption.
+The sweep assumes valid durable records and cannot repair missing obligations.
 The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does
 not claim those remaining evidence questions are solved. Its companion activation retains
@@ -1550,8 +1557,9 @@ and supplies no image-focus acceptance or transport/lifecycle guarantee.
 
 The [transaction design](vscode-native-editor-transaction.md) adds per-peer worker
 and executor-lifecycle abstractions and an explicit runtime adoption boundary.
-Their checks exclude the composition of admission, attachment-gated waiting
-and replay capacity; separate companion/runtime tests must cover that queue.
+Their checks exclude the identity-only opening and composition of admission,
+attachment-gated waiting and replay capacity; separate companion/runtime tests
+must cover that queue.
 They do not implement the dialog, establish native correspondence,
 measure the trial budget, prove workbench-command confinement or establish
 OS quiescence. Actual-overlay acceptance must exercise cancellation and lost
@@ -1570,11 +1578,21 @@ native experiment. Review the request-time terminal sweep and kernel-bound peer
 evidence as well; resolve the separate storage-recovery design. The headless
 process/socket probe covers 24 successive exited peers with lost acknowledgements
 and conservative socket-absence handling. It does not drive an extension-host
-reload in a surviving Code window or exercise durable storage. The lifecycle
+reload in a surviving Code window or exercise durable storage. The runtime
+experiment custom-native-transaction-overlay-k57 owns the actual host-binding
+and reload checks. The native full-table pass used only exited/reaped processes;
+mixed live/ended/unknown capacity is model evidence only. The lifecycle
 model separately checks 20 lost-receipt replacements, unknown observations and
 retention of pending native effects after peer death.
 Swift seam tests must cover shared native EOF cancellation, durable
 arming before issue and runtime uninstall joining independently of Scheme fakes.
+They must also cover both identity captures on the dialog-owned descriptor,
+the opening phase/deadline matrix, and sweep-before-selected-peer-replay
+ordering from the candidate's Validation section. Nonempty sweep deletions
+persist even with spare capacity; failure refuses the selection. The models
+abstract successful storage and do not establish those failure semantics.
+Pre-begin expiry after reservation storage completes also needs k70's reviewed
+retirement representation; complete-tuple recovery cannot be presumed to cover it.
 Fresh native route checks do not observe a late change to the active public
 group; command-confinement evidence must cover that surviving-window case.
 Cold-tree accessibility preparation is an owned, journaled write after the offer and
