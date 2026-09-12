@@ -1,0 +1,51 @@
+# custom-native-storage-epochs-k83
+
+
+## Goal
+Design routine boot rollover first, then actionable missing/corrupt/unavailable
+store recovery using the reviewed enrollment/publication mechanism, without
+forgetting possible native work or accepting perpetual selection refusal.
+
+
+
+## Context
+Consume k80/k81 and the enrollment design k82 with its required review and any
+integration. The k77 brief retains the full original completion contract. Live
+seal resolution now covers a surviving owner's uncertain writes; its volatile
+descriptor neither persists a repair transaction nor proves cross-boot safety.
+
+## Done when
+- Supply an automatic routine startup route for intact empty, LocalRetired-only
+  and Partial-containing earlier-boot stores under explicit freshness/durability
+  or quiescence premises. Preserve Partial until justified; exercise lost Bind
+  and lost promotion before escaped attachment. Do not infer no-send from an
+  older phase or treat every reboot as a repair incident. If an automatic path
+  cannot be justified, state its exact user cost and resolve the adoption gap.
+- Define old Full/Armed and unacknowledged Receipt handling, including positive
+  cross-boot completion/discharge evidence that the same-boot peer witness does
+  not supply. Exercise interrupted rollover with obligations preserved. Establish
+  or refuse cross-power-loss release inference explicitly on the deployed
+  persistence boundary; process-crash tests are not that evidence.
+- Give concrete user-visible retry/repair steps for inaccessible storage, failed
+  waiter/receipt deletion, revision exhaustion, missing/all-marker-loss state,
+  corruption and records that cannot use routine rollover. State the recovery
+  actor, runtime exclusion and exact native-effect/workbench-drain assumptions;
+  coordinate k62/k63 without assuming their unestablished result classes.
+- Preserve data until a justified epoch transition. Specify repair publication,
+  interrupted repair, failure during repair and obsolete repair-callback rejection.
+  Neither blind deletion/reset, stale backup restoration, process-exit-only AX
+  certification nor endless retry is a complete recovery procedure.
+- Verify changed ownership/recovery rules with temporary-storage and bounded
+  model controls, clearly separating source, process, filesystem and actual
+  platform evidence. No request to reboot or modify the human's environment.
+- Reconcile storage, transaction and parent specs, glossary and model scope.
+  Cut a same-stem design review of the completed contract before k62/k63/k57
+  consume it. At node close audit every k77/k67/k65 criterion and retain actual
+  companion binding/reload, native completion, command confinement and keyboard
+  acceptance under k55/k57; do not create a duplicate runtime experiment or
+  dependency cycle. No shipping bridge, installation, waiver or planning.
+
+## Notes
+All original k77 obligations remain binding in its brief. Enrollment/format
+controls are k82's; this child's deliverable is the complete epoch and recovery
+policy, including its availability cost and exact conditions for release.

@@ -135,8 +135,11 @@ A pending operation holds its provisional capacity/role or existing ownership
 until its native writer has joined and its outcome is known. Expiry disables
 sends immediately but does not cancel a SQLite operation into nonexistence.
 No later write, retirement, snapshot-for-begin or promotion overtakes it.
-Capacity is the union of committed positions and pending claims by original key:
-a Reserve committed before result delivery still holds one position, not two.
+Capacity is the union of committed positions and unresolved operations' positions
+by original key. A Reserve committed before result delivery holds one position,
+not two; a deletion committed without a known result still holds its original
+position until resolution publishes. The serial-owner guard also prevents any
+other mutation or allocation from overtaking that uncertainty.
 
 | Observation after joining the writer | Disposition |
 |---|---|
@@ -156,15 +159,67 @@ must distinguish certified pre-mutation refusal from uncertainty as above;
 never clear ownership for a generic storage/validation exception that could
 instead describe damaged existing state.
 
-For a live ambiguous outcome, reopen under the same exclusive lease, letting
-SQLite finish recovery. Compare with the complete expected before and after
-images, including their revisions. If exactly one matches, perform a successful
-same-image commit with a new revision before publishing the classification.
-This seals the observed state; it never replays the original operation or sends
-anything. If neither matches, or the seal fails or is itself ambiguous, retain
-the reservation for storage recovery. A further resolution attempt must account
-for a possibly committed seal as well; an unexpected newer revision cannot be
-silently accepted. The experimental resolver checks one successful seal only.
+### Resolving an uncertain operation and its seals
+
+The live native owner marks the original operation attempted before calling the
+writer. An exception makes cancellation sticky before reporting it; the original
+operation can never be issued again. This includes a failed rollback: even if
+closing the connection later restores the old image, that observation does not
+retroactively turn the failed call into a certified no-commit result.
+
+Retain the immutable original before/after pair, opening key and capacity claim.
+Resolution additionally holds the original outcome once classified, and at most
+one current seal's complete before/after pair. A **resolution seal** commits the
+observed obligation image unchanged at the next revision; it does not replay the
+original transition, issue a send, or supply a native retirement certificate.
+The pairs are bounded images, not an accumulating retry history. Complete
+allocation bounds remain part of the enrollment contract.
+
+Each explicit recovery attempt joins the previous connection and performs at
+most one new seal, under the same exclusive runtime lease and the same-boot
+premises for an intact store. It reopens through SQLite recovery before comparing:
+
+| Retained state | Permitted observation and next step |
+|---|---|
+| No seal attempted yet | Require the exact original before or after image, including revision, epoch, boot and all records. Save `no-commit` or `committed` for the original operation. |
+| Current seal outcome ambiguous | Require that seal's exact before or after image. Preserve the original operation's saved outcome regardless of which seal image is found. |
+| Current seal known not committed | Require only that seal's before image. Its after image is unexpected state, even if it has the next revision and a valid digest. |
+| No permitted match, unreadable or invalid state | Retain the operation and cancellation; hand off to storage repair. Do not accept an arbitrary newer revision, older valid backup or matching record subset. |
+
+Before issuing the next seal, replace the current seal descriptor with its full
+expected before/after pair. Only a successful native COMMIT and joined writer
+publish the original classification and clear this operation's pending claim.
+A known no-commit seal narrows its permitted result to the before image. An
+exception retains both possibilities until a later attempt compares them; neither
+case releases the owner. Check the incremented revision before any mutation.
+Exhaustion retains the record for a justified epoch transition; it never wraps or
+publishes an image the reader would reject.
+
+For example, an uncommitted Bind leaves Partial at revision 7. A seal that commits
+at revision 8 but loses its result is resolved from its own 7/8 pair. A successful
+seal at revision 9 still reports **Bind did not commit**, leaves Partial intact,
+and leaves the opening cancelled. It cannot reinterpret the seal's commit as
+Bind, recreate Full, or revive attachment. Promotion and deletion use the same
+rule with their original role/position changes.
+
+A failed attempt ends with storage recovery pending; it does not schedule a
+background retry. Once writable storage is restored, the next explicit recovery
+attempt compares the retained pair and tries one seal. Tell the caller that
+selection remains paused while recovery is pending. After successful resolution,
+normal original-key retirement/reclamation may proceed and a new explicit
+selection may be admitted. Recurring I/O failure, invalid state or revision
+exhaustion uses the separately required repair procedure; retrying forever is
+not that procedure.
+
+Result notifications carry the runtime lifetime, opening key and expected
+operation/revision, including the current seal revision for a seal. They report
+the native owner's saved state, and cannot perform another commit or clear a
+newer pending operation. The temporary experiment's calls are synchronous; actual
+queued callback rejection remains a runtime check. If the owner dies, the live
+resolution descriptor is lost: a successor establishes exclusion, joins SQLite
+recovery and consumes the durable obligation image under the existing recovery
+rules. It cannot fabricate the original outcome or continue the old dialog from
+that image. Earlier-boot and replaced/damaged state remain outside this route.
 
 SQLite can roll back a whole transaction for some errors and leave it active for
 others. Its [transaction error rules](https://www.sqlite.org/lang_transaction.html)
@@ -228,6 +283,14 @@ at named SQL boundaries. Same-boot process termination, simulated callbacks,
 SQLite READONLY/FULL errors and malformed records are separate controls. Native
 leases, witnesses, cancellation sources and transport delivery remain abstract;
 the actual companion/runtime must test them at its existing inert seam.
+
+The experiment now contests repeated uncertain seals, failed rollback/COMMIT,
+sticky cancellation, the no-replay guard, revision exhaustion and capacity held
+through uncertain deletion. Its rollback and COMMIT failures use SQLite's SQL
+authorizer, and its read-only failure uses SQLite query-only mode. They are real
+SQL errors on temporary files, not filesystem flush or device-failure injections.
+The repeated-seal descriptor and writer join are live same-process state; they
+are not a durable repair protocol or an implemented runtime lease.
 
 The existing admission/receiver abstraction retains its atomic-commit premise.
 It is rerun unchanged; it is neither composed with the storage experiment nor

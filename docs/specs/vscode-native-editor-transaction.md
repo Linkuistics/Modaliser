@@ -33,6 +33,10 @@ It requires integration into the actual companion/runtime.
 The [intact-store persistence candidate](vscode-native-editor-storage.md) specifies
 bounded SQLite image commits, expected-key/revision replacement, same-boot writer
 recovery and failure classification, with separate temporary-storage controls.
+Live recovery retains each uncertain seal's own image pair and the original
+operation's outcome; it never replays that operation or releases an uncertain
+deletion's capacity. This does not establish the exclusive runtime lease or
+restart/epoch repair.
 Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
 recovery remain unresolved design prerequisites. The terminal sweep assumes
 valid durable records; it cannot repair their loss. Physical command confinement and native

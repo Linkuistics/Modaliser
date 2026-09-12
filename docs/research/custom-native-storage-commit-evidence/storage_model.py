@@ -143,7 +143,11 @@ def configure(db: sqlite3.Connection) -> None:
         "max_page_count=1024",
     ):
         db.execute(f"PRAGMA {setting}").close()
-    for name, expected in (("journal_mode", "delete"), ("synchronous", 3), ("fullfsync", 1)):
+    for name, expected in (
+        ("journal_mode", "delete"),
+        ("synchronous", 3),
+        ("fullfsync", 1),
+    ):
         if db.execute(f"PRAGMA {name}").fetchone()[0] != expected:
             raise InvalidStore(f"unsupported {name}")
 
@@ -184,7 +188,10 @@ class Store:
         ):
             raise InvalidStore("missing, redirected or oversized database")
         db = sqlite3.connect(
-            self.path.resolve().as_uri() + "?mode=rw", uri=True, isolation_level=None, timeout=0
+            self.path.resolve().as_uri() + "?mode=rw",
+            uri=True,
+            isolation_level=None,
+            timeout=0,
         )
         try:
             configure(db)
@@ -231,6 +238,7 @@ class Store:
             raise Refused("foreign epoch or proposed revision")
         image = encode(new)
         revision = old.revision + 1
+        replace(new, revision=revision).validate()
         digest = checksum(old.epoch, old.boot, revision, image)
         db = self.connect()
         attempted_commit = False
@@ -281,7 +289,13 @@ class Pending:
     old: Snapshot
     new: Snapshot
     key: str
-    reservation: bool = False
+
+
+@dataclass(frozen=True)
+class Resolution:
+    outcome: str  # The original operation; seal commits never change this answer.
+    before: Snapshot
+    after: Snapshot | None  # None when the current seal is known not to have committed.
 
 
 class Runtime:
@@ -290,6 +304,8 @@ class Runtime:
     def __init__(self, store: Store, *, recovering: bool = False) -> None:
         self.store = store
         self.pending: Pending | None = None
+        self.attempted = False
+        self.resolution: Resolution | None = None
         self.stopped: set[str] = set()
         self.contacts: list[str] = []  # Simulated identify attempts, never sockets.
         self.attached: set[str] = set()  # Simulated commitment to the attachment buffer.
@@ -302,12 +318,10 @@ class Runtime:
 
     def held(self) -> int:
         snapshot, pending = self.store.read(), self.pending
-        provisional = (
-            pending is not None
-            and pending.reservation
-            and not any(r.key == pending.key for r in snapshot.slots)
+        unresolved_position = pending is not None and not any(
+            r.key == pending.key for r in snapshot.slots
         )
-        return sum(bool(r.key) for r in snapshot.slots) + int(provisional)
+        return sum(bool(r.key) for r in snapshot.slots) + int(unresolved_position)
 
     def claim(self, key: str, peer: str, *, ballast: str = "") -> None:
         s = self.idle()
@@ -328,7 +342,8 @@ class Runtime:
             owner="fixture-executor",
             detail=ballast,
         )
-        self.pending = Pending(s, s.put(index, record), key, True)
+        self.pending = Pending(s, s.put(index, record), key)
+        self.attempted = False
         self.contacts.append(key)
 
     def stop(self, key: str) -> None:
@@ -374,6 +389,7 @@ class Runtime:
         new = s.put(index, r)
         new.validate()
         self.pending = Pending(s, new, key)
+        self.attempted = False
 
     def finish(
         self,
@@ -387,28 +403,47 @@ class Runtime:
         p = self.pending
         if p is None:
             raise Refused("no owned write")
-        result = self.store.commit(
-            p.old, p.new, fail=fail, disk_full=disk_full, checkpoint=checkpoint
-        )
-        self.pending = None
-        return result
+        if self.attempted:
+            raise Refused("original write already attempted; resolve without replay")
+        self.attempted = True
+        try:
+            result = self.store.commit(
+                p.old, p.new, fail=fail, disk_full=disk_full, checkpoint=checkpoint
+            )
+            self.pending = None
+            return result
+        finally:
+            if self.pending is not None:
+                self.stop(p.key)
 
     def resolve(self) -> str:
         """After synchronous writer join, classify and seal; never reissue the operation."""
         p = self.pending
-        if p is None:
+        if p is None or not self.attempted:
             raise Refused("no unresolved write")
         self.stop(p.key)
         observed = self.store.read()
-        if observed == p.old:
+        resolution = self.resolution
+        if resolution is not None:
+            if observed not in (resolution.before, resolution.after):
+                raise InvalidStore("neither current seal before nor current seal after image")
+            result = resolution.outcome
+        elif observed == p.old:
             result = "no-commit"
         elif observed == replace(p.new, revision=p.old.revision + 1):
             result = "committed"
         else:
             raise InvalidStore("neither complete before nor complete after image")
+        # Save the next seal's complete candidate pair BEFORE it can commit.
+        # This replaces the preceding seal, never the immutable original Pending.
+        self.resolution = Resolution(
+            result, observed, replace(observed, revision=observed.revision + 1)
+        )
         if self.store.commit(observed, observed) != "committed":
+            self.resolution = replace(self.resolution, after=None)
             raise InvalidStore("could not durably seal recovered image")
         self.pending = None
+        self.resolution = None
         return result
 
     def attach(self, key: str) -> None:

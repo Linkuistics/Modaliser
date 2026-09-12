@@ -5,15 +5,15 @@
   "sqlite": "3.53.4",
   "sqlite_source_id": "2026-07-24 19:02:57 bf7c7f30031888f4e796e429ab3978879485813aaca6f641c7b33e4e09459bcc",
   "subjects_before": {
-    "storage_model.py": "2b649bfed3972afd81da555cf7ef0a759611cd3c4b47bee8a3edff118fa6eec8",
-    "test_storage.py": "3ad22cf3ef6811f7933ca338bb82483ede595a245f5ad0f66af3b3679d9ce824",
-    "verify_storage.py": "a6d7e064ea38dd7fa8441f4f31813cf1897845f2cbe19322fc4965746613c23a",
+    "storage_model.py": "6a0f0d2113bd71e83fe5c651527bebf097c2c952415296b652003b6409521c53",
+    "test_storage.py": "7916ec7d0be111694d60725dacc7a5f943a68d8e3443894906405333382a6bec",
+    "verify_storage.py": "5017d74c7b50e658a1cb2bbeaad574d27f3e4f99b6f9382bf67e2f723868a4c6",
     "pyrightconfig.json": "74ef2c46a96592b65c9942e21ae43f3c5a4ab86722a9aebd23bb5f62ec4c4a77"
   },
   "subjects_after": {
-    "storage_model.py": "2b649bfed3972afd81da555cf7ef0a759611cd3c4b47bee8a3edff118fa6eec8",
-    "test_storage.py": "3ad22cf3ef6811f7933ca338bb82483ede595a245f5ad0f66af3b3679d9ce824",
-    "verify_storage.py": "a6d7e064ea38dd7fa8441f4f31813cf1897845f2cbe19322fc4965746613c23a",
+    "storage_model.py": "6a0f0d2113bd71e83fe5c651527bebf097c2c952415296b652003b6409521c53",
+    "test_storage.py": "7916ec7d0be111694d60725dacc7a5f943a68d8e3443894906405333382a6bec",
+    "verify_storage.py": "5017d74c7b50e658a1cb2bbeaad574d27f3e4f99b6f9382bf67e2f723868a4c6",
     "pyrightconfig.json": "74ef2c46a96592b65c9942e21ae43f3c5a4ab86722a9aebd23bb5f62ec4c4a77"
   },
   "tests": {
@@ -64,86 +64,167 @@
     "test_verifier_rejects_unrelated_failure[assert 0 == (0 + 1)\\ntest_storage.py:123:-True]": "passed",
     "test_verifier_rejects_unrelated_failure[assert 0 == (0 + 1)\\ntest_storage.py:122:-False]": "passed",
     "test_verifier_rejects_unrelated_failure[assert child.returncode == -9\\ntest_storage.py:123:-False]": "passed",
-    "test_verifier_rejects_unrelated_failure[assert 0 == (0 + 1)-False]": "passed"
+    "test_verifier_rejects_unrelated_failure[assert 0 == (0 + 1)-False]": "passed",
+    "test_seal_chain_preserves_original_outcome[updated]": "passed",
+    "test_seal_chain_preserves_original_outcome[committed]": "passed",
+    "test_uncertain_original_cannot_be_finished_again": "passed",
+    "test_revision_exhaustion_does_not_publish_unreadable_image": "passed",
+    "test_readonly_seal_retains_capacity_until_explicit_retry[updated]": "passed",
+    "test_readonly_seal_retains_capacity_until_explicit_retry[committed]": "passed",
+    "test_failed_rollback_or_commit_remains_uncertain[readonly-original]": "passed",
+    "test_failed_rollback_or_commit_remains_uncertain[readonly-seal]": "passed",
+    "test_failed_rollback_or_commit_remains_uncertain[commit-denied-original]": "passed",
+    "test_failed_rollback_or_commit_remains_uncertain[commit-denied-seal]": "passed",
+    "test_retry_rejects_images_outside_current_seal[old]": "passed",
+    "test_retry_rejects_images_outside_current_seal[future]": "passed",
+    "test_retry_rejects_images_outside_current_seal[payload]": "passed",
+    "test_known_rolled_back_seal_rejects_after_image": "passed",
+    "test_uncertain_reserve_holds_provisional_capacity_through_seals": "passed",
+    "test_unattempted_or_completed_write_cannot_be_resolved": "passed",
+    "test_lost_seal_result_is_resolved_from_current_pair": "passed",
+    "test_sealed_promotion_retains_exact_role_and_send_fence[updated]": "passed",
+    "test_sealed_promotion_retains_exact_role_and_send_fence[committed]": "passed",
+    "test_uncertain_deletion_holds_position_until_sealed[updated]": "passed",
+    "test_uncertain_deletion_holds_position_until_sealed[committed]": "passed"
   },
   "mutations": [
     {
+      "mutation": "uncertain-delete-releases-capacity",
+      "target": "test_uncertain_deletion_holds_position_until_sealed[committed]",
+      "failure_line": 721,
+      "observed": "assert 0 == 1\n +  where 0 = held()\n +    where held = <storage_model.Runtime object at <address>>.held\ntest_storage.py:721:"
+    },
+    {
+      "mutation": "forget-current-seal",
+      "target": "test_lost_seal_result_is_resolved_from_current_pair",
+      "failure_line": 683,
+      "observed": "AssertionError: assert None == 'no-commit'\ntest_storage.py:683:"
+    },
+    {
+      "mutation": "seal-overwrites-original-outcome",
+      "target": "test_seal_chain_preserves_original_outcome[updated]",
+      "failure_line": 502,
+      "observed": "AssertionError: assert 'committed' == 'no-commit'\n  \n  - no-commit\n  + committed\ntest_storage.py:502:"
+    },
+    {
+      "mutation": "replay-uncertain-original",
+      "target": "test_uncertain_original_cannot_be_finished_again",
+      "failure_line": 513,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:513:"
+    },
+    {
+      "mutation": "uncertainty-does-not-cancel",
+      "target": "test_uncertain_original_cannot_be_finished_again",
+      "failure_line": 510,
+      "observed": "AssertionError: assert 'a' in set()\n +  where set() = <storage_model.Runtime object at <address>>.stopped\ntest_storage.py:510:"
+    },
+    {
+      "mutation": "release-on-failed-seal",
+      "target": "test_readonly_seal_retains_capacity_until_explicit_retry[updated]",
+      "failure_line": 562,
+      "observed": "assert None is not None\n +  where None = <storage_model.Runtime object at <address>>.pending\ntest_storage.py:562:"
+    },
+    {
+      "mutation": "accept-unrelated-seal-revision",
+      "target": "test_retry_rejects_images_outside_current_seal[future]",
+      "failure_line": 618,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.InvalidStore'>\ntest_storage.py:618:"
+    },
+    {
+      "mutation": "forget-known-seal-rollback",
+      "target": "test_known_rolled_back_seal_rejects_after_image",
+      "failure_line": 632,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.InvalidStore'>\ntest_storage.py:632:"
+    },
+    {
+      "mutation": "failed-rollback-is-no-commit",
+      "target": "test_failed_rollback_or_commit_remains_uncertain[readonly-original]",
+      "failure_line": 588,
+      "observed": "Failed: DID NOT RAISE <class 'sqlite3.DatabaseError'>\ntest_storage.py:588:"
+    },
+    {
+      "mutation": "revision-overflow-commits",
+      "target": "test_revision_exhaustion_does_not_publish_unreadable_image",
+      "failure_line": 542,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.InvalidStore'>\ntest_storage.py:542:"
+    },
+    {
       "mutation": "count-committed-reserve-twice",
       "target": "test_ambiguous_result_holds_ownership_until_join_classify_seal[reserve-committed]",
-      "failure_line": 289,
-      "observed": "assert 2 == 1\n +  where 2 = held()\n +    where held = <storage_model.Runtime object at <address>>.held\ntest_storage.py:289:"
+      "failure_line": 313,
+      "observed": "assert 2 == 1\n +  where 2 = held()\n +    where held = <storage_model.Runtime object at <address>>.held\ntest_storage.py:313:"
     },
     {
       "mutation": "foreign-provisional-behind-waiter",
       "target": "test_waiter_hold_lost_ack_failed_delete_and_promotion",
-      "failure_line": 70,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:70:"
+      "failure_line": 83,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:83:"
     },
     {
       "mutation": "promote-before-receipt-deletion",
       "target": "test_waiter_hold_lost_ack_failed_delete_and_promotion",
-      "failure_line": 72,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:72:"
+      "failure_line": 85,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:85:"
     },
     {
       "mutation": "delete-without-acknowledgement",
       "target": "test_waiter_hold_lost_ack_failed_delete_and_promotion",
-      "failure_line": 75,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:75:"
+      "failure_line": 88,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:88:"
     },
     {
       "mutation": "old-image-overwrites-new-revision",
       "target": "test_old_revision_cannot_replace_successor",
-      "failure_line": 166,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:166:"
+      "failure_line": 179,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:179:"
     },
     {
       "mutation": "reuse-slot-without-original-key",
       "target": "test_capacity_and_reused_physical_slot_reject_old_key",
-      "failure_line": 154,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:154:"
+      "failure_line": 167,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:167:"
     },
     {
       "mutation": "snapshot-overtakes-pending-bind",
       "target": "test_bind_completion_after_stop_fences_attachment_and_snapshot",
-      "failure_line": 56,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:56:"
+      "failure_line": 69,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:69:"
     },
     {
       "mutation": "omit-full-from-retained-snapshot",
       "target": "test_snapshot_waits_for_older_partial_bind_or_joined_stop",
-      "failure_line": 319,
-      "observed": "AssertionError: assert [] == ['a']\n  \n  Right contains one more item: 'a'\n  Use -v to get more diff\ntest_storage.py:319:"
+      "failure_line": 343,
+      "observed": "AssertionError: assert [] == ['a']\n  \n  Right contains one more item: 'a'\n  Use -v to get more diff\ntest_storage.py:343:"
     },
     {
       "mutation": "active-recovery-before-waiter-deletion",
       "target": "test_waiter_reclamation_failure_stops_active_recovery",
-      "failure_line": 125,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:125:"
+      "failure_line": 138,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:138:"
     },
     {
       "mutation": "retire-uncertified-armed-active",
       "target": "test_waiter_reclamation_failure_stops_active_recovery",
-      "failure_line": 129,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:129:"
+      "failure_line": 142,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:142:"
     },
     {
       "mutation": "cross-boot-release-inference",
       "target": "test_missing_corrupt_wrong_epoch_and_boot_refuse",
-      "failure_line": 344,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.InvalidStore'>\ntest_storage.py:344:"
+      "failure_line": 368,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.InvalidStore'>\ntest_storage.py:368:"
     },
     {
       "mutation": "live-no-send-creates-receipt",
       "target": "test_live_no_send_requires_local_retirement",
-      "failure_line": 301,
-      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:301:"
+      "failure_line": 325,
+      "observed": "Failed: DID NOT RAISE <class 'storage_model.Refused'>\ntest_storage.py:325:"
     },
     {
       "mutation": "acknowledge-without-commit",
       "target": "test_killed_writer_recovers_whole_old_or_new_image[committed-reserve]",
-      "failure_line": 228,
-      "observed": "AssertionError: assert 0 == (0 + 1)\n +  where 0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision\n +  and   0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision\ntest_storage.py:228:"
+      "failure_line": 250,
+      "observed": "AssertionError: assert 0 == (0 + 1)\n +  where 0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision\n +  and   0 = Snapshot(epoch='epoch-a', boot='boot-a', revision=0, slots=(Record(key='', peer='', role='', phase='', activation='', ...t='', owner='', detail=''), Record(key='', peer='', role='', phase='', activation='', ticket='', owner='', detail=''))).revision\ntest_storage.py:250:"
     }
   ],
   "limits": "Named SQLite transaction/process-kill traces only. No internal xSync faults, power loss, actual native lease/effect evidence, peer wire, first-use enrollment, all-marker loss repair, or general concurrent-runtime proof."

@@ -93,3 +93,10 @@ the exact recovery/exclusion assumptions, then cuts its own review. This is a
 design split, not implementation planning. All original completion conditions
 above remain this node's obligations; process-crash atomicity does not complete
 damaged-store recovery or certify native quiescence.
+
+k77 now separates live uncertain-write/seal resolution (k80, reviewed by k81)
+from enrollment/format/exclusion (k82) and routine boot rollover followed by
+damaged-store epoch recovery (k83). The latter producers require their own
+reviews before consumption. Completing the first child does not complete the
+storage-repair node or any original requirement here; k62/k63/k57 remain outside
+this conditional storage evidence.

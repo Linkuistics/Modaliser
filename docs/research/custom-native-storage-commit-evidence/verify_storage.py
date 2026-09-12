@@ -17,7 +17,12 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 DIRECTORY = Path(__file__).resolve().parent
-SUBJECTS = ["storage_model.py", "test_storage.py", "verify_storage.py", "pyrightconfig.json"]
+SUBJECTS = [
+    "storage_model.py",
+    "test_storage.py",
+    "verify_storage.py",
+    "pyrightconfig.json",
+]
 
 
 def digests() -> dict[str, str]:
@@ -42,7 +47,11 @@ def pytest_run(directory: Path, output: Path, target: str = "") -> tuple[int, di
         text=True,
         timeout=60,
         check=False,
-        env={**os.environ, "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1", "PYTHONDONTWRITEBYTECODE": "1"},
+        env={
+            **os.environ,
+            "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+            "PYTHONDONTWRITEBYTECODE": "1",
+        },
     )
     assert result.returncode in {0, 1}, result.stdout + result.stderr
     root = ET.parse(output).getroot()
@@ -74,8 +83,78 @@ def main() -> None:
     source = (DIRECTORY / "storage_model.py").read_text()
     mutations = [
         (
+            "uncertain-delete-releases-capacity",
+            "pending is not None and not any(",
+            "pending is not None and any(r.key == pending.key for r in pending.new.slots) and not any(",
+            "test_uncertain_deletion_holds_position_until_sealed[committed]",
+            "assert 0 == 1",
+        ),
+        (
+            "forget-current-seal",
+            "resolution = self.resolution",
+            "resolution = None",
+            "test_lost_seal_result_is_resolved_from_current_pair",
+            "assert None == 'no-commit'",
+        ),
+        (
+            "seal-overwrites-original-outcome",
+            "result = resolution.outcome",
+            'result = "committed"',
+            "test_seal_chain_preserves_original_outcome[updated]",
+            "assert 'committed' == 'no-commit'",
+        ),
+        (
+            "replay-uncertain-original",
+            "if self.attempted:",
+            "if False:",
+            "test_uncertain_original_cannot_be_finished_again",
+            "DID NOT RAISE",
+        ),
+        (
+            "uncertainty-does-not-cancel",
+            "self.stopped.add(key)",
+            "pass",
+            "test_uncertain_original_cannot_be_finished_again",
+            "assert 'a' in set()",
+        ),
+        (
+            "release-on-failed-seal",
+            "self.resolution = replace(self.resolution, after=None)",
+            "self.pending = None\n            self.resolution = replace(self.resolution, after=None)",
+            "test_readonly_seal_retains_capacity_until_explicit_retry[updated]",
+            "assert None is not None",
+        ),
+        (
+            "accept-unrelated-seal-revision",
+            "if observed not in (resolution.before, resolution.after):",
+            "if False:",
+            "test_retry_rejects_images_outside_current_seal[future]",
+            "DID NOT RAISE",
+        ),
+        (
+            "forget-known-seal-rollback",
+            "self.resolution = replace(self.resolution, after=None)",
+            "pass",
+            "test_known_rolled_back_seal_rejects_after_image",
+            "DID NOT RAISE",
+        ),
+        (
+            "failed-rollback-is-no-commit",
+            'db.execute("ROLLBACK")',
+            'try:\n                    db.execute("ROLLBACK")\n                except sqlite3.Error:\n                    pass',
+            "test_failed_rollback_or_commit_remains_uncertain[readonly-original]",
+            "DID NOT RAISE",
+        ),
+        (
+            "revision-overflow-commits",
+            "replace(new, revision=revision).validate()",
+            "pass",
+            "test_revision_exhaustion_does_not_publish_unreadable_image",
+            "DID NOT RAISE",
+        ),
+        (
             "count-committed-reserve-twice",
-            "and not any(r.key == pending.key for r in snapshot.slots)",
+            "and not any(\n            r.key == pending.key for r in snapshot.slots\n        )",
             "and True",
             "test_ambiguous_result_holds_ownership_until_join_classify_seal[reserve-committed]",
             "assert 2 == 1",

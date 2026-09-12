@@ -835,6 +835,11 @@ commits advance its revision. See the candidate
 [storage contract](docs/specs/vscode-native-editor-storage.md). A boot rollover
 is not by itself permission to replace that set or discard its obligations.
 
+**Resolution seal** (native editor transaction) — a durable commit of an
+unchanged obligation image at a new revision, used to publish the classification
+of an uncertain storage operation. A seal's own commit is distinct from the
+original operation's outcome, and supplies no native-effect completion evidence.
+
 **Local no-attachment retirement** (native editor transaction) — the durable
 terminal disposition of an opening whose attachment cannot escape, after joining
 owned storage and stream work. It requires durable capacity reclamation but no

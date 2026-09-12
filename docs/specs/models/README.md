@@ -417,7 +417,10 @@ effect is established by these artifacts.
 The separate [storage experiment](../../research/custom-native-storage-commits.md)
 now exercises a complete-image candidate against temporary SQLite files,
 including same-boot child-writer interruption, physical position reuse and two-peer
-provisional admission. Its native witnesses and serial runtime are supplied
+provisional admission. It also exercises live resolution across repeated seal
+failures, rejected rollback/COMMIT, immutable original outcomes and unresolved
+deletion capacity. Those failure states are not composed into the admission
+abstraction. Its native witnesses and serial runtime are supplied
 premises. It is not composed with these Quint models and does not change their
 atomic-commit assumption or establish initialization, repair or power-loss safety.
 

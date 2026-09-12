@@ -30,7 +30,10 @@ and [autocommit query](https://www.sqlite.org/c3ref/get_autocommit.html) motivat
 three-way result classification. Only a joined rollback before COMMIT was
 attempted, followed by the exact old image, is credited as known no-commit here.
 An ambiguous result keeps the pending owner until reopened classification and a
-successful same-image seal; the original transition is never reissued. Resolution
+successful same-image seal; the original transition is never reissued. The
+resolver now saves each seal's own before/after pair before it can write, keeping
+the original operation's outcome independent of that seal's commit. A known
+rolled-back seal permits only its before image on retry. Resolution
 permanently cancels that opening even when it finds the write committed. A later
 explicit selection needs a new opening after existing obligations are discharged.
 The probe does not retry COMMIT errors; its sole serial connection excludes
@@ -76,7 +79,7 @@ No desktop, accessibility call, companion socket or host installation is used.
 
 ## Results and discriminators
 
-All 48 named cases pass: 43 storage traces and five verifier checks. Thirteen
+All 69 named cases pass: 64 storage traces and five verifier checks. Twenty-three
 mutations fail at their named source assertions.
 The report keeps every case and control, rather than totals alone. A second
 run reproduced every named result and the complete normalized report byte for
@@ -89,6 +92,10 @@ byte, with all measured subject digests still matching the current files.
 | Owned validation refusal | An oversized Reserve is claimed before encoding rejects it in `finish`. The owner retains the pending claim and resolves the unchanged image with an extra revision/seal and sticky cancellation. This is conservative resolution, not the failure table's early-validation release. Pre-ownership refusal has no pending claim; runtime adoption still owes certified early-refusal release. |
 | Known no-commit | READONLY is induced on the owned connection; SQLITE_FULL is induced by its page ceiling. Tests assert the actual SQLite error code and preservation of the old image/capacity. These are not device-I/O failure injections. |
 | Lost/ambiguous result | Reserve and Bind exceptions after UPDATE and after COMMIT retain the pending owner and refuse later claims until joined classification and a successful same-image seal. A committed-but-unreported Reserve counts once. Sticky cancellation then prevents attachment even when classification is committed. |
+| Repeated uncertain seals | Alternating before/after-COMMIT seal-result loss keeps the immutable original outcome, pending owner and send fence. A committed seal after an uncommitted Bind leaves Partial; it never manufactures Full. Lost promotion results likewise preserve the actual Active/Waiter role. Each explicit attempt issues at most one seal. |
+| Failed rollback and COMMIT | SQLite's authorizer rejects ROLLBACK following an actual READONLY failure, or rejects COMMIT, for both an original Bind and a seal. Each raises SQLITE_AUTH and retains ownership even though connection close later restores the old image. Re-enabling storage permits classification and a seal. These failures are SQL-prepare rejection, not simulated failed device sync. |
+| Seal retry boundaries | Repeated READONLY seals retain capacity. A fabricated current-seal after image following known rollback, an obsolete original revision, a future revision and same-revision changed content all refuse. A late caller cannot invoke the attempted original write again; resolution cannot run on an unattempted or completed operation. |
+| Uncertain deletion and revision exhaustion | A committed-but-unreported deletion holds its original capacity position through seals until publication, while an uncommitted deletion keeps its record. Validation of the incremented revision refuses before a write could make the image unreadable; failed sealing at exhaustion remains owned for epoch repair. |
 | Promotion and admission | Full Waiter retains its peer's hold through lost ACK, failed receipt deletion, failed promotion and pending promotion. A foreign claim behind an owned pending operation records no simulated identify contact because the serial-context guard excludes it. The committed Waiter separately enforces its peer's hold. Both serialized orderings of foreign versus replacement claim are exercised after old-waiter retirement/reclamation. |
 | Waiter-first recovery | Failed waiter deletion prevents Active recovery even with a completion certificate. Retrying deletion permits recovery; an uncertified Armed Active remains intact. The mutation tests this chosen order, not a claim that the order is necessary for native safety. |
 | Physical position reuse | Sixteen receipts fill all positions. Failed deletion leaves capacity occupied; successful deletion permits position zero to hold a different key. A late old-key deletion is rejected while the replacement is also terminal, so a phase mismatch cannot mask the identity check. |
@@ -126,6 +133,23 @@ also passed in an isolated copy: 46 named traces, 23 mutation controls and two
 Its existing witness limitations still apply. This rerun does not compose the
 two executable models or turn its atomic-commit premise into physical evidence.
 
+The seal controls use the documented
+[SQLite authorizer](https://www.sqlite.org/c3ref/set_authorizer.html) through
+[Python's connection hook](https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.set_authorizer).
+The hook rejects statement preparation; it does not replace the storage model's
+commit logic or claim to inject a filesystem fault. Separate result-loss hooks
+throw after named completed SQLite calls. They deliberately remove the result
+from the simulated owner, unlike mere Scheme notification loss when the native
+owner still knows that COMMIT succeeded.
+
+The first new controls reproduced the missing seal-pair retry, original-write
+replay and revision-overflow defects. A separate deletion trace then failed with
+zero held positions after a committed-but-unreported deletion; the serial guard
+already prevented actual reuse, but capacity reporting omitted its pending key.
+Each correction has a retained assertion-specific mutation. The verifier also
+rejected a stale mutation anchor after formatting changed the expression's
+layout; no missing-anchor run was credited as a successful discriminator.
+
 Ruff formatting/lint and strict Pyright checks apply to the experimental Python
 files. No production build or GUI suite is needed for this design-only change.
 
@@ -141,11 +165,13 @@ claim until the caller has performed the old waiter's retirement sequence; it
 does not implement the whole latest-selection queue.
 
 The tests do not inject OS/power failure, torn sectors, failed F_FULLFSYNC,
-journal-directory persistence loss, failed rollback, failure during the resolver's
-seal, lock-path replacement or concurrent Modaliser processes. The kill markers
-identify completed SQLite API calls, not internal journal-write phases. The
-successful seal path is checked; another ambiguous seal must remain owned and
-needs its own resolution/repair rule at adoption.
+journal-directory persistence loss, lock-path replacement or concurrent Modaliser
+processes. The kill markers identify completed SQLite API calls, not internal
+journal-write phases. Seal and rollback failures are now exercised at SQL-call
+boundaries in one live owner. Process death during a seal and real asynchronous
+completion callbacks are not exercised. The current seal descriptor is volatile;
+successor recovery must consume the durable image under the separate exclusion
+and boot rules, not reconstruct an old result from a revision alone.
 
 Missing-all-state versus genuine first use, rollback to a valid older store,
 host enrollment/registration, byte-level production encodings, complete schema

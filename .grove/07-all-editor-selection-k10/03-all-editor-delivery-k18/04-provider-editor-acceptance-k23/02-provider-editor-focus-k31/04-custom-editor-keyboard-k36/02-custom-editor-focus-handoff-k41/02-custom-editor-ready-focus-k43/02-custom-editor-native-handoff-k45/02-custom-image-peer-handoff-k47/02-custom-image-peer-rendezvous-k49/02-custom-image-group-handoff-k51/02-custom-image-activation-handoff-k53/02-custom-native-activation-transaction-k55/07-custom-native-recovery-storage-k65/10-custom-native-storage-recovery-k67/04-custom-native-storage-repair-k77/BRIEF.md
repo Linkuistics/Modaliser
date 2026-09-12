@@ -1,4 +1,4 @@
-# custom-native-storage-repair-k77
+# custom-native-storage-repair-k77 — brief
 
 
 ## Goal
@@ -57,3 +57,40 @@ No shipping bridge, installation, implementation planning, custom waiver or host
 GUI work. Use only an owned TestAnyware clone if platform GUI evidence is needed.
 Do not ask the human to reboot or alter their live environment merely to design
 or test the recovery procedure.
+
+## Decisions (running log)
+
+- The working copy starts empty at k79. Graph startup refuses an incompatible
+  active generation, so no project, generation or coverage is established.
+  Use bounded reads of the named storage/admission artifacts and integrated
+  review; do not stop another graph session or touch host applications.
+- The integrated review adds a concrete same-image seal/rollback state machine
+  to the original enrollment, boot and damaged-store obligations. These have
+  separate evidence seams and exceed one focused design session. Decompose:
+  complete live same-boot uncertain-write resolution first; retain enrollment,
+  complete-format/space bounds and runtime exclusion in a second design child,
+  followed by routine boot rollover and actionable epoch repair. Each producer
+  gets a tree-level design review before its consumer. Preserve every original
+  completion condition in this node; no implementation planning is earned.
+- Use the existing executable SQLite storage model for the resolution question:
+  it can inject actual transaction boundaries and distinguish old/new images.
+  The admission abstraction's atomic-commit premise stays unchanged and is a
+  separate control. Neither instrument establishes power-loss persistence,
+  runtime exclusion, native completion or workbench command drain.
+
+## Decomposition
+
+custom-native-storage-resolution-k80 completes the live same-boot original-write
+and seal outcome machine, with custom-native-storage-resolution-k81 reviewing
+it before enrollment consumption. It supplies no initialization or boot repair.
+custom-native-storage-enrollment-k82 retains complete schema/identity encodings,
+page/journal/allocation bounds, registration, exclusion and initial publication,
+with its own review before the final consumer. custom-native-storage-epochs-k83
+then owns automatic routine boot rollover before actionable damaged-store repair,
+cross-boot discharge, user steps and interrupted epoch transitions, with a review
+of the completed contract before downstream native/runtime consumption.
+
+Every original completion condition above remains this node's obligation.
+Native-effect quiescence and workbench drain remain k62/k63's; actual-companion
+binding/reload and keyboard acceptance remain k55/k57's. No ancestor closes when
+the first child retires, and no implementation planning is earned.
