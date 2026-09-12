@@ -1,0 +1,54 @@
+# custom-image-group-handoff-k51
+
+
+## Goal
+Complete the public-group/content association and automatic custom-image focus
+handoff, using an earned peer/window observation, then specify its bounded
+lifecycle and externalize implementation planning after end-to-end proof.
+
+
+
+## Context
+Consume `docs/research/custom-peer-native-window.md` and
+`docs/research/custom-image-native-association.md`. A public companion status
+item supplies a native peer/window marker in the tested visible trees; its
+native identifier rendering is a framework compatibility dependency, and no
+shipping status UI or rendezvous transport is adopted. The diagnostic uses
+per-peer files and separate `parts` readings, not an activation-owned protocol.
+
+The native placeholder-to-webview relation and separate image focus action are
+already established. Do not repeat those discoveries as missing. A remaining
+candidate is the current public layout compared to native group structure,
+but that mapping has not been verified. Native selected tabs exist in each split,
+and group labels can be stale; neither identifies the active public group.
+
+## Done when
+- Earn a peer/window join suitable for the bounded activation. If using the
+  marker candidate, establish request ownership, native availability and
+  compatibility, hidden UI/auxiliary-window behavior and stale marker refusal.
+  Do not treat the diagnostic file exchange or visible marker alone as permission.
+- Bind the saved peer-local group reference and current slot/name to the current
+  native placeholder, then follow its current native link. Verify split and
+  reordered groups, duplicate names/resources, another window, replacement and
+  missing/incomplete trees. No frozen display columns or native label identities.
+- Demonstrate automatic repeated actual-overlay image focus from fresh verified
+  terminal input, including hidden/shown and recreated content. Retain original
+  bytes and separate native controls, trusted Space destination, scrolling and
+  unchanged zoom. CDP remains an observer only.
+- Specify a finite native observation budget and failure outcome independently
+  of navigation settlement and the 100 ms API-progress window. Retain one-owner
+  pending-command sequencing, latest waiting selection, cancellation from
+  enqueue, selector revalidation, supersession, stale replies, errors and disposal
+  within the existing activation operation. Expiry cannot release pending work.
+- Reconcile the current spec and existing inert seams. Add a planning leaf only
+  after the automatic supported observation/action works end to end; do not cut
+  implementation leaves here.
+- Create and pin a new owned TestAnyware clone; stop only that clone. Preserve
+  browser reading controls, notebook-diff scope, k32 loading and k25 delivery.
+
+## Notes
+The k49-owned clone is stopped. All original completion conditions remain in
+the ancestor brief. The window marker experiment measured no image focus action,
+no group mapping and no activation latency. Targeted clicks remain authorized
+if needed, with provider zoom/content effects verified. No custom waiver or
+fixed readiness delay is granted.

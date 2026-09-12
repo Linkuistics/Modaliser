@@ -82,3 +82,10 @@ The 77 local and 188 guest named inputs match before/after, and the owned clone
 is stopped. The long/late companion observation and launcher timeouts are
 explicitly qualified; no peer/public-group resolver or automatic key delivery
 is inferred. k49 consumes that boundary instead of repeating target discovery.
+
+k49 now separates the conditional peer/window marker observation (k50) from
+the remaining public-group join and automatic image handoff (k51). The actual
+companion's item distinguishes identically titled native windows and tracks
+hide/show and renewal; see `docs/research/custom-peer-native-window.md`. This
+adopts no status UI, protocol or native focus action. The owned k49 clone is
+stopped, and k51 retains this node's outstanding delivery/lifecycle conditions.

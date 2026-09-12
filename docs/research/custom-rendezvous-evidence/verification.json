@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "name": "single-ready",
+      "milliseconds": 1030,
+      "outcomes": [
+        {
+          "outcome": "current",
+          "marker": 322,
+          "window": 0,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        }
+      ]
+    },
+    {
+      "name": "two-windows",
+      "milliseconds": 1150,
+      "outcomes": [
+        {
+          "outcome": "background",
+          "marker": 365,
+          "window": 46,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        },
+        {
+          "outcome": "absent"
+        }
+      ]
+    },
+    {
+      "name": "two-visible",
+      "milliseconds": 1857,
+      "outcomes": [
+        {
+          "outcome": "background",
+          "marker": 674,
+          "window": 355,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        },
+        {
+          "outcome": "current",
+          "marker": 314,
+          "window": 0,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        }
+      ]
+    },
+    {
+      "name": "item-hidden",
+      "milliseconds": 1853,
+      "outcomes": [
+        {
+          "outcome": "background",
+          "marker": 672,
+          "window": 353,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        },
+        {
+          "outcome": "absent"
+        }
+      ]
+    },
+    {
+      "name": "item-shown",
+      "milliseconds": 1878,
+      "outcomes": [
+        {
+          "outcome": "background",
+          "marker": 674,
+          "window": 355,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        },
+        {
+          "outcome": "current",
+          "marker": 314,
+          "window": 0,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        }
+      ]
+    },
+    {
+      "name": "item-renewed",
+      "milliseconds": 1818,
+      "outcomes": [
+        {
+          "outcome": "background",
+          "marker": 674,
+          "window": 355,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        },
+        {
+          "outcome": "current",
+          "marker": 314,
+          "window": 0,
+          "title": "[Extension Development Host] focus.svg — k41-project"
+        }
+      ]
+    }
+  ],
+  "mutationControls": [
+    "missing marker",
+    "duplicate marker",
+    "foreign marker PID",
+    "cross-window reference",
+    "native traversal gap",
+    "foreign frontmost application",
+    "native focused window changed",
+    "peer lost focus",
+    "mismatched reply peer",
+    "mismatched marker peer",
+    "marker changed across sample"
+  ],
+  "hostInputs": 69,
+  "guestInputs": 47
+}

@@ -242,6 +242,18 @@ group are not yet bound to that placeholder. Missing, ambiguous or stale native
 observations supply no target. Displayed group labels and generated native IDs
 are not adopted public-group identities.
 
+The [companion marker controls](../research/custom-peer-native-window.md)
+establish a candidate peer-to-native-window observation: an item created by the
+actual companion through the public status-bar API exposes its peer-specific
+identifier in the tested native tree. It distinguishes identically titled
+windows; hide/show and item replacement change the corresponding native marker.
+A modal foreground tree can hide its marker while a background marker remains.
+The identifier's native rendering is checked framework behavior, not a public
+VSCode guarantee of a stable native integration API. This experiment adopts no
+status UI or wire protocol. Its diagnostic files and sequential peer/native
+readings do not supply request ownership, a public-group join or permission for
+a later focus effect. Missing or ambiguous markers provide no candidate.
+
 The listing continues to come from the companion model. No native focus action
 is wired into the overlay yet;
 automatic delivery needs a supported join to the originating native window,
@@ -1451,6 +1463,14 @@ these diagnostic samples; they do not implement an atomic peer/group join or
 prove focus readiness. Revalidate the current relationship after any awaited
 work, and test wrong-peer, changed-group and replacement refusal as part of the
 future automatic handoff.
+
+The peer/window marker controls add same-title windows, marker absence under a
+modal, explicit hide/show and obsolete-item removal. They exercise an observation
+only, with the original editor activation adapter unchanged. A future handoff
+must bind any marker to the addressed peer's current activation, revalidate it
+before effects, and cover hidden UI, auxiliary windows and peer restart. Keep
+native identifier compatibility distinct from public API availability. Neither
+these controls nor their metadata verifier establish automatic image focus.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,

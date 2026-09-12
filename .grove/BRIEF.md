@@ -95,6 +95,15 @@ automatic overlay delivery and bounded lifecycle. The native association and
 k46's separate focus control do not complete custom acceptance. The owned k47
 clone is stopped; no production focus action or installation was added.
 
+k49 separates the remaining rendezvous into native window observation k50 and
+group/automatic handoff k51. The actual companion's status item distinguishes
+identically titled native windows and tracks hide/show and item renewal in
+isolated controls. This is conditional on native exposure and checked framework
+identifier rendering; no status UI, request protocol or focus action is adopted.
+See `docs/research/custom-peer-native-window.md`. k51 retains the public-group
+join, repeated automatic image delivery and bounded lifecycle. The owned k49
+clone is stopped; custom acceptance remains open.
+
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
 text/notebook/custom-only restriction from the installed companion. Source

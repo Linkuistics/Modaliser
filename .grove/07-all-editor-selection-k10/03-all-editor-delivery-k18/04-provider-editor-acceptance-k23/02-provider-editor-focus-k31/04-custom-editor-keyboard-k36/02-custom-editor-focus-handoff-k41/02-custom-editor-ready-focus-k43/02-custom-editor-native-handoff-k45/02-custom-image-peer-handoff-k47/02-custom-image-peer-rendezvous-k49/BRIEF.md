@@ -1,4 +1,4 @@
-# custom-image-peer-rendezvous-k49
+# custom-image-peer-rendezvous-k49 — brief
 
 
 ## Goal
@@ -43,3 +43,32 @@ supplies the trusted Space diagnostic. Neither wires focus into the overlay.
 Targeted clicks are already authorized if needed, with provider zoom/content
 effects verified. No fixed readiness delay, unbounded retry or custom waiver.
 The k48 inspector is read-only diagnostic code, not a production target resolver.
+
+## Decisions (running log)
+
+- Adopt the mandated design leaf and use the existing spec and inert activation
+  operation. Graph discovery cannot start because an incompatible active
+  generation is present; no project, generation or coverage is established.
+  Use bounded source fallback without stopping another session.
+- Own and explicitly pin TestAnyware clone `custom-rendezvous-k49`. Native
+  association and separate focus controls are already established by k46/k48;
+  investigate the missing peer/public-group rendezvous before repeating an
+  end-to-end matrix. A formal model cannot establish that native association;
+  source and discriminating runtime observations must do so first.
+
+## Decomposition
+
+The peer/window observation and public-group/content association are separate
+unknowns with different controls. `custom-peer-native-window-k50` verifies an
+actual-companion status marker's native window observation. The following
+`custom-image-group-handoff-k51` retains group binding, automatic overlay focus,
+the bounded lifecycle and implementation planning once earned. The original
+completion conditions above remain this node's obligations. A marker alone
+does not finish custom-editor acceptance or establish a shipping protocol.
+
+k50 establishes the marker's conditional native window observation in six
+completed controls, including identical window titles, modal absence, hide/show
+and item renewal. See `docs/research/custom-peer-native-window.md` for the source
+compatibility boundary, immutable inputs and excluded launcher timeouts. No
+status UI, native action or protocol is adopted. k51 owns the remaining group
+join, automatic focus delivery and lifecycle; the owned k49 clone is stopped.
