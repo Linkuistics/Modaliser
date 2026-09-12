@@ -1,4 +1,4 @@
-# custom-image-peer-handoff-k47
+# custom-image-peer-handoff-k47 — brief
 
 
 ## Goal
@@ -44,3 +44,41 @@ case, but they must preserve or explicitly resolve the provider's zoom/content
 effects. No fixed readiness delay, unbounded retry or custom-editor waiver.
 The single-window helper is a diagnostic and must not be copied into production
 as though its title/filename restrictions established a general binding.
+
+## Decisions (running log)
+
+- Use the owned, explicitly pinned TestAnyware clone `custom-peer-k47` for
+  native binding experiments. Graph discovery fails with the incompatible
+  active-generation diagnostic; no project, generation or coverage is established.
+  Use bounded source fallback without stopping other sessions. Host GUI and
+  installations remain outside this session.
+- First test the supported native association with split groups and duplicate
+  image resources. The existing native setter is an effective control, but its
+  title/filename filter supplies no group identity. A model cannot establish
+  which real native target receives keys; source and native observations must
+  establish that relation before lifecycle modelling or a shipping interface
+  earns its place.
+- The native tree exposes a documented `AXLinkedUIElements` edge from the
+  group's webview placeholder to the detached webview container. The pinned
+  Code source sets `aria-flowto` at that point. This is a concrete candidate for
+  the group-content association, independent of image title or rectangle;
+  peer/window and public-group binding still require separate verification.
+
+## Decomposition
+
+`custom-image-native-association-k48` establishes the supported native
+placeholder-to-webview relation with duplicate/split/window controls.
+`custom-image-peer-rendezvous-k49` owns the remaining peer/window/public-group
+join, automatic focus delivery and bounded lifecycle. The original goal and
+completion conditions above remain this node's obligations; neither native
+association nor the earlier separate focus control completes custom acceptance.
+
+k48's retained evidence is `docs/research/custom-image-native-association.md`.
+The four verified native samples cover one hidden image, two selected duplicate
+resources, a modal second window with only background associations, and three
+image associations across two windows. Confirmed close/reopen records and both
+two-window samples establish the changed right target; the left stays intact.
+The 77 local and 188 guest named inputs match before/after, and the owned clone
+is stopped. The long/late companion observation and launcher timeouts are
+explicitly qualified; no peer/public-group resolver or automatic key delivery
+is inferred. k49 consumes that boundary instead of repeating target discovery.

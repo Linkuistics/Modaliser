@@ -231,8 +231,19 @@ both classes and the launcher timeouts, which are not command-completion proof.
 
 The exposed webview sits outside the native tab-group subtree. A known Code
 PID, focused-window title and generic image title do not bind a companion
-peer's saved group selector to that target. The listing continues to come from
-the companion model. No native focus action is wired into the overlay yet;
+peer's saved group selector to that target. The
+[native association controls](../research/custom-image-native-association.md)
+establish an explicit `AXLinkedUIElements` relationship from the editor's native
+placeholder to its detached image content. The relationship distinguishes
+duplicate resources in split groups, changes target after replacement and
+retains native window ownership with another window open. It establishes the
+placeholder-to-content association only; the originating peer and saved public
+group are not yet bound to that placeholder. Missing, ambiguous or stale native
+observations supply no target. Displayed group labels and generated native IDs
+are not adopted public-group identities.
+
+The listing continues to come from the companion model. No native focus action
+is wired into the overlay yet;
 automatic delivery needs a supported join to the originating native window,
 group and current selected content, including split/duplicate/window controls.
 
@@ -1430,6 +1441,16 @@ re-read the same current target; setter success, a settable field or a discovere
 rectangle is insufficient. Observation expiry must not release an unsettled
 command. Neither this candidate nor notebook discovery requires a generic AX
 mechanism for the passing browser or for loading measurements.
+
+The native association controls cover only the placeholder-to-content portion
+of that binding. Preserve the distinct duplicate-resource links, replacement
+target, second-window ownership and modal foreground window with no exposed
+image link. A globally visible background image must not substitute for a
+missing foreground association. Before/after companion snapshots correlate
+these diagnostic samples; they do not implement an atomic peer/group join or
+prove focus readiness. Revalidate the current relationship after any awaited
+work, and test wrong-peer, changed-group and replacement refusal as part of the
+future automatic handoff.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,

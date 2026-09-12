@@ -87,6 +87,14 @@ the controls, delayed focus observation and launcher-timeout qualifications.
 The owned k45 clone is stopped; no production remedy or host installation is
 claimed.
 
+k48 establishes the native placeholder-to-image `AXLinkedUIElements` association
+with duplicate resources, replacement and two-window controls; see
+`docs/research/custom-image-native-association.md`. k47 is now a node whose live
+`custom-image-peer-rendezvous-k49` owns the remaining peer/public-group join,
+automatic overlay delivery and bounded lifecycle. The native association and
+k46's separate focus control do not complete custom acceptance. The owned k47
+clone is stopped; no production focus action or installation was added.
+
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
 text/notebook/custom-only restriction from the installed companion. Source

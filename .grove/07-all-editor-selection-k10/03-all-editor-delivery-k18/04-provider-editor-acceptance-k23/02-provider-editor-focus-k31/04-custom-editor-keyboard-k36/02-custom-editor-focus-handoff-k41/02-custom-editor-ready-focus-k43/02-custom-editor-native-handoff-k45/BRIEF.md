@@ -87,3 +87,10 @@ finishes the native action controls and their current-spec boundary.
 actual-overlay delivery, then implementation planning once earned. This node
 retains every original completion condition above; a native control does not
 complete custom-editor acceptance.
+
+k47 decomposed into native association k48 and peer rendezvous k49. The native
+`AXLinkedUIElements` relationship now distinguishes duplicate-resource webviews,
+tracks replacement and retains window ownership. The current spec and
+`docs/research/custom-image-native-association.md` preserve that result and the
+unresolved peer/public-group join. k49 remains responsible for automatic
+delivery and the bounded handoff; the owned `custom-peer-k47` clone is stopped.

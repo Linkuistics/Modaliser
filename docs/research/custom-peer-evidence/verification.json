@@ -1,0 +1,141 @@
+{
+  "cases": [
+    {
+      "name": "hidden",
+      "nodes": 499,
+      "windows": 1,
+      "associations": [
+        {
+          "source": "webview-editor-element-17d9c38e-f8bd-464b-84fa-c3f63c248e21",
+          "target": "8796ba99-fc31-4b01-9cb1-9729e833cee0",
+          "sourceNode": 202,
+          "targetNode": 484,
+          "contentNode": 489,
+          "window": 0,
+          "windowTitle": "[Extension Development Host] alpha.txt — k41-project",
+          "foreground": true,
+          "resource": "/tmp/k41-project/focus.svg"
+        }
+      ],
+      "peerObservationSpanMs": 1636
+    },
+    {
+      "name": "right",
+      "nodes": 489,
+      "windows": 1,
+      "associations": [
+        {
+          "source": "webview-editor-element-17d9c38e-f8bd-464b-84fa-c3f63c248e21",
+          "target": "8796ba99-fc31-4b01-9cb1-9729e833cee0",
+          "sourceNode": 202,
+          "targetNode": 466,
+          "contentNode": 471,
+          "window": 0,
+          "windowTitle": "[Extension Development Host] focus.svg — k41-project",
+          "foreground": true,
+          "resource": "/tmp/k41-project/focus.svg"
+        },
+        {
+          "source": "webview-editor-element-02f340b7-f2fe-423b-a04e-a23d80a3640b",
+          "target": "4f3f7ee4-971c-469b-9b01-314a919db7ec",
+          "sourceNode": 251,
+          "targetNode": 475,
+          "contentNode": 480,
+          "window": 0,
+          "windowTitle": "[Extension Development Host] focus.svg — k41-project",
+          "foreground": true,
+          "resource": "/tmp/k41-project/focus.svg"
+        }
+      ],
+      "peerObservationSpanMs": 1286
+    },
+    {
+      "name": "other-window",
+      "nodes": 535,
+      "windows": 2,
+      "associations": [
+        {
+          "source": "webview-editor-element-17d9c38e-f8bd-464b-84fa-c3f63c248e21",
+          "target": "8796ba99-fc31-4b01-9cb1-9729e833cee0",
+          "sourceNode": 248,
+          "targetNode": 512,
+          "contentNode": 517,
+          "window": 46,
+          "windowTitle": "[Extension Development Host] focus.svg — k41-project",
+          "foreground": false,
+          "resource": "/tmp/k41-project/focus.svg"
+        },
+        {
+          "source": "webview-editor-element-02f340b7-f2fe-423b-a04e-a23d80a3640b",
+          "target": "cb835430-76e3-4573-af38-74bfd327808a",
+          "sourceNode": 297,
+          "targetNode": 521,
+          "contentNode": 526,
+          "window": 46,
+          "windowTitle": "[Extension Development Host] focus.svg — k41-project",
+          "foreground": false,
+          "resource": "/tmp/k41-project/focus.svg"
+        }
+      ],
+      "peerObservationSpanMs": 1396
+    },
+    {
+      "name": "other-native",
+      "nodes": 749,
+      "windows": 2,
+      "associations": [
+        {
+          "source": "webview-editor-element-dff79223-8345-4ca6-8aec-66f3f3f4cc4e",
+          "target": "4c408aa4-c6a4-459c-92b1-e957f03e3c4b",
+          "sourceNode": 206,
+          "targetNode": 241,
+          "contentNode": 246,
+          "window": 0,
+          "windowTitle": "[Extension Development Host] focus.svg — k47-other-project",
+          "foreground": true,
+          "resource": "/tmp/k47-other-project/focus.svg"
+        },
+        {
+          "source": "webview-editor-element-17d9c38e-f8bd-464b-84fa-c3f63c248e21",
+          "target": "8796ba99-fc31-4b01-9cb1-9729e833cee0",
+          "sourceNode": 462,
+          "targetNode": 726,
+          "contentNode": 731,
+          "window": 260,
+          "windowTitle": "[Extension Development Host] focus.svg — k41-project",
+          "foreground": false,
+          "resource": "/tmp/k41-project/focus.svg"
+        },
+        {
+          "source": "webview-editor-element-02f340b7-f2fe-423b-a04e-a23d80a3640b",
+          "target": "cb835430-76e3-4573-af38-74bfd327808a",
+          "sourceNode": 511,
+          "targetNode": 735,
+          "contentNode": 740,
+          "window": 260,
+          "windowTitle": "[Extension Development Host] focus.svg — k41-project",
+          "foreground": false,
+          "resource": "/tmp/k41-project/focus.svg"
+        }
+      ],
+      "peerObservationSpanMs": 78994
+    }
+  ],
+  "immutableInputs": {
+    "local": 77,
+    "guest": 188
+  },
+  "rejectedMutations": [
+    "missing link",
+    "dangling reference",
+    "foreign process",
+    "cross-window reference",
+    "duplicate target",
+    "shared content through nested target",
+    "changed peer snapshot",
+    "unrecorded coverage",
+    "missing control",
+    "native timeout",
+    "unchanged replacement"
+  ]
+}
