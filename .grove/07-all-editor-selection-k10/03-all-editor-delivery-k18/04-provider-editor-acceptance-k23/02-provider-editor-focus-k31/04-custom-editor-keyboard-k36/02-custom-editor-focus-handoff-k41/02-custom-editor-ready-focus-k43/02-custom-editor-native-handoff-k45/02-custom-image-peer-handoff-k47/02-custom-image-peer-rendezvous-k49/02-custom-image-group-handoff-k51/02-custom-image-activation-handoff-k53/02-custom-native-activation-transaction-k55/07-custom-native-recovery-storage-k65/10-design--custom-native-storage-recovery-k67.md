@@ -25,6 +25,19 @@ contract and the candidate native transaction spec. Its terminal sweep assumes a
 valid bounded store and does not repair lost or inconsistent records.
 
 ## Done when
+- Apply k75's admission clarification: a live/provisional Waiter or pending
+  promotion holds the vacant Active position for its peer. Refuse foreign
+  provisional claims before any peer send; cover lost ACK, failed receipt
+  deletion, same-peer waiter replacement and foreign admission after durable
+  waiter retirement clears the hold. Serialize replacement-role claims with
+  foreign admission; a refused newer selection must leave no older waiter to
+  promote. Native retirement still releases the former Active's ownership.
+- Keep the chosen waiter-deletion-before-Active recovery sweep explicit.
+  Rejected waiter deletion prevents that episode's Active receipt even after
+  certified native completion; provide actionable retry/repair rather than
+  interpreting this ordering as a native-safety necessity or accepting permanent
+  refusal. The single-peer admission model supplies neither foreign-claim nor
+  physical storage evidence.
 - Distinguish genuine initialization from loss of expected storage, including
   loss of every local marker. Specify bounded layout, record identity, atomic
   reserve/arm/terminal/release ordering, interrupted commits and write failures.

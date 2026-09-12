@@ -1575,8 +1575,11 @@ measure the trial budget, prove workbench-command confinement or establish
 OS quiescence. Actual-overlay acceptance must exercise cancellation and lost
 settlement delivery as well as the image key effect. Unknown native settlement
 retains global native admission; after known native retirement, an unacknowledged
-receipt retains only its peer's replay/drain obligations. A timeout is not a
-successful drain.
+receipt retains only its peer's replay/drain obligations. A live/provisional
+same-peer Waiter or pending promotion can separately hold the vacated admission
+position until promotion or durable waiter retirement. The single-peer admission
+model does not establish foreign-claim exclusion during that hold; concrete
+storage/runtime checks remain required. A timeout is not a successful drain.
 The dialog's phase/late-frame rules, explicit permit-wait expiry and recovery
 reply vocabulary require separate local-stream and fake-clock checks. Equal
 trial deadlines provide no end-to-end latency guarantee. The lifecycle model

@@ -880,8 +880,9 @@ across executor replacement. It grants neither admission nor proof of liveness.
 
 **Retained-tuple snapshot** (native editor transaction) — the complete bounded
 set of this peer's Full, armed and receipt tuples still held durably by the host,
-carried by a later begin. It protects possible recovery recipients from eviction;
-local no-attachment retirements require no receiver acknowledgement.
+carried by a later begin. It identifies possible recovery recipients retained
+across that opening. See the candidate transaction
+[retention contract](docs/specs/vscode-native-editor-transaction.md#bounded-receiver-retention-and-eviction).
 
 **Unattached-retired descriptor** (native editor transaction) — an exact tuple
 retained in a bounded companion dialog cell after cancellation or EOF retired

@@ -39,6 +39,8 @@ assert.deepEqual(passed(testOutput), expected, testOutput);
 process.stderr.write(`Checked ${expected.length} admission traces.\n`);
 
 const mutations = [
+  ["accept-unattached-focus-receipt", "x.jobs.get(k).phase != UnattachedRetired or payload == 1",
+    "true", "unattachedFocusReceiptRefusedTest"],
   ["admit-waiter-before-old-active-recovery","x.jobs.get(x.active).owner == x.executor and","true and","recoveryPrecedesNewWaiterTest"],
   ["recover-active-before-waiter-reclamation","recoveryWaitersCleared(x, j.owner)","true","recoveryWaiterMustBeReclaimedFirstTest"],
   [

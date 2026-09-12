@@ -100,9 +100,10 @@ including older Modaliser versions, do not participate in this lease and remain
 outside its serialization guarantee, like manual workbench actions.
 
 Admission happens **before** contacting an unrelated peer's activation queue.
-While one invocation owns the native slot, selecting another peer returns a
-logged `busy` refusal without enqueuing, cancelling, replacing or navigating
-anything there. A selection of the same peer may cancel its active invocation
+While one invocation owns the native slot, or a live/provisional same-peer
+Waiter or pending promotion holds its vacated position, selecting another peer
+returns a logged `busy` refusal without enqueuing, cancelling, replacing or
+navigating anything there. A selection of the same peer may cancel its active invocation
 and replace its single waiting selection. That waiting selection is tracked
 from enqueue for focus loss, but receives no attachment until admitted.
 Focus returning does not undo cancellation. This preserves latest-waiting
@@ -125,6 +126,16 @@ require no native receipt to retire. They retain a bounded exact-tuple descripto
 for possible later recovery as specified below. An attachment already sent is a
 different host-side case even if the companion has not received it; the opening rules below govern
 that uncertainty.
+After the old Active retires, the remaining Waiter holds admission for its
+peer until promotion or durable local retirement clears that Waiter position.
+This includes waiting for a lost receipt acknowledgement or durable deletion.
+A newer same-peer selection may still replace it by first retiring and reclaiming
+that waiter; a foreign request cannot claim the gap or disturb either queue.
+Once no Active, Waiter or pending promotion holds admission, another peer may
+claim it even if the old peer still has a terminal receipt. Replacing a waiter
+and claiming the replacement role are serialized with foreign admission; if a
+foreign claim wins after the old waiter is durably retired, the new selection
+refuses locally and no older waiter remains to promote.
 An unrelated peer receives no such speculative dialog.
 
 The companion extends the existing one-active/latest-waiting activation worker
@@ -162,7 +173,7 @@ The separation has these consequences:
 
 | Situation after native retirement | Required behavior |
 |---|---|
-| `settled` or `done` was lost | Other peers may be admitted. Retain the original peer's replay entry. |
+| `settled` or `done` was lost | Other peers may be admitted only if no Waiter or pending promotion holds admission for the original peer. Retain its replay entry. |
 | The original peer still has a command pending | Its worker stays occupied. Receipt acceptance does not complete that command. |
 | The window closes or the extension host restarts | A replacement peer is a new address, never the recipient of the old receipt. Native retirement already established is not undone. |
 | A late callback or frame arrives | It names only its original tuple and runtime generation. It cannot mutate or initiate a successor. |
@@ -346,9 +357,12 @@ Admission role and storage phase are separate fields. A capacity claim reserves
 the intended Active or Waiter position before its reserve write starts; commit
 publishes that role with the opening key, peer evidence and opening ticket.
 There is at most one global Active position and one same-peer Waiter position,
-including provisional claims and pending promotion. Bind changes Partial to
-Full without changing role. No role is reconstructed from directory order,
-socket state, the current peer queue or which record recovery reads first.
+including provisional claims and pending promotion. A Waiter holds the vacant
+Active position for its own peer after the preceding Active retires; foreign
+reserve-with-role claims return `busy` until promotion or durable retirement
+clears that hold. This is an admission hold, not continuing native ownership by
+the retired Active. Bind changes Partial to Full without changing role. No role
+is reconstructed from directory order, socket state, the current peer queue or which record recovery reads first.
 
 Promotion is one expected-key/expected-role durable transition, moving a Full
 Waiter into the vacant Active position and clearing the Waiter position together.
@@ -362,13 +376,22 @@ no-attachment witness still retires locally; failed promotion leaves Waiter.
 An ambiguous result retains ownership and blocks conflicting admission.
 
 Recovery joins all old journal operations before classifying **both** records.
-First retire/reclaim a valid Partial or Full Waiter locally, without network
-replay, regardless of whether the Active record is armed. This transition can
-clear only the matching Waiter position. Then recover the Active record by the
-table below. An uncertified armed Active continues to own the global slot even
+First durably retire and durably reclaim a valid Partial or Full Waiter locally,
+without network replay, regardless of whether the Active record is armed. This
+transition can clear only the matching Waiter position. Then recover the Active
+record by the table below. An uncertified armed Active continues to own the global slot even
 after every waiter byte is reclaimed. A promotion pending at crash must resolve
 before either classification: committed means Active; a known no-commit result
 means Waiter. Inconsistent/multiple Active roles are storage failure.
+
+Deletion-before-Active recovery is a fail-fast storage-sweep choice, not a
+native-safety requirement: retirement alone already prevents waiter promotion.
+Keeping one ordered local sweep before receipt recovery avoids continuing an
+episode after known reclamation failure, at the cost of withholding the Active's
+receipt even when its native completion is certified. A failed waiter deletion
+therefore refuses that selection and requires later retry or the actionable
+storage-repair path. The deletion guard's model control establishes this chosen
+order, not that a retirement-only ordering would be unsafe.
 
 These rules produce at most one unresolved terminal receipt per peer. A waiter
 cannot manufacture a second receipt merely because it holds Full. They preserve
@@ -481,13 +504,15 @@ companion work remains peer-owned.
 | Companion offered, without ready | `ready` | Revalidate publicly; cancellation during the await prevents permit. |
 | Executor ready | `permit` | Fresh native resolution and one focus attempt if still eligible. |
 | Companion with an assigned tuple, before or after offer | `settled` | Accept matching terminal receipt, cancel further initiation and drain commands. An unattached activation can instead retire on cancellation/EOF without that receipt. |
-| Companion with a retained unattached-retired descriptor | First matching `settled` or recovery receipt | Accept `executor-lost` (or an ordinary no-effect cancellation/expiry/refusal), record that immutable receipt and answer `fully-retired`; do not enqueue or cancel any successor. |
+| Companion with a retained unattached-retired descriptor | First matching single-line recovery receipt | Accept `executor-lost` (or an ordinary no-effect cancellation/expiry/refusal), record that immutable receipt and answer `fully-retired`; do not enqueue or cancel any successor. |
 | Executor without an offer, or after settlement | `done` | Finish the dialog; this cannot settle a pending native call. |
 | Cancelled side | Matching late `attached`, `offer`, `ready`, `permit` | Consume without starting work. |
 | Retired tuple | Identical terminal duplicate | Acknowledge retained history only; never modify a successor. |
 
-The first-receipt row consumes a retained descriptor; it is distinct from
-acknowledging an identical terminal duplicate. A conflicting receipt, a foreign
+The first-receipt row uses the single-line recovery connection because the
+original dialog stream is closed. It rejects `focus-observed`: an unattached
+activation cannot have produced that outcome. It consumes a retained descriptor;
+it is distinct from acknowledging an identical terminal duplicate. A conflicting receipt, a foreign
 tuple, or a tuple absent from both retained descriptors and history is refused.
 
 The opening-specific close rules precede the general cancel/drain rules.
@@ -1044,6 +1069,14 @@ conflict, foreign/evicted tuples, and a late old command drain after a newer
 receipt is retained. Assert two descriptor cells, two streams, one history cell
 and 16 total durable/provisional slots independently. Cover invalid retained
 lists, opening-ticket exhaustion and admission with a still-draining old command.
+With a Full Waiter awaiting promotion after Active retirement, a foreign
+provisional claim must refuse without contacting its queue. Exercise lost ACK,
+failed receipt deletion, same-peer waiter replacement, failed waiter deletion,
+and foreign admission only after the hold clears. Separately exercise a Partial
+old opening's Bind completing during cancellation/join before a newer begin;
+the admission model's stronger request-time refusal does not check this fence.
+Reject a first `focus-observed` recovery receipt for an unattached-retired tuple;
+there is no live-stream `settled` delivery case for that closed dialog.
 Storage must prove Partial and Waiter release inferences under its exact boot
 and persistence barriers; abstract successful commits are not that proof.
 
@@ -1072,7 +1105,10 @@ at adoption to the cross-relaunch reservation and its refusal/recovery cost,
 the process-wide persistent preparation write, the global admission gate,
 socket-bound kernel process evidence for terminal reclamation, and local
 retirement of never-attached openings without a wire receipt, together with
-durable admission and bounded retained-tuple eviction.
+durable admission and bounded retained-tuple eviction. Evaluate the admission
+hold while a Waiter awaits promotion, the deletion-before-Active recovery failure
+dependency, the Full Active Bind-to-send crash window's reliance on the original
+peer, and descriptor retention until a later omitting begin or peer end.
 Rework existing records where those decisions belong; no new ADR is adopted
 for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
@@ -1100,13 +1136,23 @@ installation or additional Code permission is introduced by this design.
   receipt is discharged and reclaimed. Full Waiter stays locally recoverable;
   Full Active uses receipt recovery after a crash. Cost: an atomic promotion
   write, two inert descriptor cells, and ticket/retains correlation on opening.
-  No extra flush is added to an initially Active attachment path.
+  No extra flush is added to an initially Active attachment path. A crash after
+  Active Bind (or promotion) but before attachment send still requires recovery
+  at the original peer; peer renewal cannot receive that old tuple. If the old
+  peer identity is gone while its process survives, reclamation waits for exact
+  old-process death evidence or user-controlled restart recovery. An inert
+  unattached-retired descriptor can also remain indefinitely in a bounded cell
+  when no later same-peer begin omits it (unless receipt acceptance consumes it
+  or the peer ends). Neither is a live timer/stream or unbounded history cost.
 - **Persist a separate attachment commitment**, rejected for this candidate:
   it would distinguish Full-but-uncommitted Active from attachment-possible
   work, at the cost of another synchronous durability barrier per attachment.
   It still needs the same receiver discharge between commitment and send.
   Durable admission already distinguishes the waiter, so the additional write
-  buys a smaller conservative-recovery window rather than a missing safety rule.
+  would let the Full Active interval from Bind/promotion to attachment commitment
+  recover locally after a crash. It moves the remaining original-peer-dependent
+  receipt window to commitment-through-send; it does not eliminate that window.
+  The extra barrier is not required by the candidate's safety contract.
 - **Delay waiter tuple binding until admission**, rejected: it removes the
   durable Full waiter, but loses its learned identity across executor loss and
   still requires serialization with promotion/cancellation and bounded receiver

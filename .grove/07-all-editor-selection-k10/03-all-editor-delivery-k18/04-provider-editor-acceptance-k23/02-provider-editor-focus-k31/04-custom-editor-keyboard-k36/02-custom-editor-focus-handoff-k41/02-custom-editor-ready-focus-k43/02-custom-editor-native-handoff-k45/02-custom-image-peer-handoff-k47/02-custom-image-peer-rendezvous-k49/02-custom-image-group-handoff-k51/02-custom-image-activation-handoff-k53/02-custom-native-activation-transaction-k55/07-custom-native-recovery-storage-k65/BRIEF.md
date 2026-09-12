@@ -109,3 +109,13 @@ to the one-admitted-opening slice and identifies uncovered guards, physical
 slot reuse, peer-first closure and sampled actor attribution; the separate
 admission/receiver model adds the bounded composition without claiming a complete
 worker/wire model.
+
+Integration custom-native-admission-recovery-k75 clarifies that a live/provisional
+Waiter or pending promotion holds vacant admission for its peer, retaining
+foreign-claim/replacement checks explicitly in k67/k57. Deletion-before-Active
+recovery remains a visible fail-fast storage-sweep cost, with actionable repair
+still required from k67. The model now refuses first focus-success for a retained
+unattached tuple; its README narrows ACK, snapshot-fence and guard evidence.
+Original-peer recovery and inert retention costs remain candidate adoption
+considerations, not a waived delivery requirement. k67 remains live and must
+produce its reviewed concrete storage design before k62/k63/k57 consumption.

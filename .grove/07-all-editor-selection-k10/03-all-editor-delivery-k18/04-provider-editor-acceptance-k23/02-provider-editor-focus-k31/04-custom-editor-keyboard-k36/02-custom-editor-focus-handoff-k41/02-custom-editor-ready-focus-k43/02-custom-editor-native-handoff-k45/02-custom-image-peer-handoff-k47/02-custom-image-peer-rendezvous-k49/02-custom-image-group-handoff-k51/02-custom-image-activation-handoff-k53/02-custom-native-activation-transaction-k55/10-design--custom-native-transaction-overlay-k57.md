@@ -38,6 +38,21 @@ Reuse k54's execution-context result; it does not itself prove the proposed
 in-process actor or completion mechanism.
 
 ## Done when
+- Apply k75's admission clarification: a live/provisional Waiter or pending
+  promotion holds the vacant Active position for its peer. Refuse foreign
+  provisional claims before any peer send; cover lost ACK, failed receipt
+  deletion, same-peer waiter replacement and foreign admission after durable
+  waiter retirement clears the hold. Serialize replacement-role claims with
+  foreign admission; a refused newer selection must leave no older waiter to
+  promote. Native retirement still releases the former Active's ownership.
+- Test the spec's begin-time fence directly: permit the newer opening while
+  an older Bind is pending, cancel/join the older opening, complete its Bind,
+  and issue begin only after the retained snapshot is correct. The model's
+  stronger request-time refusal does not exercise this sequence. Cover failed
+  Reserve with a joined no-commit result, begin into a peer-closed stream,
+  descriptor-cell exhaustion independently of streams and serialized command
+  starts. Reject first focus-success for unattached-retired tuples via the
+  recovery connection; do not invent a live-stream settled case after EOF.
 - Exercise the reviewed admission/receiver composition at the shared native
   context and real companion worker: reserve-with-role, Bind, atomic promotion,
   crash on either side of commitment/send, and Full Waiter reclamation without

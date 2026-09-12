@@ -226,9 +226,12 @@ module editorAdmissionRecovery {
     s' = { ...s, jobs: s.jobs.set(k, { ...s.jobs.get(k), write: Idle }) },
   }
   // Receiver reads its own bounded cells/history, never the host's durable role.
+  // Payload 1 abstracts executor-lost/no-effect; 2 is a focus-success control.
   pure def accepts(x: State, k: int, owner: int, payload: int): bool =
     x.jobs.get(k).owner == owner and (
-      (x.cells.contains(k) and (x.jobs.get(k).outcome == 0 or x.jobs.get(k).outcome == payload)) or
+      (x.cells.contains(k) and
+        (x.jobs.get(k).phase != UnattachedRetired or payload == 1) and
+        (x.jobs.get(k).outcome == 0 or x.jobs.get(k).outcome == payload)) or
       (x.history == k and x.historyOutcome == payload))
   pure def received(x: State, k: int, owner: int, payload: int): State =
     if (accepts(x, k, owner, payload)) {

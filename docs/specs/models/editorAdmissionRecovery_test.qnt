@@ -41,6 +41,9 @@ module editorAdmissionRecovery_test {
     .expect(s.active == 2 and s.cells == Set(2) and capacity(s) == 1 and safety)
   run conflictingReceiptRefusedTest = acceptedReceipt.then(receipt(1, 1, 2))
     .expect(s.refused and s.historyOutcome == 1 and safety)
+  run unattachedFocusReceiptRefusedTest = terminal.then(receipt(1, 1, 2))
+    .expect(s.refused and s.cells == Set(1) and s.history == 0 and
+      not(s.jobs.get(1).reply) and safety)
   run foreignReceiptRefusedTest = terminal.then(receipt(1, 2, 1))
     .expect(s.refused and not(s.jobs.get(1).reply) and safety)
   run unknownReceiptRefusedTest = bound.then(receipt(4, 0, 1))

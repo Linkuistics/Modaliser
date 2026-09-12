@@ -311,9 +311,15 @@ Keys and opening tickets share ordered integers only in this abstraction;
 production keys remain opaque and the peer issues the ordering ticket.
 
 Host and receiver observations share one state record but have distinct fields.
-Send, delivery, persistent write initiation/commit, acknowledgement and deletion
-are separate transitions. Receiver acceptance reads only the tuple held in its
-cells/history, never the host's durable admission role. Unbounded `jobs` history
+Send, delivery, persistent write initiation/commit, host acknowledgement
+observation and deletion are separate transitions. Receiver acceptance sets
+`reply` in the shared record immediately; ACK loss means the host does not take
+`acknowledge`, not that a separate delivery event drops a reply. Legitimate host
+receipts have no independently stored payload: `progressStep` and the history
+branch of `receiptDischargeable` fix payload 1 (executor-lost/no-effect).
+Payload 2 supplies conflicting/focus-success inputs in named receiver tests;
+this is not coverage of the complete wire outcome schema. Receiver acceptance
+reads only the tuple held in its cells/history, never the host's durable admission role. Unbounded `jobs` history
 over this finite key domain is ghost state for assertions; only `held`, `cells`
 and `history` count as the corresponding actor's retained records. It is not
 permission for an implementation to keep forgotten identities indefinitely.
@@ -321,11 +327,11 @@ permission for an implementation to keep forgotten identities indefinitely.
 | Contract property | Named traces and discriminating controls |
 |---|---|
 | Full Active after EOF has a bounded first-receipt receiver; losing its ACK blocks new same-peer admission until retry/deletion | `firstRecoveredReceiptAfterEOFTest`, `lostAckBlocksNextSamePeerTest`, `identicalRetryThenDeletionTest`; `reject-first-retired-receipt`, `delete-without-ack` |
-| Conflicting, foreign and evicted/unknown receipts cannot change a successor | `conflictingReceiptRefusedTest`, `foreignReceiptRefusedTest`, `evictedReceiptCannotTouchSuccessorTest`, `unknownReceiptRefusedTest`; corresponding acceptance mutations |
-| An armed Active and Full Waiter recover separately; waiter retirement cannot release the Active slot or produce a second receipt | `waiterNeverReleasesArmedOwnerTest`, `fullWaiterNeverCreatesReceiptTest`, `waiterFirstThenActiveRecoveryTest`, `recoveryWaiterMustBeReclaimedFirstTest`; `forget-waiter-no-attachment-evidence`, `waiter-retirement-releases-active`, `retire-uncertified-effect`, `recover-active-before-waiter-reclamation` |
-| Promotion commits before attachment, preserves identity, and cannot overtake receipt reclamation | `promotionMustCommitBeforeAttachTest`, `committedPromotionCanAttachTest`, `promotionCannotOvertakeReceiptDeletionTest`; `attach-before-promotion-commit`, `promote-before-receipt-reclamation` |
+| Conflicting, foreign and evicted/unknown receipts cannot change a successor; an unattached-retired tuple cannot first report focus success | `conflictingReceiptRefusedTest`, `foreignReceiptRefusedTest`, `evictedReceiptCannotTouchSuccessorTest`, `unknownReceiptRefusedTest`, `unattachedFocusReceiptRefusedTest`; corresponding acceptance mutations, including `accept-unattached-focus-receipt` |
+| An armed Active and Full Waiter recover separately; waiter retirement cannot release the Active slot or produce a second receipt | `waiterNeverReleasesArmedOwnerTest`, `fullWaiterNeverCreatesReceiptTest`, `waiterFirstThenActiveRecoveryTest`, `recoveryWaiterMustBeReclaimedFirstTest`; `forget-waiter-no-attachment-evidence`, `waiter-retirement-releases-active`, `retire-uncertified-effect`, `recover-active-before-waiter-reclamation` checks the chosen deletion-first order, not a safety necessity |
+| Promotion commits before attachment, preserves identity, and cannot overtake receipt reclamation | `promotionMustCommitBeforeAttachTest`, `committedPromotionCanAttachTest`, `promotionCannotOvertakeReceiptDeletionTest`; `attach-before-promotion-commit` removes Active position, role and idle guards together (idle alone is masked); `promote-before-receipt-reclamation` |
 | Interrupted promotion is classified by its actual committed role; live cancellation still uses the no-send witness | `crashBeforePromotionTest`, `crashDuringPromotionCommitTest`, `promotionFailurePreservesWaiterTest`, `cancellationDuringPromotionTest`; the broader role/no-send controls exercise parts of this family |
-| Later begins retain unresolved tuples and cannot apply an older retention snapshot | `retainedActiveSurvivesWaiterReplacementTest`, `delayedOlderBeginCannotEvictNewFullTest`; `omit-retained-tuples`, `stale-begin-applies-retention` |
+| Later begins retain unresolved tuples and cannot apply an older retention snapshot; this checks snapshot content/ticket order, not the spec's begin-time fence | `retainedActiveSurvivesWaiterReplacementTest`, `delayedOlderBeginCannotEvictNewFullTest`; `omit-retained-tuples`, `stale-begin-applies-retention` |
 | A late old command drain cannot overwrite a newer receipt; acceptance does not settle the command | `lateOldDrainCannotEvictNewReceiptTest`, `receiptAcceptanceDoesNotCompleteCommandTest`; `late-drain-overwrites-history` |
 | Reserve/Bind, cancellation, retirement and deletion retain ownership until commit | `reserveAfterExpiryTest`, `bindAfterCancelTest`, `pendingBindCannotRetireTest`, `retirementCommitPrecedesReleaseTest`, `deletionCommitPrecedesReuseTest`; pending-write and early-release mutations |
 | Durable capacity and peer streams are independently bounded | `capacityIncludesLocalRetiredTest`, `streamsRemainUntilPeerDrainTest`; `ignore-capacity`, `ignore-stream-bound` |
@@ -337,13 +343,19 @@ receiver. It also checks retention before possible receipt creation and at most
 one unreclaimed receipt for this peer. `receiptDischargeable` checks the actual cells/history, not an
 unconditionally successful receipt operation. The late-drain trace failed on
 the initial completion-ordered history and passes with ticket ordering.
-Deterministic tests also cover peer-first close and a buffered old attachment
-after waiter supersession. These last guards have no dedicated mutation; the
-report lists the exact mutation targets rather than claiming every test is one.
+Deterministic tests cover peer-first close after Bind and a buffered old
+attachment after waiter supersession. Bind itself requires an `Unattached` peer
+cell, so Bind after peer-first close is disabled; the retained EOF recovery
+trace binds before close and then crashes. Begin into a peer-closed stream has
+no named trace. The cell-exhaustion guard in `canBegin` also has no named trace
+or mutation; while both cells own streams, the two-stream limit refuses first.
+`deliverAttach`'s `not peerStopped`, command serialization, and `canBegin`'s
+stream-membership conjunct have no isolated mutations. The report lists exact
+targets, not mutation coverage for every guard.
 
 Run `node docs/specs/models/verify-editor-admission.mjs` from the repository.
 The [retained report](editor-admission-verification.json) records Quint 0.32.0,
-45 passing named traces and 22 rejected, uniquely anchored mutations. Each
+46 passing named traces and 23 rejected, uniquely anchored mutations. Each
 mutation must typecheck and fail its named behavioral target; passing/failing
 test partitions must equal the complete test inventory. Assertion failures and
 disabled expected transitions count; parse/type/unset-state errors do not.
@@ -368,6 +380,22 @@ machines. A single pending-command flag and conditional `certifyEffect` event
 contest their interaction with admission and history; they do not implement
 navigation, offers, permits or AX completion. Request abstracts a successful
 identity opening and ticket allocation with provisional reserve initiation.
+Its fence is stronger than the spec: `canRequest` refuses while the Active is
+Partial or any write is pending, rather than letting an opening proceed and
+holding only its begin until prior binding or cancellation/join. Request also
+stops the Active immediately, so its later Bind cannot start. These restrictions
+mask one another: removing the Full/Armed test from `canRequest`, `idle` from
+`sendableBegin`, or the no-waiter request guard has no isolated trace/mutation.
+The snapshot-content control does not establish this begin-time fence. A Bind
+completing during a cancelled opening's join before the waiter's begin remains
+a required runtime seam check, as does failed Reserve/provisional-only release:
+`rejectWrite` excludes Reserve here.
+
+The model has no foreign peer claimant. The candidate's Waiter hold on a vacant
+Active position, foreign `busy` refusal during lost ACK/deletion, and atomic
+competition with same-peer waiter replacement require the storage and runtime
+seam checks. The older two-peer lifecycle slice has no waiter and cannot supply
+that evidence.
 Excess identify frames, exact timers, invalid retained lists, ticket overflow,
 byte framing, callback scheduling, legacy/external actors, peer death/renewal
 and arbitrary cross-peer traffic remain separate seam/model obligations.
