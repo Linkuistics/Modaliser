@@ -299,7 +299,13 @@ class Resolution:
 
 
 class Runtime:
-    """Single serial owner; witness booleans deliberately abstract platform evidence."""
+    """Single serial owner; witness booleans deliberately abstract platform evidence.
+
+    finish/resolve are separate experimental steps for fault injection. The
+    deployed owner must attempt resolve once after joining an uncertain finish,
+    before reporting failure; later attempts require explicit recovery action.
+    No native issue or synchronized never-issued witness is modeled here.
+    """
 
     def __init__(self, store: Store, *, recovering: bool = False) -> None:
         self.store = store

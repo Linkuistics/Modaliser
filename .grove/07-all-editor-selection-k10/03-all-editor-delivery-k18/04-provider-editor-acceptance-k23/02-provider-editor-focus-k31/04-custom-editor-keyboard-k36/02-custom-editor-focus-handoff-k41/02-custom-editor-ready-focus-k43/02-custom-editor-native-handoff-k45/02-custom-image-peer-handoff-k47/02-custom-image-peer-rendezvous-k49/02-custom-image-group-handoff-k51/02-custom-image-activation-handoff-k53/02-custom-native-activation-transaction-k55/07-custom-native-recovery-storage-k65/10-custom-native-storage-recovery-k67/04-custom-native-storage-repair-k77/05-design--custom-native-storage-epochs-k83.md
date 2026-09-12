@@ -49,3 +49,19 @@ descriptor neither persists a repair transaction nor proves cross-boot safety.
 All original k77 obligations remain binding in its brief. Enrollment/format
 controls are k82's; this child's deliverable is the complete epoch and recovery
 policy, including its availability cost and exact conditions for release.
+
+## Integrated resolution constraints
+
+k84 keeps committed-but-unreported Arm as a cancelled Armed Active. Until k62
+establishes the synchronized never-issued disposition it blocks every
+participating editor send, including legacy sends, despite withheld issue.
+Include this storage-caused armed debt and uncertain Complete in actionable
+recovery steps, preserving any required native evidence and coordinating k62
+without presuming its result. The first joined live resolution attempt is
+immediate and synchronous; later attempts require an explicit recovery action.
+Selections while recovery is pending are refused, do not trigger retry and are
+not queued. After recovery and obligation discharge a fresh selection is needed.
+Revision exhaustion pauses the entire store with all records/claims retained;
+its justified new-epoch publication must reset revision and cannot be another
+same-epoch seal. Preserve these costs without accepting permanent refusal or
+inventing the native certificate in this storage task.

@@ -47,3 +47,15 @@ unknown obligations. k83 must supply the complete routine and damaged-store
 recovery policy using this mechanism, without requesting a host reboot or
 altering the user's live environment merely for design/test. Use an owned,
 explicitly pinned TestAnyware clone only if GUI evidence is actually needed.
+
+## Integrated resolution constraints
+
+k84 defines join as actual connection/resource destruction and exclusion of
+future worker/callback writes; close-v2 success alone is insufficient. Supply
+native close-failure controls before and after COMMIT and predecessor-alive
+controls for RESERVED and EXCLUSIVE locks. A readable old image behind RESERVED
+must not release ownership; the mandatory immediate seal must fail until the
+predecessor is joined. A lock-free live connection must not be mistaken for a
+joined worker merely because a seal succeeds. Keep the native result distinct
+from delayed Scheme notification. These controls belong to this exclusion seam;
+the Python probe supplies neither deployed close semantics nor a runtime lease.

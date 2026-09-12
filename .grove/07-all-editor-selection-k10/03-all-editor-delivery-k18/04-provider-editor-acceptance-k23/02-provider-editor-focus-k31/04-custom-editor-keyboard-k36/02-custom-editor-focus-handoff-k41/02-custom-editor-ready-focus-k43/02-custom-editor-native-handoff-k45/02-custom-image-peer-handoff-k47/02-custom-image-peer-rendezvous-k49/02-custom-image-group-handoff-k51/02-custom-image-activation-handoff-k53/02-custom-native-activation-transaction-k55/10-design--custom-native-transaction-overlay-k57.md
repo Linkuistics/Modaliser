@@ -128,3 +128,18 @@ in-process actor or completion mechanism.
 The contract slice ran no GUI and owns no VM. The k53-owned clone is stopped.
 The original completion conditions remain in the ancestor briefs. Its model is
 an ownership abstraction, not a checked dialog implementation or native proof.
+
+## Integrated live storage controls
+
+Apply k84's resolution scheduling at the native owner seam: one synchronous
+attempt immediately after joining the uncertain writer and before reporting
+selection failure; join failure reports pending recovery without releasing
+ownership. Subsequent attempts require explicit recovery action. A selection
+while recovery is pending must refuse before any opening/contact, must not queue
+and must not implicitly retry; successful resolution never resumes the cancelled
+selection. Only a fresh selection after obligation discharge may be admitted.
+Exercise Arm and Complete lost results on both sides of COMMIT, retaining the
+actual Armed/accounted phase and all terminal obligations. Use only k62's reviewed
+completion/never-issued evidence, including the committed-but-unreported Arm
+whose native issue was withheld. The storage model supplies neither native issue
+nor that live witness, and does not test the report/trigger scheduling boundary.

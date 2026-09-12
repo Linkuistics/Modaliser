@@ -71,3 +71,12 @@ executor registration mechanism. Establish the executor's host-owned capture,
 durable binding and exclusive-lease ordering separately; k69 does not claim the
 peer probe proves those. Justify any different lifetime primitive with evidence
 and reconcile both consumers. Reuse never certifies pending AX effects.
+
+k84 assigns the storage-caused Armed case explicitly to the same disposition
+work: Arm committed but its joined result was lost, so cancellation withheld
+issue and a successful storage seal left Armed. Establish the synchronized live
+never-issued witness before releasing that record; a seal supplies no native
+certificate. Cover the owner dying before it can use that witness, and uncertain
+Complete persistence retaining Armed or the accounted disposition. Coordinate
+k83's user-visible global blockage/recovery cost; no new storage/native evidence
+or permanent-refusal waiver is supplied by integration.

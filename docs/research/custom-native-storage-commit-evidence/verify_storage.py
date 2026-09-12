@@ -83,6 +83,13 @@ def main() -> None:
     source = (DIRECTORY / "storage_model.py").read_text()
     mutations = [
         (
+            "seal-supplies-native-certificate",
+            'operation == "complete" and r.phase == "Armed" and witness',
+            'operation == "complete" and r.phase == "Armed"',
+            "test_ambiguous_result_holds_ownership_until_join_classify_seal[arm-committed]",
+            "DID NOT RAISE",
+        ),
+        (
             "uncertain-delete-releases-capacity",
             "pending is not None and not any(",
             "pending is not None and any(r.key == pending.key for r in pending.new.slots) and not any(",

@@ -79,7 +79,7 @@ No desktop, accessibility call, companion socket or host installation is used.
 
 ## Results and discriminators
 
-All 69 named cases pass: 64 storage traces and five verifier checks. Twenty-three
+All 73 named cases pass: 68 storage traces and five verifier checks. Twenty-four
 mutations fail at their named source assertions.
 The report keeps every case and control, rather than totals alone. A second
 run reproduced every named result and the complete normalized report byte for
@@ -91,11 +91,12 @@ byte, with all measured subject digests still matching the current files.
 | Actual rollback journal | The reserve child writes a 100,000-byte payload with a two-page cache, exercising multiple pages. This is not an injection inside SQLite's xWrite/xSync calls. |
 | Owned validation refusal | An oversized Reserve is claimed before encoding rejects it in `finish`. The owner retains the pending claim and resolves the unchanged image with an extra revision/seal and sticky cancellation. This is conservative resolution, not the failure table's early-validation release. Pre-ownership refusal has no pending claim; runtime adoption still owes certified early-refusal release. |
 | Known no-commit | READONLY is induced on the owned connection; SQLITE_FULL is induced by its page ceiling. Tests assert the actual SQLite error code and preservation of the old image/capacity. These are not device-I/O failure injections. |
-| Lost/ambiguous result | Reserve and Bind exceptions after UPDATE and after COMMIT retain the pending owner and refuse later claims until joined classification and a successful same-image seal. A committed-but-unreported Reserve counts once. Sticky cancellation then prevents attachment even when classification is committed. |
+| Lost/ambiguous result | Reserve, Bind, Arm and Complete exceptions after UPDATE and after COMMIT retain the pending owner and refuse later claims until joined classification and a successful same-image seal. A committed-but-unreported Reserve counts once. Sticky cancellation then prevents attachment even when classification is committed. |
+| Armed debt after resolution | Uncertain Arm preserves Full on no-commit and Armed on commit; uncertain Complete preserves Armed on no-commit and Full on commit. All remain cancelled. An Armed record refuses completion without a supplied abstract certificate, discriminated by `seal-supplies-native-certificate`; the seal itself earns none. These attached fixtures refuse local retirement and require terminal receipt disposition. Native issue and the synchronized never-issued witness are not modeled. |
 | Repeated uncertain seals | Alternating before/after-COMMIT seal-result loss keeps the immutable original outcome, pending owner and send fence. A committed seal after an uncommitted Bind leaves Partial; it never manufactures Full. Lost promotion results likewise preserve the actual Active/Waiter role. Each explicit attempt issues at most one seal. |
 | Failed rollback and COMMIT | SQLite's authorizer rejects ROLLBACK following an actual READONLY failure, or rejects COMMIT, for both an original Bind and a seal. Each raises SQLITE_AUTH and retains ownership even though connection close later restores the old image. Re-enabling storage permits classification and a seal. These failures are SQL-prepare rejection, not simulated failed device sync. |
 | Seal retry boundaries | Repeated READONLY seals retain capacity. A fabricated current-seal after image following known rollback, an obsolete original revision, a future revision and same-revision changed content all refuse. A late caller cannot invoke the attempted original write again; resolution cannot run on an unattempted or completed operation. |
-| Uncertain deletion and revision exhaustion | A committed-but-unreported deletion holds its original capacity position through seals until publication, while an uncommitted deletion keeps its record. Validation of the incremented revision refuses before a write could make the image unreadable; failed sealing at exhaustion remains owned for epoch repair. |
+| Uncertain deletion and revision exhaustion | A committed-but-unreported deletion holds its original capacity position through seals until publication, while an uncommitted deletion keeps its record. Validation of the incremented revision refuses before a write could make the image unreadable; failed sealing at exhaustion remains owned for epoch repair. The pending owner globally fences the store; a justified new epoch must reset revision, which a same-epoch seal cannot do. |
 | Promotion and admission | Full Waiter retains its peer's hold through lost ACK, failed receipt deletion, failed promotion and pending promotion. A foreign claim behind an owned pending operation records no simulated identify contact because the serial-context guard excludes it. The committed Waiter separately enforces its peer's hold. Both serialized orderings of foreign versus replacement claim are exercised after old-waiter retirement/reclamation. |
 | Waiter-first recovery | Failed waiter deletion prevents Active recovery even with a completion certificate. Retrying deletion permits recovery; an uncertified Armed Active remains intact. The mutation tests this chosen order, not a claim that the order is necessary for native safety. |
 | Physical position reuse | Sixteen receipts fill all positions. Failed deletion leaves capacity occupied; successful deletion permits position zero to hold a different key. A late old-key deletion is rejected while the replacement is also terminal, so a phase mismatch cannot mask the identity check. |
@@ -153,6 +154,28 @@ layout; no missing-anchor run was credited as a successful discriminator.
 Ruff formatting/lint and strict Pyright checks apply to the experimental Python
 files. No production build or GUI suite is needed for this design-only change.
 
+The live owner contract requires one immediate synchronous resolution attempt
+after joining an uncertain writer and before reporting selection failure.
+Later attempts require explicit recovery action; a selection while pending
+refuses without triggering retry or being queued. The experiment deliberately
+exposes `finish` and `resolve` as separate steps and does not test that scheduling
+or user-visible reporting. Successful resolution never resumes the old opening.
+The storage candidate retains the committed-but-unreported Arm availability gap
+until the native contract supplies its synchronized never-issued disposition;
+these tests do not close that gap or endorse permanent selection refusal.
+
+SQLite's [close contract](https://www.sqlite.org/c3ref/close.html) distinguishes
+successful destruction from BUSY and deferred close-v2 cleanup. Deployment must
+join resources and exclude future worker/callback writes. The mandatory seal
+also contests retained writer locks: under the
+[rollback locking contract](https://www.sqlite.org/lockingv3.html), RESERVED may
+leave the old image readable while preventing the immediate seal; EXCLUSIVE
+blocks reading. This is source-derived reasoning, not a predecessor-alive
+experiment, and lock acquisition alone cannot prove worker exclusion. Native
+close-failure and predecessor-alive controls remain at the enrollment/exclusion
+seam. A close failure preventing joined result publication after COMMIT remains
+uncertain even though the data committed.
+
 ## What this does not establish
 
 The storage model's exclusive serial owner, predecessor exclusion, process
@@ -169,7 +192,8 @@ journal-directory persistence loss, lock-path replacement or concurrent Modalise
 processes. The kill markers identify completed SQLite API calls, not internal
 journal-write phases. Seal and rollback failures are now exercised at SQL-call
 boundaries in one live owner. Process death during a seal and real asynchronous
-completion callbacks are not exercised. The current seal descriptor is volatile;
+completion callbacks, failed/deferred native close and predecessor-alive locking
+are not exercised. The current seal descriptor is volatile;
 successor recovery must consume the durable image under the separate exclusion
 and boot rules, not reconstruct an old result from a revision alone.
 

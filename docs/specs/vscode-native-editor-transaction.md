@@ -276,6 +276,16 @@ disk record alone cannot supply the live witness after a crash. A crash
 between persisting armed and issuing the call therefore refuses conservatively;
 a new executor must not guess that the write had not happened.
 
+The same missing disposition arises when Arm commits but its joined storage
+result is lost: storage resolution cancels the opening and retains Armed while
+issue remains withheld. A successful storage seal is not native completion;
+until the synchronized never-issued disposition is established, this case also
+blocks all participating sends, including legacy sends. Actionable storage
+recovery must account for that cost. Uncertain completion persistence likewise
+preserves Armed on no-commit or the accounted disposition on commit; cancellation
+and terminal receipt obligations remain. See the storage candidate's
+[resolution contract](vscode-native-editor-storage.md#resolving-an-uncertain-operation-and-its-seals).
+
 Persist the final terminal receipt, or a justified local opening retirement,
 before clearing the active reservation and releasing admission. Only receipts
 are replayed, never navigation, preparation or focus. Atomic record replacement

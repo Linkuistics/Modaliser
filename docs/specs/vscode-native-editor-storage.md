@@ -100,8 +100,8 @@ live runtime's original cancellation/phase fence after commit.
 | Reserve | Claim a free position and Active/Waiter role provisionally before identity contact; publish Partial with bound peer evidence and ticket before begin. Provisional claims count toward capacity and admission. |
 | Bind | Add the exact assigned activation to Partial, preserving role and opening identity. Full Active must commit before any attachment byte reaches a buffer. |
 | Promote | Change the exact Full Waiter to Active only after the previous Active is terminal and every same-peer receipt is durably reclaimed following acknowledgement. No extra capacity or new identity. |
-| Arm | Publish write kind and captured application lifetime on Full Active before the write can be issued. Preparation and focus use the same rule. |
-| Complete armed write | Replace Armed with the accounted-for completion disposition only with the native contract's certificate. Function return alone supplies none. |
+| Arm | Publish write kind and captured application lifetime on Full Active before the write can be issued. Preparation and focus use the same rule. A committed-but-unreported Arm stays Armed and cancelled after resolution; its missing never-issued disposition remains a native-contract prerequisite. |
+| Complete armed write | Replace Armed with the accounted-for completion disposition only with the native contract's certificate. Function return and storage sealing supply none. Resolution preserves Armed on no-commit or the accounted disposition on commit, with cancellation sticky in both cases. |
 | Retire locally | Publish LocalRetired using the live joined no-attachment witness, or valid successor Partial/Waiter evidence in the permitted boot scope. Clear only that record's live admission role. |
 | Retire with receipt | Publish the immutable complete-tuple receipt with its native retirement evidence and clear only its admission role. A live no-send owner must instead retire locally. |
 | Reclaim | Replace only the matching terminal record with an empty position. LocalRetired needs no peer request; Receipt requires matching acknowledgement or the separately established peer-retirement witness. Commit before reuse. |
@@ -175,8 +175,26 @@ original transition, issue a send, or supply a native retirement certificate.
 The pairs are bounded images, not an accumulating retry history. Complete
 allocation bounds remain part of the enrollment contract.
 
-Each explicit recovery attempt joins the previous connection and performs at
-most one new seal, under the same exclusive runtime lease and the same-boot
+**Join** means the serial owner has finished the preceding worker and excluded
+any later statement or callback from writing through it. For the native SQLite
+API, finalize all statements, close BLOB handles, finish backups and require
+successful connection destruction. `sqlite3_close` returning BUSY leaves a live
+predecessor; `sqlite3_close_v2` success alone can leave deferred destruction and
+is not a join. Keep ownership until resource destruction and worker exclusion
+are established. See SQLite's [close contract](https://www.sqlite.org/c3ref/close.html).
+A close failure after successful COMMIT takes the uncertain, sticky-cancellation
+route if it prevents the owner from publishing the joined result. It does not
+undo the committed image. The Python probe does not exercise native close failure.
+
+The native owner initiates one synchronous resolution attempt immediately after
+joining the uncertain writer and before reporting the failed selection. If join
+cannot be established, retain ownership and report recovery pending. The first
+attempt needs no user action; every later attempt requires an explicit recovery
+action. The experimental `finish` and `resolve` calls expose these steps
+separately for injection and inspection, and do not implement that scheduling.
+
+Each attempt joins the previous connection and performs at most one new seal,
+under the same exclusive runtime lease and the same-boot
 premises for an intact store. It reopens through SQLite recovery before comparing:
 
 | Retained state | Permitted observation and next step |
@@ -192,8 +210,21 @@ publish the original classification and clear this operation's pending claim.
 A known no-commit seal narrows its permitted result to the before image. An
 exception retains both possibilities until a later attempt compares them; neither
 case releases the owner. Check the incremented revision before any mutation.
-Exhaustion retains the record for a justified epoch transition; it never wraps or
-publishes an image the reader would reject.
+Exhaustion pauses the entire store, retaining every record and pending claim;
+all peers' admissions, transitions, begin snapshots and attachments are blocked.
+A justified new-epoch publication must reset the revision: no same-epoch seal
+can succeed at exhaustion. Never wrap or publish an image the reader rejects.
+
+Do not optimize away the seal when comparison finds the original before image.
+Under SQLite's [rollback locking contract](https://www.sqlite.org/lockingv3.html),
+a lingering predecessor's RESERVED lock can coexist with a reader of the old
+image but prevents the seal's immediate writer lock; EXCLUSIVE blocks the read
+itself. A failed seal or read retains the original uncertainty. This lock check
+detects retained writer locks, not every live connection or future callback,
+and does not replace the join or runtime lease. Certified no-commit in the
+failure table already has a joined rollback witness; image comparison alone
+does not. Native close-failure and predecessor-alive controls remain required
+at the deployment exclusion seam.
 
 For example, an uncommitted Bind leaves Partial at revision 7. A seal that commits
 at revision 8 but loses its result is resolved from its own 7/8 pair. A successful
@@ -202,13 +233,34 @@ and leaves the opening cancelled. It cannot reinterpret the seal's commit as
 Bind, recreate Full, or revive attachment. Promotion and deletion use the same
 rule with their original role/position changes.
 
+A resolved Arm that did not commit leaves Full Active; one that committed leaves
+Armed Active. Neither may issue the cancelled native write. Even with issue
+withheld, the Armed case cannot retire locally or clear Armed on storage evidence:
+until the native contract establishes its synchronized live never-issued
+disposition, it blocks every participating editor send, including legacy sends.
+This storage-caused availability gap belongs in actionable recovery as well as
+native completion design; it is not an accepted permanent refusal policy.
+
+A resolved Complete that did not commit leaves Armed and still requires its
+original established completion evidence for a new expected-phase disposition
+commit; do not replay the native effect or blindly replay the uncertain write.
+A committed Complete retains the accounted-for disposition (Full in the model).
+Both outcomes leave the opening cancelled. The already-attached invocation
+still needs terminal receipt retirement and acknowledgement/reclamation; Full
+does not revive selection or supply a live no-attachment witness. Loss of the
+owner also loses any merely live completion/never-issued witness and requires
+the successor's separately justified recovery disposition.
+
 A failed attempt ends with storage recovery pending; it does not schedule a
 background retry. Once writable storage is restored, the next explicit recovery
-attempt compares the retained pair and tries one seal. Tell the caller that
-selection remains paused while recovery is pending. After successful resolution,
-normal original-key retirement/reclamation may proceed and a new explicit
-selection may be admitted. Recurring I/O failure, invalid state or revision
-exhaustion uses the separately required repair procedure; retrying forever is
+action compares the retained pair and tries one seal. A selection arriving while
+recovery is pending is refused without an opening, peer contact, queued work or
+implicit retry, and reports that explicit storage recovery is needed. After
+successful resolution, normal original-key retirement/reclamation may proceed and a new explicit
+selection may be admitted once those obligations permit it. Even a successful
+first resolution reports the original selection failed; it never resumes it.
+Recurring I/O failure, invalid state or revision exhaustion uses the separately
+required repair procedure; retrying forever is
 not that procedure.
 
 Result notifications carry the runtime lifetime, opening key and expected

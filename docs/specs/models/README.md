@@ -419,8 +419,11 @@ now exercises a complete-image candidate against temporary SQLite files,
 including same-boot child-writer interruption, physical position reuse and two-peer
 provisional admission. It also exercises live resolution across repeated seal
 failures, rejected rollback/COMMIT, immutable original outcomes and unresolved
-deletion capacity. Those failure states are not composed into the admission
-abstraction. Its native witnesses and serial runtime are supplied
+deletion capacity, plus uncertain Arm/Complete phase retention and refusal to
+complete Armed without an independently supplied certificate. Native issue,
+the synchronized never-issued witness, failed native close and automatic first
+resolution scheduling are not modeled. Those failure states are not composed
+into the admission abstraction. Its native witnesses and serial runtime are supplied
 premises. It is not composed with these Quint models and does not change their
 atomic-commit assumption or establish initialization, repair or power-loss safety.
 

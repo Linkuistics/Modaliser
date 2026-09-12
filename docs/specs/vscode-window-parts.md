@@ -326,6 +326,9 @@ The [intact-store persistence candidate](vscode-native-editor-storage.md) now
 defines bounded SQLite image commits and same-boot interruption handling.
 Its live resolver preserves the original operation's outcome across repeated
 seal failures and holds unresolved deletion capacity until publication.
+Resolution never supplies native completion: a committed-but-unreported Arm
+stays cancelled and Armed, blocking participating sends until a justified
+disposition exists. The storage/native recovery work must resolve that cost.
 Its [temporary-storage controls](../research/custom-native-storage-commits.md)
 do not establish cross-boot release, runtime exclusion or recovery of lost data.
 Routine boot rollover remains an explicit startup prerequisite, distinct from

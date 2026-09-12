@@ -292,7 +292,7 @@ class LostResult(RuntimeError):
 
 
 @pytest.mark.parametrize("boundary", ["updated", "committed"])
-@pytest.mark.parametrize("operation", ["reserve", "bind"])
+@pytest.mark.parametrize("operation", ["reserve", "bind", "arm", "complete"])
 def test_ambiguous_result_holds_ownership_until_join_classify_seal(
     runtime: Runtime, boundary: str, operation: str
 ) -> None:
@@ -300,6 +300,15 @@ def test_ambiguous_result_holds_ownership_until_join_classify_seal(
     if operation == "bind":
         runtime.finish()
         runtime.start("bind", "a")
+    elif operation in {"arm", "complete"}:
+        runtime.finish()
+        runtime.start("bind", "a")
+        runtime.finish()
+        runtime.attach("a")
+        runtime.start("arm", "a")
+        if operation == "complete":
+            runtime.finish()
+            runtime.start("complete", "a", witness=True)
 
     def lose(stage: str) -> None:
         if stage == boundary:
@@ -314,6 +323,28 @@ def test_ambiguous_result_holds_ownership_until_join_classify_seal(
     expected = "committed" if boundary == "committed" else "no-commit"
     assert runtime.resolve() == expected
     assert not runtime.attachable("a")
+    assert "a" in runtime.stopped
+    if operation in {"arm", "complete"}:
+        phases = {
+            ("arm", "updated"): "Full",
+            ("arm", "committed"): "Armed",
+            ("complete", "updated"): "Armed",
+            ("complete", "committed"): "Full",
+        }
+        phase = phases[operation, boundary]
+        assert runtime.store.read().find("a").phase == phase
+        with pytest.raises(Refused):
+            runtime.start("local", "a", witness=True)
+        if phase == "Armed":
+            with pytest.raises(Refused):  # control: seal-supplies-native-certificate
+                runtime.start("complete", "a")
+            # This supplied witness is NOT earned by the storage seal. Native
+            # completion/never-issued proof remains the separate k62 contract.
+            runtime.start("complete", "a", witness=True)
+            runtime.finish()
+        runtime.start("receipt", "a", witness=True)
+        runtime.finish()
+        return
     if operation == "reserve" and boundary == "updated":
         assert runtime.held() == 0
     else:
