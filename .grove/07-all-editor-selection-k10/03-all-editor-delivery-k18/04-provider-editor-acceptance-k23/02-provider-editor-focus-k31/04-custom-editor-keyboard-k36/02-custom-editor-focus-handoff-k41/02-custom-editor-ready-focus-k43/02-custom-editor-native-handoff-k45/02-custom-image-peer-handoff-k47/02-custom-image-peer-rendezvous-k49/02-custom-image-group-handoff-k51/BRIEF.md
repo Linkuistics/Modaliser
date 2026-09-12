@@ -1,4 +1,4 @@
-# custom-image-group-handoff-k51
+# custom-image-group-handoff-k51 — brief
 
 
 ## Goal
@@ -52,3 +52,32 @@ the ancestor brief. The window marker experiment measured no image focus action,
 no group mapping and no activation latency. Targeted clicks remain authorized
 if needed, with provider zoom/content effects verified. No custom waiver or
 fixed readiness delay is granted.
+
+## Decisions (running log)
+
+- Use the owned, explicitly pinned TestAnyware clone `custom-group-k51`.
+  Graph startup fails with the incompatible active-generation diagnostic;
+  no project, generation or index coverage is established. Use targeted source
+  fallback without stopping another session.
+- Verify the current public layout against native editor-group structure before
+  choosing a handoff interface. The earlier native link and focus action remain
+  established controls. Native correspondence needs runtime evidence; a formal
+  model cannot establish it. Keep any experiment isolated from production and
+  retain the existing activation operation as the eventual lifecycle owner.
+
+## Decomposition
+
+The public-group/native-grid correspondence and activation-owned automatic
+handoff require different controls. `custom-image-group-association-k52` records
+the current layout observation and its limits. `custom-image-activation-handoff-k53`
+retains request ownership, automatic actual-overlay keyboard delivery and the
+bounded lifecycle. Every original completion condition above remains this node's
+obligation. No implementation planning is earned by observation alone.
+
+The group evidence is in `docs/research/custom-image-group-association.md`.
+Current public layout and native grid structure correspond through duplicate
+resources, reorder and a nested split in the tested main window. The auxiliary
+control exposes a background marker and a global-group/active-layout mismatch;
+neither may be converted to a guessed target. k53 retains activation ownership,
+compatibility/availability, automatic keyboard delivery and bounded completion.
+The k51-owned clone is stopped; no production focus action or installation lands.

@@ -1,0 +1,548 @@
+{
+  "observations": {
+    "duplicate-groups": {
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mty5j7m6-om-2eluv.sock",
+      "window": 0,
+      "mappings": [
+        {
+          "ref": 1,
+          "column": 1,
+          "active": true,
+          "slot": 1,
+          "name": "focus.svg",
+          "nativeLeaf": 171,
+          "placeholder": "webview-editor-element-2b6aad11-14ac-416c-86db-0b300051bea0",
+          "target": "cef3da15-d34e-445b-bad4-b074fff631ed",
+          "content": 404
+        },
+        {
+          "ref": 2,
+          "column": 2,
+          "active": false,
+          "slot": 0,
+          "name": "focus.svg",
+          "nativeLeaf": 220,
+          "placeholder": "webview-editor-element-a564404b-48f6-417a-af48-6e9514ceda8a",
+          "target": "dad39b56-938c-4abb-aecc-c08985d3a1aa",
+          "content": 395
+        }
+      ],
+      "spanMs": 1119,
+      "nativeNodes": 413
+    },
+    "moved-groups": {
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mty5j7m6-om-2eluv.sock",
+      "window": 0,
+      "mappings": [
+        {
+          "ref": 2,
+          "column": 1,
+          "active": true,
+          "slot": 0,
+          "name": "focus.svg",
+          "nativeLeaf": 171,
+          "placeholder": "webview-editor-element-a564404b-48f6-417a-af48-6e9514ceda8a",
+          "target": "dad39b56-938c-4abb-aecc-c08985d3a1aa",
+          "content": 395
+        },
+        {
+          "ref": 1,
+          "column": 2,
+          "active": false,
+          "slot": 1,
+          "name": "focus.svg",
+          "nativeLeaf": 209,
+          "placeholder": "webview-editor-element-2b6aad11-14ac-416c-86db-0b300051bea0",
+          "target": "cef3da15-d34e-445b-bad4-b074fff631ed",
+          "content": 404
+        }
+      ],
+      "spanMs": 16263,
+      "nativeNodes": 417
+    },
+    "nested-complete": {
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mty5j7m6-om-2eluv.sock",
+      "window": 0,
+      "mappings": [
+        {
+          "ref": 2,
+          "column": 1,
+          "active": false,
+          "slot": 0,
+          "name": "focus.svg",
+          "nativeLeaf": 178,
+          "placeholder": "webview-editor-element-a564404b-48f6-417a-af48-6e9514ceda8a",
+          "target": "dad39b56-938c-4abb-aecc-c08985d3a1aa",
+          "content": 434
+        },
+        {
+          "ref": 3,
+          "column": 2,
+          "active": true,
+          "slot": 0,
+          "name": "focus.svg",
+          "nativeLeaf": 210,
+          "placeholder": "webview-editor-element-6f9564d1-5027-421f-8bfe-b8f4b79a1926",
+          "target": "76ce4c86-c4d2-4009-8024-f8cf37351b16",
+          "content": 456
+        },
+        {
+          "ref": 1,
+          "column": 3,
+          "active": false,
+          "slot": 1,
+          "name": "focus.svg",
+          "nativeLeaf": 248,
+          "placeholder": "webview-editor-element-2b6aad11-14ac-416c-86db-0b300051bea0",
+          "target": "cef3da15-d34e-445b-bad4-b074fff631ed",
+          "content": 443
+        }
+      ],
+      "spanMs": 21348,
+      "nativeNodes": 465
+    },
+    "hidden-image": {
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mty5j7m6-om-2eluv.sock",
+      "window": 0,
+      "mappings": [
+        {
+          "ref": 2,
+          "column": 1,
+          "active": false,
+          "slot": 0,
+          "name": "focus.svg",
+          "nativeLeaf": 178,
+          "placeholder": "webview-editor-element-a564404b-48f6-417a-af48-6e9514ceda8a",
+          "target": "dad39b56-938c-4abb-aecc-c08985d3a1aa",
+          "content": 464
+        },
+        {
+          "ref": 3,
+          "column": 2,
+          "active": true,
+          "slot": 1,
+          "name": "alpha.txt",
+          "nativeLeaf": 210,
+          "content": null
+        },
+        {
+          "ref": 1,
+          "column": 3,
+          "active": false,
+          "slot": 1,
+          "name": "focus.svg",
+          "nativeLeaf": 272,
+          "placeholder": "webview-editor-element-2b6aad11-14ac-416c-86db-0b300051bea0",
+          "target": "cef3da15-d34e-445b-bad4-b074fff631ed",
+          "content": 473
+        }
+      ],
+      "spanMs": 21460,
+      "nativeNodes": 487
+    }
+  },
+  "mutations": [
+    {
+      "name": "changed-peer",
+      "expected": "peer changed"
+    },
+    {
+      "name": "obsolete-marker",
+      "expected": "missing or ambiguous peer marker"
+    },
+    {
+      "name": "foreign-process",
+      "expected": "foreign foreground process"
+    },
+    {
+      "name": "wrong-window",
+      "expected": "marker window not focused"
+    },
+    {
+      "name": "native-gap",
+      "expected": "native coverage gap"
+    },
+    {
+      "name": "missing-record",
+      "expected": "incomplete native record"
+    },
+    {
+      "name": "stale-public-sample",
+      "expected": "stale public sample"
+    },
+    {
+      "name": "layout-orientation",
+      "expected": "orientation mismatch"
+    },
+    {
+      "name": "groups-in-another-part",
+      "expected": "public groups span another editor part"
+    },
+    {
+      "name": "missing-leaf",
+      "expected": "layout branch count mismatch"
+    },
+    {
+      "name": "failed-grid-children",
+      "expected": "failed AXChildren read"
+    },
+    {
+      "name": "wrong-selected-slot",
+      "expected": "native selected slot mismatch"
+    },
+    {
+      "name": "changed-native-name",
+      "expected": "native slot name mismatch"
+    },
+    {
+      "name": "missing-link",
+      "expected": "missing or ambiguous image link"
+    },
+    {
+      "name": "dangling-link",
+      "expected": "dangling native reference"
+    },
+    {
+      "name": "shared-image",
+      "expected": "shared resolved image content"
+    },
+    {
+      "name": "duplicate-marker",
+      "expected": "missing or ambiguous peer marker"
+    },
+    {
+      "name": "ambiguous-image-content",
+      "expected": "missing or ambiguous image content"
+    },
+    {
+      "name": "unread-image-candidate",
+      "expected": "failed attribute enumeration"
+    },
+    {
+      "name": "failed-candidate-role",
+      "expected": "failed AXRole read"
+    },
+    {
+      "name": "failed-candidate-title",
+      "expected": "failed AXTitle read"
+    },
+    {
+      "name": "failed-marker-identifier",
+      "expected": "failed AXDOMIdentifier read"
+    }
+  ],
+  "labelIndependence": true,
+  "auxiliaryRefusal": "marker window not focused",
+  "hostInputs": 74,
+  "guestInputs": 47,
+  "subjects": [
+    {
+      "path": "docs/research/custom-group-evidence/accessibility-enabled.json",
+      "sha256": "b3f61e22e95351f2452dd285d197ae34c42dd47f33ae188761ab0c99eb983775"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/actions.jsonl",
+      "sha256": "5a0ba4d871e79c2fd69a673bbd59dacdc3217ea59c2f6b7ef1c8ff8e58efc18a"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/after-guest-command.json",
+      "sha256": "5378cc61c5f480436c9acc25c564feb00413ac074996062d66c3b000f0c563ed"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/after-guest.json",
+      "sha256": "874f9d9b1035da9cff1fd6c33a5cd9eb314339a0c6a098f37a02f2c2d356c005"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/after-host.json",
+      "sha256": "f720d4ea3c4a82772942f4e952c07fabb368f52e233a9f3da086934fa065e6f5"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/association.mjs",
+      "sha256": "14ff73a651c80a9a206a3cf3ecfff963e88563679fba0b5acfa46b86db78d90e"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-complete-after-command.json",
+      "sha256": "66b203bc1436a803e6f7f88594ab92b99acfc3305d7bf1d25c5aa9ef39ded3fe"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-complete-after.json",
+      "sha256": "a9e4921ee719b92ecc1d1436fe4e90edff5399503c85d6322bbd498fd9e5d0b0"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-complete-before-command.json",
+      "sha256": "4896ad20d9b01f3fd5f76811336809067f311ee8ff78e79b47c7c2a97981ca14"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-complete-before.json",
+      "sha256": "69b40f759bae17c24de2afe339df9155efbe8326b039b0e3f8602c3d9c23b1c5"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-complete-native-command.json",
+      "sha256": "610fccd00a49ac2a0b1978e13733d2b46a85b6dbc85db68489ba0095ddc8212d"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-complete-native.json.gz",
+      "sha256": "2927049ce30246f1e1d4f4adf54c1d39523a9d723f7055462a85447ac29ea0bb"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-complete.png",
+      "sha256": "5ec8dbf82b5003af2ee1863dd5ec6100e5150cb57a9be41bdeed8eaf2167096b"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/auxiliary-setup.json",
+      "sha256": "022f7f93205006f50dc15dc2d3743d352153c37120db988ff89a8034a898b2b6"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/before-guest.json",
+      "sha256": "874f9d9b1035da9cff1fd6c33a5cd9eb314339a0c6a098f37a02f2c2d356c005"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/before-host.json",
+      "sha256": "f720d4ea3c4a82772942f4e952c07fabb368f52e233a9f3da086934fa065e6f5"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/before-reorder.png",
+      "sha256": "1c855b70e9700f9b5af4cdb6fe2d740cb8583de1c47047dad7b586e83b13aeb9"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/capture.mjs",
+      "sha256": "d51881d274926c4cfd01d4395de7138523512a29ea9ff69ae6b0597de73a201e"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/clone-stop.json",
+      "sha256": "3b58a7b090b14894e901d82efdf4c911292a26ef166496c5dd4d01a3aa375202"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/code-package.json",
+      "sha256": "7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/code-product.json",
+      "sha256": "3bdb8d24b383ababbf50319aec7042a60642dc12d2723439494d5a6b77e32669"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/drive.mjs",
+      "sha256": "e38acd22703abc7d432f61447df16174faf0d8b3dee3aec9b3a5d1eb5511cce6"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/duplicate-groups-after-command.json",
+      "sha256": "2fde3aefd520d24c4ffe2749a90b6077ba4da0f2a66e45585dc8e171a32f8b4f"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/duplicate-groups-after.json",
+      "sha256": "e5785d3e4770db895c7196211264acd000762be2a75c633473265dcea4a86fb7"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/duplicate-groups-before-command.json",
+      "sha256": "d95a9667fde81ea36854532b528d133a657be99c3be961fe0e42f491a974b544"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/duplicate-groups-before.json",
+      "sha256": "df0da92308062782c37cf5dbb0a6ce55dd4d4523c8c9dee9b1d1ae70f6f6a778"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/duplicate-groups-native-command.json",
+      "sha256": "54084a0345e5aa1ef68795cc70a8b35191730d1c9caf4d516305a99bc335e3ea"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/duplicate-groups-native.json.gz",
+      "sha256": "0527f3094ec0da182d07783e40ae222f37402855e94880ef4ebeac2bfbedddd5"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/duplicate-groups.png",
+      "sha256": "84728886b056bc62f73cf428a28981595b8905261b6601844ff10b009bcf4fe0"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/group-current.png",
+      "sha256": "80e186403dd0912fcd415cd7e871f12cce248e1f9e06feb0336f3b6b9b7b1c33"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/guest-os-command.json",
+      "sha256": "5d7f9e19c51cef4a120630bec466f87257c59267e4ea39495e5810f03f9473db"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-image-after-command.json",
+      "sha256": "522f50bc366e6495eaf6fb4d8281de24e55436acce6bcc94b1a367aa5e897045"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-image-after.json",
+      "sha256": "d72b0fc2f932e8a3595d64aa0827abd7cbc952fb02d3338eab637743c4d4c0ac"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-image-before-command.json",
+      "sha256": "619d6e2f04bd00b70d4a89bcb6064657456fa1698a34d8e6dcb1ee1675d69480"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-image-before.json",
+      "sha256": "74873fa85dcd6ad1a8702815d98300b7693d5dcaf4e35a93e1782a52b479f83b"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-image-native-command.json",
+      "sha256": "e85b6e6dfd3115474bf3df2fcea6803dece4c7863df3b40ec71e14d4098f1629"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-image-native.json.gz",
+      "sha256": "5ec839d4e796a2f41a49dd9e594f50ca8af990d66ef29795d20f33c7ce8d9e11"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-image.png",
+      "sha256": "e95b94dd9ccd4a5621ed9da819a28f9231fd2f948ebffe979d864c9c8ade92d7"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/hidden-setup.json",
+      "sha256": "2a3edba4e3cedf21f3b8e90851d097076119f881cfde23923a049ef4417a7110"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/image-ready.png",
+      "sha256": "84acfe471a4314c90a2479e9319b9586a8b7cc161654ad18d88853ed022c9b11"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/inventory.mjs",
+      "sha256": "dea6c9baa2f382fa15f83a98a4f13e2a6f934b45b5b4a82d7abe61e7ab5661bb"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/launched.png",
+      "sha256": "4b6039619aa986da19ddc3c017a05cc6116d726d7182fa3d4fbc39beb12af65e"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/marker.cjs",
+      "sha256": "f4a2e5ccf862da36dd2052b9d2f1709d1da305a8030e2204d1f0677bffe8d60d"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/moved-groups-after-command.json",
+      "sha256": "d0b7b6cd1a51438f94bb5e0b908c4652ede421da6c37acdd0bd16f0a30df9947"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/moved-groups-after.json",
+      "sha256": "c951faa4615b5ef1dbea14278963f53698540139c5862d6b989839fb7fcefe9b"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/moved-groups-before-command.json",
+      "sha256": "aa753b3a48aea09641ac5450db49b00f7a2c4fdc0995ee04a993cd3f574251a7"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/moved-groups-before.json",
+      "sha256": "b9963c0ae502e83019532dc7e5be430364b64a9e4ebccf75ccc62624d3a9a1ce"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/moved-groups-native-command.json",
+      "sha256": "5f77da6ad3e661c1723e713ffc95acac66a492e0e1f510263892d0b653d4864d"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/moved-groups-native.json.gz",
+      "sha256": "631e44940e814caa6dc398c3acae9e5283f5a46ad9ae2d93bc6a6040c60bde33"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/moved-groups.png",
+      "sha256": "11f8dcc07d7ff8743e957730ec1b0b8a3110ffb20d57d8c704234b43a77120bc"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-complete-after-command.json",
+      "sha256": "54d9b5644b052ef8212a16befd5e0c626f222a464ac98b1440e7cfbdffd72940"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-complete-after.json",
+      "sha256": "fd6df00ee652789d412400c63b791f1e78008332367dc2176d3ca8e8b189b19e"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-complete-before-command.json",
+      "sha256": "e601b07e0c1f99e0a9b03345f7e23b1c6ef2339591b7824ad9c4c798c59f327b"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-complete-before.json",
+      "sha256": "cd49c3bad146757c44387b4a315f236d0005967a0d0f32251a85916c08d87e86"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-complete-native-command.json",
+      "sha256": "7a304208fa40c99c98da1235ee1e7d2a0bbf06e5e1436bb4b74a4ee26b8f67f5"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-complete-native.json.gz",
+      "sha256": "4a0a60958ee6f30a9596171491ca937f3234dac71aad2b96c9637c41e3035af5"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-complete.png",
+      "sha256": "6b17a87e02e45307e2ef79776b55040a7a6a0d35c631b2783120a42f62b132eb"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/nested-setup.json",
+      "sha256": "00f4b596d0798babcdd430172231bab8ebd26bb19282cabf22550447eef7321a"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/prepare-variant.mjs",
+      "sha256": "758b568b3757e72d27a8cb30a1cf3b2fc4818ee6377b3ef2733907632e4b9b21"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/reload-palette.png",
+      "sha256": "4d8a2b4fece8c9a2ca8dd0bed22719fb64578352ee30d78eee2212925a8c4263"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/reloaded.png",
+      "sha256": "65629504b3b9ed0518d26fa4607fd3dda2d7ccd2c0cf12471db2686a6f54d5b4"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/reopen-menu.png",
+      "sha256": "f20865c42e4758fd0415de6c1969f67882ed4199a70009d19a9d07217ebb698b"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/reorder-setup.json",
+      "sha256": "b880778253cf9668a233b1c88e7453c4a312f85f3115da1ee4db8e5fb7aecbf8"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/sample.mjs",
+      "sha256": "8d9edff9e543a0c54035033bcc3d6aa8f92599449a487f17c630c2134b56cadd"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/single-after-command.json",
+      "sha256": "dc74751a38da473d643a825b2b8ddbca0e6aaadbf155bb04bb2271105ff4f284"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/single-after.json",
+      "sha256": "c2fdf4d803d8dfd05737603365838f36a5a1ce3e6fb5fb34e2a3a4275c3afdb6"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/single-before-command.json",
+      "sha256": "27604b54c0941fa78d342f5e80e40c7fa040cf7d584ab1ee805b738bfb95d9fa"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/single-before.json",
+      "sha256": "823420d1dd93e2212dcfc4abb0de79c4a8b7fe47d639c64bcd705fb74aaf154c"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/single-native-command.json",
+      "sha256": "f5507a655126f9324ba6df5ecd5194304ddd876314bb2dd029111805d59fd6b3"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/single-native.json.gz",
+      "sha256": "eacd6105306ce054dd91a6198338f170e96c1e13e441b1483ad6cc3f5baf68dc"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/single.png",
+      "sha256": "d6c67540e42fef8f3574a05444e5912c92bcd5fc6da88d8e374b343f42f67500"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/source-identities.json",
+      "sha256": "3378d107b78fba638089f7dba2c6d458a546f649b01caf0526ac6bb71914746a"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/split-pair-before-command.json",
+      "sha256": "53b66b72a936ee4d2f7d1b5cfc60c6852daa38faa2e8764cef791fcb8a0b783b"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/split-pair-before.json",
+      "sha256": "f948013e98f46e38952b44ad3e324ab4e27dab5eeb6af0cdfe102bbf81c8aa3d"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/split-pair-native-command.json",
+      "sha256": "dffc9e1357dd0ca05e17cb6d2953b91b416c5f817c40ad11868ccf85ea8b798a"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/trigger-current.png",
+      "sha256": "6c71969a0ef731dbe4e3b088230e090be4bd80b5038a59eaf71f3b72bc6fa341"
+    },
+    {
+      "path": "docs/research/custom-group-evidence/verify.mjs",
+      "sha256": "3404e650e147fef23b630bf0ff63b12767bc178b2ae5f285bb2bf1552b20fb6e"
+    }
+  ]
+}

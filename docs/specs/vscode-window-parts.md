@@ -237,8 +237,8 @@ establish an explicit `AXLinkedUIElements` relationship from the editor's native
 placeholder to its detached image content. The relationship distinguishes
 duplicate resources in split groups, changes target after replacement and
 retains native window ownership with another window open. It establishes the
-placeholder-to-content association only; the originating peer and saved public
-group are not yet bound to that placeholder. Missing, ambiguous or stale native
+placeholder-to-content association; by itself it supplies no public-group or
+peer join. Missing, ambiguous or stale native
 observations supply no target. Displayed group labels and generated native IDs
 are not adopted public-group identities.
 
@@ -254,10 +254,28 @@ status UI or wire protocol. Its diagnostic files and sequential peer/native
 readings do not supply request ownership, a public-group join or permission for
 a later focus effect. Missing or ambiguous markers provide no candidate.
 
+The [group-layout controls](../research/custom-image-group-association.md)
+establish a conditional current public-group/native-grid correspondence in the
+tested main window. Duplicate resources retain separate linked content through
+group reorder and nested splits. The public group reference remains the identity;
+its freshly read column locates a leaf only when the current public layout and
+native grid structure agree, including the selected slot and exact tab name.
+Native group-label descriptions are not identities. The native rendering and
+tree shape remain framework compatibility conditions, and the diagnostic
+interpreter is not an activation-owned resolver.
+
+Auxiliary windows expose a limit of that observation: public columns span editor
+parts, while the public layout describes the active part. In the tested auxiliary
+window the marker remains in the background main window, with four public groups
+but one active-layout leaf. Neither a background marker nor an assumed column
+offset supplies the missing join. Unresolved window, layout or selected-content
+correspondence supplies no native target; other visible image content cannot
+substitute for a hidden selected target.
+
 The listing continues to come from the companion model. No native focus action
-is wired into the overlay yet;
-automatic delivery needs a supported join to the originating native window,
-group and current selected content, including split/duplicate/window controls.
+is wired into the overlay yet. Automatic delivery still needs an activation-owned
+composition of the window, current public-group and native-content observations,
+with repeated actual-overlay keyboard-delivery controls.
 
 Any subsequent handoff stays inside the existing bounded editor-activation
 operation. It must carry the original peer/group/slot/name through every await,
@@ -1471,6 +1489,17 @@ must bind any marker to the addressed peer's current activation, revalidate it
 before effects, and cover hidden UI, auxiliary windows and peer restart. Keep
 native identifier compatibility distinct from public API availability. Neither
 these controls nor their metadata verifier establish automatic image focus.
+
+The group-layout controls retain public object references while columns change,
+with distinct links for duplicate resources, a nested layout, selected slot/name
+agreement and an image hidden behind a text tab. Their auxiliary-window refusal
+keeps native-window ownership separate from the public group/layout mismatch.
+The retained interpreter's corruption checks cover structure, missing reads,
+names, selection and linked content; they do not implement shipping refusals.
+Before adopting a handoff, establish compatibility and native availability under
+the actual activation, including hidden UI, other window/process configurations,
+replacement and stale observations. Retry-extended diagnostic samples establish
+no native readiness budget or command/API progress timing.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,

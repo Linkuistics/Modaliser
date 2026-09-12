@@ -1,0 +1,9 @@
+{
+  "command": "exec env ELECTRON_RUN_AS_NODE=1 \"/Applications/Visual Studio Code.app/Contents/MacOS/Code\" -e 'const f=require(\"fs\"); const rows=f.readdirSync(\"/tmp\").filter(x=>/^k51-public-.*\\.json$/.test(x)).map(x=>JSON.parse(f.readFileSync(\"/tmp/\"+x,\"utf8\"))).sort((a,b)=>b.ended-a.ended); if(!rows[0]||Date.now()-rows[0].ended>5000) throw Error(\"No fresh public capture\"); process.stdout.write(JSON.stringify(rows[0]));'",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "{\"peer\":\"/Users/admin/.config/modaliser/vscode/vs-mty5b5j6-no-neu8.sock\",\"sample\":3,\"started\":1789203121023,\"ended\":1789203121024,\"nativeId\":\"antony.modaliser-companion.group-observation-vs-mty5b5j6-no-neu8.sock\",\"focused\":true,\"version\":\"1.137.0\",\"workspace\":\"/tmp/k41-project\",\"before\":[{\"ref\":1,\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"name\":\"focus.svg\",\"active\":false,\"uri\":\"file:///tmp/k41-project/focus.svg\",\"viewType\":null},{\"index\":1,\"name\":\"focus.svg\",\"active\":true,\"uri\":\"file:///tmp/k41-project/focus.svg\",\"viewType\":\"imagePreview.previewEditor\"}]}],\"layout\":{\"orientation\":1,\"groups\":[{\"size\":831}]},\"after\":[{\"ref\":1,\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"name\":\"focus.svg\",\"active\":false,\"uri\":\"file:///tmp/k41-project/focus.svg\",\"viewType\":null},{\"index\":1,\"name\":\"focus.svg\",\"active\":true,\"uri\":\"file:///tmp/k41-project/focus.svg\",\"viewType\":\"imagePreview.previewEditor\"}]}]}",
+  "timed_out": false
+}
