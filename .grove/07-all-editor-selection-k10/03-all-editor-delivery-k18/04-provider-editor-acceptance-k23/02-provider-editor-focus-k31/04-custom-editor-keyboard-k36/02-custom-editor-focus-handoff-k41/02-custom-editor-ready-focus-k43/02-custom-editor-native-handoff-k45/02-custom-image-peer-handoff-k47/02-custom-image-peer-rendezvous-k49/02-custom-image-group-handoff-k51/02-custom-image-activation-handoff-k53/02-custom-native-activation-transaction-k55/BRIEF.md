@@ -85,3 +85,19 @@ k57 and must cut its producer review before runtime consumption. The candidate
 spec states these unresolved prerequisites explicitly; they are not accepted
 availability costs. k59 clarifies phase/expiry rules and verification scope
 without changing the ownership abstraction or earning automatic delivery.
+
+k60 specifies the Scheme coordinator, in-process native execution, exclusive
+runtime lifetime and a durable original-tuple reservation. Native admission
+releases after durable native retirement; receipt replay and command draining
+remain per-peer. Accessibility preparation is an owned, persistent write after
+offer and before marker inspection. Its extended lifecycle abstraction checks
+conditional recovery, admission, pending effects and bounded replay; it is not
+platform quiescence or keyboard proof.
+
+`custom-native-executor-lifecycle-k61` reviews that producer before the two
+bounded evidence questions: `custom-native-effect-quiescence-k62` must establish
+the actual lifetime/effect completion witness for armed writes, and
+`custom-native-command-confinement-k63` must establish the physical scope of
+old commands across peer/window replacement or design the required drain fence.
+These are explicit prerequisites, not accepted indefinite refusal. k57 follows
+their reviewed contract and retains every runtime acceptance condition above.

@@ -291,11 +291,16 @@ that permission requirement. The demonstrated overlay hook runs before sending
 the selection notification and performs no focus action. It is not a completion
 handoff, and neither that hook nor its diagnostic files become the transport.
 The [native transaction design](vscode-native-editor-transaction.md) specifies
-an asynchronous dialog and terminal-only settlement replay for an isolated
-experiment. Its [review prerequisites](vscode-native-editor-transaction.md#review-prerequisites)
-must be resolved and reviewed before that experiment: executor-loss recovery,
-global admission versus per-peer drain, accessibility preparation and the
-concrete inert runner contracts remain open. Its companion activation retains
+an asynchronous dialog, in-process native executor and terminal-only settlement
+replay for an isolated experiment. Native admission releases after durable local
+retirement, independently of the companion's acknowledgement; command draining
+and bounded replay remain per-peer. Its
+[review prerequisites](vscode-native-editor-transaction.md#review-prerequisites)
+still require review and platform evidence for possibly issued effects after
+executor death or AX errors, and for old workbench commands across peer
+replacement. The candidate specifies unarmed/terminal-record recovery,
+owned accessibility preparation and concrete inert runtime contracts; it does
+not claim those remaining evidence questions are solved. Its companion activation retains
 the worker across outstanding
 native work, including uncertain delivery. Cancellation cannot retract an
 already-issued setter or synchronously revoke a permit in another process.
@@ -1535,20 +1540,25 @@ an agent-launched control alone does not cover that actor. The current control
 has no target resolver, native setter, terminal-start probe or Space effect,
 and supplies no image-focus acceptance or transport/lifecycle guarantee.
 
-The [transaction design](vscode-native-editor-transaction.md) adds independent
-ownership traces and an explicit runtime adoption boundary. Its abstract model
-does not implement the dialog, establish native correspondence, measure the
-trial observation budget, or prove that a real executor is quiescent when it
-sends a receipt. Actual-overlay acceptance must exercise cancellation and lost
-settlement delivery as well as the image key effect. An unknown remote settlement
-keeps the activation occupied; a timeout is not a successful drain.
+The [transaction design](vscode-native-editor-transaction.md) adds per-peer worker
+and executor-lifecycle abstractions and an explicit runtime adoption boundary.
+Their checks do not implement the dialog, establish native correspondence,
+measure the trial budget, prove workbench-command confinement or establish
+OS quiescence. Actual-overlay acceptance must exercise cancellation and lost
+settlement delivery as well as the image key effect. Unknown native settlement
+retains global native admission; after known native retirement, an unacknowledged
+receipt retains only its peer's replay/drain obligations. A timeout is not a
+successful drain.
 The dialog's phase/late-frame rules, explicit permit-wait expiry and recovery
 reply vocabulary require separate local-stream and fake-clock checks. Equal
-trial deadlines provide no end-to-end latency guarantee. The ownership model
-does not validate those rules or resolve the candidate's executor-loss/global
-acknowledgement wedges; repair and review that lifecycle before running the
-automatic native experiment. Cold-tree accessibility preparation is a write
-whose phase and lifetime must also be established, not read-only inspection.
+trial deadlines provide no end-to-end latency guarantee. The lifecycle model
+checks abstract crash/relaunch, preparation ownership, expiry, native admission
+and bounded receipt recovery. Its completion/certification events are external
+assumptions, not OS evidence. Review the design and resolve those platform
+prerequisites before running the automatic native experiment. Cold-tree
+accessibility preparation is an owned, journaled write after the offer and
+before marker inspection; its process-wide persistence is part of the candidate
+adoption contract.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,
@@ -1644,7 +1654,7 @@ side because the check does.
 - [Companion installation](companion-installation.md) — the installation outcome,
   user-controlled restart, and distinction between disk state and active behavior.
 - [Native editor focus transaction](vscode-native-editor-transaction.md) — the
-  unshipped candidate, unresolved lifecycle prerequisites, ownership checks and
+  unshipped candidate, conditional restart recovery, platform prerequisites, ownership checks and
   remaining runtime acceptance.
 - ADR-0020 — the socket transport this reuses, and why a socket is an
   integration boundary rather than a workaround.

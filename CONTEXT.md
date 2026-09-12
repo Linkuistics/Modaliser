@@ -793,13 +793,31 @@ token as atomic tab identity: selection uses the accepted position/name check;
 the original listed tab is retained separately for conditional cleanup.
 
 **Executor instance** (native editor transaction) — one Modaliser lifetime
-participating in the candidate native handoff. Its identity correlates work;
-it is not proof of process liveness, quiescence or permission.
+participating in the candidate native handoff, with native execution kept
+in-process. Its identity correlates work; it is not proof of process liveness,
+quiescence or permission. A recovery actor retains the original tuple's identity.
 
 **Coordinator / admission** (native editor transaction) — the Modaliser owner
 deciding when an assisted activation may begin. Admission is distinct from the
 companion accepting a request into its queue. The candidate's release and
-executor-loss rules remain under design; these terms imply no shipping protocol.
+recovery contract releases native admission after durable native retirement;
+per-peer command draining and receipt acknowledgement are separate. Platform
+quiescence evidence remains a prerequisite; these terms imply no shipping protocol.
+
+**Executor reservation / armed write** (native editor transaction) — the durable
+record preserving an invocation across Modaliser restart; a write is armed
+before it can be issued and remains uncertain until completion is established.
+An armed record is not proof that the write actually happened.
+
+**Native quiescence** (native editor transaction) — no possible further native
+initiation and no unaccounted pending effect. Function return, cancellation,
+socket loss, executor identity change and process death are distinct observations;
+none alone certifies completion of a possibly issued effect.
+
+**Accessibility preparation** (native editor transaction) — enabling native
+accessibility in the captured supported Code application before marker
+inspection. This is an owned, persistent process-wide write, not read-only
+inspection or proof of peer/window correspondence.
 
 **Attachment** (native editor transaction) — the executor acknowledging the
 complete peer/executor/request/activation tuple after admission. Distinct from

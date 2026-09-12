@@ -1,0 +1,51 @@
+# custom-native-command-confinement-k63
+
+## Goal
+Establish whether old companion-issued workbench commands can affect a successor
+after peer replacement, and complete the native-admission/drain contract for
+that exact effect boundary.
+
+## Context
+Consume k60's current native-transaction spec and k61's review/integration.
+Native admission releases on durable native retirement, not remote done.
+A same-peer worker still awaits actual navigation/layout promises. Before an
+offer, cancellation can leave an old command pending while the native executor
+retires without issuing native work.
+
+The lifecycle model retains old command records and updates only their old
+bookkeeping when a callback arrives. It does not establish that the actual
+workbench command stays physically confined when the extension host restarts
+inside the same surviving window. A replaced socket peer is not a destroyed
+native window. Source evidence must carry that distinction.
+
+Start with editorActivation.ts's fixed command set and the pinned Code command
+handlers/RPC paths, including focusNextGroup, next/previousEditorInGroup,
+focusActiveEditorGroup and the public layout read. The original supported
+minimum and installed revision are recorded in the parent evidence; verify
+against the source actually used rather than an arbitrary current version.
+
+## Done when
+- Trace command dispatch, completion, cancellation and window selection through
+  the actual workbench. Distinguish effectful navigation from read-only layout.
+  Determine what an extension-host restart or window close does to an already
+  dispatched command, including same-window successor peers and another window.
+- Establish the required conflict scope before permitting successor native
+  work. If original-window confinement and fresh route checks are insufficient,
+  design the smallest executable command-drain fence or revise admission;
+  do not restore a global dependency on remote done without its own argument.
+- Specify positive lifetime/confinement evidence, stale callback refusal, lost
+  replies and the later explicit-selection progress path. A socket failure,
+  peer-generation counter or callback tombstone cannot stand for physical
+  command quiescence.
+- Reconcile the current spec and lifecycle abstraction in place. Extend and
+  verify the actual property claimed with deterministic interrupted traces and
+  falsification controls, stating what source/runtime evidence remains outside
+  the model. Commission review of substantial redesign before k57 consumes it.
+- If a native experiment is needed, use a newly owned TestAnyware clone and
+  stop only that clone. No host GUI, installation, new Code permissions or
+  automatic keyboard-delivery claim. Preserve all ancestor acceptance criteria.
+
+## Notes
+k62 owns AX effect quiescence and executor-lifetime recovery. This leaf owns
+workbench-command effects only. k57 still owns the complete actual-overlay
+image matrix and any later implementation planning.
