@@ -21,6 +21,7 @@ SLOT_BYTES = 512
 IMAGE_BYTES = 8192
 MAX_RECEIPT = 1024
 APPLICATION_ID = 0x4D444C31
+FORMAT_VERSION = 2
 MAX_REVISION = 2**63 - 2
 PHASES = ("Empty", "Partial", "Full", "Armed", "LocalRetired", "Receipt")
 ROLES = ("None", "Active", "Waiter")
@@ -109,16 +110,100 @@ def process_from(raw: bytes) -> Process:
 
 
 @dataclass(frozen=True)
+class ApplicationBinding:
+    """A label for the original executor's retained application, not OS evidence."""
+
+    executor: bytes
+    ordinal: int
+    pid: int
+
+    def validate(self) -> None:
+        identity(self.executor)
+        require(type(self.ordinal) is int and 0 < self.ordinal < 2**64, "application ordinal")
+        require(type(self.pid) is int and 0 < self.pid < 2**31, "application PID")
+
+    def encode(self) -> bytes:
+        self.validate()
+        return struct.pack(">16sQI16x", self.executor, self.ordinal, self.pid)
+
+
+def application_from(raw: bytes) -> ApplicationBinding:
+    require(len(raw) == 44 and raw[28:] == bytes(16), "application binding padding")
+    executor, ordinal, pid = struct.unpack(">16sQI16x", raw)
+    value = ApplicationBinding(executor, ordinal, pid)
+    value.validate()
+    return value
+
+
+@dataclass(frozen=True)
+class ApplicationObservation:
+    """Fixture input: instance equality stands for NSRunningApplication.isEqual.
+
+    This supplies no AppKit observation or native completion evidence. Separate
+    instances with equal labels model distinct wrappers for the same application.
+    """
+
+    instance: str
+    pid: int
+    supported: bool = True
+    running: bool = True
+
+
+@dataclass
+class ApplicationCaptures:
+    """One retained binding, with a never-wrapping per-executor ordinal.
+
+    Only an original live owner calls capture. Recovery may read bindings but
+    cannot load them into this fixture as a live reference or prepared cache.
+    An invocation retains its own binding; capture cannot retarget that value.
+    """
+
+    executor: bytes
+    next_ordinal: int = 1
+    last: ApplicationObservation | None = None
+    binding: ApplicationBinding | None = None
+
+    def invalidate(self) -> None:
+        self.last = None
+        self.binding = None
+
+    def capture(self, observed: ApplicationObservation | None) -> ApplicationBinding:
+        identity(self.executor)
+        if (
+            observed is None
+            or not observed.supported
+            or not observed.running
+            or type(observed.pid) is not int
+            or not 0 < observed.pid < 2**31
+        ):
+            self.invalidate()
+            raise InvalidFormat("application capture unavailable")
+        if (
+            self.last is not None
+            and self.binding is not None
+            and self.last.instance == observed.instance
+            and self.last.pid == observed.pid
+        ):
+            return self.binding
+        self.invalidate()
+        value = ApplicationBinding(self.executor, self.next_ordinal, observed.pid)
+        value.validate()
+        self.next_ordinal += 1
+        self.last, self.binding = observed, value
+        return value
+
+
+@dataclass(frozen=True)
 class Effect:
     state: str = "Absent"
-    application: Process | None = None
+    application: ApplicationBinding | None = None
 
     def encode(self) -> bytes:
         require(self.state in EFFECTS, "effect tag")
         if self.state == "Absent":
-            require(self.application is None, "absent effect process")
+            require(self.application is None, "absent application binding")
             return ZERO_EFFECT
-        require(self.application is not None, "effect process")
+        require(type(self.application) is ApplicationBinding, "effect application binding")
         assert self.application is not None
         return bytes((EFFECTS.index(self.state), 0, 0, 0)) + self.application.encode()
 
@@ -128,7 +213,7 @@ def effect_from(raw: bytes) -> Effect:
     if raw[0] == 0:
         require(raw == ZERO_EFFECT, "absent effect bytes")
         return Effect()
-    return Effect(EFFECTS[raw[0]], process_from(raw[4:]))
+    return Effect(EFFECTS[raw[0]], application_from(raw[4:]))
 
 
 @dataclass(frozen=True)
@@ -166,6 +251,12 @@ class Record:
         self.preparation.encode()
         self.focus.encode()
         effects = (self.preparation, self.focus)
+        for effect in effects:
+            if effect.application is not None:
+                require(
+                    effect.application.executor == self.executor,
+                    "foreign application binding",
+                )
         present = any(e.state != "Absent" for e in effects)
         armed = sum(e.state == "Armed" for e in effects)
         if self.focus.state != "Absent":
@@ -175,7 +266,7 @@ class Record:
             )
             require(
                 self.preparation.application == self.focus.application,
-                "different application lifetimes",
+                "different application bindings",
             )
         require(
             (self.phase == "Armed" and armed == 1) or (self.phase != "Armed" and armed == 0),
@@ -267,6 +358,7 @@ def validate_slots(slots: tuple[Record | None, ...]) -> None:
     activations: set[tuple[str, bytes]] = set()
     receipts: set[str] = set()
     processes: dict[str, Process] = {}
+    applications: dict[tuple[bytes, int], int] = {}
     live: dict[str, Record] = {}
     for record in slots:
         if record is None:
@@ -287,6 +379,15 @@ def validate_slots(slots: tuple[Record | None, ...]) -> None:
             "peer binding disagreement",
         )
         processes[record.peer] = record.process
+        for effect in (record.preparation, record.focus):
+            app = effect.application
+            if app is not None:
+                key = (app.executor, app.ordinal)
+                require(
+                    key not in applications or applications[key] == app.pid,
+                    "application binding disagreement",
+                )
+                applications[key] = app.pid
         if record.phase in ("Partial", "Full", "Armed"):
             require(record.role not in live, "duplicate live role")
             live[record.role] = record
@@ -356,7 +457,7 @@ class Snapshot:
 
 def digest(epoch: bytes, boot: bytes, revision: int, image: bytes) -> bytes:
     value = hashlib.sha256()
-    for part in (b"MDLSTR01", epoch, boot, struct.pack(">Q", revision), image):
+    for part in (b"MDLSTR02", epoch, boot, struct.pack(">Q", revision), image):
         value.update(part)
     return value.digest()
 
@@ -396,7 +497,7 @@ def create_fixture(path: Path, snapshot: Snapshot) -> None:
         db.execute("PRAGMA fullfsync=ON").close()
         db.execute("BEGIN IMMEDIATE").close()
         db.execute(f"PRAGMA application_id={APPLICATION_ID}").close()
-        db.execute("PRAGMA user_version=1").close()
+        db.execute(f"PRAGMA user_version={FORMAT_VERSION}").close()
         db.execute(SCHEMA).close()
         db.execute(
             "INSERT INTO durable VALUES(1, ?, ?, ?, ?, ?)",
@@ -450,7 +551,9 @@ def read_store(path: Path, epoch: bytes, boot: bytes) -> Snapshot:
                 db.execute("PRAGMA application_id").fetchone() == (APPLICATION_ID,),
                 "application format",
             )
-            require(db.execute("PRAGMA user_version").fetchone() == (1,), "format version")
+            require(
+                db.execute("PRAGMA user_version").fetchone() == (FORMAT_VERSION,), "format version"
+            )
             require(
                 db.execute("PRAGMA encoding").fetchone() == ("UTF-8",),
                 "database encoding",

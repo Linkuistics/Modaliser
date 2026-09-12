@@ -887,6 +887,11 @@ accessibility in the captured supported Code application before marker
 inspection. This is an owned, persistent process-wide write, not read-only
 inspection or proof of peer/window correspondence.
 
+**Application binding** (native editor transaction) — an original executor's
+immutable label for a retained live application capture, shared by that
+invocation's preparation and focus. Unlike **Peer process evidence**, its stored
+value cannot identify a live process for a successor or certify native quiescence.
+
 **Preparation cache hit** (native editor transaction) — reuse of successful
 preparation for the exact live application instance, skipping this invocation's
 preparation write. It is not an armed or completed write by this invocation;

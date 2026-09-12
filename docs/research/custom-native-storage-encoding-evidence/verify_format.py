@@ -99,6 +99,60 @@ MUTATIONS = (
             ),
         ),
     ),
+    (
+        "ignore-application-padding",
+        "test_application_binding_unused_bytes_refuse[240]",
+        "application reserved bytes accepted",
+        (("raw[28:] == bytes(16)", "True"),),
+    ),
+    (
+        "ignore-application-owner",
+        "test_application_binding_is_owned_by_original_executor",
+        "foreign application binding accepted",
+        (("effect.application.executor == self.executor", "True"),),
+    ),
+    (
+        "compare-applications-by-pid",
+        "test_capture_never_uses_pid_as_application_equality",
+        "reused PID inherited application binding",
+        (("self.last.instance == observed.instance", "True"),),
+    ),
+    (
+        "reuse-ordinal-on-pid-change",
+        "test_capture_pid_change_invalidates_equal_application",
+        "changed PID reused application ordinal",
+        (("self.last.pid == observed.pid", "True"),),
+    ),
+    (
+        "retain-invalid-live-binding",
+        "test_unavailable_capture_invalidates_without_reusing_identity[terminated]",
+        "invalid capture retained live binding",
+        (("self.invalidate()\n            raise InvalidFormat", "raise InvalidFormat"),),
+    ),
+    (
+        "ignore-application-pid-conflict",
+        "test_binding_ordinal_cannot_name_two_pids_in_one_executor",
+        "application ordinal named two PIDs",
+        (("key not in applications or applications[key] == app.pid", "True"),),
+    ),
+    (
+        "global-application-ordinal",
+        "test_application_ordinals_are_namespaced_by_executor",
+        "independent application ordinals collided",
+        (("key = (app.executor, app.ordinal)", 'key = (b"", app.ordinal)'),),
+    ),
+    (
+        "accept-old-application-format",
+        "test_old_store_version_refuses_without_modification",
+        "old application format accepted",
+        (('db.execute("PRAGMA user_version").fetchone() == (FORMAT_VERSION,)', "True"),),
+    ),
+    (
+        "recycle-application-ordinal",
+        "test_explicit_invalidation_does_not_rebind_earlier_effect",
+        "invalidated application binding was reused",
+        (("self.last = None", "self.next_ordinal = 1\n        self.last = None"),),
+    ),
 )
 
 
@@ -277,7 +331,9 @@ def verify() -> None:
         "cases": [{"case": name, "outcome": "passed"} for name in expected],
         "controls": controls,
         "quality_checks": quality,
-        "scope": "Fixed encoding and temporary SQLite format validation only. No peak journal/"
+        "scope": "Fixed encoding, bounded abstract application capture and temporary SQLite "
+        "format validation only. No AppKit capture/equality observation, cache-transition "
+        "recovery, companion receiver, peak journal/"
         "allocator bound, hot-journal fault injection, production codec, enrollment, path lease, "
         "cross-boot discharge, native certificate or GUI acceptance.",
     }

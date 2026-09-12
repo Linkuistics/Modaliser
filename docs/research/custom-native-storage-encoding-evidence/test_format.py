@@ -14,6 +14,9 @@ from pathlib import Path
 import pytest
 
 from format_model import (
+    ApplicationBinding,
+    ApplicationCaptures,
+    ApplicationObservation,
     InvalidFormat,
     Snapshot,
     create_fixture,
@@ -56,9 +59,7 @@ def literal_record(
     for offset, state in ((208, preparation), (256, focus)):
         raw[offset] = state
         if state:
-            struct.pack_into(
-                ">8IQI", raw, offset + 4, 501, 501, 20, 501, 20, 456, 1, 8, 999, 999999
-            )
+            struct.pack_into(">16sQI16x", raw, offset + 4, bytes.fromhex("11" * 16), 9, 456)
     return bytes(raw)
 
 
@@ -154,6 +155,156 @@ def test_invalid_fields_refuse(raw: bytes) -> None:
 def test_padding_is_not_an_extension_channel() -> None:
     raw = change(image_for(literal_record()), 511, b"\x01")
     assert refused(lambda: decode_image(raw)), "unknown padding accepted"
+
+
+def test_application_binding_has_canonical_bytes() -> None:
+    raw = image_for(literal_record(2, preparation=3, focus=3))
+    assert not refused(lambda: decode_image(raw)), "canonical application binding refused"
+    records = decode_image(raw)
+    assert encode_image(records) == raw, "application binding bytes changed"
+    record = records[0]
+    assert record is not None
+    assert record.preparation.application == record.focus.application
+    assert raw[212:256] == b"\x11" * 16 + (9).to_bytes(8) + (456).to_bytes(4) + bytes(16)
+
+
+@pytest.mark.parametrize("offset", range(240, 256))
+def test_application_binding_unused_bytes_refuse(offset: int) -> None:
+    raw = change(image_for(literal_record(2, preparation=3)), offset, b"\x01")
+    assert refused(lambda: decode_image(raw)), "application reserved bytes accepted"
+
+
+@pytest.mark.parametrize("offset", [260, 276, 284])
+def test_distinct_application_bindings_cannot_share_effects(offset: int) -> None:
+    raw = change(image_for(literal_record(2, preparation=3, focus=3)), offset, b"\x55")
+    assert refused(lambda: decode_image(raw)), "different application binding accepted"
+
+
+def test_application_binding_is_owned_by_original_executor() -> None:
+    raw = image_for(literal_record(2, preparation=3))
+    raw = change(raw, 212, b"\x55")
+    assert refused(lambda: decode_image(raw)), "foreign application binding accepted"
+
+
+@pytest.mark.parametrize("ordinal", [0, -1, 2**64, True])
+def test_application_ordinal_domain(ordinal: int) -> None:
+    binding = ApplicationBinding(b"e" * 16, ordinal, 456)
+    assert refused(binding.encode), "invalid application ordinal accepted"
+
+
+@pytest.mark.parametrize("pid", [0, -1, 2**31, True])
+def test_application_pid_domain(pid: int) -> None:
+    binding = ApplicationBinding(b"e" * 16, 1, pid)
+    assert refused(binding.encode), "invalid application PID accepted"
+
+
+def test_capture_reuses_equal_live_application_observations() -> None:
+    captures = ApplicationCaptures(b"e" * 16)
+    first = ApplicationObservation("application-a", 456)
+    equivalent = ApplicationObservation("application-a", 456)
+    assert first is not equivalent
+    binding = captures.capture(first)
+    assert captures.capture(equivalent) == binding, "equal live application was rebound"
+    assert captures.next_ordinal == 2
+
+
+def test_capture_never_uses_pid_as_application_equality() -> None:
+    captures = ApplicationCaptures(b"e" * 16)
+    first = captures.capture(ApplicationObservation("application-a", 456))
+    other = captures.capture(ApplicationObservation("application-b", 456))
+    assert other != first, "reused PID inherited application binding"
+    assert (first.ordinal, other.ordinal) == (1, 2)
+
+
+def test_capture_pid_change_invalidates_equal_application() -> None:
+    captures = ApplicationCaptures(b"e" * 16)
+    first = captures.capture(ApplicationObservation("application-a", 456))
+    changed = captures.capture(ApplicationObservation("application-a", 457))
+    assert changed.ordinal != first.ordinal, "changed PID reused application ordinal"
+    assert first.pid == 456 and changed.pid == 457
+
+
+@pytest.mark.parametrize(
+    "observation",
+    [
+        None,
+        ApplicationObservation("application-a", 456, supported=False),
+        ApplicationObservation("application-a", 456, running=False),
+        ApplicationObservation("application-a", -1),
+    ],
+    ids=["unavailable", "unsupported", "terminated", "no-pid"],
+)
+def test_unavailable_capture_invalidates_without_reusing_identity(
+    observation: ApplicationObservation | None,
+) -> None:
+    captures = ApplicationCaptures(b"e" * 16)
+    original = ApplicationObservation("application-a", 456)
+    old = captures.capture(original)
+    assert refused(lambda: captures.capture(observation))
+    assert captures.binding is None and captures.last is None, (
+        "invalid capture retained live binding"
+    )
+    new = captures.capture(original)
+    assert new.ordinal > old.ordinal, "invalidated application ordinal was recycled"
+
+
+def test_explicit_invalidation_does_not_rebind_earlier_effect() -> None:
+    captures = ApplicationCaptures(b"e" * 16)
+    observed = ApplicationObservation("application-a", 456)
+    original = captures.capture(observed)
+    encoded = original.encode()
+    captures.invalidate()
+    current = captures.capture(observed)
+    assert current != original, "invalidated application binding was reused"
+    assert original.encode() == encoded
+    assert (original.ordinal, current.ordinal) == (1, 2)
+
+
+def test_capture_ordinal_exhaustion_refuses_without_wrap() -> None:
+    captures = ApplicationCaptures(b"e" * 16, next_ordinal=2**64 - 1)
+    observed = ApplicationObservation("application-a", 456)
+    final = captures.capture(observed)
+    assert final.ordinal == 2**64 - 1
+    assert captures.capture(observed) == final  # No allocation for equal live capture.
+    assert refused(lambda: captures.capture(ApplicationObservation("application-b", 456))), (
+        "exhausted application ordinal wrapped"
+    )
+    assert captures.binding is None and captures.last is None
+    assert captures.next_ordinal == 2**64
+
+
+def test_successor_cannot_reconstitute_original_live_binding() -> None:
+    observed = ApplicationObservation("application-a", 456)
+    old = ApplicationCaptures(b"e" * 16).capture(observed)
+    successor = ApplicationCaptures(b"f" * 16)
+    assert successor.binding is None and successor.last is None
+    new = successor.capture(observed)
+    assert new != old, "successor inherited live application binding"
+    assert new.ordinal == old.ordinal == 1 and new.pid == old.pid
+
+
+def test_binding_ordinal_cannot_name_two_pids_in_one_executor() -> None:
+    first = literal_record(5, retirement=5, outcome=1, preparation=3, focus=3)
+    second = bytearray(first)
+    second[62] = ord("q")
+    for offset in (236, 284):
+        struct.pack_into(">I", second, offset, 457)
+    raw = first + bytes(second) + bytes(14 * 512)
+    assert refused(lambda: decode_image(raw)), "application ordinal named two PIDs"
+    with pytest.raises(InvalidFormat, match="^application binding disagreement$"):
+        decode_image(raw)
+
+
+def test_application_ordinals_are_namespaced_by_executor() -> None:
+    first = literal_record(5, retirement=5, outcome=1, preparation=3, focus=3)
+    second = bytearray(first)
+    second[62] = ord("q")
+    second[4:20] = b"z" * 16
+    for offset in (212, 260):
+        struct.pack_into(">16sQI16x", second, offset, b"z" * 16, 9, 457)
+    raw = first + bytes(second) + bytes(14 * 512)
+    assert not refused(lambda: decode_image(raw)), "independent application ordinals collided"
+    assert encode_image(decode_image(raw)) == raw
 
 
 def test_receipt_cannot_claim_focus_without_completed_focus() -> None:
@@ -297,6 +448,22 @@ def test_real_database_roundtrip(tmp_path: Path) -> None:
     assert read_store(path, expected.epoch, expected.boot) == expected
     with sqlite3.connect(path) as db:
         assert db.execute("PRAGMA page_size").fetchone() == (4096,)
+        assert db.execute("PRAGMA user_version").fetchone() == (2,)
+
+
+def test_old_store_version_refuses_without_modification(tmp_path: Path) -> None:
+    path = tmp_path / "old.sqlite"
+    expected = full_snapshot()
+    create_fixture(path, expected)
+    with sqlite3.connect(path) as db:
+        db.execute("PRAGMA user_version=1")
+    before = hashlib.sha256(path.read_bytes()).digest()
+    assert refused(lambda: read_store(path, expected.epoch, expected.boot)), (
+        "old application format accepted"
+    )
+    with pytest.raises(InvalidFormat, match="^format version$"):
+        read_store(path, expected.epoch, expected.boot)
+    assert hashlib.sha256(path.read_bytes()).digest() == before
 
 
 def test_valid_wrong_page_size_refused_without_modification(tmp_path: Path) -> None:
@@ -328,7 +495,7 @@ def test_valid_wrong_page_size_refused_without_modification(tmp_path: Path) -> N
 @pytest.mark.parametrize(
     "sql",
     [
-        "PRAGMA user_version=2",
+        "PRAGMA user_version=3",
         "PRAGMA application_id=0",
         "CREATE TABLE extra(x)",
         "CREATE INDEX extra ON durable(revision)",
@@ -467,14 +634,17 @@ def test_full_capacity_and_largest_process_fields(tmp_path: Path) -> None:
     for position in range(16):
         raw = bytearray(literal_record(5, retirement=5, outcome=1, preparation=3, focus=3))
         raw[61:68] = f"/{position:06d}".encode()
-        for offset, pid in ((164, 2**31 - 1), (212, 2**31 - 2), (260, 2**31 - 2)):
+        struct.pack_into(
+            ">8IQI",
+            raw,
+            164,
+            *([2**32 - 1] * 5 + [2**31 - 1, 2**32 - 1, 2**32 - 1]),
+            2**64 - 1,
+            999999,
+        )
+        for offset in (212, 260):
             struct.pack_into(
-                ">8IQI",
-                raw,
-                offset,
-                *([2**32 - 1] * 5 + [pid, 2**32 - 1, 2**32 - 1]),
-                2**64 - 1,
-                999999,
+                ">16sQI16x", raw, offset, bytes.fromhex("11" * 16), 2**64 - 1, 2**31 - 1
             )
         records.append(bytes(raw))
     image = b"".join(records)

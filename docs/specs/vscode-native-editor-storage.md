@@ -7,9 +7,9 @@ repair, routine boot rollover and the exclusive runtime lease remain adoption
 prerequisites. An absent database is never evidence that the runtime was never installed.
 
 The fixed encoding also has unresolved design gaps: cached preparation has no
-stored transition, application-lifetime bytes lack a canonical capture mapping,
-and receipt validation borrows host phases for companion state. These must be
-reconciled before allocation or publication consumes the format. The
+stored transition, and receipt validation borrows host phases for companion
+state. These must be reconciled before allocation or publication consumes the
+format. The
 [encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
 records the scope; codec acceptance is not a complete transaction representation.
 
@@ -67,7 +67,7 @@ before publication consumes the format.
 
 ### Database and singleton
 
-The SQLite application ID is `0x4D444C31`, user version is 1, page size is 4096,
+The SQLite application ID is `0x4D444C31`, user version is 2, page size is 4096,
 database encoding is UTF-8, and auto-vacuum is NONE. Read/write format bytes are
 both 1 for rollback journaling. The main file is at most 4,194,304 bytes and
 1024 pages, including free pages. A known temporary fixture explicitly sets its
@@ -101,7 +101,7 @@ Epoch and boot are nonzero 16-byte values. Boot is the byte value of the native
 boot-session UUID, independent of its displayed case and hyphens. Epoch identity
 comes from authorized enrollment. Revisions range from zero through
 9,223,372,036,854,775,806; advancing the last valid revision refuses. The digest
-is SHA-256 over, in order, the eight ASCII bytes `MDLSTR01`, epoch, boot,
+is SHA-256 over, in order, the eight ASCII bytes `MDLSTR02`, epoch, boot,
 revision as an unsigned eight-byte big-endian integer, and the 8192 image bytes.
 Fixed extents make this concatenation unambiguous. It has no JSON escaping,
 terminator, length prefix or host-endian integer. The domain bytes identify this
@@ -152,20 +152,58 @@ each serialized big-endian, followed by an eight-byte birth-seconds value and
 four-byte birth-microseconds value. Word 5 is a positive signed-32-bit PID;
 birth seconds are positive and microseconds are 0 through 999,999. The other
 audit words retain their exact unsigned-32-bit values, including zero. All
-process evidence belongs to the row's boot. Field validity does not establish
+peer process evidence belongs to the row's boot. Field validity does not establish
 successful kernel capture, no descriptor transfer or predecessor death; those
-remain the existing peer/native contracts.
+remain the existing peer-retirement contracts. This representation is used only
+for socket-peer evidence; it is not the type of an application's effect metadata.
 
-This defines socket-peer evidence. The application capture described by the
-transaction does not define the remaining audit words for effect cells. Do not
-zero-fill or invent those bytes by convention: the application encoding remains
-an unresolved format decision.
+### Application bindings
+
+Each present effect carries a host-owned application binding with these fields,
+relative to the beginning of its 44-byte binding:
+
+| Offset | Bytes | Field |
+|---|---:|---|
+| 0 | 16 | Original executor identity, equal to the enclosing record's executor |
+| 16 | 8 | Capture ordinal, 1 through 18,446,744,073,709,551,615 |
+| 24 | 4 | Captured positive PID, at most 2,147,483,647 |
+| 28 | 16 | Unused zero bytes |
+
+All integers are unsigned big-endian. The original executor has the existing
+nonzero identity domain; the PID and ordinal are exact integers, not booleans.
+The ordinal names a retained application capture within that never-reused
+executor identity. An executor allocates monotonically without wrapping and
+never assigns an old ordinal to another capture. One executor/ordinal pair
+must have the same PID everywhere in the image. A different executor may use
+the same ordinal; successors retain the original binding in old records.
+
+The [live capture contract](vscode-native-editor-transaction.md#application-capture-and-equality)
+defines how a retained application and fresh host observations share a binding.
+Binding equality compares all three fields. It is deliberately finer than
+physical process equality: after invalidation, even the same application can
+receive a new ordinal and require cold preparation. Neither PID, a launch date,
+an object address/hash nor an invented audit token is a serialized substitute
+for that live comparison. No ordinal is supplied by the companion.
+
+These bytes record correlation, not a live reference or a native completion
+witness. A successor cannot recreate the capture or a preparation cache from
+them, target the stored PID, or infer that an earlier effect ended. It may only
+retain and compare the binding while applying the existing recovery evidence
+rules. If native quiescence later requires additional persisted evidence, that
+requires an explicit reviewed format revision; these fields do not supply it.
+
+Version 2 changes effect metadata from the earlier experiment's audit-shaped
+bytes to this binding. The reader refuses version 1 and other unknown versions
+without rewriting or migrating them; the versioned digest domain prevents
+cross-format image interpretation. No version has been deployed or enrolled by
+this experiment. The framed receipt remains version 1 because its value is
+unchanged and contains no application or native evidence.
 
 ### Effects, retirement and receipts
 
 An effect cell holds a one-byte state, three zero bytes, and the 44-byte captured
-application process evidence. State 0 Absent requires the entire cell to be zero.
-States 1 Armed, 2 NotIssued and 3 Accounted require valid process evidence.
+application binding. State 0 Absent requires the entire cell to be zero.
+States 1 Armed, 2 NotIssued and 3 Accounted require a valid binding.
 NotIssued records the native owner's synchronized proof that initiation was
 permanently disabled before issue; Accounted records its established completion
 disposition for possibly issued work. Neither tag may be created from timeout,
@@ -175,7 +213,7 @@ successor paths. The codec only validates their representation.
 
 Keep both cells through Full and Receipt: accounting for focus cannot forget
 preparation. A present focus cell requires Accounted preparation, and both cells
-must name the same application lifetime. At most one cell is Armed. A record's
+must contain the same application binding. At most one cell is Armed. A record's
 phase is Armed exactly when it has one Armed cell. Only an Active Full, Armed
 or Receipt can have any non-Absent effect. Arm fills the appropriate Absent
 cell; its accounted disposition changes that cell without erasing the other.
@@ -335,7 +373,7 @@ live runtime's original cancellation/phase fence after commit.
 | Reserve | Claim a free position and Active/Waiter role provisionally before identity contact; publish Partial with bound peer evidence and ticket before begin. Provisional claims count toward capacity and admission. |
 | Bind | Add the exact assigned activation to Partial, preserving role and opening identity. Full Active must commit before any attachment byte reaches a buffer. |
 | Promote | Change the exact Full Waiter to Active only after the previous Active is terminal and every same-peer receipt is durably reclaimed following acknowledgement. No extra capacity or new identity. |
-| Arm | Publish write kind and captured application lifetime on Full Active before the write can be issued. Preparation and focus use the same rule. A committed-but-unreported Arm stays Armed and cancelled after resolution; its missing never-issued disposition remains a native-contract prerequisite. |
+| Arm | Publish write kind and the original invocation's application binding on Full Active before the write can be issued. Preparation and focus use the same binding and rule. A committed-but-unreported Arm stays Armed and cancelled after resolution; its missing never-issued disposition remains a native-contract prerequisite. |
 | Complete armed write | Replace Armed with the accounted-for completion disposition only with the native contract's certificate. Function return and storage sealing supply none. Resolution preserves Armed on no-commit or the accounted disposition on commit, with cancellation sticky in both cases. |
 | Retire locally | Publish LocalRetired using the live joined no-attachment witness, or valid successor Partial/Waiter evidence in the permitted boot scope. Clear only that record's live admission role. |
 | Retire with receipt | Publish the immutable complete-tuple receipt with its native retirement evidence and clear only its admission role. A live no-send owner must instead retire locally. |

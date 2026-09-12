@@ -1,4 +1,4 @@
-# custom-native-storage-semantics-k94
+# custom-native-storage-semantics-k94 — brief
 
 ## Goal
 Reconcile the fixed format with cached accessibility preparation and the
@@ -41,3 +41,31 @@ No production adoption, host GUI, enrollment or epoch repair. k91 retains peak
 journal/allocator/original-and-seal-pair bounds; k95 retains recovery/read ordering.
 k87/k83/k62/k63/k55/k57 retain publication, recovery, native and runtime evidence.
 Neither valid bytes nor this redesign closes k86 or any ancestor.
+
+## Decisions (running log)
+
+- Verify-tier graph discovery and coverage both refuse the active incompatible
+  generation. No project, generation or coverage was established; use bounded
+  source reads of the named encoding and transaction artifacts without stopping
+  another session.
+- Application capture/encoding, cache-transition recovery and companion receipt
+  admission have distinct evidence seams. Decompose, completing only application
+  identity in this session. Preserve every original condition above; the later
+  producers must supply transition models and receiver controls, with review
+  before read-validation/allocation. No production adoption or parent close.
+
+## Decomposition
+
+custom-native-storage-application-k96 defines the host application binding and
+canonical bytes, with custom-native-storage-application-k99 reviewing it before
+its consumers. The binding is a label for a retained host application, not
+socket-peer audit evidence or a successor's native completion witness.
+custom-native-storage-cache-k97 retains all cache-hit success/interruption and
+ownership-transition requirements above, using that reviewed binding. It cuts
+its own review before custom-native-storage-receivers-k98 completes the bounded
+companion receipt seam and the whole semantics reconciliation. k98 cuts its
+same-stem review of the completed subtree, naming the contributing producers.
+Every resulting integration precedes the next consumer. The original same-stem
+review requirement is discharged through these actual producer handles, not a
+review of this process brief. Neither k95 nor k91 consumes a partially completed
+subtree. Every original condition above remains this node's obligation.

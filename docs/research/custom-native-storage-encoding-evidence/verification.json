@@ -6,15 +6,15 @@
   "release": "25.6.0",
   "machine": "arm64",
   "subjects_before": {
-    "format_model.py": "91f9c12bb2a881e688811756a44a16c3e6a9c2643dfafe4f52f97ede7b01a411",
-    "test_format.py": "2f326188103371d97b3a3e59ebda003efc8fe92f061ad1deb255936f643bfb36",
-    "verify_format.py": "bfb2a78a43cd57123db260a62294ad9feb3210f65e83cc2ec6d4a9c9b54e1162",
+    "format_model.py": "31d01a6b468c9103eb5739f23349208f4180c093fd1e0f1d2524b2d733415269",
+    "test_format.py": "8730d368e86d2f451204cfa88c4fefe63ca0c140ffe4cfbabb3ea3dabf9d4c17",
+    "verify_format.py": "d859f69d1034a4f56d5fbdcc25971eb25091b898216f16e19333a270b33cab57",
     "pyrightconfig.json": "4fcf14a4ac42bf4ab72f94e7f22716c07bd489a7a3cda8efaa1895da4bd8aa85"
   },
   "subjects_after": {
-    "format_model.py": "91f9c12bb2a881e688811756a44a16c3e6a9c2643dfafe4f52f97ede7b01a411",
-    "test_format.py": "2f326188103371d97b3a3e59ebda003efc8fe92f061ad1deb255936f643bfb36",
-    "verify_format.py": "bfb2a78a43cd57123db260a62294ad9feb3210f65e83cc2ec6d4a9c9b54e1162",
+    "format_model.py": "31d01a6b468c9103eb5739f23349208f4180c093fd1e0f1d2524b2d733415269",
+    "test_format.py": "8730d368e86d2f451204cfa88c4fefe63ca0c140ffe4cfbabb3ea3dabf9d4c17",
+    "verify_format.py": "d859f69d1034a4f56d5fbdcc25971eb25091b898216f16e19333a270b33cab57",
     "pyrightconfig.json": "4fcf14a4ac42bf4ab72f94e7f22716c07bd489a7a3cda8efaa1895da4bd8aa85"
   },
   "cases": [
@@ -28,6 +28,134 @@
     },
     {
       "case": "test_accepted_cross_record_states[receipt-waiter]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_has_canonical_bytes",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_is_owned_by_original_executor",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[240]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[241]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[242]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[243]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[244]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[245]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[246]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[247]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[248]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[249]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[250]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[251]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[252]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[253]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[254]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_binding_unused_bytes_refuse[255]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_ordinal_domain[-1]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_ordinal_domain[0]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_ordinal_domain[18446744073709551616]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_ordinal_domain[True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_ordinals_are_namespaced_by_executor",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_pid_domain[-1]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_pid_domain[0]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_pid_domain[2147483648]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_application_pid_domain[True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_binding_ordinal_cannot_name_two_pids_in_one_executor",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_capture_never_uses_pid_as_application_equality",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_capture_ordinal_exhaustion_refuses_without_wrap",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_capture_pid_change_invalidates_equal_application",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_capture_reuses_equal_live_application_observations",
       "outcome": "passed"
     },
     {
@@ -91,7 +219,7 @@
       "outcome": "passed"
     },
     {
-      "case": "test_database_changes_refuse[PRAGMA user_version=2]",
+      "case": "test_database_changes_refuse[PRAGMA user_version=3]",
       "outcome": "passed"
     },
     {
@@ -123,11 +251,27 @@
       "outcome": "passed"
     },
     {
+      "case": "test_distinct_application_bindings_cannot_share_effects[260]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_distinct_application_bindings_cannot_share_effects[276]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_distinct_application_bindings_cannot_share_effects[284]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_duplicate_receipt_field_is_not_last_wins",
       "outcome": "passed"
     },
     {
       "case": "test_empty_image_keeps_every_capacity_position",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_explicit_invalidation_does_not_rebind_earlier_effect",
       "outcome": "passed"
     },
     {
@@ -151,23 +295,15 @@
       "outcome": "passed"
     },
     {
-      "case": "test_invalid_fields_refuse[13bd1ab7667a54fa]",
+      "case": "test_invalid_fields_refuse[08cabc8f596141da]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_invalid_fields_refuse[1a155e5640d4ec26]",
       "outcome": "passed"
     },
     {
       "case": "test_invalid_fields_refuse[1c37c82b72d9ec10]",
-      "outcome": "passed"
-    },
-    {
-      "case": "test_invalid_fields_refuse[1c64f84a3a936ba9]",
-      "outcome": "passed"
-    },
-    {
-      "case": "test_invalid_fields_refuse[29ce10f00b630504]",
-      "outcome": "passed"
-    },
-    {
-      "case": "test_invalid_fields_refuse[2aa940dd48b46658]",
       "outcome": "passed"
     },
     {
@@ -187,10 +323,6 @@
       "outcome": "passed"
     },
     {
-      "case": "test_invalid_fields_refuse[33d8578e2e505645]",
-      "outcome": "passed"
-    },
-    {
       "case": "test_invalid_fields_refuse[349720f3d002e88d]",
       "outcome": "passed"
     },
@@ -207,10 +339,6 @@
       "outcome": "passed"
     },
     {
-      "case": "test_invalid_fields_refuse[43850d207d9122e8]",
-      "outcome": "passed"
-    },
-    {
       "case": "test_invalid_fields_refuse[4492ba618a7620e9]",
       "outcome": "passed"
     },
@@ -223,11 +351,15 @@
       "outcome": "passed"
     },
     {
-      "case": "test_invalid_fields_refuse[688ddcf99b878179]",
+      "case": "test_invalid_fields_refuse[655ae8e3071db196]",
       "outcome": "passed"
     },
     {
       "case": "test_invalid_fields_refuse[6e9c853b27a0d2f5]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_invalid_fields_refuse[71faa1833aa03748]",
       "outcome": "passed"
     },
     {
@@ -243,19 +375,19 @@
       "outcome": "passed"
     },
     {
-      "case": "test_invalid_fields_refuse[8d10bcee123b4a3c]",
-      "outcome": "passed"
-    },
-    {
       "case": "test_invalid_fields_refuse[8d33747d14511dab]",
       "outcome": "passed"
     },
     {
-      "case": "test_invalid_fields_refuse[a48072803513bd6b]",
+      "case": "test_invalid_fields_refuse[a63e26ad03db92f9]",
       "outcome": "passed"
     },
     {
       "case": "test_invalid_fields_refuse[a79733fad77f7e6a]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_invalid_fields_refuse[abdc6e8cf618fab6]",
       "outcome": "passed"
     },
     {
@@ -279,6 +411,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_invalid_fields_refuse[cbc9db455d7e27f3]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_invalid_fields_refuse[d31e68e73581e12f]",
       "outcome": "passed"
     },
@@ -299,6 +435,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_invalid_fields_refuse[e2328ed79293b7a2]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_invalid_fields_refuse[ed6fa4ccf90d23eb]",
       "outcome": "passed"
     },
@@ -307,15 +447,19 @@
       "outcome": "passed"
     },
     {
+      "case": "test_invalid_fields_refuse[f899c8ecca092211]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_invalid_fields_refuse[fdbabaaaa420713c]",
       "outcome": "passed"
     },
     {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[086f2559e922e91e]",
+      "case": "test_literal_records_roundtrip_without_losing_evidence[006d7f354b90c89d]",
       "outcome": "passed"
     },
     {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[08b6706f181fd80b]",
+      "case": "test_literal_records_roundtrip_without_losing_evidence[07316689d2aef992]",
       "outcome": "passed"
     },
     {
@@ -323,7 +467,11 @@
       "outcome": "passed"
     },
     {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[0ec852922e84d732]",
+      "case": "test_literal_records_roundtrip_without_losing_evidence[0ed6d1e3bfefed95]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_literal_records_roundtrip_without_losing_evidence[1a67451f5b20463f]",
       "outcome": "passed"
     },
     {
@@ -335,15 +483,23 @@
       "outcome": "passed"
     },
     {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[3c6bfe0efa0cc5fb]",
+      "case": "test_literal_records_roundtrip_without_losing_evidence[3492c3cb5cef22b0]",
       "outcome": "passed"
     },
     {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[40ecc5f149bfe5ce]",
+      "case": "test_literal_records_roundtrip_without_losing_evidence[451ce4a779160e94]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_literal_records_roundtrip_without_losing_evidence[4eb837d65d65b68a]",
       "outcome": "passed"
     },
     {
       "case": "test_literal_records_roundtrip_without_losing_evidence[5b32c39658e80fba]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_literal_records_roundtrip_without_losing_evidence[60e0556e15358c87]",
       "outcome": "passed"
     },
     {
@@ -355,15 +511,7 @@
       "outcome": "passed"
     },
     {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[9b1e56a6fe8ac265]",
-      "outcome": "passed"
-    },
-    {
       "case": "test_literal_records_roundtrip_without_losing_evidence[9e34ac79d4cd0204]",
-      "outcome": "passed"
-    },
-    {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[abe819fa88fa1c3c]",
       "outcome": "passed"
     },
     {
@@ -383,15 +531,11 @@
       "outcome": "passed"
     },
     {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[daea756788007a03]",
-      "outcome": "passed"
-    },
-    {
-      "case": "test_literal_records_roundtrip_without_losing_evidence[dcd43166d74927a8]",
-      "outcome": "passed"
-    },
-    {
       "case": "test_literal_records_roundtrip_without_losing_evidence[e15fb038a722cb2f]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_literal_records_roundtrip_without_losing_evidence[e8c960fa4737bd3f]",
       "outcome": "passed"
     },
     {
@@ -479,6 +623,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_old_store_version_refuses_without_modification",
+      "outcome": "passed"
+    },
+    {
       "case": "test_padding_is_not_an_extension_channel",
       "outcome": "passed"
     },
@@ -507,6 +655,26 @@
       "outcome": "passed"
     },
     {
+      "case": "test_successor_cannot_reconstitute_original_live_binding",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_unavailable_capture_invalidates_without_reusing_identity[no-pid]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_unavailable_capture_invalidates_without_reusing_identity[terminated]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_unavailable_capture_invalidates_without_reusing_identity[unavailable]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_unavailable_capture_invalidates_without_reusing_identity[unsupported]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_utf8_byte_limit_and_safe_ticket_endpoint",
       "outcome": "passed"
     },
@@ -524,7 +692,7 @@
       "mutation": "ignore-padding",
       "case": "test_padding_is_not_an_extension_channel",
       "assertion": "unknown padding accepted",
-      "line": 156,
+      "line": 157,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -534,7 +702,7 @@
       "mutation": "unissued-focus-success",
       "case": "test_receipt_cannot_claim_focus_without_completed_focus",
       "assertion": "unissued focus became success",
-      "line": 161,
+      "line": 312,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -544,7 +712,7 @@
       "mutation": "skip-image-extent",
       "case": "test_extent_checked_before_any_record_decode",
       "assertion": "record parser reached oversized input",
-      "line": 173,
+      "line": 324,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -554,7 +722,7 @@
       "mutation": "ignore-page-size",
       "case": "test_valid_wrong_page_size_refused_without_modification",
       "assertion": "valid 1-KiB database accepted",
-      "line": 322,
+      "line": 489,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -564,7 +732,7 @@
       "mutation": "ignore-schema",
       "case": "test_extra_schema_is_not_ignored",
       "assertion": "unknown schema accepted",
-      "line": 365,
+      "line": 532,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -574,7 +742,7 @@
       "mutation": "duplicate-receipt-key",
       "case": "test_duplicate_receipt_field_is_not_last_wins",
       "assertion": "duplicate receipt key accepted",
-      "line": 462,
+      "line": 629,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -584,7 +752,7 @@
       "mutation": "reject-valid-multiple-records",
       "case": "test_accepted_cross_record_states[active-waiter]",
       "assertion": "valid multi-record state refused",
-      "line": 253,
+      "line": 404,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -594,7 +762,7 @@
       "mutation": "ignore-retained-outcome",
       "case": "test_retained_receipt_rejects_different_valid_outcome",
       "assertion": "conflicting valid outcome accepted",
-      "line": 269,
+      "line": 420,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -604,7 +772,7 @@
       "mutation": "compare-receipt-bytes",
       "case": "test_receipt_equality_ignores_member_order_and_whitespace",
       "assertion": "semantic receipt duplicate refused",
-      "line": 280,
+      "line": 431,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -614,7 +782,97 @@
       "mutation": "reject-locally-retired-waiter",
       "case": "test_live_no_attachment_waiter_is_representable",
       "assertion": "valid locally retired waiter refused",
-      "line": 260,
+      "line": 411,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-application-padding",
+      "case": "test_application_binding_unused_bytes_refuse[240]",
+      "assertion": "application reserved bytes accepted",
+      "line": 174,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-application-owner",
+      "case": "test_application_binding_is_owned_by_original_executor",
+      "assertion": "foreign application binding accepted",
+      "line": 186,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "compare-applications-by-pid",
+      "case": "test_capture_never_uses_pid_as_application_equality",
+      "assertion": "reused PID inherited application binding",
+      "line": 215,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "reuse-ordinal-on-pid-change",
+      "case": "test_capture_pid_change_invalidates_equal_application",
+      "assertion": "changed PID reused application ordinal",
+      "line": 223,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "retain-invalid-live-binding",
+      "case": "test_unavailable_capture_invalidates_without_reusing_identity[terminated]",
+      "assertion": "invalid capture retained live binding",
+      "line": 244,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-application-pid-conflict",
+      "case": "test_binding_ordinal_cannot_name_two_pids_in_one_executor",
+      "assertion": "application ordinal named two PIDs",
+      "line": 293,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "global-application-ordinal",
+      "case": "test_application_ordinals_are_namespaced_by_executor",
+      "assertion": "independent application ordinals collided",
+      "line": 306,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "accept-old-application-format",
+      "case": "test_old_store_version_refuses_without_modification",
+      "assertion": "old application format accepted",
+      "line": 461,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "recycle-application-ordinal",
+      "case": "test_explicit_invalidation_does_not_rebind_earlier_effect",
+      "assertion": "invalidated application binding was reused",
+      "line": 258,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -663,5 +921,5 @@
       "stderr": ""
     }
   ],
-  "scope": "Fixed encoding and temporary SQLite format validation only. No peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
+  "scope": "Fixed encoding, bounded abstract application capture and temporary SQLite format validation only. No AppKit capture/equality observation, cache-transition recovery, companion receiver, peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
 }

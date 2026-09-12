@@ -44,6 +44,10 @@ The separate [fixed-format candidate](vscode-native-editor-storage.md#fixed-form
 defines the singleton schema, binary identities, preparation/focus evidence
 cells and closed receipt projection. Its codec and temporary-file controls
 establish structural validation, not authority to assert native completion.
+Application bindings now have a host-owned capture namespace, separate from
+socket-peer kernel evidence; their bounded fixture assumes truthful AppKit
+observations. Cache-hit persistence and the companion receipt-reader seam still
+need their separate semantics design before the complete format is consumed.
 Peak journal and total-allocation bounds remain required before publication.
 Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
 recovery remain unresolved design prerequisites. The terminal sweep assumes
@@ -273,7 +277,7 @@ from an Active record.
 No attached bytes may enter any output buffer before that durable transition.
 
 For each native write, persist **armed** with its kind and captured application
-lifetime before the write can be committed to issue. Preparation and focus both
+binding before the write can be committed to issue. Preparation and focus both
 use this rule. Never clear armed merely because the client-side function
 returned. Clear it only with the established completion disposition. The live
 executor's synchronized proof that issue never committed is another
@@ -830,7 +834,9 @@ certifies physical command drain or native quiescence.
 
 ## Accessibility preparation and target binding
 
-Capture the current supported Code application lifetime from the host's
+### Application capture and equality
+
+Retain the current supported Code application from the host's
 running-application metadata when the admitted selection begins. This does not send an AX request
 to Code and is not a caller-supplied PID. Native window/marker queries belong
 after the offer. Before preparing, require Modaliser's existing accessibility
@@ -840,6 +846,47 @@ enqueue; native window correspondence must still be established by the marker.
 Failure refuses without writing. Do not activate,
 raise, click, grant permissions, change settings or use another visible Code
 process to make these checks pass.
+
+Live equality uses the retained `NSRunningApplication` and a freshly observed
+frontmost application: `isEqual` must hold, both must remain supported and not
+terminated, and their positive captured/current PIDs must agree. A PID match,
+matching bundle or launch date, pointer equality or object hash alone is
+insufficient. Apple explicitly recommends application-object equality over
+[PID comparison](https://developer.apple.com/documentation/appkit/nsrunningapplication/processidentifier).
+This is an observation, not atomicity with the OS: AppKit's changing properties
+follow its [main-run-loop policy](https://developer.apple.com/documentation/appkit/nsrunningapplication).
+The runtime must allow those observations to refresh, retain cancellation
+across awaits and repeat the existing eligibility checks before effects.
+
+The native owner allocates an **application binding** for that retained capture:
+the original executor identity, a strictly increasing never-reused capture
+ordinal and its captured PID. An equivalent live observation with the same PID
+can reuse the binding while its retained entry survives. A different application,
+changed PID, termination, unsupported application, unavailable observation or
+explicit invalidation ends that entry; a later capture takes a fresh ordinal
+even if the physical application happens to be the same. Allocation exhausts
+without wrapping. A successor has a new executor namespace and starts without
+any live application entry. No serialized value can load one.
+
+Keep at most one last capture entry, alongside the references still owned by
+an active native invocation. Invalidating that entry also invalidates reuse of
+any preparation success associated with it; it neither changes an invocation's
+immutable binding nor clears a pending effect or its stored cell. A current
+invocation which loses its captured eligibility cancels rather than rebinding
+to the new application. The binding itself does not mean preparation succeeded.
+Cache establishment and persistence must meet the separate preparation contract.
+
+The [binding encoding](vscode-native-editor-storage.md#application-bindings)
+stores only this host-owned correlation. It carries no audit token, birth stamp,
+kernel process identity, retained object or native witness. Reading a binding
+cannot prove a process is live/dead, reconstitute a preparation cache, or turn the
+stored PID into target authority. Native recovery must retain uncertain effects
+until its own reviewed certificate exists; it must not substitute this binding
+for a missing platform witness. If that witness needs more durable data, revise
+the format explicitly. Peer socket process evidence keeps its separate capture
+and retirement contract.
+
+### Preparation and route checks
 
 The marker may be invisible until Electron accessibility is enabled. Therefore
 preparation deliberately precedes proof of the peer/window marker. It may
@@ -864,9 +911,9 @@ A preparation error is not a prompt for additional Code accessibility permission
 
 The current fixed storage encoding cannot yet represent this cache-hit path:
 it requires Accounted preparation before focus but only defines entry by arming
-a write. Its effect-cell application identity also lacks a canonical mapping
-from this metadata capture. Both are unresolved format prerequisites; a cache
-hit is not permission to invent a completion disposition. Preserve the cache
+a write. This remains an unresolved format prerequisite; a valid application
+binding is not preparation evidence and a cache hit is not permission to invent
+a completion disposition. Preserve the cache
 policy pending a reviewed reconciliation of persistence and retirement.
 
 After navigation and group-focus settlement, the companion validates window
@@ -1024,6 +1071,16 @@ fallback click, repeat setter or generic native operation follows. This is not
 a custom-editor acceptance waiver.
 
 ## Validation and adoption boundary
+
+The encoding experiment tests canonical application bindings and a bounded
+capture state machine over abstract application-equality observations. It covers
+equivalent wrappers, a different instance at the same PID, PID changes,
+invalidation, ordinal exhaustion and executor replacement. It neither executes
+AppKit nor proves metadata freshness, actual application equality or native
+completion. Runtime acceptance must exercise those comparisons in the intended
+Modaliser actor, including termination/PID-change observations and loss of the
+retained entry; no test on serialized bytes earns live cache authority. Existing
+cache transition, native quiescence and actual-overlay obligations remain.
 
 The [ownership checks](models/README.md) comprise the existing per-peer worker
 model and an extended lifecycle abstraction with two peers and bounded peer
