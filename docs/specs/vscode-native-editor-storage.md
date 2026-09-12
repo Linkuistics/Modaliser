@@ -37,11 +37,11 @@ digest covering those values and the fixed format version. The
 reader requires that exact singleton/schema, complete decoding, unique keys,
 valid field combinations, both admission invariants and the per-peer receipt
 bound. Unknown versions or fields refuse, rather than dropping obligations.
-The encoded image is at most 1 MiB; input fields are byte-bounded before decoding
-or allocation. Revision exhaustion refuses without wrapping. The concrete
-identity/receipt encodings must agree with the framed runtime; the experiment's
-short keys and opaque evidence are representations of those fields, not new wire
-formats.
+The candidate's [fixed format](#fixed-format) is exactly 8192 image bytes;
+input fields are bounded before decoding or allocation. Revision exhaustion
+refuses without wrapping. The older commit/seal experiment retains symbolic
+short keys and opaque evidence. Its JSON fixture is an ownership abstraction,
+not this format, an earlier deployed version, or a migration source.
 
 The digest detects covered accidental changes. It is neither authentication nor
 proof that this is the latest image: an older valid copy can pass every check.
@@ -49,6 +49,206 @@ Do not restore a backup, infer freshness from a matching digest, or treat
 `integrity_check` as detecting lost obligations. Host-owned enrollment must bind
 the expected epoch and boot independently of the database being opened. Its
 loss is a repair case, not permission to choose the epoch found in a file.
+
+## Fixed format
+
+This format has a separate [encoding experiment](../research/custom-native-storage-encoding.md).
+It specifies representations and structural refusals. It supplies no authority
+to enroll a store, assert a native disposition or accept an earlier-boot image.
+The remaining peak journal and total-allocation contract must be established
+before publication consumes the format.
+
+### Database and singleton
+
+The SQLite application ID is `0x4D444C31`, user version is 1, page size is 4096,
+database encoding is UTF-8, and auto-vacuum is NONE. Read/write format bytes are
+both 1 for rollback journaling. The main file is at most 4,194,304 bytes and
+1024 pages, including free pages. A known temporary fixture explicitly sets its
+page size, encoding and auto-vacuum before creating any table. A production
+enrollment must do the same only after establishing publication authority.
+
+The sole schema object is the ordinary rowid table `durable`, rooted at page 2,
+with STRICT typing. No additional table, index, view, trigger, generated column,
+default, collation or schema extension is accepted. Its columns are in this order:
+
+| Column | Exact declaration and structural constraint |
+|---|---|
+| singleton | INTEGER PRIMARY KEY; CHECK equals 1 |
+| epoch | BLOB NOT NULL; CHECK length equals 16 |
+| boot | BLOB NOT NULL; CHECK length equals 16 |
+| revision | INTEGER NOT NULL; CHECK at least 0 and less than 9,223,372,036,854,775,807 |
+| digest | BLOB NOT NULL; CHECK length equals 32 |
+| image | BLOB NOT NULL; CHECK length equals 8192 |
+
+There is exactly one row, whose singleton is 1. The reader checks stored types
+and extents as well as declarations; constraints alone are not an integrity
+certificate. The experiment's fixed schema declaration is the canonical
+serialization of this table. Its complete schema entry must match, including
+that declaration's text. Equivalent hand-edited SQL also refuses. This deliberately
+avoids a second SQL-equivalence parser; only the module creates valid schemas.
+Changing a declaration requires a format decision, never automatic rewriting.
+[STRICT typing](https://www.sqlite.org/stricttables.html) adds enforcement at
+write time; it does not replace the closed reader.
+
+Epoch and boot are nonzero 16-byte values. Boot is the byte value of the native
+boot-session UUID, independent of its displayed case and hyphens. Epoch identity
+comes from authorized enrollment. Revisions range from zero through
+9,223,372,036,854,775,806; advancing the last valid revision refuses. The digest
+is SHA-256 over, in order, the eight ASCII bytes `MDLSTR01`, epoch, boot,
+revision as an unsigned eight-byte big-endian integer, and the 8192 image bytes.
+Fixed extents make this concatenation unambiguous. It has no JSON escaping,
+terminator, length prefix or host-endian integer. The domain bytes identify this
+format; the digest's freshness and authentication limits above still apply.
+
+### Positions and identities
+
+The image concatenates exactly 16 records of 512 bytes, in physical capacity
+position order. Integers are unsigned big-endian. All reserved and unused bytes
+must be zero; they are not an extension channel. There is no unknown-field skip,
+record count supplied by the input, optional trailing data or permissive decoder.
+
+| Offset | Bytes | Field |
+|---|---:|---|
+| 0 | 1 | Phase: 0 Empty, 1 Partial, 2 Full, 3 Armed, 4 LocalRetired, 5 Receipt |
+| 1 | 1 | Historical admission role: 0 none, 1 Active, 2 Waiter |
+| 2 | 1 | Retirement evidence tag, below |
+| 3 | 1 | Receipt outcome tag, below |
+| 4 | 16 | Original executor identity |
+| 20 | 16 | Original request identity |
+| 36 | 16 | Assigned activation identity, or all zero when absent |
+| 52 | 8 | Opening ticket, 1 through 9,007,199,254,740,991 |
+| 60 | 1 | Peer address byte length, 1 through 103 |
+| 61 | 103 | Exact UTF-8 peer address followed by zero padding |
+| 164 | 44 | Bound peer process evidence |
+| 208 | 48 | Accessibility preparation effect cell |
+| 256 | 48 | Focus effect cell |
+| 304 | 208 | Reserved zero bytes |
+
+An Empty record is entirely zero. Every nonempty record has nonzero executor
+and request identities and a role other than none. Assigned activation identity
+is also nonzero. These are opaque 16-byte identities; encoding does not prove
+their required non-reuse. Generate and retain them under their existing owner
+lifetimes. Their framed representation is exactly 32 lowercase hexadecimal
+characters without separators; no UUID version-bit restriction is added.
+
+The opening key is the exact peer address, executor and request triple. The
+ticket is additional immutable correlation, never a substitute for that key.
+The complete tuple additionally includes activation. The peer address starts
+with `/`, is valid UTF-8, and contains no NUL, C0 control or DEL character.
+Its 103-byte limit leaves room for the native socket terminator; the terminator
+is not stored or sent. Do not normalize Unicode, resolve aliases or substitute
+another socket address. Oversize addresses refuse before opening; truncation
+would create another identity.
+
+Process evidence is eight four-byte audit-token words in native word order,
+each serialized big-endian, followed by an eight-byte birth-seconds value and
+four-byte birth-microseconds value. Word 5 is a positive signed-32-bit PID;
+birth seconds are positive and microseconds are 0 through 999,999. The other
+audit words retain their exact unsigned-32-bit values, including zero. All
+process evidence belongs to the row's boot. Field validity does not establish
+successful kernel capture, no descriptor transfer or predecessor death; those
+remain the existing peer/native contracts.
+
+### Effects, retirement and receipts
+
+An effect cell holds a one-byte state, three zero bytes, and the 44-byte captured
+application process evidence. State 0 Absent requires the entire cell to be zero.
+States 1 Armed, 2 NotIssued and 3 Accounted require valid process evidence.
+NotIssued records the native owner's synchronized proof that initiation was
+permanently disabled before issue; Accounted records its established completion
+disposition for possibly issued work. Neither tag may be created from timeout,
+SQLite success, native function return alone or a peer-supplied value. The native
+quiescence design still owes the actual evidence for both tags, on live and
+successor paths. The codec only validates their representation.
+
+Keep both cells through Full and Receipt: accounting for focus cannot forget
+preparation. A present focus cell requires Accounted preparation, and both cells
+must name the same application lifetime. At most one cell is Armed. A record's
+phase is Armed exactly when it has one Armed cell. Only an Active Full, Armed
+or Receipt can have any non-Absent effect. Arm fills the appropriate Absent
+cell; its accounted disposition changes that cell without erasing the other.
+These are representational requirements on the existing transitions, not a
+new permission to issue, complete or retry a native call.
+
+Retirement tags are 0 None, 1 LiveNoAttachment, 2 SuccessorPartial,
+3 SuccessorWaiter, 4 NoNativeWork and 5 NativeQuiescent. Receipt outcome tags are
+0 None, 1 focus-observed, 2 refusal, 3 cancelled, 4 expiry, 5 native-error and
+6 executor-lost. No other value is defined.
+
+| Phase | Required combinations |
+|---|---|
+| Partial | No activation, no effects, no retirement or outcome |
+| Full | Assigned activation; no Armed cell, retirement or outcome; a Waiter has no effects |
+| Armed | Active, assigned activation, exactly one Armed cell; no retirement or outcome |
+| LocalRetired | No effects or outcome; LiveNoAttachment permits either role and an optional learned activation; SuccessorPartial requires no activation; SuccessorWaiter requires Waiter with assigned activation |
+| Receipt | Active, assigned activation, a nonzero outcome, no Armed cell; NoNativeWork exactly when both cells are Absent, otherwise NativeQuiescent |
+
+A focus-observed Receipt additionally requires both cells Accounted. Accounted
+focus alone is insufficient to choose that outcome: the owner also owes the
+existing positive focus observation. Other terminal outcomes can retain
+NotIssued or Accounted effects. Role remains historical after retirement.
+
+Across the image, opening keys are unique; tickets and assigned activations
+are unique within each peer. All records for one peer carry identical bound
+peer process evidence. At most one live Active and one live Waiter exist, and
+when both exist their peers agree. Each peer has at most one Receipt; no live
+Active for that peer can coexist with its Receipt. A same-peer Waiter can
+coexist with that Receipt while acknowledgement/deletion holds admission.
+LocalRetired occupies capacity without recreating either role.
+
+The framed terminal receipt is a flat JSON object with exactly seven fields:
+`version` (integer 1), `peer`, `executor`, `request`, `activation`, `ticket` and
+`outcome`. Identity, ticket and outcome domains are as above; the outcome is its
+text spelling. The receipt object is capped at 1024 UTF-8 bytes within the outer
+64-KiB frame. No binary process/native evidence crosses this receipt surface.
+`settled` and `focus-editor-native-settled` carry the same receipt value; their
+existing phase/method envelopes and receiver state still determine admissibility.
+
+Reject duplicate or unknown members, nested values, arrays, wrong types,
+noncanonical identity strings, and non-integer ticket/version values, including
+booleans and fractional/exponent JSON numbers. Object member order and insignificant
+whitespace are immaterial. Replay encodes the retained fields in the order above,
+with compact separators and literal UTF-8. Receipt equality compares the entire
+typed value, including outcome; it does not compare a caller-selected subset or
+require identical JSON whitespace. A receiver's expected complete tuple is
+mandatory. For a first receipt on an unattached-retired descriptor, only
+executor-lost, cancelled, expiry or refusal is representable as admissible;
+the existing no-effect/retention checks remain the receiver's obligation.
+
+### Decode and allocation order
+
+1. Bound the main file's byte extent before opening it through SQLite. Read
+   only its fixed 100-byte header; refuse wrong page size/rollback format before
+   applying the page ceiling. Open existing storage without CREATE and let
+   SQLite recover it; recheck page size before setting max_page_count to 1024.
+   Preflight and recovery do not establish path stability; registration/exclusion
+   must provide that separately. Never edit a wrong-format file or remove its journal.
+2. Before schema compilation or row retrieval, install per-connection limits:
+   LENGTH 16,384, SQL_LENGTH 4096, COLUMN 16, EXPR_DEPTH 32,
+   COMPOUND_SELECT 1, ATTACHED 0, VARIABLE_NUMBER 16, TRIGGER_DEPTH 0.
+   Verify the effective limits and disable trusted schema. Compile only the
+   module's fixed statements. SQLite documents that LENGTH also bounds an
+   encoded row in its [limit contract](https://www.sqlite.org/limits.html).
+3. Require exact schema, application ID, version, encoding and auto-vacuum.
+   Fetch at most two metadata rows to detect a non-singleton. Check every stored
+   type/length before copying the image BLOB. Require expected epoch/boot,
+   revision domain, digest and SQLite integrity before interpreting records.
+4. Require exactly 8192 bytes before any record parser runs. Each record's
+   offsets are constants. Check peer length and zero padding before decoding
+   at most 103 bytes of UTF-8; construct no collection sized from input.
+   Validate field combinations and the bounded cross-record sets before returning.
+5. Check the receipt's byte cap before UTF-8/JSON decoding. A byte scan rejects
+   arrays, nesting and more than eight member positions before the JSON parser;
+   the parser then rejects duplicates and requires exactly the seven defined
+   members. The extra scanned position lets duplicate detection be independently
+   exercised; it never becomes an accepted eighth field. Framing must separately
+   bound queued outer frames and callback delivery.
+
+These are input and module-data bounds, not total Python/Swift/SQLite memory
+measurements. They do not bound SQLite's complete schema/pager workspace, rollback
+journal, filesystem allocation or simultaneous original/current-seal pairs.
+Those peak bounds remain required from the allocation design; page count,
+cache_size and journal_size_limit must not be substituted for them.
 
 ## Single writer and commit boundary
 
@@ -79,8 +279,9 @@ Use one main database, no attached databases, WAL, memory journal or writable
 schema, and no automatic migration. The proposed main-file ceiling is 1024
 4-KiB pages. Deployment schema validation must check `page_size=4096` before
 using that ceiling, and enrollment must explicitly create that page size. The
-experiment currently assumes the linked SQLite default and does not verify it;
-wrong-page-size rejection remains a deployment control. Journal space and
+older commit experiment assumes the linked SQLite default. The separate format
+experiment explicitly creates and verifies 4096-byte pages and refuses a valid
+1-KiB-page database without modifying it. Journal space and
 temporary memory need their own admission/preflight
 bounds; `journal_size_limit` would not bound an in-flight journal.
 
@@ -405,8 +606,8 @@ evidence of disk durability. Concrete storage tests add physical slot reuse,
 two-peer provisional admission and before/after-image interruption checks.
 
 Whole-image SQLite replacement keeps the cross-record invariant inside one
-transaction and bounds encoding work, at the cost of rewriting up to 1 MiB
-per transition. Normalized rows could reduce writes but introduce more schema
+transaction and bounds encoding work, at the cost of rewriting the fixed 8-KiB
+image per transition. Normalized rows could reduce writes but introduce more schema
 and cross-row updates for at most 16 records; revisit if measured latency at
 the real runtime is unacceptable. Per-record files plus renamed admission
 metadata require a second commit protocol across files, so are not selected.

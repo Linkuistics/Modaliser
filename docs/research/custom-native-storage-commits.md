@@ -12,6 +12,12 @@ macOS fullfsync, checking those three settings each time. The fixture assumes
 the linked SQLite default page size; it neither sets nor verifies 4096-byte
 pages. Explicit page-size enrollment/validation and a wrong-page-size control
 remain deployment requirements before the proposed page ceiling is relied on.
+Those format controls now have a separate
+[fixed-encoding experiment](custom-native-storage-encoding.md). The commit/seal
+model here deliberately retains its symbolic JSON fixture, short identities,
+opaque detail and large journal-spill payloads. Its schema is not the fixed
+candidate format or a migration source. No format validation or peak-allocation
+result is inferred from this unchanged ownership model.
 SQLite distinguishes the
 last-commit durability of EXTRA from FULL in
 [its synchronization reference](https://www.sqlite.org/pragma.html#pragma_synchronous);
@@ -207,7 +213,7 @@ and boot rules, not reconstruct an old result from a revision alone.
 
 Missing-all-state versus genuine first use, rollback to a valid older store,
 host enrollment/registration, byte-level production encodings, complete schema
-validation, peak journal allocation and actionable damaged/unavailable-store
+validation at the deployed native adapter, peak journal allocation and actionable damaged/unavailable-store
 repair remain separate evidence needs. A valid checksum does not solve them.
 Earlier-boot images, including empty ones, are deliberately refused. Automatic
 routine boot rollover is a separate required startup design, including retained

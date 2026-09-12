@@ -335,6 +335,10 @@ Separate [native join controls](../research/custom-native-storage-join.md)
 distinguish SQLite destruction from close-v2 success and show that a seal cannot
 exclude future old-worker writes. Actual runtime/callback exclusion and enrolled
 storage publication remain prerequisites.
+The [fixed storage format](vscode-native-editor-storage.md#fixed-format) now has
+separate codec and temporary-file validation controls. Its evidence tags grant
+no native completion or enrollment authority, and peak journal/allocation
+bounds remain unresolved before the format can be published.
 Routine boot rollover remains an explicit startup prerequisite, distinct from
 damaged-store repair; even an empty earlier-boot store is refused by the current
 experiment. Previous-boot receipts still need justified discharge.

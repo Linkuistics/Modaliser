@@ -414,6 +414,14 @@ effect is established by these artifacts.
 
 ## What remains outside these models
 
+The [fixed-format experiment](../../research/custom-native-storage-encoding.md)
+checks concrete binary fields, per-write disposition combinations, closed
+receipt JSON and exact SQLite schema/page size. Its tags assume evidence the
+native owner has established; they supply none. It is not composed with the
+symbolic commit/seal model or these Quint models. Byte validation is a codec
+question; the unchanged atomic-commit and native-witness assumptions do not
+certify this codec, peak allocation, enrollment or power-loss ordering.
+
 The separate [native SQLite join controls](../../research/custom-native-storage-join.md)
 observe failed/deferred close, main-file destruction and live predecessor locks.
 They show that a successful seal can precede an old worker's later write, and

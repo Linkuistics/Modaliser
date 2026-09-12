@@ -40,6 +40,11 @@ deletion's capacity. Separate
 failed/deferred SQLite close, retained predecessor locks and future old-worker
 writes after a successful seal. They do not establish the exclusive runtime
 lease, actual callback fencing or restart/epoch repair.
+The separate [fixed-format candidate](vscode-native-editor-storage.md#fixed-format)
+defines the singleton schema, binary identities, preparation/focus evidence
+cells and closed receipt projection. Its codec and temporary-file controls
+establish structural validation, not authority to assert native completion.
+Peak journal and total-allocation bounds remain required before publication.
 Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
 recovery remain unresolved design prerequisites. The terminal sweep assumes
 valid durable records; it cannot repair their loss. Physical command confinement and native
@@ -561,6 +566,13 @@ starts the companion's separate opening deadline below; it does not leave an
 untimed identified stream. Accepted navigation
 may outlast it. Phase cancellation/expiry cannot time out a pending promise
 into settlement.
+
+The [fixed format's receipt projection](vscode-native-editor-storage.md#effects-retirement-and-receipts)
+is the shared terminal value within `settled` and the recovery method below.
+It fixes byte/identity domains, exact members and semantic receipt equality;
+neither envelope may add native evidence supplied by the peer. Other phases
+use the same identity and ticket domains. This is an unadopted candidate
+serialization, not a change to the shipped legacy protocol.
 
 The single-line recovery candidate `focus-editor-native-settled` carries only
 the original tuple (including its opening ticket) and immutable terminal receipt. It cannot enqueue, navigate,

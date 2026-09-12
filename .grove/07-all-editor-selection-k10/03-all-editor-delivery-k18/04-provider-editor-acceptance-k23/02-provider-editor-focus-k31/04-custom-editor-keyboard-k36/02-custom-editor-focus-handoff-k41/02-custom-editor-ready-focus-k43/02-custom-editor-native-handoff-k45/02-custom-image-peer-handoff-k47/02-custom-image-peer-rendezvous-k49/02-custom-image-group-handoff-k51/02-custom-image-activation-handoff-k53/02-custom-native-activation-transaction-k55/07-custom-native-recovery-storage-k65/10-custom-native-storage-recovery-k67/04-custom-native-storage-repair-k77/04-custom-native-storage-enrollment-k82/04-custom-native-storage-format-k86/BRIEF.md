@@ -1,4 +1,4 @@
-# custom-native-storage-format-k86
+# custom-native-storage-format-k86 — brief
 
 ## Goal
 Complete the bounded database format and memory/journal allocation contract
@@ -26,3 +26,26 @@ SQLite create helper is a fixture, not enrollment.
 ## Notes
 This independently verifiable format contract grants no authority to create an
 empty store or forget prior obligations.
+
+## Decisions (running log)
+
+- The working copy starts empty after native-join integration k89. Verify-tier
+  graph startup and coverage both refuse the incompatible active generation;
+  no project, generation or coverage was established. Read the named candidate
+  and experimental sources directly without stopping other sessions.
+- Exact schema/encoding validation and peak SQLite journal/allocator accounting
+  have different instruments. Decompose at that seam: complete and review the
+  byte format and page controls first; retain peak journal, SQLite workspace and
+  original/current-seal allocation bounds as a subsequent design child. Every
+  original requirement remains this node's; neither child alone authorizes k87
+  publication. No implementation planning or runtime adoption is earned.
+
+## Decomposition
+
+custom-native-storage-encoding-k90 completes exact schema, byte encodings,
+structural field combinations and page-size controls, with its own review.
+custom-native-storage-allocation-k91 consumes that reviewed format and retains
+peak journal, SQLite workspace and all original/current-seal allocation bounds,
+then cuts its review. Only the complete reviewed subtree can satisfy this node's
+original charter and feed custom-native-storage-publication-k87. No ancestor
+closes when the encoding child retires.

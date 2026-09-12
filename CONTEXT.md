@@ -873,6 +873,9 @@ shipping protocol.
 record preserving an invocation across Modaliser restart; a write is armed
 before it can be issued and remains uncertain until completion is established.
 An armed record is not proof that the write actually happened.
+An unissued write needs synchronized proof that further initiation is disabled;
+an accounted write needs its established completion disposition. Persisting
+either disposition records evidence the owner obtained, rather than creating it.
 
 **Native quiescence** (native editor transaction) — no possible further native
 initiation and no unaccounted pending effect. Function return, cancellation,
