@@ -53,3 +53,9 @@ textarea). This is a new failure outside the Release Notes exception. Decompose:
 this session establishes the provider baseline and native controls; subsequent
 children resolve focus failures and measure provider loading against the
 post-command observation window before provider acceptance can close.
+
+k31 now decomposes at the target/selection-completion boundary established in
+`docs/research/provider-focus-diagnosis.md`: k33 records the empty upstream focus
+method and isolated native reproduction; k34 resolves the remedy design, k35
+implements notebook-diff overlay focus, and k36 delivers discriminating custom
+keyboard acceptance. The provider-focus requirement remains open.

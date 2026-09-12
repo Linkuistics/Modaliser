@@ -1,0 +1,9 @@
+{
+  "command": "cat /tmp/k26-tabs.json; /usr/bin/plutil -extract commit raw \"/Applications/Visual Studio Code.app/Contents/Resources/app/product.json\"",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "{\n  \"version\": \"1.137.0\",\n  \"groups\": [\n    {\n      \"column\": 1,\n      \"active\": true,\n      \"tabs\": [\n        {\n          \"index\": 0,\n          \"label\": \"original.ipynb\",\n          \"active\": true,\n          \"kinds\": [\n            \"TabInputText\"\n          ]\n        }\n      ]\n    }\n  ]\n}645f29cc3176500b4b5762ba887cf2a7f0ffdf2c",
+  "timed_out": false
+}

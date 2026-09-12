@@ -1,4 +1,4 @@
-# provider-editor-focus-k31
+# provider-editor-focus-k31 — brief
 
 
 ## Goal
@@ -36,3 +36,31 @@ clone; this does not authorize testing against the host desktop.
 
 ## Notes
 Provider loading measurement follows in k32; host versioning/install stays k25.
+
+## Decisions (running log)
+
+- Graph startup fails with the active-generation incompatibility; no project,
+  generation or coverage established. Use bounded source reads without stopping
+  other sessions. Own and explicitly pin TestAnyware clone `provider-focus-k31`.
+- Installed-source revision from k30 is
+  `645f29cc3176500b4b5762ba887cf2a7f0ffdf2c`. Its NotebookTextDiffEditor derives
+  from EditorPane, which derives from Composite. Neither derived class overrides
+  focus; Composite.focus is empty. Native group focus cannot deliver cell focus
+  through that method. Verify targetable accessibility semantics in the clone
+  before choosing any production pointer path.
+
+## Decomposition
+
+`provider-focus-diagnosis-k33` delivers pinned source and native controls:
+NotebookTextDiffEditor inherits an empty focus method, and native group focus
+leaves Shift-Right in the terminal. See `docs/research/provider-focus-diagnosis.md`.
+The original implementation is larger than a local command adjustment: a
+host-side click needs a live target and selection-completion handoff, neither
+of which the current notification/AX probe establishes.
+
+`provider-focus-remedy-k34` settles that design and demonstrates target
+feasibility. `provider-focus-remedy-k35` implements it and verifies notebook-diff
+focus through the actual overlay. `custom-editor-keyboard-k36` supplies the
+independent custom-editor keyboard acceptance and fixes any demonstrated gap.
+These children retain the original Done when in full. k31 remains live; k32
+still owns loading measurements and k25 final installation.

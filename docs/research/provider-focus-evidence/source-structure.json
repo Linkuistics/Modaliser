@@ -1,0 +1,31 @@
+[
+  {
+    "file": "notebookDiffEditor.ts",
+    "name": "NotebookTextDiffEditor",
+    "heritage": [
+      "extends EditorPane",
+      "implements INotebookTextDiffEditor, INotebookDelegateForWebview, IEditorPaneWithSelection, IEditorPaneWithScrolling"
+    ],
+    "focus": []
+  },
+  {
+    "file": "editorPane.ts",
+    "name": "EditorPane",
+    "heritage": [
+      "extends Composite<MementoType>",
+      "implements IEditorPane"
+    ],
+    "focus": []
+  },
+  {
+    "file": "composite.ts",
+    "name": "Composite",
+    "heritage": [
+      "extends Component<MementoType>",
+      "implements IComposite"
+    ],
+    "focus": [
+      "focus(): void {\n\t\t// Subclasses can implement\n\t}"
+    ]
+  }
+]

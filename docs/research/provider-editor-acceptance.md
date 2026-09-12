@@ -161,3 +161,9 @@ preview cases remain k24; uniquely versioned delivery remains k25.
 Graph startup failed with the incompatible active-generation error. No graph
 project, generation or coverage was established. Bounded local source reads and
 pinned upstream source were used without stopping other sessions.
+
+The follow-up [provider focus diagnosis](provider-focus-diagnosis.md) traces the
+installed notebook-diff pane to an empty inherited focus method and reproduces
+the native failure in a fresh clone. k31 is now a node: target/sequencing design,
+notebook-diff remedy implementation, and custom keyboard acceptance remain live.
+No production focus fix is claimed by that diagnosis.
