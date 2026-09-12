@@ -111,7 +111,11 @@ def process_from(raw: bytes) -> Process:
 
 @dataclass(frozen=True)
 class ApplicationBinding:
-    """A label for the original executor's retained application, not OS evidence."""
+    """Complete cache correlation key while its capture is valid, not OS evidence.
+
+    The stored PID detects some cross-record disagreements; it is never a live
+    lookup key and cannot detect ordinal reuse with an unchanged PID.
+    """
 
     executor: bytes
     ordinal: int
@@ -141,6 +145,7 @@ class ApplicationObservation:
 
     This supplies no AppKit observation or native completion evidence. Separate
     instances with equal labels model distinct wrappers for the same application.
+    Only fresh input flags vary; changing retained-side properties is unmodeled.
     """
 
     instance: str
@@ -156,6 +161,11 @@ class ApplicationCaptures:
     Only an original live owner calls capture. Recovery may read bindings but
     cannot load them into this fixture as a live reference or prepared cache.
     An invocation retains its own binding; capture cannot retarget that value.
+    One fixture stands for one process-owned allocator, retained across Scheme
+    engine replacement. Its executor is an immutable owner-supplied premise;
+    constructing a second fixture for that executor or resetting its counter is
+    outside the model. A successor process constructs a fresh fixture with a new
+    executor. Host enforcement of these lifetimes requires runtime evidence.
     """
 
     executor: bytes

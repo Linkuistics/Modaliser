@@ -478,7 +478,12 @@ no longer land. The evidence task must determine supported result classes or a
 real barrier, covering both writes and deferred work in the target application.
 
 Graceful reload cancels the runtime and awaits native retirement before
-replacing the engine. Crash recovery uses the same record; no shutdown hook is
+replacing the engine. The host keeps the process's executor identity, capture
+owner and monotonically increasing ordinal allocator across this replacement;
+joining a runtime does not mint a successor executor or reconstruct live state
+from storage. Any capture retained across reload must still pass fresh eligibility
+checks before reuse. A new Modaliser process starts a new executor namespace and
+an empty capture owner. Crash recovery uses the same record; no shutdown hook is
 assumed to run on a crash. This candidate does not establish bounded graceful
 quit when a call or effect cannot drain; forced process exit would preserve the
 reservation, not complete it. A usable quit/recovery disposition is part of the
@@ -840,7 +845,7 @@ Retain the current supported Code application from the host's
 running-application metadata when the admitted selection begins. This does not send an AX request
 to Code and is not a caller-supplied PID. Native window/marker queries belong
 after the offer. Before preparing, require Modaliser's existing accessibility
-trust, the same supported bundle/application lifetime still frontmost, and an
+trust, a frontmost application satisfying the live equality rule below, and an
 uncancelled invocation. The companion tracks its window's focus loss from
 enqueue; native window correspondence must still be established by the marker.
 Failure refuses without writing. Do not activate,
@@ -864,8 +869,14 @@ ordinal and its captured PID. An equivalent live observation with the same PID
 can reuse the binding while its retained entry survives. A different application,
 changed PID, termination, unsupported application, unavailable observation or
 explicit invalidation ends that entry; a later capture takes a fresh ordinal
-even if the physical application happens to be the same. Allocation exhausts
-without wrapping. A successor has a new executor namespace and starts without
+even if the physical application happens to be the same. When allocating a new
+capture would exceed the ordinal domain, clear the last capture and its cache
+reuse, refuse the capture, and retain the exhausted allocator without wrapping
+or resetting it. Existing invocation bindings and stored obligations remain.
+An equal eligible entry may still be reused without allocating an ordinal.
+Executor identity and this allocator have process lifetime, independently of
+Scheme engine replacement; the host retains the capture owner across reload.
+A successor process has a new executor namespace and starts without
 any live application entry. No serialized value can load one.
 
 Keep at most one last capture entry, alongside the references still owned by
@@ -874,13 +885,20 @@ any preparation success associated with it; it neither changes an invocation's
 immutable binding nor clears a pending effect or its stored cell. A current
 invocation which loses its captured eligibility cancels rather than rebinding
 to the new application. The binding itself does not mean preparation succeeded.
-Cache establishment and persistence must meet the separate preparation contract.
+Cache reuse is keyed by the complete application binding (executor, ordinal,
+PID), not by the retained object or PID alone, and requires the capture entry
+still to be valid. Recapture under a fresh ordinal therefore cannot hit an old
+preparation success even when object equality holds. Cache establishment and
+persistence must meet the separate preparation contract.
 
 The [binding encoding](vscode-native-editor-storage.md#application-bindings)
 stores only this host-owned correlation. It carries no audit token, birth stamp,
 kernel process identity, retained object or native witness. Reading a binding
 cannot prove a process is live/dead, reconstitute a preparation cache, or turn the
-stored PID into target authority. Native recovery must retain uncertain effects
+stored PID into target authority. The PID's stored copy serves only the partial
+cross-record consistency check: it catches differing PIDs under one ordinal,
+but not ordinal reuse at the same PID. Live equality uses the retained observation
+instead. Native recovery must retain uncertain effects
 until its own reviewed certificate exists; it must not substitute this binding
 for a missing platform witness. If that witness needs more durable data, revise
 the format explicitly. Peer socket process evidence keeps its separate capture
@@ -902,7 +920,11 @@ This conservative policy may repeat preparation after Modaliser relaunch even
 if Code remains prepared, and its repeated-write cost must be tested. Journal it
 before issue and charge it to the native budget. Retain the call across cancellation, socket loss and expiry.
 Successful preparation may be remembered in a single last-prepared-application
-entry for that exact live instance; an application change invalidates the entry.
+entry keyed by its complete binding and valid capture; an application change
+invalidates the entry. Unavailable or unsupported observations also drop reuse,
+and alternating live Code processes displace one another in this single entry.
+Each return can therefore cost cold preparation. Cache design and runtime
+acceptance must measure these repeated writes, including alternating processes.
 Never write false on
 cancellation, disposal or normal completion: preparation persists for the
 target process and other accessibility clients may depend on it. The runtime
@@ -1075,11 +1097,15 @@ a custom-editor acceptance waiver.
 The encoding experiment tests canonical application bindings and a bounded
 capture state machine over abstract application-equality observations. It covers
 equivalent wrappers, a different instance at the same PID, PID changes,
-invalidation, ordinal exhaustion and executor replacement. It neither executes
+invalidation, ordinal exhaustion and a freshly constructed successor owner.
+Process-owned allocator lifetime across Scheme engine replacement is a premise.
+The frozen model varies only fresh-observation flags; retained-side support and
+termination changes are unmodeled. It neither executes
 AppKit nor proves metadata freshness, actual application equality or native
 completion. Runtime acceptance must exercise those comparisons in the intended
 Modaliser actor, including termination/PID-change observations and loss of the
-retained entry; no test on serialized bytes earns live cache authority. Existing
+retained entry, and verify host ownership of the namespace/allocator across
+engine replacement; no test on serialized bytes earns live cache authority. Existing
 cache transition, native quiescence and actual-overlay obligations remain.
 
 The [ownership checks](models/README.md) comprise the existing per-peer worker
@@ -1221,6 +1247,16 @@ for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
 
 ## Alternatives considered
+
+- **Host-owned application binding**, chosen for correlation with the retained
+  live capture. Its stored PID is a partial consistency check only; removing it
+  would remove redundant metadata and lose that discriminator. It supplies no recovery
+  target. **PID/launch-date as identity** is rejected because it does not justify
+  the required live application comparison. **Borrowed peer audit metadata** is
+  rejected because no corresponding application capture interface is established.
+  The cost is that a successor cannot find the application or certify an effect
+  from this label; a native witness needing more data requires a reviewed format
+  revision.
 
 - **Retire never-attached openings locally**, chosen: the live send fence or a
   valid partial record after predecessor exclusion proves no attachment can

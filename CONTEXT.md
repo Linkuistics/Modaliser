@@ -855,10 +855,12 @@ owned storage and stream work. It requires durable capacity reclamation but no
 invented activation or wire receipt, and is distinct from native-effect retirement
 and complete-tuple receipt replay.
 
-**Executor instance** (native editor transaction) — one Modaliser lifetime
+**Executor instance** (native editor transaction) — one Modaliser process lifetime
 participating in the candidate native handoff, with native execution kept
 in-process. Its identity correlates work; it is not proof of process liveness,
-quiescence or permission. A recovery actor retains the original tuple's identity.
+quiescence or permission. Scheme engine replacement preserves this namespace
+and its capture allocator. A successor process starts a new namespace and no
+live captures. A recovery actor retains the original tuple's identity.
 
 **Coordinator / admission** (native editor transaction) — the Modaliser owner
 deciding when an assisted activation may begin. Admission is distinct from the
@@ -891,10 +893,14 @@ inspection or proof of peer/window correspondence.
 immutable label for a retained live application capture, shared by that
 invocation's preparation and focus. Unlike **Peer process evidence**, its stored
 value cannot identify a live process for a successor or certify native quiescence.
+The complete binding keys preparation reuse while its capture stays valid;
+recapture takes a new ordinal, even for an equal application. Its stored PID is
+only a partial consistency check, not the source of live equality. Exhaustion
+refuses new captures without recycling identities or clearing stored effects.
 
 **Preparation cache hit** (native editor transaction) — reuse of successful
-preparation for the exact live application instance, skipping this invocation's
-preparation write. It is not an armed or completed write by this invocation;
+preparation for the complete binding of a still-valid capture, skipping this
+invocation's preparation write. It is not an armed or completed write by this invocation;
 its persistence and retirement representation remain unresolved in the candidate
 fixed storage format.
 

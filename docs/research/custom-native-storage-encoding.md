@@ -60,7 +60,10 @@ application metadata read obtained the socket-peer audit token. The
 and [live capture rules](../specs/vscode-native-editor-transaction.md#application-capture-and-equality)
 define this candidate. Database user version 2 and digest domain MDLSTR02 refuse
 the earlier experimental layout; receipt JSON remains version 1. No migration
-or production store is introduced.
+or production store is introduced. The PID is retained only for the partial
+cross-record consistency check: differing PIDs for one executor/ordinal refuse,
+but reuse at the same PID is undetectable. It supplies no live comparison or
+target lookup. Version 2's bytes are unchanged by this clarification.
 
 Apple's [PID documentation](https://developer.apple.com/documentation/appkit/nsrunningapplication/processidentifier)
 directs callers to compare application objects. Its
@@ -78,9 +81,14 @@ increasing ordinals to captures; invalidation cannot recycle them. The same
 physical application can receive a new binding after invalidation. This
 conservative equality costs cache misses but never recreates live evidence from
 a stored label. An invocation's old binding remains immutable even when the
-one last capture entry changes. Native effect retirement is a separate question.
+one last capture entry changes. Executor identity and the allocator have Modaliser
+process lifetime: Scheme engine replacement joins the runtime while the host
+retains this owner and its ordinal counter. A successor process starts empty
+under a new executor. Preparation reuse is keyed by the complete binding and
+requires its valid capture; an equal object recaptured under another ordinal
+cannot hit the old cache. Native effect retirement is a separate question.
 
-Serializing PID/launch-date metadata was considered, but that value would still
+Using PID/launch-date metadata as application identity was considered, but it would still
 need a justified live identity comparison and would invite recovery to use an
 unproved process key. Borrowing the socket-peer audit representation would need
 a separately established application capture interface; no such capture is
@@ -88,18 +96,27 @@ supplied here. The chosen owner-scoped binding is sufficient for correlation
 while the live reference exists, at the explicit cost that a successor cannot
 use it to find the application or certify an armed effect. The native witness
 design may require more durable data and a reviewed format revision. This is
-a reversible candidate choice and earns no new ADR.
+a reversible candidate choice and earns no new ADR. The current trade-off and
+rejected alternatives also bind in the storage and transaction specs.
 
 `ApplicationCaptures` is a bounded executable mapping model, not an AppKit
 adapter: an opaque `instance` equality label represents `isEqual`, and fixture
 inputs state whether an observation is available, supported and running. Tests
 use separate equivalent observations, unequal instances at one PID, a changed
 PID, invalidation, termination, ordinal exhaustion and a new executor. The model
-contains one retained entry and scalar ordinal; old immutable values retained
+contains one retained entry and scalar ordinal; the process-owned allocator's
+lifetime and executor immutability are premises, not tested host enforcement.
+Old immutable values retained
 by a test stand for invocation-owned bindings. It assumes truthful observations,
 never loads storage as a live capture, and exercises no AX operation. It does
 not model preparation success, caching, cancellation or uncertain commit recovery;
-those transitions remain a separate producer's obligations.
+those transitions remain a separate producer's obligations. The frozen retained
+observation cannot change its supported/running flags: only the fresh input's
+flags are tested. The live contract requires both sides; retained-side changes,
+freshness and host ownership across engine reload remain runtime acceptance.
+Exhausting a new ordinal clears the last entry and refuses capture while retaining
+the exhausted counter and existing invocation bindings. This does not establish
+a usable runtime recovery disposition for an exhausted owner.
 
 ## Reproduce and evidence
 
@@ -120,7 +137,7 @@ only at its named case, message and source assertion line. Wrong-line and
 wrong-message probes must fail to match; a unit control also rejects a different
 case and setup error. Mutants run only their named case, not the entire suite.
 
-The completed run passes 167 cases and kills nineteen mutations at their intended
+The completed run passes 169 cases and kills twenty-one mutations at their intended
 assertions. The measured Python-linked SQLite build is separate from Apple's
 library characterized by the [native join controls](custom-native-storage-join.md).
 Ruff checks and formatting at 100 columns and strict Pyright also pass; the
@@ -132,14 +149,15 @@ the retained controls below test material refusals rather than that placeholder.
 |---|---|
 | Fixed slots | Hand-packed literal records cover every phase, both roles where valid, no-issue/accounted preparation and focus, and local/receipt dispositions. Decode then encode preserves exact bytes. Empty positions and all sixteen occupied positions are retained. |
 | Field validity | Unknown tags, zero identities, missing/wrong activation, peer byte length/UTF-8/control characters, nonzero padding, PID/birth domains, unsafe tickets, wrong phase/role and impossible effect/receipt combinations refuse. Maximum process fields, safe ticket endpoint and a 103-byte multibyte address pass. |
-| Application binding | Hand-packed canonical bindings round-trip; owner mismatch, invalid ordinal/PID, differing preparation/focus binding, every unused byte and conflicting PIDs for one executor/ordinal refuse. Independent executor namespaces and maximum fields pass. Version 1 refuses without changing the file. |
-| Capture mapping | Equal live observations reuse one binding. A different application at the same PID, changed PID, explicit invalidation, unavailable/unsupported/terminated observations and executor replacement cannot reuse its live authority. Ordinal exhaustion refuses without wrapping. These are abstract input controls, not AppKit measurements. |
+| Application binding | Hand-packed canonical bindings round-trip; owner mismatch, invalid ordinal/PID, every unused byte and conflicting PIDs for one executor/ordinal refuse. An isolated ordinal-only difference checks the preparation/focus same-binding guard by exact reason and mutation. Executor/PID differences remain general refusal controls. Independent executor namespaces and maximum fields pass. Version 1 refuses without changing the file. |
+| Digest domain | An independently calculated OpenSSL SHA-256 literal vector pins MDLSTR02 plus the epoch, boot, big-endian revision and image preimage. A mutation restoring MDLSTR01 fails at the vector assertion; version-gate evidence remains separate. This is not an adversarial authentication guarantee. |
+| Capture mapping | Equal live observations reuse one binding. A different application at the same PID, changed PID, explicit invalidation, fresh unavailable/unsupported/terminated observations and a newly constructed successor cannot reuse its live authority. Retained-side flag changes and host enforcement of allocator lifetime across engine replacement are unmodeled. Ordinal exhaustion refuses without wrapping. These are abstract input controls, not AppKit measurements. |
 | Input before decode | Wrong image extents refuse before the first record parser is called. A mutant bypassing that check reaches a deliberately failing parser. This controls call order, not Python or native heap totals. |
 | Cross-record state | Same-peer Active + Waiter, Receipt + Waiter, and an old peer Receipt + foreign Partial round-trip. Duplicate opening keys, per-peer tickets/activations, conflicting peer bindings, multiple live roles, foreign Waiter, duplicate peer Receipt and same-peer live Active plus Receipt refuse. |
 | Database | Real temporary files round-trip complete records and final valid revisions. Extra table/index/trigger/column, a weakened CHECK with still-valid data, missing singleton, changed metadata/digest, bad revision and oversized BLOB refuse. Missing open leaves the file absent. |
 | Page format | VACUUM creates a valid 1-KiB-page database. SQLite allocates/frees scratch pages until its byte size independently passes the 4-KiB extent test; integrity remains valid and the scratch table is gone. It refuses without changing bytes. Disabling both page-size observations makes that case fail at the intended acceptance assertion, rather than at an unrelated extent/schema check. |
 | Receipts | The seven-field JSON projection round-trips against a separately stated expected value. Reordered and whitespace-padded duplicates pass; a different valid outcome for a retained receipt refuses specifically as an immutable conflict. Foreign tuple/ticket, invalid fields, duplicates, nesting, arrays, bad UTF-8, unsafe integers, noncanonical identity and inadmissible first unattached receipt refuse. Native process evidence never enters the projection. |
-| Mutations | The ten earlier controls remain: reserved padding, NotIssued focus success, input extent, page size, schema, duplicate receipt fields, valid Active + Waiter, retained outcome, semantic receipt equality and local Waiter retirement. Nine binding controls additionally contest unused bytes, original executor, application equality, PID changes, invalidation, one ordinal naming two PIDs, independent executor namespaces, old-format admission and ordinal reuse after invalidation, each at its report's named assertion. |
+| Mutations | The ten earlier controls remain: reserved padding, NotIssued focus success, input extent, page size, schema, duplicate receipt fields, valid Active + Waiter, retained outcome, semantic receipt equality and local Waiter retirement. Nine binding controls additionally contest unused bytes, original executor, application equality, PID changes, invalidation, one ordinal naming two PIDs, independent executor namespaces, old-format admission and ordinal reuse after invalidation. Two further controls contest the digest domain and preparation/focus same-binding guard, each at its report's named assertion. |
 
 The codec's schema control runs against conforming data, and the page control
 runs against an intact wrong-format database. Neither earns its result from a
@@ -151,7 +169,10 @@ headless Python subprocesses; no user application or socket is contacted.
 The format does not yet represent a preparation-cache hit: the transaction skips
 that write while the codec requires Accounted preparation before focus. The
 application binding records neither successful preparation nor a native witness;
-it cannot repair that transition gap by itself.
+it cannot repair that transition gap by itself. The single capture/cache entry
+also loses reuse on unavailable or unsupported observations and when alternating
+between live Code processes. Repeated cold preparation costs remain for cache
+design and runtime measurement; the codec supplies no AX write count or latency.
 The receipt experiment borrows a host Record/phase to represent a companion
 receiver; only the transaction receiver table defines admissibility. A reviewed
 semantics redesign must reconcile these gaps before allocation consumes the

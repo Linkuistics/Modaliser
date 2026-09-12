@@ -176,6 +176,22 @@ executor identity. An executor allocates monotonically without wrapping and
 never assigns an old ordinal to another capture. One executor/ordinal pair
 must have the same PID everywhere in the image. A different executor may use
 the same ordinal; successors retain the original binding in old records.
+The stored PID supplies only a partial cross-record consistency check: conflicting
+PIDs expose a malformed binding, but reuse of an ordinal at the same PID is
+undetectable. It is redundant correlation, not the capture's identity source;
+live equality reads the retained application observation, never this stored copy.
+The candidate keeps these four bytes for that check rather than shrinking the
+binding. No reader may use them for process lookup or native targeting.
+
+The executor namespace and ordinal allocator belong to the Modaliser process.
+Replacing a Scheme engine does not replace either or reset the allocator;
+the host retains them across a joined runtime replacement. A new process has
+a new namespace and an empty live capture owner. Cache reuse is keyed by the
+complete binding and requires its still-valid retained capture; recapturing the
+same application under a new ordinal cannot reuse an old preparation success.
+If a new capture exhausts the ordinal domain, clear the last capture/cache entry
+and refuse the capture without wrapping, resetting the allocator or changing
+any invocation-owned binding or durable effect.
 
 The [live capture contract](vscode-native-editor-transaction.md#application-capture-and-equality)
 defines how a retained application and fresh host observations share a binding.
@@ -183,7 +199,11 @@ Binding equality compares all three fields. It is deliberately finer than
 physical process equality: after invalidation, even the same application can
 receive a new ordinal and require cold preparation. Neither PID, a launch date,
 an object address/hash nor an invented audit token is a serialized substitute
-for that live comparison. No ordinal is supplied by the companion.
+for that live comparison. Using PID/launch-date metadata as application identity
+would leave the live comparison unjustified; borrowing peer audit bytes would
+require a separately established application capture interface. The owner-scoped
+label avoids those unsupported premises at the cost of being unusable by a
+successor to find the application. No ordinal is supplied by the companion.
 
 These bytes record correlation, not a live reference or a native completion
 witness. A successor cannot recreate the capture or a preparation cache from

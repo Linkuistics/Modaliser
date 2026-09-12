@@ -21,6 +21,7 @@ from format_model import (
     Snapshot,
     create_fixture,
     decode_image,
+    digest,
     encode_image,
     read_receipt,
     read_store,
@@ -178,6 +179,23 @@ def test_application_binding_unused_bytes_refuse(offset: int) -> None:
 def test_distinct_application_bindings_cannot_share_effects(offset: int) -> None:
     raw = change(image_for(literal_record(2, preparation=3, focus=3)), offset, b"\x55")
     assert refused(lambda: decode_image(raw)), "different application binding accepted"
+
+
+def test_same_binding_guard_rejects_distinct_ordinals() -> None:
+    # Both bindings have valid owners/PIDs, and neither ordinal is used elsewhere.
+    raw = change(image_for(literal_record(2, preparation=3, focus=3)), 276, b"\x55")
+    assert refused(lambda: decode_image(raw)), "distinct application ordinal accepted"
+    with pytest.raises(InvalidFormat, match="^different application bindings$"):
+        decode_image(raw)
+
+
+def test_digest_domain_has_independent_golden_vector() -> None:
+    # OpenSSL SHA-256 over literal MDLSTR02, 16 'e', 16 'b', BE uint64 7,
+    # and 8192 zero bytes. No codec helper generated the expected digest.
+    expected = bytes.fromhex("1c4c519a1a2f377e8fe2afd6daa6137dd523f372ccbe130660eb2e1f0e139d73")
+    assert digest(b"e" * 16, b"b" * 16, 7, bytes(8192)) == expected, (
+        "versioned digest vector changed"
+    )
 
 
 def test_application_binding_is_owned_by_original_executor() -> None:

@@ -6,15 +6,15 @@
   "release": "25.6.0",
   "machine": "arm64",
   "subjects_before": {
-    "format_model.py": "31d01a6b468c9103eb5739f23349208f4180c093fd1e0f1d2524b2d733415269",
-    "test_format.py": "8730d368e86d2f451204cfa88c4fefe63ca0c140ffe4cfbabb3ea3dabf9d4c17",
-    "verify_format.py": "d859f69d1034a4f56d5fbdcc25971eb25091b898216f16e19333a270b33cab57",
+    "format_model.py": "362ed72359d3511b25af55b4e9b59262a4d92c9373bb4828c514f79bd35cc1e7",
+    "test_format.py": "52bade6eb696376d6b29e5b6b7c02112ce513ceea846a3cc0a27cf1449239c5a",
+    "verify_format.py": "59b95522ddb2a2eb6cad49bb1ef1c928913fa465e1233dd7e1d509a44a41329a",
     "pyrightconfig.json": "4fcf14a4ac42bf4ab72f94e7f22716c07bd489a7a3cda8efaa1895da4bd8aa85"
   },
   "subjects_after": {
-    "format_model.py": "31d01a6b468c9103eb5739f23349208f4180c093fd1e0f1d2524b2d733415269",
-    "test_format.py": "8730d368e86d2f451204cfa88c4fefe63ca0c140ffe4cfbabb3ea3dabf9d4c17",
-    "verify_format.py": "d859f69d1034a4f56d5fbdcc25971eb25091b898216f16e19333a270b33cab57",
+    "format_model.py": "362ed72359d3511b25af55b4e9b59262a4d92c9373bb4828c514f79bd35cc1e7",
+    "test_format.py": "52bade6eb696376d6b29e5b6b7c02112ce513ceea846a3cc0a27cf1449239c5a",
+    "verify_format.py": "59b95522ddb2a2eb6cad49bb1ef1c928913fa465e1233dd7e1d509a44a41329a",
     "pyrightconfig.json": "4fcf14a4ac42bf4ab72f94e7f22716c07bd489a7a3cda8efaa1895da4bd8aa85"
   },
   "cases": [
@@ -248,6 +248,10 @@
     },
     {
       "case": "test_database_changes_refuse[UPDATE durable SET singleton=2]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_digest_domain_has_independent_golden_vector",
       "outcome": "passed"
     },
     {
@@ -651,6 +655,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_same_binding_guard_rejects_distinct_ordinals",
+      "outcome": "passed"
+    },
+    {
       "case": "test_schema_constraint_change_refuses_even_when_data_conforms",
       "outcome": "passed"
     },
@@ -689,10 +697,30 @@
   ],
   "controls": [
     {
+      "mutation": "reuse-old-digest-domain",
+      "case": "test_digest_domain_has_independent_golden_vector",
+      "assertion": "versioned digest vector changed",
+      "line": 196,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-same-application-binding",
+      "case": "test_same_binding_guard_rejects_distinct_ordinals",
+      "assertion": "distinct application ordinal accepted",
+      "line": 187,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
       "mutation": "ignore-padding",
       "case": "test_padding_is_not_an_extension_channel",
       "assertion": "unknown padding accepted",
-      "line": 157,
+      "line": 158,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -702,7 +730,7 @@
       "mutation": "unissued-focus-success",
       "case": "test_receipt_cannot_claim_focus_without_completed_focus",
       "assertion": "unissued focus became success",
-      "line": 312,
+      "line": 330,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -712,7 +740,7 @@
       "mutation": "skip-image-extent",
       "case": "test_extent_checked_before_any_record_decode",
       "assertion": "record parser reached oversized input",
-      "line": 324,
+      "line": 342,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -722,7 +750,7 @@
       "mutation": "ignore-page-size",
       "case": "test_valid_wrong_page_size_refused_without_modification",
       "assertion": "valid 1-KiB database accepted",
-      "line": 489,
+      "line": 507,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -732,7 +760,7 @@
       "mutation": "ignore-schema",
       "case": "test_extra_schema_is_not_ignored",
       "assertion": "unknown schema accepted",
-      "line": 532,
+      "line": 550,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -742,7 +770,7 @@
       "mutation": "duplicate-receipt-key",
       "case": "test_duplicate_receipt_field_is_not_last_wins",
       "assertion": "duplicate receipt key accepted",
-      "line": 629,
+      "line": 647,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -752,7 +780,7 @@
       "mutation": "reject-valid-multiple-records",
       "case": "test_accepted_cross_record_states[active-waiter]",
       "assertion": "valid multi-record state refused",
-      "line": 404,
+      "line": 422,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -762,7 +790,7 @@
       "mutation": "ignore-retained-outcome",
       "case": "test_retained_receipt_rejects_different_valid_outcome",
       "assertion": "conflicting valid outcome accepted",
-      "line": 420,
+      "line": 438,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -772,7 +800,7 @@
       "mutation": "compare-receipt-bytes",
       "case": "test_receipt_equality_ignores_member_order_and_whitespace",
       "assertion": "semantic receipt duplicate refused",
-      "line": 431,
+      "line": 449,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -782,7 +810,7 @@
       "mutation": "reject-locally-retired-waiter",
       "case": "test_live_no_attachment_waiter_is_representable",
       "assertion": "valid locally retired waiter refused",
-      "line": 411,
+      "line": 429,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -792,7 +820,7 @@
       "mutation": "ignore-application-padding",
       "case": "test_application_binding_unused_bytes_refuse[240]",
       "assertion": "application reserved bytes accepted",
-      "line": 174,
+      "line": 175,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -802,7 +830,7 @@
       "mutation": "ignore-application-owner",
       "case": "test_application_binding_is_owned_by_original_executor",
       "assertion": "foreign application binding accepted",
-      "line": 186,
+      "line": 204,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -812,7 +840,7 @@
       "mutation": "compare-applications-by-pid",
       "case": "test_capture_never_uses_pid_as_application_equality",
       "assertion": "reused PID inherited application binding",
-      "line": 215,
+      "line": 233,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -822,7 +850,7 @@
       "mutation": "reuse-ordinal-on-pid-change",
       "case": "test_capture_pid_change_invalidates_equal_application",
       "assertion": "changed PID reused application ordinal",
-      "line": 223,
+      "line": 241,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -832,7 +860,7 @@
       "mutation": "retain-invalid-live-binding",
       "case": "test_unavailable_capture_invalidates_without_reusing_identity[terminated]",
       "assertion": "invalid capture retained live binding",
-      "line": 244,
+      "line": 262,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -842,7 +870,7 @@
       "mutation": "ignore-application-pid-conflict",
       "case": "test_binding_ordinal_cannot_name_two_pids_in_one_executor",
       "assertion": "application ordinal named two PIDs",
-      "line": 293,
+      "line": 311,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -852,7 +880,7 @@
       "mutation": "global-application-ordinal",
       "case": "test_application_ordinals_are_namespaced_by_executor",
       "assertion": "independent application ordinals collided",
-      "line": 306,
+      "line": 324,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -862,7 +890,7 @@
       "mutation": "accept-old-application-format",
       "case": "test_old_store_version_refuses_without_modification",
       "assertion": "old application format accepted",
-      "line": 461,
+      "line": 479,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -872,7 +900,7 @@
       "mutation": "recycle-application-ordinal",
       "case": "test_explicit_invalidation_does_not_rebind_earlier_effect",
       "assertion": "invalidated application binding was reused",
-      "line": 258,
+      "line": 276,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -921,5 +949,5 @@
       "stderr": ""
     }
   ],
-  "scope": "Fixed encoding, bounded abstract application capture and temporary SQLite format validation only. No AppKit capture/equality observation, cache-transition recovery, companion receiver, peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
+  "scope": "Fixed encoding, bounded abstract application capture and temporary SQLite format validation only. Process-owned allocator lifetime is assumed; retained-side observation flag changes are unmodeled. No AppKit capture/equality observation, cache-transition recovery, companion receiver, peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
 }

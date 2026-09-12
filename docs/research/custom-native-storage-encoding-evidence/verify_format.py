@@ -20,6 +20,18 @@ ROOT = Path(__file__).resolve().parent
 SUBJECTS = ("format_model.py", "test_format.py", "verify_format.py", "pyrightconfig.json")
 MUTATIONS = (
     (
+        "reuse-old-digest-domain",
+        "test_digest_domain_has_independent_golden_vector",
+        "versioned digest vector changed",
+        (('b"MDLSTR02"', 'b"MDLSTR01"'),),
+    ),
+    (
+        "ignore-same-application-binding",
+        "test_same_binding_guard_rejects_distinct_ordinals",
+        "distinct application ordinal accepted",
+        (("self.preparation.application == self.focus.application", "True"),),
+    ),
+    (
         "ignore-padding",
         "test_padding_is_not_an_extension_channel",
         "unknown padding accepted",
@@ -332,7 +344,9 @@ def verify() -> None:
         "controls": controls,
         "quality_checks": quality,
         "scope": "Fixed encoding, bounded abstract application capture and temporary SQLite "
-        "format validation only. No AppKit capture/equality observation, cache-transition "
+        "format validation only. Process-owned allocator lifetime is assumed; retained-side "
+        "observation flag changes are unmodeled. No AppKit capture/equality observation, "
+        "cache-transition "
         "recovery, companion receiver, peak journal/"
         "allocator bound, hot-journal fault injection, production codec, enrollment, path lease, "
         "cross-boot discharge, native certificate or GUI acceptance.",
