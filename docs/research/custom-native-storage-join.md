@@ -9,10 +9,26 @@ requirements. They do not enroll a store or implement an executor lease.
 
 SQLite's [close contract](https://www.sqlite.org/c3ref/close.html) distinguishes
 BUSY, successful destruction and successful deferred close. The candidate keeps
-explicit resource teardown followed by ordinary close: a close-v2 return would
-otherwise add a lifetime that still needs accounting. A failed close cannot
-undo an earlier COMMIT. Cancellation and retained ownership survive a failed
-join; a native saved result survives delayed Scheme notification.
+explicit resource teardown followed by ordinary close for its explicit successful
+destruction checkpoint and visible refusal if resources remain. Both APIs destroy
+resource-free connections. Ordinary BUSY leaves a fully live connection needing
+cleanup and another close; v2 OK makes an unusable zombie whose lifetime still
+needs accounting. Its SQL refusal is documented, not exercised or adopted as the
+runtime fence here. Complete cleanup should exclude BUSY; that refusal is a
+defence against a premise violation. A known native COMMIT remains authoritative
+while join is pending: cancellation and ownership persist, but the outcome does
+not become unknown. Subsequent image comparison checks consistency and cannot
+override the saved result; mismatch requires repair.
+
+The close API provides no independent OS-descriptor success certificate.
+Upstream SQLite 3.51.0's [os.c](https://github.com/sqlite/sqlite/blob/version-3.51.0/src/os.c)
+discards xClose's result; [os_unix.c](https://github.com/sqlite/sqlite/blob/version-3.51.0/src/os_unix.c)
+logs a failed descriptor close in `robust_close`, while `closeUnixFile` returns
+OK. These are inspected upstream facts, not inspected bytes of Apple's build.
+The public close contract supports the SQLite-level lifetime distinction, not
+a separate descriptor-error report. The candidate accepts that observability
+limit; it defines no recovery branch driven by an unreported close error and
+adopts no SQLite-log callback as a runtime exclusion mechanism.
 
 The [C probe](custom-native-storage-join-evidence/probe.c) opens a temporary
 rollback-journal database with one revision/value row. Its predecessor attempts
@@ -25,8 +41,10 @@ The main-file observer obtains the file through
 [SQLITE_FCNTL_FILE_POINTER](https://www.sqlite.org/c3ref/c_fcntl_begin_atomic_write.html).
 It copies the file's method table, replaces only xClose, restores the original
 table and forwards the original close and its result. It counts completed calls
-on the main file, not journal closes or every SQLite allocation. No destruction
-is inferred merely from a successful close-v2 call. Resource cleanup and the
+on the main file, not journal closes or every SQLite allocation. Its forwarded
+`main_close_rc` is not a descriptor-error discriminator on upstream unix, and
+the measured zero does not prove successful OS cleanup on Apple's build. No
+destruction is inferred merely from a successful close-v2 call. Resource cleanup and the
 native API result complete the interpretation of that observation; the counter
 alone is not a runtime join certificate. It never controls teardown or SQL issue.
 
@@ -50,23 +68,27 @@ no new flush, durability, full-format or power-loss claim.
 ## Results
 
 The retained [report](custom-native-storage-join-evidence/verification.json)
-contains 30 named passing cases, their native observations and four
+contains 30 named passing cases, their native observations and six
 assertion-specific mutation controls. It records source digests before/after,
 Python 3.14.7, macOS 26.6.2 on arm64, Apple clang 21.0.0, the native library
 path `/usr/lib/libsqlite3.dylib`, its reported SQLite 3.51.0 source ID and the
 `unix` VFS. The source ID and OS identify the measured runtime; they are not a
 digest of Apple's dyld shared cache or proof of future Modaliser linkage.
+This native 3.51.0 build differs from the Python-linked SQLite 3.53.4 used by
+the [storage instrument](custom-native-storage-commits.md); their evidence cannot
+be treated as measurements of one deployed library.
 A second run reproduces every named observation and mutation, and the complete
 report byte for byte, with all four measured subject digests unchanged.
 
 | Observation | Consequence for the candidate |
 |---|---|
-| Ordinary close returns BUSY with each retained resource; main xClose has not run. | Failed close leaves a predecessor to join, even after COMMIT. |
+| Ordinary close returns BUSY with each retained resource; main xClose has not run. | This premise-violation control leaves a fully live predecessor needing cleanup and another close, even after COMMIT. |
 | Close-v2 returns OK with the same resources; main xClose runs only after cleanup. | Return-code success alone cannot discharge resource lifetime. No subsequent SQL is attempted through the zombie. |
-| Resource-free ordinary/v2 close runs main xClose immediately. | The observer can see actual closure; it does not always report zero. |
+| Resource-free ordinary/v2 close runs main xClose immediately. | The observer sees the destruction path run; it does not always report zero or independently certify OS close success. |
 | Uncommitted revision/value 1 reopens as 0/0 after teardown; committed 1/1 remains 1/1 despite failed/deferred close. | Teardown rolls back the pending transaction, while committed data remains committed. |
 | RESERVED predecessor allows the old 0/0 read but refuses the immediate seal with BUSY. | Readable old data cannot substitute for the mandatory writer check. |
 | EXCLUSIVE predecessor refuses both read and immediate seal with BUSY. | Resolution cannot consume an image while this predecessor holds the lock. |
+| Close-v2 returns OK while its zombie retains RESERVED or EXCLUSIVE and the immediate seal returns BUSY until cleanup. | Successful deferred close does not establish writer-lock release. |
 | After teardown, both lock cases read 0/0 and seal to revision 1 with value 0. | A blanket BUSY result cannot pass these controls. |
 | A committed lock-free live connection permits sealing to 2/1, then itself writes 3/2. This also works after its ordinary close returned BUSY. | Successful sealing does not exclude future old-worker writes. |
 | A committed lock-free zombie permits sealing before main-file destruction; cleanup later closes it. | A seal cannot prove even SQLite resource destruction. |
@@ -102,6 +124,14 @@ times, temporary paths or process IDs in the retained observations.
 | Disable the main-close counter. | Last-resource cleanup fails the observed-destruction assertion. |
 | Weaken the EXCLUSIVE predecessor to RESERVED. | The read succeeds where EXCLUSIVE must refuse it. |
 | Roll back the committed fixture. | Reopening reports 0/0 instead of the committed 1/1. |
+| Roll back the RESERVED predecessor before retaining its statement. | The old-image read still passes, but the immediate seal succeeds where BUSY is required. |
+| Omit the old worker's UPDATE while returning OK. | A separate read remains at 2/1 instead of proving the late write's 3/2. |
+
+The late-write marker is on the independent image assertion, not the command's
+return code. The RESERVED mutation uses rollback because COMMIT would change
+the image and fail the earlier read assertion instead. The `retained-resource`
+and `immediate-close` labelled assertions have no dedicated mutation witnesses;
+the six controls above do not claim complete mutation coverage.
 
 These mutate the characterization instrument, not production code. They show
 that its claimed distinctions can fail for their named reasons. The unmodified
@@ -112,9 +142,11 @@ transaction encoding or the storage model's whole obligation image.
 The existing [storage verifier](custom-native-storage-commits.md) is a separate
 control, run unchanged in a private copy. Its transition rules, retained results
 and abstract worker-exclusion premise are not merged into this native probe.
-That rerun passes its 73 cases and 24 mutation controls and reproduces the
-retained report byte for byte. Its model, tests, verifier, configuration and
-report digests remain unchanged.
+The k85 producer's running log attests that its unchanged private rerun passed
+73 cases and 24 mutation controls and matched the retained report byte for byte;
+no separate rerun artifact was retained. That instrument is not rerun by this
+join integration. Its model, tests, verifier, configuration and report remain
+unchanged.
 
 ## Remaining boundary
 
@@ -124,7 +156,14 @@ test. Enrollment still owes registration-based exclusion, lock/store replacement
 with surviving descriptors, and exact runtime/key/operation/seal correlation.
 The candidate's resource teardown must also be tested at its actual native
 adapter; these resource representatives do not cover every statement/BLOB/backup
-state, destructor error, or SQLite build. No xClose I/O failure is injected.
+state or SQLite build. Each run retains one resource; `release()` does not test
+multiple-error accumulation and must not be copied as the production cleanup
+routine. Production must attempt every owned handle, retain every reported
+non-OK separately from lifetime, and block joined-result publication on any such
+error. No xClose I/O failure is injected: the upstream unix forwarded result is
+not a discriminator for a failed descriptor close, and the API does not expose
+that failure as ordinary-close refusal. SQLite-level destruction evidence and
+unobserved lower-level cleanup failure remain distinct.
 
 Successful native connection destruction plus process exit in a fixture does
 not establish completion of an issued AX effect or physical workbench command.

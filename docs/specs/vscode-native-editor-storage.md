@@ -180,19 +180,39 @@ work through the predecessor. The native serial owner first permanently fences
 new initiation, then waits for the preceding worker to reach owned teardown.
 Finalize its statements, close BLOB handles and finish backups before closing
 the connection. Track resource lifetimes separately from operation outcomes;
-cleanup must account for every owned handle rather than return after the first
-error. Preserve any known native COMMIT result through teardown and delayed
-Scheme reporting. A reporting callback is never the owner of that result.
+cleanup must attempt every owned handle and retain every non-OK result rather
+than return after the first error or overwrite it with a later success. Any
+reported cleanup error blocks joined-result publication; it does not by itself
+mean the handle survived. Preserve any known native COMMIT result through
+teardown and delayed Scheme reporting. A reporting callback is never the owner
+of that result.
 
 The candidate uses explicit resource cleanup followed by `sqlite3_close`.
-BUSY retains a live connection and blocks joined-result publication, including
-after a successful COMMIT. `sqlite3_close_v2` can instead return success while
-leaving destruction deferred until the last resource is released; a lock-free
-deferred connection can even coexist with a successful seal. Prefer ordinary
-close here to avoid another deferred-lifetime obligation. See SQLite's
-[close contract](https://www.sqlite.org/c3ref/close.html). A close failure after
-COMMIT takes the uncertain, sticky-cancellation route when it prevents joined
-publication; it does not undo the commit or justify replaying the operation.
+Its documented retained-resource failure is BUSY: a defence against violation of
+the complete-cleanup premise, including after a successful COMMIT. BUSY leaves
+a fully live connection requiring cleanup and another close. Prefer ordinary
+close for an explicit successful SQLite-destruction checkpoint and a visible
+refusal when resources remain. Both APIs destroy resource-free connections;
+neither removes the owner's lifetime-accounting obligation. `sqlite3_close_v2`
+instead makes a retained-resource connection an unusable zombie and returns OK
+before destruction. That OK can leave RESERVED or EXCLUSIVE locks blocking the
+seal until cleanup; a lock-free zombie can instead coexist with a successful
+seal. See SQLite's [close contract](https://www.sqlite.org/c3ref/close.html).
+
+This is SQLite-level destruction under its API contract, not an independent
+certificate that every OS descriptor close succeeded. The native observation
+does not establish an I/O-error discriminator: upstream SQLite discards xClose
+errors, and its unix VFS logs descriptor-close failure rather than returning it
+through ordinary close. The [join evidence](../research/custom-native-storage-join.md)
+distinguishes that source fact from the measured Apple build. The candidate
+accepts this observability limit; an unreported destructor error cannot trigger
+a close-result recovery branch, and no runtime log-consumption mechanism is
+established here.
+
+A reported cleanup error or BUSY makes cancellation sticky and leaves join
+pending. If COMMIT is known successful, its outcome stays committed while
+publication is blocked; only an unknown outcome takes outcome classification.
+Neither condition undoes a commit or justifies replaying the operation.
 Retain ownership until both resource destruction and worker exclusion hold.
 
 Separate [native join controls](../research/custom-native-storage-join.md)
@@ -216,10 +236,15 @@ premises for an intact store. It reopens through SQLite recovery before comparin
 
 | Retained state | Permitted observation and next step |
 |---|---|
-| No seal attempted yet | Require the exact original before or after image, including revision, epoch, boot and all records. Save `no-commit` or `committed` for the original operation. |
+| No seal attempted yet, original outcome unknown | Require the exact original before or after image, including revision, epoch, boot and all records. Save `no-commit` or `committed` for the original operation. |
+| No seal attempted yet, original native outcome already known | Preserve that authoritative result. Require its corresponding exact image as a consistency check, then seal; comparison cannot reclassify the result. |
 | Current seal outcome ambiguous | Require that seal's exact before or after image. Preserve the original operation's saved outcome regardless of which seal image is found. |
 | Current seal known not committed | Require only that seal's before image. Its after image is unexpected state, even if it has the next revision and a valid digest. |
 | No permitted match, unreadable or invalid state | Retain the operation and cancellation; hand off to storage repair. Do not accept an arbitrary newer revision, older valid backup or matching record subset. |
+
+A consistency mismatch after a known result is evidence of violated storage or
+exclusion premises, including a possible unjoined writer. It blocks publication
+and requires repair; it neither erases the saved result nor proves a unique cause.
 
 Before issuing the next seal, replace the current seal descriptor with its full
 expected before/after pair. Only a successful native COMMIT and joined writer
@@ -236,13 +261,14 @@ Do not optimize away the seal when comparison finds the original before image.
 Under SQLite's [rollback locking contract](https://www.sqlite.org/lockingv3.html),
 a lingering predecessor's RESERVED lock can coexist with a reader of the old
 image but prevents the seal's immediate writer lock; EXCLUSIVE blocks the read
-itself. A failed seal or read retains the original uncertainty. This lock check
-detects retained writer locks, not every live connection or future callback,
+itself. A failed seal or read retains pending ownership and any saved outcome.
+This lock check detects retained writer locks, not every live connection or future callback,
 and does not replace the join or runtime lease. Certified no-commit in the
 failure table already has a joined rollback witness; image comparison alone
 does not. The native controls reproduce RESERVED/EXCLUSIVE refusal while an
-owned predecessor remains alive, then successful sealing after teardown. They
-also show an old lock-free connection writing after a successful seal, with
+owned predecessor remains alive, including a v2 zombie whose close returned OK,
+then successful sealing after teardown. They also show an old lock-free
+connection writing after a successful seal, with
 and without the main-file observer. The deployed runtime must prevent that
 future execution independently; a successful seal is not its exclusion witness.
 

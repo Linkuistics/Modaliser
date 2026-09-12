@@ -45,6 +45,10 @@ exact SQLite source ID and SHA-256 identities of the executable model, tests,
 verifier and strict type-check configuration before and after measurement.
 This is the Python-linked SQLite build; it is not evidence that Modaliser's
 eventual native adapter links those same bytes.
+The separate [native join controls](custom-native-storage-join.md) measure
+Apple's SQLite 3.51.0, so the two instruments do not measure the same library.
+Their unchanged-storage rerun is attested in k85's running log, without a
+separately retained rerun artifact.
 
 Graph discovery could not start because a pre-coordination or unverified
 generation was active. No graph project, generation, pagination or coverage was

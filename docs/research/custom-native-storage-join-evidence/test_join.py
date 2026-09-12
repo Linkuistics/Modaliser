@@ -220,8 +220,12 @@ def test_successful_seal_does_not_exclude_future_old_worker_write(
         assert process.poll() is None
         late = send(process, "write")
         record_property("old_worker_write", json.dumps(late, sort_keys=True))
-        assert late == {"rc": 0, "main_closes": 0}  # old-worker-can-write
-        assert command(binary, "read", str(database)) == {"rc": 0, "revision": 3, "value": 2}
+        assert late == {"rc": 0, "main_closes": 0}
+        assert command(binary, "read", str(database)) == {  # old-worker-can-write
+            "rc": 0,
+            "revision": 3,
+            "value": 2,
+        }
         final = joined(process)
         if observe:
             assert final["main_closes"] == 1

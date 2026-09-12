@@ -144,6 +144,23 @@ def main() -> None:
             "commit-survives-close",
             "'value': 0",
         ),
+        (
+            "reserved-predecessor-rolled-back",
+            "if (observe) observe_main(db);",
+            'if (!strcmp(phase, "reserved")) require_ok(sql(db, "ROLLBACK"), "release lock"); '
+            "if (observe) observe_main(db);",
+            "test_live_predecessor_blocks_seal[reserved-0-ordinary-observed]",
+            "reserved-seal",
+            "assert 0 == 5",
+        ),
+        (
+            "old-worker-update-omitted",
+            'sql(db, "UPDATE image SET revision=revision+1,value=2 WHERE id=1")',
+            "SQLITE_OK",
+            "test_successful_seal_does_not_exclude_future_old_worker_write[ordinary-5-observed]",
+            "old-worker-can-write",
+            "'value': 1",
+        ),
     ]
     source = (DIRECTORY / "probe.c").read_text()
     test_lines = (DIRECTORY / "test_join.py").read_text().splitlines()

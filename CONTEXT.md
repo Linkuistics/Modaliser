@@ -842,6 +842,13 @@ original operation's outcome, and supplies no native-effect completion evidence.
 A successful seal proves neither connection destruction nor exclusion of future
 work through the predecessor.
 
+**Join** (native editor transaction) — the owner's establishment that preceding
+work has finished and no later statement or callback can act through that worker;
+for a SQLite predecessor this requires both connection-resource destruction and
+exclusion of future work. Close-return success, seal success and process exit
+alone do not establish it.
+_Avoid_: closed, finished, drained.
+
 **Local no-attachment retirement** (native editor transaction) — the durable
 terminal disposition of an opening whose attachment cannot escape, after joining
 owned storage and stream work. It requires durable capacity reclamation but no

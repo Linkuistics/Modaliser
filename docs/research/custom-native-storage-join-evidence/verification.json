@@ -48,10 +48,20 @@
       "case": "test_close_retains_resources_until_cleanup[statement-reserved-0-v2-0]",
       "failure": "assert 0 == 1\ntest_join.py:138:"
     },
+    "old-worker-update-omitted": {
+      "assertion": "old-worker-can-write",
+      "case": "test_successful_seal_does_not_exclude_future_old_worker_write[ordinary-5-observed]",
+      "failure": "AssertionError: assert {'rc': 0, 're...2, 'value': 1} == {'rc': 0, 're...3, 'value': 2}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': 1} != {'value': 2}\n  {'revision': 2} != {'revision': 3}\n  Use -v to get more diff\ntest_join.py:224:"
+    },
     "ordinary-close-substituted-for-v2": {
       "assertion": "close-result",
       "case": "test_close_retains_resources_until_cleanup[statement-reserved-0-v2-0]",
       "failure": "assert 5 == 0\ntest_join.py:132:"
+    },
+    "reserved-predecessor-rolled-back": {
+      "assertion": "reserved-seal",
+      "case": "test_live_predecessor_blocks_seal[reserved-0-ordinary-observed]",
+      "failure": "assert 0 == 5\ntest_join.py:191:"
     }
   },
   "observations": {
@@ -197,14 +207,14 @@
   "subjects_after": {
     "probe.c": "3f95613aa73bf214d8afa40e7f4b079953959275c566b8893a07384c0639ee96",
     "pyrightconfig.json": "8f39a88a5d24efd368795946eb40b6d4fa2a86ce468a907e34473db19660a39c",
-    "test_join.py": "8244bd900768a9893390b12416e6025950af8b05d4af015435c93bf4d70a7d71",
-    "verify_join.py": "e05ed4d601db14841fbcc186e716dcf3e51ff61c326eebd6caa20c6648a5982b"
+    "test_join.py": "ec9bb9442757a7b38a9d7a5ec3a427dd2bf3c3a1376838352be7f5f131df1e52",
+    "verify_join.py": "db85face038a72fa741bafbbd511d4770223851f80a5145748decf73020796ac"
   },
   "subjects_before": {
     "probe.c": "3f95613aa73bf214d8afa40e7f4b079953959275c566b8893a07384c0639ee96",
     "pyrightconfig.json": "8f39a88a5d24efd368795946eb40b6d4fa2a86ce468a907e34473db19660a39c",
-    "test_join.py": "8244bd900768a9893390b12416e6025950af8b05d4af015435c93bf4d70a7d71",
-    "verify_join.py": "e05ed4d601db14841fbcc186e716dcf3e51ff61c326eebd6caa20c6648a5982b"
+    "test_join.py": "ec9bb9442757a7b38a9d7a5ec3a427dd2bf3c3a1376838352be7f5f131df1e52",
+    "verify_join.py": "db85face038a72fa741bafbbd511d4770223851f80a5145748decf73020796ac"
   },
   "verifier_controls": {
     "wrong_line": "rejected",
