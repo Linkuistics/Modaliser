@@ -1,10 +1,14 @@
-# provider-focus-remedy-k34
+# provider-focus-remedy-k34 — brief
 
 ## Goal
 Establish a supported, target-aware provider focus remedy and its sequencing
 contract so implementation can deliver notebook-diff keyboard focus reliably.
 
 ## Context
+
+The human's later clarification prioritizes VSCode's Integrated Browser and
+says they do not use notebooks. `integrated-browser-focus-k38` is ahead of this
+subtree. The original notebook goal below remains unresolved, later work.
 Consume `docs/research/provider-focus-diagnosis.md`, the k30 baseline, and
 `docs/specs/vscode-window-parts.md`. The installed NotebookTextDiffEditor inherits
 an empty focus method. Current Scheme selection is a one-way peer notification;
@@ -34,3 +38,25 @@ The human already authorizes mouse movement/clicking editor panels. Do not ask
 for that permission again. All GUI experiments belong in owned clones, never
 the host. Do not change user editor settings merely to make listing work. A
 manual control demonstrates feasibility, not delivered overlay behavior.
+
+## Decisions (running log)
+
+- Use the owned, explicitly pinned TestAnyware clone `provider-remedy-k34` for
+  native-command and accessibility feasibility controls. No host GUI testing.
+  The graph CLI cannot start because an incompatible active generation exists;
+  no project, generation or coverage was established. Use bounded source reads
+  without stopping other sessions.
+
+- Direct AXManualAccessibility activation exposes notebook-diff cell text
+  areas in the owned clone. This is target discovery, with no AX focus/click or
+  completion-handoff proof. The native next-change control still sends keys to
+  the terminal. See `docs/research/provider-accessibility-targets.md`.
+
+## Decomposition
+
+`provider-accessibility-targets-k37` preserves the bounded discovery evidence
+and the user's priority. `notebook-focus-handoff-k39` retains the original
+remedy contract, including a live action proof and the owning-window/serialized
+selection handoff; no part of that contract is closed by exposing a text area.
+Integrated Browser work runs first in `integrated-browser-focus-k38`, outside
+this subtree, and any applicable native reach should be reused here afterward.

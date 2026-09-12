@@ -1,0 +1,9 @@
+{
+  "command": "shasum -a 256 /tmp/k34-ax-probe /tmp/k34-apps.tgz /tmp/k34-fixtures.tgz /tmp/k34-project/original.ipynb /tmp/k34-project/modified.ipynb /tmp/k34-project/focus.svg /tmp/k34-extensions/fixture.k26-observer/package.json /tmp/k34-extensions/fixture.k26-observer/observer.cjs \"/Applications/Visual Studio Code.app/Contents/Resources/app/product.json\" \"/Applications/Visual Studio Code.app/Contents/Resources/app/package.json\" \"/Applications/Visual Studio Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js\"",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "8f549b704d1cff6cd15ec3847c180b179de686454e9fe08005697e753918c56c  /tmp/k34-ax-probe\n2b8ec1f14104035a88c8089596fbeb1adc29ce4b1900975fb6ec53ff58507463  /tmp/k34-apps.tgz\n632bd828783c75c94ab5844cf608a4a1376dfa6d0170b70d4d1d0cb36e42b583  /tmp/k34-fixtures.tgz\nad6e9a3095e706b071c060cb8050ec146d9f0719c07e197607c96f95da03a438  /tmp/k34-project/original.ipynb\n815dc55ef3abb19603fcf5a88eba17796821573a7a21dde472d55b3375918885  /tmp/k34-project/modified.ipynb\n9d0ebef85696473e556fb754da461058fb8b40a215e6346029a8282257ebf8ce  /tmp/k34-project/focus.svg\n8c6cb1cf271fee3e40549b1e11282670ea50b074443b8ea1c12d1f553e7506af  /tmp/k34-extensions/fixture.k26-observer/package.json\nefc5ecac5bf2cfed60b74e108ed0bad060612625f9994428b2c3d6b1f8ac85e9  /tmp/k34-extensions/fixture.k26-observer/observer.cjs\n3bdb8d24b383ababbf50319aec7042a60642dc12d2723439494d5a6b77e32669  /Applications/Visual Studio Code.app/Contents/Resources/app/product.json\n7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd  /Applications/Visual Studio Code.app/Contents/Resources/app/package.json\ne04cb8ec68016ccf4557690a2c8c908c3534614af1abe4c5c557157548169d78  /Applications/Visual Studio Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+  "timed_out": false
+}

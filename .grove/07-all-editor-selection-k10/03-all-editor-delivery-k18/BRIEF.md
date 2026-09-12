@@ -7,6 +7,16 @@ deliver a uniquely versioned companion through the retained installation flow.
 
 ## Decomposition
 
+The human's priority is VSCode's Integrated Browser, and they do not use
+notebooks. `integrated-browser-focus-k38` was inserted ahead of the remaining
+provider subtree to establish that editor's selection and page keyboard focus.
+Any required browser implementation planning must also be inserted ahead of
+the provider subtree; do not return to notebook remediation before resolving
+the browser case. k25 repeats this acceptance against its final delivery bytes.
+For this browser, keyboard focus means that arrow keys scroll the page's
+content for reading after selecting editor panel X. Page element or text
+selection is not required and is not the acceptance probe.
+
 The clean golden image requires fresh editor/app setup, and the matrix spans
 independent provider and group/preview fixtures. editor-overlay-acceptance-k22
 establishes the core native kinds and reproducible setup;

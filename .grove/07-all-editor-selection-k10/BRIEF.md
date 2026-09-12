@@ -18,6 +18,13 @@ matter what kind of editor it is.” Deliver and verify the working fix.
 
 ## Context
 
+The human clarified that they do not use notebooks and that VSCode's Integrated
+Browser is their prime concern. `integrated-browser-focus-k38` runs before
+remaining provider work. Its page focus needs its own real-editor evidence;
+neither the Release Notes exception nor notebook/custom results cover it.
+The requested browser focus is content-area arrow-key scrolling for reading,
+without first selecting an element or text on the page.
+
 - Reported during visualjj-sidebar-k9; externalised because this changes editor
   selection independently of the VisualJJ sidebar action.
 - Direct source evidence: `vscode-extension/src/tabKind.ts` restricts

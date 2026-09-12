@@ -51,6 +51,12 @@ Provider loading measurement follows in k32; host versioning/install stays k25.
 
 ## Decomposition
 
+The human subsequently clarified that they do not use notebooks and prioritize
+VSCode's Integrated Browser. `integrated-browser-focus-k38` precedes the provider
+subtree. k34 now contains the target-discovery evidence k37 and the remaining
+notebook-focus-handoff-k39 design; no notebook focus remedy has been delivered.
+Reuse browser work where applicable when this subtree resumes.
+
 `provider-focus-diagnosis-k33` delivers pinned source and native controls:
 NotebookTextDiffEditor inherits an empty focus method, and native group focus
 leaves Shift-Right in the terminal. See `docs/research/provider-focus-diagnosis.md`.

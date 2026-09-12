@@ -38,6 +38,16 @@ stopped. The current installer and release-facing restart instructions remain.
 
 ## Remaining work
 
+The human clarified during provider-focus-remedy-k34: "I don't use notebooks
+at all, my prime concern is browser panels in the editors", identifying
+VSCode's Integrated Browser. `integrated-browser-focus-k38` now precedes the
+remaining provider subtree. Establish selection and page keyboard focus for
+that real editor; neither notebook evidence nor the Release Notes exception
+substitutes. Retain notebook work later without treating it as the priority.
+The browser focus outcome is to select editor panel X and immediately scroll
+its content with arrow keys to read it. Selecting page text or focusing a form
+field is not the requirement and does not demonstrate the requested outcome.
+
 The human additionally requires every editor type to be selectable from the
 editor list. `all-editor-selection-k10` owns removing the current explicit
 text/notebook/custom-only restriction from the installed companion. Source

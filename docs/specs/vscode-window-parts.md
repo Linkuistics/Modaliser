@@ -1027,6 +1027,20 @@ effort across concurrent workbench changes and may visit intermediate tabs.
 - **WHEN** the target tab is selected but the terminal panel has keyboard focus
 - **THEN** focus moves to the editor group without navigating to another tab
 
+#### Scenario: Integrated Browser page focus
+
+- **WHEN** an Integrated Browser row is selected from terminal-panel focus and
+  its saved group/slot/name still matches, including an already-selected tab
+  or a browser whose content was hidden and shown again
+- **THEN** the intended browser editor is selected and arrow keys scroll its
+  page content for reading, without another user focus action or selecting
+  a page element or text
+- **AND** the remedy does not activate links/buttons or edit page content;
+  address-bar focus, a form-field caret, text selection, or terminal/workbench
+  focus does not establish this scrolling outcome
+- **AND** this behavior has its own acceptance evidence; the Release Notes
+  limitation does not apply to Integrated Browser
+
 #### Scenario: Release Notes recreates its webview
 
 - **WHEN** selecting the built-in Release Notes tab creates or recreates its
@@ -1269,6 +1283,29 @@ call arguments and sequencing; they cannot establish native keyboard focus or
 rendering. Drive text, custom, notebook, webview, text-diff, notebook-diff,
 unrecognised inputs where a real fixture is available, and editor-grid terminals
 through the actual overlay. Keep a fake-only unknown-kind case labelled as such.
+
+**Integrated Browser is the user's priority editor.** Its actual input kind and
+focus behavior must be established using that built-in editor, not inferred
+from Simple Browser, preview extensions, Release Notes or notebook results.
+Use a local page with ordinary reading content that extends beyond the viewport.
+After selecting its overlay row, press arrow keys and verify visible scrolling
+of that page, without an intervening click, Tab traversal or extra focus action.
+The primary use case is "focus on editor panel X" then "scroll the content to
+read it"; choosing an element, placing a form-field caret or selecting text is
+not the requirement or its acceptance probe. A separately labelled manual
+control may diagnose a failure but cannot supply the missing overlay behavior.
+Include terminal-panel starts, already-selected tabs and hidden/reopened
+content, with native-navigation controls and final-delivery-byte repeats.
+The user does not use notebooks; notebook investigation follows this browser
+case and supplies no evidence for it.
+
+Native accessibility remains a candidate for focus targeting after selection;
+the companion's model remains the only listing source. Electron's documented
+accessibility activation has exposed notebook-diff content in an isolated
+diagnostic, but no focus-action or owning-window/group handoff has been
+established. The [target-discovery evidence](../research/provider-accessibility-targets.md)
+records that boundary. A settable focus attribute or discovered rectangle alone
+must not be treated as keyboard delivery or an adopted production remedy.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,
