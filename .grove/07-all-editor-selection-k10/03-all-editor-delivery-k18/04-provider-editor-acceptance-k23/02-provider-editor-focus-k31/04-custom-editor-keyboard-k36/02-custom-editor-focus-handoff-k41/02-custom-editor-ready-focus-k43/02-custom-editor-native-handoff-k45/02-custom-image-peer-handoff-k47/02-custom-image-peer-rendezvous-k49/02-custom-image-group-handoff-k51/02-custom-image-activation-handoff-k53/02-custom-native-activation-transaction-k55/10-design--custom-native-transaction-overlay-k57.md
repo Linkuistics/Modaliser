@@ -6,6 +6,15 @@ Modaliser's native context, proving automatic image keyboard delivery and bounde
 refusal/settlement behavior before adopting the protocol or planning delivery.
 
 ## Context
+Consume custom-native-admission-recovery-k73 and its required review before
+runtime recovery checks. Include first recovered receipt after unattached EOF
+retirement, lost acknowledgement/eviction, and crash with active plus Full
+same-peer waiter. Exercise the adopted durable promotion/attachment boundary,
+proving waiter retirement never releases the active owner's native slot and
+recovery stays within bounded history. The opening model does not cover
+peer-first expiry/refusal or writes into a peer-closed stream; exercise those
+with the concrete stream/fake-clock seam as well.
+
 Consume the current `docs/specs/vscode-native-editor-transaction.md` and the
 ownership abstractions' limits. k60 specifies a Scheme coordinator, in-process
 native worker, durable original-tuple recovery, per-peer drain/replay and owned

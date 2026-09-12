@@ -8,6 +8,12 @@ unavailable executor storage without forgetting possibly issued native work.
 
 
 ## Context
+First consume custom-native-admission-recovery-k73 and its required design
+review. Integration custom-native-opening-retirement-k72 found that Full-tuple
+receipt discharge after unattached retirement and durable active/waiter
+distinction are not settled. Do not freeze the current phase vocabulary before
+that producer defines admission/promotion and two-record recovery.
+
 Consume custom-native-opening-retirement-k70 and its required design review
 before choosing the storage representation for pre-begin reservations. The
 candidate now distinguishes partial reservations, full tuples and local-retired
@@ -26,8 +32,13 @@ valid bounded store and does not repair lost or inconsistent records.
   and capacity reclamation with single-writer ordering across crash. Hold
   capacity for writes in progress; never retire over an unresolved earlier
   write. Verify known no-commit versus ambiguous completion, local-retired
-  reclamation without a peer request, and Full after a crash taking receipt
-  recovery even when the predecessor never actually sent attachment.
+  reclamation without a peer request, and the reviewed k73 disposition after
+  a crash before actual attachment. Realize its durable admission/promotion
+  transitions and recovery ordering for active plus waiter.
+- Establish tuple-before-attachment persistence within the boot and across
+  power loss before allowing an earlier-boot Partial to authorize retirement.
+  Lost Bind with escaped attachment is an unsafe release, not just refusal.
+  Without that proof, retain the record and use explicit storage/restart recovery.
 - Provide a concrete recovery procedure and exact quiescence assumptions for
   corrupt/unavailable state. Neither erase/reset unknown obligations nor accept
   permanent loss of editor selection. State the recovery actor, exclusion of

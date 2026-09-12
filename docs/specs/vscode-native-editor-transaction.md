@@ -29,7 +29,7 @@ event named completion nor elapsed time supplies that evidence.
 The [peer-retirement design](#peer-lifetime-binding-and-terminal-reclamation)
 now specifies a same-boot kernel witness and request-time terminal sweep, with
 separate [headless evidence](../research/custom-native-peer-retirement.md).
-It requires design review and integration into the actual companion/runtime.
+It requires integration into the actual companion/runtime.
 First-use, missing-record and corrupt/unavailable-storage recovery remain
 unresolved design prerequisites. The terminal sweep assumes valid durable
 records; it cannot repair their loss. Physical command confinement and native
@@ -40,8 +40,10 @@ completion after expiry, uncertain begin delivery and lost acceptance without
 requiring a healthy executor to exit. It distinguishes local no-attachment
 retirement from complete-tuple receipt recovery. Its separate bounded abstraction
 contests that ordering; storage durability and synchronized runtime fences remain
-required seam checks. This producer requires design review before the storage
-design consumes it. First-use and damaged-storage recovery remain separate gaps.
+required seam checks. Full-tuple recovery after unattached retirement and
+durable active/waiter distinction remain unresolved, as detailed below; the
+opening abstraction does not establish their composition. First-use and
+damaged-storage recovery remain separate gaps.
 
 A separate evidence task must check the confinement of already-dispatched
 workbench commands across peer replacement: a stale callback can be prevented
@@ -205,10 +207,10 @@ observation failure and PID reuse; uncertain observations refuse recovery.
 A failed lease claim means the predecessor may still be alive. Do not terminate
 it to make progress.
 
-For executor predecessors, custom-native-effect-quiescence-k62 must evaluate
+For executor predecessors, the executor-lifetime witness must evaluate
 reuse of the same-boot positive-absence/different-birth observation predicate
 below. The peer's socket challenge is not executor registration: host-owned
-executor capture, durable binding and lease ordering remain that task's proof
+executor capture, durable binding and lease ordering remain that seam's proof
 obligations. Reuse is not yet established, and a different classifier needs an
 explicit evidence-backed rationale. Neither classifier proves AX quiescence.
 
@@ -280,10 +282,10 @@ earlier reserve or tuple-binding write. Then use the applicable evidence:
 | Live executor; reserve completes after cancellation/expiry; begin provably unsent | Commit local no-attachment retirement under the opening key. No executor restart or peer response is required. |
 | Live executor; begin delivery uncertain or acceptance lost; attachment provably unsent | The same local retirement, whether or not the peer assigned an activation. Do not retry begin or fabricate that identity. |
 | Live executor; tuple-binding write completes after cancellation; attachment provably unsent | Join that write and retire locally with the original key and any learned activation. Full tuple persistence alone does not defeat the live witness. |
-| Successor; exact predecessor excluded, prior storage operations settled, valid partial reservation | Recover locally under the old opening key. Partial state proves attachment could not have been sent; it does **not** prove begin was unsent. No peer death or acknowledgement is required. |
+| Successor; exact predecessor excluded, prior storage operations settled, valid partial reservation within the established boot/durability scope below | Recover locally under the old opening key. Partial state proves attachment could not have been sent; it does **not** prove begin was unsent. No peer death or acknowledgement is required. |
 | Successor; full tuple, even if the predecessor crashed before actually sending attachment | Use complete-tuple recovery below. The live no-send witness did not survive; absence of an offer is insufficient. |
 | Live attachment may have committed | Use ordinary complete-tuple retirement and receipt replay. Close or elapsed time does not convert this into local opening retirement. |
-| Pending/ambiguous storage or lifetime exclusion, invalid record, or inconsistent key/phase | Retain ownership and capacity; report the specific failure. k67 owns storage resolution and repair; k62 owns executor exclusion. |
+| Pending/ambiguous storage or lifetime exclusion, invalid record, or inconsistent key/phase | Retain ownership and capacity; report the specific failure. Storage recovery owns record resolution and repair; the executor-lifetime witness owns exclusion. |
 
 **Local no-attachment retirement** is a durable terminal disposition of the
 opening key, not a `settled` wire receipt. It records that no attachment can
@@ -299,7 +301,7 @@ two-stream limit, so subsequent openings may refuse until that peer drains it.
 There is no extra timeout that silently discards the latest healthy waiter.
 
 Commit this disposition before releasing admission, and durably reclaim its
-capacity before reuse. k67 may realize retirement and reclamation as one atomic
+capacity before reuse. Storage may realize retirement and reclamation as one atomic
 transaction, or retain a local-retired record followed by durable reclamation.
 In the latter form it counts toward the 16-slot limit until reclaimed; the next
 explicit selection's local sweep removes it without peer probes or network
@@ -314,9 +316,26 @@ complete-tuple-before-attachment, and atomic capacity accounting with retirement
 and reclamation. A returned or abandoned write callback cannot be the ordering
 barrier. All callbacks carry the old key and runtime generation; already-fenced
 callbacks may drain but cannot write after retirement or mutate a reused slot.
-These are requirements for k67's concrete commit mechanism, not a claim that
+These are requirements for the concrete storage commit mechanism, not a claim that
 atomic rename, executor exit or a storage mock establishes durability. Lost or
 corrupt records cannot be interpreted as a partial reservation or an empty store.
+
+A successor's Partial inference is scoped to the same boot and established
+durable ordering. An earlier-boot record is not valid release evidence unless
+the storage contract establishes complete-tuple-before-attachment across
+power loss, including all required persistence barriers. Otherwise retain and
+use storage/restart recovery; never read an old Partial as proof of no send.
+Losing a Bind commit after attachment escaped can falsely authorize release,
+so this ordering failure is a safety defect, not merely unavailable storage.
+
+The durable active/waiter distinction is unresolved. Both may presently have
+Full records for the same peer, but the vocabulary records neither admission
+nor promotion. Applying single-reservation recovery to both can create two
+receipts against one retained-history slot. Before choosing a concrete storage
+representation, the admission/recovery contract must define durable promotion,
+recovery order and waiter retirement without releasing the active owner's slot.
+Neither the one-opening abstraction nor the separate worker model supplies this
+composition. These are prerequisites, not accepted indefinite refusal.
 
 ### Executable recovery decisions
 
@@ -328,7 +347,7 @@ accept a recovered original tuple.
 |---|---|
 | Old executor still alive, or lifetime/lease observation uncertain | Refuse takeover. The live executor handles its own opening retirement or complete-tuple drain/replay; a successor cannot supply its live no-send witness. |
 | Durable local-retired opening record | Reclaim its slot durably without any peer request. Never manufacture a tuple or replay it as a receipt. |
-| Exact predecessor exclusion, joined storage, valid partial reservation | Apply local no-attachment retirement under the original opening key, then durably reclaim capacity. |
+| Exact predecessor exclusion, joined storage, valid partial reservation within the established boot/durability scope | Apply local no-attachment retirement under the original opening key, then durably reclaim capacity. |
 | Durable terminal receipt | Replay that identical receipt to its original peer. Native admission is already free; no native work is repeated. |
 | Exact predecessor exit, full-tuple unarmed reservation, no potentially issued write | Retire the old invocation as `executor-lost`, persist the receipt under its original tuple, and release the native reservation. An abandoned in-process read cannot initiate further work after exit. |
 | Exact predecessor exit, armed reservation, independently established effect quiescence | Persist `executor-lost` for the original tuple, then release and replay. The new executor is only the delivery/recovery actor. |
@@ -338,6 +357,16 @@ The companion accepts `executor-lost` as a terminal outcome from the cooperating
 runtime's recovery path, not as an assertion that it independently observed
 the executor's OS state. It still drains its own commands. Recovery must echo the
 old executor identity; replacing it with the new one is a foreign receipt.
+
+The Full rows specify conservative native retirement, but do not yet establish
+receipt discharge after the companion retired an unattached activation on EOF.
+That first receipt is not an identical terminal duplicate. The receiver needs
+a bounded retention/disposition rule that also covers lost replies, eviction
+and another same-peer record. A refused reply alone authorizes no deletion.
+This unresolved admission/recovery requirement must be settled before these
+rows can support end-to-end recovery; requiring a peer restart for this
+no-effect window is not an accepted availability cost. A live owner with a
+synchronized no-attachment witness must use local retirement as specified above.
 
 **Quiescence means no possible further initiation and no unaccounted pending
 effect, not merely no running client thread.** The current SDK documents
@@ -419,6 +448,10 @@ companion work remains peer-owned.
 | Executor without an offer, or after settlement | `done` | Finish the dialog; this cannot settle a pending native call. |
 | Cancelled side | Matching late `attached`, `offer`, `ready`, `permit` | Consume without starting work. |
 | Retired tuple | Identical terminal duplicate | Acknowledge retained history only; never modify a successor. |
+
+The receiver case for the first recovered receipt of an activation previously
+retired unattached without a receipt is unresolved. It cannot be inferred from
+the retained-duplicate row; see the recovery prerequisite above.
 
 The opening-specific close rules precede the general cancel/drain rules.
 There is at most one identify, identified, begin, attachment, offer, ready,
@@ -566,7 +599,8 @@ same process can retain too: the kernel's exec branch preserves the start stamp.
 With the probe's process-info argument zero, zombies yield no birth metadata;
 a successful zero-signal check then classifies them as unknown, not matching
 birth. They remain until reaped. Timely reclamation therefore depends on the
-launcher reaping exited hosts, which k57 must observe rather than assume.
+launcher reaping exited hosts, which the actual-runtime experiment must observe
+rather than assume.
 A socket unlink,
 EOF, connection refusal, a new peer address, a marker change or a lost receipt
 acknowledgement supplies no retirement evidence.
@@ -612,7 +646,7 @@ The [headless controls](../research/custom-native-peer-retirement.md) establish
 the process/socket seam in one boot, including 24 successive exited processes.
 They do not drive an actual extension-host reload or establish that the proposed
 identity exchange is wired into the real dialog. The actual-runtime experiment
-custom-native-transaction-overlay-k57 owns checking that binding and a
+must check that binding and a
 surviving-window host reload, including listener ownership and no descriptor
 transfer. Neither observation
 certifies physical command drain or native quiescence.
@@ -876,17 +910,17 @@ Check sweep-before-selected-peer-replay-before-capacity ordering with full and
 non-full temporary stores, empty/nonempty deletion batches and failed writes.
 These remain required concrete seam checks. The headless echo fixture does not
 exercise them, and the separate opening abstraction supplies only conditional
-ordering evidence. Consume the reviewed opening retirement contract before
-testing its durable mechanics in k67 and its runtime integration in k57.
+ordering evidence. Resolve the admission/recovery gaps before testing their
+durable mechanics at the storage seam and integration at the runtime seam.
 
 The actual-runtime experiment must use a newly owned TestAnyware clone and the
 actual companion activation and in-process Modaliser actor. Prove repeated
 socket/process binding to the actual extension host, including reload in a
 surviving Code window and a later explicit selection reclaiming its terminal
 receipt after a lost acknowledgement. Include listener loss while the host
-lives as a retain control; report peer retirement separately from k62 native
-quiescence and k63 physical command drain. k57 owns these runtime checks and
-must satisfy the actual-runtime condition inherited from k65 and retained by k55.
+lives as a retain control; report peer retirement separately from native-effect
+quiescence and physical command drain. Headless controls do not satisfy these
+actual-runtime conditions.
 Prove repeated
 hidden/shown, already-selected and recreated image delivery from fresh terminal
 input: trusted Space reaches the image, it scrolls, no terminal bytes appear and
@@ -901,8 +935,9 @@ automatic observation/action work together. Adoption must reconcile the parent
 wire inventory and [companion-source decision](../adr/0026-vscode-parts-come-from-a-companion-extension.md),
 capability handling and fresh-version delivery. Apply the ADR three-part test
 at adoption to the cross-relaunch reservation and its refusal/recovery cost,
-the process-wide persistent preparation write, the global admission gate, and
-socket-bound kernel process evidence for terminal reclamation.
+the process-wide persistent preparation write, the global admission gate,
+socket-bound kernel process evidence for terminal reclamation, and local
+retirement of never-attached openings without a wire receipt.
 Rework existing records where those decisions belong; no new ADR is adopted
 for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
@@ -912,7 +947,8 @@ installation or additional Code permission is introduced by this design.
 - **Retire never-attached openings locally**, chosen: the live send fence or a
   valid partial record after predecessor exclusion proves no attachment can
   escape. It avoids fabricating an activation or replaying a receipt to an
-  unknown tuple. It requires exact-key journal ordering and a shared native
+  unknown tuple when that evidence exists. Full-tuple crash receipt discharge
+  remains unresolved. It requires exact-key journal ordering and a shared native
   fence; peer EOF may lag local retirement.
 - **Require executor exit or peer acknowledgement for every reserved opening**,
   rejected: expiry while reservation persists would make an otherwise healthy
@@ -924,6 +960,13 @@ installation or additional Code permission is introduced by this design.
   contract. The durable attachment gate already rules out effectful work for
   partial reservations. Reopen only if runtime evidence defeats that boundary.
 
+- **Persist attachment commitment before enqueueing attached bytes**, open:
+  an extra durable write could distinguish Full-but-uncommitted from
+  attachment-possible work after a crash. It narrows conservative receipt
+  recovery but does not eliminate the commitment-to-send crash window or solve
+  receipt discharge by itself. Evaluate it with durable admission/promotion and
+  bounded companion retention before fixing the storage phase vocabulary.
+
 - **Age-bounded terminal eviction**, rejected: elapsed age proves neither
   receipt acceptance nor exact peer retirement. Reconsider only with an
   independently safe retirement condition; time alone never deletes obligations.
@@ -933,8 +976,8 @@ installation or additional Code permission is introduced by this design.
   cases and conservatively retains indistinguishable successors or same-process
   exec. A unique ID alone does not make exec a process death; using a version
   change as retirement would require a justified incarnation boundary and
-  fresh binding controls. Reopen if k57 shows the conservative retention prevents
-  required recovery; do not silently replace the checked birth/absence rule.
+  fresh binding controls. Reopen if runtime evidence shows conservative retention
+  prevents required recovery; do not silently replace the checked birth/absence rule.
 - **Reclaim on a new address or socket disappearance**, rejected: a peer can
   close its listener and renew its address in the same process. The separate
   live-process control retains it. Process-bound local observations buy safe

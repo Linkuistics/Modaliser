@@ -312,9 +312,13 @@ The [opening retirement contract](vscode-native-editor-transaction.md#opening-re
 defines local durable retirement without a wire receipt when attachment cannot
 escape, including reservation completion after expiry and uncertain begin.
 A live no-send witness is distinct from a successor's valid partial-record
-evidence; full-tuple crash recovery still uses receipts. Its separate opening
-abstraction contests ordering, while design review and concrete storage/runtime
-checks remain required. First-use/corrupt-storage recovery remains unresolved.
+evidence within established boot/durability scope; an earlier-boot Partial
+requires power-loss ordering proof. Full-tuple crash recovery still prescribes
+receipts, but their discharge after unattached retirement and the durable
+active/waiter distinction remain unresolved admission/recovery prerequisites.
+Its separate opening abstraction assumes acknowledgement and one admitted
+opening; it does not verify those cases. Concrete storage/runtime checks remain
+required. First-use/corrupt-storage recovery remains unresolved.
 The sweep assumes valid durable records and cannot repair missing obligations.
 The candidate specifies unarmed/terminal-record recovery,
 owned accessibility preparation and concrete inert runtime contracts; it does
@@ -1594,8 +1598,12 @@ the opening phase/deadline matrix, and sweep-before-selected-peer-replay
 ordering from the candidate's Validation section. Nonempty sweep deletions
 persist even with spare capacity; failure refuses the selection. The models
 abstract successful storage and do not establish those failure semantics.
-Pre-begin expiry after reservation storage completes also needs k70's reviewed
-retirement representation; complete-tuple recovery cannot be presumed to cover it.
+Pre-begin expiry after reservation storage completes uses the candidate's local
+retirement representation under its valid-storage assumptions; complete-tuple
+recovery cannot be presumed to cover it. Resolve receipt discharge and durable
+active/waiter recovery before storage consumption. The actual storage seam must
+establish tuple-before-attachment across power loss before using an earlier-boot
+Partial record to release admission.
 Fresh native route checks do not observe a late change to the active public
 group; command-confinement evidence must cover that surviving-window case.
 Cold-tree accessibility preparation is an owned, journaled write after the offer and

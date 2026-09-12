@@ -218,21 +218,43 @@ is abstracted by acceptance plus Full durable state. It is plain Quint grouped
 ownership state with delivery events, following the other abstractions, not a
 second implementation of the dialog. It neither models nor composes the
 same-peer waiter/active queue.
+`pendingOpeningOwnsAdmission` is only a consistency invariant of this
+one-admitted-opening slice, not a property of the composed design: a real
+waiter can hold Partial/Full while another opening is active. `canRetireLocal`
+requires the active key here, so waiter retirement cannot be expressed.
+`receipt` assumes an original-owner receipt can be acknowledged, even after
+unattached retirement; it does not establish a real receiver disposition or
+bounded history for that case. `canRetireNative` also permits a live Full
+no-send owner to choose a receipt, whereas the contract prescribes local
+retirement. These are unresolved recovery/composition gaps, not verified
+availability or a permitted alternative live disposition.
 Admission and reclamation are separate operations here; the mandatory
 sweep-before-replay-before-capacity policy remains a runtime seam check. The
 capacity trace deliberately fills local-retired slots before reclaiming one,
 as a storage-bound control, not a prediction that an eligible sweep would refuse.
 
-| Contract | Discriminating traces |
+| Bounded property illustrated | Named traces (mutation scope below) |
 |---|---|
-| Reserve before begin; cancellation does not settle a pending write | `reserveBeforeBeginTest`, `expiryDuringReserveTest`, `pendingReserveCannotRetireTest` |
+| Reserve before begin; cancellation does not settle a pending write | `reserveBeforeBeginTest`, `expiryDuringReserveTest`, `pendingTupleWriteCannotRetireTest` |
 | Local retirement needs no companion activation or receipt | `localRetirementIsNotAReceiptTest`, `lostAcceptanceRetiresWithoutReceiptTest`, `uncertainBeginMayArriveAfterReclaimTest` |
 | Durable tuple and a live send fence precede attachment | `attachmentNeedsDurableTupleTest`, `cancellationDuringTupleWriteTest`, `cancellationFencesAttachmentTest` |
 | Attachment uncertainty cannot use local retirement | `issuedAttachmentCannotRetireLocallyTest`, `cancellationCannotRecallAttachmentTest` |
 | A successor cannot recover the live no-send witness from Full | `partialCrashRetirementTest`, `fullTupleCrashCannotRecoverLiveWitnessTest`, `crashDuringTupleWriteTest` |
 | Recovery needs predecessor exclusion and settled storage | `disconnectDoesNotPermitTakeoverTest`, `crashAloneDoesNotAuthorizeRecoveryTest`, `pendingReserveBlocksRestartTest` |
 | Durable retirement and reclamation precede owner/capacity release | `retirementMustCommitBeforeReleaseTest`, `retirementFailureRetainsOwnershipTest`, `reclaimMustCommitBeforeCapacityReuseTest`, `boundedCapacityIncludesLocalRetirementsTest` |
-| Old keys and owners cannot mutate successors | `lateAcceptanceCannotBindSuccessorTest`, `successorIdentityIsForeignReceiptTest`, `staleCompletionCannotModifySuccessorTest` |
+| Old immutable keys and foreign receipt owners in this slice | `lateAcceptanceCannotBindSuccessorTest`, `successorIdentityIsForeignReceiptTest`, `staleCompletionCannotModifySuccessorTest` |
+
+`pendingReserveCannotRetireTest` illustrates refusal with Empty disk as well as
+a pending write; it stays green when the journal guard is removed. The
+`retire-over-pending-storage` mutation instead fails
+`pendingTupleWriteCannotRetireTest`. The two disconnect tests illustrate the
+alive guard, and `crashAloneDoesNotAuthorizeRecoveryTest` illustrates the
+exclusion guard; no retained mutation removes either guard. They are not
+mutation-validated controls for those predicates. Stale completion/retirement
+tests use never-reused keys and no remaining old write, so they cannot establish
+callback fencing against a reused physical capacity slot. That requires the
+storage/runtime seam. The report's named mutation targets, rather than every
+trace in this table, identify the controls seen to fail.
 
 The [opening report](editor-opening-verification.json) records 34 passing named
 traces, 12 rejected mutations and unchanged subject digests. Each mutation runs
@@ -242,14 +264,21 @@ coverage is bounded to these mechanisms, not every possible defect.
 
 Sampled checks use Quint 0.32.0's TypeScript backend, seed `0x70` and at most
 80 steps: 5,000 broad traces and 1,000 steady traces. Broad sampling reaches
-local retirement 87 times and reclamation twice, but never attachment or a
+local retirement in 87 traces and reclamation in two, but never attachment or a
 native receipt. The steady subset reaches attachment 983 times and a receipt
 246 times; it omits crash and permits cancellation only after attachment.
 Deterministic traces supply live expiry, lost acceptance and tuple-write race
 evidence that those sampling distributions cannot establish. The
 `witnessedRestartWithRetirement` predicate means both events occurred, not that
 retirement happened after restart; the ordered recovery tests establish that
-case. `witnessedCancelledFullTuple` reports a state, not how it was reached.
+case. All 87 broad retirement traces also witness restart; this does not
+identify which actor committed retirement or establish how many live
+retirements occurred. The one accepted-local witness likewise identifies
+acceptance, not that actor. The steady run witnesses no local retirement.
+Every sampled trace witnesses refusal (5,000/5,000 and 1,000/1,000): refused
+requests can pad the 80-step runs without useful progress. These are bounded
+safety samples, not liveness evidence. `witnessedCancelledFullTuple` reports a
+state, not how it was reached.
 
 Storage completion is a truthful atomic commit event and may happen after
 expiry/crash. Known failed retirement/reclamation leaves the old valid record;
@@ -261,6 +290,11 @@ The provisional-only known no-commit path, identity captures, corrupt/lost
 records, real stream joins, callback fencing and waiter composition still need
 the storage/runtime seam checks. A green model cannot establish their physical
 atomicity or durability.
+The peer cannot close first: `peerEOF` requires local closure, and begin has
+no companion-side deadline here. Independent peer expiry/refusal, the excess
+identify limit and failed begin/attached sends into a peer-closed stream are
+also excluded. Cross-boot Partial validity is a storage assumption, not a
+power-loss property checked by these events.
 
 ## What remains outside these models
 

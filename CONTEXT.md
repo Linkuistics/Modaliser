@@ -818,6 +818,10 @@ peer, executor identity and never-reused request identity correlate an opening
 before the companion assigns an activation. A partial durable record holds that
 key and peer process evidence without an activation identity; under the candidate
 ordering, it proves attachment was impossible, but not that begin was unsent.
+Successor use requires settled storage and predecessor exclusion within the
+same boot; an earlier-boot record needs separate power-loss ordering proof.
+Partial/Full alone does not yet distinguish durable waiter admission from the
+active reservation in the candidate design.
 
 **No-send witness** (native editor transaction) — a live synchronized observation
 that begin or attachment never committed to any transport buffer, made after

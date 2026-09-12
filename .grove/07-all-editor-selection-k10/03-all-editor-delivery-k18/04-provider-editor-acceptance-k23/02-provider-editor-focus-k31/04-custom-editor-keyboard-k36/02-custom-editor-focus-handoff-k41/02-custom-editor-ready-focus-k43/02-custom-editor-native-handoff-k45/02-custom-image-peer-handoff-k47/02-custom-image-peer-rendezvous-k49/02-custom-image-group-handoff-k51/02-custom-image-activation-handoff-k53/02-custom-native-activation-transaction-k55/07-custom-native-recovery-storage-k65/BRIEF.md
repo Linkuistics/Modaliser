@@ -93,3 +93,16 @@ recovery. custom-native-opening-retirement-k71 reviews that design immediately
 before k67. Actual journal durability, stream/callback fencing and waiter/active
 composition remain assigned to k67/k57; no native completion or keyboard proof
 is supplied by these conditional rules.
+
+Integration custom-native-opening-retirement-k72 verifies two connected gaps:
+Full-tuple recovery lacks receipt discharge after unattached retirement, and
+durable records cannot distinguish a same-peer waiter from the active owner.
+custom-native-admission-recovery-k73 precedes k67 and must cut its same-stem
+design review before storage consumption. It owns bounded receiver retention,
+durable admission/promotion and the attachment-commitment alternative, including
+composed model evidence. These are unresolved prerequisites, not accepted
+permanent refusal. k67 retains actual storage ordering/repair and explicit
+cross-boot Partial validity; k57 retains real stream/callback/queue checks.
+k62/k63 boundaries are unchanged. The opening README now limits its evidence
+to the one-admitted-opening slice and identifies uncovered guards, physical
+slot reuse, peer-first closure and sampled actor attribution.
