@@ -1,0 +1,9 @@
+{
+  "command": "cat /tmp/k26-tabs.json",
+  "exit_code": -1,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "Process timed out after 30s",
+  "stdout": "{\n  \"version\": \"1.137.0\",\n  \"groups\": [\n    {\n      \"column\": 1,\n      \"active\": true,\n      \"tabs\": [\n        {\n          \"index\": 0,\n          \"label\": \"alpha.txt\",\n          \"active\": false,\n          \"kinds\": [\n            \"TabInputText\"\n          ]\n        },\n        {\n          \"index\": 1,\n          \"label\": \"original.ipynb\",\n          \"active\": false,\n          \"kinds\": [\n            \"TabInputNotebook\"\n          ]\n        },\n        {\n          \"index\": 2,\n          \"label\": \"original.ipynb ↔ modified.ipynb\",\n          \"active\": true,\n          \"kinds\": [\n            \"TabInputNotebookDiff\"\n          ]\n        }\n      ]\n    }\n  ]\n}",
+  "timed_out": true
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "ipynb",
+    "version": "10.0.0",
+    "engines": {
+      "vscode": "^1.57.0"
+    },
+    "activationEvents": [
+      "onNotebook:jupyter-notebook",
+      "onNotebookSerializer:interactive",
+      "onNotebookSerializer:repl"
+    ],
+    "contributes": {
+      "notebooks": [
+        {
+          "type": "jupyter-notebook",
+          "displayName": "Jupyter Notebook",
+          "selector": [
+            {
+              "filenamePattern": "*.ipynb"
+            }
+          ],
+          "priority": "default"
+        }
+      ],
+      "customEditors": null
+    }
+  },
+  {
+    "name": "media-preview",
+    "version": "10.0.0",
+    "engines": {
+      "vscode": "^1.70.0"
+    },
+    "activationEvents": [],
+    "contributes": {
+      "notebooks": null,
+      "customEditors": [
+        {
+          "viewType": "imagePreview.previewEditor",
+          "displayName": "%customEditor.imagePreview.displayName%",
+          "priority": "builtin",
+          "selector": [
+            {
+              "filenamePattern": "*.{jpg,jpe,jpeg,png,bmp,gif,ico,webp,avif,svg}"
+            }
+          ]
+        },
+        {
+          "viewType": "vscode.audioPreview",
+          "displayName": "%customEditor.audioPreview.displayName%",
+          "priority": "builtin",
+          "selector": [
+            {
+              "filenamePattern": "*.{mp3,wav,ogg,oga}"
+            }
+          ]
+        },
+        {
+          "viewType": "vscode.videoPreview",
+          "displayName": "%customEditor.videoPreview.displayName%",
+          "priority": "builtin",
+          "selector": [
+            {
+              "filenamePattern": "*.{mp4,webm}"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

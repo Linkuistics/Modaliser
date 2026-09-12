@@ -1,0 +1,9 @@
+{
+  "command": "cat /tmp/k26-tabs.json; bash /tmp/k23-read-parts.sh",
+  "exit_code": -1,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "Process timed out after 30s",
+  "stdout": "{\n  \"version\": \"1.137.0\",\n  \"groups\": [\n    {\n      \"column\": 1,\n      \"active\": true,\n      \"tabs\": [\n        {\n          \"index\": 0,\n          \"label\": \"alpha.txt\",\n          \"active\": false,\n          \"kinds\": [\n            \"TabInputText\"\n          ]\n        },\n        {\n          \"index\": 1,\n          \"label\": \"original.ipynb\",\n          \"active\": true,\n          \"kinds\": [\n            \"TabInputNotebook\"\n          ]\n        }\n      ]\n    }\n  ]\n}{\"id\":1,\"result\":{\"protocol\":1,\"capabilities\":[\"focus-visualjj\"],\"focused\":true,\"peer\":\"/Users/admin/.config/modaliser/vscode/vs-mtxtqkkm-oh-4etj2.sock\",\"workspace\":\"/tmp/k23-project\",\"terminals\":[{\"token\":3,\"name\":\"zsh\",\"cwd\":\"/tmp/k23-project\",\"active\":true}],\"editors\":[{\"token\":1,\"label\":\"alpha.txt\",\"path\":\"/tmp/k23-project/alpha.txt\",\"active\":false,\"dirty\":false,\"group\":1},{\"token\":2,\"label\":\"original.ipynb\",\"path\":\"/tmp/k23-project/original.ipynb\",\"active\":true,\"dirty\":false,\"group\":1}]}}",
+  "timed_out": true
+}

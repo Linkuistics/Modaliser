@@ -15,6 +15,16 @@ editor-group-acceptance-k24 covers groups, previews and stale selectors;
 companion-editor-installation-k25 reconciles the whole matrix and delivers a
 fresh version. Each acceptance leaf owns and stops its own isolated clone.
 
+provider-editor-acceptance-k23 decomposed after its first provider baseline:
+`provider-editor-baseline-k30` records correct custom/notebook/notebook-diff
+selection, passing notebook cell focus, a notebook-diff focus failure reproduced
+with native commands and restored by a cell click, and an inconclusive custom
+image keyboard probe despite observed inner DOM focus. See
+`docs/research/provider-editor-acceptance.md`. `provider-editor-focus-k31`
+owns focus remediation and discriminating custom keyboard checks;
+`provider-loading-observation-k32` owns measured loading and final provider
+acceptance. k23 remains live; no provider focus exception was granted.
+
 webview-initial-focus-k26 resolved the release-notes acceptance question through
 native reproduction, focus/load tracing and the human's explicit decision in
 webview-native-focus-acceptance-k29: "Accept this release-notes limitation and
@@ -66,6 +76,15 @@ starting focus, editor-grid terminals in both listings, and an unknown-kind case
 only when a real fixture is available (keep fake-only coverage labelled).
 
 ## Agreed test seams
+
+During provider-editor-acceptance-k23 the human broadened the permitted focus
+remedies: "It would be acceptable to move the mouse and click when focusing on
+editor panels, if that would fix the focus issue." Provider focus work may
+therefore investigate a targeted pointer/click remedy. This supersedes the
+earlier no-body-click production restriction where it applies, but does not
+waive keyboard-focus acceptance or authorize host GUI testing. Preserve native
+controls as distinct evidence and leave the bounded Release Notes exception
+intact unless a verified remedy changes its treatment.
 
 k29 retains the existing inert extension seams for dispatch/sequencing and the
 actual overlay in an owned TestAnyware clone for native behavior. For Release

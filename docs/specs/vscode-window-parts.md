@@ -1283,6 +1283,14 @@ preview must be replaced by the next file opened in its group; repeat after
 selecting its row. A screenshot or a pre-pinned tab cannot establish this.
 Observe keyboard focus with a harmless input appropriate to the editor type.
 
+Moving the mouse and clicking the target editor panel is an accepted option for
+a focus remedy (human decision during provider-editor-acceptance-k23). This is
+permission to implement and verify that behavior, not evidence that a remedy
+has shipped. A manual click control must remain labelled as such; acceptance
+of an implemented remedy must exercise the actual overlay end to end. The
+existing saved peer/group/slot/name checks and isolated GUI-test boundary still
+apply.
+
 For the accepted Release Notes limitation, retain the agreed isolated
 overlay/native-navigation and keyboard-probe controls. Use a never-body-clicked
 webview, including navigation away and back that recreates its content. Record
