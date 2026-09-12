@@ -792,6 +792,38 @@ the peer and token together address the row's target. _Avoid_ treating an editor
 token as atomic tab identity: selection uses the accepted position/name check;
 the original listed tab is retained separately for conditional cleanup.
 
+**Executor instance** (native editor transaction) — one Modaliser lifetime
+participating in the candidate native handoff. Its identity correlates work;
+it is not proof of process liveness, quiescence or permission.
+
+**Coordinator / admission** (native editor transaction) — the Modaliser owner
+deciding when an assisted activation may begin. Admission is distinct from the
+companion accepting a request into its queue. The candidate's release and
+executor-loss rules remain under design; these terms imply no shipping protocol.
+
+**Attachment** (native editor transaction) — the executor acknowledging the
+complete peer/executor/request/activation tuple after admission. Distinct from
+receipt of the initial request, which authorizes no navigation.
+
+**Marker** (native editor transaction) — an activation's transient status-item
+identifier, observed in a native window to establish correspondence. Visibility
+alone grants no permission to focus an editor.
+
+**Offer / ready / permit** (native editor transaction) — respectively the
+companion's selected-target descriptor, the executor's candidate observation,
+and the companion's final public revalidation authorizing one freshly checked
+native focus attempt. None is completion or proof of keyboard delivery.
+
+**Outstanding handoff** (native editor transaction) — work the companion must
+retain from before an offer can escape until matching executor retirement is
+established. Cancellation or a disconnected socket does not settle it.
+
+**Terminal receipt / settlement** (native editor transaction) — the correlated
+report that an executor invocation has permanently retired, with no pending
+native work or possible future initiation. Receipt acceptance is distinct from
+the companion draining its own pending commands and retiring the activation.
+Source for these candidate terms: `docs/specs/vscode-native-editor-transaction.md`.
+
 **Workspace** (VSCode) — the folder a VSCode window is rooted at, as a real
 absolute **path**. The counterpart to **Project**, which is the same folder's
 *name*: a project is what a window is called, a workspace is where it is. Only

@@ -48,6 +48,24 @@ or image zoom. Those need the design review and actual-runtime controls. In
 particular the attachment/admission changes from the design review are outside
 this model; a green result cannot validate them.
 
+The dialog's explicit late-frame and permit-wait expiry rules also remain
+outside this abstraction. `revalidate` consults the executor's private
+`nativeCancelled` bit, so it excludes starting public revalidation after that
+observation. It does not exclude every permit-after-native-cancel ordering:
+`revalidate → observeNativeCancel → revalidationSettled` can still produce a
+permit, which `canEffect` refuses. There is no separate permit-delivery event.
+`nativeChecks` never recovers after invalidation within this model instance;
+successful observations after invalidation are not sampled.
+
+The recorded cancellation bit in each effect makes
+`noEffectAfterLocalCancel` follow directly from `canEffect`'s guard. The
+`ignore-native-cancellation` mutation and `cannotSetAfterLocalCancelTest` supply
+the falsification control for that guard; the green invariant alone does not.
+There is no dedicated mutation/test for repeating an offer in one activation.
+`oneSetterPerRequest` does not itself establish the stronger one-offer rule.
+Executor death, coordinator release and accessibility preparation need the
+separate lifecycle design and its own verification before runtime consumption.
+
 The verified run uses seed `0x56`, the TypeScript backend and at most 60 steps
 per sample. All 22 named deterministic tests pass; all eight faulty variants are
 rejected. The initial failed test-harness attempt used `fail()` mid-trace, which

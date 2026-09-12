@@ -292,7 +292,11 @@ the selection notification and performs no focus action. It is not a completion
 handoff, and neither that hook nor its diagnostic files become the transport.
 The [native transaction design](vscode-native-editor-transaction.md) specifies
 an asynchronous dialog and terminal-only settlement replay for an isolated
-experiment. Its companion activation retains the worker across outstanding
+experiment. Its [review prerequisites](vscode-native-editor-transaction.md#review-prerequisites)
+must be resolved and reviewed before that experiment: executor-loss recovery,
+global admission versus per-peer drain, accessibility preparation and the
+concrete inert runner contracts remain open. Its companion activation retains
+the worker across outstanding
 native work, including uncertain delivery. Cancellation cannot retract an
 already-issued setter or synchronously revoke a permit in another process.
 That candidate and its ownership model do not establish automatic keyboard
@@ -1538,6 +1542,13 @@ trial observation budget, or prove that a real executor is quiescent when it
 sends a receipt. Actual-overlay acceptance must exercise cancellation and lost
 settlement delivery as well as the image key effect. An unknown remote settlement
 keeps the activation occupied; a timeout is not a successful drain.
+The dialog's phase/late-frame rules, explicit permit-wait expiry and recovery
+reply vocabulary require separate local-stream and fake-clock checks. Equal
+trial deadlines provide no end-to-end latency guarantee. The ownership model
+does not validate those rules or resolve the candidate's executor-loss/global
+acknowledgement wedges; repair and review that lifecycle before running the
+automatic native experiment. Cold-tree accessibility preparation is a write
+whose phase and lifetime must also be established, not read-only inspection.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,
@@ -1633,7 +1644,8 @@ side because the check does.
 - [Companion installation](companion-installation.md) — the installation outcome,
   user-controlled restart, and distinction between disk state and active behavior.
 - [Native editor focus transaction](vscode-native-editor-transaction.md) — the
-  unshipped handoff design, ownership checks and remaining runtime acceptance.
+  unshipped candidate, unresolved lifecycle prerequisites, ownership checks and
+  remaining runtime acceptance.
 - ADR-0020 — the socket transport this reuses, and why a socket is an
   integration boundary rather than a workaround.
 - ADR-0021 — no library authors a key, a label or an alphabet.

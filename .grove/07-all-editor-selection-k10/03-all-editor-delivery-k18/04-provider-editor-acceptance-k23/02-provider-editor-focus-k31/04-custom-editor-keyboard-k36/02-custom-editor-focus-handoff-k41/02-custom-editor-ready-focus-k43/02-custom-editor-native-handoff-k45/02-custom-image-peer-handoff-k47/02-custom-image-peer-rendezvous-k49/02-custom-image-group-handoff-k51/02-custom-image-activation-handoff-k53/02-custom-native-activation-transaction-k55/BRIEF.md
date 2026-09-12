@@ -76,4 +76,12 @@ observation/action and its bounded lifecycle are established together.
 
 k58's review found lifecycle gaps the overlay experiment would build on;
 `custom-native-transaction-contract-k59` integrates those findings ahead of
-k57, which now sits at position 04.
+k57.
+
+Integration k59 identifies executor-loss recovery, global admission versus
+per-peer draining, native accessibility preparation and concrete runner seams
+as one owner-lifecycle redesign. `custom-native-executor-lifecycle-k60` precedes
+k57 and must cut its producer review before runtime consumption. The candidate
+spec states these unresolved prerequisites explicitly; they are not accepted
+availability costs. k59 clarifies phase/expiry rules and verification scope
+without changing the ownership abstraction or earning automatic delivery.

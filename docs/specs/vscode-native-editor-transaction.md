@@ -1,10 +1,40 @@
 # Native editor focus transaction
 
-This is the transaction design to exercise for the built-in image editor. Its
+This is a candidate transaction design for the built-in image editor. Its
 ordering can be checked independently of native rendering. It has not yet been
 connected to the actual overlay or accepted for production. The existing
 [window-parts contract](vscode-window-parts.md) still describes the shipped
 notification protocol and the required keyboard acceptance.
+
+## Review prerequisites
+
+The candidate is not ready for the actual-overlay experiment. Design review
+exposed unresolved executor lifecycle and native preparation contracts:
+
+- Executor loss after an offer strands the surviving companion: only the old
+  executor can emit its matching receipt. A new executor identity cannot release
+  it. Routine Modaliser relaunch can therefore leave editor selection unavailable.
+  A recovery rule must distinguish verified executor quiescence from connection
+  loss, including any independently surviving helper and already-issued OS work.
+- The global coordinator below waits for remote `done` even after its own native
+  work has retired. A lost acknowledgement, closed window or replaced peer can
+  consequently deny every peer. Separate native admission from per-peer draining
+  and replay, while proving that old commands cannot race a newly admitted native
+  effect. Merely changing the release condition is not that proof.
+- The cited cold-tree controls require an `AXManualAccessibility` write before
+  marker inspection. No phase below authorizes that write. Native preparation
+  needs an explicit actor, application binding, phase, cancellation/settlement
+  rule and budget; its process-wide persistence must be owned at adoption.
+- The proposed asynchronous runner needs concrete inert Scheme/native contracts.
+  The existing one-line socket primitives and general AX procedures do not
+  implement it. Coordinator/dialog state, framed callbacks and the indivisible
+  final route validation/setter need explicit homes and lifetime rules.
+
+These require a producer design and review before runtime consumption. Pending
+work must remain owned during that repair; the coordinator release and recovery
+rules below are the candidate being repaired, not an accepted availability
+trade-off or permission to run the incomplete protocol.
+Neither this document nor its model establishes an automatic restart recovery.
 
 ## Problem and scope
 
@@ -88,6 +118,12 @@ wrong-phase, duplicate action-bearing, malformed and foreign frames. Rejection
 cancels and drains an existing handoff; it cannot discard ownership of it.
 The new path needs an asynchronous transport adapter; wrapping the synchronous
 200 ms query primitive or its fire-and-forget sibling is insufficient.
+The legacy server's 5 s connection-idle timeout also cannot be inherited by an
+accepted dialog: navigation may legitimately remain pending longer than that.
+Keep that timeout for legacy connections and incomplete initial frames; once a
+valid dialog is accepted, phase deadlines and explicit disconnect/cancellation
+govern it. No idle timer may release a pending command. This is a requirement on
+the new adapter, not a change to the shipped server.
 
 | Phase | Sender | Meaning |
 |---|---|---|
@@ -104,6 +140,43 @@ There is at most one attachment, offer, ready and permit per activation. Layout 
 content changing does not start another attempt under the same offer. A future
 explicit selection starts a new activation. Bounded repeated native observations
 within the offer do not mint additional permits or repeat the setter.
+
+### Legal sequences and late frames
+
+The normal image sequence is `accepted → attached → offer → ready → permit →
+settled → done`. Each arrow requires receipt of the preceding frame, except
+that the companion's local navigation/layout awaits intervene between attachment
+and offer and between ready and permit. The following branches complete the
+relation; every frame must still match the complete tuple.
+
+| Receiver and state | Frame | Required behavior |
+|---|---|---|
+| Executor awaiting acceptance | `accepted` | Retain the tuple; attach only if admitted and not cancelled. |
+| Companion awaiting attachment | `attached` | Navigate only if still current and uncancelled. |
+| Executor attached, no offer received | `offer` | Inspect only if still current and uncancelled. |
+| Companion offered, no ready received | `ready` | Begin final public revalidation; cancellation during its await prevents permit. |
+| Executor ready, no permit received | `permit` | Attempt the single setter only after fresh local validation and budget/cancellation checks. |
+| Either live side, including before attachment | `cancel` | Make cancellation sticky and drain issued work; repeated cancel is harmless. |
+| Companion with an assigned activation, before or after offer | `settled` | Accept the terminal receipt, cancel further local initiation, and await any local commands before `done`. No ready or permit is required. |
+| Executor, after `settled`, or before any offer for an ordinary/refused/cancelled selection | `done` | Retire the dialog; before-offer completion also retires the executor without native work. |
+
+Before receiving `accepted`, the executor cannot send a correlated frame; local
+cancellation closes the connection instead. The companion can send `cancel`
+after sending `accepted` even if no attachment has arrived. A matching late
+`attached`, `offer`, `ready` or `permit` after local cancellation is consumed
+without starting work. It is not a fresh attempt or a protocol violation.
+The executor drains and sends `settled` once it knows the tuple, including when
+it cancels before attachment; the companion may instead have already retired
+that unstarted selection. A receipt for that most recently retired activation
+may be acknowledged without changing any newer activation.
+
+Terminal receipts may arrive directly after attachment or offer (refusal,
+expiry or cancellation). A companion never sends `done` for a possibly delivered
+offer until it has accepted terminal settlement. Matching terminal duplicates
+are idempotent; stale frames never enter a successor's state. Other wrong-phase
+or repeated action-bearing frames in a live dialog are rejected and trigger
+cancellation/draining. The late-frame and terminal-idempotence rules take
+precedence over the general duplicate rejection rule.
 
 The initial dialog is never retransmitted or downgraded to ordinary notification
 after an uncertain delivery. That could enqueue selection twice. Only terminal
@@ -123,6 +196,12 @@ does not release the coordinator while those local companion commands remain
 unconfirmed. Recovery acknowledgments therefore distinguish receipt accepted
 from activation fully retired, and can replay the same terminal receipt to read
 that terminal result. They never start work.
+The recovery method's closed reply set is `receipt-accepted` (native receipt
+retained, local draining incomplete), `fully-retired` (activation retired), and
+`refused` (tuple/receipt does not match retained state). Each reply echoes the
+original tuple; none is a dialog phase or an admission grant. A conflicting
+receipt for the same retained tuple is refused. Receipt acceptance and `done`
+remain separate facts, subject to the unresolved coordinator repair above.
 
 The executor retains one unresolved terminal receipt per peer. It attempts
 settlement delivery at most three times, each with a 200 ms transport budget.
@@ -150,6 +229,19 @@ group's column and ordered tab names/selected slot, and the target group's
 current column, saved slot/name and built-in image classification. No native
 reference, PID, rectangle or caller-supplied marker is accepted. Hidden status
 UI is not revealed or reconfigured to make the marker available.
+Retaining creation after navigation deliberately charges marker-render latency
+to the observation budget and avoids visible preparation for a selection that
+navigation refuses. It may cause a bounded refusal on a slow cold tree; it is
+not evidence that the trial latency is sufficient. Earlier creation is an
+optimization to measure, not a prerequisite for correctness.
+
+The complete ordered-name snapshot is deliberate: final public revalidation
+compares all offered groups, so even a non-target tab change refuses this
+attempt. This is stricter than native matching alone needs. Before sending an
+offer, encode and check its UTF-8 size against the frame cap. An oversized valid
+layout is a local assistance refusal before any offer escapes, not a malformed
+frame sent to the peer. Never truncate descriptors or retry with missing fields.
+Reducing non-target names is a possible later relaxation of that snapshot rule.
 
 Modaliser resolves the frontmost supported Code application itself. It requires
 exactly one matching marker in that application's currently focused native
@@ -191,11 +283,27 @@ experiment: a 1,000 ms monotonic observation budget and at most eight complete
 native route observations, including the pre-setter and confirmation readings.
 The companion starts its budget when constructing the offer, and Modaliser starts
 its own when receiving it. Neither compares timestamps from the other process.
-The companion refuses permits after its deadline; Modaliser refuses new native
-calls after its own. Polls yield between attempts (25 ms maximum scheduled wait,
+On expiry the companion refuses further permits, sends `cancel` if connected,
+and drains its commands and any outstanding handoff. On its own expiry Modaliser
+stops initiation, makes cancellation sticky, and sends `settled` with `expiry`
+as soon as its pending native work settles. If none is pending, it retires
+immediately, including while waiting for a permit that never arrives. A pending
+call still cannot be timed out into settlement. Polls yield between attempts
+(25 ms maximum scheduled wait,
 shortened by native events and the remaining budget); elapsed time is never
 evidence of readiness. These trial limits are not measured latency or evidence
 that all supported targets can be focused within a second.
+
+Equal independently started deadlines intentionally provide less useful time
+than the executor's nominal budget: offer delivery and final public revalidation
+consume the companion's interval. This is a conservative refusal trade-off for
+the trial, not a composable 1,000 ms success guarantee. To accommodate an executor
+inspection budget E, a companion permit deadline must allow at least E plus
+offer/ready transport time and final public revalidation time. Permit delivery,
+the final native validation and confirmation must also fit the executor's
+remaining budget. No finite margin bounds a pending VSCode or OS call; k57 must
+measure these components before choosing practical trial margins. Independent
+expiry still drains safely when any assumed margin is exceeded.
 
 The count and clock bound the initiation of observations, not an already-pending
 native call. Each traversal also has finite node/depth/attribute limits and
@@ -259,6 +367,16 @@ native routing, time in milliseconds or OS process death. It cannot establish
 that an executor's receipt is truthful. Production must connect that receipt to
 actual quiescence. Deterministic traces and deliberate faulty transitions are
 required alongside sampled invariants so a dead path cannot masquerade as proof.
+
+The phase relation and expiry rules above are separately inspectable contracts,
+not new model guarantees. Validate them through local-stream sequence tests and
+a fake clock at the eventual runner seam: cancellation before attachment with
+late attachment, direct early settlement, late permit after cancellation,
+permit-never-arrives expiry with and without a pending call, all three recovery
+replies, and navigation silent beyond the legacy idle timeout. The executor
+lifecycle repair must additionally check cross-peer admission, lost `done`,
+executor loss and preparation ownership before the overlay experiment consumes
+it. The existing abstraction has no such transitions and cannot verify them.
 
 The runtime design must exercise the actual companion activation and Modaliser
 actor in a newly owned TestAnyware clone. Repeated hidden/shown, already-selected
