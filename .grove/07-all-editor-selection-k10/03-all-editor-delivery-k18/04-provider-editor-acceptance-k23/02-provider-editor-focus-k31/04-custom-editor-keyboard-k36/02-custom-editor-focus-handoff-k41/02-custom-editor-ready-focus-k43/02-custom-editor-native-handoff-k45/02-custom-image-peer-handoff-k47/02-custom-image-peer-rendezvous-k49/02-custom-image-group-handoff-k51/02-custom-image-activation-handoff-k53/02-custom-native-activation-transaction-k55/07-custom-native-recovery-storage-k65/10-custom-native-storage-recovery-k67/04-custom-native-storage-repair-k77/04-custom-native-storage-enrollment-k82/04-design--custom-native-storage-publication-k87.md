@@ -1,0 +1,38 @@
+# custom-native-storage-publication-k87
+
+## Goal
+Complete host-owned runtime registration, exclusion and atomic initial
+database/registration publication for the reviewed bounded executor store.
+
+## Context
+Consume k85 and k86 with their reviews/integrations, then the original k82/k77
+charters. A successful seal or close cannot implement executor exclusion.
+k83 owns subsequent routine boot rollover and complete repair policy.
+
+## Done when
+- Distinguish positive first enrollment, missing expected state and loss of every
+  local marker. State external publication evidence; ordinary open never creates,
+  chooses an arbitrary epoch or restores a backup. Retain unknown debt for k83.
+- Specify registration/recovery authority and exclusion of every participating
+  runtime, including replaced lock/store paths and surviving descriptors. Test
+  temporary files and owned headless processes. Preserve k62/k63's independent
+  native-quiescence and workbench-drain requirements.
+- Specify/test native owner and obsolete storage/seal callback correlation.
+  Resource destruction and worker/callback exclusion must both hold; a lock-free
+  live predecessor can pass a seal. Delayed Scheme reporting cannot lose a saved
+  native result or authorize another generation, key, operation or seal revision.
+- Publish database and registration atomically without two runtimes or forgotten
+  escaped work. Test interrupted enrollment, corrupt/unavailable metadata and
+  publication failure. Separate filesystem observations from unimplemented
+  runtime and power-loss premises; preserve data until a justified transition.
+- Reconcile specs/glossary, experimental representation and all original k82
+  criteria. Cut the whole-enrollment review with bare stem
+  custom-native-storage-enrollment, naming k82 and this producer, before k83
+  consumes enrollment. Retain actual-companion binding/reload and keyboard
+  acceptance under k55/k57 when the node closes.
+- Leave routine boot rollover, cross-boot discharge, complete repair policy and
+  user-visible steps with k83. No implementation planning or host GUI.
+
+## Notes
+Do not ask the human to reboot or alter live state merely to test this design.
+Decomposition does not waive any original enrollment requirement.

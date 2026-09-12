@@ -1,4 +1,4 @@
-# custom-native-storage-enrollment-k82
+# custom-native-storage-enrollment-k82 — brief
 
 
 ## Goal
@@ -59,3 +59,22 @@ predecessor is joined. A lock-free live connection must not be mistaken for a
 joined worker merely because a seal succeeds. Keep the native result distinct
 from delayed Scheme notification. These controls belong to this exclusion seam;
 the Python probe supplies neither deployed close semantics nor a runtime lease.
+
+## Decisions (running log)
+
+- Native connection destruction, complete format bounds and host registration/
+  publication require separate instruments. Split at those independently
+  verifiable seams and do only the first child this session. Every original
+  completion condition above remains this node's obligation.
+
+## Decomposition
+
+custom-native-storage-join-k85 establishes native connection destruction and
+predecessor-alive lock controls, with review. It supplies no executor lease.
+custom-native-storage-format-k86 completes schema/encodings and peak bounds,
+with review before custom-native-storage-publication-k87 consumes it. k87 retains
+first enrollment versus all-marker loss, registration, runtime/callback exclusion,
+path replacement and initial publication. It cuts the whole-enrollment review
+before k83 consumes this node. k83 retains routine rollover before damaged-store
+repair; k62/k63 and k55/k57 keep native/runtime acceptance. No parent closes when
+k85 retires, and no implementation planning is earned.

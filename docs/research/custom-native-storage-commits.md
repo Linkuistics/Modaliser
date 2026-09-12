@@ -170,11 +170,14 @@ join resources and exclude future worker/callback writes. The mandatory seal
 also contests retained writer locks: under the
 [rollback locking contract](https://www.sqlite.org/lockingv3.html), RESERVED may
 leave the old image readable while preventing the immediate seal; EXCLUSIVE
-blocks reading. This is source-derived reasoning, not a predecessor-alive
-experiment, and lock acquisition alone cannot prove worker exclusion. Native
-close-failure and predecessor-alive controls remain at the enrollment/exclusion
-seam. A close failure preventing joined result publication after COMMIT remains
-uncertain even though the data committed.
+blocks reading. This Python instrument does not exercise those native resources
+or predecessor locks. The separate
+[native join experiment](custom-native-storage-join.md) now supplies C API
+failed/deferred-close and predecessor-alive controls on its identified native
+SQLite build. It also reproduces future old-worker writes after a successful
+seal. Deployment still owes actual resource accounting and runtime/callback
+exclusion, including path replacement. A close failure preventing joined result
+publication after COMMIT remains uncertain even though the data committed.
 
 ## What this does not establish
 
@@ -192,8 +195,9 @@ journal-directory persistence loss, lock-path replacement or concurrent Modalise
 processes. The kill markers identify completed SQLite API calls, not internal
 journal-write phases. Seal and rollback failures are now exercised at SQL-call
 boundaries in one live owner. Process death during a seal and real asynchronous
-completion callbacks, failed/deferred native close and predecessor-alive locking
-are not exercised. The current seal descriptor is volatile;
+completion callbacks are not exercised. Failed/deferred native close and
+predecessor-alive locking are covered by the separately linked characterization,
+not by this Python model or a deployed runtime. The current seal descriptor is volatile;
 successor recovery must consume the durable image under the separate exclusion
 and boot rules, not reconstruct an old result from a revision alone.
 

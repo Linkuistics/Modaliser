@@ -414,6 +414,13 @@ effect is established by these artifacts.
 
 ## What remains outside these models
 
+The separate [native SQLite join controls](../../research/custom-native-storage-join.md)
+observe failed/deferred close, main-file destruction and live predecessor locks.
+They show that a successful seal can precede an old worker's later write, and
+repeat the locking observations without the close observer. This characterizes
+the native resource/lock premise; it does not compose worker exclusion into any
+model, implement a runtime lease or test Scheme callback fencing.
+
 The separate [storage experiment](../../research/custom-native-storage-commits.md)
 now exercises a complete-image candidate against temporary SQLite files,
 including same-boot child-writer interruption, physical position reuse and two-peer

@@ -1,0 +1,213 @@
+{
+  "cases": {
+    "test_build_identity": "passed",
+    "test_close_retains_resources_until_cleanup[backup-committed-1-ordinary-5]": "passed",
+    "test_close_retains_resources_until_cleanup[backup-committed-1-v2-0]": "passed",
+    "test_close_retains_resources_until_cleanup[backup-reserved-0-ordinary-5]": "passed",
+    "test_close_retains_resources_until_cleanup[backup-reserved-0-v2-0]": "passed",
+    "test_close_retains_resources_until_cleanup[blob-committed-1-ordinary-5]": "passed",
+    "test_close_retains_resources_until_cleanup[blob-committed-1-v2-0]": "passed",
+    "test_close_retains_resources_until_cleanup[blob-reserved-0-ordinary-5]": "passed",
+    "test_close_retains_resources_until_cleanup[blob-reserved-0-v2-0]": "passed",
+    "test_close_retains_resources_until_cleanup[statement-committed-1-ordinary-5]": "passed",
+    "test_close_retains_resources_until_cleanup[statement-committed-1-v2-0]": "passed",
+    "test_close_retains_resources_until_cleanup[statement-reserved-0-ordinary-5]": "passed",
+    "test_close_retains_resources_until_cleanup[statement-reserved-0-v2-0]": "passed",
+    "test_live_predecessor_blocks_seal[exclusive-5-ordinary-observed]": "passed",
+    "test_live_predecessor_blocks_seal[exclusive-5-ordinary-plain]": "passed",
+    "test_live_predecessor_blocks_seal[exclusive-5-v2-observed]": "passed",
+    "test_live_predecessor_blocks_seal[exclusive-5-v2-plain]": "passed",
+    "test_live_predecessor_blocks_seal[reserved-0-ordinary-observed]": "passed",
+    "test_live_predecessor_blocks_seal[reserved-0-ordinary-plain]": "passed",
+    "test_live_predecessor_blocks_seal[reserved-0-v2-observed]": "passed",
+    "test_live_predecessor_blocks_seal[reserved-0-v2-plain]": "passed",
+    "test_lock_free_zombie_allows_seal_before_destruction": "passed",
+    "test_resource_free_close_destroys_immediately[ordinary-committed-1]": "passed",
+    "test_resource_free_close_destroys_immediately[ordinary-reserved-0]": "passed",
+    "test_resource_free_close_destroys_immediately[v2-committed-1]": "passed",
+    "test_resource_free_close_destroys_immediately[v2-reserved-0]": "passed",
+    "test_successful_seal_does_not_exclude_future_old_worker_write[live--1-observed]": "passed",
+    "test_successful_seal_does_not_exclude_future_old_worker_write[live--1-plain]": "passed",
+    "test_successful_seal_does_not_exclude_future_old_worker_write[ordinary-5-observed]": "passed",
+    "test_successful_seal_does_not_exclude_future_old_worker_write[ordinary-5-plain]": "passed"
+  },
+  "macos": "26.6.2",
+  "mutation_controls": {
+    "committed-fixture-rolled-back": {
+      "assertion": "commit-survives-close",
+      "case": "test_close_retains_resources_until_cleanup[statement-committed-1-ordinary-5]",
+      "failure": "AssertionError: assert {'rc': 0, 're...0, 'value': 0} == {'rc': 0, 're...1, 'value': 1}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'revision': 0} != {'revision': 1}\n  {'value': 0} != {'value': 1}\n  Use -v to get more diff\ntest_join.py:143:"
+    },
+    "exclusive-predecessor-weakened-to-reserved": {
+      "assertion": "exclusive-read",
+      "case": "test_live_predecessor_blocks_seal[exclusive-5-ordinary-observed]",
+      "failure": "assert 0 == 5\ntest_join.py:186:"
+    },
+    "main-close-observer-disabled": {
+      "assertion": "destruction-observed",
+      "case": "test_close_retains_resources_until_cleanup[statement-reserved-0-v2-0]",
+      "failure": "assert 0 == 1\ntest_join.py:138:"
+    },
+    "ordinary-close-substituted-for-v2": {
+      "assertion": "close-result",
+      "case": "test_close_retains_resources_until_cleanup[statement-reserved-0-v2-0]",
+      "failure": "assert 5 == 0\ntest_join.py:132:"
+    }
+  },
+  "observations": {
+    "test_build_identity": {
+      "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+      "native_identity": "{\"library\": \"/usr/lib/libsqlite3.dylib\", \"sqlite_source_id\": \"2025-06-12 13:14:41 f0ca7bba1c5e232e5d279fad6338121ab55af0c8c68c84cdfb18ba5114dcaapl\", \"sqlite_version\": \"3.51.0\", \"vfs\": \"unix\"}",
+      "platform": "Darwin 25.6.0 arm64"
+    },
+    "test_close_retains_resources_until_cleanup[backup-committed-1-ordinary-5]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 5, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 1, \"value\": 1}"
+    },
+    "test_close_retains_resources_until_cleanup[backup-committed-1-v2-0]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": -1, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 0, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 1, \"value\": 1}"
+    },
+    "test_close_retains_resources_until_cleanup[backup-reserved-0-ordinary-5]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 5, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 0, \"value\": 0}"
+    },
+    "test_close_retains_resources_until_cleanup[backup-reserved-0-v2-0]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": -1, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 0, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 0, \"value\": 0}"
+    },
+    "test_close_retains_resources_until_cleanup[blob-committed-1-ordinary-5]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 5, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 1, \"value\": 1}"
+    },
+    "test_close_retains_resources_until_cleanup[blob-committed-1-v2-0]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": -1, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 0, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 1, \"value\": 1}"
+    },
+    "test_close_retains_resources_until_cleanup[blob-reserved-0-ordinary-5]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 5, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 0, \"value\": 0}"
+    },
+    "test_close_retains_resources_until_cleanup[blob-reserved-0-v2-0]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": -1, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 0, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 0, \"value\": 0}"
+    },
+    "test_close_retains_resources_until_cleanup[statement-committed-1-ordinary-5]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 5, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 1, \"value\": 1}"
+    },
+    "test_close_retains_resources_until_cleanup[statement-committed-1-v2-0]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": -1, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 0, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 1, \"value\": 1}"
+    },
+    "test_close_retains_resources_until_cleanup[statement-reserved-0-ordinary-5]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 5, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 0, \"value\": 0}"
+    },
+    "test_close_retains_resources_until_cleanup[statement-reserved-0-v2-0]": {
+      "after_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": -1, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "before_cleanup": "{\"close_rc\": 0, \"main_close_rc\": -1, \"main_closes\": 0}",
+      "reopened": "{\"rc\": 0, \"revision\": 0, \"value\": 0}"
+    },
+    "test_live_predecessor_blocks_seal[exclusive-5-ordinary-observed]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 5, \"revision\": -1, \"value\": -1}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_live_predecessor_blocks_seal[exclusive-5-ordinary-plain]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 5, \"revision\": -1, \"value\": -1}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_live_predecessor_blocks_seal[exclusive-5-v2-observed]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 5, \"revision\": -1, \"value\": -1}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_live_predecessor_blocks_seal[exclusive-5-v2-plain]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 5, \"revision\": -1, \"value\": -1}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_live_predecessor_blocks_seal[reserved-0-ordinary-observed]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 0, \"revision\": 0, \"value\": 0}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_live_predecessor_blocks_seal[reserved-0-ordinary-plain]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 0, \"revision\": 0, \"value\": 0}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_live_predecessor_blocks_seal[reserved-0-v2-observed]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 0, \"revision\": 0, \"value\": 0}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_live_predecessor_blocks_seal[reserved-0-v2-plain]": {
+      "joined_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 1, \"value\": 0}",
+      "predecessor_read": "{\"rc\": 0, \"revision\": 0, \"value\": 0}",
+      "predecessor_seal": "{\"begin_rc\": 5, \"commit_rc\": -1, \"revision\": -1, \"value\": -1}"
+    },
+    "test_lock_free_zombie_allows_seal_before_destruction": {
+      "zombie_cleanup": "{\"cleanup_rc\": 0, \"final_close_rc\": -1, \"main_close_rc\": 0, \"main_closes\": 1}",
+      "zombie_seal": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 2, \"value\": 1}"
+    },
+    "test_resource_free_close_destroys_immediately[ordinary-committed-1]": {
+      "closed": "{\"close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}"
+    },
+    "test_resource_free_close_destroys_immediately[ordinary-reserved-0]": {
+      "closed": "{\"close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}"
+    },
+    "test_resource_free_close_destroys_immediately[v2-committed-1]": {
+      "closed": "{\"close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}"
+    },
+    "test_resource_free_close_destroys_immediately[v2-reserved-0]": {
+      "closed": "{\"close_rc\": 0, \"main_close_rc\": 0, \"main_closes\": 1}"
+    },
+    "test_successful_seal_does_not_exclude_future_old_worker_write[live--1-observed]": {
+      "old_worker_write": "{\"main_closes\": 0, \"rc\": 0}",
+      "seal_while_live": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 2, \"value\": 1}"
+    },
+    "test_successful_seal_does_not_exclude_future_old_worker_write[live--1-plain]": {
+      "old_worker_write": "{\"main_closes\": 0, \"rc\": 0}",
+      "seal_while_live": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 2, \"value\": 1}"
+    },
+    "test_successful_seal_does_not_exclude_future_old_worker_write[ordinary-5-observed]": {
+      "old_worker_write": "{\"main_closes\": 0, \"rc\": 0}",
+      "seal_while_live": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 2, \"value\": 1}"
+    },
+    "test_successful_seal_does_not_exclude_future_old_worker_write[ordinary-5-plain]": {
+      "old_worker_write": "{\"main_closes\": 0, \"rc\": 0}",
+      "seal_while_live": "{\"begin_rc\": 0, \"commit_rc\": 0, \"revision\": 2, \"value\": 1}"
+    }
+  },
+  "python": "3.14.7",
+  "subjects_after": {
+    "probe.c": "3f95613aa73bf214d8afa40e7f4b079953959275c566b8893a07384c0639ee96",
+    "pyrightconfig.json": "8f39a88a5d24efd368795946eb40b6d4fa2a86ce468a907e34473db19660a39c",
+    "test_join.py": "8244bd900768a9893390b12416e6025950af8b05d4af015435c93bf4d70a7d71",
+    "verify_join.py": "e05ed4d601db14841fbcc186e716dcf3e51ff61c326eebd6caa20c6648a5982b"
+  },
+  "subjects_before": {
+    "probe.c": "3f95613aa73bf214d8afa40e7f4b079953959275c566b8893a07384c0639ee96",
+    "pyrightconfig.json": "8f39a88a5d24efd368795946eb40b6d4fa2a86ce468a907e34473db19660a39c",
+    "test_join.py": "8244bd900768a9893390b12416e6025950af8b05d4af015435c93bf4d70a7d71",
+    "verify_join.py": "e05ed4d601db14841fbcc186e716dcf3e51ff61c326eebd6caa20c6648a5982b"
+  },
+  "verifier_controls": {
+    "wrong_line": "rejected",
+    "wrong_message": "rejected"
+  }
+}

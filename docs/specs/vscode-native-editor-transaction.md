@@ -35,8 +35,11 @@ bounded SQLite image commits, expected-key/revision replacement, same-boot write
 recovery and failure classification, with separate temporary-storage controls.
 Live recovery retains each uncertain seal's own image pair and the original
 operation's outcome; it never replays that operation or releases an uncertain
-deletion's capacity. This does not establish the exclusive runtime lease or
-restart/epoch repair.
+deletion's capacity. Separate
+[native join controls](../research/custom-native-storage-join.md) now distinguish
+failed/deferred SQLite close, retained predecessor locks and future old-worker
+writes after a successful seal. They do not establish the exclusive runtime
+lease, actual callback fencing or restart/epoch repair.
 Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
 recovery remain unresolved design prerequisites. The terminal sweep assumes
 valid durable records; it cannot repair their loss. Physical command confinement and native

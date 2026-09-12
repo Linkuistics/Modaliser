@@ -175,16 +175,33 @@ original transition, issue a send, or supply a native retirement certificate.
 The pairs are bounded images, not an accumulating retry history. Complete
 allocation bounds remain part of the enrollment contract.
 
-**Join** means the serial owner has finished the preceding worker and excluded
-any later statement or callback from writing through it. For the native SQLite
-API, finalize all statements, close BLOB handles, finish backups and require
-successful connection destruction. `sqlite3_close` returning BUSY leaves a live
-predecessor; `sqlite3_close_v2` success alone can leave deferred destruction and
-is not a join. Keep ownership until resource destruction and worker exclusion
-are established. See SQLite's [close contract](https://www.sqlite.org/c3ref/close.html).
-A close failure after successful COMMIT takes the uncertain, sticky-cancellation
-route if it prevents the owner from publishing the joined result. It does not
-undo the committed image. The Python probe does not exercise native close failure.
+**Join** requires both connection-resource destruction and exclusion of future
+work through the predecessor. The native serial owner first permanently fences
+new initiation, then waits for the preceding worker to reach owned teardown.
+Finalize its statements, close BLOB handles and finish backups before closing
+the connection. Track resource lifetimes separately from operation outcomes;
+cleanup must account for every owned handle rather than return after the first
+error. Preserve any known native COMMIT result through teardown and delayed
+Scheme reporting. A reporting callback is never the owner of that result.
+
+The candidate uses explicit resource cleanup followed by `sqlite3_close`.
+BUSY retains a live connection and blocks joined-result publication, including
+after a successful COMMIT. `sqlite3_close_v2` can instead return success while
+leaving destruction deferred until the last resource is released; a lock-free
+deferred connection can even coexist with a successful seal. Prefer ordinary
+close here to avoid another deferred-lifetime obligation. See SQLite's
+[close contract](https://www.sqlite.org/c3ref/close.html). A close failure after
+COMMIT takes the uncertain, sticky-cancellation route when it prevents joined
+publication; it does not undo the commit or justify replaying the operation.
+Retain ownership until both resource destruction and worker exclusion hold.
+
+Separate [native join controls](../research/custom-native-storage-join.md)
+observe main-file closure and before/after-COMMIT data with statements, BLOBs
+and backup sources on the measured native SQLite build. The observation hook
+is experimental, not the proposed production destructor interface. The actual
+runtime still owes complete resource accounting, worker and callback fencing,
+and registration-based exclusion across path replacement. Neither native close
+nor an old worker's exit supplies AX-effect completion or workbench drain.
 
 The native owner initiates one synchronous resolution attempt immediately after
 joining the uncertain writer and before reporting the failed selection. If join
@@ -223,8 +240,11 @@ itself. A failed seal or read retains the original uncertainty. This lock check
 detects retained writer locks, not every live connection or future callback,
 and does not replace the join or runtime lease. Certified no-commit in the
 failure table already has a joined rollback witness; image comparison alone
-does not. Native close-failure and predecessor-alive controls remain required
-at the deployment exclusion seam.
+does not. The native controls reproduce RESERVED/EXCLUSIVE refusal while an
+owned predecessor remains alive, then successful sealing after teardown. They
+also show an old lock-free connection writing after a successful seal, with
+and without the main-file observer. The deployed runtime must prevent that
+future execution independently; a successful seal is not its exclusion witness.
 
 For example, an uncommitted Bind leaves Partial at revision 7. A seal that commits
 at revision 8 but loses its result is resolved from its own 7/8 pair. A successful
@@ -343,6 +363,15 @@ authorizer, and its read-only failure uses SQLite query-only mode. They are real
 SQL errors on temporary files, not filesystem flush or device-failure injections.
 The repeated-seal descriptor and writer join are live same-process state; they
 are not a durable repair protocol or an implemented runtime lease.
+
+The native join instrument characterizes the resource/lock premise separately
+from that Python model. It uses real C API close results, a forwarding main-file
+close observer, and independent processes for reads and immediate seals. Its
+plain lock controls omit the observer. Those probes use connection-default
+synchronization to reach the locking operation directly; the predecessor uses
+EXTRA/fullfsync. This is lock/lifetime evidence, not a durability measurement or
+a tested Modaliser adapter. A successful close still needs the host-owned
+worker/callback fence before resolution can publish.
 
 The existing admission/receiver abstraction retains its atomic-commit premise.
 It is rerun unchanged; it is neither composed with the storage experiment nor

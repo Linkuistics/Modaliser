@@ -839,6 +839,8 @@ is not by itself permission to replace that set or discard its obligations.
 unchanged obligation image at a new revision, used to publish the classification
 of an uncertain storage operation. A seal's own commit is distinct from the
 original operation's outcome, and supplies no native-effect completion evidence.
+A successful seal proves neither connection destruction nor exclusion of future
+work through the predecessor.
 
 **Local no-attachment retirement** (native editor transaction) — the durable
 terminal disposition of an opening whose attachment cannot escape, after joining
