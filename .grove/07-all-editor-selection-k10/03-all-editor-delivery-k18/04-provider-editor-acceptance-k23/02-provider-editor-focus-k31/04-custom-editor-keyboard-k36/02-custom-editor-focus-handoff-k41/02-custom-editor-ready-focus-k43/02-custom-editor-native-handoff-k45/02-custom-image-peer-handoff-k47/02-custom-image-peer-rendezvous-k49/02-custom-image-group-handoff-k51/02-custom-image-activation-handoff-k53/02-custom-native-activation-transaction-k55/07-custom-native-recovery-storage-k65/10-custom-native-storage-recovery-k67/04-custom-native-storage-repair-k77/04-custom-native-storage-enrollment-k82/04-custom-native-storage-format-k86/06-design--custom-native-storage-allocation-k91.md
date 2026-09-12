@@ -40,3 +40,11 @@ No runtime enrollment, epoch repair, native completion, host GUI or implementati
 planning. k87 keeps publication/exclusion/all-marker loss; k83 keeps routine boot
 rollover and repair; k62/k63 and k55/k57 keep native/runtime acceptance. The codec
 and input limits alone are not a total resource-bound proof.
+
+## Reviewed prerequisites
+
+Consume custom-native-storage-semantics-k94 and custom-native-storage-read-validation-k95,
+including their required reviews and any integrations, before fixing allocation
+bounds. k93's codec pass does not resolve cache-hit representation, application
+identity, receiver-state separation or recovered-page validation. All existing
+peak journal/SQLite workspace/original-and-current-seal allocation duties remain.

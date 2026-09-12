@@ -12,6 +12,7 @@ from dataclasses import replace
 from pathlib import Path
 
 import pytest
+
 from format_model import (
     InvalidFormat,
     Snapshot,
@@ -230,6 +231,54 @@ def test_cross_record_invariants(variant: str) -> None:
     assert refused(lambda: decode_image(first + bytes(second) + bytes(14 * 512))), (
         "cross-record conflict accepted"
     )
+
+
+@pytest.mark.parametrize("variant", ["active-waiter", "receipt-waiter", "receipt-foreign-partial"])
+def test_accepted_cross_record_states(variant: str) -> None:
+    first = (
+        literal_record(2)
+        if variant == "active-waiter"
+        else literal_record(5, retirement=4, outcome=6)
+    )
+    second = bytearray(
+        literal_record(1) if variant == "receipt-foreign-partial" else literal_record(2, 2)
+    )
+    second[20:36] = b"D" * 16
+    if variant == "receipt-foreign-partial":
+        second[62] = ord("q")
+    else:
+        second[36:52] = b"E" * 16
+    struct.pack_into(">Q", second, 52, 18)
+    raw = first + bytes(second) + bytes(14 * 512)
+    assert not refused(lambda: decode_image(raw)), "valid multi-record state refused"
+    assert encode_image(decode_image(raw)) == raw
+
+
+def test_live_no_attachment_waiter_is_representable() -> None:
+    for activation in (False, True):
+        raw = image_for(literal_record(4, 2, retirement=1, activation=activation))
+        assert not refused(lambda: decode_image(raw)), "valid locally retired waiter refused"
+        assert encode_image(decode_image(raw)) == raw
+
+
+def test_retained_receipt_rejects_different_valid_outcome() -> None:
+    record = full_snapshot().slots[0]
+    assert record is not None
+    conflicting = replace(record, outcome="cancelled")
+    raw = receipt_bytes(conflicting)
+    assert refused(lambda: read_receipt(raw, record)), "conflicting valid outcome accepted"
+    with pytest.raises(InvalidFormat, match="^conflicting immutable receipt$"):
+        read_receipt(raw, record)
+
+
+def test_receipt_equality_ignores_member_order_and_whitespace() -> None:
+    record = full_snapshot().slots[0]
+    assert record is not None
+    obj = json.loads(receipt_bytes(record))
+    raw = (" \n" + json.dumps(dict(reversed(list(obj.items()))), indent=2) + "\n ").encode()
+    assert raw != receipt_bytes(record)
+    assert not refused(lambda: read_receipt(raw, record)), "semantic receipt duplicate refused"
+    assert read_receipt(raw, record) == "focus-observed"
 
 
 def full_snapshot() -> Snapshot:

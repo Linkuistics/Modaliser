@@ -6,18 +6,30 @@
   "release": "25.6.0",
   "machine": "arm64",
   "subjects_before": {
-    "format_model.py": "1e05a59a1507d40e67923632eac8faa40a5a0a4f8d97767d64a0b1c05f64e64f",
-    "test_format.py": "e379cf5a15e12127800f04b5696bfb9c2e0be87feb24a974e749b04364d38b76",
-    "verify_format.py": "2518173dd98f373b2adb434213cf88412ed72f1ced09e0068e358eeb42e2f810",
+    "format_model.py": "91f9c12bb2a881e688811756a44a16c3e6a9c2643dfafe4f52f97ede7b01a411",
+    "test_format.py": "2f326188103371d97b3a3e59ebda003efc8fe92f061ad1deb255936f643bfb36",
+    "verify_format.py": "bfb2a78a43cd57123db260a62294ad9feb3210f65e83cc2ec6d4a9c9b54e1162",
     "pyrightconfig.json": "4fcf14a4ac42bf4ab72f94e7f22716c07bd489a7a3cda8efaa1895da4bd8aa85"
   },
   "subjects_after": {
-    "format_model.py": "1e05a59a1507d40e67923632eac8faa40a5a0a4f8d97767d64a0b1c05f64e64f",
-    "test_format.py": "e379cf5a15e12127800f04b5696bfb9c2e0be87feb24a974e749b04364d38b76",
-    "verify_format.py": "2518173dd98f373b2adb434213cf88412ed72f1ced09e0068e358eeb42e2f810",
+    "format_model.py": "91f9c12bb2a881e688811756a44a16c3e6a9c2643dfafe4f52f97ede7b01a411",
+    "test_format.py": "2f326188103371d97b3a3e59ebda003efc8fe92f061ad1deb255936f643bfb36",
+    "verify_format.py": "bfb2a78a43cd57123db260a62294ad9feb3210f65e83cc2ec6d4a9c9b54e1162",
     "pyrightconfig.json": "4fcf14a4ac42bf4ab72f94e7f22716c07bd489a7a3cda8efaa1895da4bd8aa85"
   },
   "cases": [
+    {
+      "case": "test_accepted_cross_record_states[active-waiter]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_accepted_cross_record_states[receipt-foreign-partial]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_accepted_cross_record_states[receipt-waiter]",
+      "outcome": "passed"
+    },
     {
       "case": "test_cross_record_invariants[activation]",
       "outcome": "passed"
@@ -391,6 +403,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_live_no_attachment_waiter_is_representable",
+      "outcome": "passed"
+    },
+    {
       "case": "test_malformed_receipts_refuse[array]",
       "outcome": "passed"
     },
@@ -475,7 +491,15 @@
       "outcome": "passed"
     },
     {
+      "case": "test_receipt_equality_ignores_member_order_and_whitespace",
+      "outcome": "passed"
+    },
+    {
       "case": "test_receipt_projection_roundtrip_and_expected_tuple",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_receipt_rejects_different_valid_outcome",
       "outcome": "passed"
     },
     {
@@ -500,7 +524,7 @@
       "mutation": "ignore-padding",
       "case": "test_padding_is_not_an_extension_channel",
       "assertion": "unknown padding accepted",
-      "line": 155,
+      "line": 156,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -510,7 +534,7 @@
       "mutation": "unissued-focus-success",
       "case": "test_receipt_cannot_claim_focus_without_completed_focus",
       "assertion": "unissued focus became success",
-      "line": 160,
+      "line": 161,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -520,7 +544,7 @@
       "mutation": "skip-image-extent",
       "case": "test_extent_checked_before_any_record_decode",
       "assertion": "record parser reached oversized input",
-      "line": 172,
+      "line": 173,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -530,7 +554,7 @@
       "mutation": "ignore-page-size",
       "case": "test_valid_wrong_page_size_refused_without_modification",
       "assertion": "valid 1-KiB database accepted",
-      "line": 273,
+      "line": 322,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -540,7 +564,7 @@
       "mutation": "ignore-schema",
       "case": "test_extra_schema_is_not_ignored",
       "assertion": "unknown schema accepted",
-      "line": 316,
+      "line": 365,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -550,11 +574,93 @@
       "mutation": "duplicate-receipt-key",
       "case": "test_duplicate_receipt_field_is_not_last_wins",
       "assertion": "duplicate receipt key accepted",
-      "line": 413,
+      "line": 462,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
       "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "reject-valid-multiple-records",
+      "case": "test_accepted_cross_record_states[active-waiter]",
+      "assertion": "valid multi-record state refused",
+      "line": 253,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-retained-outcome",
+      "case": "test_retained_receipt_rejects_different_valid_outcome",
+      "assertion": "conflicting valid outcome accepted",
+      "line": 269,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "compare-receipt-bytes",
+      "case": "test_receipt_equality_ignores_member_order_and_whitespace",
+      "assertion": "semantic receipt duplicate refused",
+      "line": 280,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "reject-locally-retired-waiter",
+      "case": "test_live_no_attachment_waiter_is_representable",
+      "assertion": "valid locally retired waiter refused",
+      "line": 260,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    }
+  ],
+  "quality_checks": [
+    {
+      "command": [
+        "ruff",
+        "check",
+        "--select",
+        "E,F,I",
+        "--line-length",
+        "100",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ruff",
+        "format",
+        "--check",
+        "--line-length",
+        "100",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "3 files already formatted\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "uvx",
+        "pyright",
+        "--pythonpath",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "--project",
+        "pyrightconfig.json"
+      ],
+      "exit_code": 0,
+      "stdout": "0 errors, 0 warnings, 0 informations\n",
+      "stderr": ""
     }
   ],
   "scope": "Fixed encoding and temporary SQLite format validation only. No peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."

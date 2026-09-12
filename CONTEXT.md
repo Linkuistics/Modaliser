@@ -887,6 +887,12 @@ accessibility in the captured supported Code application before marker
 inspection. This is an owned, persistent process-wide write, not read-only
 inspection or proof of peer/window correspondence.
 
+**Preparation cache hit** (native editor transaction) — reuse of successful
+preparation for the exact live application instance, skipping this invocation's
+preparation write. It is not an armed or completed write by this invocation;
+its persistence and retirement representation remain unresolved in the candidate
+fixed storage format.
+
 **Attachment** (native editor transaction) — the executor acknowledging the
 complete peer/executor/request/activation tuple after admission. Distinct from
 receipt of the initial request, which authorizes no navigation.

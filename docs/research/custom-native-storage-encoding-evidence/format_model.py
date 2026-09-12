@@ -435,11 +435,11 @@ def read_store(path: Path, epoch: bytes, boot: bytes) -> Snapshot:
         )
         try:
             configure(db)
-            # SQLite recovery precedes schema/image interpretation. Repeat page
-            # validation against recovered state before installing its ceiling.
+            # This second page observation does not establish that hot-journal
+            # recovery has happened. Recovery ordering needs a separate control.
             require(
                 db.execute("PRAGMA page_size").fetchone() == (4096,),
-                "recovered page size",
+                "SQLite page size",
             )
             require(
                 db.execute("PRAGMA max_page_count=1024").fetchone() == (1024,),

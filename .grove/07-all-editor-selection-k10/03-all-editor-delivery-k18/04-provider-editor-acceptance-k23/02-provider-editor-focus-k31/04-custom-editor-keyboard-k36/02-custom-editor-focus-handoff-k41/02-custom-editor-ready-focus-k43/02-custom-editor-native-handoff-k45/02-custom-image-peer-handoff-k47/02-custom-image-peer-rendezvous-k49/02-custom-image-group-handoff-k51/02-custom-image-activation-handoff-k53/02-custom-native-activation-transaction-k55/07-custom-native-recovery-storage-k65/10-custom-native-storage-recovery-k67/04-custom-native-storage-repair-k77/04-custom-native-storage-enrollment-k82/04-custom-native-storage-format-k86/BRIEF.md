@@ -49,3 +49,16 @@ peak journal, SQLite workspace and all original/current-seal allocation bounds,
 then cuts its review. Only the complete reviewed subtree can satisfy this node's
 original charter and feed custom-native-storage-publication-k87. No ancestor
 closes when the encoding child retires.
+
+## Integrated encoding review
+
+custom-native-storage-encoding-k93 repairs positive codec/equality coverage and
+qualifies conditional reader evidence. Before allocation, new producer
+custom-native-storage-semantics-k94 resolves cache-hit transitions, canonical
+application identity and the receiver seam, with review. Then
+custom-native-storage-read-validation-k95 establishes hot-journal/read ordering
+and the partial-page availability boundary, with review before k91. Each producer
+cuts its own same-stem review and any integration precedes its consumer.
+These are outstanding design requirements, not accepted format defects. k91
+retains every original peak journal, allocator and original/current-seal-pair
+obligation; k87/k83/k62/k63/k55/k57 retain their existing boundaries. No node closes.

@@ -6,6 +6,13 @@ adopt that protocol. Initialization, loss of every local marker, damaged-store
 repair, routine boot rollover and the exclusive runtime lease remain adoption
 prerequisites. An absent database is never evidence that the runtime was never installed.
 
+The fixed encoding also has unresolved design gaps: cached preparation has no
+stored transition, application-lifetime bytes lack a canonical capture mapping,
+and receipt validation borrows host phases for companion state. These must be
+reconciled before allocation or publication consumes the format. The
+[encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
+records the scope; codec acceptance is not a complete transaction representation.
+
 ## Representation and interface
 
 One host-owned storage module commits a complete bounded state image to one
@@ -149,6 +156,11 @@ process evidence belongs to the row's boot. Field validity does not establish
 successful kernel capture, no descriptor transfer or predecessor death; those
 remain the existing peer/native contracts.
 
+This defines socket-peer evidence. The application capture described by the
+transaction does not define the remaining audit words for effect cells. Do not
+zero-fill or invent those bytes by convention: the application encoding remains
+an unresolved format decision.
+
 ### Effects, retirement and receipts
 
 An effect cell holds a one-byte state, three zero bytes, and the 44-byte captured
@@ -170,10 +182,20 @@ cell; its accounted disposition changes that cell without erasing the other.
 These are representational requirements on the existing transitions, not a
 new permission to issue, complete or retry a native call.
 
+These constraints currently omit the transaction's preparation-cache hit:
+skipping the write leaves preparation Absent and cannot satisfy the focus rule.
+Do not manufacture Accounted or NotIssued to bridge that gap. The revised design
+must define cache-hit persistence and live/successor retirement together.
+
 Retirement tags are 0 None, 1 LiveNoAttachment, 2 SuccessorPartial,
 3 SuccessorWaiter, 4 NoNativeWork and 5 NativeQuiescent. Receipt outcome tags are
 0 None, 1 focus-observed, 2 refusal, 3 cancelled, 4 expiry, 5 native-error and
 6 executor-lost. No other value is defined.
+
+All these are structural tags. In particular NativeQuiescent is a redundant
+summary of the stored cells, not an independently captured witness. Reading it
+cannot establish native quiescence. The closed disposition domain may need a
+versioned revision when the native witness design establishes its result classes.
 
 | Phase | Required combinations |
 |---|---|
@@ -211,16 +233,23 @@ whitespace are immaterial. Replay encodes the retained fields in the order above
 with compact separators and literal UTF-8. Receipt equality compares the entire
 typed value, including outcome; it does not compare a caller-selected subset or
 require identical JSON whitespace. A receiver's expected complete tuple is
-mandatory. For a first receipt on an unattached-retired descriptor, only
-executor-lost, cancelled, expiry or refusal is representable as admissible;
-the existing no-effect/retention checks remain the receiver's obligation.
+mandatory. Admissibility belongs to the transaction's receiver table, including
+the first-receipt rule for an unattached-retired descriptor. The experimental
+reader still borrows a host Record and phase for that companion state; this is
+an unresolved seam, not permission for a host LocalRetired record to emit a receipt.
 
 ### Decode and allocation order
 
 1. Bound the main file's byte extent before opening it through SQLite. Read
-   only its fixed 100-byte header; refuse wrong page size/rollback format before
-   applying the page ceiling. Open existing storage without CREATE and let
-   SQLite recover it; recheck page size before setting max_page_count to 1024.
+   only its fixed 100-byte header; refuse wrong page size/rollback format and a
+   byte extent not divisible by 4096 before applying the page ceiling. The latter
+   deliberately routes a partial final page to repair before SQLite can attempt
+   journal recovery, even if playback could repair it; boot/damaged-store repair
+   must account for that availability cost. Open existing storage without CREATE.
+   The candidate requires page validation after recovery and before setting
+   max_page_count to 1024, but the experiment's second page_size pragma does not
+   establish that recovery has occurred. Recovery-trigger ordering and a hot-
+   journal control remain required reader-validation work before consumption.
    Preflight and recovery do not establish path stability; registration/exclusion
    must provide that separately. Never edit a wrong-format file or remove its journal.
 2. Before schema compilation or row retrieval, install per-connection limits:
@@ -233,6 +262,11 @@ the existing no-effect/retention checks remain the receiver's obligation.
    Fetch at most two metadata rows to detect a non-singleton. Check every stored
    type/length before copying the image BLOB. Require expected epoch/boot,
    revision domain, digest and SQLite integrity before interpreting records.
+   The experiment checks shape and fetches the BLOB in separate autocommit
+   statements. Its sole-owner/no-foreign-writer premise must hold for those
+   bounds; it cannot itself detect or exclude a writer between them. This is
+   conditional evidence pending publication's exclusion proof, not a hostile-
+   concurrent-writer reader guarantee.
 4. Require exactly 8192 bytes before any record parser runs. Each record's
    offsets are constants. Check peer length and zero padding before decoding
    at most 103 bytes of UTF-8; construct no collection sized from input.

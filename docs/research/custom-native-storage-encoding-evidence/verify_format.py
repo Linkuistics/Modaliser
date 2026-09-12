@@ -58,6 +58,47 @@ MUTATIONS = (
         "duplicate receipt key accepted",
         (("len(pairs) == len({key for key, _ in pairs})", "True"),),
     ),
+    (
+        "reject-valid-multiple-records",
+        "test_accepted_cross_record_states[active-waiter]",
+        "valid multi-record state refused",
+        (
+            (
+                'if "Active" in live:',
+                'require(len(live) <= 1, "mutant multi-record refusal")\n    if "Active" in live:',
+            ),
+        ),
+    ),
+    (
+        "ignore-retained-outcome",
+        "test_retained_receipt_rejects_different_valid_outcome",
+        "conflicting valid outcome accepted",
+        (('obj["outcome"] == expected.outcome', "True"),),
+    ),
+    (
+        "compare-receipt-bytes",
+        "test_receipt_equality_ignores_member_order_and_whitespace",
+        "semantic receipt duplicate refused",
+        (
+            (
+                "expected.validate()",
+                "expected.validate()\n    require(raw == receipt_bytes(expected), "
+                '"mutant byte equality")',
+            ),
+        ),
+    ),
+    (
+        "reject-locally-retired-waiter",
+        "test_live_no_attachment_waiter_is_representable",
+        "valid locally retired waiter refused",
+        (
+            (
+                'if self.retirement == "SuccessorPartial":',
+                'require(self.role != "Waiter", "mutant waiter refusal")\n'
+                '            if self.retirement == "SuccessorPartial":',
+            ),
+        ),
+    ),
 )
 
 
@@ -126,6 +167,25 @@ def read_cases(path: Path) -> list[ET.Element]:
 
 def verify() -> None:
     before = inventory(ROOT)
+    quality: list[dict[str, object]] = []
+    for command in (
+        ["ruff", "check", "--select", "E,F,I", "--line-length", "100", "."],
+        ["ruff", "format", "--check", "--line-length", "100", "."],
+        ["uvx", "pyright", "--pythonpath", sys.executable, "--project", "pyrightconfig.json"],
+    ):
+        result = subprocess.run(
+            command, cwd=ROOT, capture_output=True, text=True, timeout=60, check=False
+        )
+        if result.returncode != 0:
+            raise RuntimeError(result.stdout + result.stderr)
+        quality.append(
+            {
+                "command": command,
+                "exit_code": result.returncode,
+                "stdout": result.stdout,
+                "stderr": result.stderr,
+            }
+        )
     source = (ROOT / "format_model.py").read_text()
     tests = (ROOT / "test_format.py").read_text()
     collected = run(ROOT, ["--collect-only", "-q", "test_format.py"])
@@ -216,6 +276,7 @@ def verify() -> None:
         "subjects_after": after,
         "cases": [{"case": name, "outcome": "passed"} for name in expected],
         "controls": controls,
+        "quality_checks": quality,
         "scope": "Fixed encoding and temporary SQLite format validation only. No peak journal/"
         "allocator bound, hot-journal fault injection, production codec, enrollment, path lease, "
         "cross-boot discharge, native certificate or GUI acceptance.",

@@ -862,6 +862,13 @@ target process and other accessibility clients may depend on it. The runtime
 experiment must confirm that persistence and repeated/cold-tree behavior.
 A preparation error is not a prompt for additional Code accessibility permission.
 
+The current fixed storage encoding cannot yet represent this cache-hit path:
+it requires Accounted preparation before focus but only defines entry by arming
+a write. Its effect-cell application identity also lacks a canonical mapping
+from this metadata capture. Both are unresolved format prerequisites; a cache
+hit is not permission to invent a completion disposition. Preserve the cache
+policy pending a reviewed reconciliation of persistence and retirement.
+
 After navigation and group-focus settlement, the companion validates window
 focus, active public group, saved slot/name and image kind. It reads the fixed
 public layout command and rechecks the same group references and selectors

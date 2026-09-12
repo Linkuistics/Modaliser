@@ -52,7 +52,8 @@ the rest of the production repository follows.
 
 ## Reproduce and evidence
 
-Run from the repository root with Python 3.14 and pytest:
+Run from the repository root with Python 3.14, pytest, Ruff and uv (the verifier
+runs Pyright through uvx against the same Python interpreter):
 
 ```sh
 python3 docs/research/custom-native-storage-encoding-evidence/verify_format.py
@@ -68,10 +69,11 @@ only at its named case, message and source assertion line. Wrong-line and
 wrong-message probes must fail to match; a unit control also rejects a different
 case and setup error. Mutants run only their named case, not the entire suite.
 
-The completed run passes 119 cases and kills six mutations at their intended
+The completed run passes 125 cases and kills ten mutations at their intended
 assertions. The measured Python-linked SQLite build is separate from Apple's
 library characterized by the [native join controls](custom-native-storage-join.md).
-Ruff checks and formatting at 100 columns and strict Pyright also pass. The
+Ruff checks and formatting at 100 columns and strict Pyright also pass; the
+report now records their exact commands, exit status and output. The
 initial empty-image control failed when the decoder dropped capacity positions;
 the retained controls below test material refusals rather than that placeholder.
 
@@ -80,11 +82,11 @@ the retained controls below test material refusals rather than that placeholder.
 | Fixed slots | Hand-packed literal records cover every phase, both roles where valid, no-issue/accounted preparation and focus, and local/receipt dispositions. Decode then encode preserves exact bytes. Empty positions and all sixteen occupied positions are retained. |
 | Field validity | Unknown tags, zero identities, missing/wrong activation, peer byte length/UTF-8/control characters, nonzero padding, PID/birth domains, unsafe tickets, wrong phase/role and impossible effect/receipt combinations refuse. Maximum process fields, safe ticket endpoint and a 103-byte multibyte address pass. |
 | Input before decode | Wrong image extents refuse before the first record parser is called. A mutant bypassing that check reaches a deliberately failing parser. This controls call order, not Python or native heap totals. |
-| Cross-record state | Duplicate opening keys, per-peer tickets/activations, conflicting peer bindings, multiple live roles, foreign Waiter, duplicate peer Receipt and same-peer live Active plus Receipt refuse. |
+| Cross-record state | Same-peer Active + Waiter, Receipt + Waiter, and an old peer Receipt + foreign Partial round-trip. Duplicate opening keys, per-peer tickets/activations, conflicting peer bindings, multiple live roles, foreign Waiter, duplicate peer Receipt and same-peer live Active plus Receipt refuse. |
 | Database | Real temporary files round-trip complete records and final valid revisions. Extra table/index/trigger/column, a weakened CHECK with still-valid data, missing singleton, changed metadata/digest, bad revision and oversized BLOB refuse. Missing open leaves the file absent. |
 | Page format | VACUUM creates a valid 1-KiB-page database. SQLite allocates/frees scratch pages until its byte size independently passes the 4-KiB extent test; integrity remains valid and the scratch table is gone. It refuses without changing bytes. Disabling both page-size observations makes that case fail at the intended acceptance assertion, rather than at an unrelated extent/schema check. |
-| Receipts | The seven-field JSON projection round-trips against a separately stated expected value. Foreign tuple/ticket, conflicting/invalid fields, duplicates, nesting, arrays, bad UTF-8, unsafe integers, noncanonical identity and inadmissible first unattached receipt refuse. Native process evidence never enters the projection. |
-| Mutations | Ignoring reserved padding, crediting NotIssued focus as success, bypassing input extent, bypassing page-size checks, ignoring extra schema and accepting duplicate receipt fields each fail at the exact assertion recorded in the report. |
+| Receipts | The seven-field JSON projection round-trips against a separately stated expected value. Reordered and whitespace-padded duplicates pass; a different valid outcome for a retained receipt refuses specifically as an immutable conflict. Foreign tuple/ticket, invalid fields, duplicates, nesting, arrays, bad UTF-8, unsafe integers, noncanonical identity and inadmissible first unattached receipt refuse. Native process evidence never enters the projection. |
+| Mutations | Ignoring reserved padding, crediting NotIssued focus as success, bypassing input extent, bypassing page-size checks, ignoring extra schema, accepting duplicate receipt fields, rejecting valid Active + Waiter, ignoring retained outcome, comparing receipt bytes and rejecting locally retired Waiter each fail at the exact assertion recorded in the report. |
 
 The codec's schema control runs against conforming data, and the page control
 runs against an intact wrong-format database. Neither earns its result from a
@@ -92,6 +94,34 @@ corrupt fixture. The tests operate only on temporary storage and their own
 headless Python subprocesses; no user application or socket is contacted.
 
 ## Remaining boundary
+
+The format does not yet represent a preparation-cache hit: the transaction skips
+that write while the codec requires Accounted preparation before focus. The
+application metadata capture also lacks a canonical mapping into the effect
+cell's audit words. Neither can be repaired by fabricating native evidence.
+The receipt experiment borrows a host Record/phase to represent a companion
+receiver; only the transaction receiver table defines admissibility. A reviewed
+semantics redesign must reconcile these gaps before allocation consumes the
+format. The current codec is evidence for its stated byte rules, not evidence
+that every transaction path is representable.
+
+The reader's second page_size observation is not a measured post-recovery check.
+Recovery-trigger ordering needs a hot-journal instrument before downstream use.
+The preflight also refuses any main-file extent not divisible by 4096 before
+SQLite can recover a partial page; even a recoverable final page takes the
+separate repair path. That availability cost remains for the boot/repair design
+to resolve. Shape checking and BLOB fetching use separate autocommit statements
+under the stated sole-owner/no-foreign-writer premise; this codec does not itself
+exclude or safely characterize concurrent foreign writes.
+
+The hashed field-case IDs identify exact fixture bytes, not semantic field names.
+General refusal cases establish rejection, not which individual guard caused it;
+two Armed cells, for example, fail the preparation prerequisite first. Only the
+named mutation controls establish their recorded assertion attribution (and the
+new valid-outcome conflict control checks its specific refusal reason). This is
+a visible limitation of the bounded fixture suite, not exhaustive branch or
+state enumeration. LocalRetired LiveNoAttachment now has explicit accepted
+Waiter controls both with and without learned activation.
 
 This slice does not implement commit/seal transitions over the new codec, inject
 hot-journal or device failures, bound peak rollback-journal bytes or total
