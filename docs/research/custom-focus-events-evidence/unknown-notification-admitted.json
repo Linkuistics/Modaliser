@@ -1,0 +1,64 @@
+{
+  "command": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+  "disposed": false,
+  "dropped": 0,
+  "error": null,
+  "events": [
+    {
+      "name": "boot",
+      "pid": 1195,
+      "seq": 1,
+      "time": 1789303166.3821259,
+      "trusted": true
+    },
+    {
+      "generation": 1,
+      "mode": "app-and-window",
+      "name": "watch-ready",
+      "pid": 793,
+      "registered": 0,
+      "seq": 2,
+      "time": 1789303197.491703
+    },
+    {
+      "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+      "name": "command-return",
+      "seq": 3,
+      "time": 1789303197.4917068
+    },
+    {
+      "name": "admitted",
+      "peer": "/inert/k127-peer.sock",
+      "seq": 4,
+      "time": 1789303197.687567,
+      "token": 1
+    },
+    {
+      "held": false,
+      "name": "scheduled",
+      "seq": 5,
+      "time": 1789303197.68764
+    },
+    {
+      "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+      "name": "command-return",
+      "seq": 6,
+      "time": 1789303197.68767
+    },
+    {
+      "name": "worker-enter",
+      "seq": 7,
+      "time": 1789303197.687677,
+      "token": 1
+    }
+  ],
+  "focus": {
+    "pid": 793,
+    "read": 0,
+    "trusted": true
+  },
+  "lastSequence": 7,
+  "queued": false,
+  "ready": true,
+  "retained": 1
+}

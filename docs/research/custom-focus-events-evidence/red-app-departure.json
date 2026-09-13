@@ -1,0 +1,251 @@
+{
+  "kind": "app-departure",
+  "arm": "red",
+  "before": {
+    "command": "493edcf7-c537-4a14-a662-6dec30993307",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1106,
+        "seq": 1,
+        "time": 1789302949.2972279,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-only",
+        "name": "watch-ready",
+        "pid": 793,
+        "seq": 2,
+        "time": 1789302994.2528892
+      },
+      {
+        "id": "493edcf7-c537-4a14-a662-6dec30993307",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789302994.252891
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 3,
+    "queued": false,
+    "ready": true,
+    "retained": 0
+  },
+  "pending": {
+    "command": "e3f39711-24f9-4adb-a061-a0c9866485ee",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1106,
+        "seq": 1,
+        "time": 1789302949.2972279,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-only",
+        "name": "watch-ready",
+        "pid": 793,
+        "seq": 2,
+        "time": 1789302994.2528892
+      },
+      {
+        "id": "493edcf7-c537-4a14-a662-6dec30993307",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789302994.252891
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303001.800633,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303001.800685
+      },
+      {
+        "id": "a2962fba-e7fd-48f7-9c5a-340aa268ba88",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303001.80071
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303001.8007221,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 8,
+        "time": 1789303001.850462,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 9,
+        "time": 1789303001.850467,
+        "token": 101
+      },
+      {
+        "id": "e3f39711-24f9-4adb-a061-a0c9866485ee",
+        "name": "command-return",
+        "seq": 10,
+        "time": 1789303001.850477
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 10,
+    "queued": false,
+    "ready": true,
+    "retained": 2
+  },
+  "stimulus": {
+    "before": {
+      "bundle": "com.microsoft.VSCode",
+      "pid": 793,
+      "title": "Welcome — k127-two",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": true
+    },
+    "after": {
+      "bundle": "com.apple.systempreferences",
+      "pid": 873,
+      "title": "Accessibility",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": true
+    }
+  },
+  "after": {
+    "command": "c9a138df-7f14-4b00-8236-7b7f235ed563",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1106,
+        "seq": 1,
+        "time": 1789302949.2972279,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-only",
+        "name": "watch-ready",
+        "pid": 793,
+        "seq": 2,
+        "time": 1789302994.2528892
+      },
+      {
+        "id": "493edcf7-c537-4a14-a662-6dec30993307",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789302994.252891
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303001.800633,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303001.800685
+      },
+      {
+        "id": "a2962fba-e7fd-48f7-9c5a-340aa268ba88",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303001.80071
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303001.8007221,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 8,
+        "time": 1789303001.850462,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 9,
+        "time": 1789303001.850467,
+        "token": 101
+      },
+      {
+        "id": "e3f39711-24f9-4adb-a061-a0c9866485ee",
+        "name": "command-return",
+        "seq": 10,
+        "time": 1789303001.850477
+      },
+      {
+        "id": "f64803df-691a-4928-b226-440701e4ac2c",
+        "name": "command-return",
+        "seq": 11,
+        "time": 1789303012.809155
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 12,
+        "time": 1789303012.906995
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 13,
+        "time": 1789303012.907363,
+        "token": 102
+      },
+      {
+        "id": "c9a138df-7f14-4b00-8236-7b7f235ed563",
+        "name": "command-return",
+        "seq": 14,
+        "time": 1789303023.254428
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 14,
+    "queued": false,
+    "ready": true,
+    "retained": 1
+  }
+}

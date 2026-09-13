@@ -1,0 +1,4309 @@
+{
+  "beforeQueued": {
+    "command": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 33,
+    "queued": false,
+    "ready": true,
+    "retained": 0
+  },
+  "queued": {
+    "command": "b249197a-b27a-4943-a98b-fb20d8138bff",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 38,
+    "queued": true,
+    "ready": true,
+    "retained": 1
+  },
+  "staleWhileQueued": {
+    "command": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 41,
+    "queued": true,
+    "ready": true,
+    "retained": 1
+  },
+  "queuedStimulus": {
+    "before": {
+      "bundle": "com.microsoft.VSCode",
+      "pid": 793,
+      "title": "k127-one",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": false
+    },
+    "after": {
+      "bundle": "com.microsoft.VSCode",
+      "pid": 793,
+      "title": "Welcome — k127-two",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": false
+    }
+  },
+  "lostBeforeWorker": {
+    "command": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 43,
+    "queued": true,
+    "ready": true,
+    "retained": 1
+  },
+  "queuedDrained": {
+    "command": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 46,
+    "queued": false,
+    "ready": true,
+    "retained": 0
+  },
+  "nativeStartFocus": {
+    "bundle": "com.microsoft.VSCode",
+    "pid": 793,
+    "title": "k127-one",
+    "titleRead": 0,
+    "trusted": true,
+    "windowRead": 0,
+    "launcherTimedOut": false
+  },
+  "beforeNative": {
+    "command": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 47,
+        "time": 1789303320.239562
+      },
+      {
+        "id": "b65dfd0b-b2bc-4b05-be98-256fa7678593",
+        "name": "command-return",
+        "seq": 48,
+        "time": 1789303320.694456
+      },
+      {
+        "id": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+        "name": "command-return",
+        "seq": 49,
+        "time": 1789303320.846581
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 49,
+    "queued": false,
+    "ready": true,
+    "retained": 0
+  },
+  "nativeRunnerReturned": {
+    "command": "2150e5b7-c81b-421c-aa4a-26b8bb0133a2",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 47,
+        "time": 1789303320.239562
+      },
+      {
+        "id": "b65dfd0b-b2bc-4b05-be98-256fa7678593",
+        "name": "command-return",
+        "seq": 48,
+        "time": 1789303320.694456
+      },
+      {
+        "id": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+        "name": "command-return",
+        "seq": 49,
+        "time": 1789303320.846581
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 50,
+        "time": 1789303320.997703,
+        "token": 401
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 51,
+        "time": 1789303320.9977078
+      },
+      {
+        "id": "b98ac80f-e33c-4673-938b-53d58abb37f3",
+        "name": "command-return",
+        "seq": 52,
+        "time": 1789303320.997745
+      },
+      {
+        "name": "worker-enter",
+        "seq": 53,
+        "time": 1789303320.997816,
+        "token": 401
+      },
+      {
+        "name": "native-enter",
+        "seq": 54,
+        "time": 1789303320.997829,
+        "token": 401
+      },
+      {
+        "name": "runner-return",
+        "seq": 55,
+        "time": 1789303320.9978318,
+        "token": 401
+      },
+      {
+        "id": "2150e5b7-c81b-421c-aa4a-26b8bb0133a2",
+        "name": "command-return",
+        "seq": 56,
+        "time": 1789303321.252305
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 56,
+    "queued": false,
+    "ready": true,
+    "retained": 1
+  },
+  "nativeAndWaiting": {
+    "command": "2822590d-20b1-4d8b-967e-8fc9ad50d76f",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 47,
+        "time": 1789303320.239562
+      },
+      {
+        "id": "b65dfd0b-b2bc-4b05-be98-256fa7678593",
+        "name": "command-return",
+        "seq": 48,
+        "time": 1789303320.694456
+      },
+      {
+        "id": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+        "name": "command-return",
+        "seq": 49,
+        "time": 1789303320.846581
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 50,
+        "time": 1789303320.997703,
+        "token": 401
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 51,
+        "time": 1789303320.9977078
+      },
+      {
+        "id": "b98ac80f-e33c-4673-938b-53d58abb37f3",
+        "name": "command-return",
+        "seq": 52,
+        "time": 1789303320.997745
+      },
+      {
+        "name": "worker-enter",
+        "seq": 53,
+        "time": 1789303320.997816,
+        "token": 401
+      },
+      {
+        "name": "native-enter",
+        "seq": 54,
+        "time": 1789303320.997829,
+        "token": 401
+      },
+      {
+        "name": "runner-return",
+        "seq": 55,
+        "time": 1789303320.9978318,
+        "token": 401
+      },
+      {
+        "id": "2150e5b7-c81b-421c-aa4a-26b8bb0133a2",
+        "name": "command-return",
+        "seq": 56,
+        "time": 1789303321.252305
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 57,
+        "time": 1789303321.395931,
+        "token": 402
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 58,
+        "time": 1789303321.395935,
+        "token": 401
+      },
+      {
+        "id": "ebd85382-74c7-4f20-8e8a-7610f72ca8d6",
+        "name": "command-return",
+        "seq": 59,
+        "time": 1789303321.395945
+      },
+      {
+        "id": "2822590d-20b1-4d8b-967e-8fc9ad50d76f",
+        "name": "command-return",
+        "seq": 60,
+        "time": 1789303321.493267
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 60,
+    "queued": false,
+    "ready": true,
+    "retained": 2
+  },
+  "nativeStimulus": {
+    "before": {
+      "bundle": "com.microsoft.VSCode",
+      "pid": 793,
+      "title": "k127-one",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": false
+    },
+    "after": {
+      "bundle": "com.apple.systempreferences",
+      "pid": 873,
+      "title": "Accessibility",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": false
+    }
+  },
+  "appLossWhileNative": {
+    "command": "d84f60fa-7ef7-4540-b66e-d20e324dd9c9",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 47,
+        "time": 1789303320.239562
+      },
+      {
+        "id": "b65dfd0b-b2bc-4b05-be98-256fa7678593",
+        "name": "command-return",
+        "seq": 48,
+        "time": 1789303320.694456
+      },
+      {
+        "id": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+        "name": "command-return",
+        "seq": 49,
+        "time": 1789303320.846581
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 50,
+        "time": 1789303320.997703,
+        "token": 401
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 51,
+        "time": 1789303320.9977078
+      },
+      {
+        "id": "b98ac80f-e33c-4673-938b-53d58abb37f3",
+        "name": "command-return",
+        "seq": 52,
+        "time": 1789303320.997745
+      },
+      {
+        "name": "worker-enter",
+        "seq": 53,
+        "time": 1789303320.997816,
+        "token": 401
+      },
+      {
+        "name": "native-enter",
+        "seq": 54,
+        "time": 1789303320.997829,
+        "token": 401
+      },
+      {
+        "name": "runner-return",
+        "seq": 55,
+        "time": 1789303320.9978318,
+        "token": 401
+      },
+      {
+        "id": "2150e5b7-c81b-421c-aa4a-26b8bb0133a2",
+        "name": "command-return",
+        "seq": 56,
+        "time": 1789303321.252305
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 57,
+        "time": 1789303321.395931,
+        "token": 402
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 58,
+        "time": 1789303321.395935,
+        "token": 401
+      },
+      {
+        "id": "ebd85382-74c7-4f20-8e8a-7610f72ca8d6",
+        "name": "command-return",
+        "seq": 59,
+        "time": 1789303321.395945
+      },
+      {
+        "id": "2822590d-20b1-4d8b-967e-8fc9ad50d76f",
+        "name": "command-return",
+        "seq": 60,
+        "time": 1789303321.493267
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 61,
+        "time": 1789303321.610101
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 62,
+        "time": 1789303321.610165,
+        "token": 402
+      },
+      {
+        "id": "d84f60fa-7ef7-4540-b66e-d20e324dd9c9",
+        "name": "command-return",
+        "seq": 63,
+        "time": 1789303322.1419911
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 63,
+    "queued": false,
+    "ready": true,
+    "retained": 1
+  },
+  "disposedWhileNative": {
+    "command": "629188a0-f6cb-4e65-a06d-e6367dcc79b6",
+    "disposed": true,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 47,
+        "time": 1789303320.239562
+      },
+      {
+        "id": "b65dfd0b-b2bc-4b05-be98-256fa7678593",
+        "name": "command-return",
+        "seq": 48,
+        "time": 1789303320.694456
+      },
+      {
+        "id": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+        "name": "command-return",
+        "seq": 49,
+        "time": 1789303320.846581
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 50,
+        "time": 1789303320.997703,
+        "token": 401
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 51,
+        "time": 1789303320.9977078
+      },
+      {
+        "id": "b98ac80f-e33c-4673-938b-53d58abb37f3",
+        "name": "command-return",
+        "seq": 52,
+        "time": 1789303320.997745
+      },
+      {
+        "name": "worker-enter",
+        "seq": 53,
+        "time": 1789303320.997816,
+        "token": 401
+      },
+      {
+        "name": "native-enter",
+        "seq": 54,
+        "time": 1789303320.997829,
+        "token": 401
+      },
+      {
+        "name": "runner-return",
+        "seq": 55,
+        "time": 1789303320.9978318,
+        "token": 401
+      },
+      {
+        "id": "2150e5b7-c81b-421c-aa4a-26b8bb0133a2",
+        "name": "command-return",
+        "seq": 56,
+        "time": 1789303321.252305
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 57,
+        "time": 1789303321.395931,
+        "token": 402
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 58,
+        "time": 1789303321.395935,
+        "token": 401
+      },
+      {
+        "id": "ebd85382-74c7-4f20-8e8a-7610f72ca8d6",
+        "name": "command-return",
+        "seq": 59,
+        "time": 1789303321.395945
+      },
+      {
+        "id": "2822590d-20b1-4d8b-967e-8fc9ad50d76f",
+        "name": "command-return",
+        "seq": 60,
+        "time": 1789303321.493267
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 61,
+        "time": 1789303321.610101
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 62,
+        "time": 1789303321.610165,
+        "token": 402
+      },
+      {
+        "id": "d84f60fa-7ef7-4540-b66e-d20e324dd9c9",
+        "name": "command-return",
+        "seq": 63,
+        "time": 1789303322.1419911
+      },
+      {
+        "id": "935b0aa6-8e71-4f80-a03a-dc0dbc85f77c",
+        "name": "command-return",
+        "seq": 64,
+        "time": 1789303322.291963
+      },
+      {
+        "id": "629188a0-f6cb-4e65-a06d-e6367dcc79b6",
+        "name": "command-return",
+        "seq": 65,
+        "time": 1789303322.443089
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 65,
+    "queued": false,
+    "ready": false,
+    "retained": 1
+  },
+  "disposedStimulus": {
+    "before": {
+      "bundle": "com.microsoft.VSCode",
+      "pid": 793,
+      "title": "k127-one",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": true
+    },
+    "after": {
+      "bundle": "com.microsoft.VSCode",
+      "pid": 793,
+      "title": "Welcome — k127-two",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": false
+    }
+  },
+  "eventDuringDisposedDrain": {
+    "command": "119b8f94-0079-42c1-a428-db628500bc3d",
+    "disposed": true,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 47,
+        "time": 1789303320.239562
+      },
+      {
+        "id": "b65dfd0b-b2bc-4b05-be98-256fa7678593",
+        "name": "command-return",
+        "seq": 48,
+        "time": 1789303320.694456
+      },
+      {
+        "id": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+        "name": "command-return",
+        "seq": 49,
+        "time": 1789303320.846581
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 50,
+        "time": 1789303320.997703,
+        "token": 401
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 51,
+        "time": 1789303320.9977078
+      },
+      {
+        "id": "b98ac80f-e33c-4673-938b-53d58abb37f3",
+        "name": "command-return",
+        "seq": 52,
+        "time": 1789303320.997745
+      },
+      {
+        "name": "worker-enter",
+        "seq": 53,
+        "time": 1789303320.997816,
+        "token": 401
+      },
+      {
+        "name": "native-enter",
+        "seq": 54,
+        "time": 1789303320.997829,
+        "token": 401
+      },
+      {
+        "name": "runner-return",
+        "seq": 55,
+        "time": 1789303320.9978318,
+        "token": 401
+      },
+      {
+        "id": "2150e5b7-c81b-421c-aa4a-26b8bb0133a2",
+        "name": "command-return",
+        "seq": 56,
+        "time": 1789303321.252305
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 57,
+        "time": 1789303321.395931,
+        "token": 402
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 58,
+        "time": 1789303321.395935,
+        "token": 401
+      },
+      {
+        "id": "ebd85382-74c7-4f20-8e8a-7610f72ca8d6",
+        "name": "command-return",
+        "seq": 59,
+        "time": 1789303321.395945
+      },
+      {
+        "id": "2822590d-20b1-4d8b-967e-8fc9ad50d76f",
+        "name": "command-return",
+        "seq": 60,
+        "time": 1789303321.493267
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 61,
+        "time": 1789303321.610101
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 62,
+        "time": 1789303321.610165,
+        "token": 402
+      },
+      {
+        "id": "d84f60fa-7ef7-4540-b66e-d20e324dd9c9",
+        "name": "command-return",
+        "seq": 63,
+        "time": 1789303322.1419911
+      },
+      {
+        "id": "935b0aa6-8e71-4f80-a03a-dc0dbc85f77c",
+        "name": "command-return",
+        "seq": 64,
+        "time": 1789303322.291963
+      },
+      {
+        "id": "629188a0-f6cb-4e65-a06d-e6367dcc79b6",
+        "name": "command-return",
+        "seq": 65,
+        "time": 1789303322.443089
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 66,
+        "time": 1789303322.576057
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 67,
+        "time": 1789303333.000778
+      },
+      {
+        "id": "119b8f94-0079-42c1-a428-db628500bc3d",
+        "name": "command-return",
+        "seq": 68,
+        "time": 1789303333.491593
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 68,
+    "queued": false,
+    "ready": false,
+    "retained": 1
+  },
+  "nativeDrained": {
+    "command": "8dbf3d5a-836c-403d-97d4-fd0e1709b353",
+    "disposed": true,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1195,
+        "seq": 1,
+        "time": 1789303166.3821259,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789303197.491703
+      },
+      {
+        "id": "dfb318d2-7add-49ca-835b-788e1586abdd",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789303197.4917068
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 4,
+        "time": 1789303197.687567,
+        "token": 1
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 5,
+        "time": 1789303197.68764
+      },
+      {
+        "id": "9ed048ff-cee3-48f1-aa54-fb3b34e63b61",
+        "name": "command-return",
+        "seq": 6,
+        "time": 1789303197.68767
+      },
+      {
+        "name": "worker-enter",
+        "seq": 7,
+        "time": 1789303197.687677,
+        "token": 1
+      },
+      {
+        "id": "ae269e5c-28f9-477a-8542-95f8607abd0f",
+        "name": "command-return",
+        "seq": 8,
+        "time": 1789303224.985691
+      },
+      {
+        "name": "result-returned",
+        "seq": 9,
+        "time": 1789303224.985839,
+        "token": 1
+      },
+      {
+        "name": "runner-return",
+        "seq": 10,
+        "time": 1789303224.9858441,
+        "token": 1
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789303225.5364351
+      },
+      {
+        "generation": 3,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789303225.536978
+      },
+      {
+        "id": "db59b840-caef-4748-908e-146d4898eadc",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789303225.5369802
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 14,
+        "time": 1789303297.0399032,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 15,
+        "time": 1789303297.039907
+      },
+      {
+        "id": "c324cd1d-356d-4209-8988-d0d671a82a40",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789303297.039933
+      },
+      {
+        "name": "worker-enter",
+        "seq": 17,
+        "time": 1789303297.039942,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 18,
+        "time": 1789303297.193143,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 19,
+        "time": 1789303297.193147,
+        "token": 101
+      },
+      {
+        "id": "52e11e9d-ca79-48d8-bfac-24ad2526e124",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789303297.193156
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 21,
+        "time": 1789303297.370871
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 22,
+        "time": 1789303297.370892,
+        "token": 102
+      },
+      {
+        "id": "b6c7591b-2929-44ac-a7a1-fc374a1bf272",
+        "name": "command-return",
+        "seq": 23,
+        "time": 1789303298.18994
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 24,
+        "time": 1789303298.299753
+      },
+      {
+        "id": "44fd477e-2a54-443e-8617-ee8bc642108d",
+        "name": "command-return",
+        "seq": 25,
+        "time": 1789303298.686665
+      },
+      {
+        "id": "5de9e2d9-a270-4c7a-afc3-8ac935099799",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789303298.786981
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 27,
+        "time": 1789303298.78701,
+        "token": 101
+      },
+      {
+        "name": "runner-return",
+        "seq": 28,
+        "time": 1789303298.787013,
+        "token": 101
+      },
+      {
+        "generation": 3,
+        "name": "window-event",
+        "seq": 29,
+        "time": 1789303317.7579
+      },
+      {
+        "generation": 4,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789303318.295028
+      },
+      {
+        "generation": 5,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 793,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789303318.295852
+      },
+      {
+        "id": "7ea07a3c-1d6a-4830-8219-07fa746541bc",
+        "name": "command-return",
+        "seq": 32,
+        "time": 1789303318.2958589
+      },
+      {
+        "id": "25a6cc81-bb39-4ded-9322-75be3bcc8e5b",
+        "name": "command-return",
+        "seq": 33,
+        "time": 1789303318.393886
+      },
+      {
+        "id": "6813fc49-4ca0-41f0-b6cc-f6478e0c0cdd",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789303318.444747
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 35,
+        "time": 1789303318.594195,
+        "token": 301
+      },
+      {
+        "held": true,
+        "name": "scheduled",
+        "seq": 36,
+        "time": 1789303318.5942001
+      },
+      {
+        "id": "60c94bd6-67a2-458c-ba97-978165b691ab",
+        "name": "command-return",
+        "seq": 37,
+        "time": 1789303318.594209
+      },
+      {
+        "id": "b249197a-b27a-4943-a98b-fb20d8138bff",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789303318.7433019
+      },
+      {
+        "generation": 3,
+        "name": "stale-window-event",
+        "seq": 39,
+        "time": 1789303318.894349
+      },
+      {
+        "id": "576eb479-0813-4cd0-a734-d52a881eb3de",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789303318.894352
+      },
+      {
+        "id": "038acdfb-f0c5-487f-a5ff-4ddffd6c5d49",
+        "name": "command-return",
+        "seq": 41,
+        "time": 1789303319.047579
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 42,
+        "time": 1789303319.244039
+      },
+      {
+        "id": "ca6c0dbf-ef76-491e-b598-21c031dff72d",
+        "name": "command-return",
+        "seq": 43,
+        "time": 1789303319.745044
+      },
+      {
+        "id": "15c532bf-6a8e-4e0a-98a8-ec4671d26250",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789303319.893259
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 45,
+        "time": 1789303319.893348,
+        "token": 301
+      },
+      {
+        "id": "c80ac6b0-b8e5-41eb-9589-8c1627c6c27e",
+        "name": "command-return",
+        "seq": 46,
+        "time": 1789303320.1443639
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 47,
+        "time": 1789303320.239562
+      },
+      {
+        "id": "b65dfd0b-b2bc-4b05-be98-256fa7678593",
+        "name": "command-return",
+        "seq": 48,
+        "time": 1789303320.694456
+      },
+      {
+        "id": "336697e9-1605-4e8a-97f9-9a0830bbd06c",
+        "name": "command-return",
+        "seq": 49,
+        "time": 1789303320.846581
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 50,
+        "time": 1789303320.997703,
+        "token": 401
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 51,
+        "time": 1789303320.9977078
+      },
+      {
+        "id": "b98ac80f-e33c-4673-938b-53d58abb37f3",
+        "name": "command-return",
+        "seq": 52,
+        "time": 1789303320.997745
+      },
+      {
+        "name": "worker-enter",
+        "seq": 53,
+        "time": 1789303320.997816,
+        "token": 401
+      },
+      {
+        "name": "native-enter",
+        "seq": 54,
+        "time": 1789303320.997829,
+        "token": 401
+      },
+      {
+        "name": "runner-return",
+        "seq": 55,
+        "time": 1789303320.9978318,
+        "token": 401
+      },
+      {
+        "id": "2150e5b7-c81b-421c-aa4a-26b8bb0133a2",
+        "name": "command-return",
+        "seq": 56,
+        "time": 1789303321.252305
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k127-peer.sock",
+        "seq": 57,
+        "time": 1789303321.395931,
+        "token": 402
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 58,
+        "time": 1789303321.395935,
+        "token": 401
+      },
+      {
+        "id": "ebd85382-74c7-4f20-8e8a-7610f72ca8d6",
+        "name": "command-return",
+        "seq": 59,
+        "time": 1789303321.395945
+      },
+      {
+        "id": "2822590d-20b1-4d8b-967e-8fc9ad50d76f",
+        "name": "command-return",
+        "seq": 60,
+        "time": 1789303321.493267
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 793,
+        "seq": 61,
+        "time": 1789303321.610101
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 62,
+        "time": 1789303321.610165,
+        "token": 402
+      },
+      {
+        "id": "d84f60fa-7ef7-4540-b66e-d20e324dd9c9",
+        "name": "command-return",
+        "seq": 63,
+        "time": 1789303322.1419911
+      },
+      {
+        "id": "935b0aa6-8e71-4f80-a03a-dc0dbc85f77c",
+        "name": "command-return",
+        "seq": 64,
+        "time": 1789303322.291963
+      },
+      {
+        "id": "629188a0-f6cb-4e65-a06d-e6367dcc79b6",
+        "name": "command-return",
+        "seq": 65,
+        "time": 1789303322.443089
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 66,
+        "time": 1789303322.576057
+      },
+      {
+        "generation": 5,
+        "name": "window-event",
+        "seq": 67,
+        "time": 1789303333.000778
+      },
+      {
+        "id": "119b8f94-0079-42c1-a428-db628500bc3d",
+        "name": "command-return",
+        "seq": 68,
+        "time": 1789303333.491593
+      },
+      {
+        "name": "stale-scope",
+        "result": "Optional(Modaliser.HostAdmission.FocusOutcome.refused)",
+        "seq": 69,
+        "time": 1789303333.651463
+      },
+      {
+        "id": "cdce1fc1-7fd4-48a2-a3ae-40bfb0cabf4a",
+        "name": "command-return",
+        "seq": 70,
+        "time": 1789303333.651465
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 71,
+        "time": 1789303333.74121,
+        "token": 403
+      },
+      {
+        "id": "de40c0e6-ef46-4e63-bdaf-b774131dc4b4",
+        "name": "command-return",
+        "seq": 72,
+        "time": 1789303333.74122
+      },
+      {
+        "id": "98279737-aee7-4b82-a4ae-31562e85cd9f",
+        "name": "command-return",
+        "seq": 73,
+        "time": 1789303333.897121
+      },
+      {
+        "name": "native-return",
+        "seq": 74,
+        "time": 1789303333.897138,
+        "token": 401
+      },
+      {
+        "name": "result-disposed",
+        "seq": 75,
+        "time": 1789303333.897152,
+        "token": 401
+      },
+      {
+        "name": "native-result-returned",
+        "seq": 76,
+        "time": 1789303333.897155,
+        "token": 401
+      },
+      {
+        "generation": 6,
+        "name": "watch-stopped",
+        "seq": 77,
+        "time": 1789303333.9505959
+      },
+      {
+        "id": "8dbf3d5a-836c-403d-97d4-fd0e1709b353",
+        "name": "command-return",
+        "seq": 78,
+        "time": 1789303334.192906
+      }
+    ],
+    "focus": {
+      "pid": 793,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 78,
+    "queued": false,
+    "ready": false,
+    "retained": 0
+  }
+}

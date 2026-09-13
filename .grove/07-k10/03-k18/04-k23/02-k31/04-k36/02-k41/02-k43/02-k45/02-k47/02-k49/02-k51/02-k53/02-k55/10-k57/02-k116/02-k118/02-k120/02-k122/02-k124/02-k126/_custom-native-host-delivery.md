@@ -1,4 +1,4 @@
-# custom-native-host-delivery-k126
+# custom-native-host-delivery-k126 — brief
 
 ## Goal
 Connect the verified native host admission port to the live companion/native
@@ -53,3 +53,30 @@ still binds this leaf.
 The preceding port checks provide no native eligibility, real focus-event,
 permission-inheritance or keyboard evidence. The completed causal comparison
 is not an open diagnosis. No custom waiver or crash-recovery requirement.
+
+## Decisions (running log)
+
+- Adopt the mandated design leaf and the live-state scope. The working copy
+  starts empty at k125's commit. Graph CLI startup fails with the active
+  pre-coordination/unverified-generation diagnostic; no project, generation or
+  coverage is established. Use bounded source reads without stopping other
+  sessions. Native/GUI work requires a new owned, pinned TestAnyware clone.
+- Consume the established causal comparison, native association/action and
+  socket retention controls. The remaining integration must begin at the actual
+  synchronous Scheme notification seam, preserving its evaluation fence and
+  deferring outward work. Port tests alone establish no live carrier, native
+  focus-event or keyboard result.
+
+## Decomposition
+
+`custom-native-focus-events-k127` establishes native window/app focus observation
+and its cancellation path through the host admission experiment. The following
+`custom-native-host-integration-k128` retains the actual live socket/native
+carrier and every remaining binding, feedback, measured-bound and keyboard
+obligation above. Native event evidence alone does not earn production planning.
+
+The k127 outcome is retained in `docs/research/custom-native-focus-events.md`:
+native app/window events reach the owner and preserve waiting/draining semantics
+in an owned runtime, with exact matching notification definitions in archived
+Scheme resources. The next child must consume its input and teardown limits and
+qualify the complete current app/carrier/native path. This parent remains live.

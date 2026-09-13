@@ -1,0 +1,32 @@
+{
+  "controls": [
+    {
+      "arm": "red",
+      "kind": "same-app",
+      "expectedExit": 1,
+      "actualExit": 1
+    },
+    {
+      "arm": "red",
+      "kind": "app-departure",
+      "expectedExit": 0,
+      "actualExit": 0
+    },
+    {
+      "arm": "final",
+      "kind": "same-app",
+      "expectedExit": 0,
+      "actualExit": 0
+    },
+    {
+      "arm": "final",
+      "kind": "app-departure",
+      "expectedExit": 0,
+      "actualExit": 0
+    }
+  ],
+  "lifecycle": "passed",
+  "guestInputs": "unchanged",
+  "productionInputs": "restored",
+  "droppedEvents": 0
+}

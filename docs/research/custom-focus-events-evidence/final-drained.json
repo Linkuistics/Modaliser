@@ -1,0 +1,132 @@
+{
+  "command": "d542d6b6-65f6-4625-b3a3-7821b7203d5c",
+  "disposed": false,
+  "dropped": 0,
+  "error": null,
+  "events": [
+    {
+      "name": "boot",
+      "pid": 1300,
+      "seq": 1,
+      "time": 1789303446.0713592,
+      "trusted": true
+    },
+    {
+      "generation": 1,
+      "mode": "app-and-window",
+      "name": "watch-ready",
+      "pid": 793,
+      "registered": 0,
+      "seq": 2,
+      "time": 1789303462.526094
+    },
+    {
+      "id": "b0c0eae8-fbeb-4695-a5a6-c5e63579b3be",
+      "name": "command-return",
+      "seq": 3,
+      "time": 1789303462.526097
+    },
+    {
+      "name": "admitted",
+      "peer": "/inert/k127-peer.sock",
+      "seq": 4,
+      "time": 1789303463.022861,
+      "token": 101
+    },
+    {
+      "held": false,
+      "name": "scheduled",
+      "seq": 5,
+      "time": 1789303463.022907
+    },
+    {
+      "id": "eadb2edc-5b4f-45a3-ae01-857214eb53eb",
+      "name": "command-return",
+      "seq": 6,
+      "time": 1789303463.022934
+    },
+    {
+      "name": "worker-enter",
+      "seq": 7,
+      "time": 1789303463.0229468,
+      "token": 101
+    },
+    {
+      "name": "admitted",
+      "peer": "/inert/k127-peer.sock",
+      "seq": 8,
+      "time": 1789303463.173425,
+      "token": 102
+    },
+    {
+      "name": "cancel-signal",
+      "seq": 9,
+      "time": 1789303463.173428,
+      "token": 101
+    },
+    {
+      "id": "e05d3b75-12bd-48ba-8a7e-a86300c5460e",
+      "name": "command-return",
+      "seq": 10,
+      "time": 1789303463.17344
+    },
+    {
+      "generation": 1,
+      "name": "window-event",
+      "seq": 11,
+      "time": 1789303463.3376641
+    },
+    {
+      "name": "result-cancelled",
+      "seq": 12,
+      "time": 1789303463.337789,
+      "token": 102
+    },
+    {
+      "id": "83197605-b7e2-4561-a47d-6fcb23d99936",
+      "name": "command-return",
+      "seq": 13,
+      "time": 1789303464.178093
+    },
+    {
+      "name": "app-departure",
+      "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+      "pid": 793,
+      "seq": 14,
+      "time": 1789303464.267859
+    },
+    {
+      "id": "530feb94-3164-42f5-8263-6010a07e7091",
+      "name": "command-return",
+      "seq": 15,
+      "time": 1789303474.623086
+    },
+    {
+      "id": "d542d6b6-65f6-4625-b3a3-7821b7203d5c",
+      "name": "command-return",
+      "seq": 16,
+      "time": 1789303474.771027
+    },
+    {
+      "name": "result-cancelled",
+      "seq": 17,
+      "time": 1789303474.771074,
+      "token": 101
+    },
+    {
+      "name": "runner-return",
+      "seq": 18,
+      "time": 1789303474.77108,
+      "token": 101
+    }
+  ],
+  "focus": {
+    "pid": 793,
+    "read": 0,
+    "trusted": true
+  },
+  "lastSequence": 18,
+  "queued": false,
+  "ready": true,
+  "retained": 0
+}

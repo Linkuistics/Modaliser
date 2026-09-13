@@ -16,6 +16,9 @@ after connection loss, with native effects supplied through inert seams. A
 [native host-port experiment](../research/custom-native-host-admission.md)
 exercises synchronous admission through the actual Scheme editor-row operation
 and a Swift owner, with controlled worker, native-call and focus-event adapters.
+A [native event-source experiment](../research/custom-native-focus-events.md)
+now connects macOS application and window notifications to that owner inside
+Modaliser, with controlled worker and native-call bodies.
 Live Modaliser/native integration and the wider binding matrix remain
 prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -78,11 +81,12 @@ callback submitting another selection cannot be overwritten by an older submit.
 Each invocation retains its originating peer/token and distinct local identity,
 even when the same row is selected again. The companion keeps the saved selector.
 Attach focus-loss cancellation when the selection is admitted, including while
-waiting; focus gain does not revive cancelled work. Dispose subscriptions and
-callbacks when their tickets are displaced or complete. The Node host prototype
+waiting; focus gain does not revive cancelled work. Release each ticket's
+callbacks when it is displaced or complete. The Node host prototype
 composes with a real local socket carrier and the companion activation adapter.
-The Swift port separately exercises the actual Scheme notification entry;
-connecting it to the live carrier and native focus subscriptions remains unbuilt.
+The Swift port separately exercises the actual Scheme notification entry and
+now consumes native application/window events. Connecting it to the live
+carrier and qualified native target remains unbuilt.
 
 Use a synchronous native entry for ownership and enqueue only the active worker.
 The state mutex protects short in-memory transitions; callbacks and blocking
@@ -91,9 +95,26 @@ path still inherit the Scheme evaluation fence. They and their capture cleanup
 must perform only bounded in-memory work, deferring socket work, native I/O and
 feedback. Moving a callback outside the owner mutex does not move it outside the
 engine fence.
-The live focus-event source must cover admission onward, including waiting and
-same-application window changes; injected focus-loss tests establish consumption
-only, not that native event source.
+The native focus-event source covers admission onward, including waiting and
+same-application window changes. Establish a host-owned watcher for the native
+application process before admitting work that depends on it. Registration and
+initial native reads happen outside the Scheme evaluation fence; admission only
+attaches bounded in-memory cancellation state. Missing or failed acquisition
+cannot authorize work. Binding this watcher to the originating peer/window is
+still part of the unproved live integration.
+
+Observe application departure and focused-window changes within that process.
+Conservatively cancel affected work on a window-change event without doing AX
+reads, target matching or Scheme evaluation in the callback. Registration success
+is not proof that the event is delivered. Preserve the source while admitted work
+drains, including after the runner returns with a native call still pending.
+Disposal rejects new admissions immediately and removes native subscriptions
+after the remaining work actually returns. Revoke the old source generation
+before teardown so a stale delivery cannot cancel a successor's work.
+
+The native event experiment establishes these cancellation and retention paths
+in one pinned runtime. It does not establish peer/window binding, event-delivery
+latency bounds, AX handle lifetime under every teardown race, or focus success.
 
 ### Native dispatch and cancellation
 
