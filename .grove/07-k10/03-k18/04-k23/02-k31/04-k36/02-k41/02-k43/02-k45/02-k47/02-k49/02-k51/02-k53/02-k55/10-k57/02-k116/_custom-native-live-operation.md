@@ -1,4 +1,4 @@
-# custom-native-live-operation-k116
+# custom-native-live-operation-k116 — brief
 
 
 ## Goal
@@ -45,3 +45,29 @@ Do not adopt the prototype's per-selection process launching, single-group
 restriction or trial budgets without the evidence this leaf owes. No database,
 replay, receipt history, registration, storage repair or restart-continuation
 protocol is authorized.
+
+## Decisions (running log)
+
+- Adopt the mandated design and the existing live-state scope. Graph startup
+  fails with the active pre-coordination/unverified-generation diagnostic; no
+  project, generation or coverage is established. Use bounded source fallback
+  without stopping other sessions. Work in the owned, pinned TestAnyware clone
+  `custom-live-k116`; host GUI and installation remain outside this session.
+- The setter's benefit must be established before designing its live carrier.
+  Compare ordinary overlay focus, accessibility exposure/observation without
+  the setter, and the same automatic experiment with the setter, retaining
+  fresh terminal and trusted Space/scroll/zoom controls. Native effects require
+  runtime evidence; a formal model cannot answer this comparison.
+- Decompose at that evidence boundary. The first child owns the controlled
+  focus comparison; the following design retains every ordered-operation,
+  lifecycle, binding, measured-bound and review obligation above. Do not infer
+  wider acceptance or create production planning from the narrower comparison.
+- k117 records 22 qualified trials in
+  `docs/research/custom-native-focus-comparison.md`. Original and exposure-only
+  hidden controls miss; full observation without AXFocused and the setter arm
+  both pass repeated hidden/selected controls. Exposure after observation and
+  restored original bytes still miss on recreated hidden content. Observation
+  also adds another layout-validation round trip and worker lifetime, so native
+  reads are not isolated as the cause. One setter trial reads pre-focus false.
+  k118 must resolve that causal control before choosing the smallest effect;
+  the comparison earns no production queue, binding matrix or observation budget.

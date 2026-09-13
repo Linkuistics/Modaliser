@@ -1,0 +1,297 @@
+{
+  "sample": "expose-hidden-a-after-runtime-1",
+  "mode": "listen",
+  "results": [
+    {
+      "target": {
+        "id": "C9725A37F2F3137773CEEF056DC3738D",
+        "type": "page",
+        "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+        "title": "[Extension Development Host] focus.svg — k41-project"
+      },
+      "entries": [
+        {
+          "context": {
+            "id": 9,
+            "origin": "vscode-file://vscode-app",
+            "name": "",
+            "uniqueId": "3888383879510959437.8721402388660475699",
+            "auxData": {
+              "isDefault": true,
+              "type": "default",
+              "frameId": "C9725A37F2F3137773CEEF056DC3738D"
+            }
+          },
+          "result": {
+            "result": {
+              "type": "object",
+              "value": {
+                "document": true,
+                "time": 1789291476534,
+                "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                "ready": "complete",
+                "focused": true,
+                "active": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "agent-status-enabled unified-agents-bar",
+                  "role": null,
+                  "tabIndex": -1
+                },
+                "body": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "agent-status-enabled unified-agents-bar",
+                  "role": null,
+                  "tabIndex": -1
+                },
+                "scroll": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 900,
+                  "fullHeight": 900,
+                  "fullWidth": 1440
+                },
+                "image": {
+                  "complete": true,
+                  "width": 0,
+                  "height": 0,
+                  "zoom": "",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  }
+                },
+                "frames": [
+                  {
+                    "id": "",
+                    "title": "",
+                    "src": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9/index.html?id=86dad73b-9d9a-498d-93f5-02b1ee45b63f&parentId=1&origin=2978e2d9-f2a1-4cc7-99ca-1a5828327c17&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                    "visible": "visible",
+                    "rect": {
+                      "x": 353,
+                      "y": 90,
+                      "width": 786,
+                      "height": 481,
+                      "top": 90,
+                      "right": 1139,
+                      "bottom": 571,
+                      "left": 353
+                    }
+                  }
+                ],
+                "events": [
+                  {
+                    "time": 1789291475577,
+                    "type": "keydown",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": true,
+                    "target": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789291475734,
+                    "type": "keyup",
+                    "key": " ",
+                    "code": "Space",
+                    "trusted": true,
+                    "target": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "BODY",
+                      "id": "",
+                      "classes": "agent-status-enabled unified-agents-bar",
+                      "role": null,
+                      "tabIndex": -1
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "target": {
+        "id": "266398CEAFB50828B4B4805DF459761F",
+        "type": "iframe",
+        "url": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9/index.html?id=86dad73b-9d9a-498d-93f5-02b1ee45b63f&parentId=1&origin=2978e2d9-f2a1-4cc7-99ca-1a5828327c17&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+        "title": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9/index.html?id=86dad73b-9d9a-498d-93f5-02b1ee45b63f&amp;parentId=1&amp;origin=2978e2d9-f2a1-4cc7-99ca-1a5828327c17&amp;swVersion=6&amp;extensionId=vscode.media-preview&amp;platform=electron&amp;vscode-resource-base-authority=vscode-resource.vscode-cdn.net&amp;parentOrigin=vscode-file%3A%2F%2Fvscode-app"
+      },
+      "entries": [
+        {
+          "context": {
+            "id": 4,
+            "origin": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9",
+            "name": "",
+            "uniqueId": "-8498463168345753622.-1468313456762063195",
+            "auxData": {
+              "isDefault": true,
+              "type": "default",
+              "frameId": "AB13E36252E8A4F99AE7DC643E093550"
+            }
+          },
+          "result": {
+            "result": {
+              "type": "object",
+              "value": {
+                "document": true,
+                "time": 1789291476536,
+                "url": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9/index.html?id=86dad73b-9d9a-498d-93f5-02b1ee45b63f&parentId=1&origin=2978e2d9-f2a1-4cc7-99ca-1a5828327c17&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                "ready": "complete",
+                "focused": false,
+                "active": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "body": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "scroll": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 786,
+                  "height": 481,
+                  "fullHeight": 2400,
+                  "fullWidth": 771
+                },
+                "image": {
+                  "complete": true,
+                  "width": 400,
+                  "height": 2400,
+                  "zoom": "1",
+                  "rect": {
+                    "x": 185.5,
+                    "y": 0,
+                    "width": 400,
+                    "height": 2400,
+                    "top": 0,
+                    "right": 585.5,
+                    "bottom": 2400,
+                    "left": 185.5
+                  }
+                },
+                "frames": [],
+                "events": []
+              }
+            }
+          }
+        },
+        {
+          "context": {
+            "id": 3,
+            "origin": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9",
+            "name": "",
+            "uniqueId": "-217504935934168064.4697108691998425669",
+            "auxData": {
+              "isDefault": true,
+              "type": "default",
+              "frameId": "266398CEAFB50828B4B4805DF459761F"
+            }
+          },
+          "result": {
+            "result": {
+              "type": "object",
+              "value": {
+                "document": true,
+                "time": 1789291476537,
+                "url": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9/index.html?id=86dad73b-9d9a-498d-93f5-02b1ee45b63f&parentId=1&origin=2978e2d9-f2a1-4cc7-99ca-1a5828327c17&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                "ready": "complete",
+                "focused": false,
+                "active": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "body": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "",
+                  "role": "document",
+                  "tabIndex": -1
+                },
+                "scroll": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 786,
+                  "height": 481,
+                  "fullHeight": 481,
+                  "fullWidth": 786
+                },
+                "image": null,
+                "frames": [
+                  {
+                    "id": "active-frame",
+                    "title": "focus.svg",
+                    "src": "vscode-webview://12tp3jpgk9rbb5ophonlsj2mu4n6n1bthdg6t20dpd0c6ani27s9/fake.html?id=86dad73b-9d9a-498d-93f5-02b1ee45b63f",
+                    "visible": "visible",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 786,
+                      "height": 481,
+                      "top": 0,
+                      "right": 786,
+                      "bottom": 481,
+                      "left": 0
+                    }
+                  }
+                ],
+                "events": []
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

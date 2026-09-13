@@ -1,0 +1,212 @@
+{
+  "trials": [
+    {
+      "name": "original-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "before additional native exposure"
+    },
+    {
+      "name": "original-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "before additional native exposure"
+    },
+    {
+      "name": "original-selected-a",
+      "arm": "original",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "before additional native exposure"
+    },
+    {
+      "name": "original-selected-b",
+      "arm": "original",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "before additional native exposure"
+    },
+    {
+      "name": "expose-hidden-a",
+      "arm": "expose",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "after Code window reload; exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1184
+    },
+    {
+      "name": "expose-hidden-b",
+      "arm": "expose",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "after Code window reload; exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1184
+    },
+    {
+      "name": "expose-selected-a",
+      "arm": "expose",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after Code window reload; exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1184
+    },
+    {
+      "name": "expose-selected-b",
+      "arm": "expose",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after Code window reload; exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1184
+    },
+    {
+      "name": "observe-hidden-a",
+      "arm": "observe",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "after exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1335
+    },
+    {
+      "name": "observe-hidden-b",
+      "arm": "observe",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "after exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1335
+    },
+    {
+      "name": "observe-selected-a",
+      "arm": "observe",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1335
+    },
+    {
+      "name": "observe-selected-b",
+      "arm": "observe",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after exposure-only cohort",
+      "codePid": 863,
+      "parentPid": 1335
+    },
+    {
+      "name": "expose-after-observe-c",
+      "arm": "expose",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "after full observation; no Code reload",
+      "codePid": 863,
+      "parentPid": 1525
+    },
+    {
+      "name": "expose-after-observe-d",
+      "arm": "expose",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "after full observation; no Code reload",
+      "codePid": 863,
+      "parentPid": 1525
+    },
+    {
+      "name": "focus-hidden-a",
+      "arm": "focus",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "after exposure-only recheck; no Code reload",
+      "codePid": 863,
+      "parentPid": 1615
+    },
+    {
+      "name": "focus-hidden-b",
+      "arm": "focus",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "after exposure-only recheck; no Code reload",
+      "codePid": 863,
+      "parentPid": 1615
+    },
+    {
+      "name": "focus-selected-a",
+      "arm": "focus",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after exposure-only recheck; no Code reload",
+      "codePid": 863,
+      "parentPid": 1615
+    },
+    {
+      "name": "focus-selected-b",
+      "arm": "focus",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after exposure-only recheck; no Code reload",
+      "codePid": 863,
+      "parentPid": 1615
+    },
+    {
+      "name": "restored-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "after native cohorts; restored original bytes and Code window reload"
+    },
+    {
+      "name": "restored-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "after native cohorts; restored original bytes and Code window reload"
+    },
+    {
+      "name": "restored-selected-a",
+      "arm": "original",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after native cohorts; restored original bytes and Code window reload"
+    },
+    {
+      "name": "restored-selected-b",
+      "arm": "original",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "after native cohorts; restored original bytes and Code window reload"
+    }
+  ],
+  "recreated": [
+    [
+      "original-hidden-a",
+      "original-hidden-b"
+    ],
+    [
+      "expose-hidden-a",
+      "expose-hidden-b"
+    ],
+    [
+      "observe-hidden-a",
+      "observe-hidden-b"
+    ],
+    [
+      "expose-after-observe-c",
+      "expose-after-observe-d"
+    ],
+    [
+      "focus-hidden-a",
+      "focus-hidden-b"
+    ],
+    [
+      "restored-hidden-a",
+      "restored-hidden-b"
+    ]
+  ]
+}

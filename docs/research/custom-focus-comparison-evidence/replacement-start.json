@@ -1,0 +1,14 @@
+{
+  "args": [
+    "vm",
+    "start",
+    "--platform",
+    "macos",
+    "--id",
+    "custom-live-k116",
+    "--json"
+  ],
+  "status": 0,
+  "stdout": "{\n  \"agent\": {\n    \"host\": \"192.168.64.207\",\n    \"port\": 8648\n  },\n  \"base\": \"testanyware-golden-macos-tahoe\",\n  \"id\": \"custom-live-k116\",\n  \"meta_path\": \"/Users/antony/.local/state/testanyware/vms/custom-live-k116.meta.json\",\n  \"ok\": true,\n  \"platform\": \"macos\",\n  \"schema_version\": \"1.0\",\n  \"spec_path\": \"/Users/antony/.local/state/testanyware/vms/custom-live-k116.json\",\n  \"vnc\": {\n    \"host\": \"127.0.0.1\",\n    \"port\": 56326\n  }\n}\n",
+  "stderr": "Setting guest display resolution to 1920x1080 px...\n  set-display-mode: switched main display to 1920x1080 pt @ 1x (1920x1080 px, modeID 10)\n"
+}

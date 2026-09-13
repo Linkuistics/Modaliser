@@ -2,9 +2,11 @@
 
 The custom-image focus handoff remains an unshipped design. A
 [serial single-group experiment](../research/custom-native-overlay-proof.md)
-has established repeated keyboard delivery through the actual overlay. The
-ordered, bounded live operation and wider binding matrix remain prerequisites
-for adoption. State lives in memory under
+has established repeated keyboard delivery through the actual overlay. A
+[focus comparison](../research/custom-native-focus-comparison.md) also delivered
+Space with native observation but no AXFocused setter. The smallest warranted
+effect, ordered bounded live operation and wider binding matrix remain
+prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -64,9 +66,18 @@ binding, concurrent issuance or cancellation semantics. See the
 [group correspondence](../research/custom-image-group-association.md), and
 [execution context](../research/custom-native-execution.md) evidence.
 
-The serial experiment's original controls also passed. Compare ordinary focus
-and native accessibility exposure alone before adopting an additional setter;
-the experiment has not established that setter's added benefit.
+The comparison reproduces hidden-image misses with original bytes and with
+accessibility exposure alone. Full observation without AXFocused and the setter
+arm both deliver Space in repeated hidden and selected trials. Observation adds
+native reads, elapsed time and another public-layout validation round trip, so
+this result does not isolate which step makes the difference. One setter trial
+also reads AXFocused as false before setting it. Neither a necessary setter nor
+safe universal omission is established.
+
+Resolve those controls before choosing the production effect: match the extra
+validation/lifetime without native enumeration, retain exposure history and
+recreated content, and investigate the false pre-focus condition. Do not adopt
+the experimental traversal counts or wall-clock limits as readiness budgets.
 
 A setter return, selected flag or settable attribute is not proof of keyboard
 delivery. Verify the real effect with trusted Space scrolling and unchanged

@@ -1,0 +1,438 @@
+{
+  "ok": true,
+  "syntaxChecked": 15,
+  "inputsChecked": 403,
+  "inputsUnchanged": true,
+  "results": [
+    {
+      "name": "original-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "before additional native exposure",
+      "outcome": "miss",
+      "context": "3412799181603133560.-5906966118897124988",
+      "scroll": [
+        160,
+        160
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "original-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "before additional native exposure",
+      "outcome": "miss",
+      "context": "3695311768861905909.-8882907306178122584",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "original-selected-a",
+      "arm": "original",
+      "initial": "selected",
+      "history": "before additional native exposure",
+      "outcome": "scroll",
+      "context": "3695311768861905909.-8882907306178122584",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "original-selected-b",
+      "arm": "original",
+      "initial": "selected",
+      "history": "before additional native exposure",
+      "outcome": "scroll",
+      "context": "3695311768861905909.-8882907306178122584",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "expose-hidden-a",
+      "arm": "expose",
+      "initial": "hidden",
+      "history": "after Code window reload; exposure-only cohort",
+      "outcome": "miss",
+      "context": "-8498463168345753622.-1468313456762063195",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-81761b40-fe52-47c0-934b-92c82c41b5eb",
+      "helperPid": 1237,
+      "codePid": 863,
+      "parentPid": 1184,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 22.783708333236063
+    },
+    {
+      "name": "expose-hidden-b",
+      "arm": "expose",
+      "initial": "hidden",
+      "history": "after Code window reload; exposure-only cohort",
+      "outcome": "miss",
+      "context": "1545768292296360341.7590119005144462852",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-2edfb3da-04da-4cef-9b8c-a7c924ac6ce7",
+      "helperPid": 1266,
+      "codePid": 863,
+      "parentPid": 1184,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 17.13245833320798
+    },
+    {
+      "name": "expose-selected-a",
+      "arm": "expose",
+      "initial": "selected",
+      "history": "after Code window reload; exposure-only cohort",
+      "outcome": "scroll",
+      "context": "1545768292296360341.7590119005144462852",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-7072859e-f52a-4509-8c2e-8466fca388f1",
+      "helperPid": 1287,
+      "codePid": 863,
+      "parentPid": 1184,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 15.099708333309536
+    },
+    {
+      "name": "expose-selected-b",
+      "arm": "expose",
+      "initial": "selected",
+      "history": "after Code window reload; exposure-only cohort",
+      "outcome": "scroll",
+      "context": "1545768292296360341.7590119005144462852",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-7deec6ca-7d8d-41d1-b1de-940998ee8767",
+      "helperPid": 1310,
+      "codePid": 863,
+      "parentPid": 1184,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 7.1031249999577994
+    },
+    {
+      "name": "observe-hidden-a",
+      "arm": "observe",
+      "initial": "hidden",
+      "history": "after exposure-only cohort",
+      "outcome": "scroll",
+      "context": "-5637770927213617605.-3956472598234992030",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-7d7bbb73-aec2-45c9-b112-3283298383f9",
+      "helperPid": 1362,
+      "codePid": 863,
+      "parentPid": 1335,
+      "reads": 5483,
+      "nodes": 460,
+      "attempts": 4,
+      "nativeElapsedMs": 285.0606249999146,
+      "beforeFocus": true
+    },
+    {
+      "name": "observe-hidden-b",
+      "arm": "observe",
+      "initial": "hidden",
+      "history": "after exposure-only cohort",
+      "outcome": "scroll",
+      "context": "-3034126759366852819.-8918525016004145871",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-6ec9d934-8f82-4e3f-9387-aac800025fee",
+      "helperPid": 1397,
+      "codePid": 863,
+      "parentPid": 1335,
+      "reads": 8498,
+      "nodes": 460,
+      "attempts": 6,
+      "nativeElapsedMs": 360.4963749999115,
+      "beforeFocus": true
+    },
+    {
+      "name": "observe-selected-a",
+      "arm": "observe",
+      "initial": "selected",
+      "history": "after exposure-only cohort",
+      "outcome": "scroll",
+      "context": "-3034126759366852819.-8918525016004145871",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-47a41d4a-8b9f-4a42-bde7-35bfe45a33c7",
+      "helperPid": 1417,
+      "codePid": 863,
+      "parentPid": 1335,
+      "reads": 7658,
+      "nodes": 460,
+      "attempts": 6,
+      "nativeElapsedMs": 256.5305416667343,
+      "beforeFocus": true
+    },
+    {
+      "name": "observe-selected-b",
+      "arm": "observe",
+      "initial": "selected",
+      "history": "after exposure-only cohort",
+      "outcome": "scroll",
+      "context": "-3034126759366852819.-8918525016004145871",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-9d665403-28f6-463c-b0d5-b56233dd03a7",
+      "helperPid": 1446,
+      "codePid": 863,
+      "parentPid": 1335,
+      "reads": 6741,
+      "nodes": 460,
+      "attempts": 5,
+      "nativeElapsedMs": 234.98204166685355,
+      "beforeFocus": true
+    },
+    {
+      "name": "expose-after-observe-c",
+      "arm": "expose",
+      "initial": "hidden",
+      "history": "after full observation; no Code reload",
+      "outcome": "miss",
+      "context": "-42899352981010918.2054033737618889799",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-5c95f4df-1a12-4a31-a68f-fb403c04a869",
+      "helperPid": 1557,
+      "codePid": 863,
+      "parentPid": 1525,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 27.101041666810488
+    },
+    {
+      "name": "expose-after-observe-d",
+      "arm": "expose",
+      "initial": "hidden",
+      "history": "after full observation; no Code reload",
+      "outcome": "miss",
+      "context": "-6523104366590499050.8682359269713841514",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-0f41ddc0-2e6c-4da6-b9ff-a4eb59190c66",
+      "helperPid": 1582,
+      "codePid": 863,
+      "parentPid": 1525,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 19.30250000009437
+    },
+    {
+      "name": "focus-hidden-a",
+      "arm": "focus",
+      "initial": "hidden",
+      "history": "after exposure-only recheck; no Code reload",
+      "outcome": "scroll",
+      "context": "-8745991044854171561.1698704273486944665",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-78071c03-9422-4890-aead-a737705fca0a",
+      "helperPid": 1645,
+      "codePid": 863,
+      "parentPid": 1615,
+      "reads": 7895,
+      "nodes": 461,
+      "attempts": 5,
+      "nativeElapsedMs": 342.0568750000257,
+      "beforeFocus": true
+    },
+    {
+      "name": "focus-hidden-b",
+      "arm": "focus",
+      "initial": "hidden",
+      "history": "after exposure-only recheck; no Code reload",
+      "outcome": "scroll",
+      "context": "7195936445816304230.2318566856921905492",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-4f715bb7-0e55-459d-9605-16162be7c5fe",
+      "helperPid": 1669,
+      "codePid": 863,
+      "parentPid": 1615,
+      "reads": 6485,
+      "nodes": 461,
+      "attempts": 5,
+      "nativeElapsedMs": 285.2999583333258,
+      "beforeFocus": false
+    },
+    {
+      "name": "focus-selected-a",
+      "arm": "focus",
+      "initial": "selected",
+      "history": "after exposure-only recheck; no Code reload",
+      "outcome": "scroll",
+      "context": "7195936445816304230.2318566856921905492",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-ba90da69-42f5-4ba9-9ae7-8d60232dd5a1",
+      "helperPid": 1686,
+      "codePid": 863,
+      "parentPid": 1615,
+      "reads": 7674,
+      "nodes": 461,
+      "attempts": 6,
+      "nativeElapsedMs": 258.2653750000645,
+      "beforeFocus": true
+    },
+    {
+      "name": "focus-selected-b",
+      "arm": "focus",
+      "initial": "selected",
+      "history": "after exposure-only recheck; no Code reload",
+      "outcome": "scroll",
+      "context": "7195936445816304230.2318566856921905492",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-2f4b8e6b-918f-4384-b872-bc769a9f38c2",
+      "helperPid": 1711,
+      "codePid": 863,
+      "parentPid": 1615,
+      "reads": 7674,
+      "nodes": 461,
+      "attempts": 6,
+      "nativeElapsedMs": 256.34612499993636,
+      "beforeFocus": true
+    },
+    {
+      "name": "restored-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "after native cohorts; restored original bytes and Code window reload",
+      "outcome": "miss",
+      "context": "6427814085417200366.3858678961536682441",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "restored-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "after native cohorts; restored original bytes and Code window reload",
+      "outcome": "miss",
+      "context": "-6978001826675069772.1466582599959981581",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "restored-selected-a",
+      "arm": "original",
+      "initial": "selected",
+      "history": "after native cohorts; restored original bytes and Code window reload",
+      "outcome": "scroll",
+      "context": "-6978001826675069772.1466582599959981581",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "restored-selected-b",
+      "arm": "original",
+      "initial": "selected",
+      "history": "after native cohorts; restored original bytes and Code window reload",
+      "outcome": "scroll",
+      "context": "-6978001826675069772.1466582599959981581",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    }
+  ],
+  "mutationControls": [
+    "untrusted-image-space",
+    "no-scroll",
+    "zoom-drift",
+    "terminal-input",
+    "subject-drift",
+    "same-wrong-subject-at-all-stages",
+    "failed-sampler",
+    "missing-live-context-identity",
+    "missing-live-target-identity",
+    "wrong-slot",
+    "failed-setter",
+    "missing-setter-return",
+    "premature-worker-return",
+    "exposure-that-reads",
+    "observation-that-sets-focus",
+    "untrusted-workbench-miss",
+    "modified-workbench-miss",
+    "duplicate-trial",
+    "missing-selected-controls",
+    "omitted-recreation-checks",
+    "wrong-arm-coverage"
+  ],
+  "failedOuterActionsRetained": 60
+}
