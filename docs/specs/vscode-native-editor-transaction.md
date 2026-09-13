@@ -47,7 +47,9 @@ establish structural validation, not authority to assert native completion.
 Application bindings now have a host-owned capture namespace, separate from
 socket-peer kernel evidence; their bounded fixture assumes truthful AppKit
 observations. Cache-hit persistence now has explicit Cached transitions and
-bounded ownership traces, pending their design review. The companion receipt-
+bounded ownership traces. Review identified unresolved cache policy and outcome
+gaps described under [preparation and route checks](#preparation-and-route-checks);
+the cache design requires repair and review before consumption. The companion receipt-
 reader seam still needs its separate semantics design before the complete
 format is consumed.
 Peak journal and total-allocation bounds remain required before publication.
@@ -908,6 +910,21 @@ and retirement contract.
 
 ### Preparation and route checks
 
+The following describes the current experimental cache contract, with unresolved
+adoption prerequisites. A still-valid capture does not establish that the target
+remains prepared: if preparation is lost without a capture change, preserving a
+hit after marker absence can make later explicit selections repeat the refusal.
+An explicit escape is required; neither its native frequency nor a retry remedy
+is established by the current model. Cancellation and uncertain storage also
+clear reuse even after preparation has completed, including during receipt
+reclamation. Their cost and the distinction between refusal and cancellation need
+resolution. Finally, a no-commit receipt after positively observed focus currently
+becomes cancelled in the model; the contract must settle whether that observation
+survives storage-caused initiation fencing. These gaps are not accepted permanent
+refusal or outcome semantics. The [alternatives](#alternatives-considered) retain
+the unresolved durable-publication choice. No runtime may consume this cache
+candidate until the coupled policy and transition design is repaired and reviewed.
+
 The marker may be invisible until Electron accessibility is enabled. Therefore
 preparation deliberately precedes proof of the peer/window marker. It may
 enable accessibility in the captured frontmost Code application even if the
@@ -961,17 +978,6 @@ repeat preparation or resume the old invocation after resolution. The
 defines the exact field combinations, commit outcomes and successor retirement.
 The existing admission gate still prevents any cache use from overtaking prior
 unretired native work. The cache introduces no claim that a native effect ended.
-
-Always preparing was considered as an alternative to the Cached disposition.
-It would remove cache state but repeat a persistent process-wide write on every
-selection, without removing the need to arm, account, cancel and recover that
-write. Keep the existing single-entry policy and pay for one cache-publication
-commit on each hit instead of the cold Arm/account pair. Both still pay the
-ordinary focus and retirement commits. This is a reversible candidate trade-off,
-not a new adoption decision. The bounded model counts one preparation for four
-stable selections and four for four alternating captures; it measures simulated
-requests, not AX latency, actual accessibility persistence or SQLite I/O. Those
-costs remain in the real-runtime acceptance matrix.
 
 After navigation and group-focus settlement, the companion validates window
 focus, active public group, saved slot/name and image kind. It reads the fixed
@@ -1289,6 +1295,22 @@ for this still-unproved candidate. No production protocol, host
 installation or additional Code permission is introduced by this design.
 
 ## Alternatives considered
+
+- **Separate Cached publication**, the current experimental representation:
+  preserve skipped-write provenance with one additional durable commit before
+  marker inspection on every hit. Cached/Absent and Absent/Absent have the same
+  no-new-write recovery permission; the separate barrier has no established
+  recovery benefit. **Publish Cached with focus Arm** and **permit focus over
+  Absent preparation** are unresolved alternatives that could avoid that extra
+  commit. Their field combinations, refusal, uncertainty and recovery paths
+  require a reviewed comparison before either is adopted. They are not ruled
+  out by the cold preparation path's need to precede marker inspection.
+  **Always prepare** removes cache state but repeats a persistent process-wide
+  write on every selection, with its Arm/account and recovery obligations.
+  The current model counts one preparation for four uninterrupted equal-capture
+  selections and four for alternating captures; it does not price interrupted
+  selections, stale-hit recovery, AX latency or SQLite I/O. Single-entry reuse
+  remains the intended contract while this publication choice is reworked.
 
 - **Host-owned application binding**, chosen for correlation with the retained
   live capture. Its stored PID is a partial consistency check only; removing it

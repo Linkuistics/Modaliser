@@ -86,3 +86,15 @@ custom-native-storage-receivers-k98; any resulting integration also precedes
 k98. k98 retains the companion receiver seam and whole-subtree reconciliation,
 followed by its required review before k95 or k91 consumes the artifacts. This
 parent and its ancestors remain live with the boundaries above intact.
+
+Integration custom-native-storage-cache-k102 verifies unresolved stale-hit,
+publication-cost, invalidation and receipt-outcome gaps. The coupled cache
+policy/transition redesign is custom-native-storage-cache-policy-k103, inserted
+before k98. It must cut its same-stem review ahead of k98; any integration follows
+that review before consumption. The current format-3 experiment remains intact
+as the baseline, with its limitations stated in both specs and the research.
+k102 corrects mutation attribution and moves the cache alternatives to their
+proper section; it does not adopt either zero-extra-commit representation or
+waive a cache/outcome defect. k103 also owns the missing successor-authority
+control and interrupted-policy costs. k98 retains its receiver seam and whole-
+subtree reconciliation, and every downstream boundary above remains in force.

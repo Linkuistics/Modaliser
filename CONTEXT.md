@@ -904,6 +904,9 @@ invocation's preparation write. It is not an armed or completed write by this in
 the candidate stores it as **Cached** preparation under the invocation's binding.
 That provenance survives retirement but cannot populate a successor's live cache,
 certify another invocation's effect, or stand in for a focus completion witness.
+Capture validity alone does not establish continued target preparation. The
+candidate's stale-hit escape, invalidation and publication policy remain under
+redesign; Cached is experimental provenance, not an adopted persistence policy.
 
 **Attachment** (native editor transaction) — the executor acknowledging the
 complete peer/executor/request/activation tuple after admission. Distinct from

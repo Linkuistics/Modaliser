@@ -7,8 +7,10 @@ repair, routine boot rollover and the exclusive runtime lease remain adoption
 prerequisites. An absent database is never evidence that the runtime was never installed.
 
 The fixed encoding represents cached preparation separately from invocation-owned
-writes. Its cache transitions require design review before consumption; receipt
-validation still borrows host phases for companion state and requires its own
+writes. Review identified a separate hit commit with no established recovery
+benefit, a missing stale-hit escape, unpriced invalidation and an unresolved
+no-commit receipt outcome. Its cache transitions require repair and review before
+consumption; receipt validation still borrows host phases for companion state and requires its own
 semantics reconciliation before allocation or publication consumes the format. The
 [encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
 records the scope; codec acceptance is not a complete transaction representation.
@@ -278,6 +280,16 @@ discharged invocation-owned cells, not the Cached cell. Role remains historical
 after retirement.
 
 ### Cached preparation transitions
+
+These are the current format-3 experimental transitions, not a repaired cache
+contract. The [policy gaps and alternatives](vscode-native-editor-transaction.md#preparation-and-route-checks)
+remain prerequisites: reconsider separate Cached publication together with
+invalidation and truthful retirement after storage-caused cancellation. The
+current model changes a focus-observed retirement attempt to cancelled after a
+no-commit receipt; only an already committed receipt has an immutable outcome
+today. A reviewed rule is required for the former case. Any change to accepted
+field combinations must revise the version and digest domain, not reinterpret
+format 3. The existing codec and traces retain that version's behavior meanwhile.
 
 The transaction's [live preparation policy](vscode-native-editor-transaction.md#preparation-and-route-checks)
 owns cache establishment, validity and native eligibility. The store records its
