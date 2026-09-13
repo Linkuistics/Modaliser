@@ -1,4 +1,4 @@
-# custom-native-ordered-operation-k120
+# custom-native-ordered-operation-k120 — brief
 
 
 ## Goal
@@ -38,3 +38,27 @@ diagnosis or adopt its inherited trial limits as production budgets.
 ## Notes
 Preserve browser reading, notebook scope, k32 loading and k25 versioned final
 installation. No persistence, replay or crash-recovery protocol is authorized.
+
+## Decisions (running log)
+
+- Adopt the mandated design and the completed causal comparison. Retain the
+  explicit native focus candidate; do not repeat k119 or infer production bounds
+  from its trial constants. Graph startup fails with the active-generation
+  diagnostic, so no project, generation or coverage is established. Use bounded
+  source reads without stopping other sessions.
+- The source places asynchronous process launch before companion admission.
+  Separate the host issuance/dispatch contract from its native transport and GUI
+  acceptance. The first child specifies and exercises bounded admission and
+  local cancellation at an inert seam. The following design must demonstrate
+  the real carrier, peer settlement on disconnect and the remaining native
+  matrix before implementation planning. No host GUI or installation is needed
+  for the first child's in-process contract checks.
+
+## Decomposition
+
+`custom-native-issuance-contract-k121` establishes the host admission and native
+dispatch/cancellation contract with inert executable controls.
+`custom-native-carrier-integration-k122` owns the actual activation/host carrier,
+live peer completion after disconnect and the remaining measured native matrix.
+The original goal and completion conditions above remain this node's obligations;
+the first child's contract checks do not earn production implementation planning.

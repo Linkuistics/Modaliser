@@ -8,8 +8,10 @@ Space with native observation but no AXFocused setter. Subsequent
 [validation and lifetime controls](../research/custom-native-validation-control.md)
 reproduce an observation-only miss with a false focus read and a setter pass
 under the same false-read condition. Retain explicit native focus in the
-candidate handoff. The ordered bounded live operation and wider binding matrix
-remain prerequisites for adoption. State lives in memory under
+candidate handoff. An [inert host contract](../research/custom-native-issuance-contract.md)
+now exercises ordered admission and local dispatch cancellation. The actual live
+carrier, completion after disconnect and wider binding matrix remain
+prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -55,6 +57,59 @@ observations only for the invocation that obtained them. Revalidation must rejec
 missing or mismatched observations instead of selecting another visible image.
 Exact transport fields and the observation budget must be justified by the live
 experiment; the rejected recovery dialog is not its starting requirement.
+
+### Ordered host admission
+
+Admit each editor selection synchronously in Modaliser at the existing host
+notification seam, before starting asynchronous connection or native work. One
+active invocation and one replaceable waiting selection span editor rows issued
+by that Modaliser instance, including non-image rows. A waiting selection owns
+no helper, connection or executing task. A newer selection cancels the active
+invocation and replaces the waiting value; cancellation does not release active
+work. Publish the new ownership before invoking cancellation callbacks, so a
+callback submitting another selection cannot be overwritten by an older submit.
+
+Each invocation retains its originating peer/token and distinct local identity,
+even when the same row is selected again. The companion keeps the saved selector.
+Attach focus-loss cancellation when the selection is admitted, including while
+waiting; focus gain does not revive cancelled work. Dispose subscriptions and
+callbacks when their tickets are displaced or complete. This design is supported
+by an in-process prototype, not yet wired to the live carrier.
+
+### Native dispatch and cancellation
+
+After current selector and native target revalidation, the native worker makes
+one synchronous dispatch claim immediately before entering the focus call.
+Admission, cancellation and that claim are serialized. No await or queued hop
+may separate a successful claim from call entry. A short native critical section
+may arbitrate the claim; neither it nor the Scheme evaluation lock spans blocking
+I/O. Cancellation observed before the claim prevents focus. Cancellation after
+it cannot retract that call, and no second focus call belongs to the invocation,
+including after failure. A stale invocation's callback grants no permission.
+
+Companion-originated cancellation takes effect at the host when observed there;
+a message in transit is not instantaneous cancellation. The eventual carrier
+must define this boundary and preserve best-effort revalidation before further
+effects. A missing marker or AXFocused read alone supplies no dispatch authority.
+
+### Actual return and carrier obligation
+
+Retain the active slot until the live worker's actual calls return. Independently
+retain any native call already dispatched, even if the surrounding runner fails.
+Disposal rejects new work and drops waiting work while the active calls drain.
+Close the invocation's dispatch scope before starting its successor; cancellation
+still reaches that invocation while its native call drains. Native failures are
+reported as results even when a caller abandons its await. Returned native calls
+establish settlement, not keyboard delivery.
+
+EOF, frame expiry, a missing result or marker disappearance must not be treated
+as worker return. The host prototype assumes a completion source that can report
+actual retirement; it does not implement that source across a broken socket.
+The current serial carrier leaves this unresolved. Holding the slot on lost
+completion bounds work but does not establish normal-operation availability.
+The live carrier must resolve completion after disconnect and demonstrate it
+before adoption. No transport fields, reconnect protocol or production native
+budgets are selected by the host prototype.
 
 ## Native observation and focus
 
