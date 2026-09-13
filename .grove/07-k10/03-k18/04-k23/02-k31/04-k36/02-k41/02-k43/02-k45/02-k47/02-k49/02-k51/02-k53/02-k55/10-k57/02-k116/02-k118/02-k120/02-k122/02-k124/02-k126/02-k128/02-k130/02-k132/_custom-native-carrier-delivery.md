@@ -1,4 +1,4 @@
-# custom-native-carrier-delivery-k132
+# custom-native-carrier-delivery-k132 — brief
 
 
 ## Goal
@@ -43,3 +43,33 @@ same-live-peer fixture does not establish production process/window binding.
 ## Notes
 No host GUI or installation. Preserve browser reading, notebook scope, k32
 loading and k25 final versioned delivery. No custom waiver or crash recovery.
+
+## Decisions (running log)
+
+- Adopt the mandated design and the existing live-state scope. The jj working
+  copy starts empty at k131's commit. Graph discovery and candidate coverage
+  cannot start because an incompatible active generation is present; no project,
+  generation or coverage is established. Use bounded direct source reads without
+  stopping other sessions.
+- Consume k131's socket ownership, k129's callback lifetime and k119's completed
+  causal controls. The actual native watcher still chooses the frontmost Code
+  process independently of the saved peer. Establish a checked source association
+  before composing that watcher with the focus carrier; native marker observations
+  require a new owned, pinned TestAnyware clone, not an abstract model.
+
+## Decomposition
+
+custom-native-source-binding-k133 establishes the native source's association
+with the saved companion peer before admission. custom-native-bound-carrier-k134
+retains full carrier/focus integration and every remaining original completion
+condition above. Source association alone earns no production planning.
+
+The k133 outcome is retained in `docs/research/custom-native-source-binding.md`.
+A connection-owned marker now binds the saved companion peer to the watched
+Code process/window before readiness, with peer revalidation, worker-side
+revocation and retained subscriptions through controlled drains. Nineteen final
+source/lifecycle trials plus the actual overlay admission entry pass on fixed
+inputs. A cold native tree can still exhaust the experiment's read budget; the
+record does not choose production limits or establish permission-loss behavior.
+Its owned clone is stopped. k134 retains automatic acquisition and the full
+carrier/native-focus/binding/keyboard obligations; this node remains live.

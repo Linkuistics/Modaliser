@@ -29,6 +29,11 @@ activation adapter through real local sockets. Controlled services establish
 separate command, hook and native return, including a native job queued before
 its dispatch claim. Native events and native target selection remain separate
 experiments at this boundary.
+A [source association experiment](../research/custom-native-source-binding.md)
+binds the saved companion peer to the native process/window watched before
+admission, using a connection-owned marker and a second live-peer validation.
+It exercises actual window/app events and peer replacement with controlled
+pending work, including an actual overlay row reaching that bound owner.
 Live Modaliser/native integration and the wider binding matrix remain
 prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -112,8 +117,32 @@ same-application window changes. Establish a host-owned watcher for the native
 application process before admitting work that depends on it. Registration and
 initial native reads happen outside the Scheme evaluation fence; admission only
 attaches bounded in-memory cancellation state. Missing or failed acquisition
-cannot authorize work. Binding this watcher to the originating peer/window is
-still part of the unproved live integration.
+cannot authorize work. The source association candidate obtains a transient
+marker directly from the saved peer without navigating an editor. It requires
+one exact native marker in the captured focused Code window, confirms that
+marker's native window reference and the foreground process/window, then asks
+the same live connection to validate the marker and peer focus again. A
+coincident foreground process or a marker in another window cannot substitute.
+
+Source acquisition and observation run outside synchronous Scheme admission.
+Only the checked source can publish readiness, and admission accepts its saved
+peer. Readiness publication, source revocation and the complete admission
+handoff share one in-memory arbitration boundary. A worker that observes
+transport failure revokes readiness and cancels the owner's work before queuing
+native cleanup. Reject buffered or available invalid input before publishing;
+checking only a later final snapshot would miss a transient grant. Remote
+changes take effect when observed, without an atomic cross-process focus claim.
+
+The experiment owns one source connection independently of active and waiting
+editor selections. Waiting values create no source work. A different-peer
+admission conservatively invalidates the source and cancels its work. Missing
+or hidden markers, stale connections, focus loss and failed native observations
+refuse readiness. Replacement obtains fresh connection and marker state after
+the old work drains; neither a prior marker nor focus gain revives it. Native
+identifier exposure is a checked framework dependency, and a cold accessibility
+tree can exhaust the experiment's observation budget before a marker appears.
+The full carrier still owes acquisition scheduling, availability feedback,
+permission-loss policy and measured product limits.
 
 Observe application departure and focused-window changes within that process.
 Conservatively cancel affected work on a window-change event without doing AX
@@ -142,9 +171,10 @@ The event and callback experiments establish these cancellation and retention
 paths in a pinned runtime, including native delivery after repeated source
 replacement and rejection of old raw cookies after capture release. Synthetic
 old-cookie delivery does not assert an actual queued macOS callback after
-removal. Peer/window binding, actual acquisition errors and permission-loss
-policy, event-delivery latency bounds, wider AX handle races and focus success
-remain live integration obligations.
+removal. Automatic binding within the complete carrier, actual acquisition
+errors and permission-loss policy, event-delivery latency bounds, wider AX
+handle races and focus success remain live integration obligations. The separate
+source association checks do not establish those broader properties.
 
 ### Native dispatch and cancellation
 

@@ -1,0 +1,147 @@
+{
+  "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0plvv6-mm-9bf0n.sock",
+  "native": {
+    "bundle": "com.microsoft.VSCode",
+    "pid": 770,
+    "title": "k133-one",
+    "titleRead": 0,
+    "trusted": true,
+    "windowRead": 0,
+    "launcherTimedOut": false
+  },
+  "before": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 891,
+        "seq": 1,
+        "time": 1789358217.321347,
+        "trusted": true
+      }
+    ],
+    "focus": {},
+    "lastSequence": 1,
+    "queued": false,
+    "ready": false,
+    "retained": 0
+  },
+  "after": {
+    "bindingRunning": false,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu0plvv6-mm-9bf0n.sock",
+    "command": "f7ce7a29-fcb4-4091-95c6-2596931abe22",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 891,
+        "seq": 1,
+        "time": 1789358217.321347,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 770,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789358280.731688
+      },
+      {
+        "id": "f7ce7a29-fcb4-4091-95c6-2596931abe22",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789358280.7317
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0plvv6-mm-9bf0n.sock",
+        "reason": "refused(\"native-observation-bound\")",
+        "seq": 4,
+        "time": 1789358281.112612
+      },
+      {
+        "attempts": 445,
+        "largestTree": 13,
+        "name": "binding-worker-return",
+        "reads": 12000,
+        "seconds": 0.38091958333336606,
+        "seq": 5,
+        "time": 1789358281.112636
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 6,
+        "time": 1789358281.112702
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 7,
+        "time": 1789358281.1236382
+      }
+    ],
+    "focus": {
+      "pid": 770,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 7,
+    "queued": false,
+    "ready": false,
+    "retained": 0
+  },
+  "events": [
+    {
+      "generation": 1,
+      "name": "watch-installed",
+      "pid": 770,
+      "registered": 0,
+      "seq": 2,
+      "time": 1789358280.731688
+    },
+    {
+      "id": "f7ce7a29-fcb4-4091-95c6-2596931abe22",
+      "name": "command-return",
+      "seq": 3,
+      "time": 1789358280.7317
+    },
+    {
+      "name": "bind-refused",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0plvv6-mm-9bf0n.sock",
+      "reason": "refused(\"native-observation-bound\")",
+      "seq": 4,
+      "time": 1789358281.112612
+    },
+    {
+      "attempts": 445,
+      "largestTree": 13,
+      "name": "binding-worker-return",
+      "reads": 12000,
+      "seconds": 0.38091958333336606,
+      "seq": 5,
+      "time": 1789358281.112636
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "binding-return",
+      "seq": 6,
+      "time": 1789358281.112702
+    },
+    {
+      "generation": 2,
+      "name": "watch-stopped",
+      "seq": 7,
+      "time": 1789358281.1236382
+    }
+  ],
+  "wronglyReady": false
+}

@@ -1,0 +1,394 @@
+{
+  "subject": "custom-native-source-binding-k133",
+  "identities": {
+    "docs/research/custom-native-source-binding.md": {
+      "sha256": "0dedc421255433bd87ece89de9d020bce5bf4aa588118ceed39d89b99985652e",
+      "bytes": 14439
+    },
+    "docs/research/custom-source-binding-evidence/BindingObservation.swift": {
+      "sha256": "46af4eef5201f12462ee8be7614a529ec979a593570bca0883181f30d0c52021",
+      "bytes": 3840
+    },
+    "docs/research/custom-source-binding-evidence/BindingWire.swift": {
+      "sha256": "8e9df31d653fd27acd02d6e52fa0b0e93090a30974d26d31115177e6855b818f",
+      "bytes": 5442
+    },
+    "docs/research/custom-source-binding-evidence/FocusExperiment-before-arbitration.swift.txt": {
+      "sha256": "42b7d122ea352c4ccab7d71b5b970c94aeb39d8f13cc5bb889482983853ec57b",
+      "bytes": 19344
+    },
+    "docs/research/custom-source-binding-evidence/FocusExperiment.swift": {
+      "sha256": "236be1cbb22007777e6842e105594d5831344b4d8c43d3d74a7a3a37f3812940",
+      "bytes": 19969
+    },
+    "docs/research/custom-source-binding-evidence/WireChecks.swift": {
+      "sha256": "9f2b0ebec93039513d8302fe859f6eba1850421d4ba709f6b0d126b6ba4eab90",
+      "bytes": 2486
+    },
+    "docs/research/custom-source-binding-evidence/actions.jsonl": {
+      "sha256": "5ed45dcdc70424ef854bcc7866afcc02602387a588af691bedd24e5e1c326f5a",
+      "bytes": 531299
+    },
+    "docs/research/custom-source-binding-evidence/archives.json": {
+      "sha256": "300f48b82cd26770010470748f5f1cccef4e9dcec9c60007efbaf4d11b65490e",
+      "bytes": 284
+    },
+    "docs/research/custom-source-binding-evidence/assemble.mjs": {
+      "sha256": "ae58637604c2a4d7767891e92b820940d856fc11bf5f21e1bfedf961999a5a0f",
+      "bytes": 2451
+    },
+    "docs/research/custom-source-binding-evidence/assembly.json": {
+      "sha256": "c4b2415d02feeb3ef8dbe04de43bdd8622d4d8aeb95649df913330e5063416e3",
+      "bytes": 71790
+    },
+    "docs/research/custom-source-binding-evidence/binary-identity.json": {
+      "sha256": "3bdaab7909bb96c1f2c6012cf6629e518c64349a88435a843d3a255361b1e07a",
+      "bytes": 1130
+    },
+    "docs/research/custom-source-binding-evidence/binary-identity.mjs": {
+      "sha256": "dea7924669b57d24097e64828180b764ea51bc12f331b35c93c27725cdb5f1f3",
+      "bytes": 2805
+    },
+    "docs/research/custom-source-binding-evidence/build.mjs": {
+      "sha256": "a6055df6188f7716df0db39cac88be342d41dbede3f76b06a4277ff086a7bff3",
+      "bytes": 3906
+    },
+    "docs/research/custom-source-binding-evidence/cohort-app-drain.json": {
+      "sha256": "c9cd5cb03e31003be7f0423933d283d31769f862448dabcd33104bad89e53006",
+      "bytes": 509434
+    },
+    "docs/research/custom-source-binding-evidence/cohort-before-window-wait.mjs.txt": {
+      "sha256": "bc85e57daced8a4a0fdecdcda2de7e2f64be66b3fec5bb81b01caf208b8edd3a",
+      "bytes": 10988
+    },
+    "docs/research/custom-source-binding-evidence/cohort-close.json": {
+      "sha256": "c43027ef99a0a338b6a666e772b1e2daf7a0607e03f7c0f38e25d85e5a48ee21",
+      "bytes": 385635
+    },
+    "docs/research/custom-source-binding-evidence/cohort-dispose.json": {
+      "sha256": "80d666ac2a6f4863910d10d8480396519c25b2d7146e0fc8e91a4d6580de39ec",
+      "bytes": 506348
+    },
+    "docs/research/custom-source-binding-evidence/cohort-hidden-marker.json": {
+      "sha256": "79024dd644ebb4051e1d78feab51612adeaa1d74ea3ee541445a00ecf119b56a",
+      "bytes": 389972
+    },
+    "docs/research/custom-source-binding-evidence/cohort-invalid-frame.json": {
+      "sha256": "1581a5e4fac961b4c5b68ba9f6afaa2274cbc2d68b12dd5fe2fde0dae6dce8cf",
+      "bytes": 400390
+    },
+    "docs/research/custom-source-binding-evidence/cohort-missing-marker.json": {
+      "sha256": "6fee4e39f39310769fc76c8d647074e9ff7592a04ea076fd6ffda9950d4f6737",
+      "bytes": 395206
+    },
+    "docs/research/custom-source-binding-evidence/cohort-other-peer.json": {
+      "sha256": "ddc27bfe4d2cd75f8b60778be5e14b1d85da388c9f48f8a795157c106150748f",
+      "bytes": 427942
+    },
+    "docs/research/custom-source-binding-evidence/cohort-positive-after-replacement.json": {
+      "sha256": "0d79b05430af599939c06143370ded2d5e6018d27b6be8448d580b24eec77fa6",
+      "bytes": 445572
+    },
+    "docs/research/custom-source-binding-evidence/cohort-positive-final.json": {
+      "sha256": "9d81ca219de714b4c87af1e392d2da422103af18d6dae68b50342dc891a403c8",
+      "bytes": 460943
+    },
+    "docs/research/custom-source-binding-evidence/cohort-positive-replacement-start.json": {
+      "sha256": "902e399f32d89bc448d60e17491cfe44b13e284c334ae5fe528c42ee4b6631cc",
+      "bytes": 431475
+    },
+    "docs/research/custom-source-binding-evidence/cohort-positive-second.json": {
+      "sha256": "622ae7cecc25054b8bd8a557e994ccd12950e0e99b740d14a2f29f4f15d470ee",
+      "bytes": 404930
+    },
+    "docs/research/custom-source-binding-evidence/cohort-positive-window.json": {
+      "sha256": "3658961b3be842addec8a7b4682b111a64d1d7a6a29d4ed0f86f756aaa1ad01e",
+      "bytes": 415441
+    },
+    "docs/research/custom-source-binding-evidence/cohort-positive.json": {
+      "sha256": "44f372a89ab070e8f520931eec5495f0ce2285f84fbd3930eaf22c7f49c4f218",
+      "bytes": 383270
+    },
+    "docs/research/custom-source-binding-evidence/cohort-replacement.json": {
+      "sha256": "31d24bbc30ceafe90cf46f305ad15fad544946bb80bff1c371813d43601f6197",
+      "bytes": 460400
+    },
+    "docs/research/custom-source-binding-evidence/cohort-stale-cookie.json": {
+      "sha256": "abb77c6f88d4adb0a1127b30fa9cc24f3a0c76934b0b4de18760977d31ff4278",
+      "bytes": 420156
+    },
+    "docs/research/custom-source-binding-evidence/cohort-stale-peer.json": {
+      "sha256": "304601f87848cd278ca4c4074b4f1b4ad758c2f9c6740a8d610288d0d35b15f8",
+      "bytes": 441946
+    },
+    "docs/research/custom-source-binding-evidence/cohort-unfocused.json": {
+      "sha256": "990decd23b50f4fe1374bb143e09895f1a502341d6239cab211e1ea71ed4c887",
+      "bytes": 457250
+    },
+    "docs/research/custom-source-binding-evidence/cohort-window-change.json": {
+      "sha256": "7f9b2626cefd5b69c68d0fa0e4755e8cf383d79d61a6777014ae58271c913e91",
+      "bytes": 440577
+    },
+    "docs/research/custom-source-binding-evidence/cohort-wrong-admission.json": {
+      "sha256": "36d91b065f84976bff42d6f35a8c8537c7778d14e3de61fb726299fdf40729bb",
+      "bytes": 410395
+    },
+    "docs/research/custom-source-binding-evidence/cohort.mjs": {
+      "sha256": "427601d420b16f10922e3a1942afd300e3cac00abba86763f2c2ce0cd4f75a22",
+      "bytes": 11853
+    },
+    "docs/research/custom-source-binding-evidence/companion-build.json": {
+      "sha256": "7aed3d5ec0f0645e373627af52033b3f3379e9d2c93db528335e872ebbd74603",
+      "bytes": 4624
+    },
+    "docs/research/custom-source-binding-evidence/companion-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "docs/research/custom-source-binding-evidence/companion.mjs": {
+      "sha256": "1378a3df7243430369bac3021eb92b7becb3c870b51b243ac4b4a06494cdd769",
+      "bytes": 2393
+    },
+    "docs/research/custom-source-binding-evidence/config.scm": {
+      "sha256": "cbd5f0c9f7762f1cb4c9dcad52260edf4f791ba7d52840a744e145efcd8bfd7a",
+      "bytes": 1094
+    },
+    "docs/research/custom-source-binding-evidence/control.mjs": {
+      "sha256": "891a2d0398131d58791cad09ca5630c3c4f16cc75eb475dd9bea59597b687498",
+      "bytes": 2425
+    },
+    "docs/research/custom-source-binding-evidence/drive.mjs": {
+      "sha256": "fbcc8db079b27348117e23d6dd4d74531e9a259426bd82828aa3eb7ed14ace5f",
+      "bytes": 1230
+    },
+    "docs/research/custom-source-binding-evidence/environment.json": {
+      "sha256": "e2772184293fe69d218b3f7d4efa8d0a4a9b9491e00e522d48c696388ebc659a",
+      "bytes": 467
+    },
+    "docs/research/custom-source-binding-evidence/excluded-cold-tree.json": {
+      "sha256": "951d3542c5ad03ea56706f1b62c23bab6ac514e659fbcb630d102ef8bfc711ac",
+      "bytes": 378870
+    },
+    "docs/research/custom-source-binding-evidence/excluded-window-startup.json": {
+      "sha256": "0c2f942523f24786aaee4a8d4173ab00f3c2eef76ea776683359e917d1b1c2a0",
+      "bytes": 437570
+    },
+    "docs/research/custom-source-binding-evidence/exploratory-missing.json": {
+      "sha256": "4356611e3609a8428ea802e572cfafcef12f72a432f242badae6ffde69a3c467",
+      "bytes": 4049
+    },
+    "docs/research/custom-source-binding-evidence/exploratory-positive.json": {
+      "sha256": "4e466102c9db5a2e25403821b511f7a807b4351f3eb95d186a1742561c608eae",
+      "bytes": 2977
+    },
+    "docs/research/custom-source-binding-evidence/final-before-identity.txt": {
+      "sha256": "cb43942da903ae59423cd06a25cff91458ab4f525275881a2542b84e566392ba",
+      "bytes": 570279
+    },
+    "docs/research/custom-source-binding-evidence/final-build.json": {
+      "sha256": "46fca8b3d0775922ba675539cab9313fdc0244191f7dd2f4a58b1867693da024",
+      "bytes": 743930
+    },
+    "docs/research/custom-source-binding-evidence/final-build.log": {
+      "sha256": "b49a07e5c5c858d78b99f5a929822a88828d2c667cf85f453c71f60ff830b8f1",
+      "bytes": 483
+    },
+    "docs/research/custom-source-binding-evidence/graph-coverage.json": {
+      "sha256": "d34baaf45be0d39b156ac71e231aaa445d680fda8bde5bf5aeaf96ba58ab5105",
+      "bytes": 36847
+    },
+    "docs/research/custom-source-binding-evidence/identity.mjs": {
+      "sha256": "0f01759f35b6101c1b1f6bf881ed949c456e473656983f2091bc67126db0a317",
+      "bytes": 1571
+    },
+    "docs/research/custom-source-binding-evidence/overlay-check.mjs": {
+      "sha256": "7d70d0cf277d72e06b7657df19258983a649462501a4a5a1d864fffd30d2b06b",
+      "bytes": 2492
+    },
+    "docs/research/custom-source-binding-evidence/overlay.json": {
+      "sha256": "b38690d8a3d5ec1686f0d711b421034ccb910590a04886b6384dd41e9c2e97fc",
+      "bytes": 459143
+    },
+    "docs/research/custom-source-binding-evidence/overlay.png": {
+      "sha256": "5439d466c0b375a3d1cc14f9a56b7bd51dabbba06851ff5d3f80ef528dd17f97",
+      "bytes": 224855
+    },
+    "docs/research/custom-source-binding-evidence/peer.ts": {
+      "sha256": "8c271e63faedeffa42fb52e2e46ff8e8cb0da473ca508ca5b47b2fe5b9312a24",
+      "bytes": 2594
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration-build.json": {
+      "sha256": "c239627f31dc5ff72033e2c126a72163839a2f7fff304b4f34da8a82573d87b2",
+      "bytes": 743930
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-app-drain.json": {
+      "sha256": "621e591bc0d26fa7a6d95a654da2887bf37ec6cc38ca1394b96009449079cf7d",
+      "bytes": 543049
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-close.json": {
+      "sha256": "5156e6627796bfab81342faa1f05ddbf4935e3f14bb523a36d6b6f029e265304",
+      "bytes": 384879
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-hidden-marker.json": {
+      "sha256": "5f3cd6176b41be1eb769149536e9f246fea6a3590c5397cca86da1f2758adbc1",
+      "bytes": 430147
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-invalid-frame.json": {
+      "sha256": "4e7620f294a0fb84f8f64cf2a3c885e6398f7b1b9bf19cecdeb6943469f148e6",
+      "bytes": 425391
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-missing-marker.json": {
+      "sha256": "521df2e75ac0e429ead2836511d60974879e1c4b76b0f6f508096f00bff0839c",
+      "bytes": 434946
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-other-peer.json": {
+      "sha256": "d4a7b803c98c4843c750c40dec8fe5b053ef7e84c6214dd60c1a303dceb5d29b",
+      "bytes": 461047
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-positive-after-replacement.json": {
+      "sha256": "3d896f0f99d5612bcb5c8f31c0c219f86ba19b0a39a70f0aa530dd4aa0411c18",
+      "bytes": 492308
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-positive-final.json": {
+      "sha256": "02a50ac0da1ce05fa13501065d6406ae8087f57b280aad6b9380c6bcee9cd324",
+      "bytes": 439380
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-positive-replacement-start.json": {
+      "sha256": "b896c9e53a32c13cd3ce6e163ae39cd40f280d1e8121e7dbb0726d2a986f0c81",
+      "bytes": 479132
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-positive-second.json": {
+      "sha256": "9ea0c2802240482a9e86cf388ac11e8facdd1b2b1ccffe7ee23cee99a1916a5b",
+      "bytes": 464439
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-positive-window.json": {
+      "sha256": "507d03cdb6e708a71536f2ce558196fca359197055a70cf934a5a02dc192866d",
+      "bytes": 449942
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-positive.json": {
+      "sha256": "8fb7ac7f0e9d4e8fea7d4dca65bfbc3d90d2f1f22d21a779ed3b8b26286e288c",
+      "bytes": 382508
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-replacement.json": {
+      "sha256": "565131da5f8cf1758b1b09ded26c261dc9ae3845460f116670aa1b2310a106e4",
+      "bytes": 525138
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-stale-cookie.json": {
+      "sha256": "5a5241ec95db0d606268d68c789946cc4646005493c6d2077bec4cbc0e632f09",
+      "bytes": 432021
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-stale-peer.json": {
+      "sha256": "1e6d82d9c04c719b32bcb3f3bacad03a5b76511104c3fa4ff7612000c67ca0a7",
+      "bytes": 488833
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-window-change.json": {
+      "sha256": "00703d22f2215a417a267f51ae124b0ca74a37f3d8b8bc5e40b1a7395ec10898",
+      "bytes": 486657
+    },
+    "docs/research/custom-source-binding-evidence/pre-arbitration/cohort-wrong-admission.json": {
+      "sha256": "9f52fd7d8fd0556d3b4ecbe7d41e4c1b69a1edea7b98e8868368fd29a7a71843",
+      "bytes": 444875
+    },
+    "docs/research/custom-source-binding-evidence/pre-review-build.json": {
+      "sha256": "f19c4188dc5ad568f7225d4d340ade41ff9d58c6de59ef60592e7840a1d94b52",
+      "bytes": 743930
+    },
+    "docs/research/custom-source-binding-evidence/probe.swift": {
+      "sha256": "1f7dab3be2b561b79d864e2c07e01878e640aca5d9dd64d3dc0ff5c49b97ef58",
+      "bytes": 1028
+    },
+    "docs/research/custom-source-binding-evidence/qualified-after-identity.txt": {
+      "sha256": "5308aae2c08f42fbe4f5aaba2a8c0c6de9d341e8c9e2b1e6b6ab3eab0bca93ef",
+      "bytes": 570279
+    },
+    "docs/research/custom-source-binding-evidence/qualified-before-identity.txt": {
+      "sha256": "5308aae2c08f42fbe4f5aaba2a8c0c6de9d341e8c9e2b1e6b6ab3eab0bca93ef",
+      "bytes": 570279
+    },
+    "docs/research/custom-source-binding-evidence/qualified-binary-identity.json": {
+      "sha256": "70e0e65d2384af993dea000475c88d6d76428a464ea97bf4b36be2bddb23d39b",
+      "bytes": 1130
+    },
+    "docs/research/custom-source-binding-evidence/qualified-cold-tree-refusal.json": {
+      "sha256": "f634677232a45f67be18b19ba3b4ef70c69dc675f1e623def0b663099961daa9",
+      "bytes": 379437
+    },
+    "docs/research/custom-source-binding-evidence/qualified-wire.json": {
+      "sha256": "31c40a0eb9b0978666eac8c80378043ef0f081580eb681f43240b751fd83e33d",
+      "bytes": 504
+    },
+    "docs/research/custom-source-binding-evidence/readiness-before.swift.txt": {
+      "sha256": "3ea3d143a5a7165c2928629cd44fe3a0479e9a1b7564a3874cf91630019fe7f9",
+      "bytes": 18844
+    },
+    "docs/research/custom-source-binding-evidence/readiness-red-exposed.json": {
+      "sha256": "1b6b235eb35e03380332c5f693ffa165281049d2c7df0d4ec1a3d9c6926d734b",
+      "bytes": 6856
+    },
+    "docs/research/custom-source-binding-evidence/readiness-red-verification.json": {
+      "sha256": "d2f4b3f82bfb27459ddc5897ce060390a953e76d3fa3dc38777da3087ca2a0d4",
+      "bytes": 135
+    },
+    "docs/research/custom-source-binding-evidence/readiness-red.json": {
+      "sha256": "85bccd8cda2b63dd21e7c8392d528983ab7fa546ef1bab3359c9ee486a230f1b",
+      "bytes": 3343
+    },
+    "docs/research/custom-source-binding-evidence/redeploy.mjs": {
+      "sha256": "fb2612919e5f3b15d62243fdf5d0f4be3ebda000a089fe039bf9846fa7643aad",
+      "bytes": 1222
+    },
+    "docs/research/custom-source-binding-evidence/resumed-actions.jsonl": {
+      "sha256": "6f9033b0a51084da9d4e83267474a2e0eececccecdb82e4265a320f6e39c1c8e",
+      "bytes": 1039796
+    },
+    "docs/research/custom-source-binding-evidence/resumed-after-identity.txt": {
+      "sha256": "b875a7a002d21ada347abe4c25ca69fdfb2c59adb8eb3730461e24f3283c8033",
+      "bytes": 570279
+    },
+    "docs/research/custom-source-binding-evidence/resumed-before-identity.txt": {
+      "sha256": "b875a7a002d21ada347abe4c25ca69fdfb2c59adb8eb3730461e24f3283c8033",
+      "bytes": 570279
+    },
+    "docs/research/custom-source-binding-evidence/setup.mjs": {
+      "sha256": "19377746dc60bc4b6c52144237eb1929397d46dc80aec668571904d5f31697e2",
+      "bytes": 1892
+    },
+    "docs/research/custom-source-binding-evidence/unfocused-acquisition.json": {
+      "sha256": "010e1722702d4a988ee2e664d2af2855de790773164c125a1b81f006189ca8f2",
+      "bytes": 64353
+    },
+    "docs/research/custom-source-binding-evidence/verification.json": {
+      "sha256": "9cac45b864c76f8366f1f3add970a345481b8bf30895d5150ac426d597f06872",
+      "bytes": 608
+    },
+    "docs/research/custom-source-binding-evidence/verify.mjs": {
+      "sha256": "b0e9ce3693d4bbdce7f788604bf0ed807081466261cc12e6b707650349393a04",
+      "bytes": 5659
+    },
+    "docs/research/custom-source-binding-evidence/vm-start.json": {
+      "sha256": "197c72567e4b9e29e90e0acecbf29b79d34d98d450b7c629f44f9720f798cce6",
+      "bytes": 258
+    },
+    "docs/research/custom-source-binding-evidence/vm-stop.json": {
+      "sha256": "fdc00ce02eee7d977c3fefd9a2d2c008362c1ad1334873403f90779bbe09951e",
+      "bytes": 101
+    },
+    "docs/research/custom-source-binding-evidence/wire-final.json": {
+      "sha256": "fbc371dcc4e46f9471f1b457322f226655f361a3407ca4b192558095eae94d45",
+      "bytes": 417
+    },
+    "docs/research/custom-source-binding-evidence/wire-red.json": {
+      "sha256": "f80b35d39eb7a286f8f1619cc767a04d90d7362a1b46f07e1da04c796c0c76b1",
+      "bytes": 519
+    },
+    "docs/specs/vscode-native-editor-transaction.md": {
+      "sha256": "4fa1b9b0c9e70686dab493a51b386d232e6c4a456fa52ab48f7707994701c6cd",
+      "bytes": 18932
+    }
+  },
+  "toolchain": {
+    "swift": "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0",
+    "node": "v26.8.2",
+    "sw_vers": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83"
+  }
+}

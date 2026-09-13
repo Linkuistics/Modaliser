@@ -1,0 +1,26 @@
+[
+  {
+    "name": "quiet",
+    "status": 0,
+    "stdout": "PASS quiet\n",
+    "stderr": ""
+  },
+  {
+    "name": "buffered-fragment",
+    "status": 1,
+    "stdout": "FAIL failed(\"buffered-fragment: expected refusal=true, observed false\")\n",
+    "stderr": ""
+  },
+  {
+    "name": "later-fragment",
+    "status": 1,
+    "stdout": "FAIL failed(\"later-fragment: expected refusal=true, observed false\")\n",
+    "stderr": ""
+  },
+  {
+    "name": "eof",
+    "status": 0,
+    "stdout": "PASS eof\n",
+    "stderr": ""
+  }
+]

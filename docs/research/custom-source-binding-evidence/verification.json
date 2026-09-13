@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "trials": [
+    "positive",
+    "close",
+    "hidden-marker",
+    "missing-marker",
+    "invalid-frame",
+    "positive-second",
+    "wrong-admission",
+    "positive-window",
+    "window-change",
+    "other-peer",
+    "positive-replacement-start",
+    "replacement",
+    "stale-peer",
+    "positive-after-replacement",
+    "stale-cookie",
+    "app-drain",
+    "unfocused",
+    "positive-final",
+    "dispose"
+  ],
+  "overlay": true,
+  "localInputs": 2466,
+  "guestInputs": 3111,
+  "nativeRedRejected": true,
+  "transientReadinessMutationRejected": true,
+  "currentInputsChecked": true
+}

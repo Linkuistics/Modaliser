@@ -1,0 +1,173 @@
+{
+  "peer": "/Users/admin/.config/modaliser/vscode/vs-mtzx1zar-p5-jh01.sock",
+  "before": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 993,
+        "seq": 1,
+        "time": 1789310223.9433808,
+        "trusted": true
+      }
+    ],
+    "focus": {},
+    "lastSequence": 1,
+    "queued": false,
+    "ready": false,
+    "retained": 0
+  },
+  "after": {
+    "bindingRunning": false,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mtzx1zar-p5-jh01.sock",
+    "command": "30ed7e89-53d1-4e65-ac8c-2ed64d94c791",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 993,
+        "seq": 1,
+        "time": 1789310223.9433808,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 884,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789310297.203609
+      },
+      {
+        "id": "30ed7e89-53d1-4e65-ac8c-2ed64d94c791",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789310297.2036262
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mtzx1zar-p5-jh01.sock",
+        "reason": "refused(\"native-observation-bound\")",
+        "seq": 4,
+        "time": 1789310297.984455
+      },
+      {
+        "attempts": 445,
+        "largestTree": 13,
+        "name": "binding-worker-return",
+        "reads": 12000,
+        "seconds": 0.7808145833332674,
+        "seq": 5,
+        "time": 1789310297.984484
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 6,
+        "time": 1789310297.984565
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 7,
+        "time": 1789310297.995304
+      }
+    ],
+    "focus": {
+      "pid": 884,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 7,
+    "queued": false,
+    "ready": false,
+    "retained": 0
+  },
+  "admitted": {
+    "bindingRunning": false,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mtzx1zar-p5-jh01.sock",
+    "command": "35ae335f-f56a-48c6-95ff-b834a6bf27fd",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 993,
+        "seq": 1,
+        "time": 1789310223.9433808,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 884,
+        "registered": 0,
+        "seq": 2,
+        "time": 1789310297.203609
+      },
+      {
+        "id": "30ed7e89-53d1-4e65-ac8c-2ed64d94c791",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789310297.2036262
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mtzx1zar-p5-jh01.sock",
+        "reason": "refused(\"native-observation-bound\")",
+        "seq": 4,
+        "time": 1789310297.984455
+      },
+      {
+        "attempts": 445,
+        "largestTree": 13,
+        "name": "binding-worker-return",
+        "reads": 12000,
+        "seconds": 0.7808145833332674,
+        "seq": 5,
+        "time": 1789310297.984484
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 6,
+        "time": 1789310297.984565
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 7,
+        "time": 1789310297.995304
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 8,
+        "time": 1789310298.09656,
+        "token": 90
+      },
+      {
+        "id": "35ae335f-f56a-48c6-95ff-b834a6bf27fd",
+        "name": "command-return",
+        "seq": 9,
+        "time": 1789310298.096562
+      }
+    ],
+    "focus": {
+      "pid": 884,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 9,
+    "queued": false,
+    "ready": false,
+    "retained": 0
+  }
+}
