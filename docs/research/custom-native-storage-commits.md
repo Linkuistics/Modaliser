@@ -1,6 +1,11 @@
 # Native editor storage commit experiment
 
-The [candidate storage design](../specs/vscode-native-editor-storage.md) uses one
+This is retained evidence for the rejected crash-recovery proposal.
+Its recovery prerequisites no longer bind the editor handoff; see
+[Editor actions use live state](../adr/editor-actions-use-live-state.md).
+Frozen reports record the earlier subjects and contract, not current acceptance.
+
+The [candidate storage design](rejected-native-editor-storage.md) uses one
 bounded image transaction for every record, role and capacity transition. This
 experiment tests that mechanism on temporary SQLite files. It is a design
 artifact, not a production runtime or a custom-image keyboard acceptance result.

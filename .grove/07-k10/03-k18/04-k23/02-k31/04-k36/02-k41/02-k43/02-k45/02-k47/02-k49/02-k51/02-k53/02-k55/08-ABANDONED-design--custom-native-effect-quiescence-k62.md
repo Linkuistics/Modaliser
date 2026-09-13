@@ -80,3 +80,13 @@ certificate. Cover the owner dying before it can use that witness, and uncertain
 Complete persistence retaining Armed or the accounted disposition. Coordinate
 k83's user-visible global blockage/recovery cost; no new storage/native evidence
 or permanent-refusal waiver is supplied by integration.
+
+## Human scope decision
+
+The human removed crash recovery from Modaliser during k91: "We don't need any
+crash recovery for modaliser - that is way over-engineered!" The recovery work
+and completion requirements above are withdrawn, not outstanding obligations
+to recreate. This branch closes by abandonment of unfinished work. Completed
+experiments remain historical evidence; no recovery design is adopted. The
+remaining live handoff and normal-operation checks stay in
+custom-native-transaction-overlay-k57 under k55.

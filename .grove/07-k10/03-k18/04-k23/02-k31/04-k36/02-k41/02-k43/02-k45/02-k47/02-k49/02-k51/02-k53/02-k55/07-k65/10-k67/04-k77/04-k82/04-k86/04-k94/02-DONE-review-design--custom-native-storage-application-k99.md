@@ -42,10 +42,10 @@ Findings only; no artifact was changed. Ordered by severity.
 
 1. **Design — the serialized PID has no reader, and it is the field the note's
    own rationale rejects.** The binding stores executor, ordinal and PID
-   (`docs/specs/vscode-native-editor-storage.md:163-169`;
+   (`docs/research/rejected-native-editor-storage.md:163-169`;
    `docs/research/custom-native-storage-encoding-evidence/format_model.py:113-127`).
    Live equality compares the *retained* observation's PID (`format_model.py:185`;
-   `docs/specs/vscode-native-editor-transaction.md:851-853`), never the stored
+   `docs/research/rejected-native-editor-transaction.md:851-853`), never the stored
    copy, and executor plus ordinal already identify a capture because an
    ordinal is never reused inside an executor (`storage.md:176`). The only code
    that reads the stored PID is the cross-record "one executor/ordinal pair, one

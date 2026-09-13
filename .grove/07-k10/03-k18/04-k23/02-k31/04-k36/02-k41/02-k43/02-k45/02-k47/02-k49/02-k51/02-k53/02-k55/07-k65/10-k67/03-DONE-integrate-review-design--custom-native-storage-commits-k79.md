@@ -11,7 +11,7 @@ custom-native-storage-repair-k77 consumes the mechanism.
 
 ## Context
 Read the findings from the review leaf's own commit; they are anchored to
-`docs/specs/vscode-native-editor-storage.md` and
+`docs/research/rejected-native-editor-storage.md` and
 `docs/research/custom-native-storage-commit-evidence/*` at `ca8a23b1`, which
 no later change has touched. The producer's decisions are in
 custom-native-storage-commits-k76 and the k67 brief; the prior chain is

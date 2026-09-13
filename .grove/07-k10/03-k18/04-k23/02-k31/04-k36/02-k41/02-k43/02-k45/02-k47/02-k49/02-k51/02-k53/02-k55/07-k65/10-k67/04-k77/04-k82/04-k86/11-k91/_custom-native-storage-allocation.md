@@ -1,4 +1,4 @@
-# custom-native-storage-allocation-k91
+# custom-native-storage-allocation-k91 — brief
 
 
 ## Goal
@@ -111,3 +111,36 @@ actual adapter acceptance for other commit faults, ERROR-state cleanup and
 resolution classification. k87 keeps binding/registration/profile checks; k83
 keeps acceptable-volume evidence and usable recovery for failed or unknown
 profiles. No power-loss or production-adapter proof is inferred.
+
+## Decisions (running log)
+
+- Adopt k91 with an empty jj working copy after k112. Verify-tier graph startup
+  refuses the incompatible active generation; no project, generation or coverage
+  is established. Use bounded source reads without stopping other sessions.
+- Journal admission/growth and complete native/host memory accounting require
+  different instruments. Decompose at that seam: establish the finite journal
+  envelope, admitted file/statement surface and failure preservation first;
+  retain SQLite workspace, representations, all original/current-seal pairs,
+  receipts/frames/notifications and descriptor lifetimes in a subsequent design
+  child. Each producer needs review before consumption. Every original k91 and
+  k86 completion condition remains; neither a file cap nor measured peak alone
+  establishes total allocations. No runtime adoption or implementation planning.
+
+## Decomposition
+
+custom-native-storage-journal-k113 supplies the journal admission/growth and
+closed I/O-surface design with native temporary-file controls and a required
+same-stem review. custom-native-storage-memory-k114 retains the complete
+SQLite/host allocation and lifetime accounting, with its own required review.
+The subtree must satisfy this whole charter and k86's original charter before
+k87 consumes it. No node closes when journal evidence alone is delivered.
+
+## Human scope decision
+
+The human removed crash recovery from Modaliser during k91: "We don't need any
+crash recovery for modaliser - that is way over-engineered!" The recovery work
+and completion requirements above are withdrawn, not outstanding obligations
+to recreate. This branch closes by abandonment of unfinished work. Completed
+experiments remain historical evidence; no recovery design is adopted. The
+remaining live handoff and normal-operation checks stay in
+custom-native-transaction-overlay-k57 under k55.

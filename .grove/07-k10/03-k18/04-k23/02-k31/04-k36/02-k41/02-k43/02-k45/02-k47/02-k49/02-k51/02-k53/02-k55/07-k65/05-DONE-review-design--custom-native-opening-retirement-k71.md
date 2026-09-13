@@ -60,7 +60,7 @@ explicit producer mandate; do not add a competing in-session reviewer or fixes.
 
 ## Findings
 
-Line numbers are `docs/specs/vscode-native-editor-transaction.md` at
+Line numbers are `docs/research/rejected-native-editor-transaction.md` at
 `ffe9c912` unless another file is named; model files are under
 `docs/specs/models/` at the same change. Ordered most severe first.
 

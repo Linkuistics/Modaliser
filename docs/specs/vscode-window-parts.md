@@ -290,73 +290,14 @@ authorized Code installation could behave differently; this design does not add
 that permission requirement. The demonstrated overlay hook runs before sending
 the selection notification and performs no focus action. It is not a completion
 handoff, and neither that hook nor its diagnostic files become the transport.
-The [native transaction design](vscode-native-editor-transaction.md) specifies
-an asynchronous dialog, in-process native executor and terminal-only settlement
-replay for an isolated experiment. Native admission releases after durable local
-retirement, independently of the companion's acknowledgement; command draining
-and bounded replay remain per-peer. Its
-[review prerequisites](vscode-native-editor-transaction.md#review-prerequisites)
-require reviewed completion dispositions for live writes (including success,
-late confirmation and cancellation after arming), recovery after death/errors,
-and physical command effects across peer replacement. Neither native write may
-be used in the automatic-overlay experiment before that evidence lands. The
-candidate now defines a socket-bound peer-process witness and a bounded local
-terminal sweep before capacity refusal, with separate
-[headless controls](../research/custom-native-peer-retirement.md).
-Its [identity opening](vscode-native-editor-transaction.md#dialog-and-recovery-surface)
-has explicit phase/refusal rules and independent deadlines on both sides,
-within the active/waiting two-stream limit. The candidate still requires
-actual-runtime binding and surviving-window extension-host reload checks,
-owned by custom-native-transaction-overlay-k57.
-The [opening retirement contract](vscode-native-editor-transaction.md#opening-retirement)
-defines local durable retirement without a wire receipt when attachment cannot
-escape, including reservation completion after expiry and uncertain begin.
-A live no-send witness is distinct from a successor's valid partial-record
-evidence within established boot/durability scope; an earlier-boot Partial
-requires power-loss ordering proof. The candidate now persists Active/Waiter
-admission and atomic promotion: Full Waiter recovers locally, while Full Active
-uses receipt recovery after a crash. Its bounded receiver retains exact
-unattached-retired descriptors and accepts their first matching executor-lost
-receipt. Later openings carry retained-tuple snapshots and ordered tickets so
-they cannot evict an unresolved receipt. A separate composed admission/receiver
-abstraction contests these cases; the original opening slice remains narrower.
-Concrete storage/runtime checks remain required. First-use/corrupt-storage
-recovery remains unresolved.
-The [intact-store persistence candidate](vscode-native-editor-storage.md) now
-defines bounded SQLite image commits and same-boot interruption handling.
-Its live resolver preserves the original operation's outcome across repeated
-seal failures and holds unresolved deletion capacity until publication.
-Resolution never supplies native completion: a committed-but-unreported Arm
-stays cancelled and Armed, blocking participating sends until a justified
-disposition exists. The storage/native recovery work must resolve that cost.
-Its [temporary-storage controls](../research/custom-native-storage-commits.md)
-do not establish cross-boot release, runtime exclusion or recovery of lost data.
-Separate [native join controls](../research/custom-native-storage-join.md)
-distinguish SQLite destruction from close-v2 success and show that a seal cannot
-exclude future old-worker writes. Actual runtime/callback exclusion and enrolled
-storage publication remain prerequisites.
-The [fixed storage format](vscode-native-editor-storage.md#fixed-format) now has
-separate codec and temporary-file validation controls. Its evidence tags grant
-no native completion or enrollment authority, and peak journal/allocation
-bounds remain unresolved before the format can be published.
-Receipt decoding now yields a typed value independently of host phase; a separate
-two-descriptor/one-history companion fixture exercises admission and command
-ownership. First receipts and late command drains preserve newer ticketed
-history. The completed application/cache/receipt semantics still require review;
-these bounded controls do not establish the actual companion or native handoff.
-Routine boot rollover remains an explicit startup prerequisite, distinct from
-damaged-store repair; even an empty earlier-boot store is refused by the current
-experiment. Previous-boot receipts still need justified discharge.
-The sweep assumes valid durable records and cannot repair missing obligations.
-The candidate specifies unarmed/terminal-record recovery,
-owned accessibility preparation and concrete inert runtime contracts; it does
-not claim those remaining evidence questions are solved. Its companion activation retains
-the worker across outstanding
-native work, including uncertain delivery. Cancellation cannot retract an
-already-issued setter or synchronously revoke a permit in another process.
-That candidate and its ownership model do not establish automatic keyboard
-delivery or adopt a shipping wire method. The exchange and native effect remain
-to be established together through the actual overlay.
+The [live native handoff](vscode-native-editor-transaction.md) connects the
+companion's activation to Modaliser's native focus action using in-memory state.
+[Crash recovery is outside the design](../adr/editor-actions-use-live-state.md).
+There is no executor store, durable reservation, replay history, boot recovery
+or storage-repair prerequisite. A later explicit selection starts fresh from
+current editor state. The earlier recovery candidates are retained as research.
+The remaining experiment must establish automatic keyboard delivery and normal
+live ownership, cancellation and stale-callback behavior together.
 
 Any subsequent handoff stays inside the existing bounded editor-activation
 operation. It must carry the original peer/group/slot/name through every await,
@@ -1590,60 +1531,14 @@ an agent-launched control alone does not cover that actor. The current control
 has no target resolver, native setter, terminal-start probe or Space effect,
 and supplies no image-focus acceptance or transport/lifecycle guarantee.
 
-The [transaction design](vscode-native-editor-transaction.md) adds per-peer worker
-and executor-lifecycle abstractions and an explicit runtime adoption boundary.
-Their checks exclude the identity-only opening and composition of admission,
-attachment-gated waiting and replay capacity; separate companion/runtime tests
-must cover that queue.
-They do not implement the dialog, establish native correspondence,
-measure the trial budget, prove workbench-command confinement or establish
-OS quiescence. Actual-overlay acceptance must exercise cancellation and lost
-settlement delivery as well as the image key effect. Unknown native settlement
-retains global native admission; after known native retirement, an unacknowledged
-receipt retains only its peer's replay/drain obligations. A live/provisional
-same-peer Waiter or pending promotion can separately hold the vacated admission
-position until promotion or durable waiter retirement. The single-peer admission
-model does not establish foreign-claim exclusion during that hold; concrete
-storage/runtime checks remain required. A timeout is not a successful drain.
-The dialog's phase/late-frame rules, explicit permit-wait expiry and recovery
-reply vocabulary require separate local-stream and fake-clock checks. Equal
-trial deadlines provide no end-to-end latency guarantee. The lifecycle model
-checks abstract crash/relaunch, preparation ownership, expiry, native admission
-and bounded receipt recovery. Its completion/certification events are external
-assumptions, not OS evidence. Review the design and resolve those platform
-prerequisites, including ordinary successful writes, before running the automatic
-native experiment. Review the request-time terminal sweep and kernel-bound peer
-evidence as well; resolve the separate storage-recovery design. The headless
-process/socket probe covers 24 successive exited peers with lost acknowledgements
-and conservative socket-absence handling. It does not drive an extension-host
-reload in a surviving Code window or exercise durable storage. The runtime
-experiment custom-native-transaction-overlay-k57 owns the actual host-binding
-and reload checks. The native full-table pass used only exited/reaped processes;
-mixed live/ended/unknown capacity is model evidence only. The lifecycle
-model separately checks 20 lost-receipt replacements, unknown observations and
-retention of pending native effects after peer death.
-Swift seam tests must cover shared native EOF cancellation, durable
-arming before issue and runtime uninstall joining independently of Scheme fakes.
-They must also cover both identity captures on the dialog-owned descriptor,
-the opening phase/deadline matrix, and sweep-before-selected-peer-replay
-ordering from the candidate's Validation section. Nonempty sweep deletions
-persist even with spare capacity; failure refuses the selection. The models
-abstract successful storage and do not establish those failure semantics.
-Pre-begin expiry after reservation storage completes uses the candidate's local
-retirement representation under its valid-storage assumptions; complete-tuple
-recovery cannot be presumed to cover it. The composed admission/receiver model
-adds conditional active/waiter recovery, first receipt after unattached retirement,
-retained snapshots, stale begin refusal and late command-drain/history ordering.
-Verify those rules at the storage/runtime seams, including promotion before
-attachment, acknowledgement then durable deletion, two descriptor cells,
-two streams, one retired receipt and the 16-slot store bound. The actual storage
-seam must establish tuple- and promotion-before-attachment across power loss
-before using an earlier-boot Partial or Waiter record to release admission.
-Fresh native route checks do not observe a late change to the active public
-group; command-confinement evidence must cover that surviving-window case.
-Cold-tree accessibility preparation is an owned, journaled write after the offer and
-before marker inspection; its process-wide persistence is part of the candidate
-adoption contract.
+The [live handoff contract](vscode-native-editor-transaction.md) requires the
+actual-overlay image key effect and normal-operation cancellation, supersession,
+focus loss, errors, disconnect/disposal and stale-callback checks at the existing
+activation/host seams. Retain pending live calls until they return; a timeout
+cannot report successful completion. Verify the intended native actor, target
+binding and finite observation budget. Crash/restart continuation, durable
+arming, receipts, journal durability and boot/storage repair are not acceptance
+requirements. The historical ownership/recovery models do not impose them.
 
 Exercise a terminal-panel starting focus, an already-selected tab, duplicate
 resources with `revealIfOpen` both enabled and disabled, reordered groups,
@@ -1739,8 +1634,7 @@ side because the check does.
 - [Companion installation](companion-installation.md) — the installation outcome,
   user-controlled restart, and distinction between disk state and active behavior.
 - [Native editor focus transaction](vscode-native-editor-transaction.md) — the
-  unshipped candidate, conditional restart recovery, platform prerequisites, ownership checks and
-  remaining runtime acceptance.
+  unshipped live handoff, normal-operation ownership and remaining runtime acceptance.
 - ADR-0020 — the socket transport this reuses, and why a socket is an
   integration boundary rather than a workaround.
 - ADR-0021 — no library authors a key, a label or an alphabet.

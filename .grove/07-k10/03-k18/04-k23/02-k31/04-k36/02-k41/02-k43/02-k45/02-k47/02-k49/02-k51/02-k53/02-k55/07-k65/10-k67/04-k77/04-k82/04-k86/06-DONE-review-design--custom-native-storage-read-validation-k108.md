@@ -70,7 +70,7 @@ original and recovered main digests are equal and the crashed digest differs.
 1. **Material — the deployment synchronization contract cannot be applied to
    the recovery write the reader triggers.** The spec requires DELETE-mode
    journaling, synchronous EXTRA and macOS fullfsync, "verifying the settings on
-   each connection" (`docs/specs/vscode-native-editor-storage.md:540-541`), and
+   each connection" (`docs/research/rejected-native-editor-storage.md:540-541`), and
    its decode order installs limits, begins a deferred transaction and triggers
    playback with the header read (`:432-447`). In the pinned source
    `synchronous` carries `PragFlg_NeedSchema` (the same flag the ceiling pragma

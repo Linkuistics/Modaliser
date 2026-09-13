@@ -1,7 +1,11 @@
 # Editor focus ownership checks
 
+These are retained abstractions of the rejected crash-recovery candidate,
+not requirements or acceptance gates for the live handoff. See
+[Editor actions use live state](../../adr/editor-actions-use-live-state.md).
+
 These executable abstractions accompany the
-[native transaction design](../vscode-native-editor-transaction.md).
+[native transaction design](../../research/rejected-native-editor-transaction.md).
 They check different parts of its contract; they are not a composed proof of
 the complete protocol, an implementation of its wire surface, or native focus
 acceptance.

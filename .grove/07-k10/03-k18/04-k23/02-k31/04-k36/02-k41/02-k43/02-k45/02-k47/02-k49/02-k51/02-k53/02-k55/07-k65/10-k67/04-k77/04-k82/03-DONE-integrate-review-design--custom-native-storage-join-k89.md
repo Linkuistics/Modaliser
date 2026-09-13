@@ -11,7 +11,7 @@ and custom-native-storage-publication-k87 read the join contract.
 
 ## Context
 Read the findings from the review leaf's own commit; they are anchored to
-`docs/specs/vscode-native-editor-storage.md`,
+`docs/research/rejected-native-editor-storage.md`,
 `docs/research/custom-native-storage-join.md`, `CONTEXT.md` and
 `docs/research/custom-native-storage-join-evidence/*` at `32419a33`, which
 no later change has touched. The producer's decisions are in

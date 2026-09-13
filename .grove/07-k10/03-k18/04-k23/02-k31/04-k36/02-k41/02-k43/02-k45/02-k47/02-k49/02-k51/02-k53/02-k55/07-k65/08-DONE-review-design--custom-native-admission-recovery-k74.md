@@ -70,7 +70,7 @@ custom-editor waiver. The fresh-context review owns the remaining design doubt.
 
 ## Findings
 
-Line numbers are `docs/specs/vscode-native-editor-transaction.md` at
+Line numbers are `docs/research/rejected-native-editor-transaction.md` at
 `c6aacca8` unless another file is named; model files are under
 `docs/specs/models/` at the same change. Ordered most severe first.
 

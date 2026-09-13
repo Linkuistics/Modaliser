@@ -61,7 +61,7 @@ prerequisites remain explicit.
 
 ## Findings
 
-Line numbers are `docs/specs/vscode-native-editor-transaction.md` at
+Line numbers are `docs/research/rejected-native-editor-transaction.md` at
 `493a11c6` unless another file is named. Ordered most severe first.
 
 ### 1. Medium — the identity-only opening is missing from the spec's phase and receiver tables; its failure vocabulary and the companion-side bound exist only in the non-normative research note, and one prior ordering sentence now contradicts it

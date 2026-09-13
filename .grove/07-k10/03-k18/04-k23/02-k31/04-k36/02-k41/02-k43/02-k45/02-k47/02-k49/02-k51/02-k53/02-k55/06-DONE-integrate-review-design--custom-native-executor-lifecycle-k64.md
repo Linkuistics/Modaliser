@@ -4,7 +4,7 @@
 
 ## Goal
 Triage the review's findings on the executor lifecycle design and apply the
-real ones to `docs/specs/vscode-native-editor-transaction.md`, its lifecycle
+real ones to `docs/research/rejected-native-editor-transaction.md`, its lifecycle
 abstraction, the parent window-parts spec and the glossary, before k62 and k63
 build on the contract.
 

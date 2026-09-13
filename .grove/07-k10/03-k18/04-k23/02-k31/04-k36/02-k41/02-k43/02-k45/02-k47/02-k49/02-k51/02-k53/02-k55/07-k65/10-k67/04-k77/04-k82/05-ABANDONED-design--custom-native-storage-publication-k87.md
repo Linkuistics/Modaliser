@@ -56,3 +56,13 @@ main control is not journal identity. Preserve no same-main-inode close while
 SQLite holds locks, worker/callback exclusion and joined retry. This is a
 supported binding obligation, not a requirement to inspect private unix fields
 or a claim that the pager probe has delivered a production adapter.
+
+## Human scope decision
+
+The human removed crash recovery from Modaliser during k91: "We don't need any
+crash recovery for modaliser - that is way over-engineered!" The recovery work
+and completion requirements above are withdrawn, not outstanding obligations
+to recreate. This branch closes by abandonment of unfinished work. Completed
+experiments remain historical evidence; no recovery design is adopted. The
+remaining live handoff and normal-operation checks stay in
+custom-native-transaction-overlay-k57 under k55.

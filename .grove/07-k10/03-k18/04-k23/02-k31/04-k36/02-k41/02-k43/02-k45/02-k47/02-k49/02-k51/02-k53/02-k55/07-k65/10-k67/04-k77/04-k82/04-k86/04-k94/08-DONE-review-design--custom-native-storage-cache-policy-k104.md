@@ -43,7 +43,7 @@ commit's files. Findings only; no artifact was changed. Ordered by severity.
 
 1. **Spec — the storage spec's Required transitions table still prescribes the
    format-3 standalone Cached commit that format 4 forbids.** The `Use
-   preparation cache` row (`docs/specs/vscode-native-editor-storage.md:487`)
+   preparation cache` row (`docs/research/rejected-native-editor-storage.md:487`)
    reads "Publish Cached only into Absent preparation on the offered Full
    Active after a live cache hit. Keep focus Absent and phase Full; commit
    before dependent inspection or focus." That is exactly the Full Cached/Absent
@@ -62,7 +62,7 @@ commit's files. Findings only; no artifact was changed. Ordered by severity.
    and the phase table but not the summary table.
 
 2. **Spec — the transaction spec's Executable recovery decisions row names a
-   Full Active state format 4 cannot hold.** `docs/specs/vscode-native-editor-transaction.md:457`
+   Full Active state format 4 cannot hold.** `docs/research/rejected-native-editor-transaction.md:457`
    ("valid Full Active unarmed reservation … This includes … Cached preparation
    with Absent or durably discharged focus") describes Full Cached/Absent, which
    `storage.md:244-245` confines to a terminal Receipt and the codec refuses. The

@@ -75,7 +75,7 @@ commit's files. Findings only; no artifact was changed. Ordered by severity.
    `attach(k1)` and `start_command(k1)` succeed by inspection, and after
    `command_settled(k1)` with no receipt a second `start_command(k1)` succeeds
    again. The spec says "A selection of the same peer may cancel its active
-   invocation" (`docs/specs/vscode-native-editor-transaction.md:132-133`),
+   invocation" (`docs/research/rejected-native-editor-transaction.md:132-133`),
    "Enqueueing the latest same-peer request cancels the active request
    locally" and "A late attachment cannot revive a replaced or disconnected
    waiter" (`:171-176`), and gates `attached` on "still current and
@@ -114,7 +114,7 @@ commit's files. Findings only; no artifact was changed. Ordered by severity.
    accepted-but-unrecorded older receipt is then refused as `descriptor
    absent` (`test_receiver.py:194`). k98's charter and the storage spec make
    the table "solely" the admissibility statement
-   (`docs/specs/vscode-native-editor-storage.md:404-405`), so a reader
+   (`docs/research/rejected-native-editor-storage.md:404-405`), so a reader
    implementing from the table records the older receipt and answers its
    duplicate — the same roll-up-versus-section class as k104 finding 1. The
    k94 brief's audit row "The transaction table alone states admissibility"
@@ -150,7 +150,7 @@ commit's files. Findings only; no artifact was changed. Ordered by severity.
    descriptors, both named in `retains`, beside a history entry and then begin
    a fourth same-peer opening. A named descriptor is a Full, armed or receipt
    host record (`transaction.md:673-677`); at most one live Active and one live
-   Waiter exist (`docs/specs/vscode-native-editor-storage.md:374`); and a
+   Waiter exist (`docs/research/rejected-native-editor-storage.md:374`); and a
    further same-peer selection "retires its unstarted dialog before accepting
    a replacement" (`transaction.md:173-174`, `:682-686`), so the replaced
    waiter is locally retired and unnamed before the replacement opens. Two

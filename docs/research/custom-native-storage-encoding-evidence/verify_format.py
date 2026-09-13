@@ -31,8 +31,8 @@ SUBJECTS = (
 )
 CONTRACTS = (
     "CONTEXT.md",
-    "docs/specs/vscode-native-editor-storage.md",
-    "docs/specs/vscode-native-editor-transaction.md",
+    "docs/research/rejected-native-editor-storage.md",
+    "docs/research/rejected-native-editor-transaction.md",
     "docs/specs/vscode-window-parts.md",
     "docs/specs/models/README.md",
     "docs/research/custom-native-storage-encoding.md",

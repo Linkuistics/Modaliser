@@ -51,7 +51,7 @@ k57 retains automatic keyboard acceptance after design review and platform evide
 
 - Reviewed producer commit `10129a7` against the working tree at that commit
   (the jj working copy is empty; no later change touches the artifact).
-  Subjects: `docs/specs/vscode-native-editor-transaction.md`,
+  Subjects: `docs/research/rejected-native-editor-transaction.md`,
   `docs/specs/models/*`, the producer's `vscode-window-parts.md` and
   `CONTEXT.md` edits, the k55 brief and k57 body edits, the cited research
   notes, the SDK `AXError.h`/`AXUIElement.h` text the spec cites, and the
@@ -68,7 +68,7 @@ k57 retains automatic keyboard acceptance after design review and platform evide
 
 ## Findings
 
-Line numbers are `docs/specs/vscode-native-editor-transaction.md` at `10129a7`
+Line numbers are `docs/research/rejected-native-editor-transaction.md` at `10129a7`
 unless another file is named. Ordered most severe first.
 
 ### 1. High — no observation is ever specified as an established completion disposition, so the uncertain-effect branch is the ordinary outcome of every write, and it is a global, relaunch-surviving wedge with no exit

@@ -1,7 +1,14 @@
 # Native editor executor storage
 
+Historical proposal rejected when the user removed crash recovery from
+Modaliser. The requirements and adoption prerequisites below no longer
+bind. See [Editor actions use live state](../adr/editor-actions-use-live-state.md)
+and the [current handoff contract](../specs/vscode-native-editor-transaction.md).
+Retained experiments and frozen reports describe this earlier proposal;
+they are not acceptance evidence for the current design.
+
 This is the intact-store persistence candidate for the
-[native editor transaction](vscode-native-editor-transaction.md). It does not
+[native editor transaction](rejected-native-editor-transaction.md). It does not
 adopt that protocol. Initialization, loss of every local marker, damaged-store
 repair, routine boot rollover and the exclusive runtime lease remain adoption
 prerequisites. An absent database is never evidence that the runtime was never installed.
@@ -18,7 +25,7 @@ power-loss persistence and cross-boot release remain separate prerequisites.
 Receipt decoding returns
 a typed value independently of host phase; companion admission uses its own
 bounded descriptors and history under the transaction's receiver contract.
-The [encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
+The [encoding evidence](custom-native-storage-encoding.md#remaining-boundary)
 records the scope; codec acceptance is not a complete transaction representation.
 
 ## Representation and interface
@@ -67,7 +74,7 @@ loss is a repair case, not permission to choose the epoch found in a file.
 
 ## Fixed format
 
-This format has a separate [encoding experiment](../research/custom-native-storage-encoding.md).
+This format has a separate [encoding experiment](custom-native-storage-encoding.md).
 It specifies representations and structural refusals. It supplies no authority
 to enroll a store, assert a native disposition or accept an earlier-boot image.
 The remaining peak journal and total-allocation contract must be established
@@ -201,7 +208,7 @@ If a new capture exhausts the ordinal domain, clear the last capture/cache entry
 and refuse the capture without wrapping, resetting the allocator or changing
 any invocation-owned binding or durable effect.
 
-The [live capture contract](vscode-native-editor-transaction.md#application-capture-and-equality)
+The [live capture contract](rejected-native-editor-transaction.md#application-capture-and-equality)
 defines how a retained application and fresh host observations share a binding.
 Binding equality compares all three fields. It is deliberately finer than
 physical process equality: after invalidation, even the same application can
@@ -292,7 +299,7 @@ after retirement.
 
 ### Cached preparation transitions
 
-The transaction's [live preparation policy](vscode-native-editor-transaction.md#preparation-and-route-checks)
+The transaction's [live preparation policy](rejected-native-editor-transaction.md#preparation-and-route-checks)
 owns establishment, invalidation and native eligibility. The store uses the same
 exact opening key, expected role/phase, revision and image commit as other
 transitions. A hit supplies no additional admission or native-completion authority.
@@ -406,7 +413,7 @@ The host's separate projection requires a valid durable Receipt-phase record;
 Partial, Full, Armed and LocalRetired are not sources of a wire receipt.
 
 Admissibility belongs solely to the transaction's
-[receiver table](vscode-native-editor-transaction.md#dialog-and-recovery-surface).
+[receiver table](rejected-native-editor-transaction.md#dialog-and-recovery-surface).
 Its expected complete tuple and any previously accepted immutable value come
 from companion-owned state. Passing a host phase into the decoder would couple
 two different owners and duplicate that policy. Returning a generic JSON mapping
@@ -605,7 +612,7 @@ recover before applying the setting; synchronous assignment inside BEGIN is
 refused. With fullfsync set first, the measured hot-journal xSync still requests
 NORMAL, the main xSync requests FULL, and DELETE requests no directory sync.
 A later EXTRA pragma cannot cover that playback. The
-[native synchronization evidence](../research/custom-native-storage-recovery-sync.md)
+[native synchronization evidence](custom-native-storage-recovery-sync.md)
 pins this library separately from the Python reader and upstream source.
 
 Choose a host-owned forwarding VFS installed before open and explicitly selected
@@ -648,7 +655,7 @@ filesystem or adapter changes.
 
 Before every worker's first SQLite open, policy installation must compare the
 linked sqlite3_sourceid() with the accepted native source ID in the
-[source record](../research/custom-native-storage-recovery-sync-evidence/source_record.json),
+[source record](custom-native-storage-recovery-sync-evidence/source_record.json),
 check the selected base VFS and host adapter identity against that accepted
 profile, and explicitly select the owned shim. A library pathname is diagnostic
 only: a dyld-cache image name need not name an on-disk file. Under publication's
@@ -907,7 +914,7 @@ This is SQLite-level destruction under its API contract, not an independent
 certificate that every OS descriptor close succeeded. The native observation
 does not establish an I/O-error discriminator: upstream SQLite discards xClose
 errors, and its unix VFS logs descriptor-close failure rather than returning it
-through ordinary close. The [join evidence](../research/custom-native-storage-join.md)
+through ordinary close. The [join evidence](custom-native-storage-join.md)
 distinguishes that source fact from the measured Apple build. The candidate
 accepts this observability limit; an unreported destructor error cannot trigger
 a close-result recovery branch, and no runtime log-consumption mechanism is
@@ -919,7 +926,7 @@ publication is blocked; only an unknown outcome takes outcome classification.
 Neither condition undoes a commit or justifies replaying the operation.
 Retain ownership until both resource destruction and worker exclusion hold.
 
-Separate [native join controls](../research/custom-native-storage-join.md)
+Separate [native join controls](custom-native-storage-join.md)
 observe main-file closure and before/after-COMMIT data with statements, BLOBs
 and backup sources on the measured native SQLite build. The observation hook
 is experimental, not the proposed production destructor interface. The actual
@@ -1078,7 +1085,7 @@ repair behavior.
 
 ## Test seams and alternatives
 
-The [temporary-storage experiment](../research/custom-native-storage-commits.md)
+The [temporary-storage experiment](custom-native-storage-commits.md)
 implements the complete-image transaction, key/revision checks and a serial
 admission model against real SQLite files. It kills only its own child writers
 at named SQL boundaries. Same-boot process termination, simulated callbacks,
@@ -1109,7 +1116,7 @@ It is neither composed with the storage experiment nor
 evidence of disk durability. Concrete storage tests add physical slot reuse,
 two-peer provisional admission and before/after-image interruption checks.
 
-The [typed receiver experiment](../research/custom-native-storage-encoding.md#companion-receiver-model)
+The [typed receiver experiment](custom-native-storage-encoding.md#companion-receiver-model)
 uses the receipt codec with two companion descriptor cells, one history cell
 and an independently pending command. It exercises complete-tuple correlation,
 semantic duplicates, immutable conflicts, first unattached receipts, retained
@@ -1119,7 +1126,7 @@ callback delivery or provide a host record as receiver evidence. Allocation must
 still price these bounded values, the in-flight decoded receipt and all storage
 image pairs; the fixture's cell count is not a byte-allocation measurement.
 
-The [cache transition experiment](../research/custom-native-storage-encoding.md#cache-transition-model)
+The [cache transition experiment](custom-native-storage-encoding.md#cache-transition-model)
 adds deterministic ownership traces over the fixed-image codec, with an
 independently driven simulated native effect and both outcomes of interrupted
 commits. It does not compose the SQLite writer or the complete seal machine;
@@ -1127,7 +1134,7 @@ joined/resolved publication is an input to this model. Its live cache, native
 success, completion certificate and focus observation are separate facts. Those
 facts still need actual host enforcement and native evidence before adoption.
 
-The [recovered-state reader experiment](../research/custom-native-storage-encoding.md#recovered-state-reader)
+The [recovered-state reader experiment](custom-native-storage-encoding.md#recovered-state-reader)
 uses real owned-child hot journals and a matching SQLite source identity. It
 separates cached page-size observation from recovery, checks recovered width
 before the ceiling, admits in-bound partial extents for playback, preserves
@@ -1138,7 +1145,7 @@ they do not inject a kill or I/O failure inside playback. Its connection-default
 synchronization cannot be upgraded to EXTRA retroactively by pragma setup.
 Per-deployed-library source/order and coherence controls remain required.
 
-The separate [native synchronization experiment](../research/custom-native-storage-recovery-sync.md)
+The separate [native synchronization experiment](custom-native-storage-recovery-sync.md)
 measures Apple's recovery sync flags and deletion requests, then adds checked
 direct file/directory flushes at the VFS boundary. Owned hot journals, cold
 opens, failed/lost-result flushes, process exits, format refusal and a later

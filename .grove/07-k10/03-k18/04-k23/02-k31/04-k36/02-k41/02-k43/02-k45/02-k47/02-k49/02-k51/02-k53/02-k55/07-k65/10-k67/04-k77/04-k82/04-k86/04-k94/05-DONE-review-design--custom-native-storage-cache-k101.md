@@ -48,10 +48,10 @@ only; no artifact was changed. Ordered by severity.
 1. **Design — a stale cache hit has no escape route, and k97 states away the
    one that would have existed.** The hit path skips the write whenever the
    live entry names the current complete binding with a still-valid capture
-   (`docs/specs/vscode-native-editor-transaction.md:917-920`); the marker may
+   (`docs/research/rejected-native-editor-transaction.md:917-920`); the marker may
    be invisible until the target's accessibility is enabled (`:911-913`); and
    after a hit "this invocation cannot fall back to cold preparation"
-   (`docs/specs/vscode-native-editor-storage.md:293`). Every invalidation
+   (`docs/research/rejected-native-editor-storage.md:293`). Every invalidation
    trigger is a capture event — application change, unavailable/unsupported,
    alternation (`transaction.md:934-936`) — and k97 adds the sentence that a
    later marker refusal leaves reuse intact (`:931-933`). So if the target's

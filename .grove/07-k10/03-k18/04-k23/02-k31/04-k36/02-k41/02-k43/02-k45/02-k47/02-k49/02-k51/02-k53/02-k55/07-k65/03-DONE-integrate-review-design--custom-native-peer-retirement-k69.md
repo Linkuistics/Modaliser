@@ -11,7 +11,7 @@ custom-native-storage-recovery-k67 consumes the contract.
 
 ## Context
 Read the findings from the review leaf's own commit; they are anchored to
-`docs/specs/vscode-native-editor-transaction.md` at `493a11c6`, which no later
+`docs/research/rejected-native-editor-transaction.md` at `493a11c6`, which no later
 change has touched. The producer's decisions are in
 custom-native-peer-retirement-k66 and the k65 brief. The review ran nothing
 and spent no reviewer; this leaf may spend one narrow reviewer on a

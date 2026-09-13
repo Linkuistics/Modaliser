@@ -153,3 +153,13 @@ contract. Actual seal/resolver composition, full native reader and deployment
 acceptance remain outstanding; no power-loss, metadata-persistence or runtime
 proof is supplied and no ancestor closes. Allocation may consume this repair
 after k112 retires.
+
+## Human scope decision
+
+The human removed crash recovery from Modaliser during k91: "We don't need any
+crash recovery for modaliser - that is way over-engineered!" The recovery work
+and completion requirements above are withdrawn, not outstanding obligations
+to recreate. This branch closes by abandonment of unfinished work. Completed
+experiments remain historical evidence; no recovery design is adopted. The
+remaining live handoff and normal-operation checks stay in
+custom-native-transaction-overlay-k57 under k55.

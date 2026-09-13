@@ -7,6 +7,21 @@ activating the VisualJJ sidebar in the current window. Retain the existing
 companion installation flow, with the user restarting VSCode at a convenient
 point after installation.
 
+## Scope decision — no crash recovery
+
+The human explicitly removed crash recovery from Modaliser during
+custom-native-storage-allocation-k91: "We don't need any crash recovery for
+modaliser - that is way over-engineered!" The durable executor store, recovery
+seals, receipt replay, boot/repair and cross-restart continuation requirements
+are withdrawn. See `docs/adr/editor-actions-use-live-state.md`.
+
+The unfinished recovery/storage branch and its recovery-specific native/command
+investigations are abandoned. Completed experiments remain historical evidence.
+custom-native-transaction-overlay-k57 now owns the smallest live, in-memory
+handoff and its normal-operation checks plus the original image keyboard matrix.
+No crash-recovery prerequisite may be regenerated from an older brief or model.
+All editor selection, browser reading, loading and final delivery work remains.
+
 ## Scope decision
 
 The human withdrew the no-restart installation requirement during

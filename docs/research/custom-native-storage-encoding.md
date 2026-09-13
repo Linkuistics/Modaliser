@@ -1,6 +1,11 @@
 # Native editor storage encoding experiment
 
-The [fixed-format candidate](../specs/vscode-native-editor-storage.md#fixed-format)
+This is retained evidence for the rejected crash-recovery proposal.
+Its recovery prerequisites no longer bind the editor handoff; see
+[Editor actions use live state](../adr/editor-actions-use-live-state.md).
+Frozen reports record the earlier subjects and contract, not current acceptance.
+
+The [fixed-format candidate](rejected-native-editor-storage.md#fixed-format)
 replaces the proposed open-ended image encoding with sixteen fixed 512-byte
 records in one 8192-byte BLOB. This experiment exercises that byte contract and
 its exact singleton SQLite schema using temporary files. It is a design
@@ -58,8 +63,8 @@ the rest of the production repository follows.
 The effect metadata now records an original executor identity, capture ordinal
 and captured PID, with canonical zero padding. It no longer pretends that an
 application metadata read obtained the socket-peer audit token. The
-[application-binding contract](../specs/vscode-native-editor-storage.md#application-bindings)
-and [live capture rules](../specs/vscode-native-editor-transaction.md#application-capture-and-equality)
+[application-binding contract](rejected-native-editor-storage.md#application-bindings)
+and [live capture rules](rejected-native-editor-transaction.md#application-capture-and-equality)
 define this candidate. Database user version 4 and digest domain MDLSTR04 refuse
 the earlier experimental layouts; receipt JSON remains version 1. No migration
 or production store is introduced. The PID is retained only for the partial
@@ -127,7 +132,7 @@ a usable runtime recovery disposition for an exhausted owner.
 
 The [cache model](custom-native-storage-encoding-evidence/cache_model.py) and
 [deterministic traces](custom-native-storage-encoding-evidence/test_cache.py)
-exercise the [cache transition contract](../specs/vscode-native-editor-storage.md#cached-preparation-transitions).
+exercise the [cache transition contract](rejected-native-editor-storage.md#cached-preparation-transitions).
 Each commit constructs a complete before/after Snapshot through the real fixed
 codec; the trace chooses committed, known no-commit, or uncertain old/new outcome.
 One pending operation holds the image pair and bars further mutations. Joined
@@ -190,7 +195,7 @@ Same-boot freshness, exclusion, writer join and resolved seal success remain sup
 | Policy cost | Four stable completed focus selections request preparation once and commit 18 times; four alternating selections request it four times and commit 24 times. Interrupted workloads separately count requests, committed Arm/account/receipt/reclaim operations and successful seals. |
 
 The transaction spec's
-[Alternatives considered](../specs/vscode-native-editor-transaction.md#alternatives-considered)
+[Alternatives considered](rejected-native-editor-transaction.md#alternatives-considered)
 derives separate Cached publication, combined publication, implicit Absent
 preparation and always-preparing through cold/hit, pre-focus refusal and
 successor/uncertainty paths. Only the chosen policy is executed here; alternative
@@ -229,7 +234,7 @@ allocation and the actual companion retain their separate requirements.
 
 The [receiver model](custom-native-storage-encoding-evidence/receiver_model.py)
 and [receiver traces](custom-native-storage-encoding-evidence/test_receiver.py)
-exercise the [transaction receiver table](../specs/vscode-native-editor-transaction.md#dialog-and-recovery-surface).
+exercise the [transaction receiver table](rejected-native-editor-transaction.md#dialog-and-recovery-surface).
 The codec now returns an immutable Receipt with a complete ReceiptTuple, version
 and outcome. Its byte decoder takes no host Record, expected tuple or attachment
 flag. Encoding takes that typed value. The separate host projection still

@@ -11,7 +11,7 @@ custom-native-storage-recovery-k67 consumes the admission vocabulary.
 
 ## Context
 Read the findings from the review leaf's own commit; they are anchored to
-`docs/specs/vscode-native-editor-transaction.md` and `docs/specs/models/*` at
+`docs/research/rejected-native-editor-transaction.md` and `docs/specs/models/*` at
 `c6aacca8`, which no later change has touched. The producer's decisions are in
 custom-native-admission-recovery-k73 and the k65 brief; the prior chain is
 k70–k72. The review ran nothing and spent no reviewer; this leaf may spend one

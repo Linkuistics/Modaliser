@@ -4,7 +4,7 @@
 
 ## Goal
 Triage the review's findings on the native transaction design and apply the
-real ones to `docs/specs/vscode-native-editor-transaction.md`, its ownership
+real ones to `docs/research/rejected-native-editor-transaction.md`, its ownership
 model and the parent window-parts spec, before the overlay experiment consumes
 the contract.
 

@@ -137,3 +137,13 @@ The added commit-phase unlink-directory control observes revision 2 after a
 reported COMMIT error; do not classify that as no-commit. Actual resolver/seal
 composition and other commit-phase failures remain deployed acceptance, while
 this leaf retains usable repair and all existing boot/native boundaries.
+
+## Human scope decision
+
+The human removed crash recovery from Modaliser during k91: "We don't need any
+crash recovery for modaliser - that is way over-engineered!" The recovery work
+and completion requirements above are withdrawn, not outstanding obligations
+to recreate. This branch closes by abandonment of unfinished work. Completed
+experiments remain historical evidence; no recovery design is adopted. The
+remaining live handoff and normal-operation checks stay in
+custom-native-transaction-overlay-k57 under k55.

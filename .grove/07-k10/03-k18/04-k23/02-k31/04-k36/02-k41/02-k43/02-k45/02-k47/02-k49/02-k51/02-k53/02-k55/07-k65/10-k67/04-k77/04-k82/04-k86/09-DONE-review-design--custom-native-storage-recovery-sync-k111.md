@@ -86,7 +86,7 @@ wrong-message controls rejected. The spec's flag, syncDir and pragma-trigger
 statements are the recorded native event rows, not source inference.
 
 1. **Material — "never silently select a weaker profile" has no detector.**
-   `docs/specs/vscode-native-editor-storage.md:637-641` requires the pinned
+   `docs/research/rejected-native-editor-storage.md:637-641` requires the pinned
    ordering to be re-established if the library, VFS, filesystem or adapter
    changes and forbids silently selecting a weaker profile, but the design
    specifies no runtime check of the profile it depends on. Nothing compares

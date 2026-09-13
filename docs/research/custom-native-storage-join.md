@@ -1,6 +1,11 @@
 # Native SQLite connection join
 
-The [storage candidate](../specs/vscode-native-editor-storage.md#resolving-an-uncertain-operation-and-its-seals)
+This is retained evidence for the rejected crash-recovery proposal.
+Its recovery prerequisites no longer bind the editor handoff; see
+[Editor actions use live state](../adr/editor-actions-use-live-state.md).
+Frozen reports record the earlier subjects and contract, not current acceptance.
+
+The [storage candidate](rejected-native-editor-storage.md#resolving-an-uncertain-operation-and-its-seals)
 requires connection destruction and exclusion of future predecessor work before
 publishing resolution. These native controls establish why those are separate
 requirements. They do not enroll a store or implement an executor lease.

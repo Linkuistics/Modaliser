@@ -87,7 +87,7 @@ contest. No storage architecture is adopted and no implementation plan is earned
 
 ## Findings
 
-Line numbers are `docs/specs/vscode-native-editor-storage.md` at `32419a33`
+Line numbers are `docs/research/rejected-native-editor-storage.md` at `32419a33`
 unless another file is named. "Note" is
 `docs/research/custom-native-storage-join.md`; evidence files are under
 `docs/research/custom-native-storage-join-evidence/` at the same change.

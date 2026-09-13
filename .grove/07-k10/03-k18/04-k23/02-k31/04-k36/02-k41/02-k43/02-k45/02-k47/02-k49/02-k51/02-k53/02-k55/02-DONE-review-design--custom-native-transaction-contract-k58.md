@@ -8,7 +8,7 @@ settlement and native-acceptance contract before the actual-overlay experiment.
 
 ## Context
 Read the producer's committed diff and current
-`docs/specs/vscode-native-editor-transaction.md`, its parent window-parts spec,
+`docs/research/rejected-native-editor-transaction.md`, its parent window-parts spec,
 and the executable ownership model's stated exclusions. The producer's first
 reader exposed lifecycle gaps and prompted substantive attachment/admission
 changes. No runtime bridge or automatic keyboard delivery is established.
@@ -36,7 +36,7 @@ this review nor the ownership model supplies a custom-editor acceptance waiver.
 
 - Reviewed producer commit `3f95194` against the working tree at that commit
   (no later change touches the artifact). Subjects:
-  `docs/specs/vscode-native-editor-transaction.md`, `docs/specs/models/*`, the
+  `docs/research/rejected-native-editor-transaction.md`, `docs/specs/models/*`, the
   two `vscode-window-parts.md` edits, and the source seams the design names
   (`vscode-extension/src/editorActivation.ts`, `server.ts`, `dispatch.ts`,
   `Sources/Modaliser/UnixSocketLibrary.swift`, `AccessibilityLibrary.swift`,
@@ -49,7 +49,7 @@ this review nor the ownership model supplies a custom-editor acceptance waiver.
 
 ## Findings
 
-Line numbers are `docs/specs/vscode-native-editor-transaction.md` at `3f95194`
+Line numbers are `docs/research/rejected-native-editor-transaction.md` at `3f95194`
 unless another file is named. Ordered most severe first.
 
 ### 1. High — a Modaliser relaunch or crash during an outstanding handoff strands the companion with no exit

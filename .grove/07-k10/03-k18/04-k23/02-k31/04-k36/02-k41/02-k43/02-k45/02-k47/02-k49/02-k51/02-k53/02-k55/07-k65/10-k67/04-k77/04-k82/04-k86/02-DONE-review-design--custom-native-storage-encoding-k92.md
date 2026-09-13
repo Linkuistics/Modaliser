@@ -52,11 +52,11 @@ Severity: material findings first.
 
 1. **Material — the format cannot represent the cached-preparation path.**
    The transaction lets the native worker skip the preparation write on a
-   valid cache hit (`docs/specs/vscode-native-editor-transaction.md:850-856`:
+   valid cache hit (`docs/research/rejected-native-editor-transaction.md:850-856`:
    "A valid cache hit skips the write"; it is journaled only "before issue").
    An invocation that skips preparation therefore never arms the preparation
    cell, so it stays Absent. The fixed format then forbids any focus cell
-   (`docs/specs/vscode-native-editor-storage.md:165` "A present focus cell
+   (`docs/research/rejected-native-editor-storage.md:165` "A present focus cell
    requires Accounted preparation"; `format_model.py:171-175`), and the only
    entry into a cell is Arm on an Absent cell (`storage.md:168-169`), so no
    transition can reach an Armed focus, and `focus-observed` is unreachable

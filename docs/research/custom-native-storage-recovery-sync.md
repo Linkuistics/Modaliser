@@ -1,6 +1,11 @@
 # Native storage recovery synchronization
 
-The [storage candidate](../specs/vscode-native-editor-storage.md#recovery-synchronization)
+This is retained evidence for the rejected crash-recovery proposal.
+Its recovery prerequisites no longer bind the editor handoff; see
+[Editor actions use live state](../adr/editor-actions-use-live-state.md).
+Frozen reports record the earlier subjects and contract, not current acceptance.
+
+The [storage candidate](rejected-native-editor-storage.md#recovery-synchronization)
 uses a host-owned forwarding VFS to enforce file and directory synchronization
 before accepting recovered state or allowing later commits. The native controls
 establish the pragma gap, the added call ordering and refusal after injected

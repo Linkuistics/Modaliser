@@ -77,10 +77,10 @@ quiescence witness, GUI acceptance, implementation plan or custom-editor waiver.
 
 ## Findings
 
-Line numbers are `docs/specs/vscode-native-editor-storage.md` at `ca8a23b1`
+Line numbers are `docs/research/rejected-native-editor-storage.md` at `ca8a23b1`
 unless another file is named. Evidence files are under
 `docs/research/custom-native-storage-commit-evidence/` at the same change;
-"transaction spec" is `docs/specs/vscode-native-editor-transaction.md`.
+"transaction spec" is `docs/research/rejected-native-editor-transaction.md`.
 Ordered most severe first.
 
 ### 1. Medium-Low — every reboot is a refusal, and k77 files the routine boot rollover under repair

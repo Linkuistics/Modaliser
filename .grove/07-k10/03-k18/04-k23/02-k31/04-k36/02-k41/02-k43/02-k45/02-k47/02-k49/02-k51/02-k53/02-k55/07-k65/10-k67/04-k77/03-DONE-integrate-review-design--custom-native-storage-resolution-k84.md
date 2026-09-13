@@ -11,8 +11,8 @@ candidate.
 
 ## Context
 Read the findings from the review leaf's own commit; they are anchored to
-`docs/specs/vscode-native-editor-storage.md`,
-`docs/specs/vscode-native-editor-transaction.md` and
+`docs/research/rejected-native-editor-storage.md`,
+`docs/research/rejected-native-editor-transaction.md` and
 `docs/research/custom-native-storage-commit-evidence/*` at `ab194944`, which
 no later change has touched. The producer's decisions are in
 custom-native-storage-resolution-k80 and the k77 brief; the prior chain is

@@ -1,6 +1,11 @@
 # Native peer retirement and bounded receipt reclamation
 
-The candidate [transaction contract](../specs/vscode-native-editor-transaction.md#peer-lifetime-binding-and-terminal-reclamation)
+This is retained evidence for the rejected crash-recovery proposal.
+Its recovery prerequisites no longer bind the editor handoff; see
+[Editor actions use live state](../adr/editor-actions-use-live-state.md).
+Frozen reports record the earlier subjects and contract, not current acceptance.
+
+The candidate [transaction contract](rejected-native-editor-transaction.md#peer-lifetime-binding-and-terminal-reclamation)
 now separates a new peer address from positive evidence that an old peer process
 ended. An explicit selection sweeps eligible terminal receipts locally before
 capacity refusal. This is a design and headless process/socket experiment,
@@ -62,7 +67,7 @@ birth read classifies as unknown and retains the entry. This is a source-derived
 case, not a native zombie trial. Reclamation after exit depends on reaping;
 the owned fixture reaps promptly, while actual extension-host reaping still
 needs observation. The same process-info source exposes unique-ID and version
-queries; the candidate's [alternatives](../specs/vscode-native-editor-transaction.md#alternatives-considered)
+queries; the candidate's [alternatives](rejected-native-editor-transaction.md#alternatives-considered)
 record why they do not replace the tested conservative predicate here.
 
 Local source fallback read the companion's `activate`/teardown and socket
@@ -156,7 +161,7 @@ successful durable mutation; disk failure is outside this slice.
 
 ## Remaining design and runtime obligations
 
-The normative [Validation contract](../specs/vscode-native-editor-transaction.md#validation-and-adoption-boundary)
+The normative [Validation contract](rejected-native-editor-transaction.md#validation-and-adoption-boundary)
 owns the opening phase/deadline, descriptor-capture and active/waiting stream
 checks, including crashes around reservation and the sweep/replay ordering.
 These are required future checks, not results of the echo fixture. Neither

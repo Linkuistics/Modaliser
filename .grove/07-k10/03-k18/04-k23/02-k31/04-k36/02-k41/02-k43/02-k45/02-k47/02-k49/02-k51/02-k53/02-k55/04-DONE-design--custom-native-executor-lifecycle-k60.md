@@ -6,7 +6,7 @@ contract before the actual-overlay experiment, keeping companion pending work
 owned until settlement and admitting no successor while old native work can act.
 
 ## Context
-Consume `docs/specs/vscode-native-editor-transaction.md`, its review-prerequisites
+Consume `docs/research/rejected-native-editor-transaction.md`, its review-prerequisites
 section, the ownership model's exclusions, k59's triage and review commit
 `63c1a629` (review handle `custom-native-transaction-contract-k58`). k59 repaired
 phase/expiry documentation but deliberately did not redesign the owner structure.
