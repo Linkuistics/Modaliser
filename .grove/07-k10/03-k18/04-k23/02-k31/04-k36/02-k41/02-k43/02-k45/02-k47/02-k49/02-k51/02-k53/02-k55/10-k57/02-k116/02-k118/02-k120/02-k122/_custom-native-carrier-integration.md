@@ -1,4 +1,4 @@
-# custom-native-carrier-integration-k122
+# custom-native-carrier-integration-k122 — brief
 
 ## Goal
 Integrate the ordered host contract with the actual companion/native carrier,
@@ -47,3 +47,37 @@ No clone was created in that child; prior clone stop records still apply.
 Its local request identity and result values are not proposed wire fields.
 Choose only live correlation the actual carrier needs. Any outstanding command
 continues to belong to its live worker even when further work is cancelled.
+
+## Decisions (running log)
+
+- Adopt the mandated design and existing live-state scope. Graph discovery fails
+  with the active pre-coordination/unverified-generation diagnostic; no project,
+  generation or coverage is established. Use bounded source reads without
+  stopping other sessions. The working copy starts empty at k121's commit.
+- Establish a concrete socket retirement path before native acceptance. Compare
+  keeping an invocation connection alone with retaining one current invocation
+  in the live companion, reachable over a replacement connection for cancellation
+  and actual-return observation. No effect is replayed and no history is kept.
+  Real local sockets plus the existing activation adapter's inert command seam
+  can challenge this protocol; they cannot establish native keyboard delivery.
+- This carrier lifecycle and the actual Modaliser/native binding matrix need
+  separate evidence. Decompose: the first child integrates the host coordinator,
+  sockets and activation adapter for live completion; the following design owns
+  real host wiring and every remaining native/GUI obligation. Preserve the
+  original goal here; no production planning is earned by socket checks alone.
+
+## Decomposition
+
+`custom-native-live-completion-k123` establishes a concrete current-invocation
+completion exchange with real local sockets, the ordered host prototype and the
+actual companion activation adapter, extended in scratch. Its command and focus
+services remain inert. Lost replies can be read again after actual return,
+without releasing pending navigation or replaying effects. A peer hook's return
+is kept distinct from a still-pending host native call. The durable evidence and
+availability limits are in `docs/research/custom-native-live-completion.md`.
+
+`custom-native-host-carrier-k124` owns actual Modaliser/native/companion wiring,
+ordinary refusal and observation limits, and every remaining native binding and
+trusted-keyboard criterion above. No VM was created for k123, no production
+source or installed bytes changed, and no planning leaf is earned by this
+socket-only result. This node and its ancestors remain live.

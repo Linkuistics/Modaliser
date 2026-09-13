@@ -9,8 +9,11 @@ Space with native observation but no AXFocused setter. Subsequent
 reproduce an observation-only miss with a false focus read and a setter pass
 under the same false-read condition. Retain explicit native focus in the
 candidate handoff. An [inert host contract](../research/custom-native-issuance-contract.md)
-now exercises ordered admission and local dispatch cancellation. The actual live
-carrier, completion after disconnect and wider binding matrix remain
+exercises ordered admission and local dispatch cancellation. A
+[socket carrier experiment](../research/custom-native-live-completion.md) now
+connects it to the companion activation adapter and obtains actual task return
+after connection loss, with native effects supplied through inert seams.
+Actual Modaliser/native integration and the wider binding matrix remain
 prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -73,8 +76,9 @@ Each invocation retains its originating peer/token and distinct local identity,
 even when the same row is selected again. The companion keeps the saved selector.
 Attach focus-loss cancellation when the selection is admitted, including while
 waiting; focus gain does not revive cancelled work. Dispose subscriptions and
-callbacks when their tickets are displaced or complete. This design is supported
-by an in-process prototype, not yet wired to the live carrier.
+callbacks when their tickets are displaced or complete. The host prototype now
+composes with a real local socket carrier and the companion activation adapter;
+the actual Modaliser host wiring and native focus subscriptions remain unbuilt.
 
 ### Native dispatch and cancellation
 
@@ -103,13 +107,26 @@ reported as results even when a caller abandons its await. Returned native calls
 establish settlement, not keyboard delivery.
 
 EOF, frame expiry, a missing result or marker disappearance must not be treated
-as worker return. The host prototype assumes a completion source that can report
-actual retirement; it does not implement that source across a broken socket.
-The current serial carrier leaves this unresolved. Holding the slot on lost
-completion bounds work but does not establish normal-operation availability.
-The live carrier must resolve completion after disconnect and demonstrate it
-before adoption. No transport fields, reconnect protocol or production native
-budgets are selected by the host prototype.
+as worker return. The socket experiment retains one current invocation in the
+live peer until its activation has returned and the host acknowledges release.
+Opening alone cannot start navigation. A replacement drain connection disables
+the old connection's further work before observing that activation's actual
+return. Losing a return reply does not erase the invocation or replay an effect.
+This is current invocation state, without a history or persistent record.
+
+The peer's remote-action hook can unwind on disconnect while the host still
+retains a native call. The host must observe both returns before releasing its
+active slot. A peer task's return also does not assert action success; a refused
+selection or a failed command can return normally through the existing action.
+
+One failed drain attempt leaves the active invocation cancelled and retained.
+A later explicit selection can retry its retirement while staying the latest
+waiting value; it cannot start in parallel. A non-returning call or an
+unavailable completion channel can keep work parked. No timer, automatic retry
+loop or restart-continuation protocol substitutes for return. The real host's
+refusal feedback, transport observation limits and native integration remain
+design obligations. The experiment's messages and limits are not a production
+wire contract or native budget.
 
 ## Native observation and focus
 
