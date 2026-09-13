@@ -82,7 +82,18 @@ reports preserve every prior identity, passing 358 encoding/cache/receiver cases
 and 62 isolated mutations, plus 48 admission traces and 24 mutations. These
 instruments do not compose the real wire, worker, store or native effect.
 
-k95 still owns recovery/read ordering and partial-page availability before k91
-bounds peak journal/allocator/original-and-seal-pair use. k87/k83 retain
-publication/exclusion and boot/repair; k62/k63/k55/k57 retain native, command and
-actual-companion acceptance. This node and its ancestors remain live.
+k95 supplies recovered-state page validation through an explicit header read and
+one coherent read snapshot, with a required review before k91. Its real hot-
+journal controls distinguish cached page size, recovery by header/ceiling reads,
+recoverable preflight damage and interrupted reads; the source ID is pinned to
+Python's linked SQLite. The frozen report preserves the earlier cases/controls,
+passes 373 cases and kills 70 isolated mutations. See the recovered-state reader
+section of `docs/research/custom-native-storage-encoding.md`.
+
+k91 retains peak journal admission/playback, schema/pager work before the ceiling,
+the retained descriptor/read snapshot and every original/current-seal pair bound.
+k83 retains the explicit repair cost of refused-but-recoverable partial pages and
+headers, including interrupted playback; reader refusal grants no epoch reset.
+k87 keeps all publication, runtime/callback and path exclusion. k62/k63/k55/k57
+retain native, command and actual-companion acceptance. This node and its
+ancestors remain live.

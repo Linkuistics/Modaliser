@@ -48,3 +48,15 @@ including their required reviews and any integrations, before fixing allocation
 bounds. k93's codec pass does not resolve cache-hit representation, application
 identity, receiver-state separation or recovered-page validation. All existing
 peak journal/SQLite workspace/original-and-current-seal allocation duties remain.
+
+k95's reader now starts a deferred read transaction, triggers playback with a
+header-value read, and validates recovered pages/envelope before the ceiling.
+It retains one unbuffered fixed-header descriptor until SQLite closes and one
+read snapshot through schema/shape/BLOB/integrity validation. Price that lifetime
+and the recovery write/sync/journal-finalization work. Main-file preflight does
+not bound journal size, advertised original extent or work already performed
+before recovered-size rejection. The ceiling pragma can compile schema before
+its cap takes effect. Preserve every peak journal, schema/pager, frame/receipt
+and original/current-seal-pair obligation; no final-size or one-image argument
+completes them. Reader order uses Python-linked SQLite with connection-default
+sync; any chosen deployment profile must establish its own configuration order.

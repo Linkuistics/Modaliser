@@ -1,0 +1,16 @@
+{
+  "sqlite_version": "3.53.4",
+  "sqlite_source_id": "2026-07-24 19:02:57 bf7c7f30031888f4e796e429ab3978879485813aaca6f641c7b33e4e09459bcc",
+  "archive_url": "https://www.sqlite.org/2026/sqlite-amalgamation-3530400.zip",
+  "archive_sha256": "1e71ddf93849c6a6ecf58b827c0692073d2dd7ee40196158068f7b29f422e87d",
+  "source_member": "sqlite-amalgamation-3530400/sqlite3.c",
+  "source_sha256": "b1dd5d74ec7f29055a6684fa06fb3c2f6821c87dd38f9a458dfd2e8a1db28189",
+  "python_extension_link_target": "/opt/homebrew/opt/sqlite/lib/libsqlite3.dylib",
+  "source_read": [
+    {"lines": "144589-144626,145320-145322,145396-145409", "fact": "page_size has no NeedSchema flag and reports cached B-tree page size; page_count and max_page_count load schema."},
+    {"lines": "147122-147164,100734,76508-76517,64935-65068", "fact": "application_id HEADER_VALUE emits Transaction/ReadCookie; the read transaction reaches lockBtree and PagerSharedLock hot-journal playback before page-one metadata is returned."},
+    {"lines": "131787-131820", "fact": "BEGIN DEFERRED changes autocommit without itself opening the B-tree read transaction."},
+    {"lines": "148163-148173,145461-145482,105393-105406", "fact": "schema loading can recover through its own read transaction; MaxPgcnt is applied only after schema compilation and cannot lower the ceiling below the current page count."}
+  ],
+  "scope": "Source identity and executed Python-linked controls, not a rebuilt-binary equivalence proof, Apple SQLite/native-adapter evidence, VFS fault-injection or power-loss durability. The verifier pins runtime identity and this source record; it does not download/rebuild the archive on each run."
+}

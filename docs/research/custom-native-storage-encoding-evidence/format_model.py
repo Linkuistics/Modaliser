@@ -9,12 +9,13 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import sqlite3
 import struct
 from dataclasses import dataclass
 from pathlib import Path
-from typing import cast
+from typing import BinaryIO, cast
 
 CAPACITY = 16
 SLOT_BYTES = 512
@@ -536,100 +537,116 @@ def create_fixture(path: Path, snapshot: Snapshot) -> None:
         db.close()
 
 
+def _validate_file(stream: BinaryIO) -> None:
+    """Bound the open main file without allocating from its claimed extents."""
+    size = os.fstat(stream.fileno()).st_size
+    require(4096 <= size <= 4_194_304, "database extent")
+    stream.seek(0)
+    header = stream.read(100)
+    require(header[:16] == b"SQLite format 3\x00", "database header")
+    require(header[16:18] == b"\x10\x00", "page size")
+    require(size % 4096 == 0, "partial database page")
+    require(header[18:20] == b"\x01\x01", "rollback format")
+
+
 def read_store(path: Path, epoch: bytes, boot: bytes) -> Snapshot:
     identity(epoch)
     identity(boot)
     try:
         require(path.is_file() and not path.is_symlink(), "missing/redirected store")
-        size = path.stat().st_size
-        require(4096 <= size <= 4_194_304, "database extent")
-        with path.open("rb") as stream:
-            header = stream.read(100)
-        require(header[:16] == b"SQLite format 3\x00", "database header")
-        require(header[16:18] == b"\x10\x00", "page size")
-        require(size % 4096 == 0, "partial database page")
-        require(header[18:20] == b"\x01\x01", "rollback format")
-        db = sqlite3.connect(
-            path.resolve().as_uri() + "?mode=rw",
-            uri=True,
-            isolation_level=None,
-            timeout=0,
-        )
-        try:
-            configure(db)
-            # This second page observation does not establish that hot-journal
-            # recovery has happened. Recovery ordering needs a separate control.
-            require(
-                db.execute("PRAGMA page_size").fetchone() == (4096,),
-                "SQLite page size",
-            )
-            require(
-                db.execute("PRAGMA max_page_count=1024").fetchone() == (1024,),
-                "page ceiling",
-            )
-            require(db.execute("PRAGMA page_count").fetchone()[0] <= 1024, "page count")
-            require(
-                db.execute("PRAGMA application_id").fetchone() == (APPLICATION_ID,),
-                "application format",
-            )
-            require(
-                db.execute("PRAGMA user_version").fetchone() == (FORMAT_VERSION,), "format version"
-            )
-            require(
-                db.execute("PRAGMA encoding").fetchone() == ("UTF-8",),
-                "database encoding",
-            )
-            require(db.execute("PRAGMA auto_vacuum").fetchone() == (0,), "auto vacuum")
-            schema = db.execute(
-                "SELECT type,name,tbl_name,rootpage,sql FROM sqlite_schema LIMIT 2"
-            ).fetchall()
-            require(
-                schema == [("table", "durable", "durable", 2, SCHEMA)],
-                "exact singleton schema",
-            )
-            shapes = db.execute(
-                "SELECT singleton,typeof(epoch),length(epoch),typeof(boot),length(boot),"
-                "typeof(revision),typeof(digest),length(digest),typeof(image),length(image) "
-                "FROM durable LIMIT 2"
-            ).fetchall()
-            require(
-                shapes
-                == [
-                    (
-                        1,
-                        "blob",
-                        16,
-                        "blob",
-                        16,
-                        "integer",
-                        "blob",
-                        32,
-                        "blob",
-                        IMAGE_BYTES,
-                    )
-                ],
-                "row shape",
-            )
-            row = db.execute(
-                "SELECT epoch,boot,revision,digest,image FROM durable WHERE singleton=1"
-            ).fetchone()
-            stored_epoch, stored_boot, revision, checksum, image = cast(
-                tuple[bytes, bytes, int, bytes, bytes], row
-            )
-            require(stored_epoch == epoch and stored_boot == boot, "epoch/boot")
-            require(0 <= revision <= MAX_REVISION, "revision")
-            require(checksum == digest(epoch, boot, revision, image), "digest")
-            require(
-                db.execute("PRAGMA integrity_check(1)").fetchall() == [("ok",)],
-                "integrity",
-            )
-            snapshot = Snapshot(epoch, boot, revision, decode_image(image))
-            snapshot.validate()
-            return snapshot
-        finally:
-            db.close()
+        # Keep this descriptor until SQLite is closed. Closing another descriptor
+        # for the same inode during a POSIX SQLite read could release its locks.
+        # This is NOT path-replacement exclusion; publication must supply that.
+        with path.open("rb", buffering=0) as stream:
+            _validate_file(stream)
+            return _read_existing(path, epoch, boot, stream)
     except (OSError, sqlite3.Error) as error:
         raise InvalidFormat("storage read refused") from error
+
+
+def _read_existing(path: Path, epoch: bytes, boot: bytes, stream: BinaryIO) -> Snapshot:
+    """One coherent read, under the external sole-runtime/path-exclusion premise."""
+    db = sqlite3.connect(
+        path.resolve().as_uri() + "?mode=rw",
+        uri=True,
+        isolation_level=None,
+        timeout=0,
+    )
+    try:
+        configure(db)
+        db.execute("BEGIN").close()
+        # HEADER_VALUE emits a read transaction without loading sqlite_schema.
+        # On the pinned runtime it recovers a hot journal before returning.
+        application_id = db.execute("PRAGMA application_id").fetchone()
+        require(
+            db.execute("PRAGMA page_size").fetchone() == (4096,),
+            "SQLite page size",
+        )
+        _validate_file(stream)
+        require(
+            db.execute("PRAGMA max_page_count=1024").fetchone() == (1024,),
+            "page ceiling",
+        )
+        require(db.execute("PRAGMA page_count").fetchone()[0] <= 1024, "page count")
+        require(
+            application_id == (APPLICATION_ID,),
+            "application format",
+        )
+        require(db.execute("PRAGMA user_version").fetchone() == (FORMAT_VERSION,), "format version")
+        require(
+            db.execute("PRAGMA encoding").fetchone() == ("UTF-8",),
+            "database encoding",
+        )
+        require(db.execute("PRAGMA auto_vacuum").fetchone() == (0,), "auto vacuum")
+        schema = db.execute(
+            "SELECT type,name,tbl_name,rootpage,sql FROM sqlite_schema LIMIT 2"
+        ).fetchall()
+        require(
+            schema == [("table", "durable", "durable", 2, SCHEMA)],
+            "exact singleton schema",
+        )
+        shapes = db.execute(
+            "SELECT singleton,typeof(epoch),length(epoch),typeof(boot),length(boot),"
+            "typeof(revision),typeof(digest),length(digest),typeof(image),length(image) "
+            "FROM durable LIMIT 2"
+        ).fetchall()
+        require(
+            shapes
+            == [
+                (
+                    1,
+                    "blob",
+                    16,
+                    "blob",
+                    16,
+                    "integer",
+                    "blob",
+                    32,
+                    "blob",
+                    IMAGE_BYTES,
+                )
+            ],
+            "row shape",
+        )
+        row = db.execute(
+            "SELECT epoch,boot,revision,digest,image FROM durable WHERE singleton=1"
+        ).fetchone()
+        stored_epoch, stored_boot, revision, checksum, image = cast(
+            tuple[bytes, bytes, int, bytes, bytes], row
+        )
+        require(stored_epoch == epoch and stored_boot == boot, "epoch/boot")
+        require(0 <= revision <= MAX_REVISION, "revision")
+        require(checksum == digest(epoch, boot, revision, image), "digest")
+        require(
+            db.execute("PRAGMA integrity_check(1)").fetchall() == [("ok",)],
+            "integrity",
+        )
+        snapshot = Snapshot(epoch, boot, revision, decode_image(image))
+        snapshot.validate()
+        db.execute("ROLLBACK").close()
+        return snapshot
+    finally:
+        db.close()
 
 
 @dataclass(frozen=True)

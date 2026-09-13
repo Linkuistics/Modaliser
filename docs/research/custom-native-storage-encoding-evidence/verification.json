@@ -2,44 +2,76 @@
   "python": "3.14.7",
   "sqlite": "3.53.4",
   "sqlite_source_id": "2026-07-24 19:02:57 bf7c7f30031888f4e796e429ab3978879485813aaca6f641c7b33e4e09459bcc",
+  "reader_source": {
+    "sqlite_version": "3.53.4",
+    "sqlite_source_id": "2026-07-24 19:02:57 bf7c7f30031888f4e796e429ab3978879485813aaca6f641c7b33e4e09459bcc",
+    "archive_url": "https://www.sqlite.org/2026/sqlite-amalgamation-3530400.zip",
+    "archive_sha256": "1e71ddf93849c6a6ecf58b827c0692073d2dd7ee40196158068f7b29f422e87d",
+    "source_member": "sqlite-amalgamation-3530400/sqlite3.c",
+    "source_sha256": "b1dd5d74ec7f29055a6684fa06fb3c2f6821c87dd38f9a458dfd2e8a1db28189",
+    "python_extension_link_target": "/opt/homebrew/opt/sqlite/lib/libsqlite3.dylib",
+    "source_read": [
+      {
+        "lines": "144589-144626,145320-145322,145396-145409",
+        "fact": "page_size has no NeedSchema flag and reports cached B-tree page size; page_count and max_page_count load schema."
+      },
+      {
+        "lines": "147122-147164,100734,76508-76517,64935-65068",
+        "fact": "application_id HEADER_VALUE emits Transaction/ReadCookie; the read transaction reaches lockBtree and PagerSharedLock hot-journal playback before page-one metadata is returned."
+      },
+      {
+        "lines": "131787-131820",
+        "fact": "BEGIN DEFERRED changes autocommit without itself opening the B-tree read transaction."
+      },
+      {
+        "lines": "148163-148173,145461-145482,105393-105406",
+        "fact": "schema loading can recover through its own read transaction; MaxPgcnt is applied only after schema compilation and cannot lower the ceiling below the current page count."
+      }
+    ],
+    "scope": "Source identity and executed Python-linked controls, not a rebuilt-binary equivalence proof, Apple SQLite/native-adapter evidence, VFS fault-injection or power-loss durability. The verifier pins runtime identity and this source record; it does not download/rebuild the archive on each run."
+  },
   "system": "Darwin",
   "release": "25.6.0",
   "machine": "arm64",
   "subjects_before": {
-    "format_model.py": "799a90a67ab95a99e92e3efc6432d054dee9412252ae866d6942c6b160217caa",
+    "format_model.py": "22f75076a1254d408ffae99dfa20a5a690d171e91fb9f552ac616a04786d065e",
     "test_format.py": "3d8de792a898292365e0f12f8f3131a482c8b7702a36bd41898ec366c62cb2bd",
+    "test_read_validation.py": "84438fa403c393e9c65dd4e3ece339a8a895a3557d53b90bc917c027c26194d9",
     "cache_model.py": "76e48698969ba165ced7553cd4412b9787e920ab7da7f6e7d3064eba7d56f077",
     "test_cache.py": "3580039508a9ac98e3da6f337c4c2f1e99dc9011a206152fea51eecaee759c47",
     "receiver_model.py": "874c054c5bded20d7ebca3d05ea66e65136a4436f8091d52e98c910edb5c699a",
     "test_receiver.py": "6eef0739c5f668454cae1af604060766767b9c95adc4cc218d9e356cc72a2737",
-    "verify_format.py": "9f1a7ce9cd8757dfa8725ec8e2e0cee5cc5fd5a816a4df81281a7fb008004784",
-    "pyrightconfig.json": "9cab02de8b4d649ac35beb3f4fa86fa956c40b7a19d8859197e1aa695eb170b4"
+    "verify_format.py": "7905c6c5e5e5fe253a732d5b8002f39e74bcde0e9487e325a5670e4a237e9415",
+    "pyrightconfig.json": "3a9d36dba4da5b8e8bf57c5fb0b3f52e2ef3cb14780138071599b3fad8505d4f",
+    "reader_source.json": "a7216d8246c7dc8c55271dfde3c3be56baf82a4b34c22c5f6e614b035c09f92a"
   },
   "subjects_after": {
-    "format_model.py": "799a90a67ab95a99e92e3efc6432d054dee9412252ae866d6942c6b160217caa",
+    "format_model.py": "22f75076a1254d408ffae99dfa20a5a690d171e91fb9f552ac616a04786d065e",
     "test_format.py": "3d8de792a898292365e0f12f8f3131a482c8b7702a36bd41898ec366c62cb2bd",
+    "test_read_validation.py": "84438fa403c393e9c65dd4e3ece339a8a895a3557d53b90bc917c027c26194d9",
     "cache_model.py": "76e48698969ba165ced7553cd4412b9787e920ab7da7f6e7d3064eba7d56f077",
     "test_cache.py": "3580039508a9ac98e3da6f337c4c2f1e99dc9011a206152fea51eecaee759c47",
     "receiver_model.py": "874c054c5bded20d7ebca3d05ea66e65136a4436f8091d52e98c910edb5c699a",
     "test_receiver.py": "6eef0739c5f668454cae1af604060766767b9c95adc4cc218d9e356cc72a2737",
-    "verify_format.py": "9f1a7ce9cd8757dfa8725ec8e2e0cee5cc5fd5a816a4df81281a7fb008004784",
-    "pyrightconfig.json": "9cab02de8b4d649ac35beb3f4fa86fa956c40b7a19d8859197e1aa695eb170b4"
+    "verify_format.py": "7905c6c5e5e5fe253a732d5b8002f39e74bcde0e9487e325a5670e4a237e9415",
+    "pyrightconfig.json": "3a9d36dba4da5b8e8bf57c5fb0b3f52e2ef3cb14780138071599b3fad8505d4f",
+    "reader_source.json": "a7216d8246c7dc8c55271dfde3c3be56baf82a4b34c22c5f6e614b035c09f92a"
   },
   "contracts_before": {
     "CONTEXT.md": "c82370b3eef330412d5f98ffc3ac0ec60bd412a051d216421e4a8c2608173217",
-    "docs/specs/vscode-native-editor-storage.md": "6b2726973011e01499aa85a8ea213874314791495459a15087be5b1f781249d1",
+    "docs/specs/vscode-native-editor-storage.md": "f5132e0ac0127a1e9ca44d9d1102a5daf9895a3e592994e28230c74bb5fafa35",
     "docs/specs/vscode-native-editor-transaction.md": "14096848428eaf78a927bedf6024d4ff4188994d5451f3799541b42c3bff754c",
     "docs/specs/vscode-window-parts.md": "4ef57e29a3ae3a4c8bf290e186bc422dbba59063590ac5b3ca16f770308bf498",
     "docs/specs/models/README.md": "1b00a47c920040c3e4294197c8ccceadb86e346d2830789f5635f7aa473eeb18",
-    "docs/research/custom-native-storage-encoding.md": "49e9682b2796673e28eaf8ea05381fe34454a889285d3c1214e64c67251c0793"
+    "docs/research/custom-native-storage-encoding.md": "9d315b03386b170755a9cae4f2980fdf05f438562d1299e2bed0ab7c99c5c2f2"
   },
   "contracts_after": {
     "CONTEXT.md": "c82370b3eef330412d5f98ffc3ac0ec60bd412a051d216421e4a8c2608173217",
-    "docs/specs/vscode-native-editor-storage.md": "6b2726973011e01499aa85a8ea213874314791495459a15087be5b1f781249d1",
+    "docs/specs/vscode-native-editor-storage.md": "f5132e0ac0127a1e9ca44d9d1102a5daf9895a3e592994e28230c74bb5fafa35",
     "docs/specs/vscode-native-editor-transaction.md": "14096848428eaf78a927bedf6024d4ff4188994d5451f3799541b42c3bff754c",
     "docs/specs/vscode-window-parts.md": "4ef57e29a3ae3a4c8bf290e186bc422dbba59063590ac5b3ca16f770308bf498",
     "docs/specs/models/README.md": "1b00a47c920040c3e4294197c8ccceadb86e346d2830789f5635f7aa473eeb18",
-    "docs/research/custom-native-storage-encoding.md": "49e9682b2796673e28eaf8ea05381fe34454a889285d3c1214e64c67251c0793"
+    "docs/research/custom-native-storage-encoding.md": "9d315b03386b170755a9cae4f2980fdf05f438562d1299e2bed0ab7c99c5c2f2"
   },
   "cases": [
     {
@@ -268,6 +300,14 @@
     },
     {
       "case": "test_cached_only_receipt_has_no_invocation_write",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cached_page_size_does_not_trigger_recovery[header-read]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cached_page_size_does_not_trigger_recovery[legacy-ceiling]",
       "outcome": "passed"
     },
     {
@@ -652,6 +692,32 @@
       "outcome": "passed"
     },
     {
+      "case": "test_hot_journal_recovers_original_complete_snapshot",
+      "outcome": "passed",
+      "observations": {
+        "original_main_sha256": "1c49d99070eb5865ac134b45805be6636444e591edc52ecbf63482f150f4d137",
+        "original_main_bytes": "16384",
+        "crashed_main_sha256": "8e3d3a13d30a4db08ec60cf20de681f16da074f2509dd3d4402fdaec2d4a9dad",
+        "crashed_main_bytes": "77824",
+        "recovered_main_sha256": "1c49d99070eb5865ac134b45805be6636444e591edc52ecbf63482f150f4d137",
+        "recovered_main_bytes": "16384",
+        "hot_journal_sha256": "ef131eb4c9efbc88ed15b96377c3061352a842c9be79fd6f2b7e4f489c1885ed",
+        "hot_journal_bytes": "9728"
+      }
+    },
+    {
+      "case": "test_initial_byte_bound_precedes_sqlite_open[0]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_initial_byte_bound_precedes_sqlite_open[4095]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_initial_byte_bound_precedes_sqlite_open[4198400]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_interrupted_policy_counts_preparations_and_durable_commits[after-seed-1-10-16-False]",
       "outcome": "passed"
     },
@@ -729,6 +795,14 @@
     },
     {
       "case": "test_interrupted_policy_counts_preparations_and_durable_commits[reclaim-uncertain-old-1-14-20-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_reader_returns_no_snapshot_and_can_retry[after-playback]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_reader_returns_no_snapshot_and_can_retry[before-recovery]",
       "outcome": "passed"
     },
     {
@@ -921,6 +995,10 @@
     },
     {
       "case": "test_late_old_drain_keeps_newer_receipt_history",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_limits_precede_recovery_and_schema",
       "outcome": "passed"
     },
     {
@@ -1129,6 +1207,22 @@
       "outcome": "passed"
     },
     {
+      "case": "test_preflight_preserves_recoverable_damage[magic]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_preflight_preserves_recoverable_damage[page-size]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_preflight_preserves_recoverable_damage[partial]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_preflight_preserves_recoverable_damage[rollback]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_real_database_roundtrip",
       "outcome": "passed"
     },
@@ -1197,6 +1291,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_recovered_wrong_page_size_refuses_before_ceiling",
+      "outcome": "passed"
+    },
+    {
       "case": "test_replacement_peer_has_no_old_receiver_authority",
       "outcome": "passed"
     },
@@ -1253,6 +1351,10 @@
     },
     {
       "case": "test_separate_cache_version_refuses_without_modification",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_shape_and_blob_share_one_read_snapshot",
       "outcome": "passed"
     },
     {
@@ -2229,6 +2331,102 @@
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
       "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "validate-recovered-format-too-early",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_recovered_wrong_page_size_refuses_before_ceiling",
+      "assertion": "recovered page format was not refused before the ceiling",
+      "line": 151,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "read-without-snapshot",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_shape_and_blob_share_one_read_snapshot",
+      "assertion": "shape and BLOB reads escaped their snapshot",
+      "line": 262,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "omit-reader-limits",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_limits_precede_recovery_and_schema",
+      "assertion": "recovery preceded connection limits",
+      "line": 308,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "close-header-during-read",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_shape_and_blob_share_one_read_snapshot",
+      "assertion": "shape and BLOB reads escaped their snapshot",
+      "line": 262,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "bypass-preflight-partial",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_preflight_preserves_recoverable_damage[partial]",
+      "assertion": "recoverable damage bypassed preflight",
+      "line": 190,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "bypass-preflight-magic",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_preflight_preserves_recoverable_damage[magic]",
+      "assertion": "recoverable damage bypassed preflight",
+      "line": 190,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "bypass-preflight-page-size",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_preflight_preserves_recoverable_damage[page-size]",
+      "assertion": "recoverable damage bypassed preflight",
+      "line": 190,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "bypass-preflight-rollback",
+      "source_file": "format_model.py",
+      "test_file": "test_read_validation.py",
+      "case": "test_preflight_preserves_recoverable_damage[rollback]",
+      "assertion": "recoverable damage bypassed preflight",
+      "line": 190,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
     }
   ],
   "quality_checks": [
@@ -2256,7 +2454,7 @@
         "."
       ],
       "exit_code": 0,
-      "stdout": "7 files already formatted\n",
+      "stdout": "8 files already formatted\n",
       "stderr": ""
     },
     {
@@ -2273,5 +2471,5 @@
       "stderr": ""
     }
   ],
-  "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/commit/recovery traces, a two-descriptor/one-history companion receiver and temporary SQLite format validation. Receiver inputs assume assigned stream-bound tickets, truthful serialized snapshots and joined unattached-stream closes; actual promises, wire delivery and full host/receiver composition are not exercised. Cache traces use atomic before/after images through the codec, independent simulated native debt, truthful certificates and resolved seal/exclusion/join inputs; they are not SQLite fault injection or exhaustive exploration. Process-owned allocator lifetime is assumed; retained-side observation flag changes are unmodeled. No AppKit capture/equality observation, runtime companion adapter, peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
+  "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/commit/recovery traces, a two-descriptor/one-history companion receiver and temporary SQLite format validation, real owned-process hot rollback journals, preflight damage refusals, coherent read snapshots and interruptions before recovery/after completed playback. A torn current header is explicitly injected over a real journal; no kill or I/O failure inside playback is measured. Receiver inputs assume assigned stream-bound tickets, truthful serialized snapshots and joined unattached-stream closes; actual promises, wire delivery and full host/receiver composition are not exercised. Cache traces use atomic before/after images through the codec, independent simulated native debt, truthful certificates and resolved seal/exclusion/join inputs; they are not SQLite fault injection or exhaustive exploration. Process-owned allocator lifetime is assumed; retained-side observation flag changes are unmodeled. No AppKit capture/equality observation, runtime companion adapter, peak journal/allocator bound, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
 }

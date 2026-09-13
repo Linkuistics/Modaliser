@@ -29,8 +29,9 @@ created by reading them. Cached is separate preparation provenance for a skipped
 write. The native quiescence work still owns actual completion predicates.
 
 SQLite's [file format](https://www.sqlite.org/fileformat2.html#the_database_header)
-places the page size in the fixed database header; the reader checks it before
-applying the 1024-page ceiling, then rechecks through SQLite. The fixture sets
+places the page size in the fixed database header; the reader checks it in
+preflight, triggers recovery, then checks the recovered page size and physical
+envelope before applying the 1024-page ceiling. The fixture sets
 4096-byte pages before creating its table. Its [STRICT table](https://www.sqlite.org/stricttables.html)
 adds write-time type enforcement, while the reader separately validates schema,
 row count, stored types, byte extents and checksum. SQLite's
@@ -308,6 +309,79 @@ the full typed receipt domain and exact refusal atomicity absent from Quint's
 two-payload abstraction. They agree on the modelled supersession, attachment/drain,
 one-shot navigation and history rules; neither establishes complete wire lifecycle.
 
+## Recovered-state reader
+
+The [reader controls](custom-native-storage-encoding-evidence/test_read_validation.py)
+use Python 3.14.7 linked to Homebrew SQLite 3.53.4. The
+[source record](custom-native-storage-encoding-evidence/reader_source.json) pins the
+[official amalgamation](https://www.sqlite.org/2026/sqlite-amalgamation-3530400.zip),
+its archive/source hashes and inspected ranges. Its source ID exactly matches
+the running library. This is separate from Apple's native join library and is
+not a proof that an independently rebuilt binary would be identical.
+
+In that source, `page_size` returns cached B-tree metadata and has no NeedSchema
+flag. Both `max_page_count` and `page_count` require schema loading; the former
+can therefore recover before applying its ceiling. The read-only
+`application_id` header pragma instead emits Transaction/ReadCookie operations
+without requesting schema loading. The B-tree read reaches PagerSharedLock,
+which checks and plays back a hot journal before returning page-one metadata.
+BEGIN DEFERRED alone only changes autocommit state. These source distinctions
+are exercised against the linked runtime, rather than inferred from pragma names.
+SQLite's [rollback-locking contract](https://www.sqlite.org/lockingv3.html#hot_journals)
+describes the recovery write, synchronization and journal-finalization effects.
+
+The reader now keeps one explicit read transaction from that header read through
+schema, shape, BLOB, digest and integrity validation. It checks recovered page
+size and repeats the physical envelope before the ceiling. The ceiling pragma
+can still load schema before its limit takes effect; connection limits and the
+physical envelope precede that work. A 100-byte unbuffered header descriptor
+stays open until the SQLite connection closes, avoiding stale buffered bytes and
+the [POSIX close/lock hazard](https://www.sqlite.org/howtocorrupt.html#posix_advisory_locks_canceled_by_a_separate_thread_doing_close).
+The same snapshot protects shape-before-copy against cooperating SQLite commits,
+consistent with [SQLite read isolation](https://www.sqlite.org/isolation.html).
+It adds no runtime lease or defense against direct file writes or replaced paths.
+
+| Control | Observation and discriminator |
+|---|---|
+| Real hot journal | An owned child starts an immediate transaction, changes the revision/image and schema, requests cache_size=1 and forces spill, then kills only itself. The main bytes differ from the original and the journal has SQLite's magic, positive record count and original page width. Reading restores the original full byte image and complete obligation snapshot; the journal disappears. The report retains before/crashed/recovered and journal hashes and extents. |
+| Cached observation | Connection limits, BEGIN and `page_size` leave the crashed main/journal unchanged. Separate controls then execute `application_id` or the legacy `max_page_count=1024`: both restore the original bytes before returning. This is executed evidence for both orders. |
+| Checking too early | A real journal contains an original, valid 1-KiB database. After the child exits, the test simulates a torn current page-size field claiming 4 KiB and aligns the current extent. The old reader accepted it. The changed reader refuses specifically at recovered SQLite page size before the ceiling is even authorized. Moving both recovered checks ahead of the header read kills that assertion. This header edit is a fault injection, not a normal SQLite page-size-changing transaction. The separate intact 1-KiB control remains unchanged. |
+| Preflight availability | Partial final page, invalid magic, wrong page size and invalid rollback header each refuse with their precise preflight reason, leaving main and journal byte-identical. Explicit raw SQLite playback on those owned fixtures restores each original. Four separate guard mutations cause ordinary reads to pass and fail the named refusal assertion. No production bypass is authorized. |
+| Read coherence | A separate owned process attempts a valid new-revision commit after shape checking and just before BLOB execution. It gets BUSY while the reader returns the original snapshot; it commits once the read returns. Omitting the read transaction lets revision 8 replace the expected revision 7 and kills the snapshot assertion. A separate mutation closes the raw header descriptor during the read and lets the writer commit, also violating the snapshot assertion. This controls a cooperating rollback-mode writer, not runtime/path exclusion. |
+| Limits | An authorizer observes all eight effective limits and disabled trusted schema at the first header read. A mutation omitting reader configuration fails that assertion. The source/read controls place recovery before stored-schema inspection. |
+| Interrupted read | SQLite progress-handler interruption at the header read is exercised before recovery and after completed playback. Both return SQLITE_INTERRUPT through reader refusal, return no snapshot, and allow a fresh complete read. The first leaves the hot bytes unchanged; the second has already restored the main image and finalized the journal. No kill or I/O fault inside playback is measured. |
+| Initial extent | Zero bytes, a sub-page file and a file exceeding the 4-MiB ceiling refuse before SQLite opens them. These are bound checks, not total memory measurements. |
+
+Strict preflight remains the chosen reader boundary. Letting any damaged header
+enter SQLite would offer more automatic salvage but would spend input/journal
+resources before establishing this candidate's envelope. Setting the ceiling
+first would itself load schema/recover before validating the recovered width.
+The selected header read permits recovery before schema loading while preserving
+the initial guards. Reopen the preflight policy only with a bounded recovery
+entry and the host-owned repair/exclusion authority; a general reset or silent
+journal deletion is never its replacement.
+
+The exact availability cost belongs to `custom-native-storage-epochs-k83`:
+these four recoverable preflight failures require an explicit controlled repair
+step, including an interrupted playback that leaves the same inadmissible shape.
+After a failed read, keep the expected epoch and obligations, join the reader,
+then retry validation under established exclusion or preserve the main/journal
+for that repair actor. A recovered file after a failed read is not an accepted
+snapshot. k83 must supply the user procedure, quiescence premises and interrupted
+repair behavior; this design grants no epoch transition and waives no permanent
+refusal. The reader's synchronization settings remain those of its linked
+connection default; the candidate's EXTRA/fullfsync deployment contract is not
+established by this read-order experiment.
+
+Allocation k91 retains journal admission and peak space, playback of advertised
+original extents, schema/pager work before the ceiling, retained read-cache
+lifetime and all original/current-seal image pairs. The new header rereads are
+fixed requests and add one retained descriptor, not an input-sized collection.
+Recovery may already have extended/written/synced the main file before its
+recovered extent is checked. Neither final database size nor the passing reader
+controls bound that peak work. Publication k87 retains every runtime/callback
+and path-exclusion proof.
+
 ## Reproduce and evidence
 
 Run from the repository root with Python 3.14, pytest, Ruff and uv (the verifier
@@ -320,7 +394,7 @@ python3 docs/research/custom-native-storage-encoding-evidence/verify_format.py
 The [verifier](custom-native-storage-encoding-evidence/verify_format.py) records
 the exact Python and linked SQLite identities in its
 [report](custom-native-storage-encoding-evidence/verification.json). It hashes
-the eight executable/configuration subjects before/after the run and
+the named executable/configuration and pinned-source-record subjects before/after the run and
 each private mutant. It also freezes the storage, transaction and window-parts specs, glossary,
 model README and this research note, retaining their before/after digests in the report. It independently collects the case inventory, requires
 every collected case to pass without skips/setup errors, and accepts a mutation
@@ -328,7 +402,7 @@ only at its named case, message and source assertion line. Wrong-line and
 wrong-message probes must fail to match; a unit control also rejects a different
 case and setup error. Mutants run only their named case, not the entire suite.
 
-The completed run passes 358 cases and kills sixty-two mutations at their intended
+The completed run passes 373 cases and kills seventy mutations at their intended
 assertions. The measured Python-linked SQLite build is separate from Apple's
 library characterized by the [native join controls](custom-native-storage-join.md).
 Ruff checks and formatting at 100 columns and strict Pyright also pass; the
@@ -436,18 +510,16 @@ supply no native latency, preparation-loss frequency or persistence measurement.
 
 The receipt codec and companion fixture now have separate typed inputs. Admission
 is specified only by the transaction table; the fixture supplies no host phase as
-a receiver. The complete application/cache/receipt candidate still requires its
-review before read validation or allocation consumes it. The separate instruments
+a receiver. The application/cache/receipt design has its integrated reviews;
+the reader's producer review precedes allocation. The separate instruments
 do not establish that every transaction path is representable or correctly composed.
 
-The reader's second page_size observation is not a measured post-recovery check.
-Recovery-trigger ordering needs a hot-journal instrument before downstream use.
-The preflight also refuses any main-file extent not divisible by 4096 before
-SQLite can recover a partial page; even a recoverable final page takes the
-separate repair path. That availability cost remains for the boot/repair design
-to resolve. Shape checking and BLOB fetching use separate autocommit statements
-under the stated sole-owner/no-foreign-writer premise; this codec does not itself
-exclude or safely characterize concurrent foreign writes.
+The recovered-state reader controls above establish the pinned pragma order and
+a coherent snapshot. Strict preflight still refuses repairable partial pages
+and headers, with that exact availability cost retained for boot/repair design.
+This codec supplies no runtime lease, path-replacement defense or general
+foreign-writer admission policy. Interrupted playback, journal/resource bounds
+and deployment synchronization remain separate evidence obligations.
 
 The hashed field-case IDs identify exact fixture bytes, not semantic field names.
 General refusal cases establish rejection, not which individual guard caused it;
@@ -460,7 +532,7 @@ Waiter controls both with and without learned activation.
 
 This slice models cache-dependent expected-image commits over the codec, but
 does not implement the actual SQLite commit/seal writer over that format, inject
-hot-journal or device failures, bound peak rollback-journal bytes or total
+device failures or interruption inside playback, bound peak rollback-journal bytes or total
 SQLite/Python/Swift allocations, or test an actual native adapter. The input
 limits and smaller image do not establish those properties. Original/current-
 seal copies and native schema/pager workspace remain allocation work.

@@ -65,3 +65,24 @@ Revision exhaustion pauses the entire store with all records/claims retained;
 its justified new-epoch publication must reset revision and cannot be another
 same-epoch seal. Preserve these costs without accepting permanent refusal or
 inventing the native certificate in this storage task.
+
+## Reviewed reader input
+
+Consume custom-native-storage-read-validation-k95 and its required review and
+integration. The ordinary reader retains strict preflight: partial final pages
+and invalid magic/page-size/rollback headers refuse before SQLite opens them.
+Owned hot-journal controls demonstrate all four being repairable when that
+preflight is explicitly bypassed. Supply the controlled repair route and exact
+user cost for those cases, including interrupted playback that leaves an
+inadmissible envelope. No reader result grants bypass or epoch-reset authority.
+
+Interruption before playback preserves the hot pair; interruption after playback
+can leave a fully recovered main file and finalized journal while returning no
+snapshot. A retry must start complete validation under established exclusion
+after joining the owned reader. Preserve possibly outstanding obligations and
+expected epoch throughout failure/interruption; account for partially recovered
+bytes even though k95 does not inject a failure inside playback. Same-epoch
+salvage, if selected, needs this actor's bounded recovery entry and k91's resource
+profile; a justified epoch transition still needs this leaf's independent
+quiescence and publication conditions. Do not reinterpret these inputs as a
+permanent-refusal waiver or a deployed EXTRA/fullfsync/power-loss result.

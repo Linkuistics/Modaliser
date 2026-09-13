@@ -20,12 +20,14 @@ ROOT = Path(__file__).resolve().parent
 SUBJECTS = (
     "format_model.py",
     "test_format.py",
+    "test_read_validation.py",
     "cache_model.py",
     "test_cache.py",
     "receiver_model.py",
     "test_receiver.py",
     "verify_format.py",
     "pyrightconfig.json",
+    "reader_source.json",
 )
 CONTRACTS = (
     "CONTEXT.md",
@@ -607,6 +609,69 @@ RECEIVER_MUTATIONS: tuple[Mutation, ...] = (
 )
 
 
+RECOVERY_READ = '        application_id = db.execute("PRAGMA application_id").fetchone()\n'
+RECOVERED_VALIDATION = (
+    "        require(\n"
+    '            db.execute("PRAGMA page_size").fetchone() == (4096,),\n'
+    '            "SQLite page size",\n'
+    "        )\n"
+    "        _validate_file(stream)\n"
+)
+READ_MUTATIONS = (
+    (
+        "validate-recovered-format-too-early",
+        "test_recovered_wrong_page_size_refuses_before_ceiling",
+        "recovered page format was not refused before the ceiling",
+        ((RECOVERY_READ + RECOVERED_VALIDATION, RECOVERED_VALIDATION + RECOVERY_READ),),
+    ),
+    (
+        "read-without-snapshot",
+        "test_shape_and_blob_share_one_read_snapshot",
+        "shape and BLOB reads escaped their snapshot",
+        (
+            ('        db.execute("BEGIN").close()\n', ""),
+            ('        db.execute("ROLLBACK").close()\n', ""),
+        ),
+    ),
+    (
+        "omit-reader-limits",
+        "test_limits_precede_recovery_and_schema",
+        "recovery preceded connection limits",
+        (
+            (
+                '        configure(db)\n        db.execute("BEGIN").close()\n',
+                '        db.execute("BEGIN").close()\n',
+            ),
+        ),
+    ),
+    (
+        "close-header-during-read",
+        "test_shape_and_blob_share_one_read_snapshot",
+        "shape and BLOB reads escaped their snapshot",
+        (
+            (
+                RECOVERED_VALIDATION,
+                RECOVERED_VALIDATION + "        stream.close()\n",
+            ),
+        ),
+    ),
+    *(
+        (
+            "bypass-preflight-" + damage,
+            "test_preflight_preserves_recoverable_damage[" + damage + "]",
+            "recoverable damage bypassed preflight",
+            ((guard, "True"),),
+        )
+        for damage, guard in (
+            ("partial", "size % 4096 == 0"),
+            ("magic", 'header[:16] == b"SQLite format 3\\x00"'),
+            ("page-size", 'header[16:18] == b"\\x10\\x00"'),
+            ("rollback", 'header[18:20] == b"\\x01\\x01"'),
+        )
+    ),
+)
+
+
 def inventory(root: Path) -> dict[str, str]:
     return {name: hashlib.sha256((root / name).read_bytes()).hexdigest() for name in SUBJECTS}
 
@@ -659,7 +724,16 @@ def run(root: Path, args: list[str]) -> subprocess.CompletedProcess[str]:
     environment.pop("PYTEST_ADDOPTS", None)
     environment.pop("PYTHONPATH", None)
     return subprocess.run(
-        [sys.executable, "-m", "pytest", "-p", "no:cacheprovider", *args],
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            "-p",
+            "no:cacheprovider",
+            "-o",
+            "junit_family=xunit1",
+            *args,
+        ],
         cwd=root,
         env=environment,
         text=True,
@@ -683,6 +757,14 @@ def read_cases(path: Path) -> list[ET.Element]:
 def verify() -> None:
     before = inventory(ROOT)
     contracts_before = contract_inventory()
+    source_record: dict[str, object] = json.loads((ROOT / "reader_source.json").read_text())
+    identity_db = sqlite3.connect(":memory:")
+    try:
+        source_id: str = identity_db.execute("SELECT sqlite_source_id()").fetchone()[0]
+    finally:
+        identity_db.close()
+    if source_record["sqlite_source_id"] != source_id:
+        raise RuntimeError("SQLite runtime changed; re-establish reader source/order evidence")
     quality: list[dict[str, object]] = []
     for command in (
         ["ruff", "check", "--select", "E,F,I", "--line-length", "100", "."],
@@ -703,14 +785,29 @@ def verify() -> None:
             }
         )
     collected = run(
-        ROOT, ["--collect-only", "-q", "test_format.py", "test_cache.py", "test_receiver.py"]
+        ROOT,
+        [
+            "--collect-only",
+            "-q",
+            "test_format.py",
+            "test_read_validation.py",
+            "test_cache.py",
+            "test_receiver.py",
+        ],
     )
     if collected.returncode != 0:
         raise RuntimeError(collected.stdout + collected.stderr)
     expected = sorted(
         line.split("::", 1)[1]
         for line in collected.stdout.splitlines()
-        if line.startswith(("test_format.py::", "test_cache.py::", "test_receiver.py::"))
+        if line.startswith(
+            (
+                "test_format.py::",
+                "test_read_validation.py::",
+                "test_cache.py::",
+                "test_receiver.py::",
+            )
+        )
     )
     if not set(CASE_NOTES).issubset(expected):
         raise RuntimeError("annotated case disappeared")
@@ -721,6 +818,7 @@ def verify() -> None:
             *CACHE_MUTATIONS,
             *RECEIVER_MUTATIONS,
             *RECEIVER_FORMAT_MUTATIONS,
+            *READ_MUTATIONS,
         )
     }
     if not set(CONTROL_NOTES).issubset(mutation_names):
@@ -734,6 +832,7 @@ def verify() -> None:
             [
                 "-q",
                 "test_format.py",
+                "test_read_validation.py",
                 "test_cache.py",
                 "test_receiver.py",
                 f"--junitxml={baseline_xml}",
@@ -742,6 +841,13 @@ def verify() -> None:
         if baseline.returncode != 0:
             raise RuntimeError(baseline.stdout + baseline.stderr)
         cases = read_cases(baseline_xml)
+        observations = {
+            case.get("name", ""): {
+                prop.get("name", ""): prop.get("value", "")
+                for prop in case.findall("properties/property")
+            }
+            for case in cases
+        }
         if sorted(case.get("name", "") for case in cases) != expected or any(
             case.find("failure") is not None for case in cases
         ):
@@ -762,6 +868,10 @@ def verify() -> None:
             + [
                 ("receiver_model.py", "test_receiver.py", name, case, marker, substitutions)
                 for name, case, marker, substitutions in RECEIVER_MUTATIONS
+            ]
+            + [
+                ("format_model.py", "test_read_validation.py", name, case, marker, substitutions)
+                for name, case, marker, substitutions in READ_MUTATIONS
             ]
         )
         for source_file, test_file, name, case_name, marker, substitutions in all_mutations:
@@ -835,6 +945,7 @@ def verify() -> None:
         "python": platform.python_version(),
         "sqlite": sqlite3.sqlite_version,
         "sqlite_source_id": sqlite_source,
+        "reader_source": source_record,
         "system": platform.system(),
         "release": platform.release(),
         "machine": platform.machine(),
@@ -846,6 +957,7 @@ def verify() -> None:
             {
                 "case": name,
                 "outcome": "passed",
+                **({"observations": observations[name]} if observations[name] else {}),
                 **({"current_obligation": CASE_NOTES[name]} if name in CASE_NOTES else {}),
             }
             for name in expected
@@ -854,7 +966,11 @@ def verify() -> None:
         "quality_checks": quality,
         "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/"
         "commit/recovery traces, a two-descriptor/one-history companion receiver and temporary "
-        "SQLite format validation. Receiver inputs assume assigned stream-bound tickets, "
+        "SQLite format validation, real owned-process hot rollback journals, preflight "
+        "damage refusals, coherent read snapshots and interruptions before recovery/after "
+        "completed playback. A torn current header is explicitly injected over a real "
+        "journal; no kill or I/O failure inside playback is measured. Receiver inputs assume "
+        "assigned stream-bound tickets, "
         "truthful serialized snapshots and joined unattached-stream closes; actual promises, "
         "wire delivery and full host/receiver composition are not exercised. Cache traces use "
         "atomic before/after images through the codec, independent simulated native debt, "
@@ -863,7 +979,7 @@ def verify() -> None:
         "retained-side "
         "observation flag changes are unmodeled. No AppKit capture/equality observation, "
         "runtime companion adapter, peak journal/"
-        "allocator bound, hot-journal fault injection, production codec, enrollment, path lease, "
+        "allocator bound, production codec, enrollment, path lease, "
         "cross-boot discharge, native certificate or GUI acceptance.",
     }
     (ROOT / "verification.json").write_text(json.dumps(report, indent=2) + "\n")

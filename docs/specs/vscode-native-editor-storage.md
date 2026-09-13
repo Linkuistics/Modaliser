@@ -10,8 +10,8 @@ The fixed encoding represents cached preparation separately from invocation-owne
 writes. The format-4 candidate defers Cached publication to focus Arm or terminal
 retirement, retains established reuse across initiation fencing, and preserves a
 live owner's historical positive focus result through receipt storage failure.
-Its application, cache and receipt semantics require review as a complete set
-before allocation or publication consumes the format. Receipt decoding returns
+Its application, cache and receipt semantics and recovered-state reader form the
+candidate consumed by allocation and publication after their required reviews. Receipt decoding returns
 a typed value independently of host phase; companion admission uses its own
 bounded descriptors and history under the transaction's receiver contract.
 The [encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
@@ -422,38 +422,51 @@ are receiver rules and premises, not changes to the typed value domain.
 
 ### Decode and allocation order
 
-1. Bound the main file's byte extent before opening it through SQLite. Read
-   only its fixed 100-byte header; refuse wrong page size/rollback format and a
-   byte extent not divisible by 4096 before applying the page ceiling. The latter
-   deliberately routes a partial final page to repair before SQLite can attempt
-   journal recovery, even if playback could repair it; boot/damaged-store repair
-   must account for that availability cost. Open existing storage without CREATE.
-   The candidate requires page validation after recovery and before setting
-   max_page_count to 1024, but the experiment's second page_size pragma does not
-   establish that recovery has occurred. Recovery-trigger ordering and a hot-
-   journal control remain required reader-validation work before consumption.
-   Preflight and recovery do not establish path stability; registration/exclusion
-   must provide that separately. Never edit a wrong-format file or remove its journal.
-2. Before schema compilation or row retrieval, install per-connection limits:
+1. Require the independently supplied expected epoch/boot and external runtime
+   and path exclusion. Bound the main file to 4096 through 4,194,304 bytes before
+   SQLite opens it. Read only the fixed 100-byte header; require SQLite magic,
+   4096-byte pages, rollback format bytes both 1, and a byte extent divisible by
+   4096. Missing, redirected or invalid input refuses before SQLite recovery.
+   This deliberately refuses even damage that playback could repair, as priced
+   below. Open existing storage read/write without CREATE.
+2. Before the first recovery-triggering read, schema compilation or row
+   retrieval, install per-connection limits:
    LENGTH 16,384, SQL_LENGTH 4096, COLUMN 16, EXPR_DEPTH 32,
    COMPOUND_SELECT 1, ATTACHED 0, VARIABLE_NUMBER 16, TRIGGER_DEPTH 0.
    Verify the effective limits and disable trusted schema. Compile only the
    module's fixed statements. SQLite documents that LENGTH also bounds an
    encoded row in its [limit contract](https://www.sqlite.org/limits.html).
-3. Require exact schema, application ID, version, encoding and auto-vacuum.
+3. Start one explicit deferred read transaction, then read the application ID
+   from the main database header. BEGIN alone and a cached page-size observation
+   are not recovery evidence. The pinned SQLite header-value read acquires the
+   B-tree read transaction, performs any hot-journal playback, and returns page-one
+   metadata without loading the stored schema. Failure returns no image. After
+   that read succeeds, require SQLite's recovered page size to be 4096 and
+   revalidate the physical byte/header envelope before setting the page ceiling
+   to 1024. Keep the raw header observation unbuffered and its descriptor open
+   until SQLite closes: stale buffered bytes are not recovered bytes, and closing
+   another descriptor for the inode can release POSIX SQLite locks. Neither
+   descriptor retention nor a read transaction proves path/runtime exclusion.
+   The ceiling pragma can compile schema before applying the ceiling; only the
+   byte/header bounds and connection limits precede that compilation. Verify the
+   returned ceiling and actual page count, including free pages.
+4. Require exact schema, application ID, version, encoding and auto-vacuum.
    Fetch at most two metadata rows to detect a non-singleton. Check every stored
    type/length before copying the image BLOB. Require expected epoch/boot,
    revision domain, digest and SQLite integrity before interpreting records.
-   The experiment checks shape and fetches the BLOB in separate autocommit
-   statements. Its sole-owner/no-foreign-writer premise must hold for those
-   bounds; it cannot itself detect or exclude a writer between them. This is
-   conditional evidence pending publication's exclusion proof, not a hostile-
-   concurrent-writer reader guarantee.
-4. Require exactly 8192 bytes before any record parser runs. Each record's
+   Keep the recovery/header read, schema validation, shape checks, BLOB retrieval
+   and integrity check in that same read snapshot. A cooperating rollback-mode
+   SQLite writer cannot commit between shape and copy. This adds coherence to
+   the existing sole-owner premise; it does not admit competing runtimes or
+   protect against path replacement, direct file writes or a replaced journal.
+5. Require exactly 8192 bytes before any record parser runs. Each record's
    offsets are constants. Check peer length and zero padding before decoding
    at most 103 bytes of UTF-8; construct no collection sized from input.
    Validate field combinations and the bounded cross-record sets before returning.
-5. Check the receipt's byte cap before UTF-8/JSON decoding. A byte scan rejects
+   End the read transaction and close its owned resources on every exit. No
+   partially validated snapshot escapes a refusal. Ending this read publishes
+   no application transition or resolution seal.
+6. Check the receipt's byte cap before UTF-8/JSON decoding. A byte scan rejects
    arrays, nesting and more than eight member positions before the JSON parser;
    the parser then rejects duplicates and requires exactly the seven defined
    members. The extra scanned position lets duplicate detection be independently
@@ -465,6 +478,45 @@ measurements. They do not bound SQLite's complete schema/pager workspace, rollba
 journal, filesystem allocation or simultaneous original/current-seal pairs.
 Those peak bounds remain required from the allocation design; page count,
 cache_size and journal_size_limit must not be substituted for them.
+
+The reader adds one retained read transaction and one fixed-header descriptor;
+it still retrieves only one bounded image. Header rereads have a fixed 100-byte
+request, with no allocation based on header fields. Recovery can write or extend
+the main file, sync it and finalize its journal before the recovered envelope or
+page ceiling is checked. The preflight main-file bound does not bound a hot
+journal's size, advertised original extent or playback work. Allocation must
+bound journal admission, pager/schema workspace before the ceiling, those
+recovery writes, the retained snapshot/cache lifetime, and simultaneous original
+and current-seal images. The reader creates no application write transaction,
+but its recovery effects cannot be budgeted as an inert file read.
+
+### Reader refusal and recovery
+
+An intact 1-KiB-page database is a wrong format and refuses without being edited.
+A damaged current header can instead pass preflight while journal playback
+restores a wrong-format original; that recovered format must refuse before the
+page ceiling even though SQLite has already changed the main file and finalized
+the journal. Refusal after entering SQLite never promises unchanged files.
+
+Partial final pages and invalid magic, page-size or rollback-format headers take
+the controlled storage-repair route before ordinary SQLite playback. Owned
+controls demonstrate all four being restored by SQLite when that preflight is
+deliberately bypassed. The exact availability cost is an explicit repair step
+for these recoverable images, including an interrupted recovery that leaves
+the envelope inadmissible. This is a retained boot/repair adoption requirement,
+not permission for the ordinary reader to patch headers, delete journals,
+restore stale backups or reset the store epoch.
+
+After BUSY, I/O failure or interruption, retain the expected epoch and all
+possibly outstanding obligations. Join the owned reader/worker before retrying
+under the established exclusion authority. Each retry starts validation again;
+it may encounter untouched, partly recovered or fully recovered bytes. A fully
+recovered database after an interrupted read still supplies no accepted snapshot
+until a new complete read succeeds. If preflight or recovery still refuses,
+preserve the database and journal for the host-owned repair actor. Boot/damaged-
+store recovery must specify that actor's bounded same-epoch salvage or justified
+epoch transition, its quiescence conditions, user steps and behavior when it is
+interrupted. File absence or readability alone grants none of that authority.
 
 ## Single writer and commit boundary
 
@@ -501,9 +553,10 @@ experiment explicitly creates and verifies 4096-byte pages and refuses a valid
 temporary memory need their own admission/preflight
 bounds; `journal_size_limit` would not bound an in-flight journal.
 
-The rollback journal is part of the store. Open the existing database read/write
-without CREATE and let SQLite recover an interrupted transaction before reading
-the image. Never delete or rename a hot journal to make an open succeed. SQLite
+The rollback journal is part of the store. After the reader's strict preflight,
+open the existing database read/write without CREATE and let SQLite recover an
+interrupted transaction before validating the recovered format and reading the
+image. Never delete or rename a hot journal to make an open succeed. SQLite
 documents automatic rollback and its filesystem assumptions in
 [atomic commit](https://www.sqlite.org/atomiccommit.html).
 
@@ -839,6 +892,15 @@ commits. It does not compose the SQLite writer or the complete seal machine;
 joined/resolved publication is an input to this model. Its live cache, native
 success, completion certificate and focus observation are separate facts. Those
 facts still need actual host enforcement and native evidence before adoption.
+
+The [recovered-state reader experiment](../research/custom-native-storage-encoding.md#recovered-state-reader)
+uses real owned-child hot journals and a matching SQLite source identity. It
+separates cached page-size observation from recovery, checks recovered width
+before the ceiling, preserves preflight refusal of repairable damage, and
+contests the read snapshot with a cooperating process. Progress-handler
+interruptions cover entry and completed playback followed by read failure;
+they do not inject a kill or I/O failure inside playback. Its connection-default
+synchronization is not the deployment EXTRA/fullfsync or power-loss witness.
 
 Whole-image SQLite replacement keeps the cross-record invariant inside one
 transaction and bounds encoding work, at the cost of rewriting the fixed 8-KiB
