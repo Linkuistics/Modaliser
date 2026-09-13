@@ -1,0 +1,43 @@
+{
+  "native": {
+    "version": "3.51.0",
+    "source_id": "2025-06-12 13:14:41 f0ca7bba1c5e232e5d279fad6338121ab55af0c8c68c84cdfb18ba5114dcaapl",
+    "library": "/usr/lib/libsqlite3.dylib",
+    "vfs": "unix",
+    "default_full": 1
+  },
+  "source_scope": "The inspected upstream version-3.51.0 sources explain the measured branches but are not Apple's modified source ID or a rebuild of its dyld image. The Python reader_source.json separately pins SQLite 3.53.4. Native VFS observations, not upstream equivalence, establish Apple's measured call order.",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/sqlite/sqlite/version-3.51.0/tool/mkpragmatab.tcl",
+      "sha256": "83f2439ecf96e1f7af7c49ee45c90eb552618c258dcb3dbe8833bd837f50873c",
+      "ranges": "52-55;186-188;225-227",
+      "fact": "fullfsync is a flag pragma; journal_mode and synchronous require schema."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/sqlite/sqlite/version-3.51.0/src/pager.c",
+      "sha256": "5ef7135d2d67ba7f2be6da0197854788ece57bccd2a743f6f1a5f33c94e8ce7b",
+      "ranges": "2107;3610-3645;4046-4055;5320-5378",
+      "fact": "Hot recovery synchronizes its journal with NORMAL before playback; pager flags select main sync flags and extraSync controls DELETE's directory request."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/sqlite/sqlite/version-3.51.0/src/pragma.c",
+      "sha256": "79aec2663d3cecdf59b4d30fe69458c40b04950e6b8b35f4f9e8fda609afa2ab",
+      "ranges": "522-524;1132-1151",
+      "fact": "NeedSchema loads before pragma dispatch; synchronous assignment refuses while autocommit is off."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/sqlite/sqlite/version-3.51.0/src/os_unix.c",
+      "sha256": "78637e7e2a75ca5b3b170f109ad8cb13b09a3cc8114396db33784d0edb351ea8",
+      "ranges": "3772-3840;3905-3953;6832-6871",
+      "fact": "full_fsync can downgrade failed F_FULLFSYNC to fsync. unixSync ignores some directory failures; unixDelete uses ordinary directory sync only when requested, and can ignore directory-open failure. These are upstream source facts, not observed Apple syscalls."
+    }
+  ],
+  "contracts": {
+    "vfs_shim": "https://www.sqlite.org/vfs.html#vfs_shims",
+    "file_methods": "https://www.sqlite.org/c3ref/io_methods.html",
+    "fullfsync": "https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/fcntl.2.html",
+    "persistence_limit": "https://developer.apple.com/documentation/xcode/reducing-disk-writes"
+  },
+  "acceptance_scope": "The exact native identity and successful direct file/directory F_FULLFSYNC calls are checked on the report's macOS/APFS runtime. This is not proof of APFS metadata or device persistence across power loss, nor acceptance of another filesystem, changed library, production adapter, or already-weakened storage history. The verifier pins this record but does not fetch source on each run."
+}

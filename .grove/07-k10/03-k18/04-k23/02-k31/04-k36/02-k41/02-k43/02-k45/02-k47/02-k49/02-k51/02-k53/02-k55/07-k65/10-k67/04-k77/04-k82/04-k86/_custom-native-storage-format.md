@@ -114,3 +114,22 @@ gap: synchronous/journal_mode setup can trigger playback before its settings
 apply, so the application EXTRA write profile cannot certify recovery. k91
 retains resource bounds; k87/k83 and k62/k63/k55/k57 retain their boundaries.
 This node and its ancestors remain live; no storage ADR or adoption is earned.
+
+## Recovery synchronization candidate
+
+k110 supplies the Apple SQLite/unix/local APFS synchronization profile through
+an explicitly selected forwarding VFS before open. Checked direct journal/main
+and directory flushes protect playback and unlink; the recovery entry barrier
+also covers cold opens and completed playback followed by format refusal.
+Application commits and seals use the same policy. The native instrument passes
+39 cases and six assertion-specific mutations, separating call returns, injected
+failures and owned process exits from unmeasured physical power-loss persistence.
+See `docs/research/custom-native-storage-recovery-sync.md` and the current storage
+spec. Its required same-stem review and any integration precede k91.
+
+k91 now prices the extra descriptors, flushes and retained read snapshot beside
+all existing peak bounds. k83 consumes failure/retry and unknown-history limits;
+a fresh successful barrier is neither historical freshness nor a seal or native
+certificate. k87 keeps exact-inode/directory binding and runtime/path/callback
+exclusion. The full deployed reader still owes native-library order/coherence
+controls. This node and its ancestors remain live; no storage ADR or adoption.

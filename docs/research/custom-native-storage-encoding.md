@@ -376,12 +376,15 @@ recover before applying the setting. synchronous cannot be changed after BEGIN.
 fullfsync is a flag pragma and can precede playback, but adds no directory sync
 by itself. On this non-EXTRA-default path, recovery journal deletion lacks the
 EXTRA directory barrier. A later EXTRA setting cannot cover an earlier recovery.
-The storage spec now separates the application-write profile from the unresolved
-recovery durability requirement, including possible journal resurrection after
-power loss. `custom-native-storage-recovery-sync-k110` must design and review that
-boundary before allocation; the experiment establishes no chosen barrier or
-power-loss outcome. The source record includes these branches and the authorizer
-bypass, separately from executed controls.
+The storage spec separates the application-write settings from its host-enforced
+recovery synchronization boundary, including possible journal resurrection after
+power loss. The separate [native synchronization experiment](custom-native-storage-recovery-sync.md)
+measures Apple's 3.51.0 VFS, adds checked direct file/directory flushes and a
+recovery entry barrier, and contests failure, retry and cold opens. These Python
+reader controls remain unchanged and implement none of that policy. Allocation
+must consume the native design after its separate review and any integration;
+neither experiment supplies a power-loss outcome. The source record includes the
+pragma and authorizer branches separately from executed controls.
 
 The durable reader requirement is recovered-format validation before stored
 schema compilation or ceiling application, with current header observations and
@@ -528,8 +531,9 @@ supply no native latency, preparation-loss frequency or persistence measurement.
 The receipt codec and companion fixture now have separate typed inputs. Admission
 is specified only by the transaction table; the fixture supplies no host phase as
 a receiver. The application/cache/receipt design has its integrated reviews;
-the reader review is integrated; recovery synchronization still needs its
-producer and review before allocation. The separate instruments
+the reader review is integrated; the native recovery synchronization candidate
+has separate call-order/failure evidence and requires its review before
+allocation. The separate instruments
 do not establish that every transaction path is representable or correctly composed.
 
 The recovered-state reader controls above establish the pinned pragma order and
@@ -537,8 +541,10 @@ a coherent read snapshot. Reader preflight admits in-bound partial final pages
 for playback; header refusal retains a controlled repair cost only where adequate
 original journal data exists. Boot/repair design must distinguish absent coverage.
 This codec supplies no runtime lease, path-replacement defense or general
-foreign-writer admission policy. Interrupted playback, journal/resource bounds
-and deployment synchronization remain separate evidence obligations.
+foreign-writer admission policy. The native synchronization experiment covers
+owned process exits between recovery callbacks, not interruption inside a flush
+or power loss. Journal/resource bounds, deployed-reader composition, historical
+freshness and platform persistence remain separate evidence obligations.
 
 The hashed field-case IDs identify exact fixture bytes, not semantic field names.
 General refusal cases establish rejection, not which individual guard caused it;

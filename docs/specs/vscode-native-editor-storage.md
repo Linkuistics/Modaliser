@@ -11,7 +11,11 @@ writes. The format-4 candidate defers Cached publication to focus Arm or termina
 retirement, retains established reuse across initiation fencing, and preserves a
 live owner's historical positive focus result through receipt storage failure.
 Its application, cache and receipt semantics and recovered-state reader form the
-candidate consumed by allocation and publication after their required reviews. Receipt decoding returns
+candidate consumed by allocation and publication after their required reviews.
+Recovery uses a host-enforced VFS synchronization boundary on the intended Apple
+SQLite/local APFS profile; successful flush calls are measured, while physical
+power-loss persistence and cross-boot release remain separate prerequisites.
+Receipt decoding returns
 a typed value independently of host phase; companion admission uses its own
 bounded descriptors and history under the transaction's receiver contract.
 The [encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
@@ -429,12 +433,16 @@ are receiver rules and premises, not changes to the typed value domain.
    checked only after playback, so an in-bound partial final page may recover.
    Missing, redirected or preflight-invalid input refuses before SQLite recovery.
    This deliberately refuses even damage that playback could repair, as priced
-   below. Open existing storage read/write without CREATE.
+   below. Install the recovery synchronization policy before opening existing
+   storage read/write without CREATE; every connection to this store uses it.
 2. Before the first recovery-triggering read, schema compilation or row
    retrieval, install per-connection limits:
    LENGTH 16,384, SQL_LENGTH 4096, COLUMN 16, EXPR_DEPTH 32,
    COMPOUND_SELECT 1, ATTACHED 0, VARIABLE_NUMBER 16, TRIGGER_DEPTH 0.
-   Verify the effective limits and disable trusted schema. Compile only the
+   Verify the effective limits, disable trusted schema and set fullfsync before
+   playback using the deployed library's verified flag-only setup. Defer
+   schema-reading synchronous/journal_mode configuration and verification until
+   the read snapshot ends. Compile only the
    module's fixed statements. SQLite documents that LENGTH also bounds an
    encoded row in its [limit contract](https://www.sqlite.org/limits.html).
 3. Establish a read snapshot with playback complete and the recovered page size
@@ -465,9 +473,13 @@ are receiver rules and premises, not changes to the typed value domain.
    offsets are constants. Check peer length and zero padding before decoding
    at most 103 bytes of UTF-8; construct no collection sized from input.
    Validate field combinations and the bounded cross-record sets before returning.
-   End the read transaction and close its owned resources on every exit. No
-   partially validated snapshot escapes a refusal. Ending this read publishes
-   no application transition or resolution seal.
+   After completed playback, perform the recovery entry barrier while retaining
+   the same read snapshot and descriptor bindings, including on a subsequently
+   refused format. Only a completely validated image with successful barriers
+   may escape. On an earlier read/I/O failure, join cleanup and retain recovery
+   pending; no best-effort barrier converts that failure to acceptance. End the
+   read transaction and close its owned resources on every exit. Ending this
+   read publishes no application transition or resolution seal.
 6. Check the receipt's byte cap before UTF-8/JSON decoding. A byte scan rejects
    arrays, nesting and more than eight member positions before the JSON parser;
    the parser then rejects duplicates and requires exactly the seven defined
@@ -481,8 +493,9 @@ hot-journal, cached-observation, recovered-wrong-page-size, partial-extent and
 read-coherence controls, and inspect that library's schema-loading path. Pragma
 schema flags and the first B-tree read are internal implementation details, not
 a portable SQLite promise. The Python-linked instance alone cannot authorize
-the deployed Apple library. Recovery synchronization remains an unresolved
-prerequisite below, independent of these format/order controls.
+the deployed Apple library. The recovery synchronization boundary below is
+independent of these format/order controls; its native probe is not a complete
+deployed reader.
 
 These are input and module-data bounds, not total Python/Swift/SQLite memory
 measurements. They do not bound SQLite's complete schema/pager workspace, rollback
@@ -490,7 +503,8 @@ journal, filesystem allocation or simultaneous original/current-seal pairs.
 Those peak bounds remain required from the allocation design; page count,
 cache_size and journal_size_limit must not be substituted for them.
 
-The reader adds one retained read transaction and one fixed-header descriptor;
+The reader adds one retained read transaction and one fixed-header descriptor,
+plus the synchronization policy's bound main/journal and directory descriptors;
 it still retrieves only one bounded image. Header rereads have a fixed 100-byte
 request, with no allocation based on header fields. Recovery can write or extend
 the main file, sync it and finalize its journal before the recovered envelope or
@@ -539,7 +553,9 @@ until a new complete read succeeds. If preflight or recovery still refuses,
 preserve the database and journal for the host-owned repair actor. Boot/damaged-
 store recovery must specify that actor's bounded same-epoch salvage or justified
 epoch transition, its quiescence conditions, user steps and behavior when it is
-interrupted. File absence or readability alone grants none of that authority.
+interrupted. A synchronization failure takes the recovery-pending disposition
+below even when the bytes now look valid or format refusal would otherwise be
+final. File absence or readability alone grants none of that authority.
 
 ## Single writer and commit boundary
 
@@ -555,15 +571,17 @@ path replacement, or prove that an earlier native effect ended.
 Each transition runs as an explicit immediate transaction. It validates the
 expected epoch, revision, digest, opening key and phase/role, computes the entire
 next image, then replaces image and metadata together with a conditional update.
-Exactly one matching row must change. Successful COMMIT at the native worker is
-the publication point. Only then may admission/capacity be released or dependent
+Exactly one matching row must change. Successful COMMIT at the native worker,
+with the synchronization policy active and no retained barrier failure, is the
+publication point. Only then may admission/capacity be released or dependent
 transport/native issue be considered. A Scheme callback merely reports that
 result; it cannot publish it, write again, or authorize another generation.
 
 Application write transactions require the local SQLite rollback journal in
 DELETE mode, synchronous EXTRA and macOS fullfsync, with effective settings
-verified before each write transaction. This does not establish those settings
-for recovery during connection setup. EXTRA adds the
+verified before each write transaction, after entry recovery and the read
+snapshot have completed. The VFS synchronization policy below remains active
+for each application commit and resolution seal as well as recovery. EXTRA adds the
 journal-directory sync missing from FULL; fullfsync requests macOS's stronger
 flush mechanism. These choices follow SQLite's
 [synchronization contract](https://www.sqlite.org/pragma.html#pragma_synchronous)
@@ -578,19 +596,132 @@ experiment explicitly creates and verifies 4096-byte pages and refuses a valid
 temporary memory need their own admission/preflight
 bounds; `journal_size_limit` would not bound an in-flight journal.
 
-Recovery synchronization is unresolved. In the pinned library, setting or
-reading synchronous and journal_mode first loads schema and can play back a hot
-journal at the connection's existing safety level. Setting synchronous after
-BEGIN is refused. Thus pragma ordering cannot upgrade that earlier playback to
-EXTRA; fullfsync can be set before it, but does not add EXTRA's directory sync.
-A non-EXTRA default leaves recovery's journal unlink without that requested
-barrier. The design must account for journal resurrection after power loss and
-exclude stale rollback replay or loss of accepted later state before permitting
-dependent effects or subsequent commits. Changing only the write-transaction
-wording does not discharge this requirement. A separately reviewed recovery
-barrier/profile and its failure, refusal and retry semantics are required before
-adoption; no host directory-sync mechanism or power-loss result is established
-here. The reader's successful format check is not that durability barrier.
+### Recovery synchronization
+
+The intended library is Apple's system SQLite through its unix VFS, on local
+APFS storage. Its measured connection default is synchronous FULL (2), with
+fullfsync off. Setting or reading synchronous/journal_mode can load schema and
+recover before applying the setting; synchronous assignment inside BEGIN is
+refused. With fullfsync set first, the measured hot-journal xSync still requests
+NORMAL, the main xSync requests FULL, and DELETE requests no directory sync.
+A later EXTRA pragma cannot cover that playback. The
+[native synchronization evidence](../research/custom-native-storage-recovery-sync.md)
+pins this library separately from the Python reader and upstream source.
+
+Choose a host-owned forwarding VFS installed before open and explicitly selected
+for every store connection, including diagnostic reads, recovery, commits and
+seals. SQLite documents [VFS shims](https://www.sqlite.org/vfs.html#vfs_shims) as
+a supported extension surface. This policy is private to the store; it does not
+replace the process's default VFS or change unrelated SQLite users. Forward the
+underlying locking and I/O, and require the following additional barriers:
+
+| Boundary | Required completion before continuing |
+|---|---|
+| Journal xSync, including hot-journal recovery | After successful underlying xSync, directly F_FULLFSYNC the bound journal descriptor, then its retained containing directory. Both must succeed before SQLite may restore, truncate or overwrite the main database. |
+| Main xSync | After successful underlying xSync, directly F_FULLFSYNC the bound main descriptor before reporting synchronization success. |
+| Journal DELETE | Refuse deletion after any retained synchronization failure. Otherwise directly F_FULLFSYNC the bound main before forwarding unlink, then directly F_FULLFSYNC the retained directory after successful unlink, regardless of SQLite's syncDir flag. Only then report deletion success. |
+| Every completed recovery read, including a cold open | The recovery entry barrier directly F_FULLFSYNCs the main and then its directory before an image can be accepted or later work can start. Retain the read snapshot and descriptor bindings through this barrier. A completed playback followed by format refusal still needs it. |
+
+Each direct call must itself report success. No fallback to fsync,
+F_BARRIERFSYNC, a successful base-VFS return or a later successful flush erases
+a failed strict call. Returning SQLite's synchronization/deletion error and
+retaining a native failure latch are both required; cleanup must not hide the
+failure even if SQLite later returns success. The pre-delete main flush is a
+conservative guard on every deletion path, including rollback cleanup; the
+earlier main xSync is not optimized away. The entry barrier covers a predecessor
+that died after unlink, so a cold open with no observed recovery callbacks is
+not a reason to skip it.
+
+The same policy on application commits and seals closes the next transaction's
+boundary too. Configure/verify EXTRA and DELETE only outside a transaction,
+after recovered-format validation; keep fullfsync enabled. The pinned recovery
+ordering and all barrier paths must be re-established if the library, VFS,
+filesystem or adapter changes. Unknown profiles and missing synchronization
+capabilities take explicit recovery/repair; they never silently select a weaker
+profile. Every participating operation must use the policy from enrollment
+onward. A successful entry barrier cannot retroactively certify a store whose
+earlier accepted Bind, promotion or Arm used weaker or unknown persistence.
+
+The host must bind every synchronization descriptor to the exact main/journal
+inode used by SQLite and the excluded directory, retain it for the owned I/O
+lifetime, and prevent store, journal or directory replacement throughout. No
+same-main-inode descriptor may close while SQLite holds locks. A second open by
+pathname alone is not the deployment binding proof. The experiment relies on
+owned paths and one connection per process; runtime registration, descriptor
+identity/cleanup and callback fencing remain publication's duties. The
+allocation design must price the descriptor lifetimes, VFS bookkeeping, each
+additional flush, the read snapshot and all playback/journal workspace. A
+timeout cannot kill a flush into completion or release its owner.
+
+### Barrier failure, retry and restart
+
+For an ordinary enrolled-store entry, before validation and successful barriers,
+only bounded reader preflight, owned recovery/validation I/O and its cleanup may
+proceed. No accepted image,
+begin snapshot, admission/capacity release, new application transaction, seal,
+attachment or dependent native issue may proceed. This is a storage gate,
+independent of native quiescence and of the current read's format result.
+Authorized first publication remains the enrollment actor's separate procedure;
+ordinary entry failure cannot invoke it as implicit initialization.
+
+A failed, interrupted or lost-result barrier retains recovery pending and the
+expected epoch/boot, all known records and all possibly outstanding obligations.
+It does not promise unchanged files: playback may have partially restored the
+main, or unlink may have succeeded before directory synchronization failed.
+Even when a direct flush completed but its result was lost, treat that attempt
+as uncertain. Permanently fence new work through the failed worker, retain any
+known application COMMIT result and original/current-seal image pairs, and join
+all its resources before another connection acts. Owned rollback/close may do
+further cleanup I/O under the same policy; cleanup success cannot publish this
+failed attempt. Preserve the remaining main/journal pair without hand deletion,
+renaming, patching or restoring an old backup.
+
+Each joined retry reopens under the same exclusion and full policy, repeats
+complete reader validation and the recovery entry barrier even when no journal
+is visible, and returns no partial snapshot. A valid image plus successful
+barriers permits the existing resolver to compare its permitted image pairs and
+attempt at most one new seal; it does not replay the original operation or
+substitute the barrier for that seal. A known native COMMIT remains
+authoritative; mismatching recovered state requires repair rather than
+reclassification. A failed seal retains its own outcome and pair separately.
+The immediate first resolution attempt and later explicit-recovery retry policy
+remain as defined below. Ordinary selections neither retry nor queue themselves;
+successful recovery requires a fresh selection after obligation discharge.
+
+After process interruption a successor never trusts the predecessor's volatile
+barrier status. It joins/excludes that predecessor and starts the whole entry
+again. If the journal remains or reappears before any accepted later operation,
+SQLite may repeat rollback under the enforced journal/main/directory ordering.
+If unlink already completed, the entry barrier still completes before use.
+The ordering argument is conditional on successful flushes persisting their
+data and directory changes across failure: once deletion is durable, an old
+hot journal cannot resurrect and roll back a later accepted commit. The
+deliberate stale-journal replacement control shows that SQLite will in fact
+replay such an older journal over a newer valid commit; SQLite's format/revision
+checks alone are not freshness protection. Runtime/path exclusion and the
+persistence premise are therefore indispensable.
+
+Across power loss, successful calls in a live process establish neither that
+premise nor historical freshness. Apple's documented F_FULLFSYNC requests a
+device flush; the device and filesystem still have to honor it. The native
+experiment records successful file/directory calls and process exits, with no
+power cut, torn-sector or lost-device-cache measurement. Boot recovery must
+establish the deployed persistence/freshness argument before using old
+Partial/Waiter as no-attachment evidence, or use its separately verified
+quiescence-based epoch transition. Unknown history, refused headers and absent
+recovery data stay with that actor's bounded salvage/repair procedure. A barrier
+failure supplies no reset authority and does not waive usable recovery when
+flush capability or storage remains unavailable.
+
+Pragma-only setup is rejected because it acts too late for recovery. A
+post-read directory flush alone cannot enforce journal and main persistence
+before playback/unlink, or expose a failed stronger flush hidden by a VFS
+fallback. A bundled SQLite with an EXTRA default changes the deployment and
+update burden, and still needs its actual VFS flush/failure contract verified;
+it is not selected. WAL would change recovery, checkpoint and resource rules
+without removing the need for the platform persistence premise. The chosen
+policy retains the existing format and single-main/journal layout at the cost
+of additional flushes and owned descriptors. No latency bound is inferred.
 
 The rollback journal is part of the store. After the reader's strict preflight,
 open the existing database read/write without CREATE and let SQLite recover an
@@ -652,6 +783,7 @@ other mutation or allocation from overtaking that uncertainty.
 
 | Observation after joining the writer | Disposition |
 |---|---|
+| Recovery or strict synchronization failed, or its completion is ambiguous | Recovery pending; retain obligations, claims and any known operation outcome. Re-enter through complete validation and successful barriers before classification or any new seal. A format refusal cannot hide this condition. |
 | Validation refused before transaction mutation | No commit; preserve the existing image. Release only this operation's provisional claim, if any. |
 | No COMMIT attempted, rollback known complete, and intact reopened image equals the expected before image | Known no-commit. A failed reserve releases only provisional capacity; failed Bind/promotion/retirement/deletion retains the old durable state. |
 | Native COMMIT returned success, notification delayed or lost | Native owner retains the committed result independently of notification. If the native owner still knows success, this is not ambiguity merely because notification is missing; existing cancellation still fences later issue. A successor reads the committed phase; it cannot reconstruct the live no-send witness. |
@@ -856,7 +988,7 @@ The intact-store recovery inference is limited to the same boot, an expected
 epoch, correct SQLite/filesystem operation, joined writers and no outside
 replacement, deletion, rollback or uncoordinated writer. Ordinary open refuses
 an earlier-boot image, including an empty one. It cannot use Partial or Waiter
-to release admission after power loss. The stronger synchronization settings
+to release admission after power loss. The enforced synchronization boundary
 are prerequisites for that future argument, not a claim that a process-kill
 experiment tested device caches, directory persistence or OS failure.
 
@@ -940,10 +1072,19 @@ reader preflight header refusals with journal-conditional salvage, and
 contests the read snapshot with a cooperating process. Progress-handler
 interruptions cover entry and completed playback followed by read failure;
 they do not inject a kill or I/O failure inside playback. Its connection-default
-synchronization cannot be upgraded to EXTRA retroactively by pragma setup;
-the separate recovery durability mechanism remains unresolved. Per-deployed-library
-source/order and coherence controls are required, and no power-loss witness is
-supplied.
+synchronization cannot be upgraded to EXTRA retroactively by pragma setup.
+Per-deployed-library source/order and coherence controls remain required.
+
+The separate [native synchronization experiment](../research/custom-native-storage-recovery-sync.md)
+measures Apple's recovery sync flags and deletion requests, then adds checked
+direct file/directory flushes at the VFS boundary. Owned hot journals, cold
+opens, failed/lost-result flushes, process exits, format refusal and a later
+commit exercise that policy; deliberate stale-journal replacement demonstrates
+the rollback hazard. These controls use a minimal schema, and do not implement
+the complete format reader, a resolution seal, the runtime/path lease or a
+native-effect transition. No power-loss, hardware-cache or APFS metadata-
+persistence witness is supplied. The source, syscall-return and cross-boot
+acceptance boundaries remain distinct.
 
 Whole-image SQLite replacement keeps the cross-record invariant inside one
 transaction and bounds encoding work, at the cost of rewriting the fixed 8-KiB

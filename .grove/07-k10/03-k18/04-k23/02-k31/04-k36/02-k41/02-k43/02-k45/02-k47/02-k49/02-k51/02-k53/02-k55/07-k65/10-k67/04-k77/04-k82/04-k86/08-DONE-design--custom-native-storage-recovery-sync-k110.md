@@ -66,3 +66,33 @@ No implementation planning, host database, installation or requested host reboot
   and directory durability after unlink; an entry barrier also covers cold opens
   and a predecessor that died after unlink. This costs extra flushes and retained
   descriptors, explicitly handed to allocation, without a new epoch or format.
+- Resumed after the Grove 21 migration on an empty working copy. The committed
+  native probe passes all 34 cases on the same Apple library. Graph startup and
+  coverage still refuse; no indexed generation is claimed. Freeze source/runtime
+  identity and assertion-specific mutation controls before publishing the result.
+- Recovery entry barrier names the separate main/directory synchronization on
+  every joined entry, including cold reads and successful playback followed by
+  format refusal. It cannot certify historical freshness, repair an already lost
+  Bind, replace a resolution seal, or discharge native obligations. Any failed or
+  ambiguous barrier fences later reads, commits, seals and dependent work until a
+  joined complete retry succeeds; stale history still takes independent repair.
+- The completed profile preserves format 4 and receipt version 1, adds no
+  ownership-model transition, and uses the same strict synchronization policy for
+  recovery, subsequent commits and seals. Its supported VFS/API choice remains a
+  reversible candidate; no storage ADR or runtime adoption is earned. The spec
+  and glossary distinguish entry synchronization, validation, seal publication,
+  historical freshness and native retirement. k83/k91 and the k86 brief carry the
+  explicit repair/resource handoffs; k87 retains exact descriptor/path exclusion.
+- The frozen native verifier passes 39 named cases and six assertion-specific
+  mutations; Ruff lint/format and strict Pyright pass with the test interpreter.
+  Five new cases add native identity, failed cold-entry publication and failed
+  synchronization after format refusal. All 34 original cases remain. Mutation
+  attribution uses parsed assertion starts after formatting; wrong-line and
+  unrelated-message controls refuse. Source hashes and runtime identity are
+  pinned separately; there is no source-equivalence or physical power-loss claim.
+- Re-freezing the unchanged encoding/reader instruments against the reconciled
+  contract passes 374 cases and 71 isolated mutations with subjects unchanged.
+  Their read/order model still implements no native flush policy. The required
+  same-stem review is custom-native-storage-recovery-sync-k111, inserted before
+  allocation k91; that review owns any integration cut. k86 and all ancestors
+  remain live, so this retirement requires no parent close or cascade.

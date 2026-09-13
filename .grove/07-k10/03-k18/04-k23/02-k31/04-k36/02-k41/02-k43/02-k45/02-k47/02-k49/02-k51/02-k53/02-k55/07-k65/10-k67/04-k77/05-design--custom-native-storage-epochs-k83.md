@@ -82,7 +82,7 @@ Consume the reviewed recovery synchronization design from
 custom-native-storage-recovery-sync-k110. The pinned pragma-configured reader
 cannot upgrade recovery to EXTRA before playback; this is a structural gap,
 not merely an unmeasured deployed setting. Preserve the independent boot/repair
-obligations and handle its eventual failed/ambiguous durability barrier.
+obligations and handle its failed/ambiguous durability barrier as defined in the candidate.
 
 Interruption before playback preserves the hot pair; interruption after playback
 can leave a fully recovered main file and finalized journal while returning no
@@ -94,3 +94,32 @@ salvage, if selected, needs this actor's bounded recovery entry and k91's resour
 profile; a justified epoch transition still needs this leaf's independent
 quiescence and publication conditions. Do not reinterpret these inputs as a
 permanent-refusal waiver or a deployed EXTRA/fullfsync/power-loss result.
+
+## Recovery synchronization input
+
+The k110 candidate supplies checked file/directory synchronization through a
+private VFS selected before open, plus a recovery entry barrier on every joined
+entry, even without a visible journal. Failure before a flush and loss of its
+successful result both retain recovery pending. No accepted read, new commit,
+seal, attachment or dependent native work escapes that failed attempt. Cleanup
+may change the main/journal pair; join and repeat the whole reader and barrier
+under exclusion on explicit retry. Preserve known COMMIT outcomes and each
+original/current-seal pair; neither an entry barrier nor recovered readability
+is a resolution seal or native completion witness.
+
+A successful present-day flush cannot repair lost historical Bind/promotion or
+establish freshness after all-marker loss. Cross-boot use remains conditional
+on the deployed filesystem/device honoring the ordered main/journal/directory
+barriers throughout prior accepted operations, or on this leaf's separately
+verified quiescence-based epoch transition. The probe's old-journal replacement
+control actually rolls a later revision back: it is a deliberate fault, not a
+measured power-loss event. Interrupted strict recovery may repeat safely under
+that persistence premise before later accepted work; unknown/weaker prior
+history cannot be blessed by a cold-entry flush.
+
+Price unsupported/failed strict flush capability and persistent refusal as
+concrete retry/repair cases. Preserve refused-header salvage only with adequate
+journal coverage, and treat lack of recovery data separately. A missing journal,
+failed barrier or process exit grants no reset. The existing automatic rollover,
+user-visible recovery, interrupted repair/publication and native quiescence
+requirements all remain; these call-return controls do not settle them.

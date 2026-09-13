@@ -945,6 +945,12 @@ recovery observation and complete image validation, coherent against cooperating
 SQLite commits. Distinct from a retained-tuple snapshot sent to a companion;
 neither is a runtime lease or proof of native-effect completion.
 
+**Recovery entry barrier** (native editor storage) — the host's successful
+synchronization of the recovered main image and its directory before that store
+entry can authorize an accepted read or later work, including when no hot journal
+is visible. It complements playback synchronization and a **Read snapshot**;
+it neither certifies prior storage history nor replaces a **Resolution seal**.
+
 **Retained-tuple snapshot** (native editor transaction) — the complete bounded
 set of this peer's Full, armed and receipt tuples still held durably by the host,
 carried by a later begin. It identifies possible recovery recipients retained

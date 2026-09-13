@@ -59,10 +59,34 @@ before recovered-size rejection. The ceiling pragma can compile schema before
 its cap takes effect. Preserve every peak journal, schema/pager, frame/receipt
 and original/current-seal-pair obligation; no final-size or one-image argument
 completes them. Reader order uses Python-linked SQLite with connection-default
-sync. Consume custom-native-storage-recovery-sync-k110 and its required review
-and integration before choosing that profile: synchronous/journal_mode pragmas
+sync; the separate native synchronization probe does not compose that reader. Consume custom-native-storage-recovery-sync-k110 and its required review
+and integration before consuming its chosen profile: synchronous/journal_mode pragmas
 can trigger recovery before configuration, so ordering those pragmas does not
 supply the missing EXTRA recovery barrier. The spec requires per-deployed-library
 source/order controls. Reader preflight now admits in-bound partial final pages;
 whole-page extent is required after playback. Preserve journal admission bounds
 independently of that main-file guard.
+
+## Recovery synchronization input
+
+The k110 candidate retains Apple's system SQLite/unix VFS on local APFS and
+selects a private forwarding VFS before every open. Price strict direct journal
+and main F_FULLFSYNC, journal-directory synchronization before playback/main
+mutation, main synchronization before every unlink, and directory synchronization
+after unlink regardless of syncDir. Every joined entry also flushes main then
+directory, including cold opens and completed playback followed by format refusal.
+Application commits and same-image seals use the same policy after setting and
+verifying EXTRA/DELETE outside the read transaction. No later setting covers
+an earlier recovery; no base-VFS success substitutes for a failed strict call.
+
+Include retained exact-inode main/journal and directory descriptors, the reader's
+header descriptor and read snapshot, failure-latch/worker lifetime, all existing
+journal admission/playback/schema/pager work and original/current-seal image
+pairs. The redundant pre-delete main flush is a deliberate conservative cost.
+A blocked flush has no measured latency bound and keeps its owner. Pin and
+contest the actual deployed adapter's setup/order and descriptor lifetime;
+the 39-case native probe is a minimal pager fixture, not the fixed format or
+full resource-bound proof. The frozen report separates process exits, injected
+failures and real successful direct calls from unmeasured power-loss persistence.
+Publication k87 still owns identity binding and exclusion. Consume k110's
+same-stem review and any integration before fixing these bounds.
