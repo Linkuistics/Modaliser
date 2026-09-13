@@ -36,3 +36,33 @@ publication and runtime/path exclusion; k83 boot/repair policy; k62/k63 and
 k55/k57 native, command and actual-companion acceptance. Owned temporary files
 and headless processes only; any required GUI uses an owned TestAnyware clone.
 No implementation planning, host database, installation or requested host reboot.
+
+## Decisions (running log)
+
+- Verify-tier graph startup and coverage both refuse the incompatible active
+  generation; no project, generation or coverage is established. Use bounded
+  source reads of the named reader and native-join instruments, without stopping
+  other sessions. The working copy begins empty after k109.
+- The intended native library is Apple's /usr/lib/libsqlite3.dylib, reporting
+  SQLite 3.51.0 with DEFAULT_SYNCHRONOUS=2 and fullfsync initially off. Keep its
+  observations separate from the Python-linked 3.53.4 reader. A setting read is
+  not a recovery-free operation. Measure recovery through a forwarding VFS and
+  owned hot journals before selecting the synchronization boundary.
+- Route this question to native call-order and failure controls: the existing
+  ownership abstractions assume durable publication and cannot establish OS
+  flush behavior. No production bridge or new ownership model is implied.
+  The required tree review owns the adversarial read; no in-session reviewer.
+- The native forwarding probe confirms that fullfsync=ON still leaves the hot
+  journal xSync at NORMAL, upgrades the main xSync to FULL, and deletes with
+  syncDir=0 even when synchronous=EXTRA is the recovery-triggering pragma.
+  Choose a host-enforced VFS synchronization boundary on the Apple unix/APFS
+  profile, active before open and shared by recovery and application commits.
+  Direct F_FULLFSYNC failures are never downgraded to fsync success. Preserve the
+  existing format/order, runtime/path exclusion and boot-policy prerequisites.
+- A post-read directory flush alone is rejected: it cannot enforce successful
+  journal and main synchronization before SQLite modifies pages or unlinks the
+  journal, nor expose a weaker fallback as a failed strict flush. The candidate
+  enforces journal contents/name before playback, main contents before unlink,
+  and directory durability after unlink; an entry barrier also covers cold opens
+  and a predecessor that died after unlink. This costs extra flushes and retained
+  descriptors, explicitly handed to allocation, without a new epoch or format.
