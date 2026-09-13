@@ -7,12 +7,13 @@ repair, routine boot rollover and the exclusive runtime lease remain adoption
 prerequisites. An absent database is never evidence that the runtime was never installed.
 
 The fixed encoding represents cached preparation separately from invocation-owned
-writes. Review identified a separate hit commit with no established recovery
-benefit, a missing stale-hit escape, unpriced invalidation and an unresolved
-no-commit receipt outcome. Its cache transitions require repair and review before
-consumption; receipt validation still borrows host phases for companion state and requires its own
-semantics reconciliation before allocation or publication consumes the format. The
-[encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
+writes. The format-4 candidate defers Cached publication to focus Arm or terminal
+retirement, retains established reuse across initiation fencing, and preserves a
+live owner's historical positive focus result through receipt storage failure.
+Its coupled policy and transition design requires review before consumption.
+Receipt validation still borrows host phases for companion state and needs its
+own semantics reconciliation before allocation or publication consumes the format.
+The [encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
 records the scope; codec acceptance is not a complete transaction representation.
 
 ## Representation and interface
@@ -69,7 +70,7 @@ before publication consumes the format.
 
 ### Database and singleton
 
-The SQLite application ID is `0x4D444C31`, user version is 3, page size is 4096,
+The SQLite application ID is `0x4D444C31`, user version is 4, page size is 4096,
 database encoding is UTF-8, and auto-vacuum is NONE. Read/write format bytes are
 both 1 for rollback journaling. The main file is at most 4,194,304 bytes and
 1024 pages, including free pages. A known temporary fixture explicitly sets its
@@ -103,7 +104,7 @@ Epoch and boot are nonzero 16-byte values. Boot is the byte value of the native
 boot-session UUID, independent of its displayed case and hyphens. Epoch identity
 comes from authorized enrollment. Revisions range from zero through
 9,223,372,036,854,775,806; advancing the last valid revision refuses. The digest
-is SHA-256 over, in order, the eight ASCII bytes `MDLSTR03`, epoch, boot,
+is SHA-256 over, in order, the eight ASCII bytes `MDLSTR04`, epoch, boot,
 revision as an unsigned eight-byte big-endian integer, and the 8192 image bytes.
 Fixed extents make this concatenation unambiguous. It has no JSON escaping,
 terminator, length prefix or host-endian integer. The domain bytes identify this
@@ -214,13 +215,14 @@ retain and compare the binding while applying the existing recovery evidence
 rules. If native quiescence later requires additional persisted evidence, that
 requires an explicit reviewed format revision; these fields do not supply it.
 
-Version 3 retains the application-binding bytes and adds the preparation-only
-Cached state and its phase/receipt combinations. The reader refuses versions 1
-and 2 and other unknown versions without rewriting or migrating them. The digest
-domain belongs to version 3; a metadata version change alone cannot validate a
-digest from an earlier domain. No version has been deployed or enrolled by this
-experiment. The framed receipt remains version 1 because its value is unchanged
-and contains no application or native evidence.
+Version 4 retains the application-binding bytes and preparation-only Cached tag.
+It forbids standalone Full Cached/Absent publication: a hit publishes Cached
+with focus Arm or, if it stops first, with its terminal Receipt. The reader
+refuses versions 1, 2 and 3 and other unknown versions without rewriting or
+migrating them. The digest domain belongs to version 4; changing only metadata
+cannot validate an earlier-domain digest. No version has been deployed or
+enrolled by this experiment. Framed receipts remain version 1 because their
+value fields are unchanged and contain no application or native evidence.
 
 ### Effects, retirement and receipts
 
@@ -238,7 +240,9 @@ State 4 Cached also requires a valid binding and is permitted only in the
 preparation cell. It records that this invocation selected a live cache hit and
 did not arm or issue preparation. It is neither NotIssued nor Accounted, and
 does not encode the success or completion of a write by this invocation. Its
-durable presence cannot establish or repopulate a live cache.
+durable presence cannot establish or repopulate a live cache. A Full record
+with Cached preparation must have a non-Absent focus cell; Cached with Absent
+focus exists only in a terminal Receipt.
 
 Keep both cells through Full and Receipt: accounting for focus cannot forget
 preparation. A present focus cell requires Accounted or Cached preparation, and
@@ -265,7 +269,7 @@ versioned revision when the native witness design establishes its result classes
 | Phase | Required combinations |
 |---|---|
 | Partial | No activation, no effects, no retirement or outcome |
-| Full | Assigned activation; no Armed cell, retirement or outcome; a Waiter has no effects |
+| Full | Assigned activation; no Armed cell, retirement or outcome; a Waiter has no effects; Cached preparation requires non-Absent focus |
 | Armed | Active, assigned activation, exactly one Armed cell; no retirement or outcome |
 | LocalRetired | No effects or outcome; LiveNoAttachment permits either role and an optional learned activation; SuccessorPartial requires no activation; SuccessorWaiter requires Waiter with assigned activation |
 | Receipt | Active, assigned activation, a nonzero outcome, no Armed cell; NoNativeWork exactly when preparation is Absent or Cached and focus is Absent, otherwise NativeQuiescent |
@@ -281,65 +285,77 @@ after retirement.
 
 ### Cached preparation transitions
 
-These are the current format-3 experimental transitions, not a repaired cache
-contract. The [policy gaps and alternatives](vscode-native-editor-transaction.md#preparation-and-route-checks)
-remain prerequisites: reconsider separate Cached publication together with
-invalidation and truthful retirement after storage-caused cancellation. The
-current model changes a focus-observed retirement attempt to cancelled after a
-no-commit receipt; only an already committed receipt has an immutable outcome
-today. A reviewed rule is required for the former case. Any change to accepted
-field combinations must revise the version and digest domain, not reinterpret
-format 3. The existing codec and traces retain that version's behavior meanwhile.
-
 The transaction's [live preparation policy](vscode-native-editor-transaction.md#preparation-and-route-checks)
-owns cache establishment, validity and native eligibility. The store records its
-choice using the same exact opening key, expected role/phase, revision and image
-commit as other transitions. A cache hit is not a second admission path.
+owns establishment, invalidation and native eligibility. The store uses the same
+exact opening key, expected role/phase, revision and image commit as other
+transitions. A hit supplies no additional admission or native-completion authority.
 
-| Event | Exact record transition and permission |
+| Event | Exact transition and permission |
 |---|---|
-| Cache hit after offer | Full Active with both cells Absent becomes Full Active with preparation Cached under the invocation's binding, focus still Absent. Commit before marker inspection, ready or focus Arm. The original live owner checks valid capture/cache and cancellation before the commit request and again before continuing. |
-| Cold preparation | Full Active with both cells Absent becomes Armed with preparation Armed. Only a real positive result plus independently certified, committed Accounted preparation can seed reuse. A committed error disposition or NotIssued does not. |
-| Focus | Full Active with Accounted or Cached preparation and Absent focus becomes Armed with focus Armed under the same binding. Live positive preparation/cache evidence and all route/permit checks still apply. |
-| Focus disposition | Independently certified NotIssued or Accounted replaces only Armed focus and returns the record to Full. Preparation is unchanged, including its Cached provenance. |
-| Cancellation or invalidation | Disable further native initiation and join owned work. Preserve the committed cells. Cached never becomes Absent, Armed, NotIssued or Accounted; this invocation cannot fall back to cold preparation or retarget another binding. |
-| Retirement with only Cached preparation | Full Active becomes Receipt, retaining Cached and Absent focus, NoNativeWork, and a non-success terminal outcome. This is complete-tuple retirement after offer, never LocalRetired. |
-| Retirement after focus Arm | Retain Cached preparation and the certified focus disposition in Receipt with NativeQuiescent. Focus-observed additionally requires Accounted focus and an independent positive focus observation. An Armed focus blocks retirement. |
-| Reclamation | Only the existing terminal acknowledgement/peer-retirement rules can empty that exact record. The cached tag never releases another record or bypasses durable reclamation. |
+| Hit chosen after offer | Full Active stays Absent/Absent. The original live owner remembers the complete binding and that preparation was skipped. No commit precedes marker inspection or ready. This is a one-time choice for the invocation. |
+| Cold preparation | Full Active Absent/Absent becomes Armed with preparation Armed. Only an issued positive result, independent completion and known committed Accounted publication while still eligible can seed reuse. |
+| Focus on a hit | One expected-image commit changes Full Absent/Absent to Armed Cached/Armed under the same binding. Capture, established reuse, cancellation and route/permit checks must pass before Arm and again before issue. There is no standalone Cached commit. |
+| Focus after cold preparation | Full Accounted/Absent becomes Armed Accounted/Armed. The owner's positive preparation result and live eligibility remain required; Accounted alone is insufficient. |
+| Focus disposition | Independently certified NotIssued or Accounted replaces Armed focus and returns to Full, retaining preparation unchanged. |
+| Hit stops before focus Arm | One terminal commit changes Full Absent/Absent to Receipt Cached/Absent with NoNativeWork and the truthful non-success outcome. The retained live choice supplies historical provenance even if cancellation or invalidation since removed reuse. A successor lacking that choice cannot invent it. |
+| Retirement after Arm | Keep both cells and require every armed effect's independent disposition before Receipt. Cached with discharged focus uses NativeQuiescent. Positive focus observation additionally requires Accounted focus. |
+| Reclamation | Existing acknowledgement/peer-retirement rules alone can empty the exact terminal record. No hit bypasses durable reclamation or releases another record. |
 
-Cached can only fill Absent preparation; it cannot overwrite an earlier
-preparation Armed, NotIssued or Accounted cell. Neither invalidation nor a
-subsequent focus disposition erases an earlier possible preparation or focus
-effect. The original preparation's record needs no durable back-pointer from a
-cache hit: the live cache was seeded only after its preparation was durably
-Accounted, and existing global admission requires all prior native work to have
-retired before another invocation proceeds. Any retained earlier receipt stays
-subject to its own reclamation rule. A cache hit does not strengthen those
-premises or discharge an uncertified effect.
+Cached can only fill this invocation's previously Absent preparation cell, in
+focus Arm or terminal retirement. It never replaces Armed, NotIssued or Accounted.
+Once chosen, a hit cannot fall back to cold preparation in the same invocation,
+even while the stored cell is still Absent. Invalidation fences initiation and
+leaves the invocation's binding, hit choice and all committed cells intact. A
+later explicit selection can take the cold path after the entry is invalidated.
+A terminal commit cannot create preparation/focus debt: Cached records no write.
 
-All these commits obey the existing uncertain-operation and seal protocol.
-An unresolved cache publication retains its exact Absent/Cached before/after
-images and ownership, cancels the opening and discards live reuse. Joined
-resolution may publish either image unchanged at a seal revision; neither
-outcome resumes this invocation, retries preparation, or seeds a cache.
-Cancellation while a known commit finishes likewise preserves whichever cells
-committed, while fencing continuation. An uncertain focus Arm or disposition
-retains its own before/after images, including preparation. A no-commit focus
-accounting outcome leaves focus Armed even if an independent live completion
-certificate exists; persist that certificate through a new guarded accounting
-transition, never reinterpret the issued call as NotIssued. A committed receipt
-whose notification is lost retains its original immutable outcome.
+A hit needs no durable back-pointer to its preparer. The live entry was seeded
+only after that earlier preparation was durably Accounted; global admission
+still requires prior native work to retire before this invocation proceeds.
+Any earlier receipt keeps its own reclamation obligation. Neither Cached nor
+NoNativeWork discharges an earlier effect.
+
+All commits obey the existing operation/join/seal protocol. A known no-commit
+or uncertain outcome fences initiation, holds unresolved ownership and forbids
+replaying the original pending operation. It does not erase established reuse.
+An uncertain combined Arm keeps exact Full Absent/Absent and Armed Cached/Armed
+images. After joined sealed resolution, the old image permits no-effect terminal
+retirement; the new image still requires focus disposition, even if issue never
+ran. Neither permits resuming focus or retrying preparation. A cancellation
+arriving during a known commit similarly retains the committed cells without
+continuation. Cold Arm/accounting uncertainty cannot seed reuse; an independently
+retained completion certificate may later support a new guarded accounting
+transition after resolution, but the cancelled seeding invocation stays ineligible.
+
+Receipt uncertainty likewise preserves the exact before/after pair, including a
+hit's Cached-only terminal image if focus was never armed. Reclamation uncertainty
+retains capacity until the deletion's outcome is resolved. Both leave a previously
+established cache intact while its capture remains valid and no independent
+invalidation event has occurred. A successful resolution seal counts as its own
+durable commit, never as a native result or as cache establishment.
+
+**Historical focus result.** An original live owner retains a positive observation
+once obtained for this invocation after Accounted focus. Cancellation, refusal,
+expiry or a failed receipt commit cannot revoke that historical fact. Further
+initiation remains disabled. If receipt publication is known not to have committed,
+or joined/sealed resolution selects its old image, a new guarded terminal
+publication must still carry focus-observed. Refuse an attempted downgrade to
+cancelled or another non-success outcome, and refuse success without the positive
+observation. This is truthful reporting of an earlier observation, not a claim
+that the target remains focused at receipt delivery. A committed Receipt is
+immutable, including when only its notification or reclamation fails.
 
 Under the existing same-boot, intact-current-store, joined-writer and excluded-
-predecessor premises, a successor preserves Cached as historical provenance and
-starts with no live cache or target. Cached plus Absent focus can retire as
-executor-lost with NoNativeWork. Cached plus NotIssued or Accounted focus retains
-that disposition and uses NativeQuiescent. Cached plus Armed focus stays reserved
-until the separate native witness supplies its disposition, including when the
-arm may have committed before issue. A stored receipt is replayed unchanged.
-New work after recovery uses a new opening and the successor's own cold capture.
-Earlier-boot, missing, corrupt or stale images retain their separate recovery
-requirements; Cached supplies no new freshness, exclusion or quiescence evidence.
+predecessor premises, a successor starts with no live capture, cache, hit choice
+or focus observation. Full Absent/Absent can retire as executor-lost with
+NoNativeWork. Cached with NotIssued/Accounted focus retains both dispositions
+and uses NativeQuiescent; Armed focus still needs the separate native witness.
+Accounted focus alone cannot reconstruct a historical positive observation:
+an old pre-receipt image therefore retires as executor-lost, while an already
+committed receipt is replayed unchanged, including focus-observed or a Cached-only
+refusal. New work requires a fresh explicit selection and the successor's own
+cold capture. Earlier-boot, missing, corrupt or stale images retain their
+separate recovery requirements.
 
 ### Cross-record state and framed receipts
 

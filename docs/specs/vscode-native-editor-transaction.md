@@ -46,12 +46,12 @@ cells and closed receipt projection. Its codec and temporary-file controls
 establish structural validation, not authority to assert native completion.
 Application bindings now have a host-owned capture namespace, separate from
 socket-peer kernel evidence; their bounded fixture assumes truthful AppKit
-observations. Cache-hit persistence now has explicit Cached transitions and
-bounded ownership traces. Review identified unresolved cache policy and outcome
-gaps described under [preparation and route checks](#preparation-and-route-checks);
-the cache design requires repair and review before consumption. The companion receipt-
-reader seam still needs its separate semantics design before the complete
-format is consumed.
+observations. The format-4 cache candidate publishes Cached with focus Arm or
+retirement, defines a later-selection escape for stale hits, and preserves an
+original owner's historical focus observation through receipt storage failure.
+Its [coupled policy](#preparation-and-route-checks) and bounded traces require
+design review before consumption. The companion receipt-reader seam still needs
+its separate semantics design before the complete format is consumed.
 Peak journal and total-allocation bounds remain required before publication.
 Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
 recovery remain unresolved design prerequisites. The terminal sweep assumes
@@ -910,74 +910,90 @@ and retirement contract.
 
 ### Preparation and route checks
 
-The following describes the current experimental cache contract, with unresolved
-adoption prerequisites. A still-valid capture does not establish that the target
-remains prepared: if preparation is lost without a capture change, preserving a
-hit after marker absence can make later explicit selections repeat the refusal.
-An explicit escape is required; neither its native frequency nor a retry remedy
-is established by the current model. Cancellation and uncertain storage also
-clear reuse even after preparation has completed, including during receipt
-reclamation. Their cost and the distinction between refusal and cancellation need
-resolution. Finally, a no-commit receipt after positively observed focus currently
-becomes cancelled in the model; the contract must settle whether that observation
-survives storage-caused initiation fencing. These gaps are not accepted permanent
-refusal or outcome semantics. The [alternatives](#alternatives-considered) retain
-the unresolved durable-publication choice. No runtime may consume this cache
-candidate until the coupled policy and transition design is repaired and reviewed.
-
 The marker may be invisible until Electron accessibility is enabled. Therefore
-preparation deliberately precedes proof of the peer/window marker. It may
+cold preparation deliberately precedes proof of the peer/window marker. It may
 enable accessibility in the captured frontmost Code application even if the
-subsequent marker match refuses. This limited, process-wide effect is explicit;
-it is not represented as a read or as proven peer correspondence.
+subsequent marker match refuses. This limited process-wide effect is explicit;
+it supplies no peer correspondence.
 
 The in-process native worker may attempt `AXManualAccessibility = true` once
-per invocation when no successful preparation is cached for that complete
-binding and its still-valid capture. A valid cache hit skips the write; a miss
-takes the owned preparation path before marker inspection. Marker absence is
-not the trigger.
-This conservative policy may repeat preparation after Modaliser relaunch even
-if Code remains prepared, and its repeated-write cost must be tested. Journal it
-before issue and charge it to the native budget. Retain the call across cancellation, socket loss and expiry.
-Successful preparation may be remembered in a single last-prepared-application
-entry keyed by its complete binding and valid capture. Seed it only after this
-invocation actually issued preparation, obtained a positive result, established
-independent native completion, and received known durable Accounted publication.
-The invocation must still be uncancelled and its capture eligible at publication.
-Accounted after an error, NotIssued, Cached, a returned call, or a SQLite seal
-cannot seed it. Successful preparation remains reusable even if later marker
-matching refuses, provided capture validity and cancellation have not changed.
+per invocation when no successful preparation is cached for the complete binding
+and its still-valid capture. A hit skips that write; a miss takes the owned,
+journalled preparation path before marker inspection. Charge all work to the
+native budget and retain issued work across cancellation, socket loss and expiry.
+Preparation is not initially triggered by marker absence. A failed hit has the
+later-selection escape below, without retrying this invocation or guessing a target.
 
-An application change invalidates the entry. Unavailable or unsupported
-observations also drop reuse, and alternating live Code processes displace one
-another in this single entry.
-Each return can therefore cost cold preparation. Cancellation, disposal and
-uncertain storage completion conservatively discard live preparation reuse;
-late successful completion may still require durable accounting, but never
-warms the cache for another invocation. This costs additional cold preparations
-after interruption. Invalidating the entry does not remove an invocation's
-binding or effect debt. Engine replacement may retain the process-owned capture
-allocator; disposal still clears preparation reuse. A successor process always
-starts cold. Runtime acceptance must measure these repeated writes, including
-alternating processes and interruptions.
-Never write false on
-cancellation, disposal or normal completion: preparation persists for the
-target process and other accessibility clients may depend on it. The runtime
-experiment must confirm that persistence and repeated/cold-tree behavior.
-A preparation error is not a prompt for additional Code accessibility permission.
+The single last-prepared-application entry is seeded only after this invocation
+actually issued preparation, obtained a positive result, established independent
+native completion, and received known committed Accounted publication while
+still uncancelled and capture-eligible. Accounted after error, NotIssued, Cached,
+call return alone, or a resolution seal cannot seed it. Cancellation before this
+publication permanently blocks the invocation from seeding, even if late work
+succeeds and must be accounted. Seeding eligibility is distinct from invalidation
+of an entry established earlier.
 
-On a hit after offer, durably record Cached preparation under the current
-invocation's binding before inspecting the marker or advancing to ready/focus.
-Recheck capture/cache validity and cancellation before continuing after that
-commit. Cached is provenance for a skipped write, not an armed or completed
-preparation by this invocation. It never overwrites an existing preparation
-disposition and cannot itself seed a cache. On loss of eligibility or an
-uncertain commit, cancel and retain the exact durable outcome; do not recapture,
-repeat preparation or resume the old invocation after resolution. The
-[storage transition contract](vscode-native-editor-storage.md#cached-preparation-transitions)
-defines the exact field combinations, commit outcomes and successor retirement.
-The existing admission gate still prevents any cache use from overtaking prior
-unretired native work. The cache introduces no claim that a native effect ended.
+| Event | Established entry | Current invocation |
+|---|---|---|
+| Same-peer reselection, focus-loss cancellation, expiry, socket loss or ordinary refusal | Retain while the complete capture remains valid, except the hit/marker rule below | Sticky fence bars further initiation; retain and account possible effects |
+| Known no-commit or uncertain storage, including receipt/reclamation | Retain established reuse; never seed from uncertain accounting | Fence initiation, join/resolve ownership, retain exact images and any historical focus observation |
+| Changed application, unavailable/unsupported/terminated capture, recapture or exhausted new ordinal | Invalidate; alternating applications displace each other in the single entry | Preserve the original invocation binding/effect debt; never retarget it |
+| Disposal, including joined engine replacement | Clear reuse; a process-owned capture allocator may survive engine replacement without its cache | Stop admission and initiation, join owned work; a successor process starts cold |
+| Terminal marker-absence refusal after a hit | Invalidate even when application/capture is unchanged | Refuse and fence this attempt; the next explicit selection is eligible for cold preparation |
+| Marker absence after successful cold preparation, or another route mismatch | Retain the established entry unless a separate invalidation event occurs | Refuse and fence without another setter |
+
+Refusal is the result of unavailable or mismatching evidence; cancellation is
+revocation of further initiation, for example on supersession or focus loss.
+Both close the same sticky initiation fence. That flag alone does not select
+the terminal outcome or clear established preparation. Once positive focus has
+been observed, the historical-result rule below takes precedence over subsequent
+stop reasons.
+
+Apply the stale-hit rule when bounded observation ends in a marker-absence
+refusal; an intermediate missing-marker poll can still continue within the
+existing observation budget. The rule deliberately pays a later cold write even when a missing
+marker was caused by hidden status UI or another availability problem rather
+than loss of preparation. It avoids a modeled repeated-hit refusal loop without
+pretending that capture validity observes the target's accessibility setting.
+A successful cold attempt can establish reuse despite a missing marker; if the
+next hit also sees marker absence, that hit invalidates it. No internal retry,
+fallback target or guarantee of eventual marker visibility follows. Native
+frequency, target persistence and actual retry success remain runtime evidence.
+
+Never write false on cancellation, disposal or normal completion. Preparation
+persists in the target and other accessibility clients may depend on it. A
+preparation error does not request extra Code accessibility permission. Runtime
+acceptance must measure stable, alternating, interrupted and cold-tree behavior;
+the [policy comparison](#alternatives-considered) prices modeled requests and
+commits separately.
+
+On a hit after offer, retain the invocation's choice in live memory and leave
+the durable record Full Absent/Absent during inspection and ready. At focus Arm,
+publish Cached preparation and Armed focus atomically under the same binding.
+If the invocation stops first, its terminal publication records Cached/Absent
+with NoNativeWork. Recheck eligibility and cancellation before Arm and again
+before native issue. A chosen hit cannot revert to cold preparation in that
+invocation, even though its stored preparation remains Absent until publication.
+Cached is historical skipped-write provenance, never a completed preparation
+or a way to seed another cache.
+
+On uncertainty, preserve the exact durable outcome and fence continuation.
+Resolution can account independently certified work and publish retirement; it
+cannot restore native initiation or seed from the cancelled preparation.
+The [storage transitions](vscode-native-editor-storage.md#cached-preparation-transitions)
+specify both old/new images, no-focus refusal, durable reclamation and successor
+handling. Existing admission still prevents cache use from overtaking any prior
+unretired native work.
+
+A positive focus observation obtained after Accounted focus is historical
+evidence retained by the original owner. Later cancellation or receipt storage
+failure must not turn it into cancelled/refusal/expiry, or fabricate an observation
+that never occurred. After known no-commit or resolution to the old pre-receipt
+image, a new guarded terminal publication retains focus-observed. An existing
+Receipt is immutable. A successor cannot recover the live observation from
+Accounted focus: without a committed receipt it reports executor-lost after
+quiescence; with a receipt it replays the recorded result unchanged. None of
+these outcomes permits another native effect or proves current keyboard focus.
 
 After navigation and group-focus settlement, the companion validates window
 focus, active public group, saved slot/name and image kind. It reads the fixed
@@ -1118,8 +1134,9 @@ a stalled OS or workbench call.
 Observation attempts yield with a scheduled wait of at most 25 ms, shortened
 by events and remaining budget. Time passing is never evidence of readiness.
 Companion expiry sends cancel and refuses a later permit. Executor expiry stops
-initiation, including idle permit wait, and retires as expiry once all owned
-work and possible effects are settled. A pending call or armed uncertainty
+initiation, including idle permit wait, and retires once all owned
+work and possible effects are settled. Use expiry unless positive focus was
+already observed; retain that historical result under the rule above. A pending call or armed uncertainty
 cannot be detached by a timer. No fixed grace period force-releases ownership.
 
 Disposal stops admission and cancels active/waiting requests, removes local
@@ -1148,9 +1165,13 @@ Modaliser actor, including termination/PID-change observations and loss of the
 retained entry, and verify host ownership of the namespace/allocator across
 engine replacement; no test on serialized bytes earns live cache authority.
 The [cache traces](../research/custom-native-storage-encoding.md#cache-transition-model)
-separate success from call return and certified accounting, preserve Cached
-through cancellation and both outcomes of storage interruption, and retain
-armed focus through successor recovery. They supply no native certificate,
+separate success from call return and certified accounting, check deferred
+Cached publication, and preserve historical focus results through receipt failure.
+They exercise target preparation loss, later-selection cold eligibility,
+established reuse across cancellation/storage failure, separate commit/request
+counts, and armed focus in successor recovery. Isolated controls defeat stored
+label reconstruction at original-executor authorization and retained-capture
+presence independently of cancellation. They supply no native certificate,
 deployed writer/lease, full receiver or automatic-overlay evidence; those
 obligations remain. Actual runtime checks must also cover repeated stable,
 alternating, invalidated and interrupted captures, never restoring reuse from
@@ -1296,21 +1317,89 @@ installation or additional Code permission is introduced by this design.
 
 ## Alternatives considered
 
-- **Separate Cached publication**, the current experimental representation:
-  preserve skipped-write provenance with one additional durable commit before
-  marker inspection on every hit. Cached/Absent and Absent/Absent have the same
-  no-new-write recovery permission; the separate barrier has no established
-  recovery benefit. **Publish Cached with focus Arm** and **permit focus over
-  Absent preparation** are unresolved alternatives that could avoid that extra
-  commit. Their field combinations, refusal, uncertainty and recovery paths
-  require a reviewed comparison before either is adopted. They are not ruled
-  out by the cold preparation path's need to precede marker inspection.
-  **Always prepare** removes cache state but repeats a persistent process-wide
-  write on every selection, with its Arm/account and recovery obligations.
-  The current model counts one preparation for four uninterrupted equal-capture
-  selections and four for alternating captures; it does not price interrupted
-  selections, stale-hit recovery, AX latency or SQLite I/O. Single-entry reuse
-  remains the intended contract while this publication choice is reworked.
+The preparation comparison starts at an admitted, attached, offered Full Active
+and ends after durable Receipt reclamation. Each pair below is **preparation
+requests / durable commits**. It excludes common reserve/Bind/promotion costs.
+Successful Arm/account pairs cost two commits per native write; Receipt and
+reclamation cost one each. A request can have persistent native effects; a commit
+count is not an AX count or a latency estimate.
+
+| Completed episode | Separate Cached publication | Cached with focus Arm or Receipt (chosen) | Focus over Absent preparation | Always prepare |
+|---|---:|---:|---:|---:|
+| Cold, preparation succeeds, focus observed | 1 / 6 | 1 / 6 | 1 / 6 | 1 / 6 |
+| Warm, focus observed | 0 / 5 | 0 / 4 | 0 / 4 | 1 / 6 |
+| Cold, preparation succeeds, refusal before focus | 1 / 4 | 1 / 4 | 1 / 4 | 1 / 4 |
+| Warm, refusal before focus | 0 / 3 | 0 / 2 | 0 / 2 | 1 / 4 |
+| Four stable, completed focus selections | 1 / 21 | 1 / 18 | 1 / 18 | 4 / 24 |
+| Four alternating, completed focus selections | 4 / 24 | 4 / 24 | 4 / 24 | 4 / 24 |
+
+- **Cached with focus Arm or terminal Receipt**, chosen: publish skipped-write
+  provenance at the next already-required commit. Keep Full Absent/Absent before
+  that point; the live one-time hit choice prevents fallback preparation. A
+  no-focus refusal records Cached only with Receipt. This retains explicit,
+  equal-binding provenance in durable focus/terminal records at no extra commit.
+  It costs a live choice bit and the format rule excluding standalone Full Cached.
+- **Separate Cached publication** retains that provenance even before focus or
+  retirement, but adds one durable commit on every hit, inside the observation
+  budget. Full Cached/Absent and Full Absent/Absent grant a successor the same
+  no-new-write retirement permission. The earlier provenance does not justify
+  this barrier; no native safety or recovery benefit has been established.
+- **Focus over Absent preparation** is also viable at zero extra commits. An
+  Absent preparation with present focus unambiguously records a skipped write
+  because cold preparation never returns its cell to Absent. It would require
+  revising the preparation prerequisite and binding/evidence validation around
+  that implicit representation; a no-focus hit would remain Absent even in its
+  receipt. The chosen explicit tag keeps existing focus-cell and binding rules
+  and preserves terminal hit provenance. This is a representation preference,
+  not a claim that the implicit alternative is unsafe.
+- **Always prepare** avoids live reuse and its invalidation policy, but pays
+  another persistent process-wide request and its Arm/account obligations on
+  every stable selection. It needs the same independent completion witness.
+  Single-entry reuse remains chosen; native persistence/timing have not been
+  measured by this comparison.
+
+The failure paths follow the publication boundary, not just the happy-path
+counts. Separate publication can be uncertain before inspection with
+Absent/Absent or Cached/Absent, both with no new write. The chosen combined Arm
+can be uncertain with Absent/Absent or Cached/Armed; the latter holds a possible
+focus and needs its disposition before retirement. The implicit alternative has
+the corresponding Absent/Absent or Absent/Armed pair and the same obligation.
+Always-preparing can instead strand Armed preparation before marker inspection.
+A successor retains whichever exact image is established under the existing
+recovery premises; no cached/absent encoding reconstructs live authority.
+For the chosen no-focus receipt, uncertainty retains Full Absent/Absent or
+Receipt Cached/Absent. A successor retires the old image as executor-lost or
+replays the new receipt unchanged.
+
+Known no-commit adds a failed storage attempt, not a durable commit. Each
+successful resolution seal adds one commit of its own. In all alternatives an
+uncertain committed Arm still needs accounting, even when issue was fenced before
+it happened. No outcome resumes the old invocation's native work. Lost receipt
+notification never changes a committed result. A live historical observation
+survives resolution to a pre-receipt image; a successor lacking that observation
+cannot infer it.
+
+The chosen policy's finite traces also count **four interrupted explicit
+selections**, each carried through retirement/reclamation:
+
+| Interruption on every selection | Stable preparation requests / commits | Alternating preparation requests / commits |
+|---|---:|---:|
+| Cancellation before Accounted preparation can seed | 4 / 16 | 4 / 16 |
+| Cancellation after seeding, before focus Arm | 1 / 10 | 4 / 16 |
+| Cancellation after focus Arm, before focus issue | 1 / 18 | 4 / 24 |
+| Known no-commit receipt or reclamation, then guarded publication | 1 / 10 | 4 / 16 |
+| Uncertain old or new receipt/reclamation, one successful seal each | 1 / 14 | 4 / 20 |
+
+These rows cancel before any positive focus observation; separate outcome traces
+cover receipt failures after observed focus. Same-peer reselection is modeled at
+its cancellation boundary, not with a second live queue. Stale target loss
+with unchanged capture, followed by hit/marker refusal and a later cold selection,
+adds one preparation request to the original successful preparation. The model
+does not estimate how frequently any interruption occurs. Counts for the chosen
+policy are checked by codec-backed traces; other representations are derived
+from their stated transitions, not implemented alternative runtimes. Actual
+commit latency, AX latency, persistence and end-to-end keyboard success remain
+runtime acceptance.
 
 - **Host-owned application binding**, chosen for correlation with the retained
   live capture. Its stored PID is a partial consistency check only; removing it

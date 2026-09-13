@@ -10,6 +10,12 @@ inputs, not results proved here. Original/current-seal resolution stays in the
 existing storage experiment; this model checks its old/new-image consumer.
 Every publication round-trips the codec. Tests supply finite explicit traces,
 not exhaustive state-space exploration or real native write measurements.
+Route/permit checks are supplied preconditions; inspect_marker consumes the final
+marker verdict after bounded observation, not individual polls or correspondence.
+Positive focus observation here precedes cancellation; pending confirmation and
+late native-result classification remain unmodeled. Commit
+counts exclude the fixture's opening publication and include retirement,
+reclamation and supplied successful seals, even if their notification is uncertain.
 """
 
 from __future__ import annotations
@@ -37,6 +43,11 @@ class NativeWorld:
     pending: set[tuple[Key, str]] = field(default_factory=set[tuple[Key, str]])
     evidence: dict[tuple[Key, str], str] = field(default_factory=dict[tuple[Key, str], str])
     writes: dict[str, int] = field(default_factory=lambda: {"preparation": 0, "focus": 0})
+    prepared_targets: set[str] = field(default_factory=set[str])
+
+    def lose_preparation(self, instance: str) -> None:
+        # Independent environment event; it changes no host capture or cache.
+        self.prepared_targets.discard(instance)
 
     def issue(self, key: Key, kind: str) -> None:
         require(
@@ -82,6 +93,9 @@ class CacheOwner:
     returned: dict[str, bool] = field(default_factory=dict[str, bool])
     issued: set[str] = field(default_factory=set[str])
     focus_observed: bool = False
+    preparation_chosen: bool = False
+    cache_hit: bool = False
+    commits: dict[str, int] = field(default_factory=dict[str, int])
 
     def __post_init__(self) -> None:
         self.captures = ApplicationCaptures(self.executor)
@@ -108,7 +122,10 @@ class CacheOwner:
             "successor has no native authority",
         )
         require(self.record.phase in ("Full", "Armed"), "terminal invocation")
-        require(self.binding == self.captures.binding, "capture invalidated")
+        require(
+            self.captures.last is not None and self.binding == self.captures.binding,
+            "capture invalidated",
+        )
 
     def _image(self, record: Record | None) -> Snapshot:
         assert self.position is not None
@@ -126,7 +143,7 @@ class CacheOwner:
         self._idle()
         self.pending = Pending(self.snapshot, self._image(record), operation)
 
-    def open(self, record: Record, observed: ApplicationObservation) -> None:
+    def open(self, record: Record, observed: ApplicationObservation | None) -> None:
         self._idle()
         require(self.position is None and not self.world.pending, "prior owner remains")
         require(
@@ -145,7 +162,11 @@ class CacheOwner:
             "post-offer fixture",
         )
         require(None in self.snapshot.slots, "capacity")
-        binding = self.captures.capture(observed)
+        try:
+            binding = self.captures.capture(observed)
+        except InvalidFormat:
+            self.prepared = None
+            raise
         if self.prepared != binding:
             self.prepared = None
         self.position = self.snapshot.slots.index(None)
@@ -155,37 +176,60 @@ class CacheOwner:
         self.returned.clear()
         self.issued.clear()
         self.focus_observed = False
+        self.preparation_chosen = False
+        self.cache_hit = False
 
     def cancel(self) -> None:
         self.cancelled = True
+
+    def dispose(self) -> None:
+        self.cancel()
         self.prepared = None
+        self.captures.invalidate()
 
     def observe_application(self, observed: ApplicationObservation | None) -> None:
         try:
             binding = self.captures.capture(observed)
         except InvalidFormat:
+            self.prepared = None
             self.cancel()
             return
         if binding != self.binding:
+            self.prepared = None
             self.cancel()
+
+    def inspect_marker(self, *, present: bool) -> bool:
+        """Consume a terminal marker verdict, with the observation budget abstracted."""
+        self._live()
+        require(self.preparation_chosen and self.prepared == self.binding, "preparation not ready")
+        if not present:
+            if self.cache_hit:
+                self.prepared = None
+            self.cancel()
+        return present
 
     def prepare(self) -> None:
         self._live()
         record = self.record
         require(
-            record.phase == "Full"
+            not self.preparation_chosen
+            and record.phase == "Full"
             and record.preparation.state == "Absent"
             and record.focus.state == "Absent",
             "preparation already chosen",
         )
         hit = self.prepared == self.binding
+        self.preparation_chosen = True
+        self.cache_hit = hit
+        if hit:
+            return
         self._stage(
             replace(
                 record,
-                phase="Full" if hit else "Armed",
-                preparation=Effect("Cached" if hit else "Armed", self.binding),
+                phase="Armed",
+                preparation=Effect("Armed", self.binding),
             ),
-            "cache" if hit else "arm-preparation",
+            "arm-preparation",
         )
 
     def arm_focus(self) -> None:
@@ -194,12 +238,24 @@ class CacheOwner:
         require(
             record.phase == "Full"
             and record.focus.state == "Absent"
-            and record.preparation.state in ("Accounted", "Cached")
+            and self.preparation_chosen
+            and (
+                record.preparation.state == "Accounted"
+                or (self.cache_hit and record.preparation.state == "Absent")
+            )
             and self.prepared == self.binding,
             "preparation not successful and live",
         )
         self._stage(
-            replace(record, phase="Armed", focus=Effect("Armed", self.binding)), "arm-focus"
+            replace(
+                record,
+                phase="Armed",
+                preparation=Effect("Cached", self.binding)
+                if self.cache_hit
+                else record.preparation,
+                focus=Effect("Armed", self.binding),
+            ),
+            "arm-focus",
         )
 
     def issue(self, kind: str) -> None:
@@ -250,6 +306,8 @@ class CacheOwner:
         require(not pending.attempted, "original operation replay")
         pending.attempted = True
         self.snapshot = pending.after if committed else pending.before
+        if committed:
+            self.commits[pending.operation] = self.commits.get(pending.operation, 0) + 1
         if uncertain:
             self.cancel()
             return
@@ -282,6 +340,7 @@ class CacheOwner:
         resolved = replace(self.snapshot, revision=self.snapshot.revision + 1)
         resolved.validate()
         self.snapshot = resolved
+        self.commits["seal"] = self.commits.get("seal", 0) + 1
         self.pending = None
         # No cache publication or native continuation is an outcome of resolution.
         if self.position is not None and self.snapshot.slots[self.position] is None:
@@ -304,12 +363,15 @@ class CacheOwner:
         if record.executor != self.executor:
             require(outcome == "executor-lost", "successor outcome")
         if outcome == "focus-observed":
-            require(
-                not self.cancelled and self.focus_observed, "positive focus observation missing"
-            )
+            require(self.focus_observed, "positive focus observation missing")
+        if self.focus_observed:
+            require(outcome == "focus-observed", "observed focus outcome changed")
+        if self.cache_hit and record.preparation.state == "Absent":
+            record = replace(record, preparation=Effect("Cached", self.binding))
         writes = any(
             e.state not in ("Absent", "Cached") for e in (record.preparation, record.focus)
         )
+        self.cancel()
         self._stage(
             replace(
                 record,
@@ -332,7 +394,7 @@ class CacheOwner:
             excluded and joined and same_boot and executor != self.executor,
             "successor recovery premises missing",
         )
-        self.cancel()
+        self.dispose()
         self.excluded = True
         successor = CacheOwner(executor, self.world, self.snapshot)
         successor.position = self.position

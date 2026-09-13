@@ -21,7 +21,7 @@ SLOT_BYTES = 512
 IMAGE_BYTES = 8192
 MAX_RECEIPT = 1024
 APPLICATION_ID = 0x4D444C31
-FORMAT_VERSION = 3
+FORMAT_VERSION = 4
 MAX_REVISION = 2**63 - 2
 PHASES = ("Empty", "Partial", "Full", "Armed", "LocalRetired", "Receipt")
 ROLES = ("None", "Active", "Waiter")
@@ -271,6 +271,14 @@ class Record:
         writes = any(e.state not in ("Absent", "Cached") for e in effects)
         armed = sum(e.state == "Armed" for e in effects)
         require(self.focus.state != "Cached", "cached focus")
+        require(
+            not (
+                self.phase == "Full"
+                and self.preparation.state == "Cached"
+                and self.focus.state == "Absent"
+            ),
+            "standalone cached publication",
+        )
         if self.focus.state != "Absent":
             require(
                 self.preparation.state in ("Accounted", "Cached"),
@@ -470,7 +478,7 @@ class Snapshot:
 
 def digest(epoch: bytes, boot: bytes, revision: int, image: bytes) -> bytes:
     value = hashlib.sha256()
-    for part in (b"MDLSTR03", epoch, boot, struct.pack(">Q", revision), image):
+    for part in (b"MDLSTR04", epoch, boot, struct.pack(">Q", revision), image):
         value.update(part)
     return value.digest()
 

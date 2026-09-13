@@ -900,13 +900,21 @@ refuses new captures without recycling identities or clearing stored effects.
 
 **Preparation cache hit** (native editor transaction) — reuse of successful
 preparation for the complete binding of a still-valid capture, skipping this
-invocation's preparation write. It is not an armed or completed write by this invocation;
-the candidate stores it as **Cached** preparation under the invocation's binding.
-That provenance survives retirement but cannot populate a successor's live cache,
-certify another invocation's effect, or stand in for a focus completion witness.
-Capture validity alone does not establish continued target preparation. The
-candidate's stale-hit escape, invalidation and publication policy remain under
-redesign; Cached is experimental provenance, not an adopted persistence policy.
+invocation's preparation write. The choice stays live until **Cached** provenance
+joins focus Arm or terminal retirement; no separate hit commit is required.
+It is neither an armed nor a completed write by this invocation. Established
+reuse survives initiation fencing, but capture invalidation, disposal and marker
+absence refusal after a hit remove it. That refusal permits cold preparation on the
+next explicit selection, never a retry in the failed invocation. Stored provenance
+cannot populate a successor's live cache or supply native target/completion authority.
+
+**Historical focus observation** (native editor transaction) — a positive
+observation already obtained by the original live owner for its accounted focus
+attempt. Fencing further initiation or failing to store its receipt does not
+revoke that observation; the subsequent terminal result must retain it.
+It describes the earlier observation, not current keyboard delivery. A successor
+can replay a committed focus-observed receipt but cannot reconstruct the observation
+from Accounted focus or an application binding.
 
 **Attachment** (native editor transaction) — the executor acknowledging the
 complete peer/executor/request/activation tuple after admission. Distinct from

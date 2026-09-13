@@ -59,13 +59,14 @@ and captured PID, with canonical zero padding. It no longer pretends that an
 application metadata read obtained the socket-peer audit token. The
 [application-binding contract](../specs/vscode-native-editor-storage.md#application-bindings)
 and [live capture rules](../specs/vscode-native-editor-transaction.md#application-capture-and-equality)
-define this candidate. Database user version 3 and digest domain MDLSTR03 refuse
+define this candidate. Database user version 4 and digest domain MDLSTR04 refuse
 the earlier experimental layouts; receipt JSON remains version 1. No migration
 or production store is introduced. The PID is retained only for the partial
 cross-record consistency check: differing PIDs for one executor/ordinal refuse,
 but reuse at the same PID is undetectable. It supplies no live comparison or
-target lookup. The binding's bytes are unchanged; version 3 adds Cached and its
-allowed combinations rather than reinterpreting version 2.
+target lookup. Binding bytes are unchanged. Format 4 forbids the former standalone
+Full Cached/Absent publication, while retaining Cached-only terminal receipts.
+Versions 1, 2 and 3 refuse without changing their files.
 
 Apple's [PID documentation](https://developer.apple.com/documentation/appkit/nsrunningapplication/processidentifier)
 directs callers to compare application objects. Its
@@ -140,49 +141,73 @@ events supply Accounted completion or a successor's NotIssued certificate;
 the original live owner can instead certify never-issued work only after
 cancelling initiation and retaining knowledge that issue never ran. These
 are explicit truthful-evidence premises, not a way to obtain a platform witness.
-Cache publication requires a positive preparation result and known durable
-Accounted state, valid capture and no cancellation. Cached never passes through
-Arm or accounting. Focus has its own Arm, certificate and positive observation.
+Seeding requires a positive preparation result, known committed Accounted state,
+valid capture and no prior cancellation. Established reuse survives cancellation
+and storage failure. A hit chooses live-only provenance; the next focus Arm or
+terminal Receipt publishes Cached with no extra commit. Focus retains its own
+Arm, certificate and positive observation.
 
 The traces start at a fixture-supplied Full Active after admission, attachment
-and offer. They do not derive those events, model peer command drain or compose
-the companion's receiver. The retained admission/receiver and SQLite resolution
-models are unchanged and their reports are not rerun or credited as cache
-evidence. Same-boot freshness, exclusion, writer join and resolved seal success
-are supplied premises. No trace turns them into deployed lifetime guarantees.
+and offer. They do not derive those events, run a second same-peer queue, model
+peer command drain or compose the companion receiver. Route/permit validation is
+a supplied precondition; marker inspection consumes the terminal verdict after
+bounded observation and models its consequence for reuse, not individual polls
+or native correspondence. NativeWorld can independently lose
+target preparation without changing the host capture. The owner must then refuse
+the hit, invalidate reuse, and permit cold preparation on a later explicit
+selection. The marker's eventual visibility is an environment input, not a model
+guarantee.
+
+The retained admission/receiver and SQLite resolution models are unchanged;
+their reports are not rerun or credited as cache evidence. Same-boot freshness,
+exclusion, writer join and resolved seal success remain supplied premises.
 
 | Trace family | Observable discriminator |
 |---|---|
-| Successful reuse | A cold preparation issues once and becomes durably Accounted; a later invocation publishes Cached, issues only focus, and retains Cached in its focus-observed Receipt. |
-| Failed or late preparation | Return without certificate cannot account; Accounted with an error result cannot seed or authorize focus; cancellation before issue or before successful completion leaves the cache empty. |
-| Invalidation | Unavailable, unsupported, terminated or changed application observations cancel while preserving durable Cached bytes; an equal recapture with a fresh ordinal takes cold preparation. |
-| Interrupted publication | Cache, focus Arm, focus accounting and receipt commits each exercise both old and new images. Pending ownership blocks retirement, a seal cannot replace join, and resolution never resumes a cancelled invocation. |
-| Accounting uncertainty | Even a real successful preparation with a completion certificate cannot seed through uncertain storage. Failed focus accounting preserves Armed and the Accounted certificate; it cannot become NotIssued. |
-| Recovery | A successor starts without capture/cache, preserves the original tuple and Cached cell, requires a certificate for Armed focus, and replays an existing immutable receipt rather than changing its outcome. Both interrupted-cache images and the reclaimed-slot boundary have traces. |
-| Prior work | Cancellation leaves issued preparation/focus pending, blocks a new opening, and cannot retire or convert it to NotIssued. Completing focus preserves the earlier preparation cell. |
-| Policy cost | Four uninterrupted equal-capture selections generate one simulated preparation request; four alternating selections generate four. Capture invalidation, cancellation and storage uncertainty remove reuse, but their request costs are not counted by this trace. Counts describe model requests, not actual AX calls, time or filesystem writes. |
+| Successful reuse | One cold preparation becomes durably Accounted; a later hit leaves Full Absent/Absent unchanged until atomic Cached/Armed publication, issues only focus, and retains Cached in its focus-observed Receipt. |
+| Failed or late preparation | Return without certificate cannot account; error cannot seed or authorize focus; cancellation before known successful accounting permanently blocks seeding. |
+| Invalidation and refusal | Capture change preserves committed Cached/Armed bytes and requires focus disposition. An unavailable capture at the next opening also clears reuse. Disposal drops capture/cache while preserving issued focus debt. Cold marker refusal retains established reuse; a subsequent hit/marker refusal invalidates it. A target-loss event with unchanged capture leads to a later explicit cold preparation, never a retry in the failed invocation. |
+| Interrupted publication | Combined hit/Arm, cold-path focus Arm, focus accounting and receipt commits exercise old/new images. Pending ownership blocks retirement; a seal cannot replace join. Resolution never resumes initiation and retains independently established reuse. |
+| Terminal storage | Known no-commit and uncertain old/new receipt/reclamation keep reuse, fence the invocation and hold capacity until its outcome is resolved. Disposal then clears the entry. |
+| Historical outcome | Known no-commit and uncertain receipt-old retain a live positive focus observation for new guarded retirement. Fabrication and downgrade are separately refused. A successor uses executor-lost for an old pre-receipt image and replays any committed receipt unchanged. Unfocused hit retirement also checks both successor images. |
+| Native authority | One control removes cancellation and reconstructs every live field from stored labels, then exercises the real issue path: original-executor authorization must refuse. A separate original-owner fixture supplies agreeing labels without a retained capture and must refuse at capture presence. |
+| Prior work | Cancellation leaves issued preparation/focus pending, blocks another opening and cannot create NotIssued. Focus accounting/retirement preserves the earlier preparation cell. |
+| Policy cost | Four stable completed focus selections request preparation once and commit 18 times; four alternating selections request it four times and commit 24 times. Interrupted workloads separately count requests, committed Arm/account/receipt/reclaim operations and successful seals. |
 
-The cache alternatives belong to the transaction spec's
-[Alternatives considered](../specs/vscode-native-editor-transaction.md#alternatives-considered).
-Separate Cached publication is the current experiment, with no established
-recovery benefit over the proposed zero-extra-commit shapes. The uninterrupted
-request counts above do not price cancellation or uncertain reclamation. A
-target-preparation-loss event with unchanged capture is absent, and the model
-currently downgrades an observed focus to cancelled after a no-commit receipt.
-Those policy and outcome gaps require redesigned traces before consumption.
-The format adds no bytes or receipt fields;
-it changes the accepted state domain, so user version and digest domain advance.
-Cache-only retirement uses NoNativeWork because this invocation armed no write;
-it neither describes the earlier preparer's work nor authorizes clearing that
-work. Any prior uncertified effect continues to own admission independently.
+The transaction spec's
+[Alternatives considered](../specs/vscode-native-editor-transaction.md#alternatives-considered)
+derives separate Cached publication, combined publication, implicit Absent
+preparation and always-preparing through cold/hit, pre-focus refusal and
+successor/uncertainty paths. Only the chosen policy is executed here; alternative
+counts follow their stated transition obligations. Equal recovery permission
+does not establish native timing or prove an alternative implementation.
+
+The interrupted cost traces carry four selections each through reclamation.
+Stable cancellation after seeding costs one preparation and ten commits;
+before seeding it costs four preparations and sixteen commits. Cancelling after
+focus Arm but before issue costs one preparation and eighteen commits, including
+NotIssued accounting. Stable no-commit receipt/reclamation still costs one
+preparation and ten durable commits (failed attempts commit nothing); uncertain
+old/new outcomes with one successful seal each cost fourteen. Alternating
+captures cost four preparations with respectively sixteen, sixteen, twenty-four,
+sixteen and twenty commits. These literal counts are checked against the
+model's operation ledger; a mutation dropping seal cost must fail its assertion.
+
+Format 4 uses MDLSTR04 with the same field extents and receipt fields. Cached-only
+retirement retains NoNativeWork because this invocation armed no write. Its
+terminal provenance neither describes the earlier preparer's debt nor authorizes
+clearing it. Cached with a focus disposition retains NativeQuiescent and both
+cells. Full Cached/Absent now refuses: the chosen path cannot produce it.
 
 These are finite scripted traces, not exhaustive exploration. The fixture can
-observe native debt and choose crash outcomes because both are simulated.
-It does not inject a real SQLite crash into a cache transition, implement
-repeated uncertain seals, or establish fresh AppKit observations, physical
-native completion, process exclusion, power-loss durability or keyboard delivery.
-The runtime still owes stable/alternating/cold-tree cost, interruption,
-preparation persistence and actual completion controls. The receipt receiver,
+observe native debt and select crash outcomes because both are simulated.
+Its positive focus observation precedes cancellation; pending confirmation and
+late native-result classification remain unmodeled. It does not inject a SQLite
+crash into a cache transition, implement repeated
+uncertain seals, or establish fresh AppKit observations, native completion,
+process exclusion, power-loss durability or keyboard delivery. It does not
+measure preparation-loss frequency. Repeated/cold-tree cost, interruption,
+persistence and actual completion still need runtime controls. The receiver,
 read validation and allocation producers retain their separate requirements.
 
 ## Reproduce and evidence
@@ -197,14 +222,15 @@ python3 docs/research/custom-native-storage-encoding-evidence/verify_format.py
 The [verifier](custom-native-storage-encoding-evidence/verify_format.py) records
 the exact Python and linked SQLite identities in its
 [report](custom-native-storage-encoding-evidence/verification.json). It hashes
-the codec, tests, verifier and type-check configuration before/after the run and
-each private mutant. It independently collects the case inventory, requires
+the six executable/configuration subjects before/after the run and
+each private mutant. It also freezes the two specs, glossary and this research
+note, retaining their before/after digests in the report. It independently collects the case inventory, requires
 every collected case to pass without skips/setup errors, and accepts a mutation
 only at its named case, message and source assertion line. Wrong-line and
 wrong-message probes must fail to match; a unit control also rejects a different
 case and setup error. Mutants run only their named case, not the entire suite.
 
-The completed run passes 234 cases and kills thirty-six mutations at their intended
+The completed run passes 282 cases and kills forty-five mutations at their intended
 assertions. The measured Python-linked SQLite build is separate from Apple's
 library characterized by the [native join controls](custom-native-storage-join.md).
 Ruff checks and formatting at 100 columns and strict Pyright also pass; the
@@ -214,10 +240,10 @@ the retained controls below test material refusals rather than that placeholder.
 
 | Surface | Cases and discriminators |
 |---|---|
-| Fixed slots | Hand-packed literal records cover every phase, both roles where valid, no-issue/accounted preparation and focus, Cached preparation through Full/Armed/Receipt, and local/receipt dispositions. Cached focus, Waiter/Partial/LocalRetired cache and success without completed focus refuse. Decode then encode preserves exact bytes. Empty positions and all sixteen occupied positions are retained. |
+| Fixed slots | Hand-packed literal records cover every phase, both roles where valid, no-issue/accounted preparation and focus, Cached preparation through Armed, discharged Full and Receipt, and local/receipt dispositions. Standalone Full Cached/Absent now refuses. Cached focus, Waiter/Partial/LocalRetired cache and success without completed focus refuse. Decode then encode preserves exact bytes. Empty positions and all sixteen occupied positions are retained. |
 | Field validity | Unknown tags, zero identities, missing/wrong activation, peer byte length/UTF-8/control characters, nonzero padding, PID/birth domains, unsafe tickets, wrong phase/role and impossible effect/receipt combinations refuse. Maximum process fields, safe ticket endpoint and a 103-byte multibyte address pass. |
 | Application binding | Hand-packed canonical bindings round-trip; owner mismatch, invalid ordinal/PID, every unused byte and conflicting PIDs for one executor/ordinal refuse. An isolated ordinal-only difference checks the preparation/focus same-binding guard by exact reason and mutation. Executor/PID differences remain general refusal controls. Independent executor namespaces and maximum fields pass. Version 1 refuses without changing the file. |
-| Digest domain | An independently calculated OpenSSL SHA-256 literal vector pins MDLSTR03 plus the epoch, boot, big-endian revision and image preimage. A mutation restoring MDLSTR02 fails at the vector assertion; version-gate evidence remains separate. Both versions 1 and 2 refuse without changing their files. This is not an adversarial authentication guarantee. |
+| Digest domain | An independently calculated OpenSSL SHA-256 literal vector pins MDLSTR04 plus the epoch, boot, big-endian revision and image preimage. A mutation restoring MDLSTR03 fails at the vector assertion; version-gate evidence remains separate. Versions 1, 2 and 3 refuse without changing their files. This is not an adversarial authentication guarantee. |
 | Capture mapping | Equal live observations reuse one binding. A different application at the same PID, changed PID, explicit invalidation, fresh unavailable/unsupported/terminated observations and a newly constructed successor cannot reuse its live authority. Retained-side flag changes and host enforcement of allocator lifetime across engine replacement are unmodeled. Ordinal exhaustion refuses without wrapping. These are abstract input controls, not AppKit measurements. |
 | Input before decode | Wrong image extents refuse before the first record parser is called. A mutant bypassing that check reaches a deliberately failing parser. This controls call order, not Python or native heap totals. |
 | Cross-record state | Same-peer Active + Waiter, Receipt + Waiter, and an old peer Receipt + foreign Partial round-trip. Duplicate opening keys, per-peer tickets/activations, conflicting peer bindings, multiple live roles, foreign Waiter, duplicate peer Receipt and same-peer live Active plus Receipt refuse. |
@@ -226,20 +252,46 @@ the retained controls below test material refusals rather than that placeholder.
 | Receipts | The seven-field JSON projection round-trips against a separately stated expected value. Reordered and whitespace-padded duplicates pass; a different valid outcome for a retained receipt refuses specifically as an immutable conflict. Foreign tuple/ticket, invalid fields, duplicates, nesting, arrays, bad UTF-8, unsafe integers, noncanonical identity and inadmissible first unattached receipt refuse. Native process evidence never enters the projection. |
 | Mutations | The ten earlier controls remain: reserved padding, NotIssued focus success, input extent, page size, schema, duplicate receipt fields, valid Active + Waiter, retained outcome, semantic receipt equality and local Waiter retirement. Nine binding controls additionally contest unused bytes, original executor, application equality, PID changes, invalidation, one ordinal naming two PIDs, independent executor namespaces, old-format admission and ordinal reuse after invalidation. Two further controls contest the digest domain and preparation/focus same-binding guard, each at its report's named assertion. |
 
-Format-model mutations contest Cached as focus, Cached counted as a write and
-refusal of valid cached focus. Separate cache-model mutations contest
-seeding on error/before commit/after cancellation,
-reuse after recapture, missing pending-write fencing, uncertainty retaining live
-reuse, sealing without join, replay during resolution, successor cache
-reconstruction, issue from Cached, accounting from call return and fabricated
-focus observation. Each mutation runs in copied subjects and must fail at its
-named assertion, with wrong-line and wrong-message counter-controls.
+Format-model mutations contest Cached as focus, Cached counted as a write,
+refusal of valid cached focus and admission of standalone Full Cached/Absent.
+Separate cache-model mutations contest seeding on error/before commit/after
+cancellation, recapture, pending-write fencing, continuation after uncertainty,
+seal without join, replay during resolution, cache reconstruction, issue from
+Cached, accounting from return and fabricated focus observation. Added controls
+contest unnecessary invalidation, stale-hit recovery, observation loss and
+fabrication during storage failure, outcome downgrade, successor executor
+authorization, missing live capture and omitted seal cost. Each mutant runs in
+copied subjects and must fail at its named case, assertion line and message;
+wrong-line and wrong-message counter-controls remain mandatory.
 
-The successor-reconstruction mutation isolates cache emptiness only. The native
-work refusal also encounters sticky cancellation before executor and live-capture
-checks; it does not isolate the executor-authority guard. No retained mutation
-contests reconstructing all live authority from stored fields. That is an evidence
-gap requiring a discriminating control, not a demonstrated successor escape.
+The original stored-label mutation still tests cache emptiness only. It now
+uses the Armed case because pre-focus hits have no durable Cached cell.
+The new successor-authorization control deliberately bypasses cancellation and
+fills the live fields from stored values, including a fake wrapper derived from
+the stored PID. Removing only the original-executor guard then issues simulated
+focus and fails the intended native-authorization assertion. The separate
+capture-presence mutation operates with matching original executor and bindings,
+so executor and cancellation guards cannot mask it. These are bounded isolated
+controls of those guards, not evidence that a stored label can produce a real
+AppKit capture or that every native-authorization condition is covered.
+
+All earlier k93, k96/k100 and k97 case/control identities are retained, except
+the unknown-version fixture advances from user_version=4 to =5. Their changed
+policy meanings are explicit:
+- The k97 Full Cached/Absent case keeps its ID and now asserts refusal; other
+  Cached byte/receipt controls remain positive.
+- The legacy cache-publication trace IDs now cover combined focus Arm; its
+  separate arm-focus case uses the cold Accounted path. Cancellation/uncertainty
+  still cannot erase debt or resume native work.
+- The control named uncertainty-keeps-live-cache now contests sticky initiation
+  fencing. Clearing established reuse is no longer a policy requirement; new
+  controls require retaining it and invalidate stale marker hits independently.
+- The reclamation/cache-loss case retains its capacity fence, first checks that
+  uncertainty preserves reuse, then disposes the owner to justify the cold restart.
+
+These preserve the original safety obligations while replacing the separate
+publication and blanket cache-clearing policy. Named case/control comparison
+uses the preceding committed report; equal totals alone would not establish it.
 
 The codec's schema control runs against conforming data, and the page control
 runs against an intact wrong-format database. Neither earns its result from a
@@ -248,19 +300,20 @@ headless Python subprocesses; no user application or socket is contacted.
 
 ## Remaining boundary
 
-Cached now represents the skipped preparation path, with the deterministic
-ownership traces above. Review identified cache-publication, stale-hit escape,
-invalidation and receipt-outcome gaps; their redesign and review must precede
-consumption. The application binding and tag record neither a successor's live preparation
-success nor a native witness. The single capture/cache entry loses reuse on
-unavailable/unsupported observations, alternating Code processes, cancellation
-and storage uncertainty. Real repeated/cold preparation costs and persistence
-remain runtime measurements; simulated request counts supply no AX latency.
-The receipt experiment borrows a host Record/phase to represent a companion
-receiver; only the transaction receiver table defines admissibility. A reviewed
-receiver design must reconcile that remaining seam before allocation consumes
-the complete semantics subtree. The codec and scripted cache paths do not
-establish that every transaction path is representable.
+The candidate now represents skipped preparation with deferred publication,
+a stale-hit escape, separate invalidation/seeding/fencing rules, and truthful
+historical focus outcomes. Its coupled design requires the scheduled k104 review
+before receiver consumption; the checks above do not approve runtime adoption.
+Application bindings and tags supply no successor live preparation or native
+witness. Reuse survives cancellation/storage interruption but is invalidated by
+capture change, disposal and hit/marker absence. Simulated request/commit counts
+supply no native latency, preparation-loss frequency or persistence measurement.
+
+The receipt experiment still borrows a host Record/phase to represent a companion
+receiver; only the transaction receiver table defines admissibility. The receiver
+design must reconcile that remaining seam before allocation consumes the complete
+semantics subtree. The codec and scripted cache paths do not establish that
+every transaction path is representable.
 
 The reader's second page_size observation is not a measured post-recovery check.
 Recovery-trigger ordering needs a hot-journal instrument before downstream use.

@@ -6,20 +6,32 @@
   "release": "25.6.0",
   "machine": "arm64",
   "subjects_before": {
-    "format_model.py": "a0372788305157b5d961ad651d0f9cc1d2846098260ae6ba392d828633b459da",
-    "test_format.py": "4e92cd326d15334f7d9276222cfbef7fad1494404be0e8e957857bc853808485",
-    "cache_model.py": "601b1f7f5b05452a70917bf9a959a42d8fa02798d835afc1e0f5172a8eff87f0",
-    "test_cache.py": "3e43c0a3d46928fe6ee7946906ef51104c57e460e1482d8e339cc17fc1bd5dbe",
-    "verify_format.py": "b3ffc52abfdca97c0e42c36d948b17455a9c66368d352e9a1494f5acf15e7073",
+    "format_model.py": "11ae6ac627a93b3c51663272c5b524adba6f3a96db14c795dd385ab4f67e5d22",
+    "test_format.py": "985349d12dc3c94a906eee2cd998881feb6c942d261d94e9f839a1d52fdcaae6",
+    "cache_model.py": "d39eeb25502f9e34778cf2e4df6b56901ad57b88d952565a122f079b006e7688",
+    "test_cache.py": "39be6687314cde5d1648851038a6afd86a368051a37745b9c585506a92acb340",
+    "verify_format.py": "3577f65f89ec4660c42f17baf22a9e6fa37a827b6832907be8f15ca3529c7e87",
     "pyrightconfig.json": "d1371a158ab1c4298ab6d54382a54efd8d65c32b089d0a143b9adedc1babdb4c"
   },
   "subjects_after": {
-    "format_model.py": "a0372788305157b5d961ad651d0f9cc1d2846098260ae6ba392d828633b459da",
-    "test_format.py": "4e92cd326d15334f7d9276222cfbef7fad1494404be0e8e957857bc853808485",
-    "cache_model.py": "601b1f7f5b05452a70917bf9a959a42d8fa02798d835afc1e0f5172a8eff87f0",
-    "test_cache.py": "3e43c0a3d46928fe6ee7946906ef51104c57e460e1482d8e339cc17fc1bd5dbe",
-    "verify_format.py": "b3ffc52abfdca97c0e42c36d948b17455a9c66368d352e9a1494f5acf15e7073",
+    "format_model.py": "11ae6ac627a93b3c51663272c5b524adba6f3a96db14c795dd385ab4f67e5d22",
+    "test_format.py": "985349d12dc3c94a906eee2cd998881feb6c942d261d94e9f839a1d52fdcaae6",
+    "cache_model.py": "d39eeb25502f9e34778cf2e4df6b56901ad57b88d952565a122f079b006e7688",
+    "test_cache.py": "39be6687314cde5d1648851038a6afd86a368051a37745b9c585506a92acb340",
+    "verify_format.py": "3577f65f89ec4660c42f17baf22a9e6fa37a827b6832907be8f15ca3529c7e87",
     "pyrightconfig.json": "d1371a158ab1c4298ab6d54382a54efd8d65c32b089d0a143b9adedc1babdb4c"
+  },
+  "contracts_before": {
+    "CONTEXT.md": "0952e485298f15350fcf3972fee46166fe33b7a529fe64a6daf66f3d16a2293c",
+    "docs/specs/vscode-native-editor-storage.md": "87a99570d4694623de5638c13d633ced062ad63315206ccedf906c8bb6abea6a",
+    "docs/specs/vscode-native-editor-transaction.md": "263486461670630eaade0dcdc9ed97edbe6fe0ddc006f7346430cdecd61e1857",
+    "docs/research/custom-native-storage-encoding.md": "76a6e3b117fafb15377f743ef7be5726a000234d5b48d53857c37a128764dce1"
+  },
+  "contracts_after": {
+    "CONTEXT.md": "0952e485298f15350fcf3972fee46166fe33b7a529fe64a6daf66f3d16a2293c",
+    "docs/specs/vscode-native-editor-storage.md": "87a99570d4694623de5638c13d633ced062ad63315206ccedf906c8bb6abea6a",
+    "docs/specs/vscode-native-editor-transaction.md": "263486461670630eaade0dcdc9ed97edbe6fe0ddc006f7346430cdecd61e1857",
+    "docs/research/custom-native-storage-encoding.md": "76a6e3b117fafb15377f743ef7be5726a000234d5b48d53857c37a128764dce1"
   },
   "cases": [
     {
@@ -327,6 +339,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_cold_marker_refusal_keeps_established_preparation",
+      "outcome": "passed"
+    },
+    {
       "case": "test_cross_record_invariants[activation]",
       "outcome": "passed"
     },
@@ -387,7 +403,7 @@
       "outcome": "passed"
     },
     {
-      "case": "test_database_changes_refuse[PRAGMA user_version=4]",
+      "case": "test_database_changes_refuse[PRAGMA user_version=5]",
       "outcome": "passed"
     },
     {
@@ -423,6 +439,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_disposal_preserves_issued_focus_debt",
+      "outcome": "passed"
+    },
+    {
       "case": "test_distinct_application_bindings_cannot_share_effects[260]",
       "outcome": "passed"
     },
@@ -440,6 +460,10 @@
     },
     {
       "case": "test_empty_image_keeps_every_capacity_position",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_established_cache_survives_cancellation",
       "outcome": "passed"
     },
     {
@@ -464,6 +488,90 @@
     },
     {
       "case": "test_full_capacity_and_largest_process_fields",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_hit_defers_provenance_until_mandatory_commit",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[after-seed-1-10-16-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[after-seed-1-10-16-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[before-seed-4-16-16-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[before-seed-4-16-16-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[complete-focus-1-18-24-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[complete-focus-1-18-24-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[focus-arm-1-18-24-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[focus-arm-1-18-24-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[receipt-no-commit-1-10-16-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[receipt-no-commit-1-10-16-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[receipt-uncertain-new-1-14-20-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[receipt-uncertain-new-1-14-20-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[receipt-uncertain-old-1-14-20-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[receipt-uncertain-old-1-14-20-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[reclaim-no-commit-1-10-16-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[reclaim-no-commit-1-10-16-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[reclaim-uncertain-new-1-14-20-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[reclaim-uncertain-new-1-14-20-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[reclaim-uncertain-old-1-14-20-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[reclaim-uncertain-old-1-14-20-True]",
       "outcome": "passed"
     },
     {
@@ -835,6 +943,18 @@
       "outcome": "passed"
     },
     {
+      "case": "test_receipt_storage_preserves_observed_outcome[False-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_storage_preserves_observed_outcome[False-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_storage_preserves_observed_outcome[True-True]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_restart_requires_exclusion_join_and_same_boot",
       "outcome": "passed"
     },
@@ -851,7 +971,31 @@
       "outcome": "passed"
     },
     {
+      "case": "test_separate_cache_version_refuses_without_modification",
+      "outcome": "passed"
+    },
+    {
       "case": "test_single_entry_policy_counts_repeated_and_alternating_writes",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_stale_hit_allows_cold_preparation_on_next_explicit_selection",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_standalone_full_cached_provenance_refuses",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_storage_cannot_downgrade_observed_focus",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_storage_cannot_fabricate_unobserved_focus",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_stored_binding_cannot_replace_live_capture",
       "outcome": "passed"
     },
     {
@@ -863,7 +1007,31 @@
       "outcome": "passed"
     },
     {
+      "case": "test_successor_after_unfocused_hit_retirement[False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_successor_after_unfocused_hit_retirement[True]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_successor_cannot_reconstitute_original_live_binding",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_successor_cannot_reconstruct_native_authority_from_stored_fields",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_successor_preserves_only_durable_focus_outcome[False-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_successor_preserves_only_durable_focus_outcome[False-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_successor_preserves_only_durable_focus_outcome[True-True]",
       "outcome": "passed"
     },
     {
@@ -887,6 +1055,30 @@
       "outcome": "passed"
     },
     {
+      "case": "test_terminal_storage_failure_preserves_established_reuse[False-False-receipt]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_terminal_storage_failure_preserves_established_reuse[False-False-reclaim]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_terminal_storage_failure_preserves_established_reuse[False-True-receipt]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_terminal_storage_failure_preserves_established_reuse[False-True-reclaim]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_terminal_storage_failure_preserves_established_reuse[True-True-receipt]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_terminal_storage_failure_preserves_established_reuse[True-True-reclaim]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_unavailable_capture_invalidates_without_reusing_identity[no-pid]",
       "outcome": "passed"
     },
@@ -900,6 +1092,18 @@
     },
     {
       "case": "test_unavailable_capture_invalidates_without_reusing_identity[unsupported]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_unavailable_selection_discards_established_reuse[None]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_unavailable_selection_discards_established_reuse[observed1]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_unavailable_selection_discards_established_reuse[observed2]",
       "outcome": "passed"
     },
     {
@@ -961,12 +1165,24 @@
   ],
   "controls": [
     {
+      "mutation": "allow-standalone-cache-publication",
+      "source_file": "format_model.py",
+      "test_file": "test_format.py",
+      "case": "test_standalone_full_cached_provenance_refuses",
+      "assertion": "standalone Cached publication accepted",
+      "line": 210,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
       "mutation": "cached-focus-tag",
       "source_file": "format_model.py",
       "test_file": "test_format.py",
       "case": "test_cached_cannot_be_a_focus_disposition",
       "assertion": "cached focus accepted",
-      "line": 180,
+      "line": 184,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -978,7 +1194,7 @@
       "test_file": "test_format.py",
       "case": "test_cached_only_receipt_has_no_invocation_write",
       "assertion": "cached-only no-work receipt refused",
-      "line": 200,
+      "line": 204,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -990,7 +1206,7 @@
       "test_file": "test_format.py",
       "case": "test_cached_preparation_phase_roundtrips[3-1-0-0]",
       "assertion": "cached preparation path refused",
-      "line": 174,
+      "line": 178,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1002,7 +1218,7 @@
       "test_file": "test_format.py",
       "case": "test_digest_domain_has_independent_golden_vector",
       "assertion": "versioned digest vector changed",
-      "line": 244,
+      "line": 253,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1014,7 +1230,7 @@
       "test_file": "test_format.py",
       "case": "test_same_binding_guard_rejects_distinct_ordinals",
       "assertion": "distinct application ordinal accepted",
-      "line": 235,
+      "line": 244,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1038,7 +1254,7 @@
       "test_file": "test_format.py",
       "case": "test_receipt_cannot_claim_focus_without_completed_focus",
       "assertion": "unissued focus became success",
-      "line": 378,
+      "line": 387,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1050,7 +1266,7 @@
       "test_file": "test_format.py",
       "case": "test_extent_checked_before_any_record_decode",
       "assertion": "record parser reached oversized input",
-      "line": 390,
+      "line": 399,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1062,7 +1278,7 @@
       "test_file": "test_format.py",
       "case": "test_valid_wrong_page_size_refused_without_modification",
       "assertion": "valid 1-KiB database accepted",
-      "line": 568,
+      "line": 577,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1074,7 +1290,7 @@
       "test_file": "test_format.py",
       "case": "test_extra_schema_is_not_ignored",
       "assertion": "unknown schema accepted",
-      "line": 611,
+      "line": 620,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1086,7 +1302,7 @@
       "test_file": "test_format.py",
       "case": "test_duplicate_receipt_field_is_not_last_wins",
       "assertion": "duplicate receipt key accepted",
-      "line": 708,
+      "line": 717,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1098,7 +1314,7 @@
       "test_file": "test_format.py",
       "case": "test_accepted_cross_record_states[active-waiter]",
       "assertion": "valid multi-record state refused",
-      "line": 470,
+      "line": 479,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1110,7 +1326,7 @@
       "test_file": "test_format.py",
       "case": "test_retained_receipt_rejects_different_valid_outcome",
       "assertion": "conflicting valid outcome accepted",
-      "line": 486,
+      "line": 495,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1122,7 +1338,7 @@
       "test_file": "test_format.py",
       "case": "test_receipt_equality_ignores_member_order_and_whitespace",
       "assertion": "semantic receipt duplicate refused",
-      "line": 497,
+      "line": 506,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1134,7 +1350,7 @@
       "test_file": "test_format.py",
       "case": "test_live_no_attachment_waiter_is_representable",
       "assertion": "valid locally retired waiter refused",
-      "line": 477,
+      "line": 486,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1146,7 +1362,7 @@
       "test_file": "test_format.py",
       "case": "test_application_binding_unused_bytes_refuse[240]",
       "assertion": "application reserved bytes accepted",
-      "line": 223,
+      "line": 232,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1158,7 +1374,7 @@
       "test_file": "test_format.py",
       "case": "test_application_binding_is_owned_by_original_executor",
       "assertion": "foreign application binding accepted",
-      "line": 252,
+      "line": 261,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1170,7 +1386,7 @@
       "test_file": "test_format.py",
       "case": "test_capture_never_uses_pid_as_application_equality",
       "assertion": "reused PID inherited application binding",
-      "line": 281,
+      "line": 290,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1182,7 +1398,7 @@
       "test_file": "test_format.py",
       "case": "test_capture_pid_change_invalidates_equal_application",
       "assertion": "changed PID reused application ordinal",
-      "line": 289,
+      "line": 298,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1194,7 +1410,7 @@
       "test_file": "test_format.py",
       "case": "test_unavailable_capture_invalidates_without_reusing_identity[terminated]",
       "assertion": "invalid capture retained live binding",
-      "line": 310,
+      "line": 319,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1206,7 +1422,7 @@
       "test_file": "test_format.py",
       "case": "test_binding_ordinal_cannot_name_two_pids_in_one_executor",
       "assertion": "application ordinal named two PIDs",
-      "line": 359,
+      "line": 368,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1218,7 +1434,7 @@
       "test_file": "test_format.py",
       "case": "test_application_ordinals_are_namespaced_by_executor",
       "assertion": "independent application ordinals collided",
-      "line": 372,
+      "line": 381,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1230,7 +1446,7 @@
       "test_file": "test_format.py",
       "case": "test_old_store_version_refuses_without_modification",
       "assertion": "old application format accepted",
-      "line": 527,
+      "line": 536,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1242,7 +1458,103 @@
       "test_file": "test_format.py",
       "case": "test_explicit_invalidation_does_not_rebind_earlier_effect",
       "assertion": "invalidated application binding was reused",
-      "line": 324,
+      "line": 333,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "omit-resolution-seal-cost",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_interrupted_policy_counts_preparations_and_durable_commits[receipt-uncertain-new-1-14-20-False]",
+      "assertion": "durable commit cost changed",
+      "line": 770,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "cancel-discards-established-cache",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_established_cache_survives_cancellation",
+      "assertion": "cancellation discarded established reuse",
+      "line": 450,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "stale-hit-retains-cache",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_stale_hit_allows_cold_preparation_on_next_explicit_selection",
+      "assertion": "stale marker hit retained preparation reuse",
+      "line": 505,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "storage-erases-observation",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_receipt_storage_preserves_observed_outcome[False-False]",
+      "assertion": "storage discarded observed focus",
+      "line": 471,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "storage-fabricates-observation",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_storage_cannot_fabricate_unobserved_focus",
+      "assertion": "storage fabricated observed focus",
+      "line": 610,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "downgrade-observed-outcome",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_storage_cannot_downgrade_observed_focus",
+      "assertion": "storage permitted outcome downgrade",
+      "line": 623,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "stored-fields-authorize-successor",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_successor_cannot_reconstruct_native_authority_from_stored_fields",
+      "assertion": "successor reconstructed native authority",
+      "line": 666,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "stored-binding-is-live-capture",
+      "source_file": "cache_model.py",
+      "test_file": "test_cache.py",
+      "case": "test_stored_binding_cannot_replace_live_capture",
+      "assertion": "stored binding authorized native focus",
+      "line": 491,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1254,7 +1566,7 @@
       "test_file": "test_cache.py",
       "case": "test_cache_requires_success_and_durable_accounting[False]",
       "assertion": "failed preparation seeded cache",
-      "line": 97,
+      "line": 101,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1266,7 +1578,7 @@
       "test_file": "test_cache.py",
       "case": "test_cache_requires_success_and_durable_accounting[True]",
       "assertion": "uncommitted accounting seeded cache",
-      "line": 95,
+      "line": 99,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1278,7 +1590,7 @@
       "test_file": "test_cache.py",
       "case": "test_cancelled_completion_does_not_seed_cache",
       "assertion": "cancelled completion seeded cache",
-      "line": 121,
+      "line": 123,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1290,7 +1602,7 @@
       "test_file": "test_cache.py",
       "case": "test_recapture_does_not_hit_old_preparation",
       "assertion": "recapture reused stale cache",
-      "line": 155,
+      "line": 159,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1302,7 +1614,7 @@
       "test_file": "test_cache.py",
       "case": "test_uncertain_cache_trace_preserves_outcome_and_cancellation[False-cache]",
       "assertion": "retirement overtook uncertain storage",
-      "line": 189,
+      "line": 197,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1313,8 +1625,8 @@
       "source_file": "cache_model.py",
       "test_file": "test_cache.py",
       "case": "test_uncertain_cache_trace_preserves_outcome_and_cancellation[True-cache]",
-      "assertion": "uncertainty retained live cache",
-      "line": 186,
+      "assertion": "uncertainty permitted continuation",
+      "line": 193,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1326,7 +1638,7 @@
       "test_file": "test_cache.py",
       "case": "test_uncertain_cache_trace_preserves_outcome_and_cancellation[True-cache]",
       "assertion": "seal replaced writer join",
-      "line": 190,
+      "line": 198,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1338,7 +1650,7 @@
       "test_file": "test_cache.py",
       "case": "test_uncertain_cache_trace_preserves_outcome_and_cancellation[False-cache]",
       "assertion": "resolution replayed uncertain transition",
-      "line": 195,
+      "line": 203,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1348,9 +1660,9 @@
       "mutation": "stored-label-seeds-successor",
       "source_file": "cache_model.py",
       "test_file": "test_cache.py",
-      "case": "test_successor_retains_cached_provenance_but_no_live_cache[Absent]",
+      "case": "test_successor_retains_cached_provenance_but_no_live_cache[Armed]",
       "assertion": "successor recreated preparation cache",
-      "line": 278,
+      "line": 283,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1362,7 +1674,7 @@
       "test_file": "test_cache.py",
       "case": "test_cached_entry_cannot_replace_prior_preparation_or_be_retried",
       "assertion": "cached tag allowed preparation issue",
-      "line": 329,
+      "line": 334,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1374,7 +1686,7 @@
       "test_file": "test_cache.py",
       "case": "test_cache_requires_success_and_durable_accounting[True]",
       "assertion": "call return fabricated native certificate",
-      "line": 90,
+      "line": 94,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1386,7 +1698,7 @@
       "test_file": "test_cache.py",
       "case": "test_focus_observation_is_separate_from_accounted_focus",
       "assertion": "accounting fabricated focus observation",
-      "line": 354,
+      "line": 358,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,

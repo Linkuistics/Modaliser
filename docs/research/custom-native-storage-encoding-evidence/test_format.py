@@ -171,6 +171,10 @@ def test_cached_preparation_phase_roundtrips(
     raw = image_for(
         literal_record(phase, retirement=retirement, outcome=outcome, preparation=4, focus=focus)
     )
+    if phase == 2 and focus == 0:
+        # Retained k97 case identity, now a forbidden standalone publication.
+        assert refused(lambda: decode_image(raw))
+        return
     assert not refused(lambda: decode_image(raw)), "cached preparation path refused"
     assert encode_image(decode_image(raw)) == raw
 
@@ -199,6 +203,11 @@ def test_cached_only_receipt_has_no_invocation_write() -> None:
     raw = image_for(literal_record(5, retirement=4, outcome=3, preparation=4))
     assert not refused(lambda: decode_image(raw)), "cached-only no-work receipt refused"
     assert refused(lambda: decode_image(change(raw, 2, b"\x05")))
+
+
+def test_standalone_full_cached_provenance_refuses() -> None:
+    raw = image_for(literal_record(2, preparation=4))
+    assert refused(lambda: decode_image(raw)), "standalone Cached publication accepted"
 
 
 def test_cached_focus_still_needs_its_completed_write() -> None:
@@ -238,9 +247,9 @@ def test_same_binding_guard_rejects_distinct_ordinals() -> None:
 
 
 def test_digest_domain_has_independent_golden_vector() -> None:
-    # OpenSSL SHA-256 over literal MDLSTR03, 16 'e', 16 'b', BE uint64 7,
+    # OpenSSL SHA-256 over literal MDLSTR04, 16 'e', 16 'b', BE uint64 7,
     # and 8192 zero bytes. No codec helper generated the expected digest.
-    expected = bytes.fromhex("b082c0eba9730f2183dac62fcc1d057f48233b9fdd44731b295d6a26775f58cd")
+    expected = bytes.fromhex("8815b088a66332b45e187b5586d1771e160d1aa6271c2e1ee5116b0292bb3abc")
     assert digest(b"e" * 16, b"b" * 16, 7, bytes(8192)) == expected, (
         "versioned digest vector changed"
     )
@@ -514,7 +523,7 @@ def test_real_database_roundtrip(tmp_path: Path) -> None:
     assert read_store(path, expected.epoch, expected.boot) == expected
     with sqlite3.connect(path) as db:
         assert db.execute("PRAGMA page_size").fetchone() == (4096,)
-        assert db.execute("PRAGMA user_version").fetchone() == (3,)
+        assert db.execute("PRAGMA user_version").fetchone() == (4,)
 
 
 def test_old_store_version_refuses_without_modification(tmp_path: Path) -> None:
@@ -574,7 +583,7 @@ def test_valid_wrong_page_size_refused_without_modification(tmp_path: Path) -> N
 @pytest.mark.parametrize(
     "sql",
     [
-        "PRAGMA user_version=4",
+        "PRAGMA user_version=5",
         "PRAGMA application_id=0",
         "CREATE TABLE extra(x)",
         "CREATE INDEX extra ON durable(revision)",
@@ -783,3 +792,16 @@ def test_verifier_rejects_wrong_case_line_message_and_setup_errors() -> None:
     assert not intended_failure(case, "named_case", "intended", 13)
     ET.SubElement(case, "error").text = "setup failure"
     assert not intended_failure(case, "named_case", "intended", 12)
+
+
+def test_separate_cache_version_refuses_without_modification(tmp_path: Path) -> None:
+    path = tmp_path / "separate-cache.sqlite"
+    expected = full_snapshot()
+    create_fixture(path, expected)
+    with sqlite3.connect(path) as db:
+        db.execute("PRAGMA user_version=3")
+    before = hashlib.sha256(path.read_bytes()).digest()
+    assert refused(lambda: read_store(path, expected.epoch, expected.boot)), (
+        "separate-cache format accepted"
+    )
+    assert hashlib.sha256(path.read_bytes()).digest() == before

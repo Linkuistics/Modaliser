@@ -72,29 +72,25 @@ subtree. Every original condition above remains this node's obligation.
 
 ## Cache handoff
 
-custom-native-storage-cache-k97 supplies an explicit preparation-only Cached
-state in experimental format 3, using the reviewed complete application binding.
-It defines live reuse, durable publication and retirement, cancellation,
-invalidation, uncertain completion and same-boot successor handling. Finite
-codec-backed ownership traces keep simulated native debt independent of call
-return and exercise both old/new publication outcomes. They do not supply a
-native witness, actual SQLite cache-transition fault injection, enrollment
-exclusion or runtime-cost evidence. The frozen report retains prior controls.
+custom-native-storage-cache-k97 supplied the format-3 Cached baseline; k101
+reviewed it and k102 classified the policy, outcome and evidence gaps.
+custom-native-storage-cache-policy-k103 now supplies the coupled format-4
+candidate: a hit publishes Cached with focus Arm or terminal Receipt, established
+reuse survives cancellation/storage failure, hit/marker absence enables a later
+cold selection, and a live historical focus observation survives failed receipt
+publication. Application binding remains the reviewed k96/k99/k100 contract.
 
-custom-native-storage-cache-k101 reviews that candidate before
-custom-native-storage-receivers-k98; any resulting integration also precedes
-k98. k98 retains the companion receiver seam and whole-subtree reconciliation,
-followed by its required review before k95 or k91 consumes the artifacts. This
-parent and its ancestors remain live with the boundaries above intact.
+The codec-backed traces count native preparation requests and durable commits
+separately, exercise old/new images and successor recovery, and isolate outcome
+loss/fabrication and stored-label native authorization. They remain finite
+simulations with supplied native certificates, exclusion, join and seal premises,
+not native timing, actual SQLite cache-transition fault injection or runtime
+adoption. Format 4 rejects earlier versions unchanged; the frozen report retains
+the prior case/control identities and explains policy-control reinterpretations.
 
-Integration custom-native-storage-cache-k102 verifies unresolved stale-hit,
-publication-cost, invalidation and receipt-outcome gaps. The coupled cache
-policy/transition redesign is custom-native-storage-cache-policy-k103, inserted
-before k98. It must cut its same-stem review ahead of k98; any integration follows
-that review before consumption. The current format-3 experiment remains intact
-as the baseline, with its limitations stated in both specs and the research.
-k102 corrects mutation attribution and moves the cache alternatives to their
-proper section; it does not adopt either zero-extra-commit representation or
-waive a cache/outcome defect. k103 also owns the missing successor-authority
-control and interrupted-policy costs. k98 retains its receiver seam and whole-
-subtree reconciliation, and every downstream boundary above remains in force.
+custom-native-storage-cache-policy-k104 is the required same-stem review before
+custom-native-storage-receivers-k98; any resulting integration also precedes k98.
+k98 retains the companion receiver seam and whole-subtree reconciliation, followed
+by its required review before k95 or k91 consumes the artifacts. All original
+completion criteria and downstream publication/recovery/native/runtime boundaries
+above remain in force. Neither this node nor any ancestor closes on this experiment.

@@ -25,8 +25,25 @@ SUBJECTS = (
     "verify_format.py",
     "pyrightconfig.json",
 )
+CONTRACTS = (
+    "CONTEXT.md",
+    "docs/specs/vscode-native-editor-storage.md",
+    "docs/specs/vscode-native-editor-transaction.md",
+    "docs/research/custom-native-storage-encoding.md",
+)
 Mutation = tuple[str, str, str, tuple[tuple[str, str], ...]]
 MUTATIONS: tuple[Mutation, ...] = (
+    (
+        "allow-standalone-cache-publication",
+        "test_standalone_full_cached_provenance_refuses",
+        "standalone Cached publication accepted",
+        (
+            (
+                'self.phase == "Full"\n                and self.preparation.state == "Cached"',
+                'False\n                and self.preparation.state == "Cached"',
+            ),
+        ),
+    ),
     (
         "cached-focus-tag",
         "test_cached_cannot_be_a_focus_disposition",
@@ -61,7 +78,7 @@ MUTATIONS: tuple[Mutation, ...] = (
         "reuse-old-digest-domain",
         "test_digest_domain_has_independent_golden_vector",
         "versioned digest vector changed",
-        (('b"MDLSTR03"', 'b"MDLSTR02"'),),
+        (('b"MDLSTR04"', 'b"MDLSTR03"'),),
     ),
     (
         "ignore-same-application-binding",
@@ -213,6 +230,85 @@ MUTATIONS: tuple[Mutation, ...] = (
 
 CACHE_MUTATIONS: tuple[Mutation, ...] = (
     (
+        "omit-resolution-seal-cost",
+        "test_interrupted_policy_counts_preparations_and_durable_commits"
+        "[receipt-uncertain-new-1-14-20-False]",
+        "durable commit cost changed",
+        (('self.commits["seal"] = self.commits.get("seal", 0) + 1', "pass"),),
+    ),
+    (
+        "cancel-discards-established-cache",
+        "test_established_cache_survives_cancellation",
+        "cancellation discarded established reuse",
+        (
+            (
+                "self.cancelled = True\n\n    def dispose",
+                "self.cancelled = True\n        self.prepared = None\n\n    def dispose",
+            ),
+        ),
+    ),
+    (
+        "stale-hit-retains-cache",
+        "test_stale_hit_allows_cold_preparation_on_next_explicit_selection",
+        "stale marker hit retained preparation reuse",
+        (
+            (
+                "if self.cache_hit:\n                self.prepared = None",
+                "if self.cache_hit:\n                pass",
+            ),
+        ),
+    ),
+    (
+        "storage-erases-observation",
+        "test_receipt_storage_preserves_observed_outcome[False-False]",
+        "storage discarded observed focus",
+        (
+            (
+                "self.cancelled = True\n\n    def dispose",
+                "self.cancelled = True\n        self.focus_observed = False\n\n    def dispose",
+            ),
+        ),
+    ),
+    (
+        "storage-fabricates-observation",
+        "test_storage_cannot_fabricate_unobserved_focus",
+        "storage fabricated observed focus",
+        (
+            (
+                "self.cancelled = True\n\n    def dispose",
+                "self.cancelled = True\n        self.focus_observed = True\n\n    def dispose",
+            ),
+        ),
+    ),
+    (
+        "downgrade-observed-outcome",
+        "test_storage_cannot_downgrade_observed_focus",
+        "storage permitted outcome downgrade",
+        (('require(outcome == "focus-observed", "observed focus outcome changed")', "pass"),),
+    ),
+    (
+        "stored-fields-authorize-successor",
+        "test_successor_cannot_reconstruct_native_authority_from_stored_fields",
+        "successor reconstructed native authority",
+        (
+            (
+                "self.record.executor == self.executor and self.binding is not None",
+                "self.binding is not None",
+            ),
+        ),
+    ),
+    (
+        "stored-binding-is-live-capture",
+        "test_stored_binding_cannot_replace_live_capture",
+        "stored binding authorized native focus",
+        (
+            (
+                "self.captures.last is not None and self.binding == self.captures.binding",
+                "self.binding == self.captures.binding",
+            ),
+        ),
+    ),
+    (
         "seed-on-error",
         "test_cache_requires_success_and_durable_accounting[False]",
         "failed preparation seeded cache",
@@ -259,7 +355,7 @@ CACHE_MUTATIONS: tuple[Mutation, ...] = (
     (
         "uncertainty-keeps-live-cache",
         "test_uncertain_cache_trace_preserves_outcome_and_cancellation[True-cache]",
-        "uncertainty retained live cache",
+        "uncertainty permitted continuation",
         (("if uncertain:\n            self.cancel()", "if uncertain:\n            pass"),),
     ),
     (
@@ -281,7 +377,7 @@ CACHE_MUTATIONS: tuple[Mutation, ...] = (
     ),
     (
         "stored-label-seeds-successor",
-        "test_successor_retains_cached_provenance_but_no_live_cache[Absent]",
+        "test_successor_retains_cached_provenance_but_no_live_cache[Armed]",
         "successor recreated preparation cache",
         (
             (
@@ -312,13 +408,25 @@ CACHE_MUTATIONS: tuple[Mutation, ...] = (
         "accounted-is-focus-observed",
         "test_focus_observation_is_separate_from_accounted_focus",
         "accounting fabricated focus observation",
-        (("not self.cancelled and self.focus_observed", "not self.cancelled"),),
+        (
+            (
+                'require(self.focus_observed, "positive focus observation missing")',
+                'require(True, "positive focus observation missing")',
+            ),
+        ),
     ),
 )
 
 
 def inventory(root: Path) -> dict[str, str]:
     return {name: hashlib.sha256((root / name).read_bytes()).hexdigest() for name in SUBJECTS}
+
+
+def contract_inventory() -> dict[str, str]:
+    return {
+        name: hashlib.sha256((ROOT.parents[2] / name).read_bytes()).hexdigest()
+        for name in CONTRACTS
+    }
 
 
 def assertion_line(source: str, marker: str) -> int:
@@ -385,6 +493,7 @@ def read_cases(path: Path) -> list[ET.Element]:
 
 def verify() -> None:
     before = inventory(ROOT)
+    contracts_before = contract_inventory()
     quality: list[dict[str, object]] = []
     for command in (
         ["ruff", "check", "--select", "E,F,I", "--line-length", "100", "."],
@@ -489,7 +598,8 @@ def verify() -> None:
                 }
             )
     after = inventory(ROOT)
-    if after != before:
+    contracts_after = contract_inventory()
+    if after != before or contracts_after != contracts_before:
         raise RuntimeError("baseline subjects changed during verification")
     db = sqlite3.connect(":memory:")
     try:
@@ -505,6 +615,8 @@ def verify() -> None:
         "machine": platform.machine(),
         "subjects_before": before,
         "subjects_after": after,
+        "contracts_before": contracts_before,
+        "contracts_after": contracts_after,
         "cases": [{"case": name, "outcome": "passed"} for name in expected],
         "controls": controls,
         "quality_checks": quality,
