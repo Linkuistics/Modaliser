@@ -92,8 +92,25 @@ section of `docs/research/custom-native-storage-encoding.md`.
 
 k91 retains peak journal admission/playback, schema/pager work before the ceiling,
 the retained descriptor/read snapshot and every original/current-seal pair bound.
-k83 retains the explicit repair cost of refused-but-recoverable partial pages and
-headers, including interrupted playback; reader refusal grants no epoch reset.
+k83 retains controlled repair for refused headers with adequate journal coverage
+and separate handling without that data; in-bound partial final pages now enter
+ordinary playback. No measured inside-playback interruption or torn-write result
+is claimed, and reader refusal grants no epoch reset.
 k87 keeps all publication, runtime/callback and path exclusion. k62/k63/k55/k57
 retain native, command and actual-companion acceptance. This node and its
 ancestors remain live.
+
+## Integrated reader handoff
+
+k109 defers extent divisibility until after playback, qualifies header salvage
+by original page-one coverage, removes the invisible-schema authorizer claim,
+and states the reader property with per-deployed-library acceptance. The frozen
+report records the revised reader cases and controls; prior codec/cache/receiver
+coverage remains. Reader preflight and Read snapshot are defined in the glossary.
+
+custom-native-storage-recovery-sync-k110 precedes k91 and must cut its design
+review before that consumer. It owns the structural recovery synchronization
+gap: synchronous/journal_mode setup can trigger playback before its settings
+apply, so the application EXTRA write profile cannot certify recovery. k91
+retains resource bounds; k87/k83 and k62/k63/k55/k57 retain their boundaries.
+This node and its ancestors remain live; no storage ADR or adoption is earned.

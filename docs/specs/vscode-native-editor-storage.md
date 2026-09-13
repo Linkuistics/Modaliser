@@ -425,8 +425,9 @@ are receiver rules and premises, not changes to the typed value domain.
 1. Require the independently supplied expected epoch/boot and external runtime
    and path exclusion. Bound the main file to 4096 through 4,194,304 bytes before
    SQLite opens it. Read only the fixed 100-byte header; require SQLite magic,
-   4096-byte pages, rollback format bytes both 1, and a byte extent divisible by
-   4096. Missing, redirected or invalid input refuses before SQLite recovery.
+   4096-byte pages and rollback format bytes both 1. Extent divisibility is
+   checked only after playback, so an in-bound partial final page may recover.
+   Missing, redirected or preflight-invalid input refuses before SQLite recovery.
    This deliberately refuses even damage that playback could repair, as priced
    below. Open existing storage read/write without CREATE.
 2. Before the first recovery-triggering read, schema compilation or row
@@ -436,17 +437,18 @@ are receiver rules and premises, not changes to the typed value domain.
    Verify the effective limits and disable trusted schema. Compile only the
    module's fixed statements. SQLite documents that LENGTH also bounds an
    encoded row in its [limit contract](https://www.sqlite.org/limits.html).
-3. Start one explicit deferred read transaction, then read the application ID
-   from the main database header. BEGIN alone and a cached page-size observation
-   are not recovery evidence. The pinned SQLite header-value read acquires the
-   B-tree read transaction, performs any hot-journal playback, and returns page-one
-   metadata without loading the stored schema. Failure returns no image. After
-   that read succeeds, require SQLite's recovered page size to be 4096 and
-   revalidate the physical byte/header envelope before setting the page ceiling
-   to 1024. Keep the raw header observation unbuffered and its descriptor open
-   until SQLite closes: stale buffered bytes are not recovered bytes, and closing
-   another descriptor for the inode can release POSIX SQLite locks. Neither
-   descriptor retention nor a read transaction proves path/runtime exclusion.
+3. Establish a read snapshot with playback complete and the recovered page size
+   and physical byte/header envelope validated before any stored schema is
+   compiled or a page ceiling is applied. Failure returns no image. The currently
+   verified instance starts a deferred transaction and reads the main application
+   ID: on the pinned Python-linked SQLite, that header-value read performs
+   playback without loading stored schema. BEGIN alone and cached page size are
+   not recovery evidence. Require recovered 4096-byte pages, the byte bounds,
+   header guards and whole-page extent before setting the ceiling to 1024.
+   Header rereads must observe current bytes, and this process must close no
+   descriptor for the store inode while SQLite holds its locks. The experiment
+   uses unbuffered reads and retains its header descriptor until SQLite closes.
+   Neither mechanism proves path/runtime exclusion.
    The ceiling pragma can compile schema before applying the ceiling; only the
    byte/header bounds and connection limits precede that compilation. Verify the
    returned ceiling and actual page count, including free pages.
@@ -473,6 +475,15 @@ are receiver rules and premises, not changes to the typed value domain.
    exercised; it never becomes an accepted eighth field. Framing must separately
    bound queued outer frames and callback delivery.
 
+Deployment acceptance must re-establish this ordering against the actual linked
+SQLite library and adapter, including all connection setup statements. Run the
+hot-journal, cached-observation, recovered-wrong-page-size, partial-extent and
+read-coherence controls, and inspect that library's schema-loading path. Pragma
+schema flags and the first B-tree read are internal implementation details, not
+a portable SQLite promise. The Python-linked instance alone cannot authorize
+the deployed Apple library. Recovery synchronization remains an unresolved
+prerequisite below, independent of these format/order controls.
+
 These are input and module-data bounds, not total Python/Swift/SQLite memory
 measurements. They do not bound SQLite's complete schema/pager workspace, rollback
 journal, filesystem allocation or simultaneous original/current-seal pairs.
@@ -498,14 +509,26 @@ restores a wrong-format original; that recovered format must refuse before the
 page ceiling even though SQLite has already changed the main file and finalized
 the journal. Refusal after entering SQLite never promises unchanged files.
 
-Partial final pages and invalid magic, page-size or rollback-format headers take
-the controlled storage-repair route before ordinary SQLite playback. Owned
-controls demonstrate all four being restored by SQLite when that preflight is
-deliberately bypassed. The exact availability cost is an explicit repair step
-for these recoverable images, including an interrupted recovery that leaves
-the envelope inadmissible. This is a retained boot/repair adoption requirement,
-not permission for the ordinary reader to patch headers, delete journals,
-restore stale backups or reset the store epoch.
+A partial final page within the initial byte bounds may enter ordinary playback.
+The pinned pager restores the original extent before replaying pages. An owned
+hot-journal control recovers the complete original image; a journal-free file
+with a trailing partial page refuses at the post-read envelope check unchanged.
+This does not make arbitrary truncation recoverable: missing original bytes
+still require valid journal coverage. Sub-page and oversized files still refuse
+at the initial extent bound.
+
+Invalid magic, page-size and rollback-format headers retain the controlled
+storage-repair route before SQLite opens them. Those guards constrain the parser
+format entering SQLite; divisibility does not. The three damaged-header controls
+recover only because their journal contains the original page one. Without that
+coverage, including with no journal, playback does not supply a replacement
+header. Repair must distinguish these cases rather than promise universal salvage.
+The retained availability cost is controlled repair for preflight-refused damage
+that has adequate recovery data. No process interruption inside playback or
+power-loss torn write was measured; an inadmissible envelope after a torn write
+is a separate fault assumption, not a demonstrated interruption result. This
+remains a boot/repair adoption requirement and grants no header-patching,
+journal-deletion, stale-backup or epoch-reset authority to the ordinary reader.
 
 After BUSY, I/O failure or interruption, retain the expected epoch and all
 possibly outstanding obligations. Join the owned reader/worker before retrying
@@ -537,8 +560,10 @@ the publication point. Only then may admission/capacity be released or dependent
 transport/native issue be considered. A Scheme callback merely reports that
 result; it cannot publish it, write again, or authorize another generation.
 
-Use the local SQLite rollback journal in DELETE mode, synchronous EXTRA and
-macOS fullfsync, verifying the settings on each connection. EXTRA adds the
+Application write transactions require the local SQLite rollback journal in
+DELETE mode, synchronous EXTRA and macOS fullfsync, with effective settings
+verified before each write transaction. This does not establish those settings
+for recovery during connection setup. EXTRA adds the
 journal-directory sync missing from FULL; fullfsync requests macOS's stronger
 flush mechanism. These choices follow SQLite's
 [synchronization contract](https://www.sqlite.org/pragma.html#pragma_synchronous)
@@ -552,6 +577,20 @@ experiment explicitly creates and verifies 4096-byte pages and refuses a valid
 1-KiB-page database without modifying it. Journal space and
 temporary memory need their own admission/preflight
 bounds; `journal_size_limit` would not bound an in-flight journal.
+
+Recovery synchronization is unresolved. In the pinned library, setting or
+reading synchronous and journal_mode first loads schema and can play back a hot
+journal at the connection's existing safety level. Setting synchronous after
+BEGIN is refused. Thus pragma ordering cannot upgrade that earlier playback to
+EXTRA; fullfsync can be set before it, but does not add EXTRA's directory sync.
+A non-EXTRA default leaves recovery's journal unlink without that requested
+barrier. The design must account for journal resurrection after power loss and
+exclude stale rollback replay or loss of accepted later state before permitting
+dependent effects or subsequent commits. Changing only the write-transaction
+wording does not discharge this requirement. A separately reviewed recovery
+barrier/profile and its failure, refusal and retry semantics are required before
+adoption; no host directory-sync mechanism or power-loss result is established
+here. The reader's successful format check is not that durability barrier.
 
 The rollback journal is part of the store. After the reader's strict preflight,
 open the existing database read/write without CREATE and let SQLite recover an
@@ -896,11 +935,15 @@ facts still need actual host enforcement and native evidence before adoption.
 The [recovered-state reader experiment](../research/custom-native-storage-encoding.md#recovered-state-reader)
 uses real owned-child hot journals and a matching SQLite source identity. It
 separates cached page-size observation from recovery, checks recovered width
-before the ceiling, preserves preflight refusal of repairable damage, and
+before the ceiling, admits in-bound partial extents for playback, preserves
+reader preflight header refusals with journal-conditional salvage, and
 contests the read snapshot with a cooperating process. Progress-handler
 interruptions cover entry and completed playback followed by read failure;
 they do not inject a kill or I/O failure inside playback. Its connection-default
-synchronization is not the deployment EXTRA/fullfsync or power-loss witness.
+synchronization cannot be upgraded to EXTRA retroactively by pragma setup;
+the separate recovery durability mechanism remains unresolved. Per-deployed-library
+source/order and coherence controls are required, and no power-loss witness is
+supplied.
 
 Whole-image SQLite replacement keeps the cross-record invariant inside one
 transaction and bounds encoding work, at the cost of rewriting the fixed 8-KiB

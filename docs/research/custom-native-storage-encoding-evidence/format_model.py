@@ -537,7 +537,7 @@ def create_fixture(path: Path, snapshot: Snapshot) -> None:
         db.close()
 
 
-def _validate_file(stream: BinaryIO) -> None:
+def _validate_file(stream: BinaryIO, *, recovered: bool = True) -> None:
     """Bound the open main file without allocating from its claimed extents."""
     size = os.fstat(stream.fileno()).st_size
     require(4096 <= size <= 4_194_304, "database extent")
@@ -545,7 +545,7 @@ def _validate_file(stream: BinaryIO) -> None:
     header = stream.read(100)
     require(header[:16] == b"SQLite format 3\x00", "database header")
     require(header[16:18] == b"\x10\x00", "page size")
-    require(size % 4096 == 0, "partial database page")
+    require(not recovered or size % 4096 == 0, "partial database page")
     require(header[18:20] == b"\x01\x01", "rollback format")
 
 
@@ -558,7 +558,7 @@ def read_store(path: Path, epoch: bytes, boot: bytes) -> Snapshot:
         # for the same inode during a POSIX SQLite read could release its locks.
         # This is NOT path-replacement exclusion; publication must supply that.
         with path.open("rb", buffering=0) as stream:
-            _validate_file(stream)
+            _validate_file(stream, recovered=False)
             return _read_existing(path, epoch, boot, stream)
     except (OSError, sqlite3.Error) as error:
         raise InvalidFormat("storage read refused") from error

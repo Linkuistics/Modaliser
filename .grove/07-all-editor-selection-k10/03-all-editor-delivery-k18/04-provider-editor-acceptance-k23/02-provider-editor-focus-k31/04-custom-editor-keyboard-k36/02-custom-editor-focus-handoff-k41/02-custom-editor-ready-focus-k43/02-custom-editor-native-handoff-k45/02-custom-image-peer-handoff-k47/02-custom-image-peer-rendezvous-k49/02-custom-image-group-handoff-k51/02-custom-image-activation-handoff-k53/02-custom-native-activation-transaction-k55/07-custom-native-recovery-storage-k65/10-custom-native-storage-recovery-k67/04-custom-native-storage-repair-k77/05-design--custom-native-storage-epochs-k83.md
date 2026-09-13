@@ -69,12 +69,20 @@ inventing the native certificate in this storage task.
 ## Reviewed reader input
 
 Consume custom-native-storage-read-validation-k95 and its required review and
-integration. The ordinary reader retains strict preflight: partial final pages
-and invalid magic/page-size/rollback headers refuse before SQLite opens them.
-Owned hot-journal controls demonstrate all four being repairable when that
-preflight is explicitly bypassed. Supply the controlled repair route and exact
-user cost for those cases, including interrupted playback that leaves an
-inadmissible envelope. No reader result grants bypass or epoch-reset authority.
+integration. Reader preflight retains size/magic/page-size/rollback guards;
+in-bound partial final pages now enter playback and must be whole pages afterward.
+The hot-journal partial control recovers; the journal-free trailing-byte control
+refuses unchanged after reading. Header bypass controls recover only because the
+journal contains original page one. Price controlled repair separately for damage
+with adequate recovery data and damage without it; do not promise universal
+salvage. No measured process interruption inside playback or torn-write result
+establishes an inadmissible envelope. No reader result grants reset authority.
+
+Consume the reviewed recovery synchronization design from
+custom-native-storage-recovery-sync-k110. The pinned pragma-configured reader
+cannot upgrade recovery to EXTRA before playback; this is a structural gap,
+not merely an unmeasured deployed setting. Preserve the independent boot/repair
+obligations and handle its eventual failed/ambiguous durability barrier.
 
 Interruption before playback preserves the hot pair; interruption after playback
 can leave a fully recovered main file and finalized journal while returning no

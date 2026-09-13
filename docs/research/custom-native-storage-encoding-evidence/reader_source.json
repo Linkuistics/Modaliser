@@ -7,10 +7,30 @@
   "source_sha256": "b1dd5d74ec7f29055a6684fa06fb3c2f6821c87dd38f9a458dfd2e8a1db28189",
   "python_extension_link_target": "/opt/homebrew/opt/sqlite/lib/libsqlite3.dylib",
   "source_read": [
-    {"lines": "144589-144626,145320-145322,145396-145409", "fact": "page_size has no NeedSchema flag and reports cached B-tree page size; page_count and max_page_count load schema."},
-    {"lines": "147122-147164,100734,76508-76517,64935-65068", "fact": "application_id HEADER_VALUE emits Transaction/ReadCookie; the read transaction reaches lockBtree and PagerSharedLock hot-journal playback before page-one metadata is returned."},
-    {"lines": "131787-131820", "fact": "BEGIN DEFERRED changes autocommit without itself opening the B-tree read transaction."},
-    {"lines": "148163-148173,145461-145482,105393-105406", "fact": "schema loading can recover through its own read transaction; MaxPgcnt is applied only after schema compilation and cannot lower the ceiling below the current page count."}
+    {
+      "lines": "144589-144626,145320-145322,145396-145409",
+      "fact": "page_size has no NeedSchema flag and reports cached B-tree page size; page_count and max_page_count load schema."
+    },
+    {
+      "lines": "147122-147164,100734,76508-76517,64935-65068",
+      "fact": "application_id HEADER_VALUE emits Transaction/ReadCookie; the read transaction reaches lockBtree and PagerSharedLock hot-journal playback before page-one metadata is returned."
+    },
+    {
+      "lines": "131787-131820",
+      "fact": "BEGIN DEFERRED changes autocommit without itself opening the B-tree read transaction."
+    },
+    {
+      "lines": "148163-148173,145461-145482,105393-105406",
+      "fact": "schema loading can recover through its own read transaction; MaxPgcnt is applied only after schema compilation and cannot lower the ceiling below the current page count."
+    },
+    {
+      "lines": "144490-144494,144551-144555,144723-144727,145320-145322,145930-145942,61753-61755,63299-63323",
+      "fact": "synchronous and journal_mode require schema before configuration; synchronous assignment refuses inside a transaction. fullfsync is a flag pragma. DELETE journal finalization passes pager extraSync to the VFS deletion; later EXTRA configuration cannot cover earlier playback."
+    },
+    {
+      "lines": "62584-62600,126393,126486",
+      "fact": "The first journal header restores the original extent before copying page records. Schema initialization bypasses the authorizer, so its SQLITE_READ callback does not observe implicit schema loading."
+    }
   ],
   "scope": "Source identity and executed Python-linked controls, not a rebuilt-binary equivalence proof, Apple SQLite/native-adapter evidence, VFS fault-injection or power-loss durability. The verifier pins runtime identity and this source record; it does not download/rebuild the archive on each run."
 }

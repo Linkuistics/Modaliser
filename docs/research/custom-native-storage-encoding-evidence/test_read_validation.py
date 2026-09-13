@@ -61,7 +61,7 @@ def hot_store(path: Path, *, page_size: int = 4096) -> tuple[Snapshot, bytes]:
     assert result.returncode == -signal.SIGKILL, result.stderr
     journal = Path(str(path) + "-journal").read_bytes()
     assert journal[:8] == JOURNAL_MAGIC and len(journal) > 512
-    assert int.from_bytes(journal[8:12], "big") > 0
+    assert 0 < int.from_bytes(journal[8:12], "big") < 0xFFFFFFFF
     assert int.from_bytes(journal[24:28], "big") == page_size
     assert path.read_bytes() != original, "writer never changed the main image"
     return expected, original
@@ -109,7 +109,6 @@ def test_cached_page_size_does_not_trigger_recovery(
         assert path.read_bytes() == damaged and journal.read_bytes() == journal_before
         assert db.execute(trigger).fetchone() == (expected_value,)
         assert path.read_bytes() == original and not journal.exists()
-        assert db.in_transaction
     finally:
         db.close()
 
@@ -158,27 +157,23 @@ def test_recovered_wrong_page_size_refuses_before_ceiling(
 @pytest.mark.parametrize(
     ("damage", "reason"),
     [
-        ("partial", "partial database page"),
         ("magic", "database header"),
         ("page-size", "page size"),
         ("rollback", "rollback format"),
     ],
-    ids=("partial", "magic", "page-size", "rollback"),
+    ids=("magic", "page-size", "rollback"),
 )
 def test_preflight_preserves_recoverable_damage(tmp_path: Path, damage: str, reason: str) -> None:
     path = tmp_path / "preflight.sqlite"
     expected, original = hot_store(path)
     with path.open("r+b") as stream:
-        if damage == "partial":
-            stream.truncate(path.stat().st_size - 1)
-        else:
-            offset, value = {
-                "magic": (0, b"broken"),
-                "page-size": (16, b"\x04\x00"),
-                "rollback": (18, b"\x03\x03"),
-            }[damage]
-            stream.seek(offset)
-            stream.write(value)
+        offset, value = {
+            "magic": (0, b"broken"),
+            "page-size": (16, b"\x04\x00"),
+            "rollback": (18, b"\x03\x03"),
+        }[damage]
+        stream.seek(offset)
+        stream.write(value)
     before = path.read_bytes()
     journal = Path(str(path) + "-journal")
     journal_before = journal.read_bytes()
@@ -270,8 +265,6 @@ def test_limits_precede_recovery_and_schema(
     expected, _ = hot_store(path)
     connect = sqlite3.connect
     limits: list[bool] = []
-    schema_before_recovery: list[str] = []
-    journal = Path(str(path) + "-journal")
 
     def observed_connect(
         database: str, *, uri: bool, isolation_level: None, timeout: float
@@ -296,8 +289,6 @@ def test_limits_precede_recovery_and_schema(
                     )
                     and not db.getconfig(sqlite3.SQLITE_DBCONFIG_TRUSTED_SCHEMA)
                 )
-            if action == sqlite3.SQLITE_READ and name == "sqlite_master" and journal.exists():
-                schema_before_recovery.append(name)
             return sqlite3.SQLITE_OK
 
         db.set_authorizer(authorize)
@@ -306,7 +297,6 @@ def test_limits_precede_recovery_and_schema(
     monkeypatch.setattr(sqlite3, "connect", observed_connect)
     assert read_store(path, expected.epoch, expected.boot) == expected
     assert limits == [True], "recovery preceded connection limits"
-    assert not schema_before_recovery, "schema read preceded hot-journal recovery"
 
 
 @pytest.mark.parametrize("boundary", ["before-recovery", "after-playback"])
@@ -375,3 +365,50 @@ def test_initial_byte_bound_precedes_sqlite_open(
     with pytest.raises(InvalidFormat, match="^database extent$"):
         read_store(path, expected.epoch, expected.boot)
     assert not opened, "unbounded main file reached SQLite"
+
+
+def test_partial_extent_recovers_with_hot_journal(tmp_path: Path) -> None:
+    path = tmp_path / "partial-hot.sqlite"
+    expected, original = hot_store(path)
+    with path.open("r+b") as stream:
+        stream.truncate(path.stat().st_size - 1)
+    error: InvalidFormat | None = None
+    actual: Snapshot | None = None
+    try:
+        actual = read_store(path, expected.epoch, expected.boot)
+    except InvalidFormat as caught:
+        error = caught
+    assert error is None and actual == expected, "partial extent was refused before recovery"
+    assert path.read_bytes() == original and not Path(str(path) + "-journal").exists()
+
+
+def test_partial_extent_without_journal_refuses_after_read(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    path = tmp_path / "partial-cold.sqlite"
+    expected = full_snapshot()
+    create_fixture(path, expected)
+    with path.open("ab") as stream:
+        stream.write(b"x")
+    before = path.read_bytes()
+    connect = sqlite3.connect
+    reads: list[str] = []
+
+    def observed_connect(
+        database: str, *, uri: bool, isolation_level: None, timeout: float
+    ) -> sqlite3.Connection:
+        db = connect(database, uri=uri, isolation_level=isolation_level, timeout=timeout)
+        db.set_trace_callback(reads.append)
+        return db
+
+    monkeypatch.setattr(sqlite3, "connect", observed_connect)
+    error: InvalidFormat | None = None
+    try:
+        read_store(path, expected.epoch, expected.boot)
+    except InvalidFormat as caught:
+        error = caught
+    assert error is not None and str(error) == "partial database page", (
+        "post-recovery envelope accepted a partial page"
+    )
+    assert "PRAGMA application_id" in reads, "partial extent never reached the recovery read"
+    assert path.read_bytes() == before and not Path(str(path) + "-journal").exists()

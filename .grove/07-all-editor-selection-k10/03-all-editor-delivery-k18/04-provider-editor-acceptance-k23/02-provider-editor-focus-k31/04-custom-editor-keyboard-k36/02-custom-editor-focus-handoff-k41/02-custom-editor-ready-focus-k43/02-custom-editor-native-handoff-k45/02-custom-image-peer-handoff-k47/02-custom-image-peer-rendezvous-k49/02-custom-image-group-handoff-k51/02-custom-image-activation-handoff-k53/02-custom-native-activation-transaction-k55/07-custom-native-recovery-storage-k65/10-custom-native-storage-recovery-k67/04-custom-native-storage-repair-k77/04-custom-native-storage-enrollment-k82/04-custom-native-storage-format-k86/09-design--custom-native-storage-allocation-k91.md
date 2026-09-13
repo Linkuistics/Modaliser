@@ -59,4 +59,10 @@ before recovered-size rejection. The ceiling pragma can compile schema before
 its cap takes effect. Preserve every peak journal, schema/pager, frame/receipt
 and original/current-seal-pair obligation; no final-size or one-image argument
 completes them. Reader order uses Python-linked SQLite with connection-default
-sync; any chosen deployment profile must establish its own configuration order.
+sync. Consume custom-native-storage-recovery-sync-k110 and its required review
+and integration before choosing that profile: synchronous/journal_mode pragmas
+can trigger recovery before configuration, so ordering those pragmas does not
+supply the missing EXTRA recovery barrier. The spec requires per-deployed-library
+source/order controls. Reader preflight now admits in-bound partial final pages;
+whole-page extent is required after playback. Preserve journal admission bounds
+independently of that main-file guard.

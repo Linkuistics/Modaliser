@@ -935,6 +935,16 @@ never-reused value assigned by the companion to an identified stream. It orders
 begin frames and retained receipt history within that peer lifetime, including
 across executor replacement. It grants neither admission nor proof of liveness.
 
+**Reader preflight** (native editor storage) — the fixed main-file byte and
+header guards checked before opening SQLite. Distinct from journal or memory
+admission bounds; it neither completes recovery nor authorizes store repair.
+Whole-page extent is required after playback, not by reader preflight.
+
+**Read snapshot** (native editor storage) — one SQLite read transaction spanning
+recovery observation and complete image validation, coherent against cooperating
+SQLite commits. Distinct from a retained-tuple snapshot sent to a companion;
+neither is a runtime lease or proof of native-effect completion.
+
 **Retained-tuple snapshot** (native editor transaction) — the complete bounded
 set of this peer's Full, armed and receipt tuples still held durably by the host,
 carried by a later begin. It identifies possible recovery recipients retained

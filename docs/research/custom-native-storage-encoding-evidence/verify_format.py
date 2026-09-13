@@ -619,6 +619,18 @@ RECOVERED_VALIDATION = (
 )
 READ_MUTATIONS = (
     (
+        "reject-partial-before-recovery",
+        "test_partial_extent_recovers_with_hot_journal",
+        "partial extent was refused before recovery",
+        (("_validate_file(stream, recovered=False)", "_validate_file(stream)"),),
+    ),
+    (
+        "omit-recovered-envelope",
+        "test_partial_extent_without_journal_refuses_after_read",
+        "post-recovery envelope accepted a partial page",
+        (("        _validate_file(stream)\n", ""),),
+    ),
+    (
         "validate-recovered-format-too-early",
         "test_recovered_wrong_page_size_refuses_before_ceiling",
         "recovered page format was not refused before the ceiling",
@@ -663,7 +675,6 @@ READ_MUTATIONS = (
             ((guard, "True"),),
         )
         for damage, guard in (
-            ("partial", "size % 4096 == 0"),
             ("magic", 'header[:16] == b"SQLite format 3\\x00"'),
             ("page-size", 'header[16:18] == b"\\x10\\x00"'),
             ("rollback", 'header[18:20] == b"\\x01\\x01"'),
