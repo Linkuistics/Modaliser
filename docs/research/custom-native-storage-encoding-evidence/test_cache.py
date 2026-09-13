@@ -769,3 +769,80 @@ def test_interrupted_policy_counts_preparations_and_durable_commits(
     )
     assert sum(subject.commits.values()) == expected_commits, "durable commit cost changed"
     assert subject.world.writes["focus"] == (4 if interruption == "complete-focus" else 0)
+
+
+@pytest.mark.parametrize("alternating", [False, True])
+@pytest.mark.parametrize("committed,uncertain", [(False, False), (False, True), (True, True)])
+def test_cold_accounting_storage_fence_cost(
+    alternating: bool, committed: bool, uncertain: bool
+) -> None:
+    subject = owner()
+    for number in range(1, 5):
+        subject.open(opening(number), B if alternating and number % 2 == 0 else A)
+        choose(subject)
+        subject.issue("preparation")
+        subject.call_returned("preparation", success=True)
+        subject.world.certify_completion(subject.record.key, "preparation")
+        subject.account("preparation", "Accounted")
+        subject.finish(committed=committed, uncertain=uncertain)
+        if uncertain:
+            subject.resolve(joined=True, sealed=True)
+        if not committed:
+            subject.account("preparation", "Accounted")
+            publish(subject)
+        assert subject.record.preparation.state == "Accounted"
+        assert subject.prepared is None, "recovered accounting seeded reuse"
+        assert refused(lambda: subject.inspect_marker(present=False))
+        release(subject, "cancelled")
+    assert subject.world.writes == {"preparation": 4, "focus": 0}
+    assert subject.commits == {
+        "arm-preparation": 4,
+        "account-preparation": 4,
+        "retire": 4,
+        "reclaim": 4,
+        **({"seal": 4} if uncertain else {}),
+    }
+
+
+@pytest.mark.parametrize("present", [False, True])
+@pytest.mark.parametrize("success", [False, True])
+def test_cold_marker_requires_successful_known_accounting(present: bool, success: bool) -> None:
+    subject = owner()
+    subject.open(opening(), A)
+    choose(subject)
+    subject.issue("preparation")
+    subject.call_returned("preparation", success=success)
+    assert refused(lambda: subject.inspect_marker(present=present)), (
+        "marker consumed before preparation accounting"
+    )
+    subject.world.certify_completion(subject.record.key, "preparation")
+    subject.account("preparation", "Accounted")
+    assert refused(lambda: subject.inspect_marker(present=present))
+    publish(subject)
+    if success:
+        assert subject.inspect_marker(present=present) == present
+    else:
+        assert refused(lambda: subject.inspect_marker(present=present)), (
+            "marker consumed after preparation error"
+        )
+    release(subject, "refusal" if success else "native-error")
+    assert subject.world.writes == {"preparation": 1, "focus": 0}
+
+
+def test_persistent_marker_absence_alternates_cold_and_hit_refusal() -> None:
+    subject = owner()
+    for number in range(1, 5):
+        subject.open(opening(number), A)
+        choose(subject)
+        if not subject.cache_hit:
+            complete(subject, "preparation")
+        assert subject.cache_hit == (number % 2 == 0)
+        assert not subject.inspect_marker(present=False)
+        release(subject)
+    assert subject.world.writes == {"preparation": 2, "focus": 0}
+    assert subject.commits == {
+        "arm-preparation": 2,
+        "account-preparation": 2,
+        "retire": 4,
+        "reclaim": 4,
+    }

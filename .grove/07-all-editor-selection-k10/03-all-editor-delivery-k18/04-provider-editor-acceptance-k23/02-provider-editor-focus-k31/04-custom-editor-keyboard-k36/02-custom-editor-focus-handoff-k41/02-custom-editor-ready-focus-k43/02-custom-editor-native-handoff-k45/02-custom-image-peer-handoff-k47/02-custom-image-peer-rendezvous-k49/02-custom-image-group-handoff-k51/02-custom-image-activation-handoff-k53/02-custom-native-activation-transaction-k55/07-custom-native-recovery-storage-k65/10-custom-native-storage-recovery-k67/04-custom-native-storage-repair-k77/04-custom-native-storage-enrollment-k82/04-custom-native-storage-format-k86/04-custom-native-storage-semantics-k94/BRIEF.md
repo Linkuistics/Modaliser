@@ -88,8 +88,15 @@ not native timing, actual SQLite cache-transition fault injection or runtime
 adoption. Format 4 rejects earlier versions unchanged; the frozen report retains
 the prior case/control identities and explains policy-control reinterpretations.
 
-custom-native-storage-cache-policy-k104 is the required same-stem review before
-custom-native-storage-receivers-k98; any resulting integration also precedes k98.
+custom-native-storage-cache-policy-k104 reviewed the candidate; integration
+custom-native-storage-cache-policy-k105 corrects the transition roll-ups, states
+cold marker consumption after successful known accounting, and visibly retains
+and prices the conservative no-seeding-after-fence policy. Legacy report IDs
+carry their current obligations. The stale-hit alternative is compared explicitly.
+Pending confirmation and stop-then-late-observation classification are normative
+prerequisites retained with k62/k57; the observe-then-stop traces do not decide
+them. No accepted byte combination or format-4 digest domain changes.
+custom-native-storage-receivers-k98 consumes this reconciled cache contract.
 k98 retains the companion receiver seam and whole-subtree reconciliation, followed
 by its required review before k95 or k91 consumes the artifacts. All original
 completion criteria and downstream publication/recovery/native/runtime boundaries

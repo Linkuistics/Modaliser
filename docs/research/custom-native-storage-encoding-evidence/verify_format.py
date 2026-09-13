@@ -31,6 +31,19 @@ CONTRACTS = (
     "docs/specs/vscode-native-editor-transaction.md",
     "docs/research/custom-native-storage-encoding.md",
 )
+CASE_NOTES = {
+    "test_successor_retains_cached_provenance_but_no_live_cache[Absent]": (
+        "Legacy ID: before deferred publication the image is Full Absent/Absent; "
+        "this checks successor retirement without inventing Cached provenance. "
+        "The Armed parameter supplies durable Cached provenance coverage."
+    ),
+}
+CONTROL_NOTES = {
+    "uncertainty-keeps-live-cache": (
+        "Legacy ID: removing the uncertainty cancellation tests sticky initiation "
+        "fencing. Established cache retention is required, not the defect killed."
+    ),
+}
 Mutation = tuple[str, str, str, tuple[tuple[str, str], ...]]
 MUTATIONS: tuple[Mutation, ...] = (
     (
@@ -521,6 +534,11 @@ def verify() -> None:
         for line in collected.stdout.splitlines()
         if line.startswith(("test_format.py::", "test_cache.py::"))
     )
+    if not set(CASE_NOTES).issubset(expected):
+        raise RuntimeError("annotated case disappeared")
+    mutation_names = {name for name, *_ in (*MUTATIONS, *CACHE_MUTATIONS)}
+    if not set(CONTROL_NOTES).issubset(mutation_names):
+        raise RuntimeError("annotated control disappeared")
     controls: list[dict[str, str | int | bool]] = []
     with tempfile.TemporaryDirectory(prefix="modaliser-format-") as temporary:
         scratch = Path(temporary)
@@ -586,6 +604,9 @@ def verify() -> None:
             controls.append(
                 {
                     "mutation": name,
+                    **(
+                        {"current_obligation": CONTROL_NOTES[name]} if name in CONTROL_NOTES else {}
+                    ),
                     "source_file": source_file,
                     "test_file": test_file,
                     "case": case_name,
@@ -617,7 +638,14 @@ def verify() -> None:
         "subjects_after": after,
         "contracts_before": contracts_before,
         "contracts_after": contracts_after,
-        "cases": [{"case": name, "outcome": "passed"} for name in expected],
+        "cases": [
+            {
+                "case": name,
+                "outcome": "passed",
+                **({"current_obligation": CASE_NOTES[name]} if name in CASE_NOTES else {}),
+            }
+            for name in expected
+        ],
         "controls": controls,
         "quality_checks": quality,
         "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/"

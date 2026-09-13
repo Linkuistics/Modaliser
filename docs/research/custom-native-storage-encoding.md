@@ -142,7 +142,13 @@ the original live owner can instead certify never-issued work only after
 cancelling initiation and retaining knowledge that issue never ran. These
 are explicit truthful-evidence premises, not a way to obtain a platform witness.
 Seeding requires a positive preparation result, known committed Accounted state,
-valid capture and no prior cancellation. Established reuse survives cancellation
+valid capture and no prior cancellation. This conservative single establishment
+point is a policy choice, not a native-safety requirement: even known committed
+accounting retry or resolved-new accounting after a storage fence cannot seed.
+Four such cold interrupted selections cost four preparation requests and sixteen
+durable commits after known no-commit retries, or twenty with one resolution seal
+per selection, for stable and alternating applications alike. The traces assert
+each committed operation count separately. Established reuse survives cancellation
 and storage failure. A hit chooses live-only provenance; the next focus Arm or
 terminal Receipt publishes Cached with no extra commit. Focus retains its own
 Arm, certificate and positive observation.
@@ -152,11 +158,18 @@ and offer. They do not derive those events, run a second same-peer queue, model
 peer command drain or compose the companion receiver. Route/permit validation is
 a supplied precondition; marker inspection consumes the terminal verdict after
 bounded observation and models its consequence for reuse, not individual polls
-or native correspondence. NativeWorld can independently lose
+or native correspondence. On the cold path, inspection requires successful known
+Accounted publication while still live. Error preparation is accounted and retires
+as native-error without consuming a marker verdict. Publication latency spends
+the normative initiation budget but is not timed here. NativeWorld can
+independently lose
 target preparation without changing the host capture. The owner must then refuse
 the hit, invalidate reuse, and permit cold preparation on a later explicit
 selection. The marker's eventual visibility is an environment input, not a model
-guarantee.
+guarantee. Four persistently missing-marker selections from cold alternate cold
+and hit refusal, costing two requests and twelve commits. The transaction's
+Alternatives section compares this next-selection escape with same-invocation
+cold fallback; those fallback costs are derived, not an executed runtime.
 
 The retained admission/receiver and SQLite resolution models are unchanged;
 their reports are not rerun or credited as cache evidence. Same-boot freshness,
@@ -284,8 +297,12 @@ policy meanings are explicit:
   separate arm-focus case uses the cold Accounted path. Cancellation/uncertainty
   still cannot erase debt or resume native work.
 - The control named uncertainty-keeps-live-cache now contests sticky initiation
-  fencing. Clearing established reuse is no longer a policy requirement; new
+  fencing. Its report entry carries a `current_obligation` annotation. Clearing
+  established reuse is no longer a policy requirement; new
   controls require retaining it and invalidate stale marker hits independently.
+- The legacy successor Absent parameter has Full Absent/Absent throughout; it
+  checks retirement without inventing unpublished Cached provenance. Its report
+  annotation names that obligation and points to Armed for durable Cached coverage.
 - The reclamation/cache-loss case retains its capacity fence, first checks that
   uncertainty preserves reuse, then disposes the owner to justify the cold restart.
 
@@ -302,8 +319,11 @@ headless Python subprocesses; no user application or socket is contacted.
 
 The candidate now represents skipped preparation with deferred publication,
 a stale-hit escape, separate invalidation/seeding/fencing rules, and truthful
-historical focus outcomes. Its coupled design requires the scheduled k104 review
-before receiver consumption; the checks above do not approve runtime adoption.
+historical focus outcomes. The k104 review is integrated with corrected transition
+roll-ups, explicit cold marker ordering, priced conservative seeding, and annotated
+legacy report identities. Stop-then-late-observation and pending confirmation
+remain explicit normative prerequisites for k62/k57, not cases decided by these
+traces. The checks above do not approve runtime adoption.
 Application bindings and tags supply no successor live preparation or native
 witness. Reuse survives cancellation/storage interruption but is invalidated by
 capture change, disposal and hit/marker absence. Simulated request/commit counts

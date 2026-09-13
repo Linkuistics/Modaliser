@@ -454,7 +454,7 @@ accept a recovered original tuple.
 | Exact predecessor exclusion, joined storage, valid partial reservation within the established boot/durability scope | Apply local no-attachment retirement under the original opening key, then durably reclaim capacity. |
 | The same evidence, valid Full Waiter | Retire/reclaim locally before recovering the Active record; never clear its admission or emit a waiter receipt. |
 | Durable terminal receipt | Replay that identical receipt to its original peer. Native admission is already free; no native work is repeated. |
-| Exact predecessor exit, valid Full Active unarmed reservation, no unaccounted potentially issued write | Retire the old invocation as `executor-lost`, persist the receipt under its original tuple, and release the native reservation. This includes promotion or binding committed before an unsent attachment and Cached preparation with Absent or durably discharged focus. Preserve both cells; a stored cache tag creates no live cache. An abandoned in-process read cannot initiate further work after exit. |
+| Exact predecessor exit, valid Full Active unarmed reservation, no unaccounted potentially issued write | Retire the old invocation as `executor-lost`, persist the receipt under its original tuple, and release the native reservation. This includes promotion or binding committed before an unsent attachment and Absent/Absent before deferred hit publication, or Cached preparation with durably discharged focus. Preserve both cells; a stored cache tag creates no live cache. An abandoned in-process read cannot initiate further work after exit. |
 | Exact predecessor exit, armed reservation, independently established effect quiescence | Persist `executor-lost` for the original tuple, then release and replay. The new executor is only the delivery/recovery actor. |
 | Armed reservation with no such evidence, including an AX timeout return | Return `recovery-unavailable`, retain the reservation and old peer's outstanding handoff. No successor native work or fallback legacy send. |
 
@@ -919,7 +919,12 @@ it supplies no peer correspondence.
 The in-process native worker may attempt `AXManualAccessibility = true` once
 per invocation when no successful preparation is cached for the complete binding
 and its still-valid capture. A hit skips that write; a miss takes the owned,
-journalled preparation path before marker inspection. Charge all work to the
+journalled preparation path before marker inspection. Consume a cold marker
+verdict only after a positive preparation result, independent completion and
+known committed Accounted publication while still live. An error result is
+accounted and retires as native-error without marker inspection. Waiting for
+Accounted publication spends the same initiation budget; expiry or other fencing
+prevents inspection even if publication later succeeds. Charge all work to the
 native budget and retain issued work across cancellation, socket loss and expiry.
 Preparation is not initially triggered by marker absence. A failed hit has the
 later-selection escape below, without retrying this invocation or guessing a target.
@@ -931,12 +936,20 @@ still uncancelled and capture-eligible. Accounted after error, NotIssued, Cached
 call return alone, or a resolution seal cannot seed it. Cancellation before this
 publication permanently blocks the invocation from seeding, even if late work
 succeeds and must be accounted. Seeding eligibility is distinct from invalidation
-of an entry established earlier.
+of an entry established earlier. This is a conservative lifecycle policy, not a
+claim that cancellation makes successful preparation unsafe to reuse. It keeps
+one establishment point on uninterrupted known publication, so recovery never
+needs to establish a new entry from retained results. The rejected alternative
+would seed after a committed accounting retry or resolved-new image using the
+same positive result, certificate and valid capture; those predicates supply no
+identified native hazard. The chosen simplicity costs a cold preparation on the
+next selection after either storage-caused fence, even when Accounted is now
+known. The interrupted-workload table prices this separately from user cancellation.
 
 | Event | Established entry | Current invocation |
 |---|---|---|
 | Same-peer reselection, focus-loss cancellation, expiry, socket loss or ordinary refusal | Retain while the complete capture remains valid, except the hit/marker rule below | Sticky fence bars further initiation; retain and account possible effects |
-| Known no-commit or uncertain storage, including receipt/reclamation | Retain established reuse; never seed from uncertain accounting | Fence initiation, join/resolve ownership, retain exact images and any historical focus observation |
+| Known no-commit or uncertain storage, including receipt/reclamation | Retain established reuse; a fenced cold invocation never seeds, including committed accounting retry or resolution to Accounted | Fence initiation, join/resolve ownership, retain exact images and any historical focus observation |
 | Changed application, unavailable/unsupported/terminated capture, recapture or exhausted new ordinal | Invalidate; alternating applications displace each other in the single entry | Preserve the original invocation binding/effect debt; never retarget it |
 | Disposal, including joined engine replacement | Clear reuse; a process-owned capture allocator may survive engine replacement without its cache | Stop admission and initiation, join owned work; a successor process starts cold |
 | Terminal marker-absence refusal after a hit | Invalidate even when application/capture is unchanged | Refuse and fence this attempt; the next explicit selection is eligible for cold preparation |
@@ -994,6 +1007,17 @@ Receipt is immutable. A successor cannot recover the live observation from
 Accounted focus: without a committed receipt it reports executor-lost after
 quiescence; with a receipt it replays the recorded result unchanged. None of
 these outcomes permits another native effect or proves current keyboard focus.
+
+This rule covers observation obtained before the initiation fence closes.
+**Pending confirmation and stop-then-late-observation classification remain an
+explicit native/runtime prerequisite** for custom-native-effect-quiescence-k62
+and custom-native-transaction-overlay-k57: they must decide which already-started
+confirmation may finish, when retirement may publish while confirmation is
+pending, and whether a late positive result selects focus-observed, cancelled or
+expiry. The cache model cannot choose that result. Cancellation still retains
+and accounts all issued effects, cannot initiate a new confirmation call, and
+cannot change a committed Receipt. This unresolved ordering is not an accepted
+loss of an observation and must be settled before runtime adoption.
 
 After navigation and group-focus settlement, the companion validates window
 focus, active public group, saved slot/name and image kind. It reads the fixed
@@ -1136,7 +1160,10 @@ by events and remaining budget. Time passing is never evidence of readiness.
 Companion expiry sends cancel and refuses a later permit. Executor expiry stops
 initiation, including idle permit wait, and retires once all owned
 work and possible effects are settled. Use expiry unless positive focus was
-already observed; retain that historical result under the rule above. A pending call or armed uncertainty
+already observed before the fence; retain that historical result under the rule
+above. Stop with confirmation pending remains subject to the explicit k62/k57
+classification prerequisite, rather than an inferred expiry outcome. A pending
+call or armed uncertainty
 cannot be detached by a timer. No fixed grace period force-releases ownership.
 
 Disposal stops admission and cancels active/waiting requests, removes local
@@ -1379,12 +1406,35 @@ notification never changes a committed result. A live historical observation
 survives resolution to a pre-receipt image; a successor lacking that observation
 cannot infer it.
 
+The stale-hit escape also chooses an episode boundary. **Cold preparation on
+next explicit selection**, chosen, preserves the one-time hit decision and keeps
+a terminal marker verdict terminal. A target that loses preparation therefore
+costs one failed warm selection before a later cold selection can succeed.
+With a persistently absent marker and successful cold preparation, cold refusals
+seed and the next hit refusal invalidates: preparation occurs on every second
+selection after that first cold attempt (four cold/hit refusals: 2 requests / 12
+commits, excluding opening costs).
+
+**Same-invocation cold fallback after a hit's marker refusal** is viable in
+principle: the hit issued no preparation write, so one cold write would not
+repeat a setter. It could repair target preparation loss without a second user
+selection, if Arm, completion, accounting and another observation fit the
+remaining budget. It adds those steps (two preparation commits) to the warm
+attempt, must distinguish provisional absence from a terminal verdict, and
+revises the one-time hit choice and terminal provenance. If the marker stays
+absent it spends one preparation request on each such warm fallback without
+ensuring success. The chosen boundary favors simpler per-invocation policy over
+that availability benefit; this is not a native-safety rejection. No measured
+latency or marker-loss frequency establishes which is faster for real workloads.
+
 The chosen policy's finite traces also count **four interrupted explicit
 selections**, each carried through retirement/reclamation:
 
 | Interruption on every selection | Stable preparation requests / commits | Alternating preparation requests / commits |
 |---|---:|---:|
 | Cancellation before Accounted preparation can seed | 4 / 16 | 4 / 16 |
+| Known no-commit cold accounting, then committed guarded retry | 4 / 16 | 4 / 16 |
+| Uncertain cold accounting resolved old/new, retry only if old, one seal each | 4 / 20 | 4 / 20 |
 | Cancellation after seeding, before focus Arm | 1 / 10 | 4 / 16 |
 | Cancellation after focus Arm, before focus issue | 1 / 18 | 4 / 24 |
 | Known no-commit receipt or reclamation, then guarded publication | 1 / 10 | 4 / 16 |

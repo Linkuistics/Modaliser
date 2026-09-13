@@ -12,8 +12,13 @@ Every publication round-trips the codec. Tests supply finite explicit traces,
 not exhaustive state-space exploration or real native write measurements.
 Route/permit checks are supplied preconditions; inspect_marker consumes the final
 marker verdict after bounded observation, not individual polls or correspondence.
-Positive focus observation here precedes cancellation; pending confirmation and
-late native-result classification remain unmodeled. Commit
+Cold marker consumption requires successful known Accounted publication while
+live; accounting latency consumes the unmodeled real-time budget. Error
+preparation retires without marker inspection. Seeding stays at uninterrupted
+known publication, including after recovered storage accounting: a conservative
+policy cost, not a native safety theorem. Positive focus observation here
+precedes cancellation; pending confirmation and late native-result classification
+remain explicit k62/k57 prerequisites in the transaction spec and are unmodeled. Commit
 counts exclude the fixture's opening publication and include retirement,
 reclamation and supplied successful seals, even if their notification is uncertain.
 """

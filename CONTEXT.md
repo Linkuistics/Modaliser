@@ -902,7 +902,9 @@ refuses new captures without recycling identities or clearing stored effects.
 preparation for the complete binding of a still-valid capture, skipping this
 invocation's preparation write. The choice stays live until **Cached** provenance
 joins focus Arm or terminal retirement; no separate hit commit is required.
-It is neither an armed nor a completed write by this invocation. Established
+It is neither an armed nor a completed write by this invocation. The candidate
+seeds only on uninterrupted successful Accounted publication; recovered
+accounting leaves the next selection cold. Established
 reuse survives initiation fencing, but capture invalidation, disposal and marker
 absence refusal after a hit remove it. That refusal permits cold preparation on the
 next explicit selection, never a retry in the failed invocation. Stored provenance
@@ -914,7 +916,9 @@ attempt. Fencing further initiation or failing to store its receipt does not
 revoke that observation; the subsequent terminal result must retain it.
 It describes the earlier observation, not current keyboard delivery. A successor
 can replay a committed focus-observed receipt but cannot reconstruct the observation
-from Accounted focus or an application binding.
+from Accounted focus or an application binding. Stop-then-late-observation and
+pending confirmation are explicit native/runtime design prerequisites; this
+term does not settle their terminal classification.
 
 **Attachment** (native editor transaction) — the executor acknowledging the
 complete peer/executor/request/activation tuple after admission. Distinct from

@@ -8,30 +8,30 @@
   "subjects_before": {
     "format_model.py": "11ae6ac627a93b3c51663272c5b524adba6f3a96db14c795dd385ab4f67e5d22",
     "test_format.py": "985349d12dc3c94a906eee2cd998881feb6c942d261d94e9f839a1d52fdcaae6",
-    "cache_model.py": "d39eeb25502f9e34778cf2e4df6b56901ad57b88d952565a122f079b006e7688",
-    "test_cache.py": "39be6687314cde5d1648851038a6afd86a368051a37745b9c585506a92acb340",
-    "verify_format.py": "3577f65f89ec4660c42f17baf22a9e6fa37a827b6832907be8f15ca3529c7e87",
+    "cache_model.py": "76e48698969ba165ced7553cd4412b9787e920ab7da7f6e7d3064eba7d56f077",
+    "test_cache.py": "3580039508a9ac98e3da6f337c4c2f1e99dc9011a206152fea51eecaee759c47",
+    "verify_format.py": "54840ef9fb208eb0882427f977ec2c8fc0c9791ce195c4e17a92e8d993c32fc7",
     "pyrightconfig.json": "d1371a158ab1c4298ab6d54382a54efd8d65c32b089d0a143b9adedc1babdb4c"
   },
   "subjects_after": {
     "format_model.py": "11ae6ac627a93b3c51663272c5b524adba6f3a96db14c795dd385ab4f67e5d22",
     "test_format.py": "985349d12dc3c94a906eee2cd998881feb6c942d261d94e9f839a1d52fdcaae6",
-    "cache_model.py": "d39eeb25502f9e34778cf2e4df6b56901ad57b88d952565a122f079b006e7688",
-    "test_cache.py": "39be6687314cde5d1648851038a6afd86a368051a37745b9c585506a92acb340",
-    "verify_format.py": "3577f65f89ec4660c42f17baf22a9e6fa37a827b6832907be8f15ca3529c7e87",
+    "cache_model.py": "76e48698969ba165ced7553cd4412b9787e920ab7da7f6e7d3064eba7d56f077",
+    "test_cache.py": "3580039508a9ac98e3da6f337c4c2f1e99dc9011a206152fea51eecaee759c47",
+    "verify_format.py": "54840ef9fb208eb0882427f977ec2c8fc0c9791ce195c4e17a92e8d993c32fc7",
     "pyrightconfig.json": "d1371a158ab1c4298ab6d54382a54efd8d65c32b089d0a143b9adedc1babdb4c"
   },
   "contracts_before": {
-    "CONTEXT.md": "0952e485298f15350fcf3972fee46166fe33b7a529fe64a6daf66f3d16a2293c",
-    "docs/specs/vscode-native-editor-storage.md": "87a99570d4694623de5638c13d633ced062ad63315206ccedf906c8bb6abea6a",
-    "docs/specs/vscode-native-editor-transaction.md": "263486461670630eaade0dcdc9ed97edbe6fe0ddc006f7346430cdecd61e1857",
-    "docs/research/custom-native-storage-encoding.md": "76a6e3b117fafb15377f743ef7be5726a000234d5b48d53857c37a128764dce1"
+    "CONTEXT.md": "be2d6587d123db9af39cd62508e5083a7e54c2a95716da422b32c421b12aa363",
+    "docs/specs/vscode-native-editor-storage.md": "6e6934caa98cd148d604a7013bd77e03c5a2d383eae229b542fa1a9a3351d890",
+    "docs/specs/vscode-native-editor-transaction.md": "4f3763c24e3cba69d5b5059d0bb1b1f28a91e0c55ef8fd8f9670ae1ada814d1d",
+    "docs/research/custom-native-storage-encoding.md": "0e9354dc5fcf0a1c8b7a9acfb87f5903c24d11d069ef1d59b51ae4e246572957"
   },
   "contracts_after": {
-    "CONTEXT.md": "0952e485298f15350fcf3972fee46166fe33b7a529fe64a6daf66f3d16a2293c",
-    "docs/specs/vscode-native-editor-storage.md": "87a99570d4694623de5638c13d633ced062ad63315206ccedf906c8bb6abea6a",
-    "docs/specs/vscode-native-editor-transaction.md": "263486461670630eaade0dcdc9ed97edbe6fe0ddc006f7346430cdecd61e1857",
-    "docs/research/custom-native-storage-encoding.md": "76a6e3b117fafb15377f743ef7be5726a000234d5b48d53857c37a128764dce1"
+    "CONTEXT.md": "be2d6587d123db9af39cd62508e5083a7e54c2a95716da422b32c421b12aa363",
+    "docs/specs/vscode-native-editor-storage.md": "6e6934caa98cd148d604a7013bd77e03c5a2d383eae229b542fa1a9a3351d890",
+    "docs/specs/vscode-native-editor-transaction.md": "4f3763c24e3cba69d5b5059d0bb1b1f28a91e0c55ef8fd8f9670ae1ada814d1d",
+    "docs/research/custom-native-storage-encoding.md": "0e9354dc5fcf0a1c8b7a9acfb87f5903c24d11d069ef1d59b51ae4e246572957"
   },
   "cases": [
     {
@@ -339,7 +339,47 @@
       "outcome": "passed"
     },
     {
+      "case": "test_cold_accounting_storage_fence_cost[False-False-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_accounting_storage_fence_cost[False-False-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_accounting_storage_fence_cost[False-True-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_accounting_storage_fence_cost[False-True-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_accounting_storage_fence_cost[True-True-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_accounting_storage_fence_cost[True-True-True]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_cold_marker_refusal_keeps_established_preparation",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_marker_requires_successful_known_accounting[False-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_marker_requires_successful_known_accounting[False-True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_marker_requires_successful_known_accounting[True-False]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_cold_marker_requires_successful_known_accounting[True-True]",
       "outcome": "passed"
     },
     {
@@ -915,6 +955,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_persistent_marker_absence_alternates_cold_and_hit_refusal",
+      "outcome": "passed"
+    },
+    {
       "case": "test_pre_cache_version_refuses_without_modification",
       "outcome": "passed"
     },
@@ -1036,7 +1080,8 @@
     },
     {
       "case": "test_successor_retains_cached_provenance_but_no_live_cache[Absent]",
-      "outcome": "passed"
+      "outcome": "passed",
+      "current_obligation": "Legacy ID: before deferred publication the image is Full Absent/Absent; this checks successor retirement without inventing Cached provenance. The Armed parameter supplies durable Cached provenance coverage."
     },
     {
       "case": "test_successor_retains_cached_provenance_but_no_live_cache[Accounted]",
@@ -1622,6 +1667,7 @@
     },
     {
       "mutation": "uncertainty-keeps-live-cache",
+      "current_obligation": "Legacy ID: removing the uncertainty cancellation tests sticky initiation fencing. Established cache retention is required, not the defect killed.",
       "source_file": "cache_model.py",
       "test_file": "test_cache.py",
       "case": "test_uncertain_cache_trace_preserves_outcome_and_cancellation[True-cache]",

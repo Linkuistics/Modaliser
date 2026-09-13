@@ -251,8 +251,10 @@ alone does not assert success: the live owner must also have the positive result
 and current eligibility required by the transaction's preparation contract.
 At most one cell is Armed. A record's
 phase is Armed exactly when it has one Armed cell. Only an Active Full, Armed
-or Receipt can have any non-Absent effect. Arm fills the appropriate Absent
-cell; its accounted disposition changes that cell without erasing the other.
+or Receipt can have any non-Absent effect. Arm fills the write's Absent cell;
+focus Arm on a hit also fills Absent
+preparation with Cached in the same commit. Accounting changes only the Armed
+cell without erasing the other.
 These are representational requirements on the existing transitions, not a
 new permission to issue, complete or retry a native call.
 
@@ -298,7 +300,7 @@ transitions. A hit supplies no additional admission or native-completion authori
 | Focus after cold preparation | Full Accounted/Absent becomes Armed Accounted/Armed. The owner's positive preparation result and live eligibility remain required; Accounted alone is insufficient. |
 | Focus disposition | Independently certified NotIssued or Accounted replaces Armed focus and returns to Full, retaining preparation unchanged. |
 | Hit stops before focus Arm | One terminal commit changes Full Absent/Absent to Receipt Cached/Absent with NoNativeWork and the truthful non-success outcome. The retained live choice supplies historical provenance even if cancellation or invalidation since removed reuse. A successor lacking that choice cannot invent it. |
-| Retirement after Arm | Keep both cells and require every armed effect's independent disposition before Receipt. Cached with discharged focus uses NativeQuiescent. Positive focus observation additionally requires Accounted focus. |
+| Retirement after Arm | Keep both cells and require every armed effect's independent disposition before Receipt. Cached with discharged focus uses NativeQuiescent. Positive focus observation additionally requires Accounted focus; the transaction contract explicitly leaves stop-then-late-observation classification to native/runtime design. |
 | Reclamation | Existing acknowledgement/peer-retirement rules alone can empty the exact terminal record. No hit bypasses durable reclamation or releases another record. |
 
 Cached can only fill this invocation's previously Absent preparation cell, in
@@ -323,9 +325,16 @@ images. After joined sealed resolution, the old image permits no-effect terminal
 retirement; the new image still requires focus disposition, even if issue never
 ran. Neither permits resuming focus or retrying preparation. A cancellation
 arriving during a known commit similarly retains the committed cells without
-continuation. Cold Arm/accounting uncertainty cannot seed reuse; an independently
+continuation. The conservative seeding policy also excludes known no-commit
+accounting followed by committed retry, and uncertainty resolved to committed
+Accounted; an independently
 retained completion certificate may later support a new guarded accounting
-transition after resolution, but the cancelled seeding invocation stays ineligible.
+transition after resolution, but the cancelled seeding invocation stays
+ineligible. This buys one establishment point, not stronger native evidence, and costs a cold write on
+the next selection. The transaction policy comparison prices that cost. Cold
+marker verdicts are consumed only after successful known Accounted publication
+while still live; an error is accounted and retires without marker inspection.
+The publication wait spends the existing initiation budget.
 
 Receipt uncertainty likewise preserves the exact before/after pair, including a
 hit's Cached-only terminal image if focus was never armed. Reclamation uncertainty
@@ -484,11 +493,10 @@ live runtime's original cancellation/phase fence after commit.
 | Reserve | Claim a free position and Active/Waiter role provisionally before identity contact; publish Partial with bound peer evidence and ticket before begin. Provisional claims count toward capacity and admission. |
 | Bind | Add the exact assigned activation to Partial, preserving role and opening identity. Full Active must commit before any attachment byte reaches a buffer. |
 | Promote | Change the exact Full Waiter to Active only after the previous Active is terminal and every same-peer receipt is durably reclaimed following acknowledgement. No extra capacity or new identity. |
-| Use preparation cache | Publish Cached only into Absent preparation on the offered Full Active after a live cache hit. Keep focus Absent and phase Full; commit before dependent inspection or focus. See the cache transition table. |
-| Arm | Publish write kind and the original invocation's application binding on Full Active before the write can be issued. Preparation and focus use the same binding and rule. A committed-but-unreported Arm stays Armed and cancelled after resolution; its missing never-issued disposition remains a native-contract prerequisite. |
+| Arm | Publish write kind and the original invocation's application binding on Full Active before the write can be issued. On a hit, atomically fill preparation with Cached and focus with Armed; there is no earlier cache commit before inspection or ready. Cold preparation/focus use their owned Arm transitions under the same binding. A committed-but-unreported Arm stays Armed and cancelled after resolution; its missing never-issued disposition remains a native-contract prerequisite. |
 | Complete armed write | Replace Armed with the accounted-for completion disposition only with the native contract's certificate. Function return and storage sealing supply none. Resolution preserves Armed on no-commit or the accounted disposition on commit, with cancellation sticky in both cases. |
 | Retire locally | Publish LocalRetired using the live joined no-attachment witness, or valid successor Partial/Waiter evidence in the permitted boot scope. Clear only that record's live admission role. |
-| Retire with receipt | Publish the immutable complete-tuple receipt with its native retirement evidence and clear only its admission role. A live no-send owner must instead retire locally. |
+| Retire with receipt | Publish the immutable complete-tuple receipt with its native retirement evidence and clear only its admission role. A hit stopping before focus Arm atomically fills preparation with Cached in this Receipt, leaving focus Absent and using NoNativeWork. A live no-send owner must instead retire locally. |
 | Reclaim | Replace only the matching terminal record with an empty position. LocalRetired needs no peer request; Receipt requires matching acknowledgement or the separately established peer-retirement witness. Commit before reuse. |
 
 Local retirement and reclamation are separate commits in this candidate. This

@@ -51,3 +51,46 @@ commit counts as native measurements, or grant a stored tag live cache or
 target authority. The review also lists evidence limits that are not defects;
 carry them forward rather than closing them here. The consumer k98's own
 Context still names the k97 design; the k94 brief carries the current handoff.
+
+## Decisions (running log)
+
+- Read k104's findings from commit 31fc7b51 against c17bbf0. Verify-tier
+  graph startup refuses the incompatible active generation; no project,
+  generation or coverage is established. Use bounded reads of the named
+  experiment and contracts; do not stop other graph sessions.
+- Findings 1 and 2 are unclear/contradictory contracts: replace the standalone
+  Cached roll-up with combined Arm/Receipt publication and remove impossible
+  Full Cached/Absent from the recovery row. No accepted byte combination changes.
+- Finding 3 is a real, previously unstated trade-off: retain the conservative
+  single seeding point on uninterrupted known Accounted publication. This is
+  simpler lifecycle policy, not a native correctness necessity; committed retry
+  and resolved-new accounting remain ineligible. Price and exercise those
+  storage-caused interruptions separately from user cancellation.
+- Finding 4 is an omitted contract premise: consume a cold marker verdict only
+  after successful, independently completed, known Accounted publication while
+  live. Error preparation is accounted and retires as native-error without marker
+  inspection. Publication latency spends the existing budget; expiry fences it.
+- Finding 5 is an omitted normative evidence boundary: explicitly retain pending
+  confirmation and stop-then-late-observation classification with k62/k57. The
+  bounded cache model covers observe-then-stop only and cannot settle that case.
+  Already-issued debt remains owned, and stored receipts remain immutable.
+- Finding 6 is misleading evidence attribution: keep historical IDs and annotate
+  their current obligations directly in the report, including the Absent case's
+  absence of durable Cached provenance.
+- Finding 7 is a real trade-off: compare next-explicit-selection cold escape
+  with same-invocation cold fallback, including one failed selection after loss
+  and alternating cold/hit refusal when the marker stays absent. Retain the
+  one-time hit choice; no production policy or new ADR is adopted here.
+
+- Final frozen verification passes 293 cases and all 45 assertion-specific
+  mutations, with wrong-line/message controls rejected and Ruff/strict Pyright
+  successful. All six subject and four contract digests match the final tree.
+  Compared all 282 preceding cases and 45 controls by name, outcome and intended
+  assertion; none removed or retargeted. Eleven added cases cover recovered
+  accounting costs, cold marker ordering/error and persistent marker absence.
+  Both legacy entries now carry current_obligation annotations in the report.
+- No byte admission or digest-domain change, native behavior change, production
+  adoption or new ADR. k94's handoff is reconciled; k98 remains live with the
+  receiver seam and subtree reconciliation, so k94 and every ancestor stay open.
+  Native certificates, SQLite cache-transition faults, timing/persistence and
+  companion/runtime acceptance remain outside this finite experiment.
