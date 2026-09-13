@@ -101,3 +101,31 @@ k98 retains the companion receiver seam and whole-subtree reconciliation, follow
 by its required review before k95 or k91 consumes the artifacts. All original
 completion criteria and downstream publication/recovery/native/runtime boundaries
 above remain in force. Neither this node nor any ancestor closes on this experiment.
+
+## Completed semantics candidate audit
+
+custom-native-storage-receivers-k98 reconciles the three design slices for the
+required review. This audit concerns their conditional design deliverables;
+it does not close this node or any native/runtime acceptance condition.
+
+| Original condition | Delivered candidate and remaining boundary |
+|---|---|
+| Representable cache hit, focus, cancellation, invalidation, uncertain storage and successor recovery; compare caching with policy changes | k97 and the reviewed k103/k104/k105 policy retain format-4 Cached publication with focus Arm or Receipt, independent write debt, live reuse and historical focus outcome. Codec-backed traces cover success and old/new interrupted images and price alternatives. k62/k57 still own pending confirmation, stop-then-late-observation classification and real native timing/certificates. |
+| Canonical application lifetime domain distinct from peer evidence | k96/k99/k100 define original-executor capture ordinals, complete-binding equality and canonical padding. Existing binding/capture controls remain; truthful AppKit observations, retained-side changes and host allocator lifetime remain actual runtime premises. Stored labels confer no successor target authority. |
+| Typed receipt domain/equality separate from receiver admission | k98 supplies the independent Receipt/ReceiptTuple codec and explicit host projection. The companion fixture owns two descriptors, one history cell and its pending command; positive duplicates, immutable conflicts, first unattached/foreign/absent receipts, retained capacity and successor isolation are tested without a host phase standing in for a descriptor. The transaction table alone states admissibility. |
+| Model changed ownership and reconcile durable/current representations | The receipt fixture exercises six receipt/command/waiter orderings. The admission model additionally checks first-old-receipt history ordering, alongside the existing late-drain rule. Storage/transaction/window-parts specs, glossary, research and model README describe the same rule. Byte format, native certificate and cross-boot premises remain distinct. |
+| Preserve controls, freeze reports and review before consumption | The encoding verifier inventories the original application/cache/format controls plus the new receiver cases, and hashes executable and contract subjects before/after. The separate admission verifier retains its earlier cases and mutations. k98 cuts its same-stem review naming k96/k97 and the subsequent k103 policy; any integration precedes k95/k91. |
+
+No production adoption or implementation planning is earned. k95 retains
+hot-journal/read ordering and partial-page availability; k91 retains peak
+journal/allocator/original-and-seal-pair bounds; k87 retains first enrollment,
+registration, exclusion and publication; k83 retains boot rollover and repair.
+k62/k63 and k55/k57 retain native, command-confinement and actual-companion
+keyboard evidence. Valid codec bytes do not close any of those obligations.
+
+custom-native-storage-receivers-k106 is the required review of k98 and the
+contributing k96/k97/k103 artifacts. It remains in this node ahead of k95/k91;
+any warranted integration must run here before those consumers. The producer
+reports 353 encoding/receiver/cache cases with 56 isolated mutations and 47
+admission traces with 24 mutations, preserving every preceding named control.
+Those results establish the bounded design evidence, not closure of this node.

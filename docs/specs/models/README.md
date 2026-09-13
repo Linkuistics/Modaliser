@@ -333,6 +333,7 @@ permission for an implementation to keep forgotten identities indefinitely.
 | Interrupted promotion is classified by its actual committed role; live cancellation still uses the no-send witness | `crashBeforePromotionTest`, `crashDuringPromotionCommitTest`, `promotionFailurePreservesWaiterTest`, `cancellationDuringPromotionTest`; the broader role/no-send controls exercise parts of this family |
 | Later begins retain unresolved tuples and cannot apply an older retention snapshot; this checks snapshot content/ticket order, not the spec's begin-time fence | `retainedActiveSurvivesWaiterReplacementTest`, `delayedOlderBeginCannotEvictNewFullTest`; `omit-retained-tuples`, `stale-begin-applies-retention` |
 | A late old command drain cannot overwrite a newer receipt; acceptance does not settle the command | `lateOldDrainCannotEvictNewReceiptTest`, `receiptAcceptanceDoesNotCompleteCommandTest`; `late-drain-overwrites-history` |
+| A first old receipt cannot overwrite a newer unacknowledged receipt either | `lateFirstReceiptCannotEvictNewReceiptTest`; `late-first-receipt-overwrites-history` |
 | Reserve/Bind, cancellation, retirement and deletion retain ownership until commit | `reserveAfterExpiryTest`, `bindAfterCancelTest`, `pendingBindCannotRetireTest`, `retirementCommitPrecedesReleaseTest`, `deletionCommitPrecedesReuseTest`; pending-write and early-release mutations |
 | Durable capacity and peer streams are independently bounded | `capacityIncludesLocalRetiredTest`, `streamsRemainUntilPeerDrainTest`; `ignore-capacity`, `ignore-stream-bound` |
 
@@ -355,7 +356,7 @@ targets, not mutation coverage for every guard.
 
 Run `node docs/specs/models/verify-editor-admission.mjs` from the repository.
 The [retained report](editor-admission-verification.json) records Quint 0.32.0,
-46 passing named traces and 23 rejected, uniquely anchored mutations. Each
+47 passing named traces and 24 rejected, uniquely anchored mutations. Each
 mutation must typecheck and fail its named behavioral target; passing/failing
 test partitions must equal the complete test inventory. Assertion failures and
 disabled expected transitions count; parse/type/unset-state errors do not.
@@ -374,6 +375,22 @@ These are sampled witness counts, not probabilities or liveness evidence.
 The deterministic armed-Active/Full-Waiter trace supplies the recovery sequence
 that neither sampled distribution establishes. Repeated stop/certification/
 receipt actions may extend a stalled run; trace length does not prove progress.
+
+The added first-receipt trace retains the old unattached descriptor after its
+host opening retires locally, then promotes the waiter and delivers its terminal
+receipt. At that receiver state it injects a first no-effect value for the older
+tuple. This is a domain-valid input, not permission for the locally retired host
+record to emit it. The former arrival-ordered receive transition overwrote the
+newer unacknowledged history and failed the final expectation. The corrected
+receive transition uses the same newer-ticket rule as command completion; its
+private mutation restores that specific failure. The earlier named traces and
+mutation identities remain, and the same two sampled runs are repeated.
+
+The separate [typed receiver fixture](../../research/custom-native-storage-encoding.md#companion-receiver-model)
+exercises real receipt field domains and semantic JSON equality using two
+descriptor cells and one history cell. It supplies no host admission, storage
+or native-witness proof and is not composed with this Quint abstraction. The
+two instruments cross-check the history rule at different representations.
 
 The model does **not** compose the complete earlier worker and executor-lifecycle
 machines. A single pending-command flag and conditional `certifyEffect` event

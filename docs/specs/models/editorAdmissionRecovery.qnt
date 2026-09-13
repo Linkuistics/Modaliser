@@ -236,11 +236,12 @@ module editorAdmissionRecovery {
   pure def received(x: State, k: int, owner: int, payload: int): State =
     if (accepts(x, k, owner, payload)) {
       val drain = x.jobs.get(k).command
+      val remember = not(drain) and k > x.history
       { ...x, refused: false,
         cells: if (drain) x.cells else x.cells.exclude(Set(k)),
         streams: if (drain) x.streams else x.streams.exclude(Set(k)),
-        history: if (drain) x.history else k,
-        historyOutcome: if (drain) x.historyOutcome else payload,
+        history: if (remember) k else x.history,
+        historyOutcome: if (remember) payload else x.historyOutcome,
         jobs: x.jobs.set(k, { ...x.jobs.get(k), outcome: payload, phase: Received,
           peerStopped: true, reply: true }) }
     } else { ...x, refused: true }

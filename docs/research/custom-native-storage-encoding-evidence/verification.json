@@ -6,34 +6,46 @@
   "release": "25.6.0",
   "machine": "arm64",
   "subjects_before": {
-    "format_model.py": "11ae6ac627a93b3c51663272c5b524adba6f3a96db14c795dd385ab4f67e5d22",
-    "test_format.py": "985349d12dc3c94a906eee2cd998881feb6c942d261d94e9f839a1d52fdcaae6",
+    "format_model.py": "799a90a67ab95a99e92e3efc6432d054dee9412252ae866d6942c6b160217caa",
+    "test_format.py": "3d8de792a898292365e0f12f8f3131a482c8b7702a36bd41898ec366c62cb2bd",
     "cache_model.py": "76e48698969ba165ced7553cd4412b9787e920ab7da7f6e7d3064eba7d56f077",
     "test_cache.py": "3580039508a9ac98e3da6f337c4c2f1e99dc9011a206152fea51eecaee759c47",
-    "verify_format.py": "54840ef9fb208eb0882427f977ec2c8fc0c9791ce195c4e17a92e8d993c32fc7",
-    "pyrightconfig.json": "d1371a158ab1c4298ab6d54382a54efd8d65c32b089d0a143b9adedc1babdb4c"
+    "receiver_model.py": "1e283eeaf2fee79c0092dc1fec2cecdcf25fbda2b838c3da60ad4b61851aac6a",
+    "test_receiver.py": "fb23e326901d2adc789f54b325801022b24760cb381f999c5a3807682f01b56b",
+    "verify_format.py": "05bf10b743f212e7ac2d6d17d8bd4074b84151e7c1ba3a89a8c11be061354b67",
+    "pyrightconfig.json": "9cab02de8b4d649ac35beb3f4fa86fa956c40b7a19d8859197e1aa695eb170b4"
   },
   "subjects_after": {
-    "format_model.py": "11ae6ac627a93b3c51663272c5b524adba6f3a96db14c795dd385ab4f67e5d22",
-    "test_format.py": "985349d12dc3c94a906eee2cd998881feb6c942d261d94e9f839a1d52fdcaae6",
+    "format_model.py": "799a90a67ab95a99e92e3efc6432d054dee9412252ae866d6942c6b160217caa",
+    "test_format.py": "3d8de792a898292365e0f12f8f3131a482c8b7702a36bd41898ec366c62cb2bd",
     "cache_model.py": "76e48698969ba165ced7553cd4412b9787e920ab7da7f6e7d3064eba7d56f077",
     "test_cache.py": "3580039508a9ac98e3da6f337c4c2f1e99dc9011a206152fea51eecaee759c47",
-    "verify_format.py": "54840ef9fb208eb0882427f977ec2c8fc0c9791ce195c4e17a92e8d993c32fc7",
-    "pyrightconfig.json": "d1371a158ab1c4298ab6d54382a54efd8d65c32b089d0a143b9adedc1babdb4c"
+    "receiver_model.py": "1e283eeaf2fee79c0092dc1fec2cecdcf25fbda2b838c3da60ad4b61851aac6a",
+    "test_receiver.py": "fb23e326901d2adc789f54b325801022b24760cb381f999c5a3807682f01b56b",
+    "verify_format.py": "05bf10b743f212e7ac2d6d17d8bd4074b84151e7c1ba3a89a8c11be061354b67",
+    "pyrightconfig.json": "9cab02de8b4d649ac35beb3f4fa86fa956c40b7a19d8859197e1aa695eb170b4"
   },
   "contracts_before": {
-    "CONTEXT.md": "be2d6587d123db9af39cd62508e5083a7e54c2a95716da422b32c421b12aa363",
-    "docs/specs/vscode-native-editor-storage.md": "6e6934caa98cd148d604a7013bd77e03c5a2d383eae229b542fa1a9a3351d890",
-    "docs/specs/vscode-native-editor-transaction.md": "4f3763c24e3cba69d5b5059d0bb1b1f28a91e0c55ef8fd8f9670ae1ada814d1d",
-    "docs/research/custom-native-storage-encoding.md": "0e9354dc5fcf0a1c8b7a9acfb87f5903c24d11d069ef1d59b51ae4e246572957"
+    "CONTEXT.md": "0097fa04272408e94976e1147c33035bee3b53aaaaa761b18d628592441cb4ab",
+    "docs/specs/vscode-native-editor-storage.md": "5ef8df1b2b8e6e16fb4cf2a240c599054f3c819a1c4861e99c812234249b7fef",
+    "docs/specs/vscode-native-editor-transaction.md": "a2531e2eba550ccb2c7108e589d4bd37d4048f1dd48279b658e79792e0f53500",
+    "docs/specs/vscode-window-parts.md": "4ef57e29a3ae3a4c8bf290e186bc422dbba59063590ac5b3ca16f770308bf498",
+    "docs/specs/models/README.md": "8bba44ce5fe8ac6d48aa6f166db2e0b0121e4195b97f157c8619ed6677f0e336",
+    "docs/research/custom-native-storage-encoding.md": "35896e6d0dbf7ebe6db69973a04fa80bef2e62e6a2fb7985833a19e5559f7b06"
   },
   "contracts_after": {
-    "CONTEXT.md": "be2d6587d123db9af39cd62508e5083a7e54c2a95716da422b32c421b12aa363",
-    "docs/specs/vscode-native-editor-storage.md": "6e6934caa98cd148d604a7013bd77e03c5a2d383eae229b542fa1a9a3351d890",
-    "docs/specs/vscode-native-editor-transaction.md": "4f3763c24e3cba69d5b5059d0bb1b1f28a91e0c55ef8fd8f9670ae1ada814d1d",
-    "docs/research/custom-native-storage-encoding.md": "0e9354dc5fcf0a1c8b7a9acfb87f5903c24d11d069ef1d59b51ae4e246572957"
+    "CONTEXT.md": "0097fa04272408e94976e1147c33035bee3b53aaaaa761b18d628592441cb4ab",
+    "docs/specs/vscode-native-editor-storage.md": "5ef8df1b2b8e6e16fb4cf2a240c599054f3c819a1c4861e99c812234249b7fef",
+    "docs/specs/vscode-native-editor-transaction.md": "a2531e2eba550ccb2c7108e589d4bd37d4048f1dd48279b658e79792e0f53500",
+    "docs/specs/vscode-window-parts.md": "4ef57e29a3ae3a4c8bf290e186bc422dbba59063590ac5b3ca16f770308bf498",
+    "docs/specs/models/README.md": "8bba44ce5fe8ac6d48aa6f166db2e0b0121e4195b97f157c8619ed6677f0e336",
+    "docs/research/custom-native-storage-encoding.md": "35896e6d0dbf7ebe6db69973a04fa80bef2e62e6a2fb7985833a19e5559f7b06"
   },
   "cases": [
+    {
+      "case": "test_absent_descriptor_cannot_create_history",
+      "outcome": "passed"
+    },
     {
       "case": "test_accepted_cross_record_states[active-waiter]",
       "outcome": "passed"
@@ -152,6 +164,54 @@
     },
     {
       "case": "test_application_pid_domain[True]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[False-cancelled]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[False-executor-lost]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[False-expiry]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[False-focus-observed]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[False-native-error]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[False-refusal]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[True-cancelled]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[True-executor-lost]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[True-expiry]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[True-focus-observed]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[True-native-error]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_assigned_tuple_receives_terminal_value_before_offer[True-refusal]",
       "outcome": "passed"
     },
     {
@@ -495,6 +555,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_draining_receipt_is_immutable_and_duplicate_is_idempotent",
+      "outcome": "passed"
+    },
+    {
       "case": "test_duplicate_receipt_field_is_not_last_wins",
       "outcome": "passed"
     },
@@ -504,6 +568,50 @@
     },
     {
       "case": "test_established_cache_survives_cancellation",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[False-activation]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[False-executor]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[False-peer]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[False-request]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[False-ticket]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[True-activation]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[True-executor]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[True-peer]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[True-request]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_every_original_tuple_field_is_required[True-ticket]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_evicted_receipt_cannot_change_successor",
       "outcome": "passed"
     },
     {
@@ -520,7 +628,8 @@
     },
     {
       "case": "test_first_unattached_receipt_checks_full_tuple",
-      "outcome": "passed"
+      "outcome": "passed",
+      "current_obligation": "Original case identity retained; admission now uses two companion descriptor cells and history, with no host LocalRetired stand-in."
     },
     {
       "case": "test_focus_observation_is_separate_from_accounted_focus",
@@ -779,6 +888,34 @@
       "outcome": "passed"
     },
     {
+      "case": "test_invalid_retention_is_refused_before_any_eviction[duplicate]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_invalid_retention_is_refused_before_any_eviction[foreign]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_invalid_retention_is_refused_before_any_eviction[oversize]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_invalid_retention_is_refused_before_any_eviction[self]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_invalid_retention_is_refused_before_any_eviction[unknown]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_late_first_receipt_keeps_newer_receipt_history",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_late_old_drain_keeps_newer_receipt_history",
+      "outcome": "passed"
+    },
+    {
       "case": "test_literal_records_roundtrip_without_losing_evidence[006d7f354b90c89d]",
       "outcome": "passed"
     },
@@ -875,6 +1012,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_local_retirement_cannot_supply_a_wire_receipt",
+      "outcome": "passed"
+    },
+    {
       "case": "test_malformed_receipts_refuse[array]",
       "outcome": "passed"
     },
@@ -947,7 +1088,15 @@
       "outcome": "passed"
     },
     {
+      "case": "test_old_dialog_cannot_deliver_a_successor_receipt",
+      "outcome": "passed"
+    },
+    {
       "case": "test_old_store_version_refuses_without_modification",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_omitting_begin_cannot_evict_attached_command_owner",
       "outcome": "passed"
     },
     {
@@ -971,11 +1120,43 @@
       "outcome": "passed"
     },
     {
+      "case": "test_receipt_acceptance_does_not_settle_pending_command",
+      "outcome": "passed"
+    },
+    {
       "case": "test_receipt_cannot_claim_focus_without_completed_focus",
       "outcome": "passed"
     },
     {
       "case": "test_receipt_cannot_erase_preparation_when_focus_is_accounted",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_command_and_waiter_arrival_orders[events0]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_command_and_waiter_arrival_orders[events1]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_command_and_waiter_arrival_orders[events2]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_command_and_waiter_arrival_orders[events3]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_command_and_waiter_arrival_orders[events4]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_command_and_waiter_arrival_orders[events5]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_receipt_decoding_needs_no_host_or_receiver_state",
       "outcome": "passed"
     },
     {
@@ -999,12 +1180,49 @@
       "outcome": "passed"
     },
     {
+      "case": "test_replacement_peer_has_no_old_receiver_authority",
+      "outcome": "passed"
+    },
+    {
       "case": "test_restart_requires_exclusion_join_and_same_boot",
       "outcome": "passed"
     },
     {
-      "case": "test_retained_receipt_rejects_different_valid_outcome",
+      "case": "test_retained_capacity_guard_from_fixed_receiver_state",
       "outcome": "passed"
+    },
+    {
+      "case": "test_retained_descriptors_exhaust_capacity_without_evicting_history",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_history_accepts_each_identical_typed_outcome[cancelled]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_history_accepts_each_identical_typed_outcome[executor-lost]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_history_accepts_each_identical_typed_outcome[expiry]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_history_accepts_each_identical_typed_outcome[focus-observed]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_history_accepts_each_identical_typed_outcome[native-error]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_history_accepts_each_identical_typed_outcome[refusal]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_retained_receipt_rejects_different_valid_outcome",
+      "outcome": "passed",
+      "current_obligation": "Original case identity retained; distinct valid values decode, then Companion history refuses the conflict with its exact receiver reason."
     },
     {
       "case": "test_same_binding_guard_rejects_distinct_ordinals",
@@ -1020,6 +1238,10 @@
     },
     {
       "case": "test_single_entry_policy_counts_repeated_and_alternating_writes",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_stale_begin_cannot_apply_retention",
       "outcome": "passed"
     },
     {
@@ -1124,6 +1346,10 @@
       "outcome": "passed"
     },
     {
+      "case": "test_ticket_exhaustion_and_invalid_typed_values_refuse",
+      "outcome": "passed"
+    },
+    {
       "case": "test_unavailable_capture_invalidates_without_reusing_identity[no-pid]",
       "outcome": "passed"
     },
@@ -1204,6 +1430,30 @@
       "outcome": "passed"
     },
     {
+      "case": "test_value_domain_does_not_decide_first_unattached_admission[cancelled]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_value_domain_does_not_decide_first_unattached_admission[executor-lost]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_value_domain_does_not_decide_first_unattached_admission[expiry]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_value_domain_does_not_decide_first_unattached_admission[focus-observed]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_value_domain_does_not_decide_first_unattached_admission[native-error]",
+      "outcome": "passed"
+    },
+    {
+      "case": "test_value_domain_does_not_decide_first_unattached_admission[refusal]",
+      "outcome": "passed"
+    },
+    {
       "case": "test_verifier_rejects_wrong_case_line_message_and_setup_errors",
       "outcome": "passed"
     }
@@ -1215,7 +1465,7 @@
       "test_file": "test_format.py",
       "case": "test_standalone_full_cached_provenance_refuses",
       "assertion": "standalone Cached publication accepted",
-      "line": 210,
+      "line": 214,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1227,7 +1477,7 @@
       "test_file": "test_format.py",
       "case": "test_cached_cannot_be_a_focus_disposition",
       "assertion": "cached focus accepted",
-      "line": 184,
+      "line": 188,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1239,7 +1489,7 @@
       "test_file": "test_format.py",
       "case": "test_cached_only_receipt_has_no_invocation_write",
       "assertion": "cached-only no-work receipt refused",
-      "line": 204,
+      "line": 208,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1251,7 +1501,7 @@
       "test_file": "test_format.py",
       "case": "test_cached_preparation_phase_roundtrips[3-1-0-0]",
       "assertion": "cached preparation path refused",
-      "line": 178,
+      "line": 182,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1263,7 +1513,7 @@
       "test_file": "test_format.py",
       "case": "test_digest_domain_has_independent_golden_vector",
       "assertion": "versioned digest vector changed",
-      "line": 253,
+      "line": 257,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1275,7 +1525,7 @@
       "test_file": "test_format.py",
       "case": "test_same_binding_guard_rejects_distinct_ordinals",
       "assertion": "distinct application ordinal accepted",
-      "line": 244,
+      "line": 248,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1287,7 +1537,7 @@
       "test_file": "test_format.py",
       "case": "test_padding_is_not_an_extension_channel",
       "assertion": "unknown padding accepted",
-      "line": 158,
+      "line": 162,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1299,7 +1549,7 @@
       "test_file": "test_format.py",
       "case": "test_receipt_cannot_claim_focus_without_completed_focus",
       "assertion": "unissued focus became success",
-      "line": 387,
+      "line": 391,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1311,7 +1561,7 @@
       "test_file": "test_format.py",
       "case": "test_extent_checked_before_any_record_decode",
       "assertion": "record parser reached oversized input",
-      "line": 399,
+      "line": 403,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1323,7 +1573,7 @@
       "test_file": "test_format.py",
       "case": "test_valid_wrong_page_size_refused_without_modification",
       "assertion": "valid 1-KiB database accepted",
-      "line": 577,
+      "line": 596,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1335,7 +1585,7 @@
       "test_file": "test_format.py",
       "case": "test_extra_schema_is_not_ignored",
       "assertion": "unknown schema accepted",
-      "line": 620,
+      "line": 639,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1347,7 +1597,7 @@
       "test_file": "test_format.py",
       "case": "test_duplicate_receipt_field_is_not_last_wins",
       "assertion": "duplicate receipt key accepted",
-      "line": 717,
+      "line": 754,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1359,19 +1609,7 @@
       "test_file": "test_format.py",
       "case": "test_accepted_cross_record_states[active-waiter]",
       "assertion": "valid multi-record state refused",
-      "line": 479,
-      "expected_failure": true,
-      "wrong_line_rejected": true,
-      "wrong_message_rejected": true,
-      "mutant_subjects_unchanged": true
-    },
-    {
-      "mutation": "ignore-retained-outcome",
-      "source_file": "format_model.py",
-      "test_file": "test_format.py",
-      "case": "test_retained_receipt_rejects_different_valid_outcome",
-      "assertion": "conflicting valid outcome accepted",
-      "line": 495,
+      "line": 483,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1383,7 +1621,7 @@
       "test_file": "test_format.py",
       "case": "test_receipt_equality_ignores_member_order_and_whitespace",
       "assertion": "semantic receipt duplicate refused",
-      "line": 506,
+      "line": 522,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1395,7 +1633,7 @@
       "test_file": "test_format.py",
       "case": "test_live_no_attachment_waiter_is_representable",
       "assertion": "valid locally retired waiter refused",
-      "line": 486,
+      "line": 490,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1407,7 +1645,7 @@
       "test_file": "test_format.py",
       "case": "test_application_binding_unused_bytes_refuse[240]",
       "assertion": "application reserved bytes accepted",
-      "line": 232,
+      "line": 236,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1419,7 +1657,7 @@
       "test_file": "test_format.py",
       "case": "test_application_binding_is_owned_by_original_executor",
       "assertion": "foreign application binding accepted",
-      "line": 261,
+      "line": 265,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1431,7 +1669,7 @@
       "test_file": "test_format.py",
       "case": "test_capture_never_uses_pid_as_application_equality",
       "assertion": "reused PID inherited application binding",
-      "line": 290,
+      "line": 294,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1443,7 +1681,7 @@
       "test_file": "test_format.py",
       "case": "test_capture_pid_change_invalidates_equal_application",
       "assertion": "changed PID reused application ordinal",
-      "line": 298,
+      "line": 302,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1455,7 +1693,7 @@
       "test_file": "test_format.py",
       "case": "test_unavailable_capture_invalidates_without_reusing_identity[terminated]",
       "assertion": "invalid capture retained live binding",
-      "line": 319,
+      "line": 323,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1467,7 +1705,7 @@
       "test_file": "test_format.py",
       "case": "test_binding_ordinal_cannot_name_two_pids_in_one_executor",
       "assertion": "application ordinal named two PIDs",
-      "line": 368,
+      "line": 372,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1479,7 +1717,7 @@
       "test_file": "test_format.py",
       "case": "test_application_ordinals_are_namespaced_by_executor",
       "assertion": "independent application ordinals collided",
-      "line": 381,
+      "line": 385,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1491,7 +1729,7 @@
       "test_file": "test_format.py",
       "case": "test_old_store_version_refuses_without_modification",
       "assertion": "old application format accepted",
-      "line": 536,
+      "line": 555,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1503,7 +1741,7 @@
       "test_file": "test_format.py",
       "case": "test_explicit_invalidation_does_not_rebind_earlier_effect",
       "assertion": "invalidated application binding was reused",
-      "line": 333,
+      "line": 337,
       "expected_failure": true,
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
@@ -1749,6 +1987,151 @@
       "wrong_line_rejected": true,
       "wrong_message_rejected": true,
       "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-retained-outcome",
+      "current_obligation": "Original control identity retained; the immutable comparison now belongs to receiver_model.py, independently of codec value/domain validation.",
+      "source_file": "receiver_model.py",
+      "test_file": "test_format.py",
+      "case": "test_retained_receipt_rejects_different_valid_outcome",
+      "assertion": "conflicting valid outcome accepted",
+      "line": 511,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "accept-first-unattached-success",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_value_domain_does_not_decide_first_unattached_admission[focus-observed]",
+      "assertion": "invalid first unattached outcome accepted",
+      "line": 61,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "accept-absent-descriptor",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_absent_descriptor_cannot_create_history",
+      "assertion": "absent descriptor accepted",
+      "line": 121,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "compare-only-opening-ticket",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_every_original_tuple_field_is_required[False-executor]",
+      "assertion": "incomplete tuple comparison accepted",
+      "line": 114,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "unknown-receipt-cancels-successor",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_evicted_receipt_cannot_change_successor",
+      "assertion": "unknown receipt changed successor",
+      "line": 134,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "receipt-completes-command",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_receipt_acceptance_does_not_settle_pending_command",
+      "assertion": "receipt settled a pending command",
+      "line": 46,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-draining-outcome",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_draining_receipt_is_immutable_and_duplicate_is_idempotent",
+      "assertion": "draining immutable outcome replaced",
+      "line": 176,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "late-drain-overwrites-history",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_late_old_drain_keeps_newer_receipt_history",
+      "assertion": "late old completion replaced newer history",
+      "line": 191,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "ignore-retained-descriptors",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_retained_capacity_guard_from_fixed_receiver_state",
+      "assertion": "retained cells dropped for new capacity",
+      "line": 236,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "capacity-refusal-evicts-history",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_retained_descriptors_exhaust_capacity_without_evicting_history",
+      "assertion": "capacity refusal evicted history",
+      "line": 216,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "stale-begin-applies-retention",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_stale_begin_cannot_apply_retention",
+      "assertion": "stale begin changed retention",
+      "line": 272,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
+    },
+    {
+      "mutation": "foreign-dialog-tuple",
+      "source_file": "receiver_model.py",
+      "test_file": "test_receiver.py",
+      "case": "test_old_dialog_cannot_deliver_a_successor_receipt",
+      "assertion": "foreign dialog tuple accepted",
+      "line": 160,
+      "expected_failure": true,
+      "wrong_line_rejected": true,
+      "wrong_message_rejected": true,
+      "mutant_subjects_unchanged": true
     }
   ],
   "quality_checks": [
@@ -1776,7 +2159,7 @@
         "."
       ],
       "exit_code": 0,
-      "stdout": "5 files already formatted\n",
+      "stdout": "7 files already formatted\n",
       "stderr": ""
     },
     {
@@ -1793,5 +2176,5 @@
       "stderr": ""
     }
   ],
-  "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/commit/recovery traces and temporary SQLite format validation. Cache traces use atomic before/after images through the codec, independent simulated native debt, truthful certificates and resolved seal/exclusion/join inputs; they are not SQLite fault injection or exhaustive exploration. Process-owned allocator lifetime is assumed; retained-side observation flag changes are unmodeled. No AppKit capture/equality observation, companion receiver, peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
+  "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/commit/recovery traces, a two-descriptor/one-history companion receiver and temporary SQLite format validation. Receiver inputs assume assigned stream-bound tickets, truthful serialized snapshots and joined unattached-stream closes; actual promises, wire delivery and full host/receiver composition are not exercised. Cache traces use atomic before/after images through the codec, independent simulated native debt, truthful certificates and resolved seal/exclusion/join inputs; they are not SQLite fault injection or exhaustive exploration. Process-owned allocator lifetime is assumed; retained-side observation flag changes are unmodeled. No AppKit capture/equality observation, runtime companion adapter, peak journal/allocator bound, hot-journal fault injection, production codec, enrollment, path lease, cross-boot discharge, native certificate or GUI acceptance."
 }

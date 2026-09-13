@@ -123,4 +123,13 @@ module editorAdmissionRecovery_test {
     .then(crashed).then(stop(2)).then(join(2)).then(retireReceipt(2)).then(commit(2))
     .then(receipt(2, 1, 1)).then(finishCommand(1))
     .expect(s.history == 2 and not(s.jobs.get(2).ack) and safety)
+  run lateFirstReceiptCannotEvictNewReceiptTest = promotable.then(promote(2)).then(commit(2))
+    .then(sendAttach(2)).then(deliverAttach(2)).then(stop(2)).then(join(2))
+    .then(retireReceipt(2)).then(commit(2)).then(receipt(2, 1, 1))
+    .expect(s.cells == Set(1) and s.history == 2 and safety)
+    // The old local retirement cannot emit this receipt. Inject a domain-valid
+    // first value at its retained receiver to contest history replacement.
+    .then(receipt(1, 1, 1))
+    .expect(s.jobs.get(1).reply and s.cells == Set() and s.history == 2 and
+      not(s.jobs.get(2).ack) and safety)
 }

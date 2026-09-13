@@ -49,9 +49,9 @@ socket-peer kernel evidence; their bounded fixture assumes truthful AppKit
 observations. The format-4 cache candidate publishes Cached with focus Arm or
 retirement, defines a later-selection escape for stale hits, and preserves an
 original owner's historical focus observation through receipt storage failure.
-Its [coupled policy](#preparation-and-route-checks) and bounded traces require
-design review before consumption. The companion receipt-reader seam still needs
-its separate semantics design before the complete format is consumed.
+Its [coupled policy](#preparation-and-route-checks) and bounded traces now join
+typed receipt decoding and a separate companion receiver fixture. The completed
+application/cache/receipt semantics require design review before consumption.
 Peak journal and total-allocation bounds remain required before publication.
 Routine boot rollover, first-use, missing-record and corrupt/unavailable-storage
 recovery remain unresolved design prerequisites. The terminal sweep assumes
@@ -550,17 +550,25 @@ companion work remains peer-owned.
 | Executor attached without an offer | `offer` | Prepare/inspect only if still current and uncancelled. |
 | Companion offered, without ready | `ready` | Revalidate publicly; cancellation during the await prevents permit. |
 | Executor ready | `permit` | Fresh native resolution and one focus attempt if still eligible. |
-| Companion with an assigned tuple, before or after offer | `settled` | Accept matching terminal receipt, cancel further initiation and drain commands. An unattached activation can instead retire on cancellation/EOF without that receipt. |
+| Companion with an assigned tuple, before or after offer | `settled` on that tuple's dialog, or a single-line recovery receipt | Require the complete original tuple. Accept a first terminal value or an identical retained value, cancel only this activation's further initiation, and drain its commands. An unattached activation can instead retire on cancellation/EOF without that receipt. |
 | Companion with a retained unattached-retired descriptor | First matching single-line recovery receipt | Accept `executor-lost` (or an ordinary no-effect cancellation/expiry/refusal), record that immutable receipt and answer `fully-retired`; do not enqueue or cancel any successor. |
 | Executor without an offer, or after settlement | `done` | Finish the dialog; this cannot settle a pending native call. |
 | Cancelled side | Matching late `attached`, `offer`, `ready`, `permit` | Consume without starting work. |
 | Retired tuple | Identical terminal duplicate | Acknowledge retained history only; never modify a successor. |
 
 The first-receipt row uses the single-line recovery connection because the
-original dialog stream is closed. It rejects `focus-observed`: an unattached
-activation cannot have produced that outcome. It consumes a retained descriptor;
+original dialog stream is closed. It rejects `focus-observed` and `native-error`:
+an unattached activation cannot have issued native work. It consumes a retained descriptor;
 it is distinct from acknowledging an identical terminal duplicate. A conflicting receipt, a foreign
 tuple, or a tuple absent from both retained descriptors and history is refused.
+The codec's typed Receipt contains no receiver authority. Resolve its entire
+tuple, including the original executor and opening ticket, against this peer's
+two descriptor cells and history. A live dialog also supplies its independently
+bound tuple; a different dialog cannot deliver a successor's receipt. Compare
+all fields of an already accepted Receipt, including outcome, before changing
+any state. A conflicting or absent value changes no descriptor, command or
+history. A replacement peer begins with its own empty receiver; routing an old
+receipt to it or rewriting the receipt's peer field cannot transfer admission.
 
 The opening-specific close rules precede the general cancel/drain rules.
 There is at most one identify, identified, begin, attachment, offer, ready,
@@ -644,14 +652,22 @@ joined. The retained descriptor owns no command, native handoff, timer or
 subscription. Receipt history is not a live stream. Openings and active
 dialogs still share the independent two-stream bound.
 
-The first matching executor-lost receipt for an unattached-retired descriptor
-is accepted without restarting the peer. Move it into retired-receipt history
-and answer `fully-retired`; an identical retry repeats that answer. A different
+The first admissible receipt for an unattached-retired descriptor
+is accepted without restarting the peer. Release its descriptor, retain the
+receipt under the history ordering below, and answer `fully-retired`; an identical
+retry repeats that answer while that exact value remains retained. A different
 receipt for the same retained tuple is refused. For attached work with a command
 pending, retain its descriptor and answer `receipt-accepted`; finish that command
 under its original owner before releasing the descriptor. Acceptance never
-finishes a promise. A late old drain may populate history only when no newer
-ticket occupies it; completion order must not overwrite a newer receipt.
+finishes a promise. Every finalization, including a first unattached receipt and
+a late old command drain, may populate history only when no newer ticket occupies
+it. Arrival/completion order must not overwrite a newer receipt. Acceptance can
+therefore consume an older descriptor while preserving newer history. Once the
+older tuple is absent from both places, another old duplicate is refused; it
+cannot recreate an obligation or affect a successor. This retention rule does
+not allow a locally retired host opening to manufacture a receipt. The host's
+acknowledgement/deletion ordering below remains necessary to ensure an honestly
+unacknowledged receipt always has a recipient.
 
 Retention cannot depend on age, stream closure or arbitrary cache eviction.
 Each later begin carries **retains**, a complete snapshot of this peer's Full,
@@ -1178,6 +1194,18 @@ fallback click, repeat setter or generic native operation follows. This is not
 a custom-editor acceptance waiver.
 
 ## Validation and adoption boundary
+
+The [typed receipt/receiver experiment](../research/custom-native-storage-encoding.md#companion-receiver-model)
+decodes the complete closed value without host state, then exercises the receiver
+table using two descriptor cells, one history cell and a separately pending
+command. It checks all outcome domains, complete-tuple mismatches, retained
+duplicates/conflicts, first unattached recovery, bounded retention/refusal and
+successor isolation. Six orderings of receipt, command settlement and waiter
+begin supply concrete owner traces. Assigned tickets, complete truthful snapshots
+and joined stream closes are inputs, not actual runtime checks. The admission
+abstraction separately contests both late command drain and first old receipt
+against newer history. Neither representation supplies a native certificate,
+stream/callback fence or full storage/worker composition.
 
 The encoding experiment tests canonical application bindings and a bounded
 capture state machine over abstract application-equality observations. It covers

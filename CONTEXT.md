@@ -947,6 +947,19 @@ its unstarted activation. It owns no work or stream, but can accept a first
 matching executor-lost receipt. It is distinct from an already accepted receipt
 retained for identical replay.
 
+**Receipt value / receipt admission** (native editor transaction) — respectively
+the closed typed tuple, version and outcome decoded from bounded bytes, and the
+companion's decision against its own descriptors and history. Value equality
+includes every field and ignores JSON member order and insignificant whitespace.
+Valid bytes create neither a receiver nor a native completion witness. A host
+LocalRetired record is neither a companion descriptor nor a receipt source.
+
+**Receipt history** (native editor transaction) — the companion's one retained
+terminal-value cell, separate from its two descriptor cells and pending commands.
+A newer opening ticket wins over an older first receipt or late command drain.
+Receipt acceptance and command settlement are different events; an older tuple
+no longer retained may be refused without changing a successor.
+
 **Marker** (native editor transaction) — an activation's transient status-item
 identifier, observed in a native window to establish correspondence. Visibility
 alone grants no permission to focus an editor.

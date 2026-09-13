@@ -632,26 +632,69 @@ def read_store(path: Path, epoch: bytes, boot: bytes) -> Snapshot:
         raise InvalidFormat("storage read refused") from error
 
 
-def receipt_value(record: Record) -> dict[str, str | int]:
+@dataclass(frozen=True)
+class ReceiptTuple:
+    """Complete original address, independent of host phase or receiver state."""
+
+    peer: str
+    executor: bytes
+    request: bytes
+    activation: bytes
+    ticket: int
+
+    def validate(self) -> None:
+        peer_bytes(self.peer)
+        for value in (self.executor, self.request, self.activation):
+            identity(value)
+        require(type(self.ticket) is int and 0 < self.ticket < 2**53, "receipt ticket")
+
+
+@dataclass(frozen=True)
+class Receipt:
+    """Semantic equality includes the whole tuple, version and terminal outcome."""
+
+    tuple: ReceiptTuple
+    outcome: str
+    version: int = 1
+
+    def validate(self) -> None:
+        self.tuple.validate()
+        require(type(self.version) is int and self.version == 1, "receipt version")
+        require(type(self.outcome) is str and self.outcome in OUTCOMES[1:], "receipt outcome")
+
+
+def receipt_from_record(record: Record) -> Receipt:
+    """Host-only projection. A LocalRetired record cannot produce a wire value."""
     record.validate()
     require(
         record.phase == "Receipt" and record.activation is not None,
         "terminal receipt required",
     )
     assert record.activation is not None
+    return Receipt(
+        ReceiptTuple(
+            record.peer, record.executor, record.request, record.activation, record.ticket
+        ),
+        record.outcome,
+    )
+
+
+def receipt_value(receipt: Receipt) -> dict[str, str | int]:
+    receipt.validate()
+    key = receipt.tuple
     return {
-        "version": 1,
-        "peer": record.peer,
-        "executor": record.executor.hex(),
-        "request": record.request.hex(),
-        "activation": record.activation.hex(),
-        "ticket": record.ticket,
-        "outcome": record.outcome,
+        "version": receipt.version,
+        "peer": key.peer,
+        "executor": key.executor.hex(),
+        "request": key.request.hex(),
+        "activation": key.activation.hex(),
+        "ticket": key.ticket,
+        "outcome": receipt.outcome,
     }
 
 
-def receipt_bytes(record: Record) -> bytes:
-    raw = json.dumps(receipt_value(record), ensure_ascii=False, separators=(",", ":")).encode()
+def receipt_bytes(receipt: Receipt) -> bytes:
+    raw = json.dumps(receipt_value(receipt), ensure_ascii=False, separators=(",", ":")).encode()
     require(len(raw) <= MAX_RECEIPT, "receipt extent")
     return raw
 
@@ -661,7 +704,7 @@ def _pairs(pairs: list[tuple[str, object]]) -> dict[str, object]:
     return dict(pairs)
 
 
-def read_receipt(raw: bytes, expected: Record, *, unattached: bool = False) -> str:
+def read_receipt(raw: bytes) -> Receipt:
     # A bounded flat object, independently capped below the outer 64-KiB frame.
     require(type(raw) is bytes and 0 < len(raw) <= MAX_RECEIPT, "receipt extent")
     quoted = escaped = False
@@ -723,26 +766,15 @@ def read_receipt(raw: bytes, expected: Record, *, unattached: bool = False) -> s
         type(obj["outcome"]) is str and obj["outcome"] in OUTCOMES[1:],
         "receipt outcome",
     )
-    # Compare semantic fields, never a reserialized caller-provided subset.
-    expected.validate()
-    require(expected.activation is not None, "expected full tuple")
-    assert expected.activation is not None
-    require(
-        (obj["peer"], obj["executor"], obj["request"], obj["activation"], obj["ticket"])
-        == (
-            expected.peer,
-            expected.executor.hex(),
-            expected.request.hex(),
-            expected.activation.hex(),
-            expected.ticket,
+    receipt = Receipt(
+        ReceiptTuple(
+            cast(str, obj["peer"]),
+            bytes.fromhex(cast(str, obj["executor"])),
+            bytes.fromhex(cast(str, obj["request"])),
+            bytes.fromhex(cast(str, obj["activation"])),
+            cast(int, obj["ticket"]),
         ),
-        "receipt tuple",
+        cast(str, obj["outcome"]),
     )
-    if expected.phase == "Receipt":
-        require(obj["outcome"] == expected.outcome, "conflicting immutable receipt")
-    if unattached:
-        require(
-            obj["outcome"] in ("executor-lost", "cancelled", "expiry", "refusal"),
-            "unattached outcome",
-        )
-    return cast(str, obj["outcome"])
+    receipt.validate()
+    return receipt

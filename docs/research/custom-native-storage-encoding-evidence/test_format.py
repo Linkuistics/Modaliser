@@ -18,6 +18,8 @@ from format_model import (
     ApplicationCaptures,
     ApplicationObservation,
     InvalidFormat,
+    Receipt,
+    ReceiptTuple,
     Snapshot,
     create_fixture,
     decode_image,
@@ -26,7 +28,9 @@ from format_model import (
     read_receipt,
     read_store,
     receipt_bytes,
+    receipt_from_record,
 )
+from receiver_model import Companion
 
 
 def refused(action: Callable[[], object]) -> bool:
@@ -487,24 +491,39 @@ def test_live_no_attachment_waiter_is_representable() -> None:
         assert encode_image(decode_image(raw)) == raw
 
 
+def retained_peer(receipt: Receipt) -> Companion:
+    peer = Companion(receipt.tuple.peer)
+    assert peer.begin(receipt.tuple)
+    assert peer.attach(receipt.tuple)
+    assert peer.receive(receipt).status == "fully-retired"
+    return peer
+
+
 def test_retained_receipt_rejects_different_valid_outcome() -> None:
     record = full_snapshot().slots[0]
     assert record is not None
     conflicting = replace(record, outcome="cancelled")
-    raw = receipt_bytes(conflicting)
-    assert refused(lambda: read_receipt(raw, record)), "conflicting valid outcome accepted"
-    with pytest.raises(InvalidFormat, match="^conflicting immutable receipt$"):
-        read_receipt(raw, record)
+    expected = receipt_from_record(record)
+    incoming = read_receipt(receipt_bytes(receipt_from_record(conflicting)))
+    assert incoming != expected
+    peer = retained_peer(expected)
+    reply = peer.receive(incoming)
+    assert reply.status == "refused", "conflicting valid outcome accepted"
+    assert reply.reason == "conflicting immutable receipt"
+    assert peer.history == expected
 
 
 def test_receipt_equality_ignores_member_order_and_whitespace() -> None:
     record = full_snapshot().slots[0]
     assert record is not None
-    obj = json.loads(receipt_bytes(record))
+    obj = json.loads(receipt_bytes(receipt_from_record(record)))
     raw = (" \n" + json.dumps(dict(reversed(list(obj.items()))), indent=2) + "\n ").encode()
-    assert raw != receipt_bytes(record)
-    assert not refused(lambda: read_receipt(raw, record)), "semantic receipt duplicate refused"
-    assert read_receipt(raw, record) == "focus-observed"
+    assert raw != receipt_bytes(receipt_from_record(record))
+    assert not refused(lambda: read_receipt(raw)), "semantic receipt duplicate refused"
+    expected = receipt_from_record(record)
+    assert read_receipt(raw) == expected
+    peer = retained_peer(expected)
+    assert peer.receive(read_receipt(raw)).status == "fully-retired"
 
 
 def full_snapshot() -> Snapshot:
@@ -631,7 +650,7 @@ def test_missing_database_does_not_enroll(tmp_path: Path) -> None:
 def test_receipt_projection_roundtrip_and_expected_tuple() -> None:
     record = full_snapshot().slots[0]
     assert record is not None
-    raw = receipt_bytes(record)
+    raw = receipt_bytes(receipt_from_record(record))
     expected = {
         "version": 1,
         "peer": "/p.sock",
@@ -642,9 +661,27 @@ def test_receipt_projection_roundtrip_and_expected_tuple() -> None:
         "outcome": "focus-observed",
     }
     assert json.loads(raw) == expected
-    assert read_receipt(raw, record) == "focus-observed"
-    assert refused(lambda: read_receipt(raw, replace(record, ticket=18)))
-    assert refused(lambda: read_receipt(raw, record, unattached=True))
+    value = read_receipt(raw)
+    assert value == receipt_from_record(record)
+    peer = Companion(value.tuple.peer)
+    assert peer.begin(replace(value.tuple, ticket=18))
+    assert peer.receive(value).status == "refused"
+    peer = Companion(value.tuple.peer)
+    assert peer.begin(value.tuple)
+    assert peer.retire_unattached(value.tuple)
+    assert peer.receive(value).reason == "unattached outcome"
+
+
+def test_receipt_decoding_needs_no_host_or_receiver_state() -> None:
+    raw = (
+        b'{"version":1,"peer":"/p.sock","executor":"11111111111111111111111111111111",'
+        b'"request":"22222222222222222222222222222222",'
+        b'"activation":"33333333333333333333333333333333",'
+        b'"ticket":17,"outcome":"focus-observed"}'
+    )
+    decoded = read_receipt(raw)
+    assert decoded.outcome == "focus-observed"
+    assert decoded.tuple.ticket == 17
 
 
 @pytest.mark.parametrize(
@@ -671,7 +708,7 @@ def test_receipt_projection_roundtrip_and_expected_tuple() -> None:
 def test_malformed_receipts_refuse(variant: str) -> None:
     record = full_snapshot().slots[0]
     assert record is not None
-    raw = receipt_bytes(record)
+    raw = receipt_bytes(receipt_from_record(record))
     obj = json.loads(raw)
     if variant == "unknown":
         obj["extra"] = 1
@@ -707,14 +744,14 @@ def test_malformed_receipts_refuse(variant: str) -> None:
         obj["peer"] = "/p\nsock"
     if variant not in {"duplicate", "wide", "huge", "utf8", "exponent", "array"}:
         raw = json.dumps(obj, separators=(",", ":")).encode()
-    assert refused(lambda: read_receipt(raw, record)), "malformed receipt accepted"
+    assert refused(lambda: read_receipt(raw)), "malformed receipt accepted"
 
 
 def test_duplicate_receipt_field_is_not_last_wins() -> None:
     record = full_snapshot().slots[0]
     assert record is not None
-    raw = receipt_bytes(record)[:-1] + b',"ticket":17}'
-    assert refused(lambda: read_receipt(raw, record)), "duplicate receipt key accepted"
+    raw = receipt_bytes(receipt_from_record(record))[:-1] + b',"ticket":17}'
+    assert refused(lambda: read_receipt(raw)), "duplicate receipt key accepted"
 
 
 def test_full_capacity_and_largest_process_fields(tmp_path: Path) -> None:
@@ -745,19 +782,31 @@ def test_full_capacity_and_largest_process_fields(tmp_path: Path) -> None:
 def test_native_evidence_stays_local_to_receipt_projection() -> None:
     record = full_snapshot().slots[0]
     assert record is not None
-    raw = receipt_bytes(record)
+    raw = receipt_bytes(receipt_from_record(record))
     changed = replace(record, preparation=replace(record.preparation, state="NotIssued"))
-    assert refused(lambda: receipt_bytes(changed)), "bad native history serialized"
+    assert refused(lambda: receipt_bytes(receipt_from_record(changed))), (
+        "bad native history serialized"
+    )
     assert b"audit" not in raw and b"Accounted" not in raw and b"process" not in raw
 
 
-def test_first_unattached_receipt_checks_full_tuple() -> None:
+def test_local_retirement_cannot_supply_a_wire_receipt() -> None:
     record = decode_image(image_for(literal_record(4, retirement=1, activation=True)))[0]
     assert record is not None
-    terminal = replace(record, phase="Receipt", retirement="NoNativeWork", outcome="executor-lost")
-    assert read_receipt(receipt_bytes(terminal), record, unattached=True) == "executor-lost"
-    altered = replace(terminal, request=b"x" * 16)
-    assert refused(lambda: read_receipt(receipt_bytes(altered), record, unattached=True))
+    with pytest.raises(InvalidFormat, match="terminal receipt required"):
+        receipt_from_record(record)
+
+
+def test_first_unattached_receipt_checks_full_tuple() -> None:
+    key = ReceiptTuple("/p.sock", b"e" * 16, b"r" * 16, b"a" * 16, 17)
+    peer = Companion(key.peer)
+    assert peer.begin(key)
+    assert peer.retire_unattached(key)
+    altered = Receipt(replace(key, request=b"x" * 16), "executor-lost")
+    assert peer.receive(read_receipt(receipt_bytes(altered))).status == "refused"
+    terminal = Receipt(key, "executor-lost")
+    assert peer.receive(read_receipt(receipt_bytes(terminal))).status == "fully-retired"
+    assert peer.history == terminal
 
 
 def test_schema_constraint_change_refuses_even_when_data_conforms(tmp_path: Path) -> None:

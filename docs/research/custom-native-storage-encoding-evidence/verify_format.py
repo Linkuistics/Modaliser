@@ -22,6 +22,8 @@ SUBJECTS = (
     "test_format.py",
     "cache_model.py",
     "test_cache.py",
+    "receiver_model.py",
+    "test_receiver.py",
     "verify_format.py",
     "pyrightconfig.json",
 )
@@ -29,9 +31,19 @@ CONTRACTS = (
     "CONTEXT.md",
     "docs/specs/vscode-native-editor-storage.md",
     "docs/specs/vscode-native-editor-transaction.md",
+    "docs/specs/vscode-window-parts.md",
+    "docs/specs/models/README.md",
     "docs/research/custom-native-storage-encoding.md",
 )
 CASE_NOTES = {
+    "test_first_unattached_receipt_checks_full_tuple": (
+        "Original case identity retained; admission now uses two companion descriptor cells "
+        "and history, with no host LocalRetired stand-in."
+    ),
+    "test_retained_receipt_rejects_different_valid_outcome": (
+        "Original case identity retained; distinct valid values decode, then Companion "
+        "history refuses the conflict with its exact receiver reason."
+    ),
     "test_successor_retains_cached_provenance_but_no_live_cache[Absent]": (
         "Legacy ID: before deferred publication the image is Full Absent/Absent; "
         "this checks successor retirement without inventing Cached provenance. "
@@ -39,6 +51,10 @@ CASE_NOTES = {
     ),
 }
 CONTROL_NOTES = {
+    "ignore-retained-outcome": (
+        "Original control identity retained; the immutable comparison now belongs to "
+        "receiver_model.py, independently of codec value/domain validation."
+    ),
     "uncertainty-keeps-live-cache": (
         "Legacy ID: removing the uncertainty cancellation tests sticky initiation "
         "fencing. Established cache retention is required, not the defect killed."
@@ -156,20 +172,14 @@ MUTATIONS: tuple[Mutation, ...] = (
         ),
     ),
     (
-        "ignore-retained-outcome",
-        "test_retained_receipt_rejects_different_valid_outcome",
-        "conflicting valid outcome accepted",
-        (('obj["outcome"] == expected.outcome', "True"),),
-    ),
-    (
         "compare-receipt-bytes",
         "test_receipt_equality_ignores_member_order_and_whitespace",
         "semantic receipt duplicate refused",
         (
             (
-                "expected.validate()",
-                "expected.validate()\n    require(raw == receipt_bytes(expected), "
-                '"mutant byte equality")',
+                "receipt.validate()\n    return receipt",
+                "receipt.validate()\n    require(raw == receipt_bytes(receipt), "
+                '"mutant byte equality")\n    return receipt',
             ),
         ),
     ),
@@ -431,6 +441,112 @@ CACHE_MUTATIONS: tuple[Mutation, ...] = (
 )
 
 
+RECEIVER_FORMAT_MUTATIONS: tuple[Mutation, ...] = (
+    (
+        "ignore-retained-outcome",
+        "test_retained_receipt_rejects_different_valid_outcome",
+        "conflicting valid outcome accepted",
+        (("if receipt != retained:", "if False:"),),
+    ),
+)
+RECEIVER_MUTATIONS: tuple[Mutation, ...] = (
+    (
+        "accept-first-unattached-success",
+        "test_value_domain_does_not_decide_first_unattached_admission[focus-observed]",
+        "invalid first unattached outcome accepted",
+        (
+            (
+                "elif cell.retired and receipt.outcome not in (",
+                "elif False and receipt.outcome not in (",
+            ),
+        ),
+    ),
+    (
+        "accept-absent-descriptor",
+        "test_absent_descriptor_cannot_create_history",
+        "absent descriptor accepted",
+        (
+            (
+                'return Reply("refused", key, "descriptor absent")',
+                'return Reply("fully-retired", key)',
+            ),
+        ),
+    ),
+    (
+        "compare-only-opening-ticket",
+        "test_every_original_tuple_field_is_required[False-executor]",
+        "incomplete tuple comparison accepted",
+        (("cell.tuple == key", "cell.tuple.ticket == key.ticket"),),
+    ),
+    (
+        "unknown-receipt-cancels-successor",
+        "test_evicted_receipt_cannot_change_successor",
+        "unknown receipt changed successor",
+        (
+            (
+                'return Reply("refused", key, "descriptor absent")',
+                "successor = self.cells[0]\n"
+                "                if successor is not None:\n"
+                "                    self._put(0, replace(successor, cancelled=True))\n"
+                '                return Reply("refused", key, "descriptor absent")',
+            ),
+        ),
+    ),
+    (
+        "receipt-completes-command",
+        "test_receipt_acceptance_does_not_settle_pending_command",
+        "receipt settled a pending command",
+        (
+            (
+                "if self.pending_command == key:",
+                "self.pending_command = None\n        if self.pending_command == key:",
+            ),
+        ),
+    ),
+    (
+        "ignore-draining-outcome",
+        "test_draining_receipt_is_immutable_and_duplicate_is_idempotent",
+        "draining immutable outcome replaced",
+        (("if receipt != cell.receipt:", "if False:"),),
+    ),
+    (
+        "late-drain-overwrites-history",
+        "test_late_old_drain_keeps_newer_receipt_history",
+        "late old completion replaced newer history",
+        (("self.history is None or receipt.tuple.ticket > self.history.tuple.ticket", "True"),),
+    ),
+    (
+        "ignore-retained-descriptors",
+        "test_retained_capacity_guard_from_fixed_receiver_state",
+        "retained cells dropped for new capacity",
+        (("or cell.tuple in retained", "or False"),),
+    ),
+    (
+        "capacity-refusal-evicts-history",
+        "test_retained_descriptors_exhaust_capacity_without_evicting_history",
+        "capacity refusal evicted history",
+        (
+            (
+                "if None not in staged:\n            return False",
+                "if None not in staged:\n            self.history = None\n            return False",
+            ),
+        ),
+    ),
+    (
+        "stale-begin-applies-retention",
+        "test_stale_begin_cannot_apply_retention",
+        "stale begin changed retention",
+        (("key.ticket <= self.last_begin", "False"),),
+    ),
+    (
+        "foreign-dialog-tuple",
+        "test_old_dialog_cannot_deliver_a_successor_receipt",
+        "foreign dialog tuple accepted",
+        (("dialog is not None and dialog != key", "False"),),
+    ),
+)
+
+
 def inventory(root: Path) -> dict[str, str]:
     return {name: hashlib.sha256((root / name).read_bytes()).hexdigest() for name in SUBJECTS}
 
@@ -526,17 +642,27 @@ def verify() -> None:
                 "stderr": result.stderr,
             }
         )
-    collected = run(ROOT, ["--collect-only", "-q", "test_format.py", "test_cache.py"])
+    collected = run(
+        ROOT, ["--collect-only", "-q", "test_format.py", "test_cache.py", "test_receiver.py"]
+    )
     if collected.returncode != 0:
         raise RuntimeError(collected.stdout + collected.stderr)
     expected = sorted(
         line.split("::", 1)[1]
         for line in collected.stdout.splitlines()
-        if line.startswith(("test_format.py::", "test_cache.py::"))
+        if line.startswith(("test_format.py::", "test_cache.py::", "test_receiver.py::"))
     )
     if not set(CASE_NOTES).issubset(expected):
         raise RuntimeError("annotated case disappeared")
-    mutation_names = {name for name, *_ in (*MUTATIONS, *CACHE_MUTATIONS)}
+    mutation_names = {
+        name
+        for name, *_ in (
+            *MUTATIONS,
+            *CACHE_MUTATIONS,
+            *RECEIVER_MUTATIONS,
+            *RECEIVER_FORMAT_MUTATIONS,
+        )
+    }
     if not set(CONTROL_NOTES).issubset(mutation_names):
         raise RuntimeError("annotated control disappeared")
     controls: list[dict[str, str | int | bool]] = []
@@ -544,7 +670,14 @@ def verify() -> None:
         scratch = Path(temporary)
         baseline_xml = scratch / "baseline.xml"
         baseline = run(
-            ROOT, ["-q", "test_format.py", "test_cache.py", f"--junitxml={baseline_xml}"]
+            ROOT,
+            [
+                "-q",
+                "test_format.py",
+                "test_cache.py",
+                "test_receiver.py",
+                f"--junitxml={baseline_xml}",
+            ],
         )
         if baseline.returncode != 0:
             raise RuntimeError(baseline.stdout + baseline.stderr)
@@ -553,13 +686,24 @@ def verify() -> None:
             case.find("failure") is not None for case in cases
         ):
             raise RuntimeError("baseline does not cover every collected case")
-        all_mutations = [
-            ("format_model.py", "test_format.py", name, case, marker, substitutions)
-            for name, case, marker, substitutions in MUTATIONS
-        ] + [
-            ("cache_model.py", "test_cache.py", name, case, marker, substitutions)
-            for name, case, marker, substitutions in CACHE_MUTATIONS
-        ]
+        all_mutations = (
+            [
+                ("format_model.py", "test_format.py", name, case, marker, substitutions)
+                for name, case, marker, substitutions in MUTATIONS
+            ]
+            + [
+                ("cache_model.py", "test_cache.py", name, case, marker, substitutions)
+                for name, case, marker, substitutions in CACHE_MUTATIONS
+            ]
+            + [
+                ("receiver_model.py", "test_format.py", name, case, marker, substitutions)
+                for name, case, marker, substitutions in RECEIVER_FORMAT_MUTATIONS
+            ]
+            + [
+                ("receiver_model.py", "test_receiver.py", name, case, marker, substitutions)
+                for name, case, marker, substitutions in RECEIVER_MUTATIONS
+            ]
+        )
         for source_file, test_file, name, case_name, marker, substitutions in all_mutations:
             source = (ROOT / source_file).read_text()
             tests = (ROOT / test_file).read_text()
@@ -649,13 +793,16 @@ def verify() -> None:
         "controls": controls,
         "quality_checks": quality,
         "scope": "Fixed encoding, bounded abstract application capture, deterministic cache/"
-        "commit/recovery traces and temporary SQLite format validation. Cache traces use "
+        "commit/recovery traces, a two-descriptor/one-history companion receiver and temporary "
+        "SQLite format validation. Receiver inputs assume assigned stream-bound tickets, "
+        "truthful serialized snapshots and joined unattached-stream closes; actual promises, "
+        "wire delivery and full host/receiver composition are not exercised. Cache traces use "
         "atomic before/after images through the codec, independent simulated native debt, "
         "truthful certificates and resolved seal/exclusion/join inputs; they are not SQLite "
         "fault injection or exhaustive exploration. Process-owned allocator lifetime is assumed; "
         "retained-side "
         "observation flag changes are unmodeled. No AppKit capture/equality observation, "
-        "companion receiver, peak journal/"
+        "runtime companion adapter, peak journal/"
         "allocator bound, hot-journal fault injection, production codec, enrollment, path lease, "
         "cross-boot discharge, native certificate or GUI acceptance.",
     }

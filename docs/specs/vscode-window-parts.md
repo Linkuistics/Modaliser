@@ -339,6 +339,11 @@ The [fixed storage format](vscode-native-editor-storage.md#fixed-format) now has
 separate codec and temporary-file validation controls. Its evidence tags grant
 no native completion or enrollment authority, and peak journal/allocation
 bounds remain unresolved before the format can be published.
+Receipt decoding now yields a typed value independently of host phase; a separate
+two-descriptor/one-history companion fixture exercises admission and command
+ownership. First receipts and late command drains preserve newer ticketed
+history. The completed application/cache/receipt semantics still require review;
+these bounded controls do not establish the actual companion or native handoff.
 Routine boot rollover remains an explicit startup prerequisite, distinct from
 damaged-store repair; even an empty earlier-boot store is refused by the current
 experiment. Previous-boot receipts still need justified discharge.

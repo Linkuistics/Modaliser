@@ -10,9 +10,10 @@ The fixed encoding represents cached preparation separately from invocation-owne
 writes. The format-4 candidate defers Cached publication to focus Arm or terminal
 retirement, retains established reuse across initiation fencing, and preserves a
 live owner's historical positive focus result through receipt storage failure.
-Its coupled policy and transition design requires review before consumption.
-Receipt validation still borrows host phases for companion state and needs its
-own semantics reconciliation before allocation or publication consumes the format.
+Its application, cache and receipt semantics require review as a complete set
+before allocation or publication consumes the format. Receipt decoding returns
+a typed value independently of host phase; companion admission uses its own
+bounded descriptors and history under the transaction's receiver contract.
 The [encoding evidence](../research/custom-native-storage-encoding.md#remaining-boundary)
 records the scope; codec acceptance is not a complete transaction representation.
 
@@ -390,11 +391,25 @@ booleans and fractional/exponent JSON numbers. Object member order and insignifi
 whitespace are immaterial. Replay encodes the retained fields in the order above,
 with compact separators and literal UTF-8. Receipt equality compares the entire
 typed value, including outcome; it does not compare a caller-selected subset or
-require identical JSON whitespace. A receiver's expected complete tuple is
-mandatory. Admissibility belongs to the transaction's receiver table, including
-the first-receipt rule for an unattached-retired descriptor. The experimental
-reader still borrows a host Record and phase for that companion state; this is
-an unresolved seam, not permission for a host LocalRetired record to emit a receipt.
+require identical JSON whitespace.
+
+The codec returns an immutable **Receipt** containing a complete **ReceiptTuple**
+(peer, original executor, request, activation and opening ticket), outcome and
+version. Decode takes only bounded bytes; encode takes only a validated Receipt.
+Neither operation takes an expected host record, attachment flag, descriptor or
+history cell. Decoding every defined outcome establishes value validity only.
+The host's separate projection requires a valid durable Receipt-phase record;
+Partial, Full, Armed and LocalRetired are not sources of a wire receipt.
+
+Admissibility belongs solely to the transaction's
+[receiver table](vscode-native-editor-transaction.md#dialog-and-recovery-surface).
+Its expected complete tuple and any previously accepted immutable value come
+from companion-owned state. Passing a host phase into the decoder would couple
+two different owners and duplicate that policy. Returning a generic JSON mapping
+would instead repeat domain checks and equality rules in every consumer. Closed
+values plus an explicit host projection keep those checks local without granting
+receipt admission or native authority to valid bytes. Format 4 and receipt
+version 1 retain their encodings; this interface split requires no migration.
 
 ### Decode and allocation order
 
@@ -792,10 +807,21 @@ EXTRA/fullfsync. This is lock/lifetime evidence, not a durability measurement or
 a tested Modaliser adapter. A successful close still needs the host-owned
 worker/callback fence before resolution can publish.
 
-The existing admission/receiver abstraction retains its atomic-commit premise.
-It is rerun unchanged; it is neither composed with the storage experiment nor
+The admission/receiver abstraction retains its atomic-commit premise and now
+checks ticket-ordered history on first receipt as well as late command drain.
+It is neither composed with the storage experiment nor
 evidence of disk durability. Concrete storage tests add physical slot reuse,
 two-peer provisional admission and before/after-image interruption checks.
+
+The [typed receiver experiment](../research/custom-native-storage-encoding.md#companion-receiver-model)
+uses the receipt codec with two companion descriptor cells, one history cell
+and an independently pending command. It exercises complete-tuple correlation,
+semantic duplicates, immutable conflicts, first unattached receipts, retained
+capacity refusal and successor isolation. It assumes the transaction's truthful
+snapshot, stream identity and close/join premises; it does not test actual
+callback delivery or provide a host record as receiver evidence. Allocation must
+still price these bounded values, the in-flight decoded receipt and all storage
+image pairs; the fixture's cell count is not a byte-allocation measurement.
 
 The [cache transition experiment](../research/custom-native-storage-encoding.md#cache-transition-model)
 adds deterministic ownership traces over the fixed-image codec, with an

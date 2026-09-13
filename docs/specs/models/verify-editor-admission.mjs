@@ -128,6 +128,12 @@ const mutations = [
     "lateOldDrainCannotEvictNewReceiptTest"
   ],
   [
+    "late-first-receipt-overwrites-history",
+    "val remember = not(drain) and k > x.history",
+    "val remember = not(drain)",
+    "lateFirstReceiptCannotEvictNewReceiptTest"
+  ],
+  [
     "retire-over-pending-bind",
     "x.alive and idle(x) and j.held and j.stopped and j.joined and",
     "x.alive and j.held and j.stopped and j.joined and",

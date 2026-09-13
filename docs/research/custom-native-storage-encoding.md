@@ -43,8 +43,8 @@ an independent ownership abstraction using symbolic identities, JSON and opaque
 detail. Its large fixture is useful for transaction spill controls. That
 fixture is neither this schema nor an earlier deployed format. Its retained
 report and executable subjects are unchanged; it was not rerun for this new
-codec. No Quint ownership transition changed. In particular, the candidate
-tags do not discharge any model's assumed native witness.
+codec. Receiver history ordering is contested separately in the admission model;
+the candidate tags do not discharge any model's assumed native witness.
 
 Graph project discovery and coverage could not start because the CLI reported
 an active incompatible generation. No project, generation, pagination or
@@ -171,9 +171,10 @@ and hit refusal, costing two requests and twelve commits. The transaction's
 Alternatives section compares this next-selection escape with same-invocation
 cold fallback; those fallback costs are derived, not an executed runtime.
 
-The retained admission/receiver and SQLite resolution models are unchanged;
-their reports are not rerun or credited as cache evidence. Same-boot freshness,
-exclusion, writer join and resolved seal success remain supplied premises.
+The cache traces do not import the admission/receiver or SQLite resolution models.
+The receiver's history change and separate Quint verification are described below;
+neither is credited as cache evidence. SQLite resolution subjects remain unchanged.
+Same-boot freshness, exclusion, writer join and resolved seal success remain supplied premises.
 
 | Trace family | Observable discriminator |
 |---|---|
@@ -220,8 +221,71 @@ crash into a cache transition, implement repeated
 uncertain seals, or establish fresh AppKit observations, native completion,
 process exclusion, power-loss durability or keyboard delivery. It does not
 measure preparation-loss frequency. Repeated/cold-tree cost, interruption,
-persistence and actual completion still need runtime controls. The receiver,
-read validation and allocation producers retain their separate requirements.
+persistence and actual completion still need runtime controls. Read validation,
+allocation and the actual companion retain their separate requirements.
+
+## Companion receiver model
+
+The [receiver model](custom-native-storage-encoding-evidence/receiver_model.py)
+and [receiver traces](custom-native-storage-encoding-evidence/test_receiver.py)
+exercise the [transaction receiver table](../specs/vscode-native-editor-transaction.md#dialog-and-recovery-surface).
+The codec now returns an immutable Receipt with a complete ReceiptTuple, version
+and outcome. Its byte decoder takes no host Record, expected tuple or attachment
+flag. Encoding takes that typed value. The separate host projection still
+requires a valid durable Receipt-phase record; a LocalRetired record cannot
+produce a wire receipt. The seven-field JSON bytes, format-4 store and digest
+domain are unchanged.
+
+The chosen interface keeps domain validation and semantic equality inside the
+codec and admission inside the companion. Passing receiver state into parsing
+would duplicate the transaction policy and couple unrelated owners. A generic
+mapping would repeat type/domain/equality checks in consumers. The explicit
+host projection makes the conversion visible without giving storage a receiver
+policy. This is a reversible candidate interface, with no new ADR or production
+adapter.
+
+Companion contains exactly two optional Descriptor cells and one optional
+Receipt history cell. Each descriptor owns its complete tuple, attachment and
+retirement state, cancellation and any accepted receipt. A separate scalar
+holds the original pending command key. Receipt acceptance can set cancellation
+and retain the receipt, but cannot clear that command. Only its exact settlement
+event can release it. Six permutations of receipt arrival, command settlement
+and a later waiter begin check both retained ownership and successor isolation.
+These are deterministic finite traces, not exhaustive schedule exploration.
+
+| Receiver case | Discriminator |
+|---|---|
+| Domain versus admission | All six defined outcomes decode without a receiver. A first unattached-retired receiver accepts only its table's four no-effect outcomes; focus-observed and native-error refuse without mutation. Assigned live tuples follow their separate row, with truthful host outcomes assumed. |
+| Identical and conflicting values | Reordered/whitespace-padded JSON equals the entire retained typed receipt. Every defined retained outcome can be replayed. A different valid outcome refuses in both history and a command-draining descriptor, preserving the original value and precise refusal reason. |
+| Complete original tuple | Peer, executor, request, activation and opening ticket each have a changed-field refusal against descriptor and history. A live dialog has its own independently supplied tuple. |
+| Absent or successor state | An unknown receipt cannot create history. Permitted eviction makes a late old receipt refuse without changing the newer descriptor or command. A fresh replacement peer starts empty; rewriting the old peer address still cannot find the original tuple. |
+| Bounded retention | Two retained descriptors refuse another begin without evicting even an unnamed history cell. A valid omitting snapshot can reclaim an inert cell; attached/command-owned cells remain. Unknown, duplicate, foreign, overlong and stale snapshots refuse before mutation. |
+| History ordering | Late command completion and a first older receipt consume their own descriptor while retaining a newer receipt. A subsequent absent old replay refuses. Complete-tuple ownership and ticket ordering remain separate comparisons. |
+
+The first-old-receipt case exposed a gap in the earlier Quint receive transition.
+Its ordinary prelude locally retires an old unattached host opening, promotes
+the waiter, then stores and accepts the waiter's receipt. The companion still
+holds the original inert descriptor. Injecting a first domain-valid old receipt
+then overwrote the newer unacknowledged history. The initial final expectation
+failed; retaining the newer ticket makes it pass. The host's LocalRetired record
+cannot actually emit that input: this contests the receiver against an injected
+value, rather than creating another legal host receipt path. The separate
+[admission report](../specs/models/editor-admission-verification.json) retains all
+earlier traces and controls, adds the named trace and its restoring mutation,
+and repeats the two bounded simulations. A verbose trace diagnostic hit a Quint
+recorder assertion and supplies no evidence; ordinary test output and the frozen
+verifier supply the reported results.
+
+The fixture assumes an already assigned, stream-bound opening ticket/tuple and
+a truthful complete retained snapshot serialized with host storage and send
+fences. Evicted unattached streams have already joined; the model has no socket,
+timer or subscription and does not count real streams. It checks receiver cell
+capacity separately from the earlier abstraction's stream bound. A command
+settlement is an injected event, not a measured VSCode promise. No host phase,
+native evidence or durable image enters receiver admission. Inbound byte bounds
+precede decoding, but these cell counts do not price total allocations. The
+application/caching, SQLite resolution and admission models remain separate
+instruments; no composed production store/worker or native effect is established.
 
 ## Reproduce and evidence
 
@@ -235,15 +299,15 @@ python3 docs/research/custom-native-storage-encoding-evidence/verify_format.py
 The [verifier](custom-native-storage-encoding-evidence/verify_format.py) records
 the exact Python and linked SQLite identities in its
 [report](custom-native-storage-encoding-evidence/verification.json). It hashes
-the six executable/configuration subjects before/after the run and
-each private mutant. It also freezes the two specs, glossary and this research
-note, retaining their before/after digests in the report. It independently collects the case inventory, requires
+the eight executable/configuration subjects before/after the run and
+each private mutant. It also freezes the storage, transaction and window-parts specs, glossary,
+model README and this research note, retaining their before/after digests in the report. It independently collects the case inventory, requires
 every collected case to pass without skips/setup errors, and accepts a mutation
 only at its named case, message and source assertion line. Wrong-line and
 wrong-message probes must fail to match; a unit control also rejects a different
 case and setup error. Mutants run only their named case, not the entire suite.
 
-The completed run passes 282 cases and kills forty-five mutations at their intended
+The completed run passes 353 cases and kills fifty-six mutations at their intended
 assertions. The measured Python-linked SQLite build is separate from Apple's
 library characterized by the [native join controls](custom-native-storage-join.md).
 Ruff checks and formatting at 100 columns and strict Pyright also pass; the
@@ -309,6 +373,19 @@ policy meanings are explicit:
 These preserve the original safety obligations while replacing the separate
 publication and blanket cache-clearing policy. Named case/control comparison
 uses the preceding committed report; equal totals alone would not establish it.
+The receiver update retains all earlier case/control identities. The immutable
+conflict case now tests Companion history, and the first-unattached case builds
+an actual companion descriptor rather than borrowing LocalRetired. Their report
+annotations state that changed seam. Eleven new private receiver mutations
+contest first-outcome admission, absent/foreign tuple acceptance, successor
+mutation, manufactured command settlement, draining conflicts, history ordering,
+retained capacity, atomic refusal and stale opening tickets. The existing
+byte-equality mutation remains a codec control; no receiver policy returns to it.
+The capacity mutation initially corrupted its own setup, so an unknown-retains
+refusal masked the intended capacity failure and a later assertion failed
+instead. The verifier rejected that attribution. Its isolated control now starts
+from the same explicitly stated two-descriptor/one-history state; the unmutated
+transition trace still establishes that state independently.
 
 The codec's schema control runs against conforming data, and the page control
 runs against an intact wrong-format database. Neither earns its result from a
@@ -329,11 +406,11 @@ witness. Reuse survives cancellation/storage interruption but is invalidated by
 capture change, disposal and hit/marker absence. Simulated request/commit counts
 supply no native latency, preparation-loss frequency or persistence measurement.
 
-The receipt experiment still borrows a host Record/phase to represent a companion
-receiver; only the transaction receiver table defines admissibility. The receiver
-design must reconcile that remaining seam before allocation consumes the complete
-semantics subtree. The codec and scripted cache paths do not establish that
-every transaction path is representable.
+The receipt codec and companion fixture now have separate typed inputs. Admission
+is specified only by the transaction table; the fixture supplies no host phase as
+a receiver. The complete application/cache/receipt candidate still requires its
+review before read validation or allocation consumes it. The separate instruments
+do not establish that every transaction path is representable or correctly composed.
 
 The reader's second page_size observation is not a measured post-recovery check.
 Recovery-trigger ordering needs a hot-journal instrument before downstream use.
@@ -348,7 +425,7 @@ The hashed field-case IDs identify exact fixture bytes, not semantic field names
 General refusal cases establish rejection, not which individual guard caused it;
 two Armed cells, for example, fail the preparation prerequisite first. Only the
 named mutation controls establish their recorded assertion attribution (and the
-new valid-outcome conflict control checks its specific refusal reason). This is
+valid-outcome conflict control checks its specific receiver refusal reason). This is
 a visible limitation of the bounded fixture suite, not exhaustive branch or
 state enumeration. LocalRetired LiveNoAttachment now has explicit accepted
 Waiter controls both with and without learned activation.
