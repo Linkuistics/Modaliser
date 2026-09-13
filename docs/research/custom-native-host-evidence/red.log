@@ -1,0 +1,31 @@
+Test Suite 'Selected tests' started at 2026-09-13 22:00:54.809.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-13 22:00:54.810.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-13 22:00:54.810.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-13 22:00:54.810.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Native host admission experiment" started.
+􀟈  Test schemeAdmissionPrecedesQueuedWork() started.
+2026-09-13 22:00:55.448 swiftpm-testing-helper[72170:1117947591] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􀢄  Test schemeAdmissionPrecedesQueuedWork() recorded an issue at K125HostAdmissionTests.swift:100:9: Expectation failed: (jobs.count → 0) == 1
+􀄵  admission schedules the active worker synchronously
+􀢄  Test schemeAdmissionPrecedesQueuedWork() recorded an issue at K125HostAdmissionTests.swift:110:9: Expectation failed: (jobs.count → 0) == 1
+􀄵  waiting rows allocate no queued worker
+􀢄  Test schemeAdmissionPrecedesQueuedWork() recorded an issue at K125HostAdmissionTests.swift:114:9: Expectation failed: (jobs.count → 0) == 1
+􀢄  Test schemeAdmissionPrecedesQueuedWork() recorded an issue at K125HostAdmissionTests.swift:116:24: Expectation failed: (calls.read() → []).first → nil → nil
+􀢄  Test schemeAdmissionPrecedesQueuedWork() failed after 0.872 seconds with 4 issues.
+􀄵  // Break: queue admission itself, launch every row, or re-read the pointer.
+􀢄  Suite "Native host admission experiment" failed after 0.872 seconds with 4 issues.
+􀢄  Test run with 1 test in 1 suite failed after 0.872 seconds with 4 issues.
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Compiling ModaliserTests K125HostAdmissionTests.swift
+[4/6] Emitting module ModaliserTests
+[5/6] Compiling ModaliserTests K125HostAdmission.swift
+[5/7] Write Objects.LinkFileList
+[6/7] Linking ModaliserPackageTests
+Build complete! (5.44s)

@@ -1,0 +1,30 @@
+Test Suite 'Selected tests' started at 2026-09-13 22:00:03.103.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-13 22:00:03.105.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-13 22:00:03.105.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-13 22:00:03.105.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Native host admission experiment" started.
+􀟈  Test reentrantCancellationKeepsTheNewestSelection() started.
+􁁛  Test reentrantCancellationKeepsTheNewestSelection() passed after 0.001 seconds.
+􀟈  Test nativeReturnOutlivesRunnerReturn() started.
+􀢄  Test nativeReturnOutlivesRunnerReturn() recorded an issue at K125HostAdmissionTests.swift:173:9: Expectation failed: (cancellations.read() → 0) == 1
+􀄵  cancellation stays live after runner return
+􀢄  Test nativeReturnOutlivesRunnerReturn() recorded an issue at K125HostAdmissionTests.swift:179:9: Expectation failed: (outcomes.read() → [ModaliserTests.HostAdmission.Outcome.returned]) == ([.cancelled] → [ModaliserTests.HostAdmission.Outcome.cancelled])
+􀅺  inserted [ModaliserTests.HostAdmission.Outcome.returned], removed [ModaliserTests.HostAdmission.Outcome.cancelled]
+􀢄  Test nativeReturnOutlivesRunnerReturn() failed after 0.001 seconds with 2 issues.
+􀄵  // Break: retire on runner return, or drop cancellation when scope closes.
+􀢄  Suite "Native host admission experiment" failed after 0.001 seconds with 2 issues.
+􀢄  Test run with 2 tests in 1 suite failed after 0.001 seconds with 2 issues.
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Emitting module ModaliserTests
+[4/6] Compiling ModaliserTests K125HostAdmission.swift
+[5/6] Compiling ModaliserTests K125HostAdmissionTests.swift
+[5/7] Write Objects.LinkFileList
+[6/7] Linking ModaliserPackageTests
+Build complete! (5.28s)

@@ -1,0 +1,29 @@
+Test Suite 'Selected tests' started at 2026-09-13 22:00:15.684.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-13 22:00:15.686.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-13 22:00:15.686.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-13 22:00:15.686.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Native host admission experiment" started.
+􀟈  Test focusLossCancelsWaitingFromAdmission() started.
+􁁛  Test focusLossCancelsWaitingFromAdmission() passed after 0.001 seconds.
+􀟈  Test focusCallEntersSynchronouslyAndFailsOnce() started.
+􀢄  Test focusCallEntersSynchronouslyAndFailsOnce() recorded an issue at K125HostAdmissionTests.swift:235:9: Issue recorded
+􀄵  second native call entered
+􀢄  Test focusCallEntersSynchronouslyAndFailsOnce() recorded an issue at K125HostAdmissionTests.swift:235:9: Expectation failed: (first.scope.focus { Issue.record("second native call entered") } → .returned) == .refused
+􀢄  Test focusCallEntersSynchronouslyAndFailsOnce() failed after 0.001 seconds with 2 issues.
+􀄵  // Break: queue call entry after the claim, permit duplicate focus, or lose errors.
+􀢄  Suite "Native host admission experiment" failed after 0.001 seconds with 2 issues.
+􀢄  Test run with 2 tests in 1 suite failed after 0.001 seconds with 2 issues.
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Emitting module ModaliserTests
+[4/6] Compiling ModaliserTests K125HostAdmissionTests.swift
+[5/6] Compiling ModaliserTests K125HostAdmission.swift
+[5/7] Write Objects.LinkFileList
+[6/7] Linking ModaliserPackageTests
+Build complete! (5.29s)

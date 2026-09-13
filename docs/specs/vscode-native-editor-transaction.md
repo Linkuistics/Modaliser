@@ -12,8 +12,11 @@ candidate handoff. An [inert host contract](../research/custom-native-issuance-c
 exercises ordered admission and local dispatch cancellation. A
 [socket carrier experiment](../research/custom-native-live-completion.md) now
 connects it to the companion activation adapter and obtains actual task return
-after connection loss, with native effects supplied through inert seams.
-Actual Modaliser/native integration and the wider binding matrix remain
+after connection loss, with native effects supplied through inert seams. A
+[native host-port experiment](../research/custom-native-host-admission.md)
+exercises synchronous admission through the actual Scheme editor-row operation
+and a Swift owner, with controlled worker, native-call and focus-event adapters.
+Live Modaliser/native integration and the wider binding matrix remain
 prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -76,9 +79,21 @@ Each invocation retains its originating peer/token and distinct local identity,
 even when the same row is selected again. The companion keeps the saved selector.
 Attach focus-loss cancellation when the selection is admitted, including while
 waiting; focus gain does not revive cancelled work. Dispose subscriptions and
-callbacks when their tickets are displaced or complete. The host prototype now
-composes with a real local socket carrier and the companion activation adapter;
-the actual Modaliser host wiring and native focus subscriptions remain unbuilt.
+callbacks when their tickets are displaced or complete. The Node host prototype
+composes with a real local socket carrier and the companion activation adapter.
+The Swift port separately exercises the actual Scheme notification entry;
+connecting it to the live carrier and native focus subscriptions remains unbuilt.
+
+Use a synchronous native entry for ownership and enqueue only the active worker.
+The state mutex protects short in-memory transitions; callbacks and blocking
+work run outside it. Synchronous cancellation/result callbacks on the admission
+path still inherit the Scheme evaluation fence. They and their capture cleanup
+must perform only bounded in-memory work, deferring socket work, native I/O and
+feedback. Moving a callback outside the owner mutex does not move it outside the
+engine fence.
+The live focus-event source must cover admission onward, including waiting and
+same-application window changes; injected focus-loss tests establish consumption
+only, not that native event source.
 
 ### Native dispatch and cancellation
 

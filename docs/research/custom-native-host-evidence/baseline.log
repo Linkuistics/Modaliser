@@ -1,0 +1,54 @@
+Test Suite 'Selected tests' started at 2026-09-13 21:59:40.999.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-13 21:59:41.001.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-13 21:59:41.001.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-13 21:59:41.001.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Native host admission experiment" started.
+􀟈  Test schemeAdmissionPrecedesQueuedWork() started.
+2026-09-13 21:59:41.672 swiftpm-testing-helper[70008:1117939067] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test schemeAdmissionPrecedesQueuedWork() passed after 0.901 seconds.
+􀟈  Test reentrantCancellationKeepsTheNewestSelection() started.
+􁁛  Test reentrantCancellationKeepsTheNewestSelection() passed after 0.001 seconds.
+􀟈  Test nativeReturnOutlivesRunnerReturn() started.
+􁁛  Test nativeReturnOutlivesRunnerReturn() passed after 0.001 seconds.
+􀟈  Test focusLossCancelsWaitingFromAdmission() started.
+􁁛  Test focusLossCancelsWaitingFromAdmission() passed after 0.001 seconds.
+􀟈  Test focusCallEntersSynchronouslyAndFailsOnce() started.
+􁁛  Test focusCallEntersSynchronouslyAndFailsOnce() passed after 0.001 seconds.
+􀟈  Test disposalRetainsEnteredNativeWork() started.
+􁁛  Test disposalRetainsEnteredNativeWork() passed after 0.001 seconds.
+􀟈  Test blockingWorkerLeavesSchemeAndAdmissionAvailable() started.
+2026-09-13 21:59:42.255 swiftpm-testing-helper[70008:1117939067] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test blockingWorkerLeavesSchemeAndAdmissionAvailable() passed after 0.579 seconds.
+􀟈  Test cancellationSignalInheritsTheSchemeFence() started.
+2026-09-13 21:59:42.832 swiftpm-testing-helper[70008:1117939069] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test cancellationSignalInheritsTheSchemeFence() passed after 0.577 seconds.
+􀟈  Test cancellationCaptureLivesUntilNativeRetirement() started.
+􁁛  Test cancellationCaptureLivesUntilNativeRetirement() passed after 0.001 seconds.
+􀟈  Test repeatedRowHasANewLifetime() started.
+􁁛  Test repeatedRowHasANewLifetime() passed after 0.001 seconds.
+􁁛  Suite "Native host admission experiment" passed after 2.060 seconds.
+􁁛  Test run with 10 tests in 1 suite passed after 2.060 seconds.
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Emitting module ModaliserTests
+[4/6] Compiling ModaliserTests K125HostAdmissionTests.swift
+[5/6] Compiling ModaliserTests K125HostAdmission.swift
+[6/16] Compiling ModaliserTests ModaliserConfigurationLibraryTests.swift
+[7/16] Compiling ModaliserTests ListCursorLibraryTests.swift
+[8/16] Compiling ModaliserTests ModaliserAppsVscodeTransportTests.swift
+[9/16] Compiling ModaliserTests ContextMapActivationTests.swift
+[10/16] Compiling ModaliserTests JumpLabelsLibraryTests.swift
+[11/16] Compiling ModaliserTests ModaliserHandoffLibraryTests.swift
+[12/16] Compiling ModaliserTests ConfigurationLoweringTests.swift
+[13/16] Compiling ModaliserTests LibraryFragmentsTests.swift
+[14/16] Compiling ModaliserTests ModaliserAppsVscodePartPanelsTests.swift
+[15/16] Compiling ModaliserTests ModaliserAppsVscodeLibraryTests.swift
+[15/17] Write Objects.LinkFileList
+[16/17] Linking ModaliserPackageTests
+Build complete! (7.56s)

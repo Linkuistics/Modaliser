@@ -1,0 +1,29 @@
+Test Suite 'Selected tests' started at 2026-09-13 22:00:28.533.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-13 22:00:28.534.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-13 22:00:28.534.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-13 22:00:28.534.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Native host admission experiment" started.
+􀟈  Test focusCallEntersSynchronouslyAndFailsOnce() started.
+􁁛  Test focusCallEntersSynchronouslyAndFailsOnce() passed after 0.001 seconds.
+􀟈  Test cancellationCaptureLivesUntilNativeRetirement() started.
+􀢄  Test cancellationCaptureLivesUntilNativeRetirement() recorded an issue at K125HostAdmissionTests.swift:369:9: Expectation failed: (retained.value → ModaliserTests.NativeHostAdmissionTests.(unknown context at $10b80142c).(unknown context at $10b801438).Capture) == nil
+􀄵  full retirement releases the cancellation capture
+􀢄  Test cancellationCaptureLivesUntilNativeRetirement() failed after 0.001 seconds with 1 issue.
+􀄵  // Break: retain a stale cancellation capture after full retirement, or
+􀄵  // release it early while a closed scope still owns a native call.
+􀢄  Suite "Native host admission experiment" failed after 0.001 seconds with 1 issue.
+􀢄  Test run with 2 tests in 1 suite failed after 0.001 seconds with 1 issue.
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Compiling ModaliserTests K125HostAdmission.swift
+[4/6] Compiling ModaliserTests K125HostAdmissionTests.swift
+[5/6] Emitting module ModaliserTests
+[5/7] Write Objects.LinkFileList
+[6/7] Linking ModaliserPackageTests
+Build complete! (5.38s)

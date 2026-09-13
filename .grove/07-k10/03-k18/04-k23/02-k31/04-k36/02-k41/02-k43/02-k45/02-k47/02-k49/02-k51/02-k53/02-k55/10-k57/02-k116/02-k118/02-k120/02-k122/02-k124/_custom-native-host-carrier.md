@@ -1,4 +1,4 @@
-# custom-native-host-carrier-k124
+# custom-native-host-carrier-k124 — brief
 
 
 ## Goal
@@ -62,3 +62,32 @@ shipping interfaces. Its hook validates the actual
 adapter selector but injects native eligibility and focus; the native join still
 belongs here. k123 made no VM or production-source change and adds no custom
 keyboard waiver. The completed focus comparison is not an open diagnosis.
+
+## Decisions (running log)
+
+- Adopt the mandated design and the existing live-state scope. The working copy
+  starts empty at k123's commit. Graph startup fails with the active
+  pre-coordination/unverified-generation diagnostic; no project, generation or
+  coverage is established. Use bounded source fallback without stopping other
+  sessions. Native tests belong in a new owned, pinned TestAnyware clone.
+- Consume the completed causal and live-completion controls. The actual host
+  notification currently delegates each image selection to an asynchronous
+  process launch in the serial fixture. Establish a synchronous host owner before
+  that launch; the socket fixture's Node coordinator does not establish Swift
+  synchronization, native binding or permission inheritance.
+- Separate the actual Scheme-to-Swift admission port from the real
+  socket/native/GUI integration. The first child verifies the port in the real
+  Scheme engine with a controlled worker and concurrent cancellation/return
+  calls. Existing application-activation observers do not establish the needed
+  native window-focus subscription. The following design retains that
+  subscription and every original carrier, native, feedback and keyboard
+  obligation. Neither a port test nor source inspection earns production
+  planning. No GUI work or clone is needed for this first child's inert checks.
+- k125 establishes the bounded native host admission contract in
+  `docs/research/custom-native-host-admission.md`: ten passing Swift checks,
+  seven discriminating mutations and one bounded ownership review. Admission
+  callbacks inherit the Scheme fence despite running outside the owner mutex,
+  so their work must be bounded in-memory signals. The current spec records that
+  distinction. k126 retains the live socket/native integration, focus observer,
+  feedback, measured limits, binding matrix, final keyboard controls and review;
+  this node has not met its whole `Done when`.

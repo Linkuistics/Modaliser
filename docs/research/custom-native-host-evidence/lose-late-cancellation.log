@@ -1,0 +1,29 @@
+Test Suite 'Selected tests' started at 2026-09-13 22:00:22.069.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-13 22:00:22.070.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-13 22:00:22.070.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-13 22:00:22.070.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Native host admission experiment" started.
+􀟈  Test reentrantCancellationKeepsTheNewestSelection() started.
+􁁛  Test reentrantCancellationKeepsTheNewestSelection() passed after 0.001 seconds.
+􀟈  Test repeatedRowHasANewLifetime() started.
+􀢄  Test repeatedRowHasANewLifetime() recorded an issue at K125HostAdmissionTests.swift:386:9: Expectation failed: (cancelled.read() → 0) == 1
+􀄵  late registration receives the existing cancellation
+􀢄  Test repeatedRowHasANewLifetime() failed after 0.001 seconds with 1 issue.
+􀄵  // Break: lose cancellation before subscriber registration, or let a stale
+􀄵  // ticket affect a new invocation of the identical peer/token pair.
+􀢄  Suite "Native host admission experiment" failed after 0.001 seconds with 1 issue.
+􀢄  Test run with 2 tests in 1 suite failed after 0.001 seconds with 1 issue.
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Emitting module ModaliserTests
+[4/6] Compiling ModaliserTests K125HostAdmissionTests.swift
+[5/6] Compiling ModaliserTests K125HostAdmission.swift
+[5/7] Write Objects.LinkFileList
+[6/7] Linking ModaliserPackageTests
+Build complete! (5.34s)
