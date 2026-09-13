@@ -1,0 +1,29 @@
+{
+  "mode": "final",
+  "before": {
+    "FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "ReentrantChecks.swift": "41d017973fbc0add6e0f7b3c4b88963a5a59e449d3152d62b877008f39148c71",
+    "check-reentry.mjs": "6ccccdc607bc51c813ddde03ad4821a755641c18f626e6edcb67d41ba75b899e"
+  },
+  "after": {
+    "FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "ReentrantChecks.swift": "41d017973fbc0add6e0f7b3c4b88963a5a59e449d3152d62b877008f39148c71",
+    "check-reentry.mjs": "6ccccdc607bc51c813ddde03ad4821a755641c18f626e6edcb67d41ba75b899e"
+  },
+  "results": [
+    {
+      "optimization": "-Onone",
+      "status": 0,
+      "signal": null,
+      "stdout": "PASS: in-flight capture survives self-retirement; capture destruction can install a successor\n",
+      "stderr": ""
+    },
+    {
+      "optimization": "-O",
+      "status": 0,
+      "signal": null,
+      "stdout": "PASS: in-flight capture survives self-retirement; capture destruction can install a successor\n",
+      "stderr": ""
+    }
+  ]
+}

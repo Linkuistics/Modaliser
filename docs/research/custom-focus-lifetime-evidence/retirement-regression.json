@@ -1,0 +1,50 @@
+{
+  "before": {
+    "FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "ReentrantChecks.swift": "41d017973fbc0add6e0f7b3c4b88963a5a59e449d3152d62b877008f39148c71",
+    "check-retirement-regression.mjs": "100d2a30b1833e8adf9f591bc893c52cd1fe32b3d362b44590362f54baf95854"
+  },
+  "after": {
+    "FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "ReentrantChecks.swift": "41d017973fbc0add6e0f7b3c4b88963a5a59e449d3152d62b877008f39148c71",
+    "check-retirement-regression.mjs": "100d2a30b1833e8adf9f591bc893c52cd1fe32b3d362b44590362f54baf95854"
+  },
+  "results": [
+    {
+      "variant": "final",
+      "optimization": "-Onone",
+      "sourceSHA256": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+      "status": 0,
+      "signal": null,
+      "stdout": "PASS: in-flight capture survives self-retirement; capture destruction can install a successor\n",
+      "stderr": ""
+    },
+    {
+      "variant": "final",
+      "optimization": "-O",
+      "sourceSHA256": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+      "status": 0,
+      "signal": null,
+      "stdout": "PASS: in-flight capture survives self-retirement; capture destruction can install a successor\n",
+      "stderr": ""
+    },
+    {
+      "variant": "no-keepalive",
+      "optimization": "-Onone",
+      "sourceSHA256": "e128161168bc72ba882ea0057e6006035a4c56cf3d470ea28e70bad7d15fc248",
+      "status": null,
+      "signal": "SIGABRT",
+      "stdout": "",
+      "stderr": "Simultaneous accesses to 0x104a727a8, but modification requires exclusive access.\nPrevious access (a modification) started at no-keepalive-Onone`FocusCallbackRoute.retire(_:) + 452 (0x1041655d0).\nCurrent access (a read) started at:\n0    libswiftCore.dylib                 0x000000019dcaf904 swift::runtime::AccessSet::insert(swift::runtime::Access*, void*, void*, swift::ExclusivityFlags) + 476\n1    libswiftCore.dylib                 0x000000019dc4abd0 swift_beginAccess + 84\n2    no-keepalive-Onone                 0x00000001041650f0 FocusCallbackRoute.install(_:) + 220\n3    no-keepalive-Onone                 0x00000001041672e4 closure #2 in static ReentrantChecks.main() + 72\n4    no-keepalive-Onone                 0x0000000104165f18 Payload.deinit + 64\n5    no-keepalive-Onone                 0x0000000104165f80 Payload.__deallocating_deinit + 28\n6    libswiftCore.dylib                 0x000000019dc52e48 _swift_release_dealloc + 64\n7    libswiftCore.dylib                 0x000000019dcb5f18 bool swift::RefCounts<swift::SideTableRefCountBits>::doDecrementSlow<(swift::PerformDeinit)1>(swift::SideTableRefCountBits, unsigned int) + 176\n8    no-keepalive-Onone                 0x00000001041650c0 outlined consume of FocusCallbackRoute.Entry? + 32\n9    no-keepalive-Onone                 0x000000010416540c FocusCallbackRoute.retire(_:) + 484\n10   no-keepalive-Onone                 0x0000000104165fbc static ReentrantChecks.main() + 2024\n11   no-keepalive-Onone                 0x0000000104167490 static ReentrantChecks.$main() + 12\n12   no-keepalive-Onone                 0x00000001041674a4 main + 12\n13   dyld                               0x000000018a12a994 start + 6992\nFatal access conflict detected.\n"
+    },
+    {
+      "variant": "no-keepalive",
+      "optimization": "-O",
+      "sourceSHA256": "e128161168bc72ba882ea0057e6006035a4c56cf3d470ea28e70bad7d15fc248",
+      "status": 0,
+      "signal": null,
+      "stdout": "PASS: in-flight capture survives self-retirement; capture destruction can install a successor\n",
+      "stderr": ""
+    }
+  ]
+}

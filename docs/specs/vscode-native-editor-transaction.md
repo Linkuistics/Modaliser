@@ -19,6 +19,10 @@ and a Swift owner, with controlled worker, native-call and focus-event adapters.
 A [native event-source experiment](../research/custom-native-focus-events.md)
 now connects macOS application and window notifications to that owner inside
 Modaliser, with controlled worker and native-call bodies.
+A [callback retirement experiment](../research/custom-native-focus-lifetime.md)
+adds a bounded route that rejects old callback cookies after releasing their
+Swift captures, and verifies native event delivery after repeated replacement
+with current Scheme, dependency-library and companion resources.
 Live Modaliser/native integration and the wider binding matrix remain
 prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -112,9 +116,27 @@ Disposal rejects new admissions immediately and removes native subscriptions
 after the remaining work actually returns. Revoke the old source generation
 before teardown so a stale delivery cannot cancel a successor's work.
 
-The native event experiment establishes these cancellation and retention paths
-in one pinned runtime. It does not establish peer/window binding, event-delivery
-latency bounds, AX handle lifetime under every teardown race, or focus success.
+Checking a generation after dereferencing a released Swift context is too late.
+The current candidate passes a non-dereferenced numeric cookie into a
+process-lived route containing one current callback. Serialize installation,
+delivery and retirement on the main run loop; never reuse a cookie in that
+process, and refuse installation at exhaustion. Clear the old route before
+native teardown, including acquisition rollback. Notification removal alone
+supplies no callback-quiescence proof. Retired callbacks need no retained history.
+
+Retain an approved entry until its synchronous delivery returns, including if
+it retires itself. Release a removed entry's captures after the route's property
+modification ends, so capture destruction can safely reenter bounded in-memory
+admission or route work. Retiring an old cookie cannot erase its successor.
+These lifetime rules retain the Scheme fence's bounded cleanup constraint.
+
+The event and callback experiments establish these cancellation and retention
+paths in a pinned runtime, including native delivery after repeated source
+replacement and rejection of old raw cookies after capture release. Synthetic
+old-cookie delivery does not assert an actual queued macOS callback after
+removal. Peer/window binding, actual acquisition errors and permission-loss
+policy, event-delivery latency bounds, wider AX handle races and focus success
+remain live integration obligations.
 
 ### Native dispatch and cancellation
 

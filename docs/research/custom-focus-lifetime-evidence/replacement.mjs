@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import { writeFileSync } from 'node:fs';
+import { control, snapshot, probe, pause } from './control.mjs';
+import { run } from './drive.mjs';
+const phases = {};
+const save = () => writeFileSync(new URL('replacement.json', import.meta.url), JSON.stringify(phases, null, 2) + '\n');
+try {
+  run('agent', 'window-focus', '--window', 'k129-one');
+  await pause(350);
+  phases.focus = probe();
+  phases.before = snapshot();
+  assert(phases.before.events.some(e => e.name === 'boot' && e.trusted));
+  assert(!phases.before.ready && phases.before.retained === 0 && phases.before.error === null);
+  phases.failed = await control('watch-fail');
+  assert(phases.failed.events.some(e => e.name === 'watch-refused' && e.reason === 'injected-after-route'));
+  assert(!phases.failed.ready);
+  phases.refused = await control('admit', { token: 90 });
+  assert(phases.refused.events.some(e => e.name === 'refused-unavailable' && e.token === 90));
+  assert(!phases.refused.events.some(e => e.name === 'worker-enter' && e.token === 90));
+  phases.staleFailure = await control('stale-event');
+  assert(phases.staleFailure.events.some(e => e.seq > phases.failed.lastSequence && e.name === 'stale-window-event'));
+  phases.installed = await control('watch');
+  assert(phases.installed.ready && phases.installed.focus.read === 0);
+  assert.equal(phases.installed.focus.pid, phases.focus.pid);
+  phases.replaced = await control('rewatch-many');
+  const rows = phases.replaced.events.filter(e => e.seq > phases.installed.lastSequence);
+  assert.equal(rows.filter(e => e.name === 'watch-ready').length, 32);
+  assert.equal(rows.filter(e => e.name === 'watch-stopped').length, 32);
+  assert(!rows.some(e => e.name === 'watch-refused'));
+  assert(phases.replaced.ready && phases.replaced.retained === 0 && phases.replaced.dropped === 0);
+  console.log('Acquisition rollback and 32 native source replacements: verified; delivery follows in native trials.');
+} finally { save(); }

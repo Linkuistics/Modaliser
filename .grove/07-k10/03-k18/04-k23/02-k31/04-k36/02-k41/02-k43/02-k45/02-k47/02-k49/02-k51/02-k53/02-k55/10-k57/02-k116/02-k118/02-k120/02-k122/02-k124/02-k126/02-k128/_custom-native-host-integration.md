@@ -1,4 +1,4 @@
-# custom-native-host-integration-k128
+# custom-native-host-integration-k128 — brief
 
 
 ## Goal
@@ -48,3 +48,29 @@ and retain the complete input identity for this child's wider acceptance.
 ## Notes
 No host GUI or installation. Preserve browser reading, notebook scope, k32
 loading and k25 final versioned delivery. Trial constants remain experimental.
+
+## Decomposition
+First establish callback retirement and actual delivery after replacement in
+custom-native-focus-lifetime-k129. Then custom-native-live-carrier-k130 consumes
+that boundary and completes every remaining original acceptance condition above.
+The first child earns a bounded source route, not the full live handoff.
+
+## Decisions (running log)
+
+- Adopt the mandated design and existing live-state scope. The working copy
+  starts empty at k127's commit. Graph project discovery and candidate coverage
+  fail with the active pre-coordination/unverified-generation diagnostic; no
+  project, generation or coverage is established. Use bounded source reads
+  without stopping other sessions.
+- The k127 AX callback dereferences an unretained Swift context before checking
+  its generation. Its retained previous context makes the stale control valid
+  for generation rejection, but not a raw callback lifetime proof. Resolve this
+  concrete prerequisite independently of the socket/native/keyboard matrix.
+  Decompose into a complete callback-retirement experiment and the remaining
+  live carrier integration. Preserve every original completion condition above.
+- k129 establishes non-dereferencing cookie dispatch with bounded retained state,
+  capture release and reentry, acquisition rollback, and actual native events
+  after 32 replacements with current resources. Its evidence and limitations
+  live in `docs/research/custom-native-focus-lifetime.md`; the current spec now
+  carries the contract. Its clone is stopped. The full carrier remains live in
+  k130, so this node has not met its complete Done when and does not close.

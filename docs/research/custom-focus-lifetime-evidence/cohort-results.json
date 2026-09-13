@@ -1,0 +1,52 @@
+{
+  "subjects": 2506,
+  "unchanged": true,
+  "records": [
+    {
+      "script": "identity.mjs",
+      "args": [
+        "final-before"
+      ],
+      "status": 0,
+      "signal": null,
+      "stdout": "final-before: 3109 guest input identities\n",
+      "stderr": ""
+    },
+    {
+      "script": "replacement.mjs",
+      "args": [],
+      "status": 0,
+      "signal": null,
+      "stdout": "Acquisition rollback and 32 native source replacements: verified; delivery follows in native trials.\n",
+      "stderr": ""
+    },
+    {
+      "script": "trial.mjs",
+      "args": [
+        "final"
+      ],
+      "status": 0,
+      "signal": null,
+      "stdout": "final: native stimuli and admission results retained\n",
+      "stderr": ""
+    },
+    {
+      "script": "lifecycle.mjs",
+      "args": [],
+      "status": 0,
+      "signal": null,
+      "stdout": "queued cancellation, stale events, native retention and disposal: verified\n",
+      "stderr": ""
+    },
+    {
+      "script": "identity.mjs",
+      "args": [
+        "final-after"
+      ],
+      "status": 0,
+      "signal": null,
+      "stdout": "final-after: 3109 guest input identities, unchanged\n",
+      "stderr": ""
+    }
+  ]
+}

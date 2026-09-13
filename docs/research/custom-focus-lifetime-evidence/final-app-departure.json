@@ -1,0 +1,1829 @@
+{
+  "kind": "app-departure",
+  "arm": "final",
+  "before": {
+    "command": "b7422cd3-813e-4321-a1b1-4a1ffb450938",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1083,
+        "seq": 1,
+        "time": 1789306051.573388,
+        "trusted": true
+      },
+      {
+        "cookie": 1,
+        "name": "watch-refused",
+        "reason": "injected-after-route",
+        "seq": 2,
+        "time": 1789306089.1787992
+      },
+      {
+        "id": "6c92950a-fb5f-4590-a3c2-97d1550ec65f",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789306089.178808
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 4,
+        "time": 1789306089.27923,
+        "token": 90
+      },
+      {
+        "id": "b5cdbb76-45bc-469c-892f-ae5f8a595035",
+        "name": "command-return",
+        "seq": 5,
+        "time": 1789306089.279508
+      },
+      {
+        "cookie": 1,
+        "name": "stale-window-event",
+        "seq": 6,
+        "time": 1789306089.4244041
+      },
+      {
+        "id": "a283aa8a-b6fe-4234-8bc8-c7d65ff8c2db",
+        "name": "command-return",
+        "seq": 7,
+        "time": 1789306089.424407
+      },
+      {
+        "generation": 2,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 8,
+        "time": 1789306089.631637
+      },
+      {
+        "id": "17249fc4-dfaf-429a-9ea0-12805784e789",
+        "name": "command-return",
+        "seq": 9,
+        "time": 1789306089.63164
+      },
+      {
+        "generation": 3,
+        "name": "watch-stopped",
+        "seq": 10,
+        "time": 1789306089.7779589
+      },
+      {
+        "generation": 4,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 11,
+        "time": 1789306089.7791948
+      },
+      {
+        "generation": 5,
+        "name": "watch-stopped",
+        "seq": 12,
+        "time": 1789306089.779283
+      },
+      {
+        "generation": 6,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 13,
+        "time": 1789306089.779557
+      },
+      {
+        "generation": 7,
+        "name": "watch-stopped",
+        "seq": 14,
+        "time": 1789306089.779633
+      },
+      {
+        "generation": 8,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 15,
+        "time": 1789306089.780219
+      },
+      {
+        "generation": 9,
+        "name": "watch-stopped",
+        "seq": 16,
+        "time": 1789306089.780322
+      },
+      {
+        "generation": 10,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 17,
+        "time": 1789306089.780587
+      },
+      {
+        "generation": 11,
+        "name": "watch-stopped",
+        "seq": 18,
+        "time": 1789306089.780785
+      },
+      {
+        "generation": 12,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 19,
+        "time": 1789306089.781138
+      },
+      {
+        "generation": 13,
+        "name": "watch-stopped",
+        "seq": 20,
+        "time": 1789306089.78121
+      },
+      {
+        "generation": 14,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 21,
+        "time": 1789306089.781715
+      },
+      {
+        "generation": 15,
+        "name": "watch-stopped",
+        "seq": 22,
+        "time": 1789306089.7818332
+      },
+      {
+        "generation": 16,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 23,
+        "time": 1789306089.7822618
+      },
+      {
+        "generation": 17,
+        "name": "watch-stopped",
+        "seq": 24,
+        "time": 1789306089.782442
+      },
+      {
+        "generation": 18,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 25,
+        "time": 1789306089.7827559
+      },
+      {
+        "generation": 19,
+        "name": "watch-stopped",
+        "seq": 26,
+        "time": 1789306089.782882
+      },
+      {
+        "generation": 20,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 27,
+        "time": 1789306089.783183
+      },
+      {
+        "generation": 21,
+        "name": "watch-stopped",
+        "seq": 28,
+        "time": 1789306089.783351
+      },
+      {
+        "generation": 22,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 29,
+        "time": 1789306089.783649
+      },
+      {
+        "generation": 23,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789306089.7837992
+      },
+      {
+        "generation": 24,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789306089.784027
+      },
+      {
+        "generation": 25,
+        "name": "watch-stopped",
+        "seq": 32,
+        "time": 1789306089.784175
+      },
+      {
+        "generation": 26,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 33,
+        "time": 1789306089.784446
+      },
+      {
+        "generation": 27,
+        "name": "watch-stopped",
+        "seq": 34,
+        "time": 1789306089.784533
+      },
+      {
+        "generation": 28,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 35,
+        "time": 1789306089.7850099
+      },
+      {
+        "generation": 29,
+        "name": "watch-stopped",
+        "seq": 36,
+        "time": 1789306089.785142
+      },
+      {
+        "generation": 30,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 37,
+        "time": 1789306089.785458
+      },
+      {
+        "generation": 31,
+        "name": "watch-stopped",
+        "seq": 38,
+        "time": 1789306089.785528
+      },
+      {
+        "generation": 32,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 39,
+        "time": 1789306089.785775
+      },
+      {
+        "generation": 33,
+        "name": "watch-stopped",
+        "seq": 40,
+        "time": 1789306089.785843
+      },
+      {
+        "generation": 34,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 41,
+        "time": 1789306089.7864141
+      },
+      {
+        "generation": 35,
+        "name": "watch-stopped",
+        "seq": 42,
+        "time": 1789306089.786484
+      },
+      {
+        "generation": 36,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 43,
+        "time": 1789306089.786917
+      },
+      {
+        "generation": 37,
+        "name": "watch-stopped",
+        "seq": 44,
+        "time": 1789306089.787037
+      },
+      {
+        "generation": 38,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 45,
+        "time": 1789306089.787385
+      },
+      {
+        "generation": 39,
+        "name": "watch-stopped",
+        "seq": 46,
+        "time": 1789306089.7874498
+      },
+      {
+        "generation": 40,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 47,
+        "time": 1789306089.787832
+      },
+      {
+        "generation": 41,
+        "name": "watch-stopped",
+        "seq": 48,
+        "time": 1789306089.788069
+      },
+      {
+        "generation": 42,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 49,
+        "time": 1789306089.788645
+      },
+      {
+        "generation": 43,
+        "name": "watch-stopped",
+        "seq": 50,
+        "time": 1789306089.7888188
+      },
+      {
+        "generation": 44,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 51,
+        "time": 1789306089.789312
+      },
+      {
+        "generation": 45,
+        "name": "watch-stopped",
+        "seq": 52,
+        "time": 1789306089.789383
+      },
+      {
+        "generation": 46,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 53,
+        "time": 1789306089.7898068
+      },
+      {
+        "generation": 47,
+        "name": "watch-stopped",
+        "seq": 54,
+        "time": 1789306089.789875
+      },
+      {
+        "generation": 48,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 55,
+        "time": 1789306089.790277
+      },
+      {
+        "generation": 49,
+        "name": "watch-stopped",
+        "seq": 56,
+        "time": 1789306089.790606
+      },
+      {
+        "generation": 50,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 57,
+        "time": 1789306089.790883
+      },
+      {
+        "generation": 51,
+        "name": "watch-stopped",
+        "seq": 58,
+        "time": 1789306089.791004
+      },
+      {
+        "generation": 52,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 59,
+        "time": 1789306089.791545
+      },
+      {
+        "generation": 53,
+        "name": "watch-stopped",
+        "seq": 60,
+        "time": 1789306089.7916288
+      },
+      {
+        "generation": 54,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 61,
+        "time": 1789306089.7919621
+      },
+      {
+        "generation": 55,
+        "name": "watch-stopped",
+        "seq": 62,
+        "time": 1789306089.792153
+      },
+      {
+        "generation": 56,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 63,
+        "time": 1789306089.7928739
+      },
+      {
+        "generation": 57,
+        "name": "watch-stopped",
+        "seq": 64,
+        "time": 1789306089.793013
+      },
+      {
+        "generation": 58,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 65,
+        "time": 1789306089.79333
+      },
+      {
+        "generation": 59,
+        "name": "watch-stopped",
+        "seq": 66,
+        "time": 1789306089.793398
+      },
+      {
+        "generation": 60,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 67,
+        "time": 1789306089.794091
+      },
+      {
+        "generation": 61,
+        "name": "watch-stopped",
+        "seq": 68,
+        "time": 1789306089.7941709
+      },
+      {
+        "generation": 62,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 69,
+        "time": 1789306089.7944121
+      },
+      {
+        "generation": 63,
+        "name": "watch-stopped",
+        "seq": 70,
+        "time": 1789306089.794475
+      },
+      {
+        "generation": 64,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 71,
+        "time": 1789306089.794816
+      },
+      {
+        "generation": 65,
+        "name": "watch-stopped",
+        "seq": 72,
+        "time": 1789306089.794965
+      },
+      {
+        "generation": 66,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 73,
+        "time": 1789306089.795467
+      },
+      {
+        "id": "b7422cd3-813e-4321-a1b1-4a1ffb450938",
+        "name": "command-return",
+        "seq": 74,
+        "time": 1789306089.795469
+      }
+    ],
+    "focus": {
+      "pid": 761,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 74,
+    "queued": false,
+    "ready": true,
+    "retained": 0
+  },
+  "pending": {
+    "command": "fb18abd8-434c-44af-83f6-35bfba6490da",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1083,
+        "seq": 1,
+        "time": 1789306051.573388,
+        "trusted": true
+      },
+      {
+        "cookie": 1,
+        "name": "watch-refused",
+        "reason": "injected-after-route",
+        "seq": 2,
+        "time": 1789306089.1787992
+      },
+      {
+        "id": "6c92950a-fb5f-4590-a3c2-97d1550ec65f",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789306089.178808
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 4,
+        "time": 1789306089.27923,
+        "token": 90
+      },
+      {
+        "id": "b5cdbb76-45bc-469c-892f-ae5f8a595035",
+        "name": "command-return",
+        "seq": 5,
+        "time": 1789306089.279508
+      },
+      {
+        "cookie": 1,
+        "name": "stale-window-event",
+        "seq": 6,
+        "time": 1789306089.4244041
+      },
+      {
+        "id": "a283aa8a-b6fe-4234-8bc8-c7d65ff8c2db",
+        "name": "command-return",
+        "seq": 7,
+        "time": 1789306089.424407
+      },
+      {
+        "generation": 2,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 8,
+        "time": 1789306089.631637
+      },
+      {
+        "id": "17249fc4-dfaf-429a-9ea0-12805784e789",
+        "name": "command-return",
+        "seq": 9,
+        "time": 1789306089.63164
+      },
+      {
+        "generation": 3,
+        "name": "watch-stopped",
+        "seq": 10,
+        "time": 1789306089.7779589
+      },
+      {
+        "generation": 4,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 11,
+        "time": 1789306089.7791948
+      },
+      {
+        "generation": 5,
+        "name": "watch-stopped",
+        "seq": 12,
+        "time": 1789306089.779283
+      },
+      {
+        "generation": 6,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 13,
+        "time": 1789306089.779557
+      },
+      {
+        "generation": 7,
+        "name": "watch-stopped",
+        "seq": 14,
+        "time": 1789306089.779633
+      },
+      {
+        "generation": 8,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 15,
+        "time": 1789306089.780219
+      },
+      {
+        "generation": 9,
+        "name": "watch-stopped",
+        "seq": 16,
+        "time": 1789306089.780322
+      },
+      {
+        "generation": 10,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 17,
+        "time": 1789306089.780587
+      },
+      {
+        "generation": 11,
+        "name": "watch-stopped",
+        "seq": 18,
+        "time": 1789306089.780785
+      },
+      {
+        "generation": 12,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 19,
+        "time": 1789306089.781138
+      },
+      {
+        "generation": 13,
+        "name": "watch-stopped",
+        "seq": 20,
+        "time": 1789306089.78121
+      },
+      {
+        "generation": 14,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 21,
+        "time": 1789306089.781715
+      },
+      {
+        "generation": 15,
+        "name": "watch-stopped",
+        "seq": 22,
+        "time": 1789306089.7818332
+      },
+      {
+        "generation": 16,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 23,
+        "time": 1789306089.7822618
+      },
+      {
+        "generation": 17,
+        "name": "watch-stopped",
+        "seq": 24,
+        "time": 1789306089.782442
+      },
+      {
+        "generation": 18,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 25,
+        "time": 1789306089.7827559
+      },
+      {
+        "generation": 19,
+        "name": "watch-stopped",
+        "seq": 26,
+        "time": 1789306089.782882
+      },
+      {
+        "generation": 20,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 27,
+        "time": 1789306089.783183
+      },
+      {
+        "generation": 21,
+        "name": "watch-stopped",
+        "seq": 28,
+        "time": 1789306089.783351
+      },
+      {
+        "generation": 22,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 29,
+        "time": 1789306089.783649
+      },
+      {
+        "generation": 23,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789306089.7837992
+      },
+      {
+        "generation": 24,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789306089.784027
+      },
+      {
+        "generation": 25,
+        "name": "watch-stopped",
+        "seq": 32,
+        "time": 1789306089.784175
+      },
+      {
+        "generation": 26,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 33,
+        "time": 1789306089.784446
+      },
+      {
+        "generation": 27,
+        "name": "watch-stopped",
+        "seq": 34,
+        "time": 1789306089.784533
+      },
+      {
+        "generation": 28,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 35,
+        "time": 1789306089.7850099
+      },
+      {
+        "generation": 29,
+        "name": "watch-stopped",
+        "seq": 36,
+        "time": 1789306089.785142
+      },
+      {
+        "generation": 30,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 37,
+        "time": 1789306089.785458
+      },
+      {
+        "generation": 31,
+        "name": "watch-stopped",
+        "seq": 38,
+        "time": 1789306089.785528
+      },
+      {
+        "generation": 32,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 39,
+        "time": 1789306089.785775
+      },
+      {
+        "generation": 33,
+        "name": "watch-stopped",
+        "seq": 40,
+        "time": 1789306089.785843
+      },
+      {
+        "generation": 34,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 41,
+        "time": 1789306089.7864141
+      },
+      {
+        "generation": 35,
+        "name": "watch-stopped",
+        "seq": 42,
+        "time": 1789306089.786484
+      },
+      {
+        "generation": 36,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 43,
+        "time": 1789306089.786917
+      },
+      {
+        "generation": 37,
+        "name": "watch-stopped",
+        "seq": 44,
+        "time": 1789306089.787037
+      },
+      {
+        "generation": 38,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 45,
+        "time": 1789306089.787385
+      },
+      {
+        "generation": 39,
+        "name": "watch-stopped",
+        "seq": 46,
+        "time": 1789306089.7874498
+      },
+      {
+        "generation": 40,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 47,
+        "time": 1789306089.787832
+      },
+      {
+        "generation": 41,
+        "name": "watch-stopped",
+        "seq": 48,
+        "time": 1789306089.788069
+      },
+      {
+        "generation": 42,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 49,
+        "time": 1789306089.788645
+      },
+      {
+        "generation": 43,
+        "name": "watch-stopped",
+        "seq": 50,
+        "time": 1789306089.7888188
+      },
+      {
+        "generation": 44,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 51,
+        "time": 1789306089.789312
+      },
+      {
+        "generation": 45,
+        "name": "watch-stopped",
+        "seq": 52,
+        "time": 1789306089.789383
+      },
+      {
+        "generation": 46,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 53,
+        "time": 1789306089.7898068
+      },
+      {
+        "generation": 47,
+        "name": "watch-stopped",
+        "seq": 54,
+        "time": 1789306089.789875
+      },
+      {
+        "generation": 48,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 55,
+        "time": 1789306089.790277
+      },
+      {
+        "generation": 49,
+        "name": "watch-stopped",
+        "seq": 56,
+        "time": 1789306089.790606
+      },
+      {
+        "generation": 50,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 57,
+        "time": 1789306089.790883
+      },
+      {
+        "generation": 51,
+        "name": "watch-stopped",
+        "seq": 58,
+        "time": 1789306089.791004
+      },
+      {
+        "generation": 52,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 59,
+        "time": 1789306089.791545
+      },
+      {
+        "generation": 53,
+        "name": "watch-stopped",
+        "seq": 60,
+        "time": 1789306089.7916288
+      },
+      {
+        "generation": 54,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 61,
+        "time": 1789306089.7919621
+      },
+      {
+        "generation": 55,
+        "name": "watch-stopped",
+        "seq": 62,
+        "time": 1789306089.792153
+      },
+      {
+        "generation": 56,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 63,
+        "time": 1789306089.7928739
+      },
+      {
+        "generation": 57,
+        "name": "watch-stopped",
+        "seq": 64,
+        "time": 1789306089.793013
+      },
+      {
+        "generation": 58,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 65,
+        "time": 1789306089.79333
+      },
+      {
+        "generation": 59,
+        "name": "watch-stopped",
+        "seq": 66,
+        "time": 1789306089.793398
+      },
+      {
+        "generation": 60,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 67,
+        "time": 1789306089.794091
+      },
+      {
+        "generation": 61,
+        "name": "watch-stopped",
+        "seq": 68,
+        "time": 1789306089.7941709
+      },
+      {
+        "generation": 62,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 69,
+        "time": 1789306089.7944121
+      },
+      {
+        "generation": 63,
+        "name": "watch-stopped",
+        "seq": 70,
+        "time": 1789306089.794475
+      },
+      {
+        "generation": 64,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 71,
+        "time": 1789306089.794816
+      },
+      {
+        "generation": 65,
+        "name": "watch-stopped",
+        "seq": 72,
+        "time": 1789306089.794965
+      },
+      {
+        "generation": 66,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 73,
+        "time": 1789306089.795467
+      },
+      {
+        "id": "b7422cd3-813e-4321-a1b1-4a1ffb450938",
+        "name": "command-return",
+        "seq": 74,
+        "time": 1789306089.795469
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k129-peer.sock",
+        "seq": 75,
+        "time": 1789306091.177013,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 76,
+        "time": 1789306091.177034
+      },
+      {
+        "id": "04e78a12-9a5d-4da2-a77b-45a3a8f6df54",
+        "name": "command-return",
+        "seq": 77,
+        "time": 1789306091.177065
+      },
+      {
+        "name": "worker-enter",
+        "seq": 78,
+        "time": 1789306091.177078,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k129-peer.sock",
+        "seq": 79,
+        "time": 1789306091.2765908,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 80,
+        "time": 1789306091.276596,
+        "token": 101
+      },
+      {
+        "id": "fb18abd8-434c-44af-83f6-35bfba6490da",
+        "name": "command-return",
+        "seq": 81,
+        "time": 1789306091.276606
+      }
+    ],
+    "focus": {
+      "pid": 761,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 81,
+    "queued": false,
+    "ready": true,
+    "retained": 2
+  },
+  "stimulus": {
+    "before": {
+      "bundle": "com.microsoft.VSCode",
+      "pid": 761,
+      "title": "Welcome — k129-two",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": false
+    },
+    "after": {
+      "bundle": "com.apple.systempreferences",
+      "pid": 844,
+      "title": "Accessibility",
+      "titleRead": 0,
+      "trusted": true,
+      "windowRead": 0,
+      "launcherTimedOut": false
+    }
+  },
+  "after": {
+    "command": "8f5571c0-6028-4494-a055-5d6bc84b2450",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1083,
+        "seq": 1,
+        "time": 1789306051.573388,
+        "trusted": true
+      },
+      {
+        "cookie": 1,
+        "name": "watch-refused",
+        "reason": "injected-after-route",
+        "seq": 2,
+        "time": 1789306089.1787992
+      },
+      {
+        "id": "6c92950a-fb5f-4590-a3c2-97d1550ec65f",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789306089.178808
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 4,
+        "time": 1789306089.27923,
+        "token": 90
+      },
+      {
+        "id": "b5cdbb76-45bc-469c-892f-ae5f8a595035",
+        "name": "command-return",
+        "seq": 5,
+        "time": 1789306089.279508
+      },
+      {
+        "cookie": 1,
+        "name": "stale-window-event",
+        "seq": 6,
+        "time": 1789306089.4244041
+      },
+      {
+        "id": "a283aa8a-b6fe-4234-8bc8-c7d65ff8c2db",
+        "name": "command-return",
+        "seq": 7,
+        "time": 1789306089.424407
+      },
+      {
+        "generation": 2,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 8,
+        "time": 1789306089.631637
+      },
+      {
+        "id": "17249fc4-dfaf-429a-9ea0-12805784e789",
+        "name": "command-return",
+        "seq": 9,
+        "time": 1789306089.63164
+      },
+      {
+        "generation": 3,
+        "name": "watch-stopped",
+        "seq": 10,
+        "time": 1789306089.7779589
+      },
+      {
+        "generation": 4,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 11,
+        "time": 1789306089.7791948
+      },
+      {
+        "generation": 5,
+        "name": "watch-stopped",
+        "seq": 12,
+        "time": 1789306089.779283
+      },
+      {
+        "generation": 6,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 13,
+        "time": 1789306089.779557
+      },
+      {
+        "generation": 7,
+        "name": "watch-stopped",
+        "seq": 14,
+        "time": 1789306089.779633
+      },
+      {
+        "generation": 8,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 15,
+        "time": 1789306089.780219
+      },
+      {
+        "generation": 9,
+        "name": "watch-stopped",
+        "seq": 16,
+        "time": 1789306089.780322
+      },
+      {
+        "generation": 10,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 17,
+        "time": 1789306089.780587
+      },
+      {
+        "generation": 11,
+        "name": "watch-stopped",
+        "seq": 18,
+        "time": 1789306089.780785
+      },
+      {
+        "generation": 12,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 19,
+        "time": 1789306089.781138
+      },
+      {
+        "generation": 13,
+        "name": "watch-stopped",
+        "seq": 20,
+        "time": 1789306089.78121
+      },
+      {
+        "generation": 14,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 21,
+        "time": 1789306089.781715
+      },
+      {
+        "generation": 15,
+        "name": "watch-stopped",
+        "seq": 22,
+        "time": 1789306089.7818332
+      },
+      {
+        "generation": 16,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 23,
+        "time": 1789306089.7822618
+      },
+      {
+        "generation": 17,
+        "name": "watch-stopped",
+        "seq": 24,
+        "time": 1789306089.782442
+      },
+      {
+        "generation": 18,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 25,
+        "time": 1789306089.7827559
+      },
+      {
+        "generation": 19,
+        "name": "watch-stopped",
+        "seq": 26,
+        "time": 1789306089.782882
+      },
+      {
+        "generation": 20,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 27,
+        "time": 1789306089.783183
+      },
+      {
+        "generation": 21,
+        "name": "watch-stopped",
+        "seq": 28,
+        "time": 1789306089.783351
+      },
+      {
+        "generation": 22,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 29,
+        "time": 1789306089.783649
+      },
+      {
+        "generation": 23,
+        "name": "watch-stopped",
+        "seq": 30,
+        "time": 1789306089.7837992
+      },
+      {
+        "generation": 24,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 31,
+        "time": 1789306089.784027
+      },
+      {
+        "generation": 25,
+        "name": "watch-stopped",
+        "seq": 32,
+        "time": 1789306089.784175
+      },
+      {
+        "generation": 26,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 33,
+        "time": 1789306089.784446
+      },
+      {
+        "generation": 27,
+        "name": "watch-stopped",
+        "seq": 34,
+        "time": 1789306089.784533
+      },
+      {
+        "generation": 28,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 35,
+        "time": 1789306089.7850099
+      },
+      {
+        "generation": 29,
+        "name": "watch-stopped",
+        "seq": 36,
+        "time": 1789306089.785142
+      },
+      {
+        "generation": 30,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 37,
+        "time": 1789306089.785458
+      },
+      {
+        "generation": 31,
+        "name": "watch-stopped",
+        "seq": 38,
+        "time": 1789306089.785528
+      },
+      {
+        "generation": 32,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 39,
+        "time": 1789306089.785775
+      },
+      {
+        "generation": 33,
+        "name": "watch-stopped",
+        "seq": 40,
+        "time": 1789306089.785843
+      },
+      {
+        "generation": 34,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 41,
+        "time": 1789306089.7864141
+      },
+      {
+        "generation": 35,
+        "name": "watch-stopped",
+        "seq": 42,
+        "time": 1789306089.786484
+      },
+      {
+        "generation": 36,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 43,
+        "time": 1789306089.786917
+      },
+      {
+        "generation": 37,
+        "name": "watch-stopped",
+        "seq": 44,
+        "time": 1789306089.787037
+      },
+      {
+        "generation": 38,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 45,
+        "time": 1789306089.787385
+      },
+      {
+        "generation": 39,
+        "name": "watch-stopped",
+        "seq": 46,
+        "time": 1789306089.7874498
+      },
+      {
+        "generation": 40,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 47,
+        "time": 1789306089.787832
+      },
+      {
+        "generation": 41,
+        "name": "watch-stopped",
+        "seq": 48,
+        "time": 1789306089.788069
+      },
+      {
+        "generation": 42,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 49,
+        "time": 1789306089.788645
+      },
+      {
+        "generation": 43,
+        "name": "watch-stopped",
+        "seq": 50,
+        "time": 1789306089.7888188
+      },
+      {
+        "generation": 44,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 51,
+        "time": 1789306089.789312
+      },
+      {
+        "generation": 45,
+        "name": "watch-stopped",
+        "seq": 52,
+        "time": 1789306089.789383
+      },
+      {
+        "generation": 46,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 53,
+        "time": 1789306089.7898068
+      },
+      {
+        "generation": 47,
+        "name": "watch-stopped",
+        "seq": 54,
+        "time": 1789306089.789875
+      },
+      {
+        "generation": 48,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 55,
+        "time": 1789306089.790277
+      },
+      {
+        "generation": 49,
+        "name": "watch-stopped",
+        "seq": 56,
+        "time": 1789306089.790606
+      },
+      {
+        "generation": 50,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 57,
+        "time": 1789306089.790883
+      },
+      {
+        "generation": 51,
+        "name": "watch-stopped",
+        "seq": 58,
+        "time": 1789306089.791004
+      },
+      {
+        "generation": 52,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 59,
+        "time": 1789306089.791545
+      },
+      {
+        "generation": 53,
+        "name": "watch-stopped",
+        "seq": 60,
+        "time": 1789306089.7916288
+      },
+      {
+        "generation": 54,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 61,
+        "time": 1789306089.7919621
+      },
+      {
+        "generation": 55,
+        "name": "watch-stopped",
+        "seq": 62,
+        "time": 1789306089.792153
+      },
+      {
+        "generation": 56,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 63,
+        "time": 1789306089.7928739
+      },
+      {
+        "generation": 57,
+        "name": "watch-stopped",
+        "seq": 64,
+        "time": 1789306089.793013
+      },
+      {
+        "generation": 58,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 65,
+        "time": 1789306089.79333
+      },
+      {
+        "generation": 59,
+        "name": "watch-stopped",
+        "seq": 66,
+        "time": 1789306089.793398
+      },
+      {
+        "generation": 60,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 67,
+        "time": 1789306089.794091
+      },
+      {
+        "generation": 61,
+        "name": "watch-stopped",
+        "seq": 68,
+        "time": 1789306089.7941709
+      },
+      {
+        "generation": 62,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 69,
+        "time": 1789306089.7944121
+      },
+      {
+        "generation": 63,
+        "name": "watch-stopped",
+        "seq": 70,
+        "time": 1789306089.794475
+      },
+      {
+        "generation": 64,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 71,
+        "time": 1789306089.794816
+      },
+      {
+        "generation": 65,
+        "name": "watch-stopped",
+        "seq": 72,
+        "time": 1789306089.794965
+      },
+      {
+        "generation": 66,
+        "mode": "app-and-window",
+        "name": "watch-ready",
+        "pid": 761,
+        "registered": 0,
+        "seq": 73,
+        "time": 1789306089.795467
+      },
+      {
+        "id": "b7422cd3-813e-4321-a1b1-4a1ffb450938",
+        "name": "command-return",
+        "seq": 74,
+        "time": 1789306089.795469
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k129-peer.sock",
+        "seq": 75,
+        "time": 1789306091.177013,
+        "token": 101
+      },
+      {
+        "held": false,
+        "name": "scheduled",
+        "seq": 76,
+        "time": 1789306091.177034
+      },
+      {
+        "id": "04e78a12-9a5d-4da2-a77b-45a3a8f6df54",
+        "name": "command-return",
+        "seq": 77,
+        "time": 1789306091.177065
+      },
+      {
+        "name": "worker-enter",
+        "seq": 78,
+        "time": 1789306091.177078,
+        "token": 101
+      },
+      {
+        "name": "admitted",
+        "peer": "/inert/k129-peer.sock",
+        "seq": 79,
+        "time": 1789306091.2765908,
+        "token": 102
+      },
+      {
+        "name": "cancel-signal",
+        "seq": 80,
+        "time": 1789306091.276596,
+        "token": 101
+      },
+      {
+        "id": "fb18abd8-434c-44af-83f6-35bfba6490da",
+        "name": "command-return",
+        "seq": 81,
+        "time": 1789306091.276606
+      },
+      {
+        "generation": 66,
+        "name": "window-event",
+        "seq": 82,
+        "time": 1789306091.479766
+      },
+      {
+        "name": "result-cancelled",
+        "seq": 83,
+        "time": 1789306091.479913,
+        "token": 102
+      },
+      {
+        "id": "8bb6d635-5167-4ee9-9ceb-15639d022504",
+        "name": "command-return",
+        "seq": 84,
+        "time": 1789306092.380924
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 761,
+        "seq": 85,
+        "time": 1789306092.481351
+      },
+      {
+        "id": "8f5571c0-6028-4494-a055-5d6bc84b2450",
+        "name": "command-return",
+        "seq": 86,
+        "time": 1789306092.8781018
+      }
+    ],
+    "focus": {
+      "pid": 761,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 86,
+    "queued": false,
+    "ready": true,
+    "retained": 1
+  }
+}

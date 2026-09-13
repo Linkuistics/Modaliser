@@ -1,0 +1,29 @@
+{
+  "mode": "red",
+  "before": {
+    "FocusCallbackRoute.swift": "e128161168bc72ba882ea0057e6006035a4c56cf3d470ea28e70bad7d15fc248",
+    "ReentrantChecks.swift": "41d017973fbc0add6e0f7b3c4b88963a5a59e449d3152d62b877008f39148c71",
+    "check-reentry.mjs": "6ccccdc607bc51c813ddde03ad4821a755641c18f626e6edcb67d41ba75b899e"
+  },
+  "after": {
+    "FocusCallbackRoute.swift": "e128161168bc72ba882ea0057e6006035a4c56cf3d470ea28e70bad7d15fc248",
+    "ReentrantChecks.swift": "41d017973fbc0add6e0f7b3c4b88963a5a59e449d3152d62b877008f39148c71",
+    "check-reentry.mjs": "6ccccdc607bc51c813ddde03ad4821a755641c18f626e6edcb67d41ba75b899e"
+  },
+  "results": [
+    {
+      "optimization": "-Onone",
+      "status": null,
+      "signal": "SIGABRT",
+      "stdout": "",
+      "stderr": "Simultaneous accesses to 0x101232848, but modification requires exclusive access.\nPrevious access (a modification) started at -Onone`FocusCallbackRoute.retire(_:) + 448 (0x1009b15cc).\nCurrent access (a read) started at:\n0    libswiftCore.dylib                 0x000000019dcaf904 swift::runtime::AccessSet::insert(swift::runtime::Access*, void*, void*, swift::ExclusivityFlags) + 476\n1    libswiftCore.dylib                 0x000000019dc4abd0 swift_beginAccess + 84\n2    -Onone                             0x00000001009b10f0 FocusCallbackRoute.install(_:) + 220\n3    -Onone                             0x00000001009b32e0 closure #2 in static ReentrantChecks.main() + 72\n4    -Onone                             0x00000001009b1f14 Payload.deinit + 64\n5    -Onone                             0x00000001009b1f7c Payload.__deallocating_deinit + 28\n6    libswiftCore.dylib                 0x000000019dc52e48 _swift_release_dealloc + 64\n7    libswiftCore.dylib                 0x000000019dcb5f18 bool swift::RefCounts<swift::SideTableRefCountBits>::doDecrementSlow<(swift::PerformDeinit)1>(swift::SideTableRefCountBits, unsigned int) + 176\n8    -Onone                             0x00000001009b10c0 outlined consume of FocusCallbackRoute.Entry? + 32\n9    -Onone                             0x00000001009b140c FocusCallbackRoute.retire(_:) + 480\n10   -Onone                             0x00000001009b1fb8 static ReentrantChecks.main() + 2024\n11   -Onone                             0x00000001009b348c static ReentrantChecks.$main() + 12\n12   -Onone                             0x00000001009b34a0 main + 12\n13   dyld                               0x000000018a12a994 start + 6992\nFatal access conflict detected.\n"
+    },
+    {
+      "optimization": "-O",
+      "status": 0,
+      "signal": null,
+      "stdout": "PASS: in-flight capture survives self-retirement; capture destruction can install a successor\n",
+      "stderr": ""
+    }
+  ]
+}

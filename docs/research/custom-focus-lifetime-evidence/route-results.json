@@ -1,0 +1,121 @@
+{
+  "before": {
+    "FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "EmptyRoute.swift": "6c3e74a66d123e0c2470946423ecc5c649b915f47465ef046fef102ea7c15fb1",
+    "RouteChecks.swift": "16f82c89cf3e002d1812e0f3cc9f250cdbca2aa8f1b1d4590722e9a17773bbed",
+    "check-route.mjs": "b48b0f014e2641436b8f32e612e6d2323093ffd3b2318887fd324262512bd159"
+  },
+  "after": {
+    "FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "EmptyRoute.swift": "6c3e74a66d123e0c2470946423ecc5c649b915f47465ef046fef102ea7c15fb1",
+    "RouteChecks.swift": "16f82c89cf3e002d1812e0f3cc9f250cdbca2aa8f1b1d4590722e9a17773bbed",
+    "check-route.mjs": "b48b0f014e2641436b8f32e612e6d2323093ffd3b2318887fd324262512bd159"
+  },
+  "toolchain": "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0\n",
+  "records": [
+    {
+      "name": "red",
+      "status": 1,
+      "sourceSHA256": "6c3e74a66d123e0c2470946423ecc5c649b915f47465ef046fef102ea7c15fb1",
+      "checks": {
+        "current callback owns its captures": false,
+        "current cookie delivers": false,
+        "delivery reaches current sink exactly once": false,
+        "exhausted retired cookie stays inert": true,
+        "exhausted source refuses instead of reusing identity": false,
+        "last representable cookie can be issued": true,
+        "nil callback refuses": true,
+        "old callbacks cannot cause effects after many replacements": false,
+        "old raw cookie cannot address successor": true,
+        "old retirement preserves successor": false,
+        "raw cookie after release refuses": true,
+        "released history remains inert": true,
+        "repeated installation uses fresh cookie": false,
+        "replacement never reuses a cookie": false,
+        "replacement remains live": false,
+        "retirement releases old callback context": true,
+        "second live source refuses without replacing current": false,
+        "stale and nil deliveries have no successor effect": false
+      },
+      "compiler": ""
+    },
+    {
+      "name": "final",
+      "status": 0,
+      "sourceSHA256": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+      "checks": {
+        "current callback owns its captures": true,
+        "current cookie delivers": true,
+        "delivery reaches current sink exactly once": true,
+        "exhausted retired cookie stays inert": true,
+        "exhausted source refuses instead of reusing identity": true,
+        "last representable cookie can be issued": true,
+        "nil callback refuses": true,
+        "old callbacks cannot cause effects after many replacements": true,
+        "old raw cookie cannot address successor": true,
+        "old retirement preserves successor": true,
+        "raw cookie after release refuses": true,
+        "released history remains inert": true,
+        "repeated installation uses fresh cookie": true,
+        "replacement never reuses a cookie": true,
+        "replacement remains live": true,
+        "retirement releases old callback context": true,
+        "second live source refuses without replacing current": true,
+        "stale and nil deliveries have no successor effect": true
+      },
+      "compiler": ""
+    },
+    {
+      "name": "stale-cookie",
+      "status": 1,
+      "sourceSHA256": "f80ca1dc47bb14a3b06d507e15d6972224c39ff9bb6aebaad110ebeda4998238",
+      "checks": {
+        "current callback owns its captures": true,
+        "current cookie delivers": true,
+        "delivery reaches current sink exactly once": true,
+        "exhausted retired cookie stays inert": true,
+        "exhausted source refuses instead of reusing identity": true,
+        "last representable cookie can be issued": true,
+        "nil callback refuses": true,
+        "old callbacks cannot cause effects after many replacements": false,
+        "old raw cookie cannot address successor": false,
+        "old retirement preserves successor": true,
+        "raw cookie after release refuses": true,
+        "released history remains inert": false,
+        "repeated installation uses fresh cookie": true,
+        "replacement never reuses a cookie": true,
+        "replacement remains live": true,
+        "retirement releases old callback context": true,
+        "second live source refuses without replacing current": true,
+        "stale and nil deliveries have no successor effect": false
+      },
+      "compiler": ""
+    },
+    {
+      "name": "retained-capture",
+      "status": 1,
+      "sourceSHA256": "084843fcc1ea37983f156f71c39201a2ccd8112205f3163324d775367442a367",
+      "checks": {
+        "current callback owns its captures": true,
+        "current cookie delivers": true,
+        "delivery reaches current sink exactly once": true,
+        "exhausted retired cookie stays inert": true,
+        "exhausted source refuses instead of reusing identity": true,
+        "last representable cookie can be issued": true,
+        "nil callback refuses": true,
+        "old callbacks cannot cause effects after many replacements": true,
+        "old raw cookie cannot address successor": true,
+        "old retirement preserves successor": true,
+        "raw cookie after release refuses": true,
+        "released history remains inert": true,
+        "repeated installation uses fresh cookie": true,
+        "replacement never reuses a cookie": true,
+        "replacement remains live": true,
+        "retirement releases old callback context": false,
+        "second live source refuses without replacing current": true,
+        "stale and nil deliveries have no successor effect": true
+      },
+      "compiler": ""
+    }
+  ]
+}
