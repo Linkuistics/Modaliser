@@ -39,5 +39,5 @@
     "fullfsync": "https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/fcntl.2.html",
     "persistence_limit": "https://developer.apple.com/documentation/xcode/reducing-disk-writes"
   },
-  "acceptance_scope": "The exact native identity and successful direct file/directory F_FULLFSYNC calls are checked on the report's macOS/APFS runtime. This is not proof of APFS metadata or device persistence across power loss, nor acceptance of another filesystem, changed library, production adapter, or already-weakened storage history. The verifier pins this record but does not fetch source on each run."
+  "acceptance_scope": "The exact native identity, fixture APFS/MNT_LOCAL flags and successful direct file/directory F_FULLFSYNC calls are checked on the report runtime. Runtime profile installation, registration identity, acceptable-mount/device policy, descriptor binding and exclusion remain deployment requirements. This is not proof of APFS metadata/device persistence across power loss, acceptance of another filesystem or changed library, or certification of already-weakened history. The verifier pins this record but does not fetch source on each run."
 }

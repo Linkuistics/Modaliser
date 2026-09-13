@@ -950,6 +950,8 @@ synchronization of the recovered main image and its directory before that store
 entry can authorize an accepted read or later work, including when no hot journal
 is visible. It complements playback synchronization and a **Read snapshot**;
 it neither certifies prior storage history nor replaces a **Resolution seal**.
+Distinct from the pre-open profile/capability check and the registration's
+synchronization-profile identity; neither of those certifies prior history either.
 
 **Retained-tuple snapshot** (native editor transaction) — the complete bounded
 set of this peer's Full, armed and receipt tuples still held durably by the host,

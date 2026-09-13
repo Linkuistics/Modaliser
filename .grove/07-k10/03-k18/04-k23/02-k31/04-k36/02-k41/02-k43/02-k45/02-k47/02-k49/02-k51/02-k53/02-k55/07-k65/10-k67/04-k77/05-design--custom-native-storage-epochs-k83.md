@@ -123,3 +123,17 @@ journal coverage, and treat lack of recovery data separately. A missing journal,
 failed barrier or process exit grants no reset. The existing automatic rollover,
 user-visible recovery, interrupted repair/publication and native quiescence
 requirements all remain; these call-return controls do not settle them.
+
+## Integrated synchronization requirements
+
+k112 requires explicit handling of source-ID/profile mismatch, nonlocal or
+unaccepted mounts, failed installation directory probes and absent/mismatching
+registration profile identity. APFS/MNT_LOCAL plus a successful F_FULLFSYNC
+call is not an acceptable-volume or metadata-persistence proof. Supply that
+premise jointly with k87 and preserve unknown history; never stamp an old store
+as policy-covered merely because its current entry succeeds. A justified profile
+transition needs the existing migration/epoch and quiescence conditions.
+The added commit-phase unlink-directory control observes revision 2 after a
+reported COMMIT error; do not classify that as no-commit. Actual resolver/seal
+composition and other commit-phase failures remain deployed acceptance, while
+this leaf retains usable repair and all existing boot/native boundaries.

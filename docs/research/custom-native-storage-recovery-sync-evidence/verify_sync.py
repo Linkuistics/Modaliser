@@ -50,11 +50,13 @@ def expected_cases() -> set[str]:
         for name in (
             "test_failed_cold_entry_cannot_publish_snapshot",
             "test_refused_format_barrier_failure_remains_pending",
+            "test_commit_unlink_failure_retains_uncertainty",
         )
         for timing in ("before", "after")
     }
     return cases | {
         "test_build_identity",
+        "test_fixture_mount",
         "test_strict_recovery_order",
         "test_unobserved_native_recovery",
         "test_cold_open_has_entry_barrier",
@@ -154,6 +156,20 @@ def main() -> None:
     before = digests(DIRECTORY)
     mutations = (
         (
+            "nonlocal-mount",
+            "REPORT_NONLOCAL",
+            "test_fixture_mount",
+            "mount-profile",
+            "fixture is not local APFS",
+        ),
+        (
+            "omit-commit-phase-fault",
+            "SKIP_PHASE_FAULT",
+            "test_commit_unlink_failure_retains_uncertainty[before]",
+            "commit-failure",
+            "commit unlink failure published success",
+        ),
+        (
             "omit-journal-directory",
             "OMIT_JOURNAL_BARRIER",
             "test_strict_recovery_order",
@@ -242,6 +258,32 @@ def main() -> None:
             assert not matches(observed, "UNRELATED_FAILURE", line), "wrong-message control"
             assert digests(directory) == frozen, name
             controls[name] = {"case": target, "failure": observed, "assertion": marker}
+        quality_checks: dict[str, dict[str, str | int | list[str]]] = {}
+        for name, command in (
+            ("ruff", ["ruff", "check", "--select", "E,F,I,UP,B", "--ignore", "E501", "."]),
+            ("format", ["ruff", "format", "--check", "--line-length", "100", "."]),
+            (
+                "pyright",
+                [
+                    "uvx",
+                    "pyright",
+                    "--pythonpath",
+                    sys.executable,
+                    "--project",
+                    "pyrightconfig.json",
+                ],
+            ),
+        ):
+            checked = subprocess.run(
+                command, cwd=DIRECTORY, capture_output=True, text=True, timeout=60, check=True
+            )
+            quality_checks[name] = {
+                "command": command,
+                "cwd": str(DIRECTORY),
+                "exit_code": checked.returncode,
+                "stdout": checked.stdout,
+                "stderr": checked.stderr,
+            }
         after = digests(DIRECTORY)
         assert after == before, "measured subjects moved"
         compiler = subprocess.run(
@@ -257,6 +299,7 @@ def main() -> None:
             "cases": baseline.cases,
             "observations": baseline.observations,
             "mutation_controls": controls,
+            "quality_checks": quality_checks,
             "verifier_controls": {"wrong_line": "rejected", "wrong_message": "rejected"},
             "scope": "Native call order, real successful F_FULLFSYNC returns, injected failures "
             "and owned process exits. No power-loss, hardware-cache, production reader, "

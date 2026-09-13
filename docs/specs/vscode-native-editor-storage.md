@@ -613,7 +613,15 @@ for every store connection, including diagnostic reads, recovery, commits and
 seals. SQLite documents [VFS shims](https://www.sqlite.org/vfs.html#vfs_shims) as
 a supported extension surface. This policy is private to the store; it does not
 replace the process's default VFS or change unrelated SQLite users. Forward the
-underlying locking and I/O, and require the following additional barriers:
+underlying locking and I/O for the admitted main database and its named main
+rollback journal, and require the following additional barriers. Other file
+kinds, including statement sub-journals, temporary databases/journals, WAL and
+super-journals, must return a clean SQLite open error before underlying open;
+they must never abort the host or silently bypass this policy. Allocation must
+establish that the admitted statements and library stay within this file-kind
+surface, including spills, or supply a reviewed extension with its own bounds.
+The pager probe's abort for unsupported kinds is a fixture limitation, not this
+deployment refusal path.
 
 | Boundary | Required completion before continuing |
 |---|---|
@@ -636,22 +644,77 @@ The same policy on application commits and seals closes the next transaction's
 boundary too. Configure/verify EXTRA and DELETE only outside a transaction,
 after recovered-format validation; keep fullfsync enabled. The pinned recovery
 ordering and all barrier paths must be re-established if the library, VFS,
-filesystem or adapter changes. Unknown profiles and missing synchronization
-capabilities take explicit recovery/repair; they never silently select a weaker
-profile. Every participating operation must use the policy from enrollment
-onward. A successful entry barrier cannot retroactively certify a store whose
-earlier accepted Bind, promotion or Arm used weaker or unknown persistence.
+filesystem or adapter changes.
 
-The host must bind every synchronization descriptor to the exact main/journal
-inode used by SQLite and the excluded directory, retain it for the owned I/O
-lifetime, and prevent store, journal or directory replacement throughout. No
-same-main-inode descriptor may close while SQLite holds locks. A second open by
-pathname alone is not the deployment binding proof. The experiment relies on
-owned paths and one connection per process; runtime registration, descriptor
-identity/cleanup and callback fencing remain publication's duties. The
+Before every worker's first SQLite open, policy installation must compare the
+linked sqlite3_sourceid() with the accepted native source ID in the
+[source record](../research/custom-native-storage-recovery-sync-evidence/source_record.json),
+check the selected base VFS and host adapter identity against that accepted
+profile, and explicitly select the owned shim. A library pathname is diagnostic
+only: a dyld-cache image name need not name an on-disk file. Under publication's
+exclusion, fstatfs on the retained store directory and main descriptor must
+report APFS and MNT_LOCAL, with the expected mount identity. Journal descriptors
+must satisfy the same mount condition when opened. Perform one checked directory
+F_FULLFSYNC before permitting SQLite recovery; a missing, failed or untrusted
+result refuses entry. These are runtime compatibility/capability checks, not
+measurements of directory persistence. An APFS/local flag and successful call
+alone cannot admit an arbitrary volume: publication and boot/repair must define
+the acceptable-mount/device persistence premise and bind its evidence to the
+registered store. Unknown profiles, mounts or capabilities take explicit
+recovery/repair with obligations retained; no default or weaker fallback is
+selected. A fresh check is required after joining a failed worker or changing
+the bound mount. The native pager probe asserts its fixture's APFS/local flags
+but implements neither this installation gate nor mount acceptance.
+
+Registration must durably bind the epoch/store to a synchronization-profile
+identity covering the accepted library, base VFS, adapter policy version and
+mount/persistence contract. Publish it with enrollment before any operation can
+escape; every entry compares it with the installed profile. Missing, malformed
+or mismatching identity is unknown history, never permission to backfill a
+profile stamp over existing bytes. Publication owns its encoding, atomicity and
+exclusion; boot/repair owns justified migration or epoch transition when the
+profile changes. The fixed image remains format 4 and receipts version 1.
+This registration records intended enrollment policy, not proof that no outside
+reader recovered the store: exclusive access and trustworthy history remain
+required. Every participating operation, including diagnostics, must use the
+policy from enrollment onward. A successful entry barrier cannot retroactively
+certify earlier accepted Bind, promotion or Arm under weaker or unknown persistence.
+
+The required property is that SQLite and the synchronization descriptor address
+the same main/journal object throughout their shared lifetime, in the excluded
+directory. This does not require access to private unix-VFS descriptor fields.
+Opening both by the same path is admissible only inside publication's established
+exclusion window: check descriptor/path device and inode equality at each open,
+retain the directory binding, and prevent replacement between those observations
+and all later I/O. Check the main database's supported
+[HAS_MOVED file control](https://www.sqlite.org/c3ref/c_fcntl_begin_atomic_write.html)
+before each entry barrier; a moved or unavailable result refuses. It is not a
+journal identity check, and repeated stat/HAS_MOVED checks cannot by themselves
+exclude replacement between calls. Publication must prove the complete
+path-to-object argument and exercise replacement and surviving-descriptor
+controls, not present a second pathname open as standalone proof. Retain all
+handles for the owned I/O lifetime; no same-main-inode descriptor may close
+while SQLite holds locks. The experiment relies on owned paths and one
+connection per process; runtime registration, descriptor identity/cleanup and
+callback fencing remain publication's duties. The
 allocation design must price the descriptor lifetimes, VFS bookkeeping, each
 additional flush, the read snapshot and all playback/journal workspace. A
 timeout cannot kill a flush into completion or release its owner.
+
+The frozen pager fixture observes five direct F_FULLFSYNC calls during hot
+playback (journal, directory, main, pre-delete main, post-delete directory),
+then two for entry; cold entry has two. Its later revision-changing commit has
+seven: journal and directory twice, main, pre-delete main, post-delete directory.
+The installation directory probe above is additional and is not implemented by
+that fixture. These are observed operation shapes, not peak counts for all
+statements, spills, seals or cleanup. Retain the repeated journal-directory,
+pre-delete and entry calls deliberately: elision would introduce per-file and
+prior-path state into failure/cleanup handling. Keep fullfsync enabled as the
+underlying policy even though checked direct calls can repeat its work. The
+forwarder observes base xSync calls/flags, not Apple's internal syscall count;
+upstream source cannot turn those into measured Apple F_FULLFSYNC totals.
+Allocation must price both base and direct synchronization for the actual
+statement profile, without inferring a latency bound from these counts.
 
 ### Barrier failure, retry and restart
 
@@ -989,7 +1052,7 @@ epoch, correct SQLite/filesystem operation, joined writers and no outside
 replacement, deletion, rollback or uncoordinated writer. Ordinary open refuses
 an earlier-boot image, including an empty one. It cannot use Partial or Waiter
 to release admission after power loss. The enforced synchronization boundary
-are prerequisites for that future argument, not a claim that a process-kill
+is a prerequisite for that future argument, not a claim that a process-kill
 experiment tested device caches, directory persistence or OS failure.
 
 Routine boot rollover is a required startup path distinct from damaged-store

@@ -86,6 +86,15 @@ def test_build_identity(probe: Path, record_property: Record) -> None:
     record_property("native", process.stdout.strip())
 
 
+def test_fixture_mount(probe: Path, tmp_path: Path, record_property: Record) -> None:
+    rows = run(probe, tmp_path / "owned.sqlite", "init")
+    recorded(rows, record_property)
+    filesystem = next(row for row in rows if "filesystem" in row)
+    assert filesystem.get("filesystem") == "apfs" and filesystem.get("local") == 1, (
+        "fixture is not local APFS"
+    )  # mount-profile
+
+
 def hot(probe: Path, path: Path, record: Record, *, wrong: bool = False) -> bytes:
     run(probe, path, "wrong-init" if wrong else "init")
     original = path.read_bytes()
@@ -280,6 +289,28 @@ def test_subsequent_commit_follows_barrier(
         for row in rows
     )
     assert result(run(probe, path))["revision"] == 2
+
+
+@pytest.mark.parametrize("timing", ["before", "after"])
+def test_commit_unlink_failure_retains_uncertainty(
+    probe: Path, tmp_path: Path, record_property: Record, timing: str
+) -> None:
+    path = tmp_path / "owned.sqlite"
+    hot(probe, path, record_property)
+    rows = run(probe, path, operation="commit", fault=f"commit:{timing}-delete-directory")
+    recorded(rows, record_property)
+    commit_rows = [row for row in rows if row.get("phase") == "commit"]
+    assert any(row.get("event") == "delete" and row["rc"] == 0 for row in commit_rows)
+    assert result(rows)["accepted"] == 0 and result(rows)["poisoned"] == 1, (
+        "commit unlink failure published success"
+    )  # commit-failure
+    assert result(rows)["rc"] != 0
+    assert not Path(str(path) + "-journal").exists(), "unlink did not complete"
+    current = path.read_bytes()
+    retried = run(probe, path)
+    record_property("retry", json.dumps(retried, sort_keys=True))
+    assert result(retried)["accepted"] == 1 and result(retried)["revision"] == 2
+    assert path.read_bytes() == current, "fresh entry replayed the original operation"
 
 
 def test_resurrected_old_journal_rolls_back_later_commit(

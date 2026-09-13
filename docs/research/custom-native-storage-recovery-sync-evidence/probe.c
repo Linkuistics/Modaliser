@@ -54,21 +54,33 @@ static int main_descriptor(void) {
     return -1;
 }
 
+static int fault_matches(const char *site) {
+    const char *separator = strchr(fault, ':');
+    if (!separator) return !strcmp(fault, site);
+#ifdef SKIP_PHASE_FAULT
+    return 0;
+#else
+    size_t length = (size_t)(separator - fault);
+    return strlen(phase) == length && !strncmp(fault, phase, length) &&
+           !strcmp(separator + 1, site);
+#endif
+}
+
 static int flush(int fd, const char *site) {
     char before[96], after[96], stop[96];
     snprintf(before, sizeof(before), "before-%s", site);
     snprintf(after, sizeof(after), "after-%s", site);
     snprintf(stop, sizeof(stop), "stop-%s", site);
     int rc;
-    if (!strcmp(fault, before)) {
+    if (fault_matches(before)) {
         rc = -1;
         errno = EIO;
     } else {
         rc = fcntl(fd, F_FULLFSYNC, 0);
     }
     event("fullfsync", site, F_FULLFSYNC, rc == 0 ? 0 : errno);
-    if (!strcmp(fault, stop)) _exit(86);
-    if (!strcmp(fault, after)) rc = -1; /* Completed call, failed/lost result. */
+    if (fault_matches(stop)) _exit(86);
+    if (fault_matches(after)) rc = -1; /* Completed call, failed/lost result. */
     if (rc != 0) poisoned = 1;
 #ifdef IGNORE_BARRIER_ERROR
     return SQLITE_OK;
@@ -212,7 +224,11 @@ int main(int argc, char **argv) {
     if (directory_fd < 0) return 2;
     struct statfs filesystem;
     if (fstatfs(directory_fd, &filesystem) != 0) return 2;
-    printf("{\"filesystem\":\"%s\"}\n", filesystem.f_fstypename);
+    int local = (filesystem.f_flags & MNT_LOCAL) != 0;
+#ifdef REPORT_NONLOCAL
+    local = 0;
+#endif
+    printf("{\"filesystem\":\"%s\",\"local\":%d}\n", filesystem.f_fstypename, local);
     observer = *base;
     observer.pNext = NULL;
     observer.zName = "modaliser-recovery-observer";
@@ -268,6 +284,8 @@ int main(int argc, char **argv) {
             check(sql(db, "PRAGMA synchronous=EXTRA; PRAGMA journal_mode=DELETE;"), "write settings");
             phase = "commit";
             rc = sql(db, "BEGIN IMMEDIATE; UPDATE image SET revision=revision+2; COMMIT");
+            /* Keep this latch check even in IGNORE_BARRIER_ERROR: that mutation
+             * tests entry failure permitting a later write, not its publication. */
             accepted = rc == SQLITE_OK && !poisoned;
             if (accepted) check(scalar(db, "SELECT revision FROM image", &revision), "read commit");
         }

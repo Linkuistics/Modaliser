@@ -85,8 +85,29 @@ journal admission/playback/schema/pager work and original/current-seal image
 pairs. The redundant pre-delete main flush is a deliberate conservative cost.
 A blocked flush has no measured latency bound and keeps its owner. Pin and
 contest the actual deployed adapter's setup/order and descriptor lifetime;
-the 39-case native probe is a minimal pager fixture, not the fixed format or
+the native pager probe is a minimal pager fixture, not the fixed format or
 full resource-bound proof. The frozen report separates process exits, injected
 failures and real successful direct calls from unmeasured power-loss persistence.
 Publication k87 still owns identity binding and exclusion. Consume k110's
 same-stem review and any integration before fixing these bounds.
+
+## Integrated synchronization requirements
+
+Consume k112 before allocation. The frozen native trace has five direct flushes
+in hot playback plus two at entry, two on cold entry, and seven in its later
+commit. The installation directory capability probe is additional and unmeasured
+by that fixture. Retained duplicate directory, pre-delete and entry calls are
+deliberate conservative costs; underlying fullfsync remains on and its internal
+Apple syscall count is unobserved. Price actual statements/spills/seals/cleanup,
+not only these fixture counts. Other VFS file kinds must refuse cleanly before
+underlying open: establish that the admitted statements avoid statement/temp
+file spills or supply a reviewed bounded extension. The fixture abort is not
+an acceptable host failure path.
+
+The new commit-phase unlink-directory controls show a reported COMMIT error
+with the later revision visible on fresh entry. The probe is not an implemented
+seal or resolver; preserve original/current-seal image-pair resources and require
+actual adapter acceptance for other commit faults, ERROR-state cleanup and
+resolution classification. k87 keeps binding/registration/profile checks; k83
+keeps acceptable-volume evidence and usable recovery for failed or unknown
+profiles. No power-loss or production-adapter proof is inferred.

@@ -121,8 +121,8 @@ k110 supplies the Apple SQLite/unix/local APFS synchronization profile through
 an explicitly selected forwarding VFS before open. Checked direct journal/main
 and directory flushes protect playback and unlink; the recovery entry barrier
 also covers cold opens and completed playback followed by format refusal.
-Application commits and seals use the same policy. The native instrument passes
-39 cases and six assertion-specific mutations, separating call returns, injected
+Application commits and seals use the same policy. The integrated native instrument passes
+42 cases and eight assertion-specific mutations, separating call returns, injected
 failures and owned process exits from unmeasured physical power-loss persistence.
 See `docs/research/custom-native-storage-recovery-sync.md` and the current storage
 spec. Its required same-stem review and any integration precede k91.
@@ -133,3 +133,23 @@ a fresh successful barrier is neither historical freshness nor a seal or native
 certificate. k87 keeps exact-inode/directory binding and runtime/path/callback
 exclusion. The full deployed reader still owes native-library order/coherence
 controls. This node and its ancestors remain live; no storage ADR or adoption.
+
+## Integrated synchronization handoff
+
+k112 applies runtime profile/capability and registration-history requirements,
+clarifies same-object descriptor binding under exclusion and clean refusal of
+other VFS file kinds, and records conservative flush costs from the actual trace.
+Hot playback has five direct flushes plus two entry flushes; the later commit
+has seven. Base Apple syscalls are unobserved. Publication k87 and epoch repair
+k83 retain acceptable-mount/device evidence, profile identity and exclusion;
+k91 must bound the admitted statement/file-kind surface and price all flushes.
+
+The frozen synchronization report adds local-APFS acceptance and two commit-phase
+unlink-directory failure cases with fresh-entry later-image observations, plus
+two assertion-specific controls. Quality commands/results now run within the
+frozen interval. All previous native cases and controls remain; the independent
+codec/reader report re-freezes 374 cases and 71 mutations against the clarified
+contract. Actual seal/resolver composition, full native reader and deployment
+acceptance remain outstanding; no power-loss, metadata-persistence or runtime
+proof is supplied and no ancestor closes. Allocation may consume this repair
+after k112 retires.
