@@ -132,4 +132,16 @@ module editorAdmissionRecovery_test {
     .then(receipt(1, 1, 1))
     .expect(s.jobs.get(1).reply and s.cells == Set() and s.history == 2 and
       not(s.jobs.get(2).ack) and safety)
+  run unnamedDrainAndNamedActiveRefuseBeginTest = attached.then(command(1))
+    .then(stop(1)).then(join(1)).then(retireReceipt(1)).then(commit(1))
+    .then(receipt(1, 1, 1)).then(acknowledge(1)).then(deleted(1)).then(peerClose(1))
+    .then(full(2)).then(sendAttach(2)).then(deliverAttach(2))
+    .then(request).then(commit(3)).then(sendBegin(3))
+    .expect(s.jobs.get(3).keep == Set(2) and s.cells == Set(1, 2) and
+      s.jobs.get(1).command and not(s.jobs.get(1).held) and safety)
+    .then(refuseBegin(3))
+    .expect(s.refused and s.cells == Set(1, 2) and s.lastBegin == 2 and
+      s.jobs.get(1).command and s.jobs.get(2).phase == Attached and safety)
+    .then(finishCommand(1)).then(deliverBegin(3))
+    .expect(s.cells == Set(2, 3) and safety)
 }

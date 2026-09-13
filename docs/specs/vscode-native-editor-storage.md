@@ -411,6 +411,15 @@ values plus an explicit host projection keep those checks local without granting
 receipt admission or native authority to valid bytes. Format 4 and receipt
 version 1 retain their encodings; this interface split requires no migration.
 
+The table also owns supersession and finalization: a newer accepted begin stops
+older initiation without settling a command; attachment may precede old command
+drain, but navigation waits. Finalization records history only in ticket order,
+and duplicates are acknowledged only while their exact value remains retained.
+The live-assigned row assumes truthful host outcomes, so receiver acceptance
+alone cannot certify native success, even for a live never-attached tuple. The
+closed unattached-retired row explicitly refuses native-effect outcomes. These
+are receiver rules and premises, not changes to the typed value domain.
+
 ### Decode and allocation order
 
 1. Bound the main file's byte extent before opening it through SQLite. Read

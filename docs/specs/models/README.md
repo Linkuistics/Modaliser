@@ -391,6 +391,22 @@ exercises real receipt field domains and semantic JSON equality using two
 descriptor cells and one history cell. It supplies no host admission, storage
 or native-witness proof and is not composed with this Quint abstraction. The
 two instruments cross-check the history rule at different representations.
+They also agree on superseding older descriptors, attachment before old command
+drain, and one-shot command initiation. The transaction receiver table is
+normative. Quint supplies host admission/promotion and send/delivery ordering;
+the typed fixture supplies the full outcome domain, independent dialog tuple
+and exact refusal atomicity. A live-assigned tuple trusts truthful host outcomes
+in both instruments; only the closed unattached-retired row rejects first native
+outcomes. Neither receiver certifies the truth of native success.
+
+`unnamedDrainAndNamedActiveRefuseBeginTest` closes and deletes the old host
+receipt while its command still owns a descriptor, attaches the next Active,
+then supplies a begin retaining only that Active. Descriptor capacity refuses
+it until old command drain. The Python case has the same receiver sequence,
+with host deletion/stream join supplied, and a dedicated eviction mutation.
+Its separate two-named-retired-descriptor fixture remains a robustness input
+outside legal host replacement ordering; a checked transition-to-fixed-state
+comparison establishes that fixture's narrower provenance.
 
 The model does **not** compose the complete earlier worker and executor-lifecycle
 machines. A single pending-command flag and conditional `certifyEffect` event

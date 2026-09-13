@@ -945,7 +945,10 @@ across that opening. See the candidate transaction
 retained in a bounded companion dialog cell after cancellation or EOF retired
 its unstarted activation. It owns no work or stream, but can accept a first
 matching executor-lost receipt. It is distinct from an already accepted receipt
-retained for identical replay.
+retained for identical replay. A newer accepted begin can retire an older
+unstarted descriptor while retaining its identity; retaining it cannot revive
+attachment. Consuming an older descriptor need not record history when a newer
+receipt already occupies that cell.
 
 **Receipt value / receipt admission** (native editor transaction) — respectively
 the closed typed tuple, version and outcome decoded from bounded bytes, and the
@@ -953,6 +956,9 @@ companion's decision against its own descriptors and history. Value equality
 includes every field and ignores JSON member order and insignificant whitespace.
 Valid bytes create neither a receiver nor a native completion witness. A host
 LocalRetired record is neither a companion descriptor nor a receipt source.
+The live-assigned receiver row trusts truthful host outcomes; it does not check
+native success independently. Receipt acceptance cannot settle a pending command,
+and attachment during an older command's drain cannot start navigation early.
 
 **Receipt history** (native editor transaction) — the companion's one retained
 terminal-value cell, separate from its two descriptor cells and pending commands.

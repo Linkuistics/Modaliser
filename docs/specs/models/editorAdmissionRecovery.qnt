@@ -227,6 +227,8 @@ module editorAdmissionRecovery {
   }
   // Receiver reads its own bounded cells/history, never the host's durable role.
   // Payload 1 abstracts executor-lost/no-effect; 2 is a focus-success control.
+  // Live assigned tuples assume truthful host outcomes, not independent native
+  // validation; only UnattachedRetired restricts a first payload to no-effect.
   pure def accepts(x: State, k: int, owner: int, payload: int): bool =
     x.jobs.get(k).owner == owner and (
       (x.cells.contains(k) and

@@ -36,6 +36,18 @@ CONTRACTS = (
     "docs/research/custom-native-storage-encoding.md",
 )
 CASE_NOTES = {
+    "test_omitting_begin_cannot_evict_attached_command_owner": (
+        "Original case identity retained; attachment may precede old command drain, "
+        "while command initiation still waits for that drain."
+    ),
+    "test_retained_descriptors_exhaust_capacity_without_evicting_history": (
+        "Robustness input outside legal host waiter-replacement ordering; its fixed "
+        "pre-state is now asserted. The unnamed-drain/named-active case is reachable."
+    ),
+    "test_retained_capacity_guard_from_fixed_receiver_state": (
+        "Fixed robustness state, now equated to the transition witness; not legal "
+        "host admission reachability."
+    ),
     "test_first_unattached_receipt_checks_full_tuple": (
         "Original case identity retained; admission now uses two companion descriptor cells "
         "and history, with no host LocalRetired stand-in."
@@ -51,6 +63,13 @@ CASE_NOTES = {
     ),
 }
 CONTROL_NOTES = {
+    "ignore-retained-descriptors": (
+        "Retains the fixed robustness-state obligation; the matching transition "
+        "witness is asserted separately, not a legal host-ordering claim."
+    ),
+    "capacity-refusal-evicts-history": (
+        "Refusal atomicity under a robustness snapshot outside legal host ordering."
+    ),
     "ignore-retained-outcome": (
         "Original control identity retained; the immutable comparison now belongs to "
         "receiver_model.py, independently of codec value/domain validation."
@@ -450,6 +469,47 @@ RECEIVER_FORMAT_MUTATIONS: tuple[Mutation, ...] = (
     ),
 )
 RECEIVER_MUTATIONS: tuple[Mutation, ...] = (
+    (
+        "begin-does-not-supersede-unattached",
+        "test_new_begin_supersedes_retained_unattached_descriptor",
+        "superseded descriptor attached",
+        (("replace(cell, cancelled=True, retired=cell.retired or not cell.attached)", "cell"),),
+    ),
+    (
+        "begin-does-not-stop-attached",
+        "test_new_begin_cancels_old_attached_initiation",
+        "superseded descriptor started command",
+        (("replace(cell, cancelled=True, retired=cell.retired or not cell.attached)", "cell"),),
+    ),
+    (
+        "drain-blocks-attachment",
+        "test_attachment_can_precede_old_command_drain",
+        "old drain blocked attachment",
+        (
+            (
+                "if cell.attached or cell.retired",
+                "if self.pending_command is not None or cell.attached or cell.retired",
+            ),
+        ),
+    ),
+    (
+        "command-can-restart",
+        "test_command_initiation_is_one_shot",
+        "settled command started again",
+        (("or cell.navigated", "or False"),),
+    ),
+    (
+        "unnamed-drain-evicted-for-capacity",
+        "test_unnamed_drain_and_named_active_refuse_begin",
+        "unnamed drain evicted for capacity",
+        (("cell.attached or cell.tuple == self.pending_command", "False"),),
+    ),
+    (
+        "late-first-receipt-overwrites-history",
+        "test_late_first_receipt_keeps_newer_receipt_history",
+        "late first receipt replaced newer history",
+        (("self.history is None or receipt.tuple.ticket > self.history.tuple.ticket", "True"),),
+    ),
     (
         "accept-first-unattached-success",
         "test_value_domain_does_not_decide_first_unattached_admission[focus-observed]",

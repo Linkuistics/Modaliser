@@ -247,7 +247,11 @@ adapter.
 Companion contains exactly two optional Descriptor cells and one optional
 Receipt history cell. Each descriptor owns its complete tuple, attachment and
 retirement state, cancellation and any accepted receipt. A separate scalar
-holds the original pending command key. Receipt acceptance can set cancellation
+holds the original pending command key; a descriptor's navigated bit prevents
+restarting its abstract command after settlement. Accepted begin cancels every
+older descriptor and retires retained unstarted ones. A current descriptor can
+attach while an old command drains, but its command cannot begin until that drain.
+Receipt acceptance can set cancellation
 and retain the receipt, but cannot clear that command. Only its exact settlement
 event can release it. Six permutations of receipt arrival, command settlement
 and a later waiter begin check both retained ownership and successor isolation.
@@ -259,8 +263,16 @@ These are deterministic finite traces, not exhaustive schedule exploration.
 | Identical and conflicting values | Reordered/whitespace-padded JSON equals the entire retained typed receipt. Every defined retained outcome can be replayed. A different valid outcome refuses in both history and a command-draining descriptor, preserving the original value and precise refusal reason. |
 | Complete original tuple | Peer, executor, request, activation and opening ticket each have a changed-field refusal against descriptor and history. A live dialog has its own independently supplied tuple. |
 | Absent or successor state | An unknown receipt cannot create history. Permitted eviction makes a late old receipt refuse without changing the newer descriptor or command. A fresh replacement peer starts empty; rewriting the old peer address still cannot find the original tuple. |
-| Bounded retention | Two retained descriptors refuse another begin without evicting even an unnamed history cell. A valid omitting snapshot can reclaim an inert cell; attached/command-owned cells remain. Unknown, duplicate, foreign, overlong and stale snapshots refuse before mutation. |
+| Bounded retention | The reachable unnamed command-draining descriptor plus named active descriptor refuses another begin without mutation. The separate two-named-unattached-retired case is a robustness input outside legal host waiter-replacement ordering; it also checks unnamed history preservation and asserts equality with the fixed mutation pre-state. An omitting snapshot can reclaim an inert cell; attached/command-owned cells remain. Unknown, duplicate, foreign, overlong and stale snapshots refuse before mutation. |
 | History ordering | Late command completion and a first older receipt consume their own descriptor while retaining a newer receipt. A subsequent absent old replay refuses. Complete-tuple ownership and ticket ordering remain separate comparisons. |
+| Dialog lifecycle | Retained old unstarted descriptors cannot attach after a newer begin; old attached descriptors cannot initiate commands. A current attachment may precede old drain, and an abstract command cannot restart after settlement. Each obligation has its own restoring mutation. |
+
+The live-assigned row intentionally assumes truthful host outcomes rather than
+checking attachment to validate success. The before-offer test injects all six
+domain-valid outcomes into that row, including success on a never-attached tuple;
+it tests this admission limit, not legal host production of those values. The
+closed unattached-retired row has the explicit four-outcome restriction. Both
+receiver instruments follow this distinction; it grants no native authority.
 
 The first-old-receipt case exposed a gap in the earlier Quint receive transition.
 Its ordinary prelude locally retires an old unattached host opening, promotes
@@ -278,7 +290,11 @@ verifier supply the reported results.
 
 The fixture assumes an already assigned, stream-bound opening ticket/tuple and
 a truthful complete retained snapshot serialized with host storage and send
-fences. Evicted unattached streams have already joined; the model has no socket,
+fences on host-reachable traces. The explicitly labelled two-retired-descriptor
+robustness trace violates host replacement ordering, while still supplying a
+well-formed known-tuple snapshot. Its transition/fixed-state equality establishes
+receiver reachability under those inputs only. Evicted or superseded unattached
+streams have already joined; the model has no socket,
 timer or subscription and does not count real streams. It checks receiver cell
 capacity separately from the earlier abstraction's stream bound. A command
 settlement is an injected event, not a measured VSCode promise. No host phase,
@@ -286,6 +302,11 @@ native evidence or durable image enters receiver admission. Inbound byte bounds
 precede decoding, but these cell counts do not price total allocations. The
 application/caching, SQLite resolution and admission models remain separate
 instruments; no composed production store/worker or native effect is established.
+The transaction table is normative for both instruments. Quint supplies host
+admission/promotion and send/delivery ordering absent from Python; Python supplies
+the full typed receipt domain and exact refusal atomicity absent from Quint's
+two-payload abstraction. They agree on the modelled supersession, attachment/drain,
+one-shot navigation and history rules; neither establishes complete wire lifecycle.
 
 ## Reproduce and evidence
 
@@ -307,7 +328,7 @@ only at its named case, message and source assertion line. Wrong-line and
 wrong-message probes must fail to match; a unit control also rejects a different
 case and setup error. Mutants run only their named case, not the entire suite.
 
-The completed run passes 353 cases and kills fifty-six mutations at their intended
+The completed run passes 358 cases and kills sixty-two mutations at their intended
 assertions. The measured Python-linked SQLite build is separate from Apple's
 library characterized by the [native join controls](custom-native-storage-join.md).
 Ruff checks and formatting at 100 columns and strict Pyright also pass; the
@@ -376,7 +397,7 @@ uses the preceding committed report; equal totals alone would not establish it.
 The receiver update retains all earlier case/control identities. The immutable
 conflict case now tests Companion history, and the first-unattached case builds
 an actual companion descriptor rather than borrowing LocalRetired. Their report
-annotations state that changed seam. Eleven new private receiver mutations
+annotations state that changed seam. The private receiver mutations
 contest first-outcome admission, absent/foreign tuple acceptance, successor
 mutation, manufactured command settlement, draining conflicts, history ordering,
 retained capacity, atomic refusal and stale opening tickets. The existing
@@ -384,8 +405,15 @@ byte-equality mutation remains a codec control; no receiver policy returns to it
 The capacity mutation initially corrupted its own setup, so an unknown-retains
 refusal masked the intended capacity failure and a later assertion failed
 instead. The verifier rejected that attribution. Its isolated control now starts
-from the same explicitly stated two-descriptor/one-history state; the unmutated
-transition trace still establishes that state independently.
+from the fixed two-descriptor/one-history robustness state; the unmutated
+transition trace asserts equality with that exact fixture. This is not host
+admission reachability. The reachable unnamed-drain/named-active refusal has a
+separate Python case and mutation and a Quint trace. A dedicated Python
+`late-first-receipt-overwrites-history` control contests first-receipt finalization
+independently of the retained late-drain control. Lifecycle repairs add isolated
+supersession, early-attachment and repeated-command controls. Existing identities
+remain, with the revised attachment and robustness-case obligations annotated
+in the report.
 
 The codec's schema control runs against conforming data, and the page control
 runs against an intact wrong-format database. Neither earns its result from a

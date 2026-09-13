@@ -62,3 +62,27 @@ cuts its own same-stem review and any integration precedes its consumer.
 These are outstanding design requirements, not accepted format defects. k91
 retains every original peak journal, allocator and original/current-seal-pair
 obligation; k87/k83/k62/k63/k55/k57 retain their existing boundaries. No node closes.
+
+## Reviewed semantics handoff
+
+custom-native-storage-semantics-k94 completes its conditional design through
+application binding k96/k99/k100, cache policy k97/k101/k102/k103/k104/k105 and
+receivers k98/k106/k107. Consume format 4 and receipt version 1 unchanged. The
+typed Receipt/ReceiptTuple codec and host projection remain independent of
+receiver state; LocalRetired never projects a receipt. The transaction table
+now states conditional history recording, retained-only replay acknowledgement
+and the live truthful-host-outcome premise explicitly. Acceptance is not a
+native-success certificate.
+
+Python and Quint agree on supersession, attachment before old command drain,
+one-shot initiation and ticket-ordered finalization. The unnamed-drain plus
+named-active capacity refusal has a legal admission trace; the two-named-retired
+fixture is explicitly a robustness input outside legal host ordering. Frozen
+reports preserve every prior identity, passing 358 encoding/cache/receiver cases
+and 62 isolated mutations, plus 48 admission traces and 24 mutations. These
+instruments do not compose the real wire, worker, store or native effect.
+
+k95 still owns recovery/read ordering and partial-page availability before k91
+bounds peak journal/allocator/original-and-seal-pair use. k87/k83 retain
+publication/exclusion and boot/repair; k62/k63/k55/k57 retain native, command and
+actual-companion acceptance. This node and its ancestors remain live.

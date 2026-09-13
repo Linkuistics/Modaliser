@@ -546,19 +546,25 @@ companion work remains peer-owned.
 | Either side in the opening | EOF, cancellation, capture failure or opening expiry | Disable sends, close and join local work; ignore late replies. Pending writes keep their owner/capacity. Apply opening retirement only after the required joins and evidence. |
 | Either live side, including before attachment | `cancel` | Cancel and drain; duplicates harmless. |
 | Executor awaiting acceptance | `accepted` | Bind the tuple durably; the synchronized attachment-send fence also requires this original opening to remain admitted and uncancelled after the write. |
-| Companion awaiting attachment | `attached` | Navigate only if still current and uncancelled. |
+| Companion awaiting attachment | `attached` | Accept once only if still current and uncancelled. Attachment may precede an older command's drain; navigation starts at most once and waits for that drain. |
 | Executor attached without an offer | `offer` | Prepare/inspect only if still current and uncancelled. |
 | Companion offered, without ready | `ready` | Revalidate publicly; cancellation during the await prevents permit. |
 | Executor ready | `permit` | Fresh native resolution and one focus attempt if still eligible. |
-| Companion with an assigned tuple, before or after offer | `settled` on that tuple's dialog, or a single-line recovery receipt | Require the complete original tuple. Accept a first terminal value or an identical retained value, cancel only this activation's further initiation, and drain its commands. An unattached activation can instead retire on cancellation/EOF without that receipt. |
-| Companion with a retained unattached-retired descriptor | First matching single-line recovery receipt | Accept `executor-lost` (or an ordinary no-effect cancellation/expiry/refusal), record that immutable receipt and answer `fully-retired`; do not enqueue or cancel any successor. |
+| Companion with a live assigned tuple, before or after offer | `settled` on that tuple's dialog, or a single-line recovery receipt | Require the complete original tuple. Under the truthful-host-outcome premise, accept a first terminal value or an identical retained value, cancel only this activation's further initiation, and drain its commands. Apply the finalization row below. The receiver does not independently validate native success, even for a live never-attached tuple. An unattached activation can instead retire on cancellation/EOF without that receipt. |
+| Companion with a retained unattached-retired descriptor | First matching single-line recovery receipt | Accept only `executor-lost`, `cancelled`, `expiry` or `refusal`. Consume the descriptor, apply the finalization row below and answer `fully-retired`; do not enqueue or cancel any successor. |
+| Companion accepting or finalizing a receipt | First admissible receipt, or original command settlement after receipt acceptance | While its command is pending, retain the receipt in its descriptor and answer `receipt-accepted`; acceptance never settles a command. Otherwise release only that descriptor and answer `fully-retired`. Record its immutable receipt in history only if history is empty or holds an older ticket; preserve newer history. A finalized receipt answers `fully-retired` even when newer history prevents recording. |
 | Executor without an offer, or after settlement | `done` | Finish the dialog; this cannot settle a pending native call. |
 | Cancelled side | Matching late `attached`, `offer`, `ready`, `permit` | Consume without starting work. |
-| Retired tuple | Identical terminal duplicate | Acknowledge retained history only; never modify a successor. |
+| Previously accepted tuple | Identical terminal duplicate | Acknowledge only while the exact immutable value remains in its command-draining descriptor (`receipt-accepted`) or history (`fully-retired`). If an older accepted value was not recorded or has been evicted and its descriptor is gone, refuse the duplicate; never modify a successor. |
 
 The first-receipt row uses the single-line recovery connection because the
 original dialog stream is closed. It rejects `focus-observed` and `native-error`:
-an unattached activation cannot have issued native work. It consumes a retained descriptor;
+under the host's attachment fence, this retired unstarted activation cannot have
+issued native work. The live-assigned row instead trusts the host to report a
+truthful outcome: a fabricated success on a live never-attached tuple can enter
+history. This is an explicit validation limit, not evidence of navigation or
+native success. It grants no new initiation or successor authority. The closed
+descriptor's first-receipt path consumes a retained descriptor;
 it is distinct from acknowledging an identical terminal duplicate. A conflicting receipt, a foreign
 tuple, or a tuple absent from both retained descriptors and history is refused.
 The codec's typed Receipt contains no receiver authority. Resolve its entire
@@ -687,7 +693,11 @@ capacity reclaimed before the replacement opens. After a crash, classify and
 recover old records before creating a new snapshot. Valid stores and the
 exclusive runtime are premises; a damaged store may not claim an empty snapshot.
 
-On accepting a begin, preserve every named descriptor/history entry. Unnamed
+On accepting a begin, preserve every named descriptor/history entry's identity
+and accepted receipt, while cancelling all older descriptors' further initiation.
+Retained unstarted descriptors become unattached-retired and cannot attach later.
+An attached older descriptor keeps any original pending command until settlement;
+retention never makes it current again. Unnamed
 unattached or unattached-retired descriptors may be closed and evicted as part
 of ordinary latest-waiter replacement; an unnamed terminal-history entry may be
 evicted too. An attached or command-draining descriptor is never evictable by

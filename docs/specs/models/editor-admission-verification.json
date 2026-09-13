@@ -3,11 +3,11 @@
   "subjects": [
     {
       "path": "editorAdmissionRecovery.qnt",
-      "sha256": "ac368545d58d1a42f3794d3956ccd83ad8cec4dcaea391aec23959ec73620765"
+      "sha256": "d244ac80ea3ea952d1dd0c77a6306e2fdc28c4621f9078dc5ca547370c828acf"
     },
     {
       "path": "editorAdmissionRecovery_test.qnt",
-      "sha256": "c4717275ef17990e143842663a6039c1b1ae67dbdc9d79a1bf250251fc0c399d"
+      "sha256": "d6b62f0d4dd9fb9d445aad665d2ada95ba5fc283079072a2a98583ace6957d7a"
     },
     {
       "path": "verify-editor-admission.mjs",
@@ -58,6 +58,7 @@
     "unacknowledgedReceiptCannotDeleteTest",
     "unattachedFocusReceiptRefusedTest",
     "unknownReceiptRefusedTest",
+    "unnamedDrainAndNamedActiveRefuseBeginTest",
     "waiterCancelsBufferedOldAttachmentTest",
     "waiterFirstThenActiveRecoveryTest",
     "waiterNeverReleasesArmedOwnerTest",
@@ -113,6 +114,7 @@
         "thirdStreamRefusesWithoutChangingOwnersTest",
         "unacknowledgedReceiptCannotDeleteTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -168,6 +170,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -223,6 +226,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -278,6 +282,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -335,6 +340,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterReceiptDoesNotDrainActiveCommandTest"
       ]
@@ -388,6 +394,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -446,6 +453,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest"
       ]
     },
@@ -462,7 +470,8 @@
         "promotionFailurePreservesWaiterTest",
         "promotionMustCommitBeforeAttachTest",
         "retainedActiveSurvivesWaiterReplacementTest",
-        "thirdStreamRefusesWithoutChangingOwnersTest"
+        "thirdStreamRefusesWithoutChangingOwnersTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest"
       ],
       "passed": [
         "armedOwnerNeedsCompletionTest",
@@ -520,6 +529,7 @@
         "promotionCannotOvertakeReceiptDeletionTest",
         "receiptAcceptanceDoesNotCompleteCommandTest",
         "retainedActiveSurvivesWaiterReplacementTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterFirstThenActiveRecoveryTest"
       ],
       "passed": [
@@ -608,6 +618,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -663,6 +674,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -718,6 +730,7 @@
         "streamsRemainUntilPeerDrainTest",
         "thirdStreamRefusesWithoutChangingOwnersTest",
         "unacknowledgedReceiptCannotDeleteTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -773,6 +786,7 @@
         "thirdStreamRefusesWithoutChangingOwnersTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -828,6 +842,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -883,6 +898,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -938,6 +954,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -993,6 +1010,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -1048,6 +1066,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -1103,6 +1122,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -1158,6 +1178,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -1213,6 +1234,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -1268,6 +1290,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",
@@ -1326,6 +1349,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest"
       ]
     },
@@ -1378,6 +1402,7 @@
         "unacknowledgedReceiptCannotDeleteTest",
         "unattachedFocusReceiptRefusedTest",
         "unknownReceiptRefusedTest",
+        "unnamedDrainAndNamedActiveRefuseBeginTest",
         "waiterCancelsBufferedOldAttachmentTest",
         "waiterFirstThenActiveRecoveryTest",
         "waiterNeverReleasesArmedOwnerTest",

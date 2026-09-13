@@ -36,6 +36,50 @@ def check_owners(peer: Companion) -> None:
     assert all(peer.history is None or peer.history.tuple != cell.tuple for cell in cells)
 
 
+def test_new_begin_supersedes_retained_unattached_descriptor() -> None:
+    peer = Companion("/p.sock")
+    old, newer = key(), key(2)
+    assert peer.begin(old) and peer.begin(newer, (old,))
+    before = state(peer)
+    assert not peer.attach(old), "superseded descriptor attached"
+    assert state(peer) == before
+    assert peer.cells[0] == Descriptor(old, retired=True, cancelled=True)
+    assert peer.attach(newer)
+
+
+def test_new_begin_cancels_old_attached_initiation() -> None:
+    peer = Companion("/p.sock")
+    old, newer = key(), key(2)
+    assert peer.begin(old) and peer.attach(old)
+    assert peer.begin(newer, (old,))
+    before = state(peer)
+    assert not peer.start_command(old), "superseded descriptor started command"
+    assert state(peer) == before
+
+
+def test_attachment_can_precede_old_command_drain() -> None:
+    peer = Companion("/p.sock")
+    old, newer = key(), key(2)
+    assert peer.begin(old) and peer.attach(old) and peer.start_command(old)
+    assert peer.receive(Receipt(old, "executor-lost")).status == "receipt-accepted"
+    assert peer.begin(newer)
+    assert peer.attach(newer), "old drain blocked attachment"
+    assert not peer.start_command(newer)
+    assert peer.pending_command == old
+    assert peer.command_settled(old)
+    assert peer.start_command(newer)
+
+
+def test_command_initiation_is_one_shot() -> None:
+    peer = Companion("/p.sock")
+    target = key()
+    assert peer.begin(target) and peer.attach(target) and peer.start_command(target)
+    assert peer.command_settled(target)
+    before = state(peer)
+    assert not peer.start_command(target), "settled command started again"
+    assert state(peer) == before
+
+
 def test_receipt_acceptance_does_not_settle_pending_command() -> None:
     key = ReceiptTuple("/p.sock", b"e" * 16, b"r" * 16, b"a" * 16, 1)
     peer = Companion(key.peer)
@@ -206,12 +250,15 @@ def test_late_first_receipt_keeps_newer_receipt_history() -> None:
 
 
 def test_retained_descriptors_exhaust_capacity_without_evicting_history() -> None:
+    # Robustness input: a legal host retires/reclaims its replaced Waiter before
+    # another begin, so it cannot supply this two-retired-tuples snapshot.
     peer = Companion("/p.sock")
     history, first, second, incoming = key(), key(2), key(3), key(4)
     remember(peer, Receipt(history, "cancelled"))
     assert peer.begin(first, (history,)) and peer.retire_unattached(first)
     assert peer.begin(second, (history, first)) and peer.retire_unattached(second)
     before = state(peer)
+    assert before == state(retained_capacity_fixture()), "fixed capacity witness diverged"
     assert not peer.begin(incoming, (first, second)), "retained descriptor evicted for capacity"
     assert state(peer) == before, "capacity refusal evicted history"
     # A later truthful snapshot may omit a durably reclaimed tuple.
@@ -220,9 +267,8 @@ def test_retained_descriptors_exhaust_capacity_without_evicting_history() -> Non
     assert {cell.tuple for cell in peer.cells if cell is not None} == {second, incoming}
 
 
-def test_retained_capacity_guard_from_fixed_receiver_state() -> None:
-    # Same state as the trace above. Freeze its precondition so a retention
-    # mutation cannot evict a cell during setup and hit an unknown-tuple refusal.
+def retained_capacity_fixture() -> Companion:
+    # Checked against the robustness trace above; fixed for mutation isolation.
     peer = Companion("/p.sock")
     first, second = key(2), key(3)
     peer.cells = (
@@ -231,10 +277,31 @@ def test_retained_capacity_guard_from_fixed_receiver_state() -> None:
     )
     peer.history = Receipt(key(), "cancelled")
     peer.last_begin = 3
+    return peer
+
+
+def test_retained_capacity_guard_from_fixed_receiver_state() -> None:
+    peer = retained_capacity_fixture()
+    first, second = key(2), key(3)
     check_owners(peer)
     before = state(peer)
     assert not peer.begin(key(4), (first, second)), "retained cells dropped for new capacity"
     assert state(peer) == before
+
+
+def test_unnamed_drain_and_named_active_refuse_begin() -> None:
+    peer = Companion("/p.sock")
+    old, active, incoming = key(), key(2), key(3)
+    assert peer.begin(old) and peer.attach(old) and peer.start_command(old)
+    assert peer.receive(Receipt(old, "executor-lost")).status == "receipt-accepted"
+    # Host ACK/deletion and joined stream close are supplied inputs. The old
+    # command still owns its descriptor although its host record is gone.
+    assert peer.begin(active) and peer.attach(active)
+    before = state(peer)
+    assert not peer.begin(incoming, (active,)), "unnamed drain evicted for capacity"
+    assert state(peer) == before
+    assert peer.command_settled(old)
+    assert peer.begin(incoming, (active,))
 
 
 def test_omitting_begin_cannot_evict_attached_command_owner() -> None:
@@ -245,7 +312,8 @@ def test_omitting_begin_cannot_evict_attached_command_owner() -> None:
     assert peer.begin(newest)
     assert peer.pending_command == old
     assert {cell.tuple for cell in peer.cells if cell is not None} == {old, newest}
-    assert not peer.attach(newest)
+    assert peer.attach(newest)
+    assert not peer.start_command(newest)
 
 
 @pytest.mark.parametrize("variant", ["unknown", "foreign", "duplicate", "oversize", "self"])

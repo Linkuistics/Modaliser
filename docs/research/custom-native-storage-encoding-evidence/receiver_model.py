@@ -2,8 +2,11 @@
 
 The transaction receiver/retention tables own policy. This is an executable
 design instrument, not a companion adapter. Begin receives an already assigned,
-stream-bound ticket/tuple and a truthful serialized retains snapshot. Closing
-unattached streams is joined before eviction. These inputs, actual promises,
+stream-bound ticket/tuple and a truthful serialized retains snapshot on legal
+host traces; tests label out-of-order robustness snapshots separately. Closing
+unattached streams is joined before eviction or supersession. Live assigned
+tuples trust truthful host outcomes rather than validating native success;
+only retired unattached descriptors restrict first outcomes. These inputs, actual promises,
 transport authentication/backpressure, native certificates and host storage
 ordering are not established here. A command settlement is an environment event.
 """
@@ -22,6 +25,7 @@ class Descriptor:
     attached: bool = False
     retired: bool = False
     cancelled: bool = False
+    navigated: bool = False
     receipt: Receipt | None = None
 
 
@@ -76,7 +80,7 @@ class Companion:
             return False
         # Stage all eviction, including history, until capacity is established.
         staged = tuple(
-            cell
+            replace(cell, cancelled=True, retired=cell.retired or not cell.attached)
             if cell is not None
             and (cell.attached or cell.tuple == self.pending_command or cell.tuple in retained)
             else None
@@ -93,15 +97,11 @@ class Companion:
 
     def attach(self, key: ReceiptTuple) -> bool:
         index = self._index(key)
-        if index is None or self.pending_command is not None:
+        if index is None:
             return False
         cell = self.cells[index]
         assert cell is not None
-        if (
-            cell.cancelled
-            or cell.receipt is not None
-            or any(other is not None and other.attached for other in self.cells)
-        ):
+        if cell.attached or cell.retired or cell.cancelled or cell.receipt is not None:
             return False
         self._put(index, replace(cell, attached=True))
         return True
@@ -112,8 +112,9 @@ class Companion:
             return False
         cell = self.cells[index]
         assert cell is not None
-        if not cell.attached or cell.cancelled or cell.receipt is not None:
+        if not cell.attached or cell.cancelled or cell.receipt is not None or cell.navigated:
             return False
+        self._put(index, replace(cell, navigated=True))
         self.pending_command = key
         return True
 
