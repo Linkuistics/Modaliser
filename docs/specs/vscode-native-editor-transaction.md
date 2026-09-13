@@ -4,9 +4,12 @@ The custom-image focus handoff remains an unshipped design. A
 [serial single-group experiment](../research/custom-native-overlay-proof.md)
 has established repeated keyboard delivery through the actual overlay. A
 [focus comparison](../research/custom-native-focus-comparison.md) also delivered
-Space with native observation but no AXFocused setter. The smallest warranted
-effect, ordered bounded live operation and wider binding matrix remain
-prerequisites for adoption. State lives in memory under
+Space with native observation but no AXFocused setter. Subsequent
+[validation and lifetime controls](../research/custom-native-validation-control.md)
+reproduce an observation-only miss with a false focus read and a setter pass
+under the same false-read condition. Retain explicit native focus in the
+candidate handoff. The ordered bounded live operation and wider binding matrix
+remain prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -66,18 +69,20 @@ binding, concurrent issuance or cancellation semantics. See the
 [group correspondence](../research/custom-image-group-association.md), and
 [execution context](../research/custom-native-execution.md) evidence.
 
-The comparison reproduces hidden-image misses with original bytes and with
-accessibility exposure alone. Full observation without AXFocused and the setter
-arm both deliver Space in repeated hidden and selected trials. Observation adds
-native reads, elapsed time and another public-layout validation round trip, so
-this result does not isolate which step makes the difference. One setter trial
-also reads AXFocused as false before setting it. Neither a necessary setter nor
-safe universal omission is established.
+The matched controls retain the same worker and extra public-layout validation
+without native enumeration. Validation alone, a diagnostic 300 ms lifetime and
+observation without an AXFocused setter each pass once and then miss on repeated
+hidden content in their cohorts. The timed control still misses after the native
+observation/setter history. These are not reliable substitutes for a focus action.
 
-Resolve those controls before choosing the production effect: match the extra
-validation/lifetime without native enumeration, retain exposure history and
-recreated content, and investigate the false pre-focus condition. Do not adopt
-the experimental traversal counts or wall-clock limits as readiness budgets.
+In the same companion and native binary, observation alone reads AXFocused as
+false and leaves Space on the workbench body; the setter arm also encounters a
+false read and delivers image scrolling. Both operations take approximately
+211 ms. The setter also passes the other hidden and already-selected controls.
+This supports retaining the explicit native action, without asserting that every
+successful selection needs it or that an AXFocused read alone authorizes omission.
+The observation/action experiment still requires its live selector and native
+target revalidation; it earns no production carrier, queue or traversal budget.
 
 A setter return, selected flag or settable attribute is not proof of keyboard
 delivery. Verify the real effect with trusted Space scrolling and unchanged

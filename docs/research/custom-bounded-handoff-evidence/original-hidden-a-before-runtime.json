@@ -1,0 +1,194 @@
+{
+  "sample": "original-hidden-a-before-runtime-1",
+  "mode": "listen",
+  "results": [
+    {
+      "target": {
+        "id": "4A0FEBB4F3C897A094CE98DD42014AA3",
+        "type": "page",
+        "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+        "title": "[Extension Development Host] alpha.txt — k41-project"
+      },
+      "entries": [
+        {
+          "context": {
+            "id": 1,
+            "origin": "vscode-file://vscode-app",
+            "name": "",
+            "uniqueId": "-5314551806796246923.7532587937592395588",
+            "auxData": {
+              "isDefault": true,
+              "type": "default",
+              "frameId": "4A0FEBB4F3C897A094CE98DD42014AA3"
+            }
+          },
+          "result": {
+            "result": {
+              "type": "object",
+              "value": {
+                "document": true,
+                "time": 1789293373438,
+                "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                "ready": "complete",
+                "focused": true,
+                "active": {
+                  "tag": "FOOTER",
+                  "id": "workbench.parts.statusbar",
+                  "classes": "part statusbar status-border-top",
+                  "role": "status",
+                  "tabIndex": 0
+                },
+                "body": {
+                  "tag": "BODY",
+                  "id": "",
+                  "classes": "agent-status-enabled unified-agents-bar",
+                  "role": null,
+                  "tabIndex": -1
+                },
+                "scroll": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 900,
+                  "fullHeight": 900,
+                  "fullWidth": 1440
+                },
+                "image": {
+                  "complete": true,
+                  "width": 0,
+                  "height": 0,
+                  "zoom": "",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
+                  }
+                },
+                "frames": [],
+                "events": [
+                  {
+                    "time": 1789293371553,
+                    "type": "keydown",
+                    "key": "F6",
+                    "code": "F6",
+                    "trusted": true,
+                    "target": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "TEXTAREA",
+                      "id": "",
+                      "classes": "xterm-helper-textarea",
+                      "role": null,
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789293371712,
+                    "type": "keyup",
+                    "key": "F6",
+                    "code": "F6",
+                    "trusted": true,
+                    "target": {
+                      "tag": "FOOTER",
+                      "id": "workbench.parts.statusbar",
+                      "classes": "part statusbar status-border-top",
+                      "role": "status",
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "FOOTER",
+                      "id": "workbench.parts.statusbar",
+                      "classes": "part statusbar status-border-top",
+                      "role": "status",
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789293372476,
+                    "type": "keydown",
+                    "key": "h",
+                    "code": "KeyH",
+                    "trusted": true,
+                    "target": {
+                      "tag": "FOOTER",
+                      "id": "workbench.parts.statusbar",
+                      "classes": "part statusbar status-border-top",
+                      "role": "status",
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "FOOTER",
+                      "id": "workbench.parts.statusbar",
+                      "classes": "part statusbar status-border-top",
+                      "role": "status",
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  },
+                  {
+                    "time": 1789293372634,
+                    "type": "keyup",
+                    "key": "h",
+                    "code": "KeyH",
+                    "trusted": true,
+                    "target": {
+                      "tag": "FOOTER",
+                      "id": "workbench.parts.statusbar",
+                      "classes": "part statusbar status-border-top",
+                      "role": "status",
+                      "tabIndex": 0
+                    },
+                    "focused": true,
+                    "active": {
+                      "tag": "FOOTER",
+                      "id": "workbench.parts.statusbar",
+                      "classes": "part statusbar status-border-top",
+                      "role": "status",
+                      "tabIndex": 0
+                    },
+                    "defaultPrevented": false,
+                    "ctrl": false,
+                    "meta": false,
+                    "alt": false,
+                    "shift": false,
+                    "defaultPreventedAfterDispatch": false
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

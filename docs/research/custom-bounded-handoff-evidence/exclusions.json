@@ -1,0 +1,15 @@
+{
+  "trials": [
+    "original-hidden-a",
+    "original-hidden-b",
+    "baseline-selected-a",
+    "restored-hidden-a",
+    "restored-hidden-b",
+    "restored-selected-a"
+  ],
+  "reasons": {
+    "original-hidden-a/b": "Modaliser was not running; F6 reached Code and no image selection occurred.",
+    "baseline-selected-a": "Setup changed companion/configuration bytes before all sampling finished.",
+    "restored-*": "Removal launcher timed out and stopped the restore before original configuration and window reload; loaded experimental code still ran. No original-byte result is claimed."
+  }
+}

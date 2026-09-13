@@ -1,0 +1,428 @@
+{
+  "ok": true,
+  "syntaxChecked": 14,
+  "inputsChecked": 502,
+  "inputsUnchanged": true,
+  "results": [
+    {
+      "name": "baseline-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "before added exposure",
+      "outcome": "miss",
+      "context": "-4670722176481571344.2282449170770576167",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "baseline-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "before added exposure",
+      "outcome": "miss",
+      "context": "3657345952290988445.-926069426660467148",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "validate-hidden-a",
+      "arm": "validate",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-6022884427984746897.-1710450662422200682",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-d0dfdcbb-c737-4b81-8cbb-a7f0dcacdb9b",
+      "helperPid": 1227,
+      "codePid": 710,
+      "parentPid": 1181,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 12.72374999996373
+    },
+    {
+      "name": "validate-hidden-b",
+      "arm": "validate",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "miss",
+      "context": "-7294354733014357559.-7224887881483870248",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-38d4d319-8f02-4df4-aa26-88e188914f12",
+      "helperPid": 1246,
+      "codePid": 710,
+      "parentPid": 1181,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 24.745416666746678
+    },
+    {
+      "name": "validate-selected-a",
+      "arm": "validate",
+      "initial": "selected",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-7294354733014357559.-7224887881483870248",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-7eafbdab-1c67-4f06-a1e9-a67460273d40",
+      "helperPid": 1268,
+      "codePid": 710,
+      "parentPid": 1181,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 8.786624999970627
+    },
+    {
+      "name": "matched-hidden-a",
+      "arm": "matched",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "524298810290449281.2107392997963043527",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-5cb09990-890b-4978-8eec-65f50518945c",
+      "helperPid": 1318,
+      "codePid": 710,
+      "parentPid": 1288,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 305.7061250000288
+    },
+    {
+      "name": "matched-hidden-b",
+      "arm": "matched",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "miss",
+      "context": "-5490113763698472739.-5574959871098985196",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-f2498879-63f3-4fac-a316-fc41c001b8ec",
+      "helperPid": 1337,
+      "codePid": 710,
+      "parentPid": 1288,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 307.02895833337607
+    },
+    {
+      "name": "matched-selected-a",
+      "arm": "matched",
+      "initial": "selected",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-5490113763698472739.-5574959871098985196",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-2f68295f-589f-4cd3-bc7b-5eef3421866c",
+      "helperPid": 1363,
+      "codePid": 710,
+      "parentPid": 1288,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 306.135999999924
+    },
+    {
+      "name": "observe-hidden-a",
+      "arm": "observe",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-8206330705863818980.-5783289373813719912",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-0c531812-577f-42ec-87c2-28246330a503",
+      "helperPid": 1420,
+      "codePid": 710,
+      "parentPid": 1388,
+      "reads": 7335,
+      "nodes": 351,
+      "attempts": 7,
+      "nativeElapsedMs": 343.6823333332768,
+      "beforeFocus": true
+    },
+    {
+      "name": "observe-hidden-b",
+      "arm": "observe",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "miss",
+      "context": "-8069663069086149588.5660745675150269312",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-921eedf5-7cb9-459c-8610-2ab15b17201a",
+      "helperPid": 1440,
+      "codePid": 710,
+      "parentPid": 1388,
+      "reads": 5335,
+      "nodes": 351,
+      "attempts": 6,
+      "nativeElapsedMs": 211.0106249999717,
+      "beforeFocus": false
+    },
+    {
+      "name": "observe-selected-a",
+      "arm": "observe",
+      "initial": "selected",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-8069663069086149588.5660745675150269312",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-5cf1786e-6590-42db-9a48-1f7e4deb0abb",
+      "helperPid": 1469,
+      "codePid": 710,
+      "parentPid": 1388,
+      "reads": 6613,
+      "nodes": 351,
+      "attempts": 7,
+      "nativeElapsedMs": 227.7366250000341,
+      "beforeFocus": true
+    },
+    {
+      "name": "focus-hidden-a",
+      "arm": "focus",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-8407411801855709931.-5001190826926822019",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-1aae7d96-85da-43f3-826f-24d757d3282d",
+      "helperPid": 1532,
+      "codePid": 710,
+      "parentPid": 1502,
+      "reads": 4810,
+      "nodes": 351,
+      "attempts": 4,
+      "nativeElapsedMs": 350.06683333335786,
+      "beforeFocus": true
+    },
+    {
+      "name": "focus-hidden-b",
+      "arm": "focus",
+      "initial": "hidden",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-1082664824859640554.-7391571441648044261",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-43c6b6e7-e949-4aa9-81ac-6a1f0f254131",
+      "helperPid": 1552,
+      "codePid": 710,
+      "parentPid": 1502,
+      "reads": 5293,
+      "nodes": 351,
+      "attempts": 6,
+      "nativeElapsedMs": 211.41000000011445,
+      "beforeFocus": false
+    },
+    {
+      "name": "focus-selected-a",
+      "arm": "focus",
+      "initial": "selected",
+      "history": "sequential native comparison",
+      "outcome": "scroll",
+      "context": "-1082664824859640554.-7391571441648044261",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-9f9ca288-b3e2-424b-9055-340dae1ec68a",
+      "helperPid": 1571,
+      "codePid": 710,
+      "parentPid": 1502,
+      "reads": 2419,
+      "nodes": 351,
+      "attempts": 1,
+      "nativeElapsedMs": 90.02562499995292,
+      "beforeFocus": true
+    },
+    {
+      "name": "matched-after-hidden-a",
+      "arm": "matched",
+      "initial": "hidden",
+      "history": "after observation and focus",
+      "outcome": "scroll",
+      "context": "-2006698680903960317.8652168310276097150",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-8584523d-bfda-4776-a614-22d553bc2d77",
+      "helperPid": 1650,
+      "codePid": 710,
+      "parentPid": 1608,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 304.49387499993463
+    },
+    {
+      "name": "matched-after-hidden-b",
+      "arm": "matched",
+      "initial": "hidden",
+      "history": "after observation and focus",
+      "outcome": "miss",
+      "context": "3827635856661710058.-440614072023993004",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-18b7f582-6cdd-4ff7-ba8f-41b50c542f8d",
+      "helperPid": 1675,
+      "codePid": 710,
+      "parentPid": 1608,
+      "reads": 0,
+      "nodes": 0,
+      "attempts": 0,
+      "nativeElapsedMs": 304.9279583333373
+    },
+    {
+      "name": "final-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "restored original after native arms",
+      "outcome": "scroll",
+      "context": "-3952170414578227868.1103305087315804827",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "final-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "restored original after native arms",
+      "outcome": "miss",
+      "context": "5971281899330459595.5149668602716284591",
+      "scroll": [
+        0,
+        0
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "final-selected-a",
+      "arm": "original",
+      "initial": "selected",
+      "history": "restored original after native arms",
+      "outcome": "scroll",
+      "context": "5971281899330459595.5149668602716284591",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "native-group",
+      "arm": "original",
+      "initial": "selected",
+      "history": "restored original after native arms",
+      "outcome": "scroll",
+      "context": "5971281899330459595.5149668602716284591",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "native-navigation",
+      "arm": "original",
+      "initial": "hidden",
+      "history": "restored original after native arms",
+      "outcome": "scroll",
+      "context": "-1697300181004244748.7477395168463434724",
+      "scroll": [
+        0,
+        441
+      ],
+      "zoom": "1"
+    }
+  ],
+  "mutationControls": [
+    "untrusted-image-space",
+    "no-scroll",
+    "zoom-drift",
+    "terminal-input",
+    "subject-drift",
+    "same-wrong-subject-at-all-stages",
+    "failed-sampler",
+    "stale-completion-for-failed-launch",
+    "observation-outside-child-lifetime",
+    "new-pending-companion-work",
+    "missing-workbench-live-identities",
+    "unrelated-page-body-miss",
+    "missing-live-context-identity",
+    "missing-live-target-identity",
+    "wrong-slot",
+    "failed-setter",
+    "missing-setter-return",
+    "premature-worker-return",
+    "validation-that-reads",
+    "observation-that-sets-focus",
+    "untrusted-workbench-miss",
+    "modified-workbench-miss",
+    "duplicate-trial",
+    "missing-selected-controls",
+    "omitted-recreation-checks",
+    "wrong-arm-coverage"
+  ],
+  "failedOuterActionsRetained": 44
+}

@@ -1,4 +1,4 @@
-# custom-native-bounded-handoff-k118
+# custom-native-bounded-handoff-k118 — brief
 
 ## Goal
 Earn the smallest ordered, bounded live image handoff after consuming the native
@@ -34,3 +34,31 @@ needed. The per-selection helper remains an experiment.
 - Preserve browser reading, notebook scope, k32 loading and k25 final versioned
   installation. No database, replay, receipt history, registration, storage repair
   or restart-continuation protocol is authorized.
+
+## Decisions (running log)
+
+- Adopt the mandated design and live-state scope. Graph startup fails with the
+  pre-coordination/unverified-generation diagnostic; no project, generation or
+  coverage is established. Use bounded source fallback without stopping other
+  sessions. Own and explicitly pin TestAnyware clone `custom-bounded-k118`.
+- Resolve the causal comparison first using the retained actual-overlay worker:
+  validation without native enumeration, the same validation with a diagnostic
+  elapsed-time control, native observation and the setter. Retain exposure
+  history and recreated content. A diagnostic delay is not an adopted readiness
+  mechanism. Native keyboard effects need runtime evidence, not a formal model.
+
+## Decomposition
+
+The causal comparison is independently verifiable and precedes the live carrier
+decision. k119 completes that comparison in this session. k120 retains ordered
+issuance, bounded work, cancellation and the full remaining binding/keyboard
+matrix, measured production limits and design review. All original completion
+conditions above remain this node's obligation; the narrower comparison alone
+does not earn production planning.
+
+k119 records 21 qualified trials and the resulting native-focus constraint in
+`docs/research/custom-native-validation-control.md`. Validation and matched time
+do not reliably repair hidden content; observation-only can read false and miss,
+while the same false-read condition with the setter scrolls at essentially the
+same measured duration. k120 consumes that completed causal comparison and
+retains the remaining live-operation obligations. The owned clone is stopped.

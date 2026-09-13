@@ -1,0 +1,223 @@
+{
+  "trials": [
+    {
+      "name": "baseline-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "before added exposure"
+    },
+    {
+      "name": "baseline-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "before added exposure"
+    },
+    {
+      "name": "validate-hidden-a",
+      "arm": "validate",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1181,
+      "codePid": 710,
+      "parentObservation": "validate-1789293600669-5"
+    },
+    {
+      "name": "validate-hidden-b",
+      "arm": "validate",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "sequential native comparison",
+      "parentPid": 1181,
+      "codePid": 710,
+      "parentObservation": "validate-1789293600669-5"
+    },
+    {
+      "name": "validate-selected-a",
+      "arm": "validate",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1181,
+      "codePid": 710,
+      "parentObservation": "validate-1789293600669-5"
+    },
+    {
+      "name": "matched-hidden-a",
+      "arm": "matched",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1288,
+      "codePid": 710,
+      "parentObservation": "matched-1789293771714-5"
+    },
+    {
+      "name": "matched-hidden-b",
+      "arm": "matched",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "sequential native comparison",
+      "parentPid": 1288,
+      "codePid": 710,
+      "parentObservation": "matched-1789293771714-5"
+    },
+    {
+      "name": "matched-selected-a",
+      "arm": "matched",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1288,
+      "codePid": 710,
+      "parentObservation": "matched-1789293771714-5"
+    },
+    {
+      "name": "observe-hidden-a",
+      "arm": "observe",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1388,
+      "codePid": 710,
+      "parentObservation": "observe-1789293946073-5"
+    },
+    {
+      "name": "observe-hidden-b",
+      "arm": "observe",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "sequential native comparison",
+      "parentPid": 1388,
+      "codePid": 710,
+      "parentObservation": "observe-1789293946073-5"
+    },
+    {
+      "name": "observe-selected-a",
+      "arm": "observe",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1388,
+      "codePid": 710,
+      "parentObservation": "observe-1789293946073-5"
+    },
+    {
+      "name": "focus-hidden-a",
+      "arm": "focus",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1502,
+      "codePid": 710,
+      "parentObservation": "focus-1789294149050-5"
+    },
+    {
+      "name": "focus-hidden-b",
+      "arm": "focus",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1502,
+      "codePid": 710,
+      "parentObservation": "focus-1789294149050-5"
+    },
+    {
+      "name": "focus-selected-a",
+      "arm": "focus",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "sequential native comparison",
+      "parentPid": 1502,
+      "codePid": 710,
+      "parentObservation": "focus-1789294149050-5"
+    },
+    {
+      "name": "matched-after-hidden-a",
+      "arm": "matched",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "after observation and focus",
+      "parentPid": 1608,
+      "codePid": 710,
+      "parentObservation": "matched-1789294318049-5"
+    },
+    {
+      "name": "matched-after-hidden-b",
+      "arm": "matched",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "after observation and focus",
+      "parentPid": 1608,
+      "codePid": 710,
+      "parentObservation": "matched-1789294318049-5"
+    },
+    {
+      "name": "final-hidden-a",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "restored original after native arms"
+    },
+    {
+      "name": "final-hidden-b",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "miss",
+      "history": "restored original after native arms"
+    },
+    {
+      "name": "final-selected-a",
+      "arm": "original",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "restored original after native arms"
+    },
+    {
+      "name": "native-group",
+      "arm": "original",
+      "initial": "selected",
+      "outcome": "scroll",
+      "history": "restored original after native arms"
+    },
+    {
+      "name": "native-navigation",
+      "arm": "original",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "history": "restored original after native arms"
+    }
+  ],
+  "recreated": [
+    [
+      "baseline-hidden-a",
+      "baseline-hidden-b"
+    ],
+    [
+      "validate-hidden-a",
+      "validate-hidden-b"
+    ],
+    [
+      "matched-hidden-a",
+      "matched-hidden-b"
+    ],
+    [
+      "observe-hidden-a",
+      "observe-hidden-b"
+    ],
+    [
+      "focus-hidden-a",
+      "focus-hidden-b"
+    ],
+    [
+      "matched-after-hidden-a",
+      "matched-after-hidden-b"
+    ],
+    [
+      "final-hidden-a",
+      "final-hidden-b"
+    ]
+  ]
+}

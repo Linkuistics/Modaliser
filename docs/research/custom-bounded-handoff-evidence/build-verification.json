@@ -1,0 +1,22 @@
+{
+  "command": [
+    "swiftc",
+    "-O",
+    "docs/research/custom-bounded-handoff-evidence/native.swift",
+    "-o",
+    "/tmp/k118-native"
+  ],
+  "exitCode": 0,
+  "source": "6c88c624b835685a456c7603f2e78ca0e3fdee2cde7cf0f7f6b8bc5381f3a161",
+  "tested": "b90ac37aa9781c6d7fe4bc662001af00d0cc06194151734392b07e88cda5eda1",
+  "builtAt": "2026-09-13T09:55:57.845Z",
+  "rebuilt": "b90ac37aa9781c6d7fe4bc662001af00d0cc06194151734392b07e88cda5eda1",
+  "rebuildCommand": [
+    "swiftc",
+    "-O",
+    "docs/research/custom-bounded-handoff-evidence/native.swift",
+    "-o",
+    "/tmp/k118-rebuild/k118-native"
+  ],
+  "rebuiltAt": "2026-09-13T10:06:25.819Z"
+}
