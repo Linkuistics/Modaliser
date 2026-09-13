@@ -17,7 +17,10 @@ See `docs/adr/editor-actions-use-live-state.md` and the rewritten current
 The native target, linked-content, peer/window and public-group observations
 remain useful. k54 established that native work belongs in Modaliser's existing
 permission context; a helper launched by the companion needed extra permission.
-Those observations do not yet establish automatic focus through the overlay.
+k115 composes those observations in a serial, single-group automatic overlay
+experiment with repeated trusted Space/scroll/zoom/terminal checks. See
+`docs/research/custom-native-overlay-proof.md`. This is not a delivered fix or
+the wider live-operation contract; k116 retains that design and acceptance work.
 The earlier durable transaction/storage proposals and their models are retained
 as rejected research; their completion criteria no longer bind this node.
 

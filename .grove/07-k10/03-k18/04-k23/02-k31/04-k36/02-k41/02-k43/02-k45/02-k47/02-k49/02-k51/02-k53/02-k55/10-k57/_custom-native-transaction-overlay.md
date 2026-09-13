@@ -1,4 +1,4 @@
-# custom-native-transaction-overlay-k57
+# custom-native-transaction-overlay-k57 — brief
 
 ## Goal
 Demonstrate the smallest live, in-memory custom-image focus handoff through the
@@ -12,7 +12,8 @@ epoch and repair designs are historical research; do not port their protocol or
 turn their old review findings into prerequisites for this experiment.
 
 Reuse the native image target/link, peer/window marker, public-group mapping and
-k54 execution-context evidence. The actual focus operation remains unimplemented.
+k54 execution-context evidence. k115 now demonstrates the actual serial focus
+operation in the owned guest; production implementation remains unearned.
 Keep native actions in Modaliser's existing permission context and the saved
 selector with the companion. Start from the existing bounded activation seam.
 
@@ -52,3 +53,44 @@ selector with the companion. Start from the existing bounded activation seam.
 No custom-editor waiver or additional Code accessibility permission is introduced.
 The current design is not yet a delivered fix. The completed crash-recovery
 experiments and frozen reports are historical, not a checklist for this leaf.
+
+## Decisions (running log)
+
+- Adopt the mandated design leaf and the human's live-state scope. Use the
+  existing activation worker and host seams for an isolated automatic-focus
+  experiment. Graph discovery fails with the incompatible active-generation
+  diagnostic; no project, generation or coverage is established. Use bounded
+  source reads without interrupting other sessions.
+- Own and explicitly pin TestAnyware clone `custom-overlay-k57`. Keep all GUI
+  work inside that clone and stop only it. Preserve original-byte and separate
+  native controls; a model cannot establish trusted image keyboard delivery.
+
+- The one in-session adversarial review identified two actionable live-protocol
+  gaps in the helper-per-selection proposal: asynchronous launches can reverse
+  issuance order, and cancellation needs a defined focus-dispatch boundary.
+  Neither is crash recovery. The first child establishes serial automatic
+  keyboard delivery; the subsequent live-operation design must settle these
+  gaps and host queue bounds before adoption. No second in-session reviewer.
+
+- k115's final helper composes the actual overlay with the existing activation
+  worker and a native content-link check. Repeated hidden, selected and explicitly
+  recreated images receive trusted Space and scroll without zoom or terminal
+  input changes. The evidence and exclusions live in
+  `docs/research/custom-native-overlay-proof.md`; do not infer wider acceptance.
+  The helper's read/node/depth/time limits are experimental, and a timeout never
+  stands in for an outstanding call's return. k116 is the next live owner.
+- Both restored original controls also passed. k116 must determine the smallest
+  useful mechanism, including whether ordinary focus or exposure alone suffices,
+  before adopting an extra setter. The two-group attempt lacked fresh terminal
+  input; its no-native-dispatch observation does not qualify layout acceptance.
+
+## Decomposition
+
+The automatic native action and the full live-operation/binding matrix exceed
+one focused experiment. `custom-native-overlay-proof-k115` owns a complete
+serial actual-overlay experiment with current single-group/window/slot/name
+binding, native return and real keyboard observations. It may refuse wider
+layouts. The following design owns ordered issuance, bounded host work,
+cancellation and the remaining binding/refusal matrix. Every original completion
+condition above remains this node's obligation. No production design or
+implementation planning is earned by the narrower experiment alone.

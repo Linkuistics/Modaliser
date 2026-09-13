@@ -1,0 +1,172 @@
+{
+  "ok": true,
+  "syntaxChecked": 30,
+  "inputsChecked": 227,
+  "inputsUnchanged": true,
+  "results": [
+    {
+      "name": "proof-hidden-a",
+      "action": "automatic",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "context": "-763265096480826379.-8617824731028451334",
+      "scroll": [
+        1037,
+        1478
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-ff1bdbf4-e130-4904-83a5-6d02d4ed8e76",
+      "reads": 5502,
+      "nodes": 460,
+      "attempts": 4,
+      "nativeElapsedMs": 309.18549999978495,
+      "beforeFocus": false
+    },
+    {
+      "name": "proof-hidden-b",
+      "action": "automatic",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "context": "-991324980375254648.736426154569237699",
+      "scroll": [
+        1037,
+        1478
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-37b07c2f-5224-4518-9bf5-e7a031152b7f",
+      "reads": 5502,
+      "nodes": 460,
+      "attempts": 4,
+      "nativeElapsedMs": 311.05587499996545,
+      "beforeFocus": false
+    },
+    {
+      "name": "proof-selected-a",
+      "action": "automatic",
+      "initial": "selected",
+      "outcome": "scroll",
+      "context": "-991324980375254648.736426154569237699",
+      "scroll": [
+        1037,
+        1478
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-95250043-bbde-4467-b479-5b3af773db43",
+      "reads": 5824,
+      "nodes": 460,
+      "attempts": 4,
+      "nativeElapsedMs": 281.73741666660135,
+      "beforeFocus": true
+    },
+    {
+      "name": "proof-selected-c",
+      "action": "automatic",
+      "initial": "selected",
+      "outcome": "scroll",
+      "context": "-7506931285894434524.194044045667415402",
+      "scroll": [
+        960,
+        1401
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-5be6681e-3c26-4201-9d78-b7745f64d05a",
+      "reads": 5824,
+      "nodes": 460,
+      "attempts": 4,
+      "nativeElapsedMs": 284.2134583333973,
+      "beforeFocus": true
+    },
+    {
+      "name": "proof-recreated-a",
+      "action": "automatic",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "context": "-7506931285894434524.194044045667415402",
+      "scroll": [
+        960,
+        1401
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-0b1ddb21-7ed8-4925-8769-1f7d6f4a97d3",
+      "reads": 6279,
+      "nodes": 460,
+      "attempts": 4,
+      "nativeElapsedMs": 348.4399583335289,
+      "beforeFocus": true
+    },
+    {
+      "name": "proof-recreated-c",
+      "action": "automatic",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "context": "1903541162898132426.-3464432686787550759",
+      "scroll": [
+        960,
+        1401
+      ],
+      "zoom": "1",
+      "marker": "antony.modaliser-companion.native-experiment-ab5e436d-3255-409d-bebb-53dc4459b604",
+      "reads": 5488,
+      "nodes": 460,
+      "attempts": 4,
+      "nativeElapsedMs": 304.63383333335514,
+      "beforeFocus": false
+    },
+    {
+      "name": "proof-native-a",
+      "action": "native",
+      "initial": "selected",
+      "outcome": "scroll",
+      "context": "1903541162898132426.-3464432686787550759",
+      "scroll": [
+        960,
+        1401
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "proof-original-hidden",
+      "action": "original",
+      "initial": "hidden",
+      "outcome": "scroll",
+      "context": "-1790070414918938283.3541655659669118205",
+      "scroll": [
+        1401,
+        1842
+      ],
+      "zoom": "1"
+    },
+    {
+      "name": "proof-original-selected",
+      "action": "original",
+      "initial": "selected",
+      "outcome": "scroll",
+      "context": "-1790070414918938283.3541655659669118205",
+      "scroll": [
+        1401,
+        1842
+      ],
+      "zoom": "1"
+    }
+  ],
+  "mutationControls": [
+    "untrusted",
+    "noScroll",
+    "zoomDrift",
+    "terminalBytes",
+    "subjectDrift",
+    "commonSubjectDrift",
+    "failedSampler",
+    "wrongSlot",
+    "nativeFailure",
+    "earlyWorkerReturn"
+  ],
+  "twoGroupObservation": {
+    "groups": 2,
+    "nativeDispatch": false,
+    "freshTerminal": false,
+    "qualifiedLayoutRefusal": false,
+    "elapsedMs": 15.336990356445312
+  },
+  "failedOuterActionsRetained": 58
+}

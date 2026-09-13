@@ -1,0 +1,33 @@
+{
+  "vm": "custom-overlay-k57",
+  "os": {
+    "command": "sw_vers",
+    "exit_code": 0,
+    "ok": true,
+    "schema_version": "1.0",
+    "stderr": "",
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71",
+    "timed_out": false
+  },
+  "pids": {
+    "started": "2026-09-13T08:09:06.777Z",
+    "ended": "2026-09-13T08:09:09.050Z",
+    "args": [
+      "file",
+      "exec",
+      "ps -p 778,1171 -o pid,ppid,comm",
+      "--timeout",
+      "6",
+      "--vm",
+      "custom-overlay-k57",
+      "--json"
+    ],
+    "status": 0,
+    "stdout": "{\n  \"command\": \"ps -p 778,1171 -o pid,ppid,comm\",\n  \"exit_code\": 0,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"\",\n  \"stdout\": \"  PID  PPID COMM\\n  778     1 /Applications/Visual Studio Code.app/Contents/MacOS/Code\\n 1171     1 /Applications/Modaliser.app/Contents/MacOS/Modaliser\",\n  \"timed_out\": false\n}\n",
+    "stderr": ""
+  },
+  "code": {
+    "version": "1.137.0",
+    "commit": "645f29cc3176500b4b5762ba887cf2a7f0ffdf2c"
+  }
+}
