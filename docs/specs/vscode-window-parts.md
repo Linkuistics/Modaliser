@@ -1339,8 +1339,12 @@ They check workspace containment, peer binding, cleanup without a live leaf and
 reveal/follow-up ordering. These are call-level tests, not evidence that a live
 VSCode tab closed; no live-editor cleanup effect is claimed from them.
 
-One seam per new surface, each as high as it goes, and none of them reaching a
-live VSCode.
+The regular unit suites use one seam per new surface, each as high as it goes,
+and none of them reaches a live VSCode. The separate
+[Swift carrier experiment](../research/custom-native-swift-carrier.md)
+temporarily adds integration tests that connect the real Scheme operation to
+an owned headless peer over local sockets. Its scratch activation adapter uses
+controlled command services; the experiment does not connect to a live VSCode.
 
 - **The row joins are pure and take a parsed reply.** `terminal-rows` and
   `editor-rows` are functions from the `parts` reply to **Terminal target**s and
@@ -1378,7 +1382,7 @@ live VSCode.
   and **cross-kind refusal** — a terminal token must be refused by
   `focus-editor` and vice versa — are the bookkeeping tests, and that last one
   is the test for decision 4's disjointness claim; without it the claim is only
-  an assertion. Nothing in the Swift test suite reaches the extension.
+  an assertion. The regular Swift unit suite does not reach the extension.
 - **The shipped example config is load-tested** by the existing example-loading
   test, so a composed screen that stops composing is a red suite.
 

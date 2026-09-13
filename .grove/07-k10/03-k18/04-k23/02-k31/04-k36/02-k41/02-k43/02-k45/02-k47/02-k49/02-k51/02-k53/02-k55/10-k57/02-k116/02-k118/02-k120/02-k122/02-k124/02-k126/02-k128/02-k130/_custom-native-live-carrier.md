@@ -1,4 +1,4 @@
-# custom-native-live-carrier-k130
+# custom-native-live-carrier-k130 — brief
 
 ## Goal
 Complete the actual synchronous host/companion/native carrier and every
@@ -45,3 +45,33 @@ rollback does not qualify actual permission loss or the full native error policy
 ## Notes
 Preserve browser reading, notebook scope, k32 loading and k25 final versioned
 installation. No host GUI or installation; trial constants remain experimental.
+
+## Decisions (running log)
+
+- Adopt the mandated design and live-state scope. The working copy starts empty
+  at k129's commit. Graph discovery and candidate coverage both fail before
+  startup with the active pre-coordination/unverified-generation diagnostic;
+  no project, generation or coverage is established. Use bounded source reads
+  without stopping another session.
+- The Swift owner and the actual activation adapter have not yet been composed
+  through the retained socket exchange. Verify that concrete host-to-peer path
+  through the real Scheme notification entry before adding native observations.
+  Local sockets and controlled commands can establish this boundary without a
+  GUI; they cannot establish native identity, permission or keyboard delivery.
+- k131 now connects the actual Scheme operation and Swift owner to the retained
+  companion exchange over local sockets. Its ten final checks and three
+  behavioral mutations establish this headless boundary, including retention
+  of a native job queued before its dispatch claim. The outcome, review limits
+  and input identities are in `docs/research/custom-native-swift-carrier.md`.
+  The native watcher and target remain separately qualified experiments; k132
+  retains every outstanding full-integration acceptance condition. This node
+  still has live work and does not close.
+
+## Decomposition
+
+First connect the Swift admission owner to the live socket exchange and actual
+companion adapter in custom-native-swift-carrier-k131. The following design,
+custom-native-carrier-delivery-k132, retains
+native event-source binding, permission/error policy, real native focus and
+every remaining original acceptance condition above. This is a bounded carrier
+experiment, not production implementation planning or a custom-focus pass.

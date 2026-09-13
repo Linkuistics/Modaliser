@@ -1,0 +1,108 @@
+{
+  "task": "custom-native-swift-carrier-k131",
+  "recordedAtUTC": "2026-09-13T14:19:07.986Z",
+  "scope": "Headless Scheme/Swift/socket/actual-adapter experiment; controlled command and native services.",
+  "toolchainRecordedAfterRuns": {
+    "swift": "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0",
+    "swiftCompiler": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+    "swiftCompilerSHA256": "2ed38571e92c0283091838c1649e27650ad9c99950288e883c7b2dc6c4ce89fb",
+    "node": "v26.8.2",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "macOS": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83",
+    "macOSSDK": "26.5"
+  },
+  "sourceCount": 2801,
+  "sharedBeforeAndAfterInventorySHA256": "6ac9e4f4b3790042a1e5c4429502c6e8dd5792d2b251b726011338565dc2ec3b",
+  "baselinePassed": [
+    "schemeRowReachesThePeer",
+    "supersessionRetainsNativeReturn",
+    "pendingNavigationParksUntilExplicitRetry",
+    "lostOpeningCannotStartNavigation",
+    "lostReturnIsReadAgainWithoutReplay",
+    "lostReleaseReadsSameLivePeerAbsence",
+    "nativeFailureAndStaleSelectorDoNotRefocus",
+    "peerFocusLossAndDisposalKeepPendingCalls",
+    "queuedNativeJobCannotOutliveOwnership",
+    "incompleteAndMismatchedFramesRequireDrain"
+  ],
+  "sourceChanges": "No production or installed sources changed; temporary test sources removed.",
+  "artifacts": {
+    "docs/research/custom-native-swift-carrier.md": {
+      "sha256": "bc76a11b257a626c296bfa5461280b99f3e8a508eba42f9282a9045a7336001c",
+      "bytes": 14731
+    },
+    "docs/research/custom-swift-carrier-evidence/SwiftCarrier.swift": {
+      "sha256": "193b1f50752ed06b99d23c8e155b3d64f604986dab03b158e72f0e6678ead092",
+      "bytes": 13734
+    },
+    "docs/research/custom-swift-carrier-evidence/SwiftCarrierTests.swift": {
+      "sha256": "ee7587726ad13465162fa65c95076ae8795e7ca52c2f4dc7be848fe87f3c56f0",
+      "bytes": 14412
+    },
+    "docs/research/custom-swift-carrier-evidence/baseline.log": {
+      "sha256": "e5ce552fd448d76c7f9a5f885690641b235ad65972af25af85bfe27128d59b01",
+      "bytes": 9733
+    },
+    "docs/research/custom-swift-carrier-evidence/check.mjs": {
+      "sha256": "95104a4d65fa8cbe8548d2014fcb836600ddb9dff697d0e920929cea033d8dcf",
+      "bytes": 8340
+    },
+    "docs/research/custom-swift-carrier-evidence/early-peer-return.json": {
+      "sha256": "1e7544a0a26e8814ea15e63bd7a0fda86b66d5ce7b68f0ca5e078f10a8c4928c",
+      "bytes": 427259
+    },
+    "docs/research/custom-swift-carrier-evidence/early-peer-return.log": {
+      "sha256": "26865da92ba6a52ea87c0b381a67347c49a90257a42e35461f52ab6d30d50d7a",
+      "bytes": 6233
+    },
+    "docs/research/custom-swift-carrier-evidence/empty-carrier.swift": {
+      "sha256": "c31963dc432585ab6bd604cf662ba18a96ad3c0675f9d7718cfee2d05372a593",
+      "bytes": 598
+    },
+    "docs/research/custom-swift-carrier-evidence/lost-remote-cancellation.json": {
+      "sha256": "5b20e01a7ff41f9af133e73c9ce79fe6183d420081de94ff52fb1c64937f9b44",
+      "bytes": 427249
+    },
+    "docs/research/custom-swift-carrier-evidence/lost-remote-cancellation.log": {
+      "sha256": "abf47807a4b25f5bde9f90d012bdb54ac579804b1c6ef6a2be0ebde9e58b3fb4",
+      "bytes": 6231
+    },
+    "docs/research/custom-swift-carrier-evidence/peer.ts": {
+      "sha256": "99b5dd46d04f92eae91afe81ec609a70536b35ebc090bcf1bad8bff667a1f63c",
+      "bytes": 4123
+    },
+    "docs/research/custom-swift-carrier-evidence/red.json": {
+      "sha256": "0bf1034a6333f848f1867c2c5503f3f4cc6dd5d1619fbd427a9cd7c6393c1c18",
+      "bytes": 426978
+    },
+    "docs/research/custom-swift-carrier-evidence/red.log": {
+      "sha256": "94331847f17fec16a43c2950208447ae2057cc5def5fb7f5446bf953505ba96d",
+      "bytes": 5703
+    },
+    "docs/research/custom-swift-carrier-evidence/review.md": {
+      "sha256": "ac7cc93c5b0c56bfd315a76f68af8af3652644229fd34c178f2f72bede91ea61",
+      "bytes": 3197
+    },
+    "docs/research/custom-swift-carrier-evidence/unowned-native-queue.json": {
+      "sha256": "8af4d30eff533c92ffaee1a507fd18a25b6ff4e65779e222e0f5320f9e5a9e0f",
+      "bytes": 427248
+    },
+    "docs/research/custom-swift-carrier-evidence/unowned-native-queue.log": {
+      "sha256": "d7699a8b14a327e35657ece137dee112d8a05d04f8c74790f90b1edf74b3900d",
+      "bytes": 6236
+    },
+    "docs/research/custom-swift-carrier-evidence/verification.json": {
+      "sha256": "324daa2f0c928894db23877d6fd747bb842f006520129038f11b96c63634b2b6",
+      "bytes": 428196
+    },
+    "docs/specs/vscode-native-editor-transaction.md": {
+      "sha256": "80d5511c3c52c449d0452795da9db4e60a0574f4010030277ea9b893fc439a72",
+      "bytes": 16741
+    },
+    "docs/specs/vscode-window-parts.md": {
+      "sha256": "b9177ef8af9acf4f33ba9d44c42137c7ed2dacb9691aa807f240d410aff484f5",
+      "bytes": 101712
+    }
+  }
+}

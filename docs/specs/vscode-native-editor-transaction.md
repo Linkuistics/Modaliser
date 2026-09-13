@@ -23,6 +23,12 @@ A [callback retirement experiment](../research/custom-native-focus-lifetime.md)
 adds a bounded route that rejects old callback cookies after releasing their
 Swift captures, and verifies native event delivery after repeated replacement
 with current Scheme, dependency-library and companion resources.
+A [Swift carrier experiment](../research/custom-native-swift-carrier.md) now
+connects the actual Scheme row operation, Swift admission owner and companion
+activation adapter through real local sockets. Controlled services establish
+separate command, hook and native return, including a native job queued before
+its dispatch claim. Native events and native target selection remain separate
+experiments at this boundary.
 Live Modaliser/native integration and the wider binding matrix remain
 prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -86,11 +92,13 @@ Each invocation retains its originating peer/token and distinct local identity,
 even when the same row is selected again. The companion keeps the saved selector.
 Attach focus-loss cancellation when the selection is admitted, including while
 waiting; focus gain does not revive cancelled work. Release each ticket's
-callbacks when it is displaced or complete. The Node host prototype
-composes with a real local socket carrier and the companion activation adapter.
-The Swift port separately exercises the actual Scheme notification entry and
-now consumes native application/window events. Connecting it to the live
-carrier and qualified native target remains unbuilt.
+callbacks when it is displaced or complete. Both the Node host prototype and
+the Swift port compose with a real local socket carrier and the companion
+activation adapter. The Swift experiment enters through the actual Scheme
+notification operation, with a test-installed native bridge. Native
+application/window events have separately reached that owner. Connecting the
+shipping host seam, native watcher and qualified target to this carrier remains
+unbuilt.
 
 Use a synchronous native entry for ownership and enqueue only the active worker.
 The state mutex protects short in-memory transitions; callbacks and blocking
@@ -158,6 +166,11 @@ effects. A missing marker or AXFocused read alone supplies no dispatch authority
 
 Retain the active slot until the live worker's actual calls return. Independently
 retain any native call already dispatched, even if the surrounding runner fails.
+A native job queued before its claim also belongs to the active invocation:
+the owner cannot count it as an entered native call yet. Retain its runner until
+the job returns, including when cancellation makes the eventual claim refuse.
+Otherwise queued cancelled jobs can outlive ownership and accumulate. Queue
+the job before the claim; preserve synchronous claim-to-call entry within it.
 Disposal rejects new work and drops waiting work while the active calls drain.
 Close the invocation's dispatch scope before starting its successor; cancellation
 still reaches that invocation while its native call drains. Native failures are
@@ -174,8 +187,14 @@ This is current invocation state, without a history or persistent record.
 
 The peer's remote-action hook can unwind on disconnect while the host still
 retains a native call. The host must observe both returns before releasing its
-active slot. A peer task's return also does not assert action success; a refused
-selection or a failed command can return normally through the existing action.
+active slot. The Swift experiment uses separate I/O and native workers so the
+carrier can observe remote cancellation and hook return while a native call is
+pending. Synchronous admission only sets cancellation state; its callbacks do
+not close sockets or wait for either worker. The carrier cancels host dispatch
+when it observes peer cancellation or invalid/expired transport, then drains
+the same live invocation. A peer task's return also does not assert action
+success; a refused selection or a failed command can return normally through
+the existing action.
 
 One failed drain attempt leaves the active invocation cancelled and retained.
 A later explicit selection can retry its retirement while staying the latest

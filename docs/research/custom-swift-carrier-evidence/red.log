@@ -1,0 +1,77 @@
+Test Suite 'Selected tests' started at 2026-09-14 00:16:03.935.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-14 00:16:03.938.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-14 00:16:03.938.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-14 00:16:03.938.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Swift live carrier experiment" started.
+􀟈  Test schemeRowReachesThePeer() started.
+2026-09-14 00:16:05.361 swiftpm-testing-helper[24729:1118444823] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􀢄  Test schemeRowReachesThePeer() recorded an issue at K131SwiftCarrierTests.swift:142:9: Expectation failed: (state["activations"] as? [Int] → []) == [1]
+􀄵  actual peer must execute the Scheme row's token
+􀢄  Test schemeRowReachesThePeer() recorded an issue at K131SwiftCarrierTests.swift:143:9: Expectation failed: ((state["commands"] as? [String])?.count → 0) == 1
+􀢄  Test schemeRowReachesThePeer() failed after 4.087 seconds with 2 issues.
+􀄵  // Break: return locally without opening and executing the real peer adapter.
+􀢄  Suite "Swift live carrier experiment" failed after 4.087 seconds with 2 issues.
+􀢄  Test run with 1 test in 1 suite failed after 4.087 seconds with 2 issues.
+[0/1] Planning build
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/7] Emitting module ModaliserTests
+[4/7] Compiling ModaliserTests K131SwiftCarrier.swift
+[5/7] Compiling ModaliserTests K131HostAdmission.swift
+[6/7] Compiling ModaliserTests K131SwiftCarrierTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrier.swift:5:5: note: 'init(observe:scheduleNative:effect:)' declared here
+ 3 | // Empty red control: the actual peer never sees the submitted selection.
+ 4 | final class SwiftCarrier {
+ 5 |     init(
+   |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+ 6 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+ 7 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrier.swift:5:5: note: 'init(observe:scheduleNative:effect:)' declared here
+ 3 | // Empty red control: the actual peer never sees the submitted selection.
+ 4 | final class SwiftCarrier {
+ 5 |     init(
+   |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+ 6 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+ 7 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrier.swift:5:5: note: 'init(observe:scheduleNative:effect:)' declared here
+ 3 | // Empty red control: the actual peer never sees the submitted selection.
+ 4 | final class SwiftCarrier {
+ 5 |     init(
+   |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+ 6 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+ 7 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+Build complete! (9.08s)

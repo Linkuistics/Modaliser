@@ -1,0 +1,104 @@
+Test Suite 'Selected tests' started at 2026-09-14 00:16:22.675.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-14 00:16:22.675.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-14 00:16:22.675.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-14 00:16:22.675.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Swift live carrier experiment" started.
+􀟈  Test schemeRowReachesThePeer() started.
+2026-09-14 00:16:23.400 swiftpm-testing-helper[25927:1118447792] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test schemeRowReachesThePeer() passed after 0.954 seconds.
+􀟈  Test supersessionRetainsNativeReturn() started.
+2026-09-14 00:16:24.023 swiftpm-testing-helper[25927:1118447794] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test supersessionRetainsNativeReturn() passed after 0.625 seconds.
+􀟈  Test pendingNavigationParksUntilExplicitRetry() started.
+2026-09-14 00:16:24.650 swiftpm-testing-helper[25927:1118447788] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test pendingNavigationParksUntilExplicitRetry() passed after 1.635 seconds.
+􀟈  Test lostOpeningCannotStartNavigation() started.
+2026-09-14 00:16:26.288 swiftpm-testing-helper[25927:1118447792] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test lostOpeningCannotStartNavigation() passed after 0.650 seconds.
+􀟈  Test lostReturnIsReadAgainWithoutReplay() started.
+2026-09-14 00:16:26.950 swiftpm-testing-helper[25927:1118447794] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test lostReturnIsReadAgainWithoutReplay() passed after 0.640 seconds.
+􀟈  Test lostReleaseReadsSameLivePeerAbsence() started.
+2026-09-14 00:16:27.579 swiftpm-testing-helper[25927:1118447788] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test lostReleaseReadsSameLivePeerAbsence() passed after 0.626 seconds.
+􀟈  Test nativeFailureAndStaleSelectorDoNotRefocus() started.
+2026-09-14 00:16:28.203 swiftpm-testing-helper[25927:1118447792] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test nativeFailureAndStaleSelectorDoNotRefocus() passed after 0.628 seconds.
+􀟈  Test peerFocusLossAndDisposalKeepPendingCalls() started.
+2026-09-14 00:16:28.838 swiftpm-testing-helper[25927:1118447790] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test peerFocusLossAndDisposalKeepPendingCalls() passed after 0.638 seconds.
+􀟈  Test queuedNativeJobCannotOutliveOwnership() started.
+2026-09-14 00:16:29.480 swiftpm-testing-helper[25927:1118447792] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test queuedNativeJobCannotOutliveOwnership() passed after 0.642 seconds.
+􀟈  Test incompleteAndMismatchedFramesRequireDrain() started.
+2026-09-14 00:16:30.116 swiftpm-testing-helper[25927:1118447790] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+2026-09-14 00:16:31.759 swiftpm-testing-helper[25927:1118447790] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+2026-09-14 00:16:32.400 swiftpm-testing-helper[25927:1118447790] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test incompleteAndMismatchedFramesRequireDrain() passed after 2.919 seconds.
+􁁛  Suite "Swift live carrier experiment" passed after 9.963 seconds.
+􁁛  Test run with 10 tests in 1 suite passed after 9.963 seconds.
+[0/1] Planning build
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/7] Compiling ModaliserTests K131SwiftCarrierTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K131SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[4/7] Compiling ModaliserTests K131HostAdmission.swift
+[5/7] Compiling ModaliserTests K131SwiftCarrier.swift
+[6/7] Emitting module ModaliserTests
+[6/8] Write Objects.LinkFileList
+[7/8] Linking ModaliserPackageTests
+Build complete! (9.10s)
