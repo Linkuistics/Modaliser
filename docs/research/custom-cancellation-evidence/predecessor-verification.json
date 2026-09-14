@@ -1,0 +1,28 @@
+[
+  {
+    "predecessor": "k153",
+    "result": {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "2bb31d",
+        "wall_time_seconds": 0.467712958,
+        "exit_code": 0,
+        "original_token_count": 186,
+        "output": "{\"status\":\"passed\",\"controls\":[{\"arm\":\"inherited\",\"stage\":\"source-reply\",\"extra\":1},{\"arm\":\"inherited\",\"stage\":\"source-read\",\"extra\":1},{\"arm\":\"candidate\",\"stage\":\"source-reply\",\"extra\":0},{\"arm\":\"candidate\",\"stage\":\"source-read\",\"extra\":0}],\"registrationControls\":2,\"sourceOwnerControls\":1,\"nativeOwnerControls\":3,\"images\":[{\"initial\":\"hidden\",\"scrollBefore\":0,\"scrollAfter\":441,\"zoom\":\"1\"},{\"initial\":\"selected\",\"scrollBefore\":0,\"scrollAfter\":441,\"zoom\":\"1\"}],\"identities\":{\"inherited-final\":3260,\"candidate-final\":3260},\"localIdentities\":45,\"rejected\":[\"source replacement before return\",\"post-cancellation enabling\",\"premature owner destruction\",\"parked retirement without listing\",\"synthetic keyboard evidence\",\"changed guest identity\"]}\n"
+      }
+    }
+  },
+  {
+    "predecessor": "k152",
+    "result": {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "769205",
+        "wall_time_seconds": 0.356198042,
+        "exit_code": 0,
+        "original_token_count": 327,
+        "output": "{\"cleanup\":{\"samples\":8,\"explicitDrains\":3,\"replayedEffects\":0},\"nativeLifetime\":{\"retainedAfterPeerReturn\":true,\"extraDrainWhileRunning\":false,\"noticeClearedOnDeparture\":true},\"keyboard\":[{\"name\":\"final-hidden\",\"scroll\":441,\"zoom\":\"1\",\"trustedImageSpaces\":2,\"preparationMs\":384.0482234954834,\"admissionToReturnMs\":404.67309951782227,\"nativeMs\":0.06103515625,\"reads\":6635,\"beforeFocus\":true},{\"name\":\"final-selected\",\"scroll\":441,\"zoom\":\"1\",\"trustedImageSpaces\":2,\"preparationMs\":409.1320037841797,\"admissionToReturnMs\":421.80395126342773,\"nativeMs\":0.5857944488525391,\"reads\":4838,\"beforeFocus\":true}],\"idleDisposal\":true,\"inheritedCounterexample\":[\"listing did not schedule one drain\",\"cleanup feedback absent\",\"listing did not retire returned operation\",\"watchers did not retire after all returns\"],\"rejectedEvidenceMutations\":[\"release while navigation held\",\"missing finishing feedback\",\"listing queues two drains\",\"replayed navigation\",\"peer return releases native call\",\"teardown while native call held\",\"departure leaves feedback\",\"missing actual native return\",\"untrusted image Space\",\"image does not scroll\",\"terminal receives selection input\",\"changed image zoom\",\"missing image hook return\"],\"guestInputs\":3259,\"unchangedSchemeCacheFiles\":91,\"implementationStatus\":\"unshipped design experiment\"}\n"
+      }
+    }
+  }
+]

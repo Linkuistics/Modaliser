@@ -1,0 +1,14 @@
+import { run } from './drive.mjs';
+import { control, snapshot, pause } from './control.mjs';
+import { until } from './ui.mjs';
+const old = snapshot();
+if (old.lifetime.held.length) throw new Error('release all controlled calls first');
+if (!old.disposed) await control('dispose');
+await until(() => { const s = snapshot(); return !s.retained && !s.bindingRunning; }, 'all prior calls retired');
+run('file', 'exec', 'pkill -x Modaliser; rm -f /tmp/k141-command.json /tmp/k141-events.json /tmp/k153-lifetime.json; /Applications/Modaliser.app/Contents/MacOS/Modaliser > /tmp/k153-app.log 2>&1', '--detach', '--timeout', '5');
+await until(() => { try { return snapshot().events.some(e => e.name === 'boot' && e.pid !== old.events.find(e => e.name === 'boot').pid); } catch { return false; } }, 'new controller boot');
+run('input', 'click', '759', '141'); await pause(200);
+run('input', 'key', 'escape'); await pause(200); run('input', 'key', 'f6');
+await until(() => snapshot().ready, 'explicit source listing');
+run('input', 'key', 'escape');
+console.log('Fresh controller and explicitly acquired source.');

@@ -1,0 +1,1185 @@
+{
+  "op": "opened",
+  "samples": {
+    "start": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "command": "",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 2615,
+            "seq": 1,
+            "time": 1789390741.037792,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 2,
+            "time": 1789390741.639801
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 3,
+            "time": 1789390741.64797
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 2380,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789390741.653836
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-a1fddc1e-5c45-41cc-8ec1-875eabc1984f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.12313916666653313,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0018145833332710026
+              },
+              {
+                "attempt": 2,
+                "ended": 0.34327200000006997,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.14868012499982797
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.35731058333340115,
+            "seq": 5,
+            "time": 1789390742.011224
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "seq": 6,
+            "time": 1789390742.01125
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 2380,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 6,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 2084.4656337916667
+            }
+          ],
+          "held": [],
+          "sequence": 1
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 0,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 14,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 6,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 7,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 8,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 9,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 10,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 11,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 12,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 13,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          }
+        ],
+        "sourceDeparture": {
+          "armed": false,
+          "held": false,
+          "events": [
+            {
+              "name": "source-departure-held",
+              "time": 1789390640886
+            },
+            {
+              "name": "source-departure-held",
+              "time": 1789390718799
+            }
+          ]
+        },
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    },
+    "stopped": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "command": "82d0f771-fbe5-46eb-98b1-83b712a35bce",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 2615,
+            "seq": 1,
+            "time": 1789390741.037792,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 2,
+            "time": 1789390741.639801
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 3,
+            "time": 1789390741.64797
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 2380,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789390741.653836
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-a1fddc1e-5c45-41cc-8ec1-875eabc1984f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.12313916666653313,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0018145833332710026
+              },
+              {
+                "attempt": 2,
+                "ended": 0.34327200000006997,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.14868012499982797
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.35731058333340115,
+            "seq": 5,
+            "time": 1789390742.011224
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "seq": 6,
+            "time": 1789390742.01125
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 7,
+            "time": 1789390745.744132,
+            "token": 2
+          },
+          {
+            "id": "82d0f771-fbe5-46eb-98b1-83b712a35bce",
+            "name": "command-return",
+            "seq": 8,
+            "time": 1789390745.744292
+          },
+          {
+            "name": "connect",
+            "seq": 9,
+            "time": 1789390745.744611,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 10,
+            "time": 1789390745.745403,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 11,
+            "time": 1789390745.7454128,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 12,
+            "time": 1789390745.745442,
+            "token": 2
+          },
+          {
+            "name": "result-cancelled",
+            "seq": 13,
+            "time": 1789390745.745672,
+            "token": 2
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 2380,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 13,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 2084.4656337916667
+            }
+          ],
+          "held": [],
+          "sequence": 1
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 0,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 14,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 6,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 7,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 8,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 9,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 10,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 11,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 12,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 13,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "75587602-2db0-432d-beac-c384b591a6e6",
+            "dropped": true
+          }
+        ],
+        "sourceDeparture": {
+          "armed": false,
+          "held": false,
+          "events": [
+            {
+              "name": "source-departure-held",
+              "time": 1789390640886
+            },
+            {
+              "name": "source-departure-held",
+              "time": 1789390718799
+            }
+          ]
+        },
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    },
+    "finished": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "command": "82d0f771-fbe5-46eb-98b1-83b712a35bce",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 2615,
+            "seq": 1,
+            "time": 1789390741.037792,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 2,
+            "time": 1789390741.639801
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 3,
+            "time": 1789390741.64797
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 2380,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789390741.653836
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-a1fddc1e-5c45-41cc-8ec1-875eabc1984f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.12313916666653313,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0018145833332710026
+              },
+              {
+                "attempt": 2,
+                "ended": 0.34327200000006997,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.14868012499982797
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.35731058333340115,
+            "seq": 5,
+            "time": 1789390742.011224
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "seq": 6,
+            "time": 1789390742.01125
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 7,
+            "time": 1789390745.744132,
+            "token": 2
+          },
+          {
+            "id": "82d0f771-fbe5-46eb-98b1-83b712a35bce",
+            "name": "command-return",
+            "seq": 8,
+            "time": 1789390745.744292
+          },
+          {
+            "name": "connect",
+            "seq": 9,
+            "time": 1789390745.744611,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 10,
+            "time": 1789390745.745403,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 11,
+            "time": 1789390745.7454128,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 12,
+            "time": 1789390745.745442,
+            "token": 2
+          },
+          {
+            "name": "result-cancelled",
+            "seq": 13,
+            "time": 1789390745.745672,
+            "token": 2
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 2380,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 13,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 2084.4656337916667
+            }
+          ],
+          "held": [],
+          "sequence": 1
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 0,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 14,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 6,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 7,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 8,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 9,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 10,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 11,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 12,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 13,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "75587602-2db0-432d-beac-c384b591a6e6",
+            "dropped": true
+          }
+        ],
+        "sourceDeparture": {
+          "armed": false,
+          "held": false,
+          "events": [
+            {
+              "name": "source-departure-held",
+              "time": 1789390640886
+            },
+            {
+              "name": "source-departure-held",
+              "time": 1789390718799
+            }
+          ]
+        },
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    },
+    "disposed": {
+      "host": {
+        "bindingRunning": false,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "command": "902cd50f-e4ee-4a25-8d77-954023b06c22",
+        "disposed": true,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 2615,
+            "seq": 1,
+            "time": 1789390741.037792,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 2,
+            "time": 1789390741.639801
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 3,
+            "time": 1789390741.64797
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 2380,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789390741.653836
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-a1fddc1e-5c45-41cc-8ec1-875eabc1984f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.12313916666653313,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0018145833332710026
+              },
+              {
+                "attempt": 2,
+                "ended": 0.34327200000006997,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.14868012499982797
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.35731058333340115,
+            "seq": 5,
+            "time": 1789390742.011224
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "pid": 2380,
+            "seq": 6,
+            "time": 1789390742.01125
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+            "seq": 7,
+            "time": 1789390745.744132,
+            "token": 2
+          },
+          {
+            "id": "82d0f771-fbe5-46eb-98b1-83b712a35bce",
+            "name": "command-return",
+            "seq": 8,
+            "time": 1789390745.744292
+          },
+          {
+            "name": "connect",
+            "seq": 9,
+            "time": 1789390745.744611,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 10,
+            "time": 1789390745.745403,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 11,
+            "time": 1789390745.7454128,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 12,
+            "time": 1789390745.745442,
+            "token": 2
+          },
+          {
+            "name": "result-cancelled",
+            "seq": 13,
+            "time": 1789390745.745672,
+            "token": 2
+          },
+          {
+            "id": "902cd50f-e4ee-4a25-8d77-954023b06c22",
+            "name": "command-return",
+            "seq": 14,
+            "time": 1789390746.242378
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "name": "binding-worker-return",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.12313916666653313,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0018145833332710026
+              },
+              {
+                "attempt": 2,
+                "ended": 0.34327200000006997,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.14868012499982797
+              }
+            ],
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 4.601216000000022,
+            "seq": 15,
+            "time": 1789390746.2552571
+          },
+          {
+            "name": "source-invalidated",
+            "reason": "binding-return",
+            "seq": 16,
+            "time": 1789390746.2554479
+          },
+          {
+            "generation": 2,
+            "name": "watch-stopped",
+            "seq": 17,
+            "time": 1789390746.290165
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 2380,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 2,
+        "lastSequence": 17,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 2084.4656337916667
+            },
+            {
+              "counters": {
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 2,
+              "stage": "source-observation",
+              "time": 2089.707553166667
+            }
+          ],
+          "held": [],
+          "sequence": 2
+        },
+        "originWanted": false,
+        "ready": false,
+        "retained": 0,
+        "watching": false
+      },
+      "peer": {
+        "sequence": 14,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 6,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 7,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 8,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 9,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 10,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 11,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 12,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 13,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "75587602-2db0-432d-beac-c384b591a6e6",
+            "dropped": true
+          }
+        ],
+        "sourceDeparture": {
+          "armed": false,
+          "held": false,
+          "events": [
+            {
+              "name": "source-departure-held",
+              "time": 1789390640886
+            },
+            {
+              "name": "source-departure-held",
+              "time": 1789390718799
+            }
+          ]
+        },
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    }
+  },
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "zsh",
+          "cwd": "/private/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "launcherTimedOut": false
+  },
+  "passed": true
+}

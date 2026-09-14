@@ -1,0 +1,44 @@
+import assert from 'node:assert/strict';
+import { writeFileSync } from 'node:fs';
+import { run } from './drive.mjs';
+import { snapshot, control, pause } from './control.mjs';
+import { parts, carrierControl } from './guest.mjs';
+import { trigger } from './matrix-trigger.mjs';
+import { until } from './ui.mjs';
+const result = { samples: {} };
+const savedPeer = snapshot().boundPeer;
+const sample = name => result.samples[name] = { host: snapshot(), peer: carrierControl('snapshot', savedPeer) };
+try {
+  assert(snapshot().ready && snapshot().retained === 0);
+  const original = sample('original-source');
+  await control('revoke');
+  await until(() => !snapshot().bindingRunning, 'old source worker returned');
+  run('input', 'key', 'f6');
+  await until(() => snapshot().ready && snapshot().generation > original.host.generation, 'new source generation');
+  run('input', 'key', 'escape');
+  const start = sample('successor-source');
+  result.parts = parts(savedPeer);
+  const token = result.parts.result.editors.find(row => row.label === 'focus.svg').token;
+  await control('hold', { stage: 'native-queue' });
+  const triggered = await trigger('native-queue', [{ op: 'stale-event' }, { op: 'release', stage: 'native-queue' }], savedPeer);
+  await control('admit', { peer: savedPeer, token });
+  result.trigger = await triggered();
+  await until(() => snapshot().retained === 0, 'successor actually returned');
+  const done = sample('finished');
+  const events = done.host.events.filter(e => e.seq > start.host.lastSequence);
+  const stale = events.filter(e => e.name === 'stale-window-event');
+  assert.equal(stale.length, 1);
+  assert(stale[0].cookie > 0, 'nonzero retired raw cookie');
+  assert(!events.some(e => ['raw-cookie-delivered', 'window-event', 'cancel-signal'].includes(e.name)));
+  assert.equal(events.filter(e => e.name === 'native-enter').length, 1);
+  assert.equal(events.filter(e => e.name === 'native-return').length, 1);
+  assert(events.some(e => e.name === 'result-returned'));
+  assert(done.host.ready && done.host.generation === start.host.generation);
+  await control('dispose');
+  await until(() => !snapshot().watching && !snapshot().bindingRunning, 'source cleanup');
+  sample('disposed');
+  result.passed = true;
+  console.log('Retired raw callback cookie cannot cancel the active successor.');
+} finally {
+  writeFileSync(new URL('stale-callback.json', import.meta.url), JSON.stringify(result, null, 2) + '\n');
+}

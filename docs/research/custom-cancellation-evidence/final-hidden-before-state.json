@@ -1,0 +1,4925 @@
+{
+  "sample": "final-hidden-before",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "final-hidden-before",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "6E3F3F59DA7FC223F0FE74682A15DEF0",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "focus.svg — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 1,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "-3747905970768587357.-2446002381281378780",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "6E3F3F59DA7FC223F0FE74682A15DEF0"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789391385805,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "IFRAME",
+                    "id": "",
+                    "classes": "webview ready",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900,
+                    "fullHeight": 900,
+                    "fullWidth": 1440
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [
+                    {
+                      "id": "",
+                      "title": "",
+                      "src": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv/index.html?id=6fc05a92-103d-4bef-b685-c7d32b8c6302&parentId=1&origin=a42555e0-4f8b-4c50-aa65-1e5b20baa899&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                      "visible": "visible",
+                      "rect": {
+                        "x": 353,
+                        "y": 90,
+                        "width": 786,
+                        "height": 481,
+                        "top": 90,
+                        "right": 1139,
+                        "bottom": 571,
+                        "left": 353
+                      }
+                    }
+                  ],
+                  "events": [
+                    {
+                      "time": 1789391053680,
+                      "type": "keydown",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": false,
+                      "target": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391053841,
+                      "type": "keyup",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": false,
+                      "target": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391246439,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391246446,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391250334,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391250334,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391258272,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391258273,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391267148,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391267149,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391274927,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391274936,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391280823,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391280823,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391286842,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391286842,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391295032,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391295038,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391303409,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391303416,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391311112,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391311121,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391319733,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391319734,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391327583,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391327590,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391334158,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391334166,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391341935,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391341936,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391345874,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391345874,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391351072,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391351089,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391356867,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391356868,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391362654,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391362667,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391374214,
+                      "type": "keydown",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391374215,
+                      "type": "keyup",
+                      "key": "Escape",
+                      "code": "Escape",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391378042,
+                      "type": "keydown",
+                      "key": "F8",
+                      "code": "F8",
+                      "trusted": true,
+                      "target": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "DIV",
+                        "id": "",
+                        "classes": "native-edit-context",
+                        "role": "textbox",
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391378205,
+                      "type": "keyup",
+                      "key": "F8",
+                      "code": "F8",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379227,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379280,
+                      "type": "keydown",
+                      "key": "F",
+                      "code": "KeyF",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379281,
+                      "type": "keyup",
+                      "key": "F",
+                      "code": "KeyF",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379326,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379334,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379383,
+                      "type": "keydown",
+                      "key": "I",
+                      "code": "KeyI",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379383,
+                      "type": "keyup",
+                      "key": "I",
+                      "code": "KeyI",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379431,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379438,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379485,
+                      "type": "keydown",
+                      "key": "N",
+                      "code": "KeyN",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379487,
+                      "type": "keyup",
+                      "key": "N",
+                      "code": "KeyN",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379535,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379535,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379591,
+                      "type": "keydown",
+                      "key": "A",
+                      "code": "KeyA",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379592,
+                      "type": "keyup",
+                      "key": "A",
+                      "code": "KeyA",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379651,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379651,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379698,
+                      "type": "keydown",
+                      "key": "L",
+                      "code": "KeyL",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379699,
+                      "type": "keyup",
+                      "key": "L",
+                      "code": "KeyL",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379748,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379748,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379802,
+                      "type": "keydown",
+                      "key": "_",
+                      "code": "Minus",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379802,
+                      "type": "keyup",
+                      "key": "_",
+                      "code": "Minus",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379854,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379854,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379907,
+                      "type": "keydown",
+                      "key": "H",
+                      "code": "KeyH",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379918,
+                      "type": "keyup",
+                      "key": "H",
+                      "code": "KeyH",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379959,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391379968,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380012,
+                      "type": "keydown",
+                      "key": "I",
+                      "code": "KeyI",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380013,
+                      "type": "keyup",
+                      "key": "I",
+                      "code": "KeyI",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380064,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380067,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380118,
+                      "type": "keydown",
+                      "key": "D",
+                      "code": "KeyD",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380119,
+                      "type": "keyup",
+                      "key": "D",
+                      "code": "KeyD",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380170,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380185,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380223,
+                      "type": "keydown",
+                      "key": "D",
+                      "code": "KeyD",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380224,
+                      "type": "keyup",
+                      "key": "D",
+                      "code": "KeyD",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380275,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380284,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380328,
+                      "type": "keydown",
+                      "key": "E",
+                      "code": "KeyE",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380334,
+                      "type": "keyup",
+                      "key": "E",
+                      "code": "KeyE",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380379,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380379,
+                      "type": "keydown",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380432,
+                      "type": "keydown",
+                      "key": "N",
+                      "code": "KeyN",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380434,
+                      "type": "keyup",
+                      "key": "N",
+                      "code": "KeyN",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": true,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391380485,
+                      "type": "keyup",
+                      "key": "Shift",
+                      "code": "ShiftLeft",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391381501,
+                      "type": "keydown",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789391381659,
+                      "type": "keyup",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "target": {
+          "id": "21B0CBF0CDC98F86D5B61610C222821B",
+          "type": "iframe",
+          "url": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv/index.html?id=6fc05a92-103d-4bef-b685-c7d32b8c6302&parentId=1&origin=a42555e0-4f8b-4c50-aa65-1e5b20baa899&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+          "title": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv/index.html?id=6fc05a92-103d-4bef-b685-c7d32b8c6302&amp;parentId=1&amp;origin=a42555e0-4f8b-4c50-aa65-1e5b20baa899&amp;swVersion=6&amp;extensionId=vscode.media-preview&amp;platform=electron&amp;vscode-resource-base-authority=vscode-resource.vscode-cdn.net&amp;parentOrigin=vscode-file%3A%2F%2Fvscode-app"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 42,
+              "origin": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv",
+              "name": "",
+              "uniqueId": "3393793841153829519.4596708043174997327",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "600CC59665F6FA6AB58B1C453C5928C8"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789391385811,
+                  "url": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv/index.html?id=6fc05a92-103d-4bef-b685-c7d32b8c6302&parentId=1&origin=a42555e0-4f8b-4c50-aa65-1e5b20baa899&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 786,
+                    "height": 481,
+                    "fullHeight": 2400,
+                    "fullWidth": 771
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 400,
+                    "height": 2400,
+                    "zoom": "1",
+                    "rect": {
+                      "x": 185.5,
+                      "y": 0,
+                      "width": 400,
+                      "height": 2400,
+                      "top": 0,
+                      "right": 585.5,
+                      "bottom": 2400,
+                      "left": 185.5
+                    }
+                  },
+                  "frames": [],
+                  "events": []
+                }
+              }
+            }
+          },
+          {
+            "context": {
+              "id": 41,
+              "origin": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv",
+              "name": "",
+              "uniqueId": "8305515763055933664.4605514612388019990",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "21B0CBF0CDC98F86D5B61610C222821B"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789391385811,
+                  "url": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv/index.html?id=6fc05a92-103d-4bef-b685-c7d32b8c6302&parentId=1&origin=a42555e0-4f8b-4c50-aa65-1e5b20baa899&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "IFRAME",
+                    "id": "active-frame",
+                    "classes": "",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 786,
+                    "height": 481,
+                    "fullHeight": 481,
+                    "fullWidth": 786
+                  },
+                  "image": null,
+                  "frames": [
+                    {
+                      "id": "active-frame",
+                      "title": "focus.svg",
+                      "src": "vscode-webview://085j2m1q5h4u46l0n5a32gcj988oq6d2vuj88m6bg2ponsv1crhv/fake.html?id=6fc05a92-103d-4bef-b685-c7d32b8c6302",
+                      "visible": "visible",
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 786,
+                        "height": 481,
+                        "top": 0,
+                        "right": 786,
+                        "bottom": 481,
+                        "left": 0
+                      }
+                    }
+                  ],
+                  "events": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789391046210,\"hex\":\"50\",\"text\":\"P\"}\n{\"time\":1789391046316,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789391046420,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789391046525,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789391046627,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789391046731,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789391046836,\"hex\":\"47\",\"text\":\"G\"}\n{\"time\":1789391046942,\"hex\":\"48\",\"text\":\"H\"}\n{\"time\":1789391047046,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789391047151,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789391047259,\"hex\":\"48\",\"text\":\"H\"}\n{\"time\":1789391047362,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789391047468,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789391047572,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789391047676,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789391047783,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789391048844,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789391379284,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789391379384,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789391379490,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789391379594,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789391379700,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789391379802,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789391379908,\"hex\":\"48\",\"text\":\"H\"}\n{\"time\":1789391380013,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789391380119,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789391380224,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789391380330,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789391380433,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789391381501,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n",
+  "tabs": {
+    "time": 1789391384567,
+    "version": "1.137.0",
+    "focused": true,
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": true,
+            "viewType": "imagePreview.previewEditor",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": false,
+            "viewType": null,
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789389317947,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789389318013,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789390981983,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":false,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789390981986,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":false,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789391044987,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789391044989,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789391378042,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789391378050,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/private/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "publication": "/tmp/k154-response-ad45e9e4-219a-4146-b615-3bfbc5244f24.json"
+  },
+  "host": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 3602,
+        "seq": 1,
+        "time": 1789391373.828164,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "seq": 2,
+        "time": 1789391374.472152
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "seq": 3,
+        "time": 1789391374.485657
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 2380,
+        "registered": 0,
+        "seq": 4,
+        "time": 1789391374.5027761
+      },
+      {
+        "attempts": 2,
+        "largestTree": 459,
+        "marker": "antony.modaliser-companion.source-fe9e6cd3-ed4d-48ec-8a99-296745e8ff0e",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.13086229166674457,
+            "matches": 0,
+            "nodes": 457,
+            "reads": 914,
+            "started": 0.003411916666664183
+          },
+          {
+            "attempt": 2,
+            "ended": 0.2586673749997317,
+            "matches": 1,
+            "nodes": 459,
+            "reads": 918,
+            "started": 0.1554869999999937
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "pid": 2380,
+        "pollInterval": 0.02,
+        "reads": 1837,
+        "seconds": 0.27102537499968093,
+        "seq": 5,
+        "time": 1789391374.774334
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "pid": 2380,
+        "seq": 6,
+        "time": 1789391374.774358
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "seq": 7,
+        "time": 1789391383.3746881
+      },
+      {
+        "name": "admitted",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+        "seq": 8,
+        "time": 1789391384.5662332,
+        "token": 2
+      },
+      {
+        "name": "connect",
+        "seq": 9,
+        "time": 1789391384.566306,
+        "token": 2
+      },
+      {
+        "name": "preparation-enter",
+        "seq": 10,
+        "time": 1789391384.580337,
+        "token": 2
+      },
+      {
+        "beforeFocus": false,
+        "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+        "name": "image-observed",
+        "outcome": "prepared",
+        "seq": 11,
+        "time": 1789391384.896062,
+        "token": 2
+      },
+      {
+        "attempts": [
+          {
+            "elapsedMs": 73.90787499980433,
+            "reads": 867,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 146.73320833344405,
+            "reads": 1734,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 221.7787499998849,
+            "reads": 3240,
+            "result": "resolved"
+          }
+        ],
+        "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+        "name": "image-observed",
+        "nodes": 450,
+        "outcome": "prepared",
+        "pid": 2380,
+        "reads": 4748,
+        "seconds": 0.3058443750001061,
+        "seq": 12,
+        "time": 1789391384.8960671,
+        "token": 2
+      },
+      {
+        "name": "preparation-return",
+        "seq": 13,
+        "time": 1789391384.896079,
+        "token": 2
+      },
+      {
+        "name": "native-enter",
+        "seq": 14,
+        "time": 1789391384.896081,
+        "token": 2
+      },
+      {
+        "name": "native-return",
+        "seq": 15,
+        "time": 1789391384.896144,
+        "token": 2
+      },
+      {
+        "name": "native-returned",
+        "seq": 16,
+        "time": 1789391384.896282,
+        "token": 2
+      },
+      {
+        "name": "peer-retired",
+        "seq": 17,
+        "time": 1789391384.9047189,
+        "token": 2
+      },
+      {
+        "name": "native-wait",
+        "seq": 18,
+        "time": 1789391384.9047232,
+        "token": 2
+      },
+      {
+        "name": "result-returned",
+        "seq": 19,
+        "time": 1789391384.9047651,
+        "token": 2
+      }
+    ],
+    "feedback": null,
+    "focus": {
+      "pid": 2380,
+      "read": 0,
+      "trusted": true
+    },
+    "generation": 1,
+    "lastSequence": 19,
+    "lifetime": {
+      "armed": [],
+      "counters": {
+        "image-read": 4748,
+        "source-enable": 1,
+        "source-read": 1837
+      },
+      "events": [
+        {
+          "counters": {},
+          "name": "owner-installed",
+          "sequence": 1,
+          "stage": "owner",
+          "time": 2717.2052277083335
+        },
+        {
+          "counters": {
+            "image-read": 4748,
+            "source-enable": 1,
+            "source-read": 1837
+          },
+          "name": "object-released",
+          "sequence": 2,
+          "stage": "image-observation",
+          "time": 2728.329203875
+        }
+      ],
+      "held": [],
+      "sequence": 2
+    },
+    "originWanted": true,
+    "ready": true,
+    "retained": 0,
+    "watching": true
+  },
+  "peer": {
+    "sequence": 295,
+    "events": [
+      {
+        "sequence": 40,
+        "name": "image-validated",
+        "value": "3079a975-a6a7-4b91-886d-a112ba422719"
+      },
+      {
+        "sequence": 41,
+        "name": "image-ready-return",
+        "value": "3079a975-a6a7-4b91-886d-a112ba422719"
+      },
+      {
+        "sequence": 42,
+        "name": "image-hook-return",
+        "value": "3079a975-a6a7-4b91-886d-a112ba422719"
+      },
+      {
+        "sequence": 43,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 44,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 45,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 46,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 47,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 48,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 49,
+        "name": "image-hook-enter",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 50,
+        "name": "layout-workbench-return",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 51,
+        "name": "layout-return",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 52,
+        "name": "image-prepared",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 53,
+        "name": "layout-workbench-return",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 54,
+        "name": "layout-return",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 55,
+        "name": "image-validated",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 56,
+        "name": "image-ready-return",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 57,
+        "name": "image-hook-return",
+        "value": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1"
+      },
+      {
+        "sequence": 58,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 59,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 60,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 61,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 62,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 63,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 64,
+        "name": "image-hook-enter",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 65,
+        "name": "layout-workbench-return",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 66,
+        "name": "layout-return",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 67,
+        "name": "image-prepared",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 68,
+        "name": "layout-workbench-return",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 69,
+        "name": "layout-return",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 70,
+        "name": "image-validated",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 71,
+        "name": "image-ready-return",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 72,
+        "name": "image-hook-held",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 73,
+        "name": "image-hook-return",
+        "value": "ec89ecb3-9430-43fe-8d4e-21aadb843b70"
+      },
+      {
+        "sequence": 74,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 75,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 76,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 77,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 78,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 79,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 80,
+        "name": "image-hook-enter",
+        "value": "70a0dacd-8bf4-43b3-9316-3c03fed1df32"
+      },
+      {
+        "sequence": 81,
+        "name": "layout-workbench-return",
+        "value": "70a0dacd-8bf4-43b3-9316-3c03fed1df32"
+      },
+      {
+        "sequence": 82,
+        "name": "layout-held",
+        "value": "70a0dacd-8bf4-43b3-9316-3c03fed1df32"
+      },
+      {
+        "sequence": 83,
+        "name": "image-ready-return",
+        "value": "70a0dacd-8bf4-43b3-9316-3c03fed1df32"
+      },
+      {
+        "sequence": 84,
+        "name": "layout-return",
+        "value": "70a0dacd-8bf4-43b3-9316-3c03fed1df32"
+      },
+      {
+        "sequence": 85,
+        "name": "image-refused",
+        "value": "Error: image invocation changed during layout read"
+      },
+      {
+        "sequence": 86,
+        "name": "image-hook-return",
+        "value": "70a0dacd-8bf4-43b3-9316-3c03fed1df32"
+      },
+      {
+        "sequence": 87,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 88,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 89,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 90,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 91,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 92,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 93,
+        "name": "image-hook-enter",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 94,
+        "name": "layout-workbench-return",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 95,
+        "name": "layout-return",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 96,
+        "name": "image-prepared",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 97,
+        "name": "layout-workbench-return",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 98,
+        "name": "layout-held",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 99,
+        "name": "image-ready-return",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 100,
+        "name": "layout-return",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 101,
+        "name": "image-refused",
+        "value": "Error: image invocation changed during layout read"
+      },
+      {
+        "sequence": 102,
+        "name": "image-hook-return",
+        "value": "b82749dc-5f6e-42ba-a54b-58b8c054371a"
+      },
+      {
+        "sequence": 103,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 104,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 105,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 106,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 107,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 108,
+        "name": "command-held",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 109,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 110,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 111,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 112,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 113,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 114,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 115,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 116,
+        "name": "image-hook-enter",
+        "value": "99164278-a540-4697-9925-8ab39b8be0fa"
+      },
+      {
+        "sequence": 117,
+        "name": "layout-workbench-return",
+        "value": "99164278-a540-4697-9925-8ab39b8be0fa"
+      },
+      {
+        "sequence": 118,
+        "name": "layout-return",
+        "value": "99164278-a540-4697-9925-8ab39b8be0fa"
+      },
+      {
+        "sequence": 119,
+        "name": "image-prepared",
+        "value": "99164278-a540-4697-9925-8ab39b8be0fa"
+      },
+      {
+        "sequence": 120,
+        "name": "image-ready-return",
+        "value": "99164278-a540-4697-9925-8ab39b8be0fa"
+      },
+      {
+        "sequence": 121,
+        "name": "image-hook-return",
+        "value": "99164278-a540-4697-9925-8ab39b8be0fa"
+      },
+      {
+        "sequence": 122,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 123,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 124,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 125,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 126,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 127,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 128,
+        "name": "image-hook-enter",
+        "value": "23552f43-fbce-4d48-86fe-230618c4affa"
+      },
+      {
+        "sequence": 129,
+        "name": "image-ready-return",
+        "value": "23552f43-fbce-4d48-86fe-230618c4affa"
+      },
+      {
+        "sequence": 130,
+        "name": "image-hook-return",
+        "value": "23552f43-fbce-4d48-86fe-230618c4affa"
+      },
+      {
+        "sequence": 131,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 132,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 133,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 134,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 135,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 136,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 137,
+        "name": "image-hook-enter",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 138,
+        "name": "layout-workbench-return",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 139,
+        "name": "layout-return",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 140,
+        "name": "image-prepared",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 141,
+        "name": "layout-workbench-return",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 142,
+        "name": "layout-return",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 143,
+        "name": "image-validated",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 144,
+        "name": "image-ready-return",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 145,
+        "name": "image-hook-return",
+        "value": "c172d7f4-7b99-4e37-a976-12545742a51d"
+      },
+      {
+        "sequence": 146,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 147,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 148,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 149,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 150,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 151,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 152,
+        "name": "image-hook-enter",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 153,
+        "name": "layout-workbench-return",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 154,
+        "name": "layout-return",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 155,
+        "name": "image-prepared",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 156,
+        "name": "layout-workbench-return",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 157,
+        "name": "layout-return",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 158,
+        "name": "image-validated",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 159,
+        "name": "image-ready-return",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 160,
+        "name": "image-hook-return",
+        "value": "b16c52db-c338-4816-8d9c-9be7750e5ad9"
+      },
+      {
+        "sequence": 161,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 162,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 163,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 164,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 165,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 166,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 167,
+        "name": "image-hook-enter",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 168,
+        "name": "layout-workbench-return",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 169,
+        "name": "layout-return",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 170,
+        "name": "image-prepared",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 171,
+        "name": "layout-workbench-return",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 172,
+        "name": "layout-return",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 173,
+        "name": "image-validated",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 174,
+        "name": "image-ready-return",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 175,
+        "name": "image-hook-held",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 176,
+        "name": "image-hook-return",
+        "value": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6"
+      },
+      {
+        "sequence": 177,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 178,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 179,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 180,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 181,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 182,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 183,
+        "name": "image-hook-enter",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 184,
+        "name": "layout-workbench-return",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 185,
+        "name": "layout-return",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 186,
+        "name": "image-prepared",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 187,
+        "name": "layout-workbench-return",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 188,
+        "name": "layout-return",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 189,
+        "name": "image-validated",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 190,
+        "name": "image-ready-return",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 191,
+        "name": "image-hook-return",
+        "value": "62c0dfcb-47d4-4d01-b5d2-717c77afba85"
+      },
+      {
+        "sequence": 192,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 193,
+        "name": "activation-held",
+        "value": 2
+      },
+      {
+        "sequence": 194,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 195,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 196,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 197,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 198,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 199,
+        "name": "image-hook-enter",
+        "value": "3888518b-cc3b-42b7-b35d-b85880b3256e"
+      },
+      {
+        "sequence": 200,
+        "name": "image-ready-return",
+        "value": "3888518b-cc3b-42b7-b35d-b85880b3256e"
+      },
+      {
+        "sequence": 201,
+        "name": "image-hook-return",
+        "value": "3888518b-cc3b-42b7-b35d-b85880b3256e"
+      },
+      {
+        "sequence": 202,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 203,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 204,
+        "name": "activation-enter",
+        "value": 3
+      },
+      {
+        "sequence": 205,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 206,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 207,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 208,
+        "name": "adapter-return",
+        "value": 3
+      },
+      {
+        "sequence": 209,
+        "name": "activation-return",
+        "value": 3
+      },
+      {
+        "sequence": 210,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 211,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 212,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 213,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 214,
+        "name": "image-hook-enter",
+        "value": "419cad91-d442-4b1f-a410-883a10eb91b0"
+      },
+      {
+        "sequence": 215,
+        "name": "layout-workbench-return",
+        "value": "419cad91-d442-4b1f-a410-883a10eb91b0"
+      },
+      {
+        "sequence": 216,
+        "name": "layout-return",
+        "value": "419cad91-d442-4b1f-a410-883a10eb91b0"
+      },
+      {
+        "sequence": 217,
+        "name": "image-prepared",
+        "value": "419cad91-d442-4b1f-a410-883a10eb91b0"
+      },
+      {
+        "sequence": 218,
+        "name": "image-ready-return",
+        "value": "419cad91-d442-4b1f-a410-883a10eb91b0"
+      },
+      {
+        "sequence": 219,
+        "name": "image-hook-return",
+        "value": "419cad91-d442-4b1f-a410-883a10eb91b0"
+      },
+      {
+        "sequence": 220,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 221,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 222,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 223,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 224,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 225,
+        "name": "command-held",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 226,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 227,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 228,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 229,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 230,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 231,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 232,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 233,
+        "name": "image-hook-enter",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 234,
+        "name": "layout-workbench-return",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 235,
+        "name": "layout-return",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 236,
+        "name": "image-prepared",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 237,
+        "name": "layout-workbench-return",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 238,
+        "name": "layout-return",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 239,
+        "name": "image-validated",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 240,
+        "name": "image-ready-return",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 241,
+        "name": "image-hook-return",
+        "value": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966"
+      },
+      {
+        "sequence": 242,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 243,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 244,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 245,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 246,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 247,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 248,
+        "name": "image-hook-enter",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 249,
+        "name": "layout-workbench-return",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 250,
+        "name": "layout-return",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 251,
+        "name": "image-prepared",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 252,
+        "name": "layout-workbench-return",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 253,
+        "name": "layout-return",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 254,
+        "name": "image-validated",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 255,
+        "name": "image-ready-return",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 256,
+        "name": "image-hook-return",
+        "value": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621"
+      },
+      {
+        "sequence": 257,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 258,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 259,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 260,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 261,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 262,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 263,
+        "name": "image-hook-enter",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 264,
+        "name": "layout-workbench-return",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 265,
+        "name": "layout-return",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 266,
+        "name": "image-prepared",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 267,
+        "name": "layout-workbench-return",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 268,
+        "name": "layout-return",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 269,
+        "name": "image-validated",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 270,
+        "name": "image-ready-return",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 271,
+        "name": "image-hook-return",
+        "value": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3"
+      },
+      {
+        "sequence": 272,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 273,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 274,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 275,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 276,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 277,
+        "name": "command-held",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 278,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 279,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 280,
+        "name": "activation-return",
+        "value": 2
+      },
+      {
+        "sequence": 281,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 282,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 283,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 284,
+        "name": "command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 285,
+        "name": "image-hook-enter",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 286,
+        "name": "layout-workbench-return",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 287,
+        "name": "layout-return",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 288,
+        "name": "image-prepared",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 289,
+        "name": "layout-workbench-return",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 290,
+        "name": "layout-return",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 291,
+        "name": "image-validated",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 292,
+        "name": "image-ready-return",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 293,
+        "name": "image-hook-return",
+        "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+      },
+      {
+        "sequence": 294,
+        "name": "adapter-return",
+        "value": 2
+      },
+      {
+        "sequence": 295,
+        "name": "activation-return",
+        "value": 2
+      }
+    ],
+    "image": null,
+    "transportEvents": [
+      {
+        "op": "opened",
+        "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "05f18dcb-151d-4b3a-a2d9-373bc3f6b715",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "e2a3262f-6932-49d8-a5c6-fd05189a5f61",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "75587602-2db0-432d-beac-c384b591a6e6",
+        "dropped": true
+      },
+      {
+        "op": "opened",
+        "key": "0494c693-862d-490d-aee2-bf6e99ef1614",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "0494c693-862d-490d-aee2-bf6e99ef1614",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "0494c693-862d-490d-aee2-bf6e99ef1614",
+        "dropped": true
+      },
+      {
+        "op": "returned",
+        "key": "0494c693-862d-490d-aee2-bf6e99ef1614",
+        "dropped": true
+      },
+      {
+        "op": "returned",
+        "key": "0494c693-862d-490d-aee2-bf6e99ef1614",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "0494c693-862d-490d-aee2-bf6e99ef1614",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "3079a975-a6a7-4b91-886d-a112ba422719",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "3079a975-a6a7-4b91-886d-a112ba422719",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "3079a975-a6a7-4b91-886d-a112ba422719",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "3079a975-a6a7-4b91-886d-a112ba422719",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "06b6e4d0-1740-4f73-97e4-cd1bfd9514c1",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "ec89ecb3-9430-43fe-8d4e-21aadb843b70",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "ec89ecb3-9430-43fe-8d4e-21aadb843b70",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "ec89ecb3-9430-43fe-8d4e-21aadb843b70",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "ec89ecb3-9430-43fe-8d4e-21aadb843b70",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "70a0dacd-8bf4-43b3-9316-3c03fed1df32",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "70a0dacd-8bf4-43b3-9316-3c03fed1df32",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "70a0dacd-8bf4-43b3-9316-3c03fed1df32",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "70a0dacd-8bf4-43b3-9316-3c03fed1df32",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "b82749dc-5f6e-42ba-a54b-58b8c054371a",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "b82749dc-5f6e-42ba-a54b-58b8c054371a",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "b82749dc-5f6e-42ba-a54b-58b8c054371a",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "b82749dc-5f6e-42ba-a54b-58b8c054371a",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "c358b15f-2259-4313-b400-73a062305c30",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "c358b15f-2259-4313-b400-73a062305c30",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "c358b15f-2259-4313-b400-73a062305c30",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "99164278-a540-4697-9925-8ab39b8be0fa",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "99164278-a540-4697-9925-8ab39b8be0fa",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "99164278-a540-4697-9925-8ab39b8be0fa",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "99164278-a540-4697-9925-8ab39b8be0fa",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "23552f43-fbce-4d48-86fe-230618c4affa",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "23552f43-fbce-4d48-86fe-230618c4affa",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "23552f43-fbce-4d48-86fe-230618c4affa",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "23552f43-fbce-4d48-86fe-230618c4affa",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "c172d7f4-7b99-4e37-a976-12545742a51d",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "c172d7f4-7b99-4e37-a976-12545742a51d",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "c172d7f4-7b99-4e37-a976-12545742a51d",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "c172d7f4-7b99-4e37-a976-12545742a51d",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "b16c52db-c338-4816-8d9c-9be7750e5ad9",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "b16c52db-c338-4816-8d9c-9be7750e5ad9",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "b16c52db-c338-4816-8d9c-9be7750e5ad9",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "b16c52db-c338-4816-8d9c-9be7750e5ad9",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "8fdbfbea-2c80-4cd5-b1bb-a74369e4bdd6",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "62c0dfcb-47d4-4d01-b5d2-717c77afba85",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "62c0dfcb-47d4-4d01-b5d2-717c77afba85",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "62c0dfcb-47d4-4d01-b5d2-717c77afba85",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "62c0dfcb-47d4-4d01-b5d2-717c77afba85",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "3888518b-cc3b-42b7-b35d-b85880b3256e",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "3888518b-cc3b-42b7-b35d-b85880b3256e",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "3888518b-cc3b-42b7-b35d-b85880b3256e",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "3888518b-cc3b-42b7-b35d-b85880b3256e",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "89e34ea7-2543-49e1-84ae-3d0fed3b712a",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "89e34ea7-2543-49e1-84ae-3d0fed3b712a",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "89e34ea7-2543-49e1-84ae-3d0fed3b712a",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "419cad91-d442-4b1f-a410-883a10eb91b0",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "419cad91-d442-4b1f-a410-883a10eb91b0",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "expired-k154",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "419cad91-d442-4b1f-a410-883a10eb91b0",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "419cad91-d442-4b1f-a410-883a10eb91b0",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "520c8739-61bb-4fb7-9715-8d32fc932782",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "520c8739-61bb-4fb7-9715-8d32fc932782",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "520c8739-61bb-4fb7-9715-8d32fc932782",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "217c4fc0-a2cb-4782-9a40-275285a9f7ad",
+        "dropped": true
+      },
+      {
+        "op": "opened",
+        "key": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966",
+        "dropped": true
+      },
+      {
+        "op": "returned",
+        "key": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966",
+        "dropped": true
+      },
+      {
+        "op": "returned",
+        "key": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "5b89ea5b-e081-4f73-b2c5-bd9aba94a966",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621",
+        "dropped": true
+      },
+      {
+        "op": "absent",
+        "key": "f8e8a0a9-4c49-4f9a-8c10-243e9ddda621",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "eb40cd6d-8842-4820-bf60-eb5ab03a97b3",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "d77cbdc1-1a29-4afa-ad62-629215627f39",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "d77cbdc1-1a29-4afa-ad62-629215627f39",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "d77cbdc1-1a29-4afa-ad62-629215627f39",
+        "dropped": false
+      },
+      {
+        "op": "opened",
+        "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+        "dropped": false
+      },
+      {
+        "op": "ready",
+        "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+        "dropped": false
+      },
+      {
+        "op": "returned",
+        "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+        "dropped": false
+      },
+      {
+        "op": "released",
+        "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+        "dropped": false
+      }
+    ],
+    "sourceDeparture": {
+      "armed": false,
+      "held": false,
+      "events": [
+        {
+          "name": "source-departure-held",
+          "time": 1789390640886
+        },
+        {
+          "name": "source-departure-held",
+          "time": 1789390718799
+        },
+        {
+          "name": "source-departure-close",
+          "time": 1789391243095
+        },
+        {
+          "name": "source-departure-held",
+          "time": 1789391335418
+        },
+        {
+          "name": "source-departure-held",
+          "time": 1789391364634
+        }
+      ]
+    },
+    "commandHeld": false,
+    "hookHeld": false,
+    "activationHeld": false,
+    "layoutHeld": false,
+    "publication": "/tmp/k154-response-64913bba-66ab-4774-bda9-3fb104828ceb.json"
+  }
+}

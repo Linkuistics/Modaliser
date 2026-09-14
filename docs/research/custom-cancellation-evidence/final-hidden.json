@@ -1,0 +1,199 @@
+{
+  "name": "final-hidden",
+  "initial": "hidden",
+  "arm": "candidate",
+  "started": "2026-09-14T13:09:34.881Z",
+  "ended": "2026-09-14T13:09:48.095Z",
+  "start": "final-hidden-start",
+  "before": "final-hidden-before",
+  "after": "final-hidden-after",
+  "terminalUnchanged": true,
+  "scrollBefore": 0,
+  "scrollAfter": 441,
+  "zoomBefore": "1",
+  "zoomAfter": "1",
+  "hostEvents": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+      "seq": 7,
+      "time": 1789391383.3746881
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18yv8p-1uo-809t3.sock",
+      "seq": 8,
+      "time": 1789391384.5662332,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 9,
+      "time": 1789391384.566306,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 10,
+      "time": 1789391384.580337,
+      "token": 2
+    },
+    {
+      "beforeFocus": false,
+      "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 11,
+      "time": 1789391384.896062,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 73.90787499980433,
+          "reads": 867,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 146.73320833344405,
+          "reads": 1734,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 221.7787499998849,
+          "reads": 3240,
+          "result": "resolved"
+        }
+      ],
+      "key": "b0683c73-7f15-4291-9542-c3cd4f367f9a",
+      "name": "image-observed",
+      "nodes": 450,
+      "outcome": "prepared",
+      "pid": 2380,
+      "reads": 4748,
+      "seconds": 0.3058443750001061,
+      "seq": 12,
+      "time": 1789391384.8960671,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 13,
+      "time": 1789391384.896079,
+      "token": 2
+    },
+    {
+      "name": "native-enter",
+      "seq": 14,
+      "time": 1789391384.896081,
+      "token": 2
+    },
+    {
+      "name": "native-return",
+      "seq": 15,
+      "time": 1789391384.896144,
+      "token": 2
+    },
+    {
+      "name": "native-returned",
+      "seq": 16,
+      "time": 1789391384.896282,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 17,
+      "time": 1789391384.9047189,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 18,
+      "time": 1789391384.9047232,
+      "token": 2
+    },
+    {
+      "name": "result-returned",
+      "seq": 19,
+      "time": 1789391384.9047651,
+      "token": 2
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 281,
+      "name": "activation-enter",
+      "value": 2
+    },
+    {
+      "sequence": 282,
+      "name": "command-enter",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 283,
+      "name": "workbench-return",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 284,
+      "name": "command-return",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 285,
+      "name": "image-hook-enter",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 286,
+      "name": "layout-workbench-return",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 287,
+      "name": "layout-return",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 288,
+      "name": "image-prepared",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 289,
+      "name": "layout-workbench-return",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 290,
+      "name": "layout-return",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 291,
+      "name": "image-validated",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 292,
+      "name": "image-ready-return",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 293,
+      "name": "image-hook-return",
+      "value": "b0683c73-7f15-4291-9542-c3cd4f367f9a"
+    },
+    {
+      "sequence": 294,
+      "name": "adapter-return",
+      "value": 2
+    },
+    {
+      "sequence": 295,
+      "name": "activation-return",
+      "value": 2
+    }
+  ]
+}

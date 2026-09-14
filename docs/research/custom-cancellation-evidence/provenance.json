@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "variant": "detached-layout",
+      "source": "peer-detached.ts",
+      "label": "detached-layout",
+      "compiledOutputsInEachCopy": 40
+    },
+    {
+      "variant": "joined-layout",
+      "source": "peer-joined-open.ts",
+      "label": "joined-layout",
+      "compiledOutputsInEachCopy": 40
+    },
+    {
+      "variant": "joined-layout",
+      "source": "peer-joined-open.ts",
+      "label": "late-layout-open",
+      "compiledOutputsInEachCopy": 40
+    },
+    {
+      "variant": "sealed",
+      "source": "peer-sealed.ts",
+      "label": "sealed",
+      "compiledOutputsInEachCopy": 40
+    },
+    {
+      "variant": "final-causal",
+      "source": "peer.ts",
+      "label": "candidate-final",
+      "compiledOutputsInEachCopy": 40
+    }
+  ]
+}

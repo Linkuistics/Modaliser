@@ -69,8 +69,12 @@ retained after the peer retires. A
 [source-retirement experiment](../research/custom-native-source-retirement.md)
 now holds source reads and worker return independently, retains a released
 registration's controller through queued native work and parked cleanup, and
-rejects further source observations after cancellation. The remaining composed
-cancellation matrix, unavailable-origin feedback, wider binding and product limits remain prerequisites
+rejects further source observations after cancellation. A
+[composed cancellation experiment](../research/custom-native-cancellation-matrix.md)
+extends actual-return ownership to companion layout reads and closes request
+admission before hook cleanup. Independent held-call, lost-reply and native
+departure controls qualify that lifetime boundary. Unavailable-origin feedback,
+wider binding, product limits and complete final acceptance remain prerequisites
 for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -296,10 +300,14 @@ The event and callback experiments establish these cancellation and retention
 paths in a pinned runtime, including native delivery after repeated source
 replacement and rejection of old raw cookies after capture release. Synthetic
 old-cookie delivery does not assert an actual queued macOS callback after
-removal. Automatic binding within the image carrier, permission-loss policy,
-event-delivery latency bounds, wider AX handle races and focus success remain
-live integration obligations. The separate
-source association checks do not establish those broader properties.
+removal. The composed image candidate also rejects a retired raw cookie while
+its successor's native job is queued. With the competing companion source close
+held, actual native application and same-application window departure each cancel
+before transport expiry; returning focus does not revive that invocation. A
+natural application-departure run instead observed source EOF first, so these
+controls establish independent native cancellation rather than an ordering
+guarantee between event sources. Permission-loss policy, event-delivery latency
+bounds and wider AX handle races remain integration obligations.
 
 ### Native dispatch and cancellation
 
@@ -312,8 +320,10 @@ hop. A cancelled queued job does not begin preparation. An already pending
 preparation stays owned until return, even if its peer hook returns first, and
 cannot authorize focus after cancellation. Preparation failure reports failure
 without claiming focus; cancellation and disposal keep their outcome precedence.
-The controlled-call experiment establishes this lifecycle boundary, not native
-target validity or real keyboard delivery.
+The composed image experiment independently holds queued work, native reads and
+the prepared target-owning closure. Cancellation prevents its eventual focus
+claim. Separate actual-overlay trials establish keyboard delivery within the
+recorded single-group layout.
 
 After current selector and native target revalidation, the native worker makes
 one synchronous dispatch claim immediately before entering the focus call.
@@ -363,6 +373,19 @@ the same live invocation. A peer task's return also does not assert action
 success; a refused selection or a failed command can return normally through
 the existing action.
 
+The image hook must also own the companion's preparation response. Store the
+single in-flight response promise on the current image invocation. When `ready`
+returns normally or through cancellation, synchronously close admission of new
+image requests, then join that promise before clearing the marker and reporting
+hook return. Recheck cancellation after the layout read and refuse its result
+when no longer current. The response's wire closing does not settle the read.
+The existing one-reader guard prevents concurrent response promises; the second
+validation exchange may replace the completed first promise. Closing admission
+before the join prevents a late request from replacing a promise already joined
+during normal completion. Executable detached-response and late-request controls
+reproduce both ownership gaps, and final controls independently hold each of the
+two layout reads. No per-selection helper process belongs to this composition.
+
 One failed drain attempt leaves the active invocation cancelled and retained.
 A later explicit selection can retry its retirement while staying the latest
 waiting value; it cannot start in parallel. If source readiness refuses that
@@ -373,8 +396,9 @@ The text composition reproduces and removes this cycle with one bounded retry
 entry, marking the retained invocation scheduled before releasing its mutex.
 A non-returning call or an unavailable completion channel can keep work parked.
 No timer, automatic retry loop or restart-continuation protocol substitutes for
-return. Finishing feedback now has a native composition, while transport
-observation limits and the full native lifecycle matrix remain design obligations.
+return. Finishing feedback and the held-call/lost-reply matrix now have native
+composition evidence. Product observation limits and the remaining availability
+and supported-binding acceptance remain design obligations.
 The experiment's messages and limits are not a production wire contract or
 native budget.
 
@@ -409,10 +433,14 @@ Scheme registration property with queued native work and with parked navigation.
 The controller, watcher and finishing notice survive that release. Navigation
 return alone leaves parked work retained; a later listing observes retirement,
 removes the watchers and permits a fresh registration. Independent source-read
-and worker-return gates also prevent premature replacement. The remaining
-composed cancellation and lost-reply matrix still needs acceptance; the parked
-registration sample itself observes transport expiry before disposal and does
-not establish native departure as the first cancellation cause.
+and worker-return gates also prevent premature replacement. The subsequent
+composed cancellation cohort independently holds navigation, both companion
+layout reads, native preparation, queued/prepared/entered native work, hook return
+and outer activation return. It covers lost opening, return and release replies,
+stale peer return, supersession and native departure without replay. These are
+wrapper-return gates around real work, not forced hangs inside OS APIs. The
+parked registration sample itself observes transport expiry before disposal;
+native-first evidence belongs to the separate causal departure controls.
 
 ## Native observation and focus
 
@@ -424,8 +452,9 @@ uses the saved peer and invocation correlation to obtain and validate the public
 layout and marker, then re-resolves the same native image and captured source
 window before returning the final focus operation. The carrier owns preparation
 until return and claims dispatch immediately before the synchronous native setter.
-This composition does not establish wider group/window binding or the full live
-cancellation and disposal matrix. In the layout-refusal cohort, four warmed
+This composition does not establish wider group/window binding. The later
+retained-lifetime cohorts supply the independent cancellation and disposal
+controls described above. In the layout-refusal cohort, four warmed
 invocations select their saved peer/group/slot/name and return the explicit
 unsupported public-layout preparation failure in 14.2–48.1 ms. The current
 single-group guard rejects these layouts before image-target attribute traversal;

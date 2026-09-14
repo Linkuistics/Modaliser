@@ -1,0 +1,5389 @@
+{
+  "name": "entered-native-disconnect",
+  "stage": "focus-return",
+  "cause": "disconnect",
+  "samples": {
+    "start": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+        "command": "",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1634,
+            "seq": 1,
+            "time": 1789389985.175389,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 2,
+            "time": 1789389985.70076
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 3,
+            "time": 1789389985.730328
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1285,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789389985.7341151
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.1309172916667194,
+            "seq": 5,
+            "time": 1789389985.865118
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "seq": 6,
+            "time": 1789389985.865158
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 1285,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 6,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 1328.6341072083335
+            }
+          ],
+          "held": [],
+          "sequence": 1
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 0,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 56,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "image-hook-enter",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 6,
+            "name": "layout-workbench-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 7,
+            "name": "layout-held",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 8,
+            "name": "image-ready-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 9,
+            "name": "layout-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 10,
+            "name": "image-refused",
+            "value": "Error: image invocation changed during layout read"
+          },
+          {
+            "sequence": 11,
+            "name": "image-hook-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 12,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 13,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 15,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 16,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 17,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 18,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 19,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 20,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 21,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 22,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 23,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 24,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 25,
+            "name": "image-hook-enter",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 26,
+            "name": "layout-workbench-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 27,
+            "name": "layout-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 28,
+            "name": "image-prepared",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 29,
+            "name": "image-ready-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 30,
+            "name": "image-hook-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 31,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 32,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 33,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 34,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 35,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 36,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 37,
+            "name": "image-hook-enter",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 38,
+            "name": "image-ready-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 39,
+            "name": "image-hook-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 40,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 41,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 42,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 43,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 44,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 45,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 46,
+            "name": "image-hook-enter",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 47,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 48,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 49,
+            "name": "image-prepared",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 50,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 51,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 52,
+            "name": "image-validated",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 53,
+            "name": "image-ready-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 54,
+            "name": "image-hook-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 55,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 56,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          }
+        ],
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    },
+    "pending": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+        "command": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1634,
+            "seq": 1,
+            "time": 1789389985.175389,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 2,
+            "time": 1789389985.70076
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 3,
+            "time": 1789389985.730328
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1285,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789389985.7341151
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.1309172916667194,
+            "seq": 5,
+            "time": 1789389985.865118
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "seq": 6,
+            "time": 1789389985.865158
+          },
+          {
+            "id": "14431ca3-af80-4fbd-9435-62270d53d256",
+            "name": "command-return",
+            "seq": 7,
+            "time": 1789389986.178234
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 8,
+            "time": 1789389986.4323812,
+            "token": 2
+          },
+          {
+            "id": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+            "name": "command-return",
+            "seq": 9,
+            "time": 1789389986.4324331
+          },
+          {
+            "name": "connect",
+            "seq": 10,
+            "time": 1789389986.4324598,
+            "token": 2
+          },
+          {
+            "name": "preparation-enter",
+            "seq": 11,
+            "time": 1789389986.444851,
+            "token": 2
+          },
+          {
+            "beforeFocus": false,
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "outcome": "prepared",
+            "seq": 12,
+            "time": 1789389986.7551708,
+            "token": 2
+          },
+          {
+            "attempts": [
+              {
+                "elapsedMs": 56.04454166677897,
+                "reads": 855,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 101.05866666663132,
+                "reads": 1710,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 147.33137500002158,
+                "reads": 2565,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 222.00641666677257,
+                "reads": 4053,
+                "result": "resolved"
+              }
+            ],
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "nodes": 444,
+            "outcome": "prepared",
+            "pid": 1285,
+            "reads": 5543,
+            "seconds": 0.30135566666672275,
+            "seq": 13,
+            "time": 1789389986.755176,
+            "token": 2
+          },
+          {
+            "name": "preparation-return",
+            "seq": 14,
+            "time": 1789389986.75519,
+            "token": 2
+          },
+          {
+            "name": "native-enter",
+            "seq": 15,
+            "time": 1789389986.755192,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 16,
+            "time": 1789389986.787287,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 17,
+            "time": 1789389986.7872949,
+            "token": 2
+          },
+          {
+            "name": "drain",
+            "seq": 18,
+            "time": 1789389986.7873101,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 19,
+            "time": 1789389986.7877998,
+            "token": 2
+          },
+          {
+            "name": "native-wait",
+            "seq": 20,
+            "time": 1789389986.787802,
+            "token": 2
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 1285,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 20,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "image-read": 5543,
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 1328.6341072083335
+            },
+            {
+              "counters": {
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "armed",
+              "sequence": 2,
+              "stage": "focus-return",
+              "time": 1329.6563756666667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 3,
+              "stage": "image-observation",
+              "time": 1330.2333059583334
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "held",
+              "sequence": 4,
+              "stage": "focus-return",
+              "time": 1330.2333844166667
+            }
+          ],
+          "held": [
+            "focus-return"
+          ],
+          "sequence": 4
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 1,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 71,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "image-hook-enter",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 6,
+            "name": "layout-workbench-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 7,
+            "name": "layout-held",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 8,
+            "name": "image-ready-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 9,
+            "name": "layout-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 10,
+            "name": "image-refused",
+            "value": "Error: image invocation changed during layout read"
+          },
+          {
+            "sequence": 11,
+            "name": "image-hook-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 12,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 13,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 15,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 16,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 17,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 18,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 19,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 20,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 21,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 22,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 23,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 24,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 25,
+            "name": "image-hook-enter",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 26,
+            "name": "layout-workbench-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 27,
+            "name": "layout-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 28,
+            "name": "image-prepared",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 29,
+            "name": "image-ready-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 30,
+            "name": "image-hook-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 31,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 32,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 33,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 34,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 35,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 36,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 37,
+            "name": "image-hook-enter",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 38,
+            "name": "image-ready-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 39,
+            "name": "image-hook-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 40,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 41,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 42,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 43,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 44,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 45,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 46,
+            "name": "image-hook-enter",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 47,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 48,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 49,
+            "name": "image-prepared",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 50,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 51,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 52,
+            "name": "image-validated",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 53,
+            "name": "image-ready-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 54,
+            "name": "image-hook-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 55,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 56,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 57,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 58,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 59,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 60,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 61,
+            "name": "image-hook-enter",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 62,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 63,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 64,
+            "name": "image-prepared",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 65,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 66,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 67,
+            "name": "image-validated",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 68,
+            "name": "image-ready-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 69,
+            "name": "image-hook-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 70,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 71,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          }
+        ],
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    },
+    "still-held": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+        "command": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1634,
+            "seq": 1,
+            "time": 1789389985.175389,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 2,
+            "time": 1789389985.70076
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 3,
+            "time": 1789389985.730328
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1285,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789389985.7341151
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.1309172916667194,
+            "seq": 5,
+            "time": 1789389985.865118
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "seq": 6,
+            "time": 1789389985.865158
+          },
+          {
+            "id": "14431ca3-af80-4fbd-9435-62270d53d256",
+            "name": "command-return",
+            "seq": 7,
+            "time": 1789389986.178234
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 8,
+            "time": 1789389986.4323812,
+            "token": 2
+          },
+          {
+            "id": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+            "name": "command-return",
+            "seq": 9,
+            "time": 1789389986.4324331
+          },
+          {
+            "name": "connect",
+            "seq": 10,
+            "time": 1789389986.4324598,
+            "token": 2
+          },
+          {
+            "name": "preparation-enter",
+            "seq": 11,
+            "time": 1789389986.444851,
+            "token": 2
+          },
+          {
+            "beforeFocus": false,
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "outcome": "prepared",
+            "seq": 12,
+            "time": 1789389986.7551708,
+            "token": 2
+          },
+          {
+            "attempts": [
+              {
+                "elapsedMs": 56.04454166677897,
+                "reads": 855,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 101.05866666663132,
+                "reads": 1710,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 147.33137500002158,
+                "reads": 2565,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 222.00641666677257,
+                "reads": 4053,
+                "result": "resolved"
+              }
+            ],
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "nodes": 444,
+            "outcome": "prepared",
+            "pid": 1285,
+            "reads": 5543,
+            "seconds": 0.30135566666672275,
+            "seq": 13,
+            "time": 1789389986.755176,
+            "token": 2
+          },
+          {
+            "name": "preparation-return",
+            "seq": 14,
+            "time": 1789389986.75519,
+            "token": 2
+          },
+          {
+            "name": "native-enter",
+            "seq": 15,
+            "time": 1789389986.755192,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 16,
+            "time": 1789389986.787287,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 17,
+            "time": 1789389986.7872949,
+            "token": 2
+          },
+          {
+            "name": "drain",
+            "seq": 18,
+            "time": 1789389986.7873101,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 19,
+            "time": 1789389986.7877998,
+            "token": 2
+          },
+          {
+            "name": "native-wait",
+            "seq": 20,
+            "time": 1789389986.787802,
+            "token": 2
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 1285,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 20,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "image-read": 5543,
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 1328.6341072083335
+            },
+            {
+              "counters": {
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "armed",
+              "sequence": 2,
+              "stage": "focus-return",
+              "time": 1329.6563756666667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 3,
+              "stage": "image-observation",
+              "time": 1330.2333059583334
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "held",
+              "sequence": 4,
+              "stage": "focus-return",
+              "time": 1330.2333844166667
+            }
+          ],
+          "held": [
+            "focus-return"
+          ],
+          "sequence": 4
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 1,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 71,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "image-hook-enter",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 6,
+            "name": "layout-workbench-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 7,
+            "name": "layout-held",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 8,
+            "name": "image-ready-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 9,
+            "name": "layout-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 10,
+            "name": "image-refused",
+            "value": "Error: image invocation changed during layout read"
+          },
+          {
+            "sequence": 11,
+            "name": "image-hook-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 12,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 13,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 15,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 16,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 17,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 18,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 19,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 20,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 21,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 22,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 23,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 24,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 25,
+            "name": "image-hook-enter",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 26,
+            "name": "layout-workbench-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 27,
+            "name": "layout-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 28,
+            "name": "image-prepared",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 29,
+            "name": "image-ready-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 30,
+            "name": "image-hook-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 31,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 32,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 33,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 34,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 35,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 36,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 37,
+            "name": "image-hook-enter",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 38,
+            "name": "image-ready-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 39,
+            "name": "image-hook-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 40,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 41,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 42,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 43,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 44,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 45,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 46,
+            "name": "image-hook-enter",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 47,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 48,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 49,
+            "name": "image-prepared",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 50,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 51,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 52,
+            "name": "image-validated",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 53,
+            "name": "image-ready-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 54,
+            "name": "image-hook-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 55,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 56,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 57,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 58,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 59,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 60,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 61,
+            "name": "image-hook-enter",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 62,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 63,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 64,
+            "name": "image-prepared",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 65,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 66,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 67,
+            "name": "image-validated",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 68,
+            "name": "image-ready-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 69,
+            "name": "image-hook-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 70,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 71,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          }
+        ],
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    },
+    "released": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+        "command": "7cdee9e8-9ed9-487f-9a6c-0ada1ddb979c",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1634,
+            "seq": 1,
+            "time": 1789389985.175389,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 2,
+            "time": 1789389985.70076
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 3,
+            "time": 1789389985.730328
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1285,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789389985.7341151
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.1309172916667194,
+            "seq": 5,
+            "time": 1789389985.865118
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "seq": 6,
+            "time": 1789389985.865158
+          },
+          {
+            "id": "14431ca3-af80-4fbd-9435-62270d53d256",
+            "name": "command-return",
+            "seq": 7,
+            "time": 1789389986.178234
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 8,
+            "time": 1789389986.4323812,
+            "token": 2
+          },
+          {
+            "id": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+            "name": "command-return",
+            "seq": 9,
+            "time": 1789389986.4324331
+          },
+          {
+            "name": "connect",
+            "seq": 10,
+            "time": 1789389986.4324598,
+            "token": 2
+          },
+          {
+            "name": "preparation-enter",
+            "seq": 11,
+            "time": 1789389986.444851,
+            "token": 2
+          },
+          {
+            "beforeFocus": false,
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "outcome": "prepared",
+            "seq": 12,
+            "time": 1789389986.7551708,
+            "token": 2
+          },
+          {
+            "attempts": [
+              {
+                "elapsedMs": 56.04454166677897,
+                "reads": 855,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 101.05866666663132,
+                "reads": 1710,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 147.33137500002158,
+                "reads": 2565,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 222.00641666677257,
+                "reads": 4053,
+                "result": "resolved"
+              }
+            ],
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "nodes": 444,
+            "outcome": "prepared",
+            "pid": 1285,
+            "reads": 5543,
+            "seconds": 0.30135566666672275,
+            "seq": 13,
+            "time": 1789389986.755176,
+            "token": 2
+          },
+          {
+            "name": "preparation-return",
+            "seq": 14,
+            "time": 1789389986.75519,
+            "token": 2
+          },
+          {
+            "name": "native-enter",
+            "seq": 15,
+            "time": 1789389986.755192,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 16,
+            "time": 1789389986.787287,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 17,
+            "time": 1789389986.7872949,
+            "token": 2
+          },
+          {
+            "name": "drain",
+            "seq": 18,
+            "time": 1789389986.7873101,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 19,
+            "time": 1789389986.7877998,
+            "token": 2
+          },
+          {
+            "name": "native-wait",
+            "seq": 20,
+            "time": 1789389986.787802,
+            "token": 2
+          },
+          {
+            "id": "7cdee9e8-9ed9-487f-9a6c-0ada1ddb979c",
+            "name": "command-return",
+            "seq": 21,
+            "time": 1789389988.282743
+          },
+          {
+            "name": "native-return",
+            "seq": 22,
+            "time": 1789389988.282767,
+            "token": 2
+          },
+          {
+            "name": "native-returned",
+            "seq": 23,
+            "time": 1789389988.282913,
+            "token": 2
+          },
+          {
+            "name": "result-cancelled",
+            "seq": 24,
+            "time": 1789389988.2829719,
+            "token": 2
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 1285,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 24,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "image-read": 5543,
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 1328.6341072083335
+            },
+            {
+              "counters": {
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "armed",
+              "sequence": 2,
+              "stage": "focus-return",
+              "time": 1329.6563756666667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 3,
+              "stage": "image-observation",
+              "time": 1330.2333059583334
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "held",
+              "sequence": 4,
+              "stage": "focus-return",
+              "time": 1330.2333844166667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "released",
+              "sequence": 5,
+              "stage": "focus-return",
+              "time": 1331.7608071250002
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "returned",
+              "sequence": 6,
+              "stage": "focus-return",
+              "time": 1331.7608359583335
+            }
+          ],
+          "held": [],
+          "sequence": 6
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 0,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 71,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "image-hook-enter",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 6,
+            "name": "layout-workbench-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 7,
+            "name": "layout-held",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 8,
+            "name": "image-ready-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 9,
+            "name": "layout-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 10,
+            "name": "image-refused",
+            "value": "Error: image invocation changed during layout read"
+          },
+          {
+            "sequence": 11,
+            "name": "image-hook-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 12,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 13,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 15,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 16,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 17,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 18,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 19,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 20,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 21,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 22,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 23,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 24,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 25,
+            "name": "image-hook-enter",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 26,
+            "name": "layout-workbench-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 27,
+            "name": "layout-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 28,
+            "name": "image-prepared",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 29,
+            "name": "image-ready-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 30,
+            "name": "image-hook-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 31,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 32,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 33,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 34,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 35,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 36,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 37,
+            "name": "image-hook-enter",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 38,
+            "name": "image-ready-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 39,
+            "name": "image-hook-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 40,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 41,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 42,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 43,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 44,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 45,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 46,
+            "name": "image-hook-enter",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 47,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 48,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 49,
+            "name": "image-prepared",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 50,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 51,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 52,
+            "name": "image-validated",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 53,
+            "name": "image-ready-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 54,
+            "name": "image-hook-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 55,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 56,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 57,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 58,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 59,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 60,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 61,
+            "name": "image-hook-enter",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 62,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 63,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 64,
+            "name": "image-prepared",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 65,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 66,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 67,
+            "name": "image-validated",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 68,
+            "name": "image-ready-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 69,
+            "name": "image-hook-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 70,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 71,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          }
+        ],
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    },
+    "finished": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+        "command": "7cdee9e8-9ed9-487f-9a6c-0ada1ddb979c",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1634,
+            "seq": 1,
+            "time": 1789389985.175389,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 2,
+            "time": 1789389985.70076
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 3,
+            "time": 1789389985.730328
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1285,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789389985.7341151
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.1309172916667194,
+            "seq": 5,
+            "time": 1789389985.865118
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "seq": 6,
+            "time": 1789389985.865158
+          },
+          {
+            "id": "14431ca3-af80-4fbd-9435-62270d53d256",
+            "name": "command-return",
+            "seq": 7,
+            "time": 1789389986.178234
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 8,
+            "time": 1789389986.4323812,
+            "token": 2
+          },
+          {
+            "id": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+            "name": "command-return",
+            "seq": 9,
+            "time": 1789389986.4324331
+          },
+          {
+            "name": "connect",
+            "seq": 10,
+            "time": 1789389986.4324598,
+            "token": 2
+          },
+          {
+            "name": "preparation-enter",
+            "seq": 11,
+            "time": 1789389986.444851,
+            "token": 2
+          },
+          {
+            "beforeFocus": false,
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "outcome": "prepared",
+            "seq": 12,
+            "time": 1789389986.7551708,
+            "token": 2
+          },
+          {
+            "attempts": [
+              {
+                "elapsedMs": 56.04454166677897,
+                "reads": 855,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 101.05866666663132,
+                "reads": 1710,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 147.33137500002158,
+                "reads": 2565,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 222.00641666677257,
+                "reads": 4053,
+                "result": "resolved"
+              }
+            ],
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "nodes": 444,
+            "outcome": "prepared",
+            "pid": 1285,
+            "reads": 5543,
+            "seconds": 0.30135566666672275,
+            "seq": 13,
+            "time": 1789389986.755176,
+            "token": 2
+          },
+          {
+            "name": "preparation-return",
+            "seq": 14,
+            "time": 1789389986.75519,
+            "token": 2
+          },
+          {
+            "name": "native-enter",
+            "seq": 15,
+            "time": 1789389986.755192,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 16,
+            "time": 1789389986.787287,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 17,
+            "time": 1789389986.7872949,
+            "token": 2
+          },
+          {
+            "name": "drain",
+            "seq": 18,
+            "time": 1789389986.7873101,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 19,
+            "time": 1789389986.7877998,
+            "token": 2
+          },
+          {
+            "name": "native-wait",
+            "seq": 20,
+            "time": 1789389986.787802,
+            "token": 2
+          },
+          {
+            "id": "7cdee9e8-9ed9-487f-9a6c-0ada1ddb979c",
+            "name": "command-return",
+            "seq": 21,
+            "time": 1789389988.282743
+          },
+          {
+            "name": "native-return",
+            "seq": 22,
+            "time": 1789389988.282767,
+            "token": 2
+          },
+          {
+            "name": "native-returned",
+            "seq": 23,
+            "time": 1789389988.282913,
+            "token": 2
+          },
+          {
+            "name": "result-cancelled",
+            "seq": 24,
+            "time": 1789389988.2829719,
+            "token": 2
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 25,
+            "time": 1789389988.688724
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 1285,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 25,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "image-read": 5543,
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 1328.6341072083335
+            },
+            {
+              "counters": {
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "armed",
+              "sequence": 2,
+              "stage": "focus-return",
+              "time": 1329.6563756666667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 3,
+              "stage": "image-observation",
+              "time": 1330.2333059583334
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "held",
+              "sequence": 4,
+              "stage": "focus-return",
+              "time": 1330.2333844166667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "released",
+              "sequence": 5,
+              "stage": "focus-return",
+              "time": 1331.7608071250002
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "returned",
+              "sequence": 6,
+              "stage": "focus-return",
+              "time": 1331.7608359583335
+            }
+          ],
+          "held": [],
+          "sequence": 6
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 0,
+        "watching": true
+      },
+      "peer": {
+        "sequence": 71,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "image-hook-enter",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 6,
+            "name": "layout-workbench-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 7,
+            "name": "layout-held",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 8,
+            "name": "image-ready-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 9,
+            "name": "layout-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 10,
+            "name": "image-refused",
+            "value": "Error: image invocation changed during layout read"
+          },
+          {
+            "sequence": 11,
+            "name": "image-hook-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 12,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 13,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 15,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 16,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 17,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 18,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 19,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 20,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 21,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 22,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 23,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 24,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 25,
+            "name": "image-hook-enter",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 26,
+            "name": "layout-workbench-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 27,
+            "name": "layout-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 28,
+            "name": "image-prepared",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 29,
+            "name": "image-ready-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 30,
+            "name": "image-hook-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 31,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 32,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 33,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 34,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 35,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 36,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 37,
+            "name": "image-hook-enter",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 38,
+            "name": "image-ready-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 39,
+            "name": "image-hook-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 40,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 41,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 42,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 43,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 44,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 45,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 46,
+            "name": "image-hook-enter",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 47,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 48,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 49,
+            "name": "image-prepared",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 50,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 51,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 52,
+            "name": "image-validated",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 53,
+            "name": "image-ready-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 54,
+            "name": "image-hook-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 55,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 56,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 57,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 58,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 59,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 60,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 61,
+            "name": "image-hook-enter",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 62,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 63,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 64,
+            "name": "image-prepared",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 65,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 66,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 67,
+            "name": "image-validated",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 68,
+            "name": "image-ready-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 69,
+            "name": "image-hook-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 70,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 71,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          }
+        ],
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": true
+      }
+    },
+    "disposed": {
+      "host": {
+        "bindingRunning": false,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+        "command": "05e0ca4c-4e3f-4288-ab66-a07700d37026",
+        "disposed": true,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1634,
+            "seq": 1,
+            "time": 1789389985.175389,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 2,
+            "time": 1789389985.70076
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 3,
+            "time": 1789389985.730328
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1285,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789389985.7341151
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.1309172916667194,
+            "seq": 5,
+            "time": 1789389985.865118
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "seq": 6,
+            "time": 1789389985.865158
+          },
+          {
+            "id": "14431ca3-af80-4fbd-9435-62270d53d256",
+            "name": "command-return",
+            "seq": 7,
+            "time": 1789389986.178234
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 8,
+            "time": 1789389986.4323812,
+            "token": 2
+          },
+          {
+            "id": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+            "name": "command-return",
+            "seq": 9,
+            "time": 1789389986.4324331
+          },
+          {
+            "name": "connect",
+            "seq": 10,
+            "time": 1789389986.4324598,
+            "token": 2
+          },
+          {
+            "name": "preparation-enter",
+            "seq": 11,
+            "time": 1789389986.444851,
+            "token": 2
+          },
+          {
+            "beforeFocus": false,
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "outcome": "prepared",
+            "seq": 12,
+            "time": 1789389986.7551708,
+            "token": 2
+          },
+          {
+            "attempts": [
+              {
+                "elapsedMs": 56.04454166677897,
+                "reads": 855,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 101.05866666663132,
+                "reads": 1710,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 147.33137500002158,
+                "reads": 2565,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 222.00641666677257,
+                "reads": 4053,
+                "result": "resolved"
+              }
+            ],
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "nodes": 444,
+            "outcome": "prepared",
+            "pid": 1285,
+            "reads": 5543,
+            "seconds": 0.30135566666672275,
+            "seq": 13,
+            "time": 1789389986.755176,
+            "token": 2
+          },
+          {
+            "name": "preparation-return",
+            "seq": 14,
+            "time": 1789389986.75519,
+            "token": 2
+          },
+          {
+            "name": "native-enter",
+            "seq": 15,
+            "time": 1789389986.755192,
+            "token": 2
+          },
+          {
+            "name": "transport-stopped",
+            "seq": 16,
+            "time": 1789389986.787287,
+            "token": 2
+          },
+          {
+            "name": "cancel-signal",
+            "seq": 17,
+            "time": 1789389986.7872949,
+            "token": 2
+          },
+          {
+            "name": "drain",
+            "seq": 18,
+            "time": 1789389986.7873101,
+            "token": 2
+          },
+          {
+            "name": "peer-retired",
+            "seq": 19,
+            "time": 1789389986.7877998,
+            "token": 2
+          },
+          {
+            "name": "native-wait",
+            "seq": 20,
+            "time": 1789389986.787802,
+            "token": 2
+          },
+          {
+            "id": "7cdee9e8-9ed9-487f-9a6c-0ada1ddb979c",
+            "name": "command-return",
+            "seq": 21,
+            "time": 1789389988.282743
+          },
+          {
+            "name": "native-return",
+            "seq": 22,
+            "time": 1789389988.282767,
+            "token": 2
+          },
+          {
+            "name": "native-returned",
+            "seq": 23,
+            "time": 1789389988.282913,
+            "token": 2
+          },
+          {
+            "name": "result-cancelled",
+            "seq": 24,
+            "time": 1789389988.2829719,
+            "token": 2
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 25,
+            "time": 1789389988.688724
+          },
+          {
+            "id": "05e0ca4c-4e3f-4288-ab66-a07700d37026",
+            "name": "command-return",
+            "seq": 26,
+            "time": 1789389992.3827128
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "name": "binding-worker-return",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 6.657898166666655,
+            "seq": 27,
+            "time": 1789389992.3922582
+          },
+          {
+            "name": "source-invalidated",
+            "reason": "binding-return",
+            "seq": 28,
+            "time": 1789389992.392303
+          },
+          {
+            "generation": 2,
+            "name": "watch-stopped",
+            "seq": 29,
+            "time": 1789389992.4326282
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 1285,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 2,
+        "lastSequence": 29,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "image-read": 5543,
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 1328.6341072083335
+            },
+            {
+              "counters": {
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "armed",
+              "sequence": 2,
+              "stage": "focus-return",
+              "time": 1329.6563756666667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 3,
+              "stage": "image-observation",
+              "time": 1330.2333059583334
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "held",
+              "sequence": 4,
+              "stage": "focus-return",
+              "time": 1330.2333844166667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "released",
+              "sequence": 5,
+              "stage": "focus-return",
+              "time": 1331.7608071250002
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "returned",
+              "sequence": 6,
+              "stage": "focus-return",
+              "time": 1331.7608359583335
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 7,
+              "stage": "source-observation",
+              "time": 1335.8702199583333
+            }
+          ],
+          "held": [],
+          "sequence": 7
+        },
+        "originWanted": false,
+        "ready": false,
+        "retained": 0,
+        "watching": false
+      },
+      "peer": {
+        "sequence": 71,
+        "events": [
+          {
+            "sequence": 1,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 2,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 3,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 4,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 5,
+            "name": "image-hook-enter",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 6,
+            "name": "layout-workbench-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 7,
+            "name": "layout-held",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 8,
+            "name": "image-ready-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 9,
+            "name": "layout-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 10,
+            "name": "image-refused",
+            "value": "Error: image invocation changed during layout read"
+          },
+          {
+            "sequence": 11,
+            "name": "image-hook-return",
+            "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+          },
+          {
+            "sequence": 12,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 13,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 14,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 15,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 16,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 17,
+            "name": "command-held",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 18,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 19,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 20,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 21,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 22,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 23,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 24,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 25,
+            "name": "image-hook-enter",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 26,
+            "name": "layout-workbench-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 27,
+            "name": "layout-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 28,
+            "name": "image-prepared",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 29,
+            "name": "image-ready-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 30,
+            "name": "image-hook-return",
+            "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+          },
+          {
+            "sequence": 31,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 32,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 33,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 34,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 35,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 36,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 37,
+            "name": "image-hook-enter",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 38,
+            "name": "image-ready-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 39,
+            "name": "image-hook-return",
+            "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+          },
+          {
+            "sequence": 40,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 41,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 42,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 43,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 44,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 45,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 46,
+            "name": "image-hook-enter",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 47,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 48,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 49,
+            "name": "image-prepared",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 50,
+            "name": "layout-workbench-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 51,
+            "name": "layout-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 52,
+            "name": "image-validated",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 53,
+            "name": "image-ready-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 54,
+            "name": "image-hook-return",
+            "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+          },
+          {
+            "sequence": 55,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 56,
+            "name": "activation-return",
+            "value": 2
+          },
+          {
+            "sequence": 57,
+            "name": "activation-enter",
+            "value": 2
+          },
+          {
+            "sequence": 58,
+            "name": "command-enter",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 59,
+            "name": "workbench-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 60,
+            "name": "command-return",
+            "value": "workbench.action.nextEditorInGroup"
+          },
+          {
+            "sequence": 61,
+            "name": "image-hook-enter",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 62,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 63,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 64,
+            "name": "image-prepared",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 65,
+            "name": "layout-workbench-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 66,
+            "name": "layout-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 67,
+            "name": "image-validated",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 68,
+            "name": "image-ready-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 69,
+            "name": "image-hook-return",
+            "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+          },
+          {
+            "sequence": 70,
+            "name": "adapter-return",
+            "value": 2
+          },
+          {
+            "sequence": 71,
+            "name": "activation-return",
+            "value": 2
+          }
+        ],
+        "image": null,
+        "transportEvents": [
+          {
+            "op": "opened",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+            "dropped": false
+          },
+          {
+            "op": "opened",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "ready",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "returned",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          },
+          {
+            "op": "released",
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "dropped": false
+          }
+        ],
+        "commandHeld": false,
+        "hookHeld": false,
+        "activationHeld": false,
+        "layoutHeld": false,
+        "launcherTimedOut": false
+      }
+    }
+  },
+  "started": "2026-09-14T12:46:25.906Z",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "zsh",
+          "cwd": "/private/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "launcherTimedOut": false
+  },
+  "tokens": {
+    "image": 2,
+    "text": 3
+  },
+  "trigger": {
+    "spec": {
+      "id": "2d4f1a5f-5301-48d0-8601-5d5c90071531",
+      "stage": "focus-return",
+      "actions": [
+        {
+          "remote": "disconnect"
+        }
+      ],
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock"
+    },
+    "observed": {
+      "host": {
+        "bindingRunning": true,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+        "command": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1634,
+            "seq": 1,
+            "time": 1789389985.175389,
+            "trusted": true
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 2,
+            "time": 1789389985.70076
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 3,
+            "time": 1789389985.730328
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1285,
+            "registered": 0,
+            "seq": 4,
+            "time": 1789389985.7341151
+          },
+          {
+            "attempts": 2,
+            "largestTree": 453,
+            "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+            "name": "binding-observed",
+            "passes": [
+              {
+                "attempt": 1,
+                "ended": 0.049061291666703255,
+                "matches": 0,
+                "nodes": 451,
+                "reads": 902,
+                "started": 0.0006886666667469399
+              },
+              {
+                "attempt": 2,
+                "ended": 0.11815420833340795,
+                "matches": 1,
+                "nodes": 453,
+                "reads": 906,
+                "started": 0.07182170833334567
+              }
+            ],
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "pollInterval": 0.02,
+            "reads": 1813,
+            "seconds": 0.1309172916667194,
+            "seq": 5,
+            "time": 1789389985.865118
+          },
+          {
+            "generation": 1,
+            "name": "binding-ready",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "pid": 1285,
+            "seq": 6,
+            "time": 1789389985.865158
+          },
+          {
+            "id": "14431ca3-af80-4fbd-9435-62270d53d256",
+            "name": "command-return",
+            "seq": 7,
+            "time": 1789389986.178234
+          },
+          {
+            "name": "admitted",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+            "seq": 8,
+            "time": 1789389986.4323812,
+            "token": 2
+          },
+          {
+            "id": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+            "name": "command-return",
+            "seq": 9,
+            "time": 1789389986.4324331
+          },
+          {
+            "name": "connect",
+            "seq": 10,
+            "time": 1789389986.4324598,
+            "token": 2
+          },
+          {
+            "name": "preparation-enter",
+            "seq": 11,
+            "time": 1789389986.444851,
+            "token": 2
+          },
+          {
+            "beforeFocus": false,
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "outcome": "prepared",
+            "seq": 12,
+            "time": 1789389986.7551708,
+            "token": 2
+          },
+          {
+            "attempts": [
+              {
+                "elapsedMs": 56.04454166677897,
+                "reads": 855,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 101.05866666663132,
+                "reads": 1710,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 147.33137500002158,
+                "reads": 2565,
+                "result": "invocation marker: 0"
+              },
+              {
+                "elapsedMs": 222.00641666677257,
+                "reads": 4053,
+                "result": "resolved"
+              }
+            ],
+            "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+            "name": "image-observed",
+            "nodes": 444,
+            "outcome": "prepared",
+            "pid": 1285,
+            "reads": 5543,
+            "seconds": 0.30135566666672275,
+            "seq": 13,
+            "time": 1789389986.755176,
+            "token": 2
+          },
+          {
+            "name": "preparation-return",
+            "seq": 14,
+            "time": 1789389986.75519,
+            "token": 2
+          },
+          {
+            "name": "native-enter",
+            "seq": 15,
+            "time": 1789389986.755192,
+            "token": 2
+          }
+        ],
+        "feedback": null,
+        "focus": {
+          "pid": 1285,
+          "read": 0,
+          "trusted": true
+        },
+        "generation": 1,
+        "lastSequence": 15,
+        "lifetime": {
+          "armed": [],
+          "counters": {
+            "image-read": 5543,
+            "source-enable": 1,
+            "source-read": 1813
+          },
+          "events": [
+            {
+              "counters": {},
+              "name": "owner-installed",
+              "sequence": 1,
+              "stage": "owner",
+              "time": 1328.6341072083335
+            },
+            {
+              "counters": {
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "armed",
+              "sequence": 2,
+              "stage": "focus-return",
+              "time": 1329.6563756666667
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "object-released",
+              "sequence": 3,
+              "stage": "image-observation",
+              "time": 1330.2333059583334
+            },
+            {
+              "counters": {
+                "image-read": 5543,
+                "source-enable": 1,
+                "source-read": 1813
+              },
+              "name": "held",
+              "sequence": 4,
+              "stage": "focus-return",
+              "time": 1330.2333844166667
+            }
+          ],
+          "held": [
+            "focus-return"
+          ],
+          "sequence": 4
+        },
+        "originWanted": true,
+        "ready": true,
+        "retained": 1,
+        "watching": true
+      },
+      "time": 1789389986786
+    },
+    "observations": [
+      {
+        "action": {
+          "remote": "disconnect"
+        },
+        "peer": {
+          "sequence": 67,
+          "events": [
+            {
+              "sequence": 1,
+              "name": "activation-enter",
+              "value": 2
+            },
+            {
+              "sequence": 2,
+              "name": "command-enter",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 3,
+              "name": "workbench-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 4,
+              "name": "command-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 5,
+              "name": "image-hook-enter",
+              "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+            },
+            {
+              "sequence": 6,
+              "name": "layout-workbench-return",
+              "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+            },
+            {
+              "sequence": 7,
+              "name": "layout-held",
+              "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+            },
+            {
+              "sequence": 8,
+              "name": "image-ready-return",
+              "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+            },
+            {
+              "sequence": 9,
+              "name": "layout-return",
+              "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+            },
+            {
+              "sequence": 10,
+              "name": "image-refused",
+              "value": "Error: image invocation changed during layout read"
+            },
+            {
+              "sequence": 11,
+              "name": "image-hook-return",
+              "value": "49f830e6-672f-4d7f-b5d7-41361cec11f6"
+            },
+            {
+              "sequence": 12,
+              "name": "adapter-return",
+              "value": 2
+            },
+            {
+              "sequence": 13,
+              "name": "activation-return",
+              "value": 2
+            },
+            {
+              "sequence": 14,
+              "name": "activation-enter",
+              "value": 2
+            },
+            {
+              "sequence": 15,
+              "name": "command-enter",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 16,
+              "name": "workbench-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 17,
+              "name": "command-held",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 18,
+              "name": "command-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 19,
+              "name": "adapter-return",
+              "value": 2
+            },
+            {
+              "sequence": 20,
+              "name": "activation-return",
+              "value": 2
+            },
+            {
+              "sequence": 21,
+              "name": "activation-enter",
+              "value": 2
+            },
+            {
+              "sequence": 22,
+              "name": "command-enter",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 23,
+              "name": "workbench-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 24,
+              "name": "command-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 25,
+              "name": "image-hook-enter",
+              "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+            },
+            {
+              "sequence": 26,
+              "name": "layout-workbench-return",
+              "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+            },
+            {
+              "sequence": 27,
+              "name": "layout-return",
+              "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+            },
+            {
+              "sequence": 28,
+              "name": "image-prepared",
+              "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+            },
+            {
+              "sequence": 29,
+              "name": "image-ready-return",
+              "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+            },
+            {
+              "sequence": 30,
+              "name": "image-hook-return",
+              "value": "d5fba3fd-a8f7-40a5-896b-31f6285353e1"
+            },
+            {
+              "sequence": 31,
+              "name": "adapter-return",
+              "value": 2
+            },
+            {
+              "sequence": 32,
+              "name": "activation-return",
+              "value": 2
+            },
+            {
+              "sequence": 33,
+              "name": "activation-enter",
+              "value": 2
+            },
+            {
+              "sequence": 34,
+              "name": "command-enter",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 35,
+              "name": "workbench-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 36,
+              "name": "command-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 37,
+              "name": "image-hook-enter",
+              "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+            },
+            {
+              "sequence": 38,
+              "name": "image-ready-return",
+              "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+            },
+            {
+              "sequence": 39,
+              "name": "image-hook-return",
+              "value": "32a43c87-dee3-4766-aba9-56546220cb1d"
+            },
+            {
+              "sequence": 40,
+              "name": "adapter-return",
+              "value": 2
+            },
+            {
+              "sequence": 41,
+              "name": "activation-return",
+              "value": 2
+            },
+            {
+              "sequence": 42,
+              "name": "activation-enter",
+              "value": 2
+            },
+            {
+              "sequence": 43,
+              "name": "command-enter",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 44,
+              "name": "workbench-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 45,
+              "name": "command-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 46,
+              "name": "image-hook-enter",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 47,
+              "name": "layout-workbench-return",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 48,
+              "name": "layout-return",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 49,
+              "name": "image-prepared",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 50,
+              "name": "layout-workbench-return",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 51,
+              "name": "layout-return",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 52,
+              "name": "image-validated",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 53,
+              "name": "image-ready-return",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 54,
+              "name": "image-hook-return",
+              "value": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74"
+            },
+            {
+              "sequence": 55,
+              "name": "adapter-return",
+              "value": 2
+            },
+            {
+              "sequence": 56,
+              "name": "activation-return",
+              "value": 2
+            },
+            {
+              "sequence": 57,
+              "name": "activation-enter",
+              "value": 2
+            },
+            {
+              "sequence": 58,
+              "name": "command-enter",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 59,
+              "name": "workbench-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 60,
+              "name": "command-return",
+              "value": "workbench.action.nextEditorInGroup"
+            },
+            {
+              "sequence": 61,
+              "name": "image-hook-enter",
+              "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+            },
+            {
+              "sequence": 62,
+              "name": "layout-workbench-return",
+              "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+            },
+            {
+              "sequence": 63,
+              "name": "layout-return",
+              "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+            },
+            {
+              "sequence": 64,
+              "name": "image-prepared",
+              "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+            },
+            {
+              "sequence": 65,
+              "name": "layout-workbench-return",
+              "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+            },
+            {
+              "sequence": 66,
+              "name": "layout-return",
+              "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+            },
+            {
+              "sequence": 67,
+              "name": "image-validated",
+              "value": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f"
+            }
+          ],
+          "image": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+          "transportEvents": [
+            {
+              "op": "opened",
+              "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+              "dropped": false
+            },
+            {
+              "op": "ready",
+              "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+              "dropped": false
+            },
+            {
+              "op": "returned",
+              "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+              "dropped": false
+            },
+            {
+              "op": "released",
+              "key": "49f830e6-672f-4d7f-b5d7-41361cec11f6",
+              "dropped": false
+            },
+            {
+              "op": "opened",
+              "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+              "dropped": false
+            },
+            {
+              "op": "returned",
+              "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+              "dropped": false
+            },
+            {
+              "op": "released",
+              "key": "c65aa55d-6e05-4271-8897-dd4212325f5e",
+              "dropped": false
+            },
+            {
+              "op": "opened",
+              "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+              "dropped": false
+            },
+            {
+              "op": "ready",
+              "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+              "dropped": false
+            },
+            {
+              "op": "returned",
+              "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+              "dropped": false
+            },
+            {
+              "op": "released",
+              "key": "d5fba3fd-a8f7-40a5-896b-31f6285353e1",
+              "dropped": false
+            },
+            {
+              "op": "opened",
+              "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+              "dropped": false
+            },
+            {
+              "op": "ready",
+              "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+              "dropped": false
+            },
+            {
+              "op": "returned",
+              "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+              "dropped": false
+            },
+            {
+              "op": "released",
+              "key": "32a43c87-dee3-4766-aba9-56546220cb1d",
+              "dropped": false
+            },
+            {
+              "op": "opened",
+              "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+              "dropped": false
+            },
+            {
+              "op": "ready",
+              "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+              "dropped": false
+            },
+            {
+              "op": "returned",
+              "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+              "dropped": false
+            },
+            {
+              "op": "released",
+              "key": "a86e568c-ba63-4fb7-a2d7-2e22ab76dd74",
+              "dropped": false
+            },
+            {
+              "op": "opened",
+              "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+              "dropped": false
+            },
+            {
+              "op": "ready",
+              "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+              "dropped": false
+            }
+          ],
+          "commandHeld": false,
+          "hookHeld": false,
+          "activationHeld": false,
+          "layoutHeld": false
+        },
+        "host": {
+          "bindingRunning": true,
+          "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+          "command": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+          "disposed": false,
+          "dropped": 0,
+          "error": null,
+          "events": [
+            {
+              "name": "boot",
+              "pid": 1634,
+              "seq": 1,
+              "time": 1789389985.175389,
+              "trusted": true
+            },
+            {
+              "name": "prepare-request",
+              "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+              "seq": 2,
+              "time": 1789389985.70076
+            },
+            {
+              "name": "automatic-bind",
+              "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+              "seq": 3,
+              "time": 1789389985.730328
+            },
+            {
+              "generation": 1,
+              "name": "watch-installed",
+              "pid": 1285,
+              "registered": 0,
+              "seq": 4,
+              "time": 1789389985.7341151
+            },
+            {
+              "attempts": 2,
+              "largestTree": 453,
+              "marker": "antony.modaliser-companion.source-bfad55b3-ba12-4589-870d-efdbe4ac7b4f",
+              "name": "binding-observed",
+              "passes": [
+                {
+                  "attempt": 1,
+                  "ended": 0.049061291666703255,
+                  "matches": 0,
+                  "nodes": 451,
+                  "reads": 902,
+                  "started": 0.0006886666667469399
+                },
+                {
+                  "attempt": 2,
+                  "ended": 0.11815420833340795,
+                  "matches": 1,
+                  "nodes": 453,
+                  "reads": 906,
+                  "started": 0.07182170833334567
+                }
+              ],
+              "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+              "pid": 1285,
+              "pollInterval": 0.02,
+              "reads": 1813,
+              "seconds": 0.1309172916667194,
+              "seq": 5,
+              "time": 1789389985.865118
+            },
+            {
+              "generation": 1,
+              "name": "binding-ready",
+              "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+              "pid": 1285,
+              "seq": 6,
+              "time": 1789389985.865158
+            },
+            {
+              "id": "14431ca3-af80-4fbd-9435-62270d53d256",
+              "name": "command-return",
+              "seq": 7,
+              "time": 1789389986.178234
+            },
+            {
+              "name": "admitted",
+              "peer": "/Users/admin/.config/modaliser/vscode/vs-mu18id61-10e-5tzw6.sock",
+              "seq": 8,
+              "time": 1789389986.4323812,
+              "token": 2
+            },
+            {
+              "id": "72d3c3b8-5549-4075-9360-dfc50105d66d",
+              "name": "command-return",
+              "seq": 9,
+              "time": 1789389986.4324331
+            },
+            {
+              "name": "connect",
+              "seq": 10,
+              "time": 1789389986.4324598,
+              "token": 2
+            },
+            {
+              "name": "preparation-enter",
+              "seq": 11,
+              "time": 1789389986.444851,
+              "token": 2
+            },
+            {
+              "beforeFocus": false,
+              "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+              "name": "image-observed",
+              "outcome": "prepared",
+              "seq": 12,
+              "time": 1789389986.7551708,
+              "token": 2
+            },
+            {
+              "attempts": [
+                {
+                  "elapsedMs": 56.04454166677897,
+                  "reads": 855,
+                  "result": "invocation marker: 0"
+                },
+                {
+                  "elapsedMs": 101.05866666663132,
+                  "reads": 1710,
+                  "result": "invocation marker: 0"
+                },
+                {
+                  "elapsedMs": 147.33137500002158,
+                  "reads": 2565,
+                  "result": "invocation marker: 0"
+                },
+                {
+                  "elapsedMs": 222.00641666677257,
+                  "reads": 4053,
+                  "result": "resolved"
+                }
+              ],
+              "key": "ae7b59f4-f7b2-4d9a-90df-2e051e132f6f",
+              "name": "image-observed",
+              "nodes": 444,
+              "outcome": "prepared",
+              "pid": 1285,
+              "reads": 5543,
+              "seconds": 0.30135566666672275,
+              "seq": 13,
+              "time": 1789389986.755176,
+              "token": 2
+            },
+            {
+              "name": "preparation-return",
+              "seq": 14,
+              "time": 1789389986.75519,
+              "token": 2
+            },
+            {
+              "name": "native-enter",
+              "seq": 15,
+              "time": 1789389986.755192,
+              "token": 2
+            }
+          ],
+          "feedback": null,
+          "focus": {
+            "pid": 1285,
+            "read": 0,
+            "trusted": true
+          },
+          "generation": 1,
+          "lastSequence": 15,
+          "lifetime": {
+            "armed": [],
+            "counters": {
+              "image-read": 5543,
+              "source-enable": 1,
+              "source-read": 1813
+            },
+            "events": [
+              {
+                "counters": {},
+                "name": "owner-installed",
+                "sequence": 1,
+                "stage": "owner",
+                "time": 1328.6341072083335
+              },
+              {
+                "counters": {
+                  "source-enable": 1,
+                  "source-read": 1813
+                },
+                "name": "armed",
+                "sequence": 2,
+                "stage": "focus-return",
+                "time": 1329.6563756666667
+              },
+              {
+                "counters": {
+                  "image-read": 5543,
+                  "source-enable": 1,
+                  "source-read": 1813
+                },
+                "name": "object-released",
+                "sequence": 3,
+                "stage": "image-observation",
+                "time": 1330.2333059583334
+              },
+              {
+                "counters": {
+                  "image-read": 5543,
+                  "source-enable": 1,
+                  "source-read": 1813
+                },
+                "name": "held",
+                "sequence": 4,
+                "stage": "focus-return",
+                "time": 1330.2333844166667
+              }
+            ],
+            "held": [
+              "focus-return"
+            ],
+            "sequence": 4
+          },
+          "originWanted": true,
+          "ready": true,
+          "retained": 1,
+          "watching": true
+        },
+        "time": 1789389986787
+      }
+    ]
+  },
+  "passed": true,
+  "ended": "2026-09-14T12:46:32.515Z"
+}

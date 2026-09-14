@@ -44,3 +44,5 @@ Use the existing admission, companion activation and native observation seams. A
   it is not first-native-cause evidence. The full cancellation/lost-reply matrix,
   every independently pending preparation/hook/helper return, wider binding,
   unavailable-origin feedback and product limits remain under the existing charter.
+
+- k154 completes this retained-lifetime charter. `docs/research/custom-native-cancellation-matrix.md` records the final immutable 20-check cohort, two executable companion response-ownership failures, and the corrected close-admission-then-join contract. Native app/window cancellation is isolated from the competing source close; natural EOF can win that race. No per-selection helper exists. k152/k153 verifiers pass unchanged, all final work is retired, and the owned VM is stopped. The completion check maps every Done when clause across k152–k154; promote this result to k146 without narrowing its remaining acceptance.

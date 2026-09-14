@@ -1,0 +1,36 @@
+{
+  "name": "k41-observer",
+  "publisher": "fixture",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./observer.cjs",
+  "activationEvents": [
+    "*"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "fixture.k41.terminal",
+        "title": "Fixture native terminal"
+      },
+      {
+        "command": "fixture.k41.next",
+        "title": "Fixture native next"
+      },
+      {
+        "command": "fixture.k41.group",
+        "title": "Fixture native group"
+      },
+      {
+        "command": "fixture.k41.previous",
+        "title": "Fixture native previous"
+      },
+      {
+        "command": "fixture.k41.keep",
+        "title": "Fixture native keep"
+      }
+    ]
+  }
+}

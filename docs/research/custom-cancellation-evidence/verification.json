@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "matrix": [
+    {
+      "name": "companion-layout",
+      "stage": "layout-held",
+      "cause": "cancel",
+      "activations": 1,
+      "nativeCalls": 0
+    },
+    {
+      "name": "companion-validation",
+      "stage": "layout-validate-held",
+      "cause": "cancel",
+      "activations": 1,
+      "nativeCalls": 0
+    },
+    {
+      "name": "navigation-disconnect",
+      "stage": "command-held",
+      "cause": "disconnect",
+      "activations": 1,
+      "nativeCalls": 0
+    },
+    {
+      "name": "preparation-read-cancel",
+      "stage": "image-read",
+      "cause": "cancel",
+      "activations": 1,
+      "nativeCalls": 0
+    },
+    {
+      "name": "queued-native-disconnect",
+      "stage": "native-queue",
+      "cause": "disconnect",
+      "activations": 1,
+      "nativeCalls": 0
+    },
+    {
+      "name": "prepared-target-cancel",
+      "stage": "prepared-return",
+      "cause": "cancel",
+      "activations": 1,
+      "nativeCalls": 0
+    },
+    {
+      "name": "entered-native-disconnect",
+      "stage": "focus-return",
+      "cause": "disconnect",
+      "activations": 1,
+      "nativeCalls": 1
+    },
+    {
+      "name": "hook-return-disconnect",
+      "stage": "hook-held",
+      "cause": "disconnect",
+      "activations": 1,
+      "nativeCalls": 1
+    },
+    {
+      "name": "activation-return-disconnect",
+      "stage": "activation-held",
+      "cause": "disconnect",
+      "activations": 1,
+      "nativeCalls": 1
+    },
+    {
+      "name": "queued-supersession",
+      "stage": "native-queue",
+      "cause": "supersede",
+      "activations": 2,
+      "nativeCalls": 0
+    },
+    {
+      "name": "stale-peer-return",
+      "stage": "image-read",
+      "cause": "stale-return",
+      "activations": 1,
+      "nativeCalls": 0
+    },
+    {
+      "name": "native-application-departure",
+      "stage": "command-held",
+      "cause": "application",
+      "activations": 1,
+      "nativeCalls": 0,
+      "departure": {
+        "cause": "application",
+        "connectToCancellationMs": 69.05794143676758
+      }
+    },
+    {
+      "name": "native-window-departure",
+      "stage": "command-held",
+      "cause": "window",
+      "activations": 1,
+      "nativeCalls": 0,
+      "departure": {
+        "cause": "window",
+        "connectToCancellationMs": 186.56396865844727
+      }
+    }
+  ],
+  "lostReplies": [
+    {
+      "op": "opened",
+      "activations": 0
+    },
+    {
+      "op": "returned",
+      "activations": 1
+    },
+    {
+      "op": "released",
+      "activations": 1
+    }
+  ],
+  "executableCounterexamples": 2,
+  "lateRequestRefused": true,
+  "staleCallbackRejected": true,
+  "images": [
+    {
+      "initial": "hidden",
+      "scrollBefore": 0,
+      "scrollAfter": 441,
+      "zoom": "1"
+    },
+    {
+      "initial": "selected",
+      "scrollBefore": 0,
+      "scrollAfter": 441,
+      "zoom": "1"
+    }
+  ],
+  "identities": {
+    "detached-layout": 3261,
+    "joined-layout": 3261,
+    "late-layout-open": 3261,
+    "sealed": 3261,
+    "candidate-final": 3262
+  },
+  "measurementInputs": 47,
+  "rejected": [
+    "early active retirement",
+    "early watcher teardown",
+    "post-cancellation native entry",
+    "transport-first departure",
+    "replayed effect",
+    "untrusted key",
+    "changed identity"
+  ]
+}
