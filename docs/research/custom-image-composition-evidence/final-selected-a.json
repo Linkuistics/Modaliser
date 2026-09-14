@@ -1,0 +1,177 @@
+{
+  "name": "final-selected-a",
+  "initial": "selected",
+  "arm": "candidate",
+  "start": "final-selected-a-start",
+  "before": "final-selected-a-before",
+  "after": "final-selected-a-after",
+  "terminalUnchanged": true,
+  "scrollBefore": 0,
+  "scrollAfter": 441,
+  "zoomBefore": "1",
+  "zoomAfter": "1",
+  "hostEvents": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 93,
+      "time": 1789370349.472787
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 94,
+      "time": 1789370350.662513,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 95,
+      "time": 1789370350.662554,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 96,
+      "time": 1789370350.664926,
+      "token": 2
+    },
+    {
+      "beforeFocus": true,
+      "key": "838d85e4-73db-4ecb-9c8d-265e696861f2",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 97,
+      "time": 1789370350.9197931,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 35.24108333317599,
+          "reads": 689,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 66.94558333333589,
+          "reads": 1378,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 96.41445833335638,
+          "reads": 2067,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 126.83870833325273,
+          "reads": 2756,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 156.82108333317046,
+          "reads": 3445,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 204.27154166668515,
+          "reads": 4639,
+          "result": "resolved"
+        }
+      ],
+      "key": "838d85e4-73db-4ecb-9c8d-265e696861f2",
+      "name": "image-observed",
+      "nodes": 346,
+      "outcome": "prepared",
+      "pid": 785,
+      "reads": 5835,
+      "seconds": 0.253015458333266,
+      "seq": 98,
+      "time": 1789370350.919802,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 99,
+      "time": 1789370350.919805,
+      "token": 2
+    },
+    {
+      "name": "native-enter",
+      "seq": 100,
+      "time": 1789370350.919807,
+      "token": 2
+    },
+    {
+      "name": "native-return",
+      "seq": 101,
+      "time": 1789370350.919859,
+      "token": 2
+    },
+    {
+      "name": "native-returned",
+      "seq": 102,
+      "time": 1789370350.91987,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 103,
+      "time": 1789370350.9322948,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 104,
+      "time": 1789370350.9322991,
+      "token": 2
+    },
+    {
+      "name": "result-returned",
+      "seq": 105,
+      "time": 1789370350.9323301,
+      "token": 2
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 25,
+      "name": "activation-enter",
+      "value": 2
+    },
+    {
+      "sequence": 26,
+      "name": "command-enter",
+      "value": "workbench.action.focusActiveEditorGroup"
+    },
+    {
+      "sequence": 27,
+      "name": "workbench-return",
+      "value": "workbench.action.focusActiveEditorGroup"
+    },
+    {
+      "sequence": 28,
+      "name": "image-hook-enter",
+      "value": "838d85e4-73db-4ecb-9c8d-265e696861f2"
+    },
+    {
+      "sequence": 29,
+      "name": "image-prepared",
+      "value": "838d85e4-73db-4ecb-9c8d-265e696861f2"
+    },
+    {
+      "sequence": 30,
+      "name": "image-validated",
+      "value": "838d85e4-73db-4ecb-9c8d-265e696861f2"
+    },
+    {
+      "sequence": 31,
+      "name": "image-hook-return",
+      "value": "838d85e4-73db-4ecb-9c8d-265e696861f2"
+    },
+    {
+      "sequence": 32,
+      "name": "activation-return",
+      "value": 2
+    }
+  ]
+}

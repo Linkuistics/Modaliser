@@ -1,0 +1,24 @@
+{
+  "coldSource": {
+    "evidence": "final-hidden-a-start-state.json",
+    "description": "Initial held F6 produced repeated explicit listings over a 13-element native tree; each exhausted 12000 reads. A later explicit tap acquired the expanded tree."
+  },
+  "fixtureOrder": {
+    "evidence": [
+      "recreated-b-opened-state.json",
+      "final-recreated-b-before-state.json"
+    ],
+    "description": "The fixture drag did not restore image-first tab order. The harness selected row h, which correctly remained alpha.txt. The order assertion rejected this run before Space; it is not a successful image trial. Recreate now uses the observed Move Editor Left keyboard shortcut."
+  },
+  "setup": {
+    "description": "Early launcher timeouts, a wrong Electron executable basename, an invalid --listen argument, and permission/palette setup attempts are retained in actions.jsonl. No timed-out launcher is treated as worker return."
+  },
+  "originalSetup": {
+    "evidence": [
+      "original-hidden-before-state.json",
+      "original-hidden-b-before-state.json",
+      "original-runtime.log"
+    ],
+    "description": "The first restored-original trial ran while Accessibility was not granted to the replacement binary. After removing and re-adding the guest permission entries, Screen Recording Quit & Reopen left no Modaliser process; the next premature run also failed before Space. A fresh explicit launch then logged native trust and event-tap readiness and visibly presented the overlay. Only original-hidden-c and original-selected are comparison results."
+  }
+}

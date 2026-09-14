@@ -1,0 +1,36 @@
+{
+  "compiled": {
+    "path": "/tmp/modaliser-k141-final/Modaliser",
+    "sha256": "bd8b30c7a582447cfd7f29175e9a750667fb55ee96ef0675cc84173cd05eea78",
+    "bytes": 22558352,
+    "signature": {
+      "commandOffset": 7960,
+      "offset": 22495632,
+      "size": 62720
+    },
+    "linkedit": {
+      "commandOffset": 3520,
+      "offset": 13008896,
+      "size": 9549456
+    },
+    "normalizedSHA256": "71bb1fc7d2d9a57421af6403394116ec82c25956236af0bd6792068b1f90d81d"
+  },
+  "deployed": {
+    "path": "/tmp/k141-final-Modaliser",
+    "sha256": "e407acc07d050dacf18a83822168190aad4e8a80286b8bd7f29fa571ceb1d3e7",
+    "bytes": 22557872,
+    "signature": {
+      "commandOffset": 7960,
+      "offset": 22495632,
+      "size": 62240
+    },
+    "linkedit": {
+      "commandOffset": 3520,
+      "offset": 13008896,
+      "size": 9548976
+    },
+    "normalizedSHA256": "71bb1fc7d2d9a57421af6403394116ec82c25956236af0bd6792068b1f90d81d"
+  },
+  "matchingPrefixBytes": 22495632,
+  "normalization": "Exclude the trailing code signature; zero only LC_CODE_SIGNATURE.datasize and __LINKEDIT.filesize. All remaining bytes compare equal."
+}

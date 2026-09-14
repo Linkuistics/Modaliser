@@ -1,0 +1,112 @@
+[0/1] Planning build
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/45] Compiling Modaliser KeyboardCapture.swift
+[4/45] Compiling Modaliser KeyboardCaptureError.swift
+[5/45] Compiling Modaliser KeyboardHandlerRegistry.swift
+[6/47] Compiling Modaliser AssetSchemeHandler.swift
+[7/47] Compiling Modaliser CapturedKeyEvent.swift
+[8/47] Compiling Modaliser ChipPlacement.swift
+[9/47] Compiling Modaliser RequiredPermission.swift
+[10/47] Compiling Modaliser SchemeAlistLookup.swift
+[11/47] Compiling Modaliser ModaliserAppDelegate.swift
+[12/47] Compiling Modaliser PasteboardLibrary.swift
+[13/47] Compiling Modaliser PermissionOnboardingWindow.swift
+[14/47] Compiling Modaliser HttpLibrary.swift
+[15/47] Compiling Modaliser InputLibrary.swift
+[16/47] Compiling Modaliser KeyCode.swift
+[17/47] Compiling Modaliser LifecycleLibrary.swift
+[18/47] Compiling Modaliser LogLibrary.swift
+[19/47] Compiling Modaliser MediaKeyEmitter.swift
+[20/47] Compiling Modaliser WebViewLibrary.swift
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil
+[21/47] Compiling Modaliser WebViewManager.swift
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil
+[22/47] Compiling Modaliser KeyboardLibrary.swift
+[23/47] Compiling Modaliser KeystrokeEmitter.swift
+[24/47] Compiling Modaliser LibraryPathLibrary.swift
+[25/47] Emitting module Modaliser
+[26/47] Compiling Modaliser main.swift
+[27/47] Compiling Modaliser resource_bundle_accessor.swift
+[28/47] Compiling Modaliser WindowCache.swift
+[29/47] Compiling Modaliser WindowEnumerator.swift
+[30/47] Compiling Modaliser SysSync.swift
+[31/47] Compiling Modaliser UnixSocketLibrary.swift
+[32/47] Compiling Modaliser SchemeEngine.swift
+[33/47] Compiling Modaliser ShellLibrary.swift
+[34/47] Compiling Modaliser WindowLibrary.swift
+[35/47] Compiling Modaliser WindowManipulator.swift
+[36/47] Compiling Modaliser ChooserSearchEngine.swift
+[37/47] Compiling Modaliser ConfigurationLoader.swift
+[38/47] Compiling Modaliser CursorLibrary.swift
+[39/47] Compiling Modaliser AccessibilityLibrary.swift
+[40/47] Compiling Modaliser AppLibrary.swift
+[41/47] Compiling Modaliser AppScanner.swift
+[42/47] Compiling Modaliser FuzzyMatchLibrary.swift
+[43/47] Compiling Modaliser FuzzyMatcher.swift
+[44/47] Compiling Modaliser HintsLibrary.swift
+[44/47] Write Objects.LinkFileList
+[45/47] Linking Modaliser
+[46/47] Applying Modaliser
+Build complete! (2.21s)

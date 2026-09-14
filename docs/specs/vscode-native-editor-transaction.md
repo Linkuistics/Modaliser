@@ -45,8 +45,13 @@ work was already parked. A
 [prepared-dispatch experiment](../research/custom-native-prepared-dispatch.md)
 separates cancellable native preparation from the final focus claim, retaining
 preparation until return and reporting its failures through the host result.
-Its native services remain controlled. Native image integration and the wider
-binding matrix remain prerequisites for adoption. State lives in memory under
+An [image composition experiment](../research/custom-native-image-composition.md)
+now connects automatic source association, the prepared carrier and the native
+image focus action through the actual overlay. Six single-group trials deliver
+trusted Space scrolling with unchanged zoom and terminal bytes, including hidden,
+already-selected and explicitly recreated content. First-listing readiness,
+complete lifecycle behavior, wider binding and product limits remain prerequisites
+for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -298,9 +303,14 @@ user-visible refusal, and native source teardown after all owned work returns.
 
 The established controls show an effective image-web-area AXFocused action and
 a native placeholder-to-content link. The companion's public layout and a
-peer/window marker now compose under actual activation in the serial,
-single-group experiment. That result does not establish wider group/window
-binding, concurrent issuance or cancellation semantics. See the
+peer/window marker now compose with automatic source association and the prepared
+carrier under actual activation in the single-group experiment. Image preparation
+uses the saved peer and invocation correlation to obtain and validate the public
+layout and marker, then re-resolves the same native image and captured source
+window before returning the final focus operation. The carrier owns preparation
+until return and claims dispatch immediately before the synchronous native setter.
+This composition does not establish wider group/window binding or the full live
+cancellation and disposal matrix. See the
 [native target](../research/custom-image-native-target.md),
 [content association](../research/custom-image-native-association.md),
 [peer/window observation](../research/custom-peer-native-window.md),

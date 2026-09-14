@@ -1,0 +1,177 @@
+{
+  "name": "final-selected-b",
+  "initial": "selected",
+  "arm": "candidate",
+  "start": "final-selected-b-start",
+  "before": "final-selected-b-before",
+  "after": "final-selected-b-after",
+  "terminalUnchanged": true,
+  "scrollBefore": 0,
+  "scrollAfter": 441,
+  "zoomBefore": "1",
+  "zoomAfter": "1",
+  "hostEvents": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 106,
+      "time": 1789370378.677641
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 107,
+      "time": 1789370379.8657122,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 108,
+      "time": 1789370379.865745,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 109,
+      "time": 1789370379.8694801,
+      "token": 2
+    },
+    {
+      "beforeFocus": true,
+      "key": "2141139b-fa76-41a4-98be-ef83499d4304",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 110,
+      "time": 1789370380.115562,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 34.219249999978274,
+          "reads": 689,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 63.89320833341117,
+          "reads": 1378,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 92.63908333332438,
+          "reads": 2067,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 121.76174999990508,
+          "reads": 2756,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 150.37437499995576,
+          "reads": 3445,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 197.0875833333139,
+          "reads": 4639,
+          "result": "resolved"
+        }
+      ],
+      "key": "2141139b-fa76-41a4-98be-ef83499d4304",
+      "name": "image-observed",
+      "nodes": 346,
+      "outcome": "prepared",
+      "pid": 785,
+      "reads": 5835,
+      "seconds": 0.24469716666658314,
+      "seq": 111,
+      "time": 1789370380.115567,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 112,
+      "time": 1789370380.115571,
+      "token": 2
+    },
+    {
+      "name": "native-enter",
+      "seq": 113,
+      "time": 1789370380.115573,
+      "token": 2
+    },
+    {
+      "name": "native-return",
+      "seq": 114,
+      "time": 1789370380.115631,
+      "token": 2
+    },
+    {
+      "name": "native-returned",
+      "seq": 115,
+      "time": 1789370380.115642,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 116,
+      "time": 1789370380.124016,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 117,
+      "time": 1789370380.1240191,
+      "token": 2
+    },
+    {
+      "name": "result-returned",
+      "seq": 118,
+      "time": 1789370380.1240292,
+      "token": 2
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 33,
+      "name": "activation-enter",
+      "value": 2
+    },
+    {
+      "sequence": 34,
+      "name": "command-enter",
+      "value": "workbench.action.focusActiveEditorGroup"
+    },
+    {
+      "sequence": 35,
+      "name": "workbench-return",
+      "value": "workbench.action.focusActiveEditorGroup"
+    },
+    {
+      "sequence": 36,
+      "name": "image-hook-enter",
+      "value": "2141139b-fa76-41a4-98be-ef83499d4304"
+    },
+    {
+      "sequence": 37,
+      "name": "image-prepared",
+      "value": "2141139b-fa76-41a4-98be-ef83499d4304"
+    },
+    {
+      "sequence": 38,
+      "name": "image-validated",
+      "value": "2141139b-fa76-41a4-98be-ef83499d4304"
+    },
+    {
+      "sequence": 39,
+      "name": "image-hook-return",
+      "value": "2141139b-fa76-41a4-98be-ef83499d4304"
+    },
+    {
+      "sequence": 40,
+      "name": "activation-return",
+      "value": 2
+    }
+  ]
+}

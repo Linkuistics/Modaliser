@@ -1,0 +1,187 @@
+{
+  "name": "final-recreated-c",
+  "initial": "hidden",
+  "arm": "candidate",
+  "start": "final-recreated-c-start",
+  "before": "final-recreated-c-before",
+  "after": "final-recreated-c-after",
+  "terminalUnchanged": true,
+  "scrollBefore": 0,
+  "scrollAfter": 441,
+  "zoomBefore": "1",
+  "zoomAfter": "1",
+  "hostEvents": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 137,
+      "time": 1789370619.5019941
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 138,
+      "time": 1789370620.690085,
+      "token": 9
+    },
+    {
+      "name": "connect",
+      "seq": 139,
+      "time": 1789370620.690125,
+      "token": 9
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 140,
+      "time": 1789370620.703059,
+      "token": 9
+    },
+    {
+      "beforeFocus": true,
+      "key": "ada640b5-9b71-4880-8d32-ea225d279d49",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 141,
+      "time": 1789370621.1144218,
+      "token": 9
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 40.372333333380084,
+          "reads": 661,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 63.36158333328967,
+          "reads": 1322,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 103.7275833334661,
+          "reads": 1977,
+          "result": "stale element: AXDOMIdentifier"
+        },
+        {
+          "elapsedMs": 143.55924999995295,
+          "reads": 2636,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 173.22187500008113,
+          "reads": 3172,
+          "result": "stale element: AXDOMIdentifier"
+        },
+        {
+          "elapsedMs": 228.3909583334207,
+          "reads": 4346,
+          "result": "linked image web area: 0"
+        },
+        {
+          "elapsedMs": 290.89487500004907,
+          "reads": 5520,
+          "result": "linked image web area: 0"
+        },
+        {
+          "elapsedMs": 341.24241666677335,
+          "reads": 6714,
+          "result": "resolved"
+        }
+      ],
+      "key": "ada640b5-9b71-4880-8d32-ea225d279d49",
+      "name": "image-observed",
+      "nodes": 346,
+      "outcome": "prepared",
+      "pid": 785,
+      "reads": 7910,
+      "seconds": 0.4003235416666939,
+      "seq": 142,
+      "time": 1789370621.114427,
+      "token": 9
+    },
+    {
+      "name": "preparation-return",
+      "seq": 143,
+      "time": 1789370621.114431,
+      "token": 9
+    },
+    {
+      "name": "native-enter",
+      "seq": 144,
+      "time": 1789370621.114433,
+      "token": 9
+    },
+    {
+      "name": "native-return",
+      "seq": 145,
+      "time": 1789370621.1145039,
+      "token": 9
+    },
+    {
+      "name": "native-returned",
+      "seq": 146,
+      "time": 1789370621.1145139,
+      "token": 9
+    },
+    {
+      "name": "peer-retired",
+      "seq": 147,
+      "time": 1789370621.120837,
+      "token": 9
+    },
+    {
+      "name": "native-wait",
+      "seq": 148,
+      "time": 1789370621.120839,
+      "token": 9
+    },
+    {
+      "name": "result-returned",
+      "seq": 149,
+      "time": 1789370621.120851,
+      "token": 9
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 53,
+      "name": "activation-enter",
+      "value": 9
+    },
+    {
+      "sequence": 54,
+      "name": "command-enter",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 55,
+      "name": "workbench-return",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 56,
+      "name": "image-hook-enter",
+      "value": "ada640b5-9b71-4880-8d32-ea225d279d49"
+    },
+    {
+      "sequence": 57,
+      "name": "image-prepared",
+      "value": "ada640b5-9b71-4880-8d32-ea225d279d49"
+    },
+    {
+      "sequence": 58,
+      "name": "image-validated",
+      "value": "ada640b5-9b71-4880-8d32-ea225d279d49"
+    },
+    {
+      "sequence": 59,
+      "name": "image-hook-return",
+      "value": "ada640b5-9b71-4880-8d32-ea225d279d49"
+    },
+    {
+      "sequence": 60,
+      "name": "activation-return",
+      "value": 9
+    }
+  ]
+}

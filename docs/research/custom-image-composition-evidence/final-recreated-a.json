@@ -1,0 +1,182 @@
+{
+  "name": "final-recreated-a",
+  "initial": "hidden",
+  "arm": "candidate",
+  "start": "final-recreated-a-start",
+  "before": "final-recreated-a-before",
+  "after": "final-recreated-a-after",
+  "terminalUnchanged": true,
+  "scrollBefore": 0,
+  "scrollAfter": 441,
+  "zoomBefore": "1",
+  "zoomAfter": "1",
+  "hostEvents": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 119,
+      "time": 1789370456.4316158
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0wooit-qn-2u36a.sock",
+      "seq": 120,
+      "time": 1789370457.618815,
+      "token": 5
+    },
+    {
+      "name": "connect",
+      "seq": 121,
+      "time": 1789370457.61885,
+      "token": 5
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 122,
+      "time": 1789370457.631946,
+      "token": 5
+    },
+    {
+      "beforeFocus": true,
+      "key": "8b3f059b-9035-4598-bddc-1aadece8e7e3",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 123,
+      "time": 1789370458.032058,
+      "token": 5
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 52.48174999996991,
+          "reads": 661,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 87.88924999998926,
+          "reads": 1322,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 127.25704166655305,
+          "reads": 1977,
+          "result": "stale element: AXDOMIdentifier"
+        },
+        {
+          "elapsedMs": 163.96983333333992,
+          "reads": 2503,
+          "result": "stale element: AXDOMIdentifier"
+        },
+        {
+          "elapsedMs": 219.7635416664525,
+          "reads": 3677,
+          "result": "linked image web area: 0"
+        },
+        {
+          "elapsedMs": 279.7014999998737,
+          "reads": 4851,
+          "result": "linked image web area: 0"
+        },
+        {
+          "elapsedMs": 331.22229166656325,
+          "reads": 6045,
+          "result": "resolved"
+        }
+      ],
+      "key": "8b3f059b-9035-4598-bddc-1aadece8e7e3",
+      "name": "image-observed",
+      "nodes": 346,
+      "outcome": "prepared",
+      "pid": 785,
+      "reads": 7241,
+      "seconds": 0.3898511249999501,
+      "seq": 124,
+      "time": 1789370458.032063,
+      "token": 5
+    },
+    {
+      "name": "preparation-return",
+      "seq": 125,
+      "time": 1789370458.0320668,
+      "token": 5
+    },
+    {
+      "name": "native-enter",
+      "seq": 126,
+      "time": 1789370458.032069,
+      "token": 5
+    },
+    {
+      "name": "native-return",
+      "seq": 127,
+      "time": 1789370458.032136,
+      "token": 5
+    },
+    {
+      "name": "native-returned",
+      "seq": 128,
+      "time": 1789370458.032148,
+      "token": 5
+    },
+    {
+      "name": "peer-retired",
+      "seq": 129,
+      "time": 1789370458.038485,
+      "token": 5
+    },
+    {
+      "name": "native-wait",
+      "seq": 130,
+      "time": 1789370458.038487,
+      "token": 5
+    },
+    {
+      "name": "result-returned",
+      "seq": 131,
+      "time": 1789370458.038498,
+      "token": 5
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 41,
+      "name": "activation-enter",
+      "value": 5
+    },
+    {
+      "sequence": 42,
+      "name": "command-enter",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 43,
+      "name": "workbench-return",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 44,
+      "name": "image-hook-enter",
+      "value": "8b3f059b-9035-4598-bddc-1aadece8e7e3"
+    },
+    {
+      "sequence": 45,
+      "name": "image-prepared",
+      "value": "8b3f059b-9035-4598-bddc-1aadece8e7e3"
+    },
+    {
+      "sequence": 46,
+      "name": "image-validated",
+      "value": "8b3f059b-9035-4598-bddc-1aadece8e7e3"
+    },
+    {
+      "sequence": 47,
+      "name": "image-hook-return",
+      "value": "8b3f059b-9035-4598-bddc-1aadece8e7e3"
+    },
+    {
+      "sequence": 48,
+      "name": "activation-return",
+      "value": 5
+    }
+  ]
+}

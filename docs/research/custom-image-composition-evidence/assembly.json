@@ -1,0 +1,1220 @@
+{
+  "inputs": {
+    "Sources/Modaliser/Scheme/base.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/base.css",
+      "sha256": "21d7e566adbc18a877863ae9d24d779dfbcd5e5c536409079d8f884ce87807e6"
+    },
+    "Sources/Modaliser/Scheme/default-config.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/default-config.scm",
+      "sha256": "fc7164770758ba7f279dff701050991759a7828cb77291de18baf90ed4815a42"
+    },
+    "Sources/Modaliser/Scheme/examples/chrome.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/examples/chrome.scm",
+      "sha256": "bcea4f468883066adce2ee5bc874900b82b76f08993614bc42cbf60dfd6adab3"
+    },
+    "Sources/Modaliser/Scheme/examples/paneru.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/examples/paneru.scm",
+      "sha256": "78a153eb4f2883e2249b125cd9c2c3e4abef6600966c9cc760381eacbc573f7f"
+    },
+    "Sources/Modaliser/Scheme/examples/tmux.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/examples/tmux.scm",
+      "sha256": "ddcad48cc117938f8dbd124baee4d3f8a125380908e83d796ddefef74f4b6529"
+    },
+    "Sources/Modaliser/Scheme/examples/vscode.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/examples/vscode.scm",
+      "sha256": "d3ef5c4a50da7379fea805988511a142956714e5d5d76f40b9242a3ee952d399"
+    },
+    "Sources/Modaliser/Scheme/fonts/OFL.txt": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/fonts/OFL.txt",
+      "sha256": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd"
+    },
+    "Sources/Modaliser/Scheme/fonts/ibm-plex-mono-latin-400-normal.woff2": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/fonts/ibm-plex-mono-latin-400-normal.woff2",
+      "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7"
+    },
+    "Sources/Modaliser/Scheme/fonts/ibm-plex-mono-latin-600-normal.woff2": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/fonts/ibm-plex-mono-latin-600-normal.woff2",
+      "sha256": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83"
+    },
+    "Sources/Modaliser/Scheme/fonts/ibm-plex-mono-latin-700-normal.woff2": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/fonts/ibm-plex-mono-latin-700-normal.woff2",
+      "sha256": "4f84d86cfd060f4ded334358ff8a4c81d4db2ed5addd568359d693f44a87765a"
+    },
+    "Sources/Modaliser/Scheme/fonts/ibm-plex-sans-latin-400-normal.woff2": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/fonts/ibm-plex-sans-latin-400-normal.woff2",
+      "sha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e"
+    },
+    "Sources/Modaliser/Scheme/fonts/ibm-plex-sans-latin-600-normal.woff2": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/fonts/ibm-plex-sans-latin-600-normal.woff2",
+      "sha256": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f"
+    },
+    "Sources/Modaliser/Scheme/fonts/ibm-plex-sans-latin-700-normal.woff2": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/fonts/ibm-plex-sans-latin-700-normal.woff2",
+      "sha256": "42e7b0c143c19df9d99fd896e76b48f846edf0902d200bc29796b34d12c33aa7"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/activation.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/activation.sld",
+      "sha256": "1ae85949e4ba548b0e6d2b70298d3358b896019b7a15bebcf0cc16f6666dcc17"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/apps/alacritty.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/alacritty.sld",
+      "sha256": "29248876afa429a2511063641d107da05580d55aa4851c45e628675555570fe9"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/apps/dia.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/dia.sld",
+      "sha256": "64341d4174530411d4a9cfda07dc315e796ab31bc029df5179e1d9796ea658cc"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/apps/ghostty.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/ghostty.sld",
+      "sha256": "83b28186af1780308146a1f310fa53413ebfa34cd0fe98c2a96fa788720bd6e0"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/apps/iterm.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/iterm.sld",
+      "sha256": "6b65ecc5f56917f899cc24bcf358aa37782a36ed66b345679f89a156dbee21a5"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/apps/kitty.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/kitty.sld",
+      "sha256": "d49921bbbe179f515f5f17df8200db4302cc9616300b9bd1ded7022c48f5fdae"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/apps/vscode.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/vscode.sld",
+      "sha256": "238f03a9e2b810a962d5ad3f47f68c1cbdedbae20dfe08495638979e92b19870"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/apps/wezterm.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/apps/wezterm.sld",
+      "sha256": "ff436a43a3cc031bee2f25fb91dd2fcabf95c482b5ac279568b8f0260eed2550"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/ax-hints.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/ax-hints.sld",
+      "sha256": "9dff95ce9d596b8d22b92b57bbbd8b2344321f8a0d0217fdbf98d7f637458079"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/display-list.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/display-list.css",
+      "sha256": "2530342241f40364109d100e86bd8d290916c3eabd5080708e794329db2ebc66"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/display-list.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/display-list.js",
+      "sha256": "c2c7a659b5a2f1bb901cea042ecfd377c7fc2227e768d8536ad73746c0cb4910"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/display-list.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/display-list.sld",
+      "sha256": "9112c52c6255d059dfdb565131678bfaedee5df601e5f4b7e8ae6d7c9185a95c"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/herdr-jump-legend.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/herdr-jump-legend.css",
+      "sha256": "15bfcc9ad965110a9b34415268c7a1a339385c9a442c5a76e8f89bca7d7c5798"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/herdr-jump-legend.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/herdr-jump-legend.js",
+      "sha256": "a9f59d008d0e8efbb93acf337ef3598d6de918fb060da2699ae5c891337586f5"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/herdr-jump-legend.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/herdr-jump-legend.sld",
+      "sha256": "22e9693a6269f9237b8eeea7869e8afffb3dddf4b72699eb7ee6a7ea28691919"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/herdr-list.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/herdr-list.css",
+      "sha256": "1e5c89375ef82031bd6dba0b4ccdfe1dd30b7c85a96dda04f8112dca9dc1518b"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/herdr-list.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/herdr-list.js",
+      "sha256": "d1de91c28ef5991d9307a6b610af22d6472ca0eeaace52e08b994db7380e8ec4"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/herdr-list.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/herdr-list.sld",
+      "sha256": "f5235a7d969b6c30771917ea709342dc8b122bcea8276cbd1dc61b9bdeb3e7ee"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/iterm-panes.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/iterm-panes.css",
+      "sha256": "6ba531797f066f81893bf2c35cdaf0d4ff56d3d59e01bffd16b30357ad68465f"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/iterm-panes.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/iterm-panes.js",
+      "sha256": "2b8422ee1ebbe556a941561a934d2cac803cfe76b3aaa683e2724ef9640959c0"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/iterm-panes.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/iterm-panes.sld",
+      "sha256": "992d426919b0c90f585427b6d0f79581daea15e8c4613f7b1fc758035e953f14"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/iterm-tabs.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/iterm-tabs.css",
+      "sha256": "952d0cf115e60d37ea67d6161e1cbcae33103123905ff8d6e51a03e90fdf1190"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/iterm-tabs.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/iterm-tabs.js",
+      "sha256": "6465ffea68de23a41a5b961acc0c15721cecbb1051ea95fa7c1ec57a89dce19f"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/iterm-tabs.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/iterm-tabs.sld",
+      "sha256": "9cfc53f3594a7a6e74959d45e114c740bc2ce871cb15e91c3ba7f8b6d38a7e32"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/paneru-strip.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/paneru-strip.css",
+      "sha256": "2d34707f678e38c68c4396f282863c7d5d3a133b78d0200a73e3900f2c4c6083"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/paneru-strip.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/paneru-strip.js",
+      "sha256": "92364f03624c5b390e91070b45dacc853227061ef19e259e62b2a59f2d542e21"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/paneru-strip.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/paneru-strip.sld",
+      "sha256": "74b57a888efb9f2b47df9a6a63ed44cabaf616a3176e81b67ee863e4b6266f59"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/part-list.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/part-list.css",
+      "sha256": "7184e7e80a0e331bb2d66b2427c37d5a4299f0550f7dbda3948dd3ea587bbac4"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/part-list.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/part-list.js",
+      "sha256": "e106180b8c441f9dc03f9565d09ae1a83859bf8135bfd90607f26a8caff83be2"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/part-list.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/part-list.sld",
+      "sha256": "ad90ce9a1b328baf1b85682498ed293891594aa738faad8433690b6d389fad2c"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/project-list.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/project-list.css",
+      "sha256": "a7315e285ebcbcdc7f0195e4cceca9a82b61a61013b5be9d07d2c608c7274073"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/project-list.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/project-list.js",
+      "sha256": "ef8694054db169d2efed1e93a77f4129713671bcf415d0bc033c523237199c68"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/project-list.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/project-list.sld",
+      "sha256": "21256948384cac1b22e4726b348df10fd158b0e68354118972c010b9e3d84871"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/window-diagram.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/window-diagram.css",
+      "sha256": "80d1d47ca36724461298dab4c7098d820f2042f93b634267916df5d920b0e3f4"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/window-diagram.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/window-diagram.js",
+      "sha256": "498c9b2a2866a4d266d0bd84383ed3ccec2b75a3b459f44236f59bd05c46567c"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/window-diagram.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/window-diagram.sld",
+      "sha256": "06843708e7f904075e8ec8ad4ed4956cbca4769b3768a4d2c98880ab26c82c92"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/window-list.css": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/window-list.css",
+      "sha256": "158b534196573d61e3021ff316016b5a1d287c63563ce8e2ef91517d06bbb0ab"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/window-list.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/window-list.js",
+      "sha256": "cca311355d651fffbe96253d959c5419c4ec4ce5e922bb14298b676dcd8f2b2d"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/blocks/window-list.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/blocks/window-list.sld",
+      "sha256": "e014bcf18a3f8f8a8796e1e120009d593559912756233558ae94b0cc6119a324"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/configuration.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/configuration.sld",
+      "sha256": "b934a68fd0fabf7558383fdf92f246c4023fcd7d55bf91c9f18436266067422a"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/diagram-panel.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/diagram-panel.sld",
+      "sha256": "f39cee59709ce5bbdad873fed77d053cab67535aec6507fde44cd5e58aa4bfb3"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/dialogs.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/dialogs.sld",
+      "sha256": "248b4ea32be5951cccb5533e810340f63409617fec22039f071a2d3f88b89ee7"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/display-actions.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/display-actions.sld",
+      "sha256": "9d4e59fd65bd8bf7695519df21af55d4032949fbfaa9a372b8de4e09d43b226d"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/display-dsl.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/display-dsl.sld",
+      "sha256": "b736297ffca2cc5d78c4ec8cb573c67479d64348768275959066ff84beeba740"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/dom.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/dom.sld",
+      "sha256": "3571b15372045c7648a3115cda421525ee3be0b58da8364896aa87950f96eec1"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/dsl.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/dsl.sld",
+      "sha256": "a8ddc88bfe570c08ba4ec404603395b1e6c900777e031fa7079bb0c2b317aa1b"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/event-dispatch.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/event-dispatch.sld",
+      "sha256": "59f9671dabacb37c60766c759dca3b203ad5eb2b4044723e57e9522fc6ba7b38"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/fsm.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/fsm.sld",
+      "sha256": "73ce197f7611e18a0b579a284b4a529b4061a3f4a9e317b52147053712e6e35f"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/handoff.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/handoff.sld",
+      "sha256": "6e1fe96f62d2ea37b6969da2b80439b2c57a5a8a3b0a728be1a88c37b6978d0b"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/http.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/http.sld",
+      "sha256": "793bc528041b6413afe203485a721bdfd70fc3e61ab77d085dda274738c4da35"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/instrument.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/instrument.sld",
+      "sha256": "a57e150c32e3b892600ffe74c9c447122f21afec5740d7e987c8f1a6dbd4af86"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/json.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/json.sld",
+      "sha256": "3bcc1dfb34dbd5eb0a5e369bcb1aa65ad348c4ae355317a2186595bbca9176bd"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/jump-labels.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/jump-labels.sld",
+      "sha256": "71c5cff145081650bfd39b56370ad4d2184745da20464ca1a92e3a776627d00d"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/jump-list.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/jump-list.sld",
+      "sha256": "6bcd2425ca36b25bc3bfccbcc1be9c2683c815b8cc072d71b6e47c5fecf6358d"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/keymap.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/keymap.sld",
+      "sha256": "1bff18e62349c982dec9fc4ae0606086c4544197beab961dd3e833521e7dd967"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/launchers.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/launchers.sld",
+      "sha256": "76c7c1359fce661ead3fef3c0a301525d62cd2eb27bd70edf07b33ec9c985ff3"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/list-cursor.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/list-cursor.sld",
+      "sha256": "a68e58886147d038088347baff081cb314ab0fc2a0fb7621a4c545676a349814"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/muxes/herdr-socket.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/muxes/herdr-socket.sld",
+      "sha256": "b686c5a0898e9e3acb873ba2b6e74eb084613bc51087cee3588f63156519371c"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/muxes/herdr.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/muxes/herdr.sld",
+      "sha256": "f9e3ca376357410ab96eaaa580bd255e39ea49c49063491048e76d2315e493f2"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/muxes/tmux.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/muxes/tmux.sld",
+      "sha256": "ec31a276ff964c1d011b3b0e60a8f967d19787d394dbc7fb5d56b6474b425a06"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/muxes/zellij.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/muxes/zellij.sld",
+      "sha256": "bc6d86075a5b786d6efac2c713d37f8b321ffa9854f2e9f0d156dcf900b9f09c"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/overlay-assets.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/overlay-assets.sld",
+      "sha256": "24c98312d4066be468e81942d61e5b1d1587cfae949b3d8c7f0657888ec8b36b"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/settings-menu.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/settings-menu.sld",
+      "sha256": "d50cce9aa2b204aa9cd9338764c9b6538bb8084639a3df47505245d833424ff4"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/shell.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/shell.sld",
+      "sha256": "904cca95e6bff1151393a9878fb80baa2889fb4eefdf92312414a91c1bd5fa0f"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/terminal.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/terminal.sld",
+      "sha256": "bbe46286cfae7b26cde2ffcdbec6272cd053b0b452daee4ba2eab6f80118c743"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/theming.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/theming.sld",
+      "sha256": "84ff9e8ca0ad08828a7bfee8443558190361bd868afcb7bbcb2caa4e5268b7cb"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/tools/grove.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/tools/grove.sld",
+      "sha256": "188d1ad5f2c52248fd7331538ede7d2385904bce4f5a9a3bf75aeddf378558f3"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/tools/nvim.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/tools/nvim.sld",
+      "sha256": "c5aa0317d0a51c35f458f78e68a9c53a24dc4471b5584cb4c5cff0fb76d53445"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/util.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/util.sld",
+      "sha256": "2d9e6c87efbc3748e0a4464695252c9f715e9c80c597bac95380b40a313d1eed"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/web-search.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/web-search.sld",
+      "sha256": "66b8c7db124a441f1622be6667f4b1cb1d0a1b6c0fd49d5ae06f2d15489a8638"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/window-actions.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/window-actions.sld",
+      "sha256": "0541b31a89a0d36b92f884f066689146f837c1d7e7e188a9f3270cc2dce503df"
+    },
+    "Sources/Modaliser/Scheme/lib/modaliser/wms/paneru.sld": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/lib/modaliser/wms/paneru.sld",
+      "sha256": "a722e5cdf880e690e1a1f3437381d64ccd7335672a7ce68a0c00ae7cbc14ec9f"
+    },
+    "Sources/Modaliser/Scheme/root.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/root.scm",
+      "sha256": "ce24ed0127545178bf2a5ea86b720ffea8a5f469d40d869ee0fa2793659ae5f7"
+    },
+    "Sources/Modaliser/Scheme/ui/chooser.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/ui/chooser.js",
+      "sha256": "020663912390786f1a110405e306c9edc8c99d156a623825ef936a2e1834210d"
+    },
+    "Sources/Modaliser/Scheme/ui/chooser.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/ui/chooser.scm",
+      "sha256": "143cf7bd4a42c3cacee19d29186390a59ab975dc55f6de6c8469ca9553af81a9"
+    },
+    "Sources/Modaliser/Scheme/ui/css.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/ui/css.scm",
+      "sha256": "a16eab5b178cec10ab34c19933b0337bd50edb38b4f9035b8799681d7c10c6e4"
+    },
+    "Sources/Modaliser/Scheme/ui/overlay.js": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/ui/overlay.js",
+      "sha256": "1352e81542c444705eb627fcaeabaffd1d364df888a50964e8c96b6ccaa6780e"
+    },
+    "Sources/Modaliser/Scheme/ui/overlay.scm": {
+      "destination": "Modaliser_Modaliser.bundle/Scheme/ui/overlay.scm",
+      "sha256": "22a093a2d2c0851b5586cdea5a8584954b82090cd767e77ae7cb7791b8706426"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/clos/support.sld": {
+      "destination": "LispKitLibraries/lispkit/clos/support.sld",
+      "sha256": "06138412fcac0b9e3a765d658a341cb4aaa3efdba93a7dec40f7e94961bc883d"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/clos.sld": {
+      "destination": "LispKitLibraries/lispkit/clos.sld",
+      "sha256": "6b9dcf7b971b2961aff9ac18686de7d2f0386744b32227a1236922087e3ecd26"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/combinator.sld": {
+      "destination": "LispKitLibraries/lispkit/combinator.sld",
+      "sha256": "d1539d89dbc3ca3e8026f26b49cea31c9c27db9e80536bab3fd9f5027b674f16"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/comparator.sld": {
+      "destination": "LispKitLibraries/lispkit/comparator.sld",
+      "sha256": "7273550bf6d551a2ce2af711aec63a63a02f38ad6f3ddf41c04ac0631db27dd7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/csv.sld": {
+      "destination": "LispKitLibraries/lispkit/csv.sld",
+      "sha256": "34d75fb6f0c2d375485138af0240fa40f4ba89c06dea702fbe6a4ac0907cb13e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/datatype.sld": {
+      "destination": "LispKitLibraries/lispkit/datatype.sld",
+      "sha256": "838e9df69fbc65763382479078bbd0d64e0dac866200e6a8cdfd683e4b928d56"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/disjoint-set.sld": {
+      "destination": "LispKitLibraries/lispkit/disjoint-set.sld",
+      "sha256": "f98136949d29cc42cc2777838a6bc996dfc10a0846efa1b2daec7771065b4e7f"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/draw/chart/bar.sld": {
+      "destination": "LispKitLibraries/lispkit/draw/chart/bar.sld",
+      "sha256": "d4647699dad1d786d66ad1e4ca3de9715eeadef3c7e935673cf10c91d8789bae"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/draw/turtle.sld": {
+      "destination": "LispKitLibraries/lispkit/draw/turtle.sld",
+      "sha256": "205fe9c3c823a794dc0c5a70f722fdd64b9a0854475b3dd8a5315d266c7c666a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/enum/r6rs.sld": {
+      "destination": "LispKitLibraries/lispkit/enum/r6rs.sld",
+      "sha256": "770e2b0c7372fdf698370ae510e79f276cb0a1f08813f8c452ed1199a91f4018"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/graph.sld": {
+      "destination": "LispKitLibraries/lispkit/graph.sld",
+      "sha256": "cf66afe84d457c3806639480ccb3a6f7025fe527aa350c541a0cd284f18ad090"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/heap.sld": {
+      "destination": "LispKitLibraries/lispkit/heap.sld",
+      "sha256": "8f4e56e45570eaa34f49b2798ad357ac10298605ac6c432dfc98ce989acb4a0f"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/image/process.sld": {
+      "destination": "LispKitLibraries/lispkit/image/process.sld",
+      "sha256": "de811f26ffc37075aa6434dc54d44419dd16cfcf8894eefd6aca21aceab329e7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/iterate.sld": {
+      "destination": "LispKitLibraries/lispkit/iterate.sld",
+      "sha256": "33444dbc748eac9226a2c37004d0b1238fe04c65c1b655dd259187c2172cd14b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/json/deprecated.sld": {
+      "destination": "LispKitLibraries/lispkit/json/deprecated.sld",
+      "sha256": "2a9829e6edd97446b9ec2fa7afb4e2567fef448cec55fa566ba6024ad94b4777"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/list/set.sld": {
+      "destination": "LispKitLibraries/lispkit/list/set.sld",
+      "sha256": "d99cf6d98ffe2c863180c1013e5f98fadda0843001af1a7c8f67a0eb4ba22e9e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/log/internal.sld": {
+      "destination": "LispKitLibraries/lispkit/log/internal.sld",
+      "sha256": "0d4f9f57e5159719c86c83c43d60b09657921dd9299e840f96883cea7729ac11"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/log.sld": {
+      "destination": "LispKitLibraries/lispkit/log.sld",
+      "sha256": "9f3d9b2775fc718715c380a21f930f97ae712db7aa7d31eb4e4701b49777509a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/logic.sld": {
+      "destination": "LispKitLibraries/lispkit/logic.sld",
+      "sha256": "44d7733d2a5a4b0f271e1857e960b73f4d896e33487ba6cfaddba40c7c6b0398"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/match.sld": {
+      "destination": "LispKitLibraries/lispkit/match.sld",
+      "sha256": "43ffa26017d160599484fd79c6ae97fec5f74c7b1f84fde02baaed945f6b3f8a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/math/matrix.sld": {
+      "destination": "LispKitLibraries/lispkit/math/matrix.sld",
+      "sha256": "94b7994a2d7f08b04c35ca652121d0fc04f07ceb381c09ca4411614cfe53e8f7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/math/stats.sld": {
+      "destination": "LispKitLibraries/lispkit/math/stats.sld",
+      "sha256": "c4401ebb75b9f3d9c6603766d42a7a5bef7e8d2d0e8102fde6975d9263486809"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/math/util.sld": {
+      "destination": "LispKitLibraries/lispkit/math/util.sld",
+      "sha256": "661c97a9ce8fb611814cd84db9e6fad2243cc76cf7eb9e5f714fc51167c841ec"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/object.sld": {
+      "destination": "LispKitLibraries/lispkit/object.sld",
+      "sha256": "79bfb18e5b3f86be54e4c7a62223a3066465a178017bf9b3dc8aad0e29dd5806"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/pdf/legacy.sld": {
+      "destination": "LispKitLibraries/lispkit/pdf/legacy.sld",
+      "sha256": "e71a4078b36c9d153a17a770fe6169e245a17cb32a16165ec5798ee4b7c31c7b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/prettify.sld": {
+      "destination": "LispKitLibraries/lispkit/prettify.sld",
+      "sha256": "167a2bb7384af2eb3d0d098f8eef6551a6c71a985687abc130248295d9a0c30a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/prolog.sld": {
+      "destination": "LispKitLibraries/lispkit/prolog.sld",
+      "sha256": "5779af367906f625ae68f3565b8ef61381d6aae4246c133262a84f82eaf4bcbf"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/queue.sld": {
+      "destination": "LispKitLibraries/lispkit/queue.sld",
+      "sha256": "abce19e21d0626bedfe5536faf04dff7c4e360047bdc346dd33ea5eaca0918e1"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/set.sld": {
+      "destination": "LispKitLibraries/lispkit/set.sld",
+      "sha256": "5db88d53995eb464cb5629842dd6bb6209cf94c6f13425602ff33115298316c4"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/stack.sld": {
+      "destination": "LispKitLibraries/lispkit/stack.sld",
+      "sha256": "28e5940c3a8ecf944a30301a60e6902981ae272b893f6754c4d2680b851f05f3"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/stream.sld": {
+      "destination": "LispKitLibraries/lispkit/stream.sld",
+      "sha256": "4c839920a301253feda195b73b18a96a9a875f238d93454fb6fcabcf9321a08d"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/sxml/html.sld": {
+      "destination": "LispKitLibraries/lispkit/sxml/html.sld",
+      "sha256": "f7af7600f53d9b22e67a215b66ee562a91cda8f0548d6e4532ff3e20404dd96e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/sxml/xml.sld": {
+      "destination": "LispKitLibraries/lispkit/sxml/xml.sld",
+      "sha256": "9719765768ba575f5f4575d69da725cb0de0f679b8a38d7f517b8c9ae27baeda"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/sxml.sld": {
+      "destination": "LispKitLibraries/lispkit/sxml.sld",
+      "sha256": "d45f361e7a24224b85e6e829b13846996cd77782bf0f0d0b80cdeb541f6bb2fc"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/test.sld": {
+      "destination": "LispKitLibraries/lispkit/test.sld",
+      "sha256": "210f6bf505c35e6f218d6a2dd205cb702f19438616dc24758b02bf57df380679"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/text-table.sld": {
+      "destination": "LispKitLibraries/lispkit/text-table.sld",
+      "sha256": "40e7e5d286ab7dab8b1e2e031217679e379df89875c56e5021eed64ab43582eb"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/thread/channel.sld": {
+      "destination": "LispKitLibraries/lispkit/thread/channel.sld",
+      "sha256": "2e850e219e5cd93bc3a28dd94e126653143da8faf508914a45b60f23f7b158cc"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/lispkit/wt-tree.sld": {
+      "destination": "LispKitLibraries/lispkit/wt-tree.sld",
+      "sha256": "ecde86d962800c2a6b8d6853faebade6380de68ddb2d4118a0b97d33b93d3f6d"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/base.sld": {
+      "destination": "LispKitLibraries/scheme/base.sld",
+      "sha256": "a689af17c44d021c3f6b7352a07b37a7725fff7fe1a46bf7a0f5fa3bf5dd9d33"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/bitwise.sld": {
+      "destination": "LispKitLibraries/scheme/bitwise.sld",
+      "sha256": "5d0313e2b4adb8b08997413e8f4b1fdd8d1c18a4b592a824228ed07e4451511f"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/box.sld": {
+      "destination": "LispKitLibraries/scheme/box.sld",
+      "sha256": "1bd82ae7fa87bf76dfa3e06bcdd75cde82928ab79dfa70cae6f81ead96ba71c2"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/case-lambda.sld": {
+      "destination": "LispKitLibraries/scheme/case-lambda.sld",
+      "sha256": "81cd8452e6ea5d85893af2348d78dbb54bcec9e998b2e0f06178d45d89ee9f2e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/char.sld": {
+      "destination": "LispKitLibraries/scheme/char.sld",
+      "sha256": "8e86f3abb012ec53b6ff8114048fafb5815ed6c0fbc52ff8e2037e4508c97576"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/charset.sld": {
+      "destination": "LispKitLibraries/scheme/charset.sld",
+      "sha256": "46de677c6ad246217fe4e8a0fab1ff74c11597ec63a81e9e4fa9bc27623f33b2"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/comparator.sld": {
+      "destination": "LispKitLibraries/scheme/comparator.sld",
+      "sha256": "34149a6ac2319782269f1237e01a3f60a8d47506a49b31bb94028124bf4615b4"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/complex.sld": {
+      "destination": "LispKitLibraries/scheme/complex.sld",
+      "sha256": "81a7a6500db1d6e4f50596bca3e0765496ba629d37dd181ca3ab0b225b710546"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/cxr.sld": {
+      "destination": "LispKitLibraries/scheme/cxr.sld",
+      "sha256": "3f3ecf4cef52f34bf70df46b16bf964761cbb198eb622e77aaabd7ef714a01ea"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/division.sld": {
+      "destination": "LispKitLibraries/scheme/division.sld",
+      "sha256": "156548d30b3027d2b60c7917c4e520da8ea9911e882a4a8c616ae0b3a089a387"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/eval.sld": {
+      "destination": "LispKitLibraries/scheme/eval.sld",
+      "sha256": "e127a99aff7d155e3add39bd404f160ecd83203c6cdc58c0f34c02d194a737ab"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/file.sld": {
+      "destination": "LispKitLibraries/scheme/file.sld",
+      "sha256": "cdc6e6b3ed20e745fb77d14af289e442fe0889f05b3c0e27fe99afa3a64c4e5f"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/fixnum.sld": {
+      "destination": "LispKitLibraries/scheme/fixnum.sld",
+      "sha256": "45899afa96b1828dad1d242db8651a15f013b05d2849d22c1f8fb8e40f1c3395"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/flonum.sld": {
+      "destination": "LispKitLibraries/scheme/flonum.sld",
+      "sha256": "7351e4e540572098031936e9b252b1cdfafea9b17d4dd2fdac8878e6f11efeff"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/generator.sld": {
+      "destination": "LispKitLibraries/scheme/generator.sld",
+      "sha256": "09b7e379e70aa456b6b0d44fe2349f49bd3c219ea7ccb51c6523eb47b738435b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/hash-table.sld": {
+      "destination": "LispKitLibraries/scheme/hash-table.sld",
+      "sha256": "d02f206606b6e1cabe8f17d59048593f88c7d90406e41622d2fdb9c1ffc20276"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/ideque.sld": {
+      "destination": "LispKitLibraries/scheme/ideque.sld",
+      "sha256": "f33f52088759c00899d17d4808898fbabed1fa8eecaeb923511f47b542d3d7f0"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/inexact.sld": {
+      "destination": "LispKitLibraries/scheme/inexact.sld",
+      "sha256": "0b88efc254e68c1f4014f8ac4f6c41f4a670c3692a6282ab94a7dee847ce6356"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/lazy.sld": {
+      "destination": "LispKitLibraries/scheme/lazy.sld",
+      "sha256": "365eadbad5f8729fe3a75c29ad716f85a664ee930f0942ea773ee25347a44172"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/list.sld": {
+      "destination": "LispKitLibraries/scheme/list.sld",
+      "sha256": "5e7675ad0abe4cb9f0cbfc30765de3047d41edc535ea475b75991e5d9293a3a3"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/load.sld": {
+      "destination": "LispKitLibraries/scheme/load.sld",
+      "sha256": "3d923227ffab10e9985e6663fa3c27150f494998db9847f71783dde906db2ee1"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/mapping.sld": {
+      "destination": "LispKitLibraries/scheme/mapping.sld",
+      "sha256": "ff003bdfdfbd90dcc34b2909a58cd37d3bbeabd7fcdb820a77ac9ccad6fabc9b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/process-context.sld": {
+      "destination": "LispKitLibraries/scheme/process-context.sld",
+      "sha256": "530300eb57436159196b4d95ba5d2c5f6ad463202bfcaac510fe18482b64d42a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/r5rs-syntax.sld": {
+      "destination": "LispKitLibraries/scheme/r5rs-syntax.sld",
+      "sha256": "91e3a24d0b3cf2a28685d2f226023e8b1710c2b63e046a206ee7c98b83e6a915"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/r5rs.sld": {
+      "destination": "LispKitLibraries/scheme/r5rs.sld",
+      "sha256": "4aee3cc77215843b839d5e4d879fb86b26633383f5aa561bdf29a5585af93fce"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/read.sld": {
+      "destination": "LispKitLibraries/scheme/read.sld",
+      "sha256": "eb78af6000c2b9422e92ec4cd572f75069634dbb67e82880eb1f980917e3cd51"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/red.sld": {
+      "destination": "LispKitLibraries/scheme/red.sld",
+      "sha256": "9468cad443291fbcc4d3c3c061bea78e93f4e07b5fa8210e676fdae6e3ad9f36"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/repl.sld": {
+      "destination": "LispKitLibraries/scheme/repl.sld",
+      "sha256": "2341084dec8cf4e162421c28a861eff6816fa08dec891f0cdff137eec316485c"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/rlist.sld": {
+      "destination": "LispKitLibraries/scheme/rlist.sld",
+      "sha256": "89e56868666fd4138731df2e6230e9a879810d58636ae63bd7af0882dc7ea56d"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/set.sld": {
+      "destination": "LispKitLibraries/scheme/set.sld",
+      "sha256": "37973eed31b253f435a01fc3ae243ff3dc050b3209b85930046379b67ea1747e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/sort.sld": {
+      "destination": "LispKitLibraries/scheme/sort.sld",
+      "sha256": "a61572ec78a8bb853fa5625034d5f51681d63e46bc858251b3350744eb9ef512"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/stream.sld": {
+      "destination": "LispKitLibraries/scheme/stream.sld",
+      "sha256": "67619ef586b08f0f3df69e9553666dd555fd381734c32b3f4046f2c717d289da"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/text.sld": {
+      "destination": "LispKitLibraries/scheme/text.sld",
+      "sha256": "3cd83b30b9354b1f0981a7fb81dfb918c9a22323ca289c3e4c210f740cf6f4f7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/time.sld": {
+      "destination": "LispKitLibraries/scheme/time.sld",
+      "sha256": "8db17802a02493cbb0d602f7a24a41ea6e2fe68417800f2102aa8cd459e6705b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/vector.sld": {
+      "destination": "LispKitLibraries/scheme/vector.sld",
+      "sha256": "1929c74ab9f99815cff4cdd63b3ae5784eec11bf98c04a9e42c4839292e62feb"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/scheme/write.sld": {
+      "destination": "LispKitLibraries/scheme/write.sld",
+      "sha256": "f1b8cd0925ae77ffc8372f5e64f201b25d658f670b33504a3c97a030e31e4095"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/1.sld": {
+      "destination": "LispKitLibraries/srfi/1.sld",
+      "sha256": "58f9c10a99d66d7473f2d946cbd631308449631a7671b4098780c8370017b6a4"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/101.sld": {
+      "destination": "LispKitLibraries/srfi/101.sld",
+      "sha256": "6f4bc07b62e8e3a7170ca9c106f80cac64267b72ab56f1aa8507137fe384d827"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/102.sld": {
+      "destination": "LispKitLibraries/srfi/102.sld",
+      "sha256": "cac5268bebc0821db235e0aaba879e260b1d1ef04791e48017b3b919127bb3a2"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/11.sld": {
+      "destination": "LispKitLibraries/srfi/11.sld",
+      "sha256": "567008098277a3a735891f5afa589d4907a6cecbe704aed4cb44a78e078a6701"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/111.sld": {
+      "destination": "LispKitLibraries/srfi/111.sld",
+      "sha256": "4c3e671342a3796eb96aaf960e6a5300f5d47900241ae79a00d01d99cd75cc06"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/112.sld": {
+      "destination": "LispKitLibraries/srfi/112.sld",
+      "sha256": "0a98e29ef5e61d3596a94f01ea0529aaf0840ec1ccf0b0d39d025830e4e69e3a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/113.sld": {
+      "destination": "LispKitLibraries/srfi/113.sld",
+      "sha256": "0f69c6812b187a2f085685bd4fe15411914fcb3d88347da29b949fa96d284d6a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/118.sld": {
+      "destination": "LispKitLibraries/srfi/118.sld",
+      "sha256": "ce305fa5a9d8ac517d572652c1c0f6939fc834b8e48b91fd6c1a2cb08fb1fbb1"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/121.sld": {
+      "destination": "LispKitLibraries/srfi/121.sld",
+      "sha256": "3dcde17088d15ccb82674100558c81aa2dcf478de7741ed78d794d5f123ef598"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/125.sld": {
+      "destination": "LispKitLibraries/srfi/125.sld",
+      "sha256": "35671337f6a90915a9bd7e89e5ab8089de28c752290633206bea4d2b85ac29ba"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/128.sld": {
+      "destination": "LispKitLibraries/srfi/128.sld",
+      "sha256": "dc7a12659b3c72d35b45951bd03aa48bfc8b4299c7d78937724d767a3b7e4366"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/129.sld": {
+      "destination": "LispKitLibraries/srfi/129.sld",
+      "sha256": "8e6f311d16525a3fb97aebecfab53752eb6cfea70e03bfc585091c598fe4cf04"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/131.sld": {
+      "destination": "LispKitLibraries/srfi/131.sld",
+      "sha256": "e5e5443deb58ef25a4e4cd47a89933df6e2cfb7a873dd558c44d625fac3c93b7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/132.sld": {
+      "destination": "LispKitLibraries/srfi/132.sld",
+      "sha256": "6c966c8d11239966182aaffcd79645d0b4cd5a89e2d214a106be9cf87f597bfc"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/133.sld": {
+      "destination": "LispKitLibraries/srfi/133.sld",
+      "sha256": "a0ae234af51ed92a62ee61ea7ceab5ebe406f0d621b4e073ba8cfed9271e8517"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/134.sld": {
+      "destination": "LispKitLibraries/srfi/134.sld",
+      "sha256": "c047e46761d32c4d282ac45cacf0c9b66c01ecb97aa9f90270bc059eda4f612f"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/135/kernel0.sld": {
+      "destination": "LispKitLibraries/srfi/135/kernel0.sld",
+      "sha256": "f1cf76463d0609daed648dbbe6613c8eb3117beae28b591b9742b3f14cb25b3e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/135.sld": {
+      "destination": "LispKitLibraries/srfi/135.sld",
+      "sha256": "5ff6d3b5714e23a6e47e84d264db63230dc97145acf9ef5680d980ee3b6a064e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/137.sld": {
+      "destination": "LispKitLibraries/srfi/137.sld",
+      "sha256": "80afbabdd801134738ae7497003c5371dcc621d4d568e1852c64681bbf720f40"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/14/ascii.sld": {
+      "destination": "LispKitLibraries/srfi/14/ascii.sld",
+      "sha256": "c066c927d0430ac1995398fe0931bb331ebc2cd0cf9ac8f84582b949867e3885"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/14.sld": {
+      "destination": "LispKitLibraries/srfi/14.sld",
+      "sha256": "265651f9baf4e3cd566a1418adc8e377f2d51e856d747c351da99858d36e50fd"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/141.sld": {
+      "destination": "LispKitLibraries/srfi/141.sld",
+      "sha256": "545d79f8351195d9dd1135c560405a95c0d377d5c6e16753a99dbf2c804fca80"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/142.sld": {
+      "destination": "LispKitLibraries/srfi/142.sld",
+      "sha256": "d85835617fcdf8dcbf7b88385609c6bff669585748f19c123a22eca50988ff8d"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/143.sld": {
+      "destination": "LispKitLibraries/srfi/143.sld",
+      "sha256": "089e7bf19d0202534b6daf9c9c7ca62d4976f70a56057ff06a5c5eeb0c7db010"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/144.sld": {
+      "destination": "LispKitLibraries/srfi/144.sld",
+      "sha256": "ea9ed4cc197cee4c940205cce6b92a3c1c6dd50fe9670c6196be1ceff14fafda"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/145.sld": {
+      "destination": "LispKitLibraries/srfi/145.sld",
+      "sha256": "9cf17a9c6a764fad3dd5346b75a7264738144415942d4d6b6e1846c4366ba5eb"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/146/rbtree.sld": {
+      "destination": "LispKitLibraries/srfi/146/rbtree.sld",
+      "sha256": "61336c8965a9932f11f1b4a9b912d4c9b3e49f448c91e6cc1f31e67dda6e27ea"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/146.sld": {
+      "destination": "LispKitLibraries/srfi/146.sld",
+      "sha256": "edb6910caaabc3605d3a63b9d960fbf0cc6ca55d8e42b5532953b8a9246e61ca"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/149.sld": {
+      "destination": "LispKitLibraries/srfi/149.sld",
+      "sha256": "d06f96d68d96369390d2d61f95f6231aab8d6b14f935a9639487968b7a683fe5"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/151.sld": {
+      "destination": "LispKitLibraries/srfi/151.sld",
+      "sha256": "f15e0e3f23bc2ab101f4444159ce33125639d6e81e31d9d697c4469515165021"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/152.sld": {
+      "destination": "LispKitLibraries/srfi/152.sld",
+      "sha256": "3cafdad5e88f4a2a251c5560fb26bb3af6711a2cb2c34338527d5075e351db24"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/154.sld": {
+      "destination": "LispKitLibraries/srfi/154.sld",
+      "sha256": "9638f4fb4008a4d5632bf5f321aca1d691f3fe9b7f5fbe231c2c86c4bc080588"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/155.sld": {
+      "destination": "LispKitLibraries/srfi/155.sld",
+      "sha256": "7ac1b9fa9d74e8e6b1b0525e152c28a0f02aa804f874f1caa9fc03f99ad03689"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/158.sld": {
+      "destination": "LispKitLibraries/srfi/158.sld",
+      "sha256": "5247002d392b519e18aa942fb6be064e5f7dcd413c0c608e257ddbefc7fc7875"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/16.sld": {
+      "destination": "LispKitLibraries/srfi/16.sld",
+      "sha256": "aba735cdfc0de122cf092ec4549c01e7c4b90ba0592e18de3348dcdc29f4518a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/161.sld": {
+      "destination": "LispKitLibraries/srfi/161.sld",
+      "sha256": "9630b3d831225637427f619a600f23d301464801da4028c09528e87cfb0ec6af"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/162.sld": {
+      "destination": "LispKitLibraries/srfi/162.sld",
+      "sha256": "50b81e2758ca8725f3377cd5b4ba4b45869f341a3d9263c1c778b83b6483cac6"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/165.sld": {
+      "destination": "LispKitLibraries/srfi/165.sld",
+      "sha256": "bccd2d08592bfd0255b47d71c776cd1cc63281d4ee70f1bc6c1147ac3ad6319c"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/166/base.sld": {
+      "destination": "LispKitLibraries/srfi/166/base.sld",
+      "sha256": "302855d7d285847d2bac7e33b28622111c4037cfe78d50de05904f87bd7f5e28"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/166/color.sld": {
+      "destination": "LispKitLibraries/srfi/166/color.sld",
+      "sha256": "30458cfe8032c9d3a0d395d513c7b2627fe9079befc2164766b959665b3300e0"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/166/columnar.sld": {
+      "destination": "LispKitLibraries/srfi/166/columnar.sld",
+      "sha256": "91e9385bbc8c8cafaafa9a9028fbba84d392a9c9503f91ab8711b818a902ca0b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/166/pretty.sld": {
+      "destination": "LispKitLibraries/srfi/166/pretty.sld",
+      "sha256": "0a0be7e62071e4916cc451992aa39b74f16bcc80d737b0e496b422fbdb555b2e"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/166/unicode.sld": {
+      "destination": "LispKitLibraries/srfi/166/unicode.sld",
+      "sha256": "a43b4a1aa020be42bc8746150cce8d4827b4b399a3b697e391fb69bd2b935483"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/166.sld": {
+      "destination": "LispKitLibraries/srfi/166.sld",
+      "sha256": "006e79f9d26162283de8ec606a37aec77da74facb9be7dfcbf9a5e0f2825bf48"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/167/engine.sld": {
+      "destination": "LispKitLibraries/srfi/167/engine.sld",
+      "sha256": "e9a17709254afc5df98a98cf8e6272e0da845579619a27ef7bf4887d7b44bede"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/167/memory.sld": {
+      "destination": "LispKitLibraries/srfi/167/memory.sld",
+      "sha256": "ae0017aa2edb5258568e58dce868b2c2e8d96503f5ede295a8de43c0cdfb36d3"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/167/pack.sld": {
+      "destination": "LispKitLibraries/srfi/167/pack.sld",
+      "sha256": "9c52b7268022bde851d03884af86cc17ac161bc1860e1c1be13b0b9a75ec86b7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/17.sld": {
+      "destination": "LispKitLibraries/srfi/17.sld",
+      "sha256": "2d4730ca37cf698eef44a16819f367aa982f20ac4b693cff248e4347579641b7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/173.sld": {
+      "destination": "LispKitLibraries/srfi/173.sld",
+      "sha256": "f166341a417d3426ef30b0b50e0096d40af6fb78e222606f79054b903716ed14"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/174.sld": {
+      "destination": "LispKitLibraries/srfi/174.sld",
+      "sha256": "46ed2bc2ef15e9b8cbf835dd239da0ab8c873c39fa5bd40ce52f2483d9662ab9"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/175.sld": {
+      "destination": "LispKitLibraries/srfi/175.sld",
+      "sha256": "19c04f0503bbf18b1338f9b2ab57da79abdfc3ebafd8bbca27faa2c25ace52d9"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/177.sld": {
+      "destination": "LispKitLibraries/srfi/177.sld",
+      "sha256": "d5d0e45f61c2b2bed77635233b364192d78a1dce798b2fb5757c24772fb3e560"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/18.sld": {
+      "destination": "LispKitLibraries/srfi/18.sld",
+      "sha256": "f40965223a2d833045627a6d8d0c6bd5ec93616a5b5e668bf22f3747d1154451"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/180.sld": {
+      "destination": "LispKitLibraries/srfi/180.sld",
+      "sha256": "9eef9b34ec832b9d247f565b7e70ddeb336fbfe914ea1a8e37174d4d517cf1b6"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/189.sld": {
+      "destination": "LispKitLibraries/srfi/189.sld",
+      "sha256": "e336d3e8b76055efd7e997d7424f32f0ad1906df799edc949b7d2f77cdbc9117"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/19.sld": {
+      "destination": "LispKitLibraries/srfi/19.sld",
+      "sha256": "7f0f653d92e87e35c5289455f11b702895f1ad1c7b8b7638d7b5c34481ce373f"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/194.sld": {
+      "destination": "LispKitLibraries/srfi/194.sld",
+      "sha256": "8aab7bb43ad2c7aeb0fe6baffb818d57c878d0af84528100a0c898c9a3b85501"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/195.sld": {
+      "destination": "LispKitLibraries/srfi/195.sld",
+      "sha256": "2bd6e8bacd7b591959571d186a49e53f1d27c19baf772462dfeb68fe662c7f10"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/196.sld": {
+      "destination": "LispKitLibraries/srfi/196.sld",
+      "sha256": "054788070a4dd315fe67997f1d11595dfc3b53953c6a661369767f4dea7a6739"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/2.sld": {
+      "destination": "LispKitLibraries/srfi/2.sld",
+      "sha256": "2122c606495aa6cbd249a410836cf082de9714344d4141ebb123d15bb5173e28"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/204.sld": {
+      "destination": "LispKitLibraries/srfi/204.sld",
+      "sha256": "6530a52d50744b70a1e327249fda225e7b29b49dceb780d433acf539d825dc9a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/208.sld": {
+      "destination": "LispKitLibraries/srfi/208.sld",
+      "sha256": "0f1292911171e7d7d01cc3d4dd9330c99249d1f8aa02b771c87fabbfdb0a0553"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/209.sld": {
+      "destination": "LispKitLibraries/srfi/209.sld",
+      "sha256": "8606cc87fae20f8fa073b6e150e554d36aabbb787c7e6c072a72514cb81562a7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/210.sld": {
+      "destination": "LispKitLibraries/srfi/210.sld",
+      "sha256": "c35bb74af93f6ab2755fd23bf1185b3d9a33a17fbc48e182da9f2d09009ff735"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/214.sld": {
+      "destination": "LispKitLibraries/srfi/214.sld",
+      "sha256": "fc3fbd48b5603025e7d71d52f8e44e4f73190c9d5e90a3d2bd7d02111bde3207"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/215.sld": {
+      "destination": "LispKitLibraries/srfi/215.sld",
+      "sha256": "27869c0b392c45b41756b21494df22a9a813211fa2dc9170172552b9db6837fe"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/216.sld": {
+      "destination": "LispKitLibraries/srfi/216.sld",
+      "sha256": "5411d3cb581dc1016b9f38297c62f3e2a2c7c565cb64b595473824bbc4ddbe82"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/217.sld": {
+      "destination": "LispKitLibraries/srfi/217.sld",
+      "sha256": "2407f764f3b1c9468e2390adf956baf401247ba1efcc07cd42cc1fa11684de6a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/219.sld": {
+      "destination": "LispKitLibraries/srfi/219.sld",
+      "sha256": "fb7391de29ec76e0b02765ca628f245dd3d6531c7daa20c50753f29673b5f8a5"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/221.sld": {
+      "destination": "LispKitLibraries/srfi/221.sld",
+      "sha256": "43beed532a0813eaac37065b59e5ab49c2b011fd78b5469ced1e99226be584ce"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/222.sld": {
+      "destination": "LispKitLibraries/srfi/222.sld",
+      "sha256": "b44926ce114fd9b383dfa43847fc935b7932a8db94f436132ab53651641a87e1"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/223.sld": {
+      "destination": "LispKitLibraries/srfi/223.sld",
+      "sha256": "dddbc018d501c111c71758d52286b7fedf1313631b0d39921a3a118f36875302"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/224.sld": {
+      "destination": "LispKitLibraries/srfi/224.sld",
+      "sha256": "e705c2cdebadc25dd2c034b537749036d02b6cfe70657099350cce8514929dd7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/227.sld": {
+      "destination": "LispKitLibraries/srfi/227.sld",
+      "sha256": "710e74978dca23f353de3fce9b85ce3a9bebb53f60928fbf3f3064addc6d2f5a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/228.sld": {
+      "destination": "LispKitLibraries/srfi/228.sld",
+      "sha256": "2689f35e6cfd77c9bf916561e87ed5a76220e039845c94be57de8fa8211461f4"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/229.sld": {
+      "destination": "LispKitLibraries/srfi/229.sld",
+      "sha256": "ea7fa21dc7f276cf89317141213ef1c292824f0481d843f49d3337ccb7ab8cf9"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/23.sld": {
+      "destination": "LispKitLibraries/srfi/23.sld",
+      "sha256": "7e48ad589a9e8cff984248028b250d9cd5ad0d79c9a17a7e7856dec1c1e1b4e1"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/230.sld": {
+      "destination": "LispKitLibraries/srfi/230.sld",
+      "sha256": "abcf4b71e45b328904422e099e3f7e40ce9387355aa205716325bf4cdd17c1c1"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/232.sld": {
+      "destination": "LispKitLibraries/srfi/232.sld",
+      "sha256": "c8375c1b86b7a06cbcdcad16bb2df7d859f5671ae216dfa2bb59f276f0a6d918"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/233.sld": {
+      "destination": "LispKitLibraries/srfi/233.sld",
+      "sha256": "cb70d6b6ba5e67fd556661afe556b786ce7cbf437278649fd0a8ebb1d20af3a4"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/235.sld": {
+      "destination": "LispKitLibraries/srfi/235.sld",
+      "sha256": "9197a7c59be1b215dae4c4ee35267685569c705cb6af0af3421b6cf39827eda3"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/236.sld": {
+      "destination": "LispKitLibraries/srfi/236.sld",
+      "sha256": "5d14cabcdab82a6535f5874606527124bc79b0a89ead0763809d56fc042c16c7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/239.sld": {
+      "destination": "LispKitLibraries/srfi/239.sld",
+      "sha256": "affbaf6f7b713225593e97875c573da791ba9195e07488407a9351298c7e368f"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/258.sld": {
+      "destination": "LispKitLibraries/srfi/258.sld",
+      "sha256": "f0438f22d6d49181cd28d218e96ddc96464437a9dbade08540ae3fcc29a3db39"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/26.sld": {
+      "destination": "LispKitLibraries/srfi/26.sld",
+      "sha256": "e54ee3c29b1667c0122ec05630fdd8d91ab6cf2e6a08905eea983a3ab8d038ca"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/27.sld": {
+      "destination": "LispKitLibraries/srfi/27.sld",
+      "sha256": "d6d738f81ff638a36e05f46a4c4d5b85ab8eb3fea067b33e0c36ac9186dbf3d2"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/28.sld": {
+      "destination": "LispKitLibraries/srfi/28.sld",
+      "sha256": "7de09e0db80497706d2be1c9b6f14b03008f989c2c324940d9c57a94a0cf60e6"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/31.sld": {
+      "destination": "LispKitLibraries/srfi/31.sld",
+      "sha256": "71341df703734a151fe358d2dd3bc95ccdeec0ca1aebe4019d6725bc3142a964"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/33.sld": {
+      "destination": "LispKitLibraries/srfi/33.sld",
+      "sha256": "3afd9eacafd93bc7ee39b1971ea75deb4ce655dae48c26d6b435e4be9d226c4a"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/34.sld": {
+      "destination": "LispKitLibraries/srfi/34.sld",
+      "sha256": "2cf9ec3711b50a9827a26c172611967e850f1bd503094de6a64cb804d315385d"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/35.sld": {
+      "destination": "LispKitLibraries/srfi/35.sld",
+      "sha256": "16fce5c94376c7522d8391cec68abeb3ead69cf5edab38de636a635fc4e2deaa"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/39.sld": {
+      "destination": "LispKitLibraries/srfi/39.sld",
+      "sha256": "107fc7d35f917c4081454bceb92e7a1d3f1ead090bebd84fcf93107c0c6423f1"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/41/derived.sld": {
+      "destination": "LispKitLibraries/srfi/41/derived.sld",
+      "sha256": "eed51c27c9b7df91339fffb89dec971af38a1bb70ddc5f10e821b7df67155664"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/41/primitive.sld": {
+      "destination": "LispKitLibraries/srfi/41/primitive.sld",
+      "sha256": "a7a3d8601f2a66c848bce29e068261beb083630eb2a32bd510768e3fef154f53"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/41.sld": {
+      "destination": "LispKitLibraries/srfi/41.sld",
+      "sha256": "b017792e20b409334577d532ba5ca1824d8ce995c4e2472663e9c14b98989611"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/46.sld": {
+      "destination": "LispKitLibraries/srfi/46.sld",
+      "sha256": "a42c6f4cdc1edadb1adc2a6f455d37ce9c2ffa3b10d04f598a58eb658b57f83b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/48.sld": {
+      "destination": "LispKitLibraries/srfi/48.sld",
+      "sha256": "11d7df127a0d29a6083fefca959e1221cb6e05f5f9c509a7ba64175dc285f619"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/51.sld": {
+      "destination": "LispKitLibraries/srfi/51.sld",
+      "sha256": "018d1c2c2ef63e7970f958ffc74e9f2a1ccb56245865918fb5fd9cdbd9627ebf"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/54.sld": {
+      "destination": "LispKitLibraries/srfi/54.sld",
+      "sha256": "8773c56c504e126c331e8e22fe59ccd4ca054af778f4748b4c693a1114125b38"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/55.sld": {
+      "destination": "LispKitLibraries/srfi/55.sld",
+      "sha256": "e90eb13198916c2901628a9fe46facd3a05fa471c63b4d097ef0ad2cb9463d76"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/6.sld": {
+      "destination": "LispKitLibraries/srfi/6.sld",
+      "sha256": "fe1c6d858972e9285d21a03d425498f0a34cb7cd15f64c693a4f4b6098614feb"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/63.sld": {
+      "destination": "LispKitLibraries/srfi/63.sld",
+      "sha256": "548d2fb121d6ee1cd18cbab131f3ac67770a81d818dd7f5ce9ad83dacb578971"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/64.sld": {
+      "destination": "LispKitLibraries/srfi/64.sld",
+      "sha256": "afb99167278a29fc0da120717c19688f8ae5b24d19e19eea2d86dcfa5af21ee9"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/69/internal.sld": {
+      "destination": "LispKitLibraries/srfi/69/internal.sld",
+      "sha256": "3c9a6894837e318a7b7e4bd7eb35b63754731d5238bb444e9c04df6d136b962b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/69.sld": {
+      "destination": "LispKitLibraries/srfi/69.sld",
+      "sha256": "d095f5e319f6f765558491f05fa75163a4b4aeda3f867b12e88a22f0f3573dff"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/8.sld": {
+      "destination": "LispKitLibraries/srfi/8.sld",
+      "sha256": "4adcf33976cbbca3f1f77f82c39883eaacbf1e0770a27a81099d05875da73206"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/87.sld": {
+      "destination": "LispKitLibraries/srfi/87.sld",
+      "sha256": "02fa36947208e3be34e57601a6765d100d812be62803ba7e0fbeabbf2750701b"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/9.sld": {
+      "destination": "LispKitLibraries/srfi/9.sld",
+      "sha256": "10dff92884b01779cdd5d46990257c240261a1360c8dda32eac5d9455099efa7"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/95.sld": {
+      "destination": "LispKitLibraries/srfi/95.sld",
+      "sha256": "47ba47fe9c0ee407cd35a3d60f268d74daeb7b7470303c6ac902fa473f638a71"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/98.sld": {
+      "destination": "LispKitLibraries/srfi/98.sld",
+      "sha256": "b120f1abd4a123c714b3290d577789269daec0fa83d86288579255f5cee91f23"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/srfi/sicp.sld": {
+      "destination": "LispKitLibraries/srfi/sicp.sld",
+      "sha256": "909f724e9fc47d17abb72031bd389dc58051ff0e92d02e14af280e12a508241c"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/third-party/adapton/memoization.sld": {
+      "destination": "LispKitLibraries/third-party/adapton/memoization.sld",
+      "sha256": "d334749791f1da857de6fdc72c75fa17dcc69987bfb15ea657ab3d4dd23f95bf"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/third-party/adapton/micro.sld": {
+      "destination": "LispKitLibraries/third-party/adapton/micro.sld",
+      "sha256": "0eb5a0f511ef1ad55e1b5cbc39016821109fc9feb66748b1a9c17bf086d08d08"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/third-party/adapton/mini.sld": {
+      "destination": "LispKitLibraries/third-party/adapton/mini.sld",
+      "sha256": "b92a1b08d2a7160426f4cec9d8eefec0facd13f87d17c05a4e3b01a182e883de"
+    },
+    ".build/checkouts/swift-lispkit/Sources/LispKit/Resources/Libraries/third-party/adapton/set.sld": {
+      "destination": "LispKitLibraries/third-party/adapton/set.sld",
+      "sha256": "d141992ce934a837bfdf17e454f33a08f7847c884db93e9be81b83ba8f1e1eed"
+    },
+    "Info.plist": {
+      "destination": "Info.plist",
+      "sha256": "bb0b2acdee878b3f1b44ef64b997062696fffce93a5e395eedddf2c9c156674d"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/package.json": {
+      "destination": "companion/package.json",
+      "sha256": "828a04773af65a817205440492d8df333e07df409d02c9af60c262b9bdea2b00"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/README.md": {
+      "destination": "companion/README.md",
+      "sha256": "9a205f2ff722d3deb42aee509fac5d825860a1cc518131f6ec77baa42994a6b4"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/actions.js": {
+      "destination": "companion/out/src/actions.js",
+      "sha256": "4bb3b17e896bcea52f8f98fd24ba0bef14ae9d88be18b9826ec1a5e5a5f9060b"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/automaticCarrier.js": {
+      "destination": "companion/out/src/automaticCarrier.js",
+      "sha256": "5510e884dd0dd398c3b688dd8e4969683501eaae69373b901c387d5f64f5f2f9"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/carrier.js": {
+      "destination": "companion/out/src/carrier.js",
+      "sha256": "d4fecab04072ea0759fb6d5924af2ee9150d1ee0aa651b9636859fcfb1f2e6cf"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/coordinator.js": {
+      "destination": "companion/out/src/coordinator.js",
+      "sha256": "07eaad99e1fcadc56c5f323e023aad38832291d043db79626b223176d9a2d4ea"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/dispatch.js": {
+      "destination": "companion/out/src/dispatch.js",
+      "sha256": "09a871214e2aecf89092f27d20b9a27ee0f35089e25c18ec1a7b84cc47763a14"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/editorActivation.js": {
+      "destination": "companion/out/src/editorActivation.js",
+      "sha256": "8e5fdf226cdd0dab09fcdb5e58169f1fa7b676e4d8b522c58f56f1356777333d"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/extension.js": {
+      "destination": "companion/out/src/extension.js",
+      "sha256": "08e448f60b8dad8f30c30d9f03a4ca58a6d0b7180f12ed9114b9d5b9e1d3fffa"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/focusPointer.js": {
+      "destination": "companion/out/src/focusPointer.js",
+      "sha256": "2b6daf88abe7f99c36f13872f95e8a74dbd0e84fd3e99c6377d1a8ac6b877bc5"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/parts.js": {
+      "destination": "companion/out/src/parts.js",
+      "sha256": "0c91cddacc63b93792856a35252facbebb0f6cc47f112febf1bdcaada07c32c6"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/paths.js": {
+      "destination": "companion/out/src/paths.js",
+      "sha256": "8d7b8ed38f0426ec2564cd1cd1433c29cbf0e6654a6417a3afec36ebd881628d"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/peerEnv.js": {
+      "destination": "companion/out/src/peerEnv.js",
+      "sha256": "034c22898ba48cdff07f8ecaab8e959fcb53fcc5ecb3de22d30ac4eac9cacbaa"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/pointer.js": {
+      "destination": "companion/out/src/pointer.js",
+      "sha256": "c39cb80bf6dc75db155660677b60ff286439f9fa369867774425ad3524fdbdb7"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/protocol.js": {
+      "destination": "companion/out/src/protocol.js",
+      "sha256": "2931ef7020f0bc1a9471e1e0573ebf5164fe405c2038e121fc5be21301e5b034"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/registry.js": {
+      "destination": "companion/out/src/registry.js",
+      "sha256": "6c492c42a3e2365df916d41526052313da87fbb07171a0fe08bda3d86501e5a8"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/server.js": {
+      "destination": "companion/out/src/server.js",
+      "sha256": "ddbc5f0b6a94469effdc1b8f435bf7b7f24c7e0d49253ea321b50c273637c754"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/sourceBinding.js": {
+      "destination": "companion/out/src/sourceBinding.js",
+      "sha256": "2fedfcbcc4937faa0d62ca474698e021315f22fdf3877e37ab0a22be791e9000"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/sweep.js": {
+      "destination": "companion/out/src/sweep.js",
+      "sha256": "33bdc9c6ac1e49fb00fc2ffcf1e50745513472a1093d58e0402ccd78a294927e"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/tabKind.js": {
+      "destination": "companion/out/src/tabKind.js",
+      "sha256": "7d198308ab56b5aa25edf6fc791718b708baafeac7923ffb95e4c197859cd975"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/visualjj.js": {
+      "destination": "companion/out/src/visualjj.js",
+      "sha256": "d71d4a5e39d3be62414d77bc41359a6d6687de6a454277494f22812bcc71f113"
+    },
+    "/tmp/modaliser-k141-companion-reviewed/out/src/visualjjAdapter.js": {
+      "destination": "companion/out/src/visualjjAdapter.js",
+      "sha256": "8ba2ba33242afeee982180b0547cceaceaf09a1490710980f6d8cf1e6dcef034"
+    }
+  },
+  "archive": "/tmp/modaliser-k141-current.tgz",
+  "archiveSHA256": "df48ec1efc258bf3fe8f2a0e3a5ce7da56924349d88d06fda41a8a96a4ebd61c",
+  "binary": "/tmp/modaliser-k141-final/Modaliser",
+  "binarySHA256": "bd8b30c7a582447cfd7f29175e9a750667fb55ee96ef0675cc84173cd05eea78"
+}
