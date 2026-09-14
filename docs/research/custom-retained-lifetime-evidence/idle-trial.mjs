@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { writeFileSync } from 'node:fs';
+import { control, snapshot } from './control.mjs';
+import { until } from './ui.mjs';
+const before = snapshot();
+assert(before.ready && before.retained === 0);
+await control('dispose');
+await until(() => !snapshot().watching && !snapshot().bindingRunning, 'idle source teardown');
+const after = snapshot();
+assert.equal(after.feedback, null);
+assert.equal(after.originWanted, false);
+writeFileSync(new URL('candidate-idle.json', import.meta.url), JSON.stringify({ before, after }, null, 2) + '\n');
+console.log({ retained: after.retained, watching: after.watching, feedback: after.feedback });

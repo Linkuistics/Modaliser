@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
+import { run } from './drive.mjs';
+import { snapshot, pause } from './control.mjs';
+import { until } from './ui.mjs';
+const old = snapshot();
+assert.equal(old.retained, 0);
+assert.equal(old.bindingRunning, false);
+const marker = '/tmp/k148-stopped-' + randomUUID();
+run('file', 'exec', `pkill -x Modaliser && while pgrep -x Modaliser >/dev/null; do sleep 0.05; done && touch ${marker}`, '--detach', '--timeout', '5');
+await until(() => { try { run('file', 'download', marker, marker); return true; } catch { return false; } }, 'old process stopped');
+run('file', 'upload', '/tmp/modaliser-k148-final/Modaliser', '/Applications/Modaliser.app/Contents/MacOS/Modaliser');
+run('file', 'exec', 'chmod +x /Applications/Modaliser.app/Contents/MacOS/Modaliser && codesign --force --deep --sign - /Applications/Modaliser.app && rm -f /tmp/k141-command.json /tmp/k141-events.json && /Applications/Modaliser.app/Contents/MacOS/Modaliser > /tmp/k148-app.log 2>&1', '--detach', '--timeout', '5');
+await pause(1500);
+await until(() => { try { return snapshot().events.some(e => e.name === 'boot' && e.pid !== old.events[0].pid); } catch { return false; } }, 'new candidate boot');
+console.log('Candidate process booted; verify guest permission and explicit acquisition before the cohort.');

@@ -61,8 +61,12 @@ within the same read budget. An
 [explicit-retry experiment](../research/custom-native-selection-readiness.md)
 preserves same-peer acquisition after an early refusal and presents native text
 feedback without moving terminal focus. The refused row never becomes a
-selection; the user must select again after readiness. Complete lifecycle
-behavior, unavailable-origin feedback, wider binding and product limits remain prerequisites
+selection; the user must select again after readiness. A
+[disposed-cleanup experiment](../research/custom-native-disposed-cleanup.md)
+connects later editor-list requests to one bounded retirement attempt, displays
+native finishing feedback, and keeps an entered native call and its watchers
+retained after the peer retires. Complete source-owner lifetime and cancellation
+coverage, unavailable-origin feedback, wider binding and product limits remain prerequisites
 for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -202,16 +206,21 @@ Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold
 web content process can leave an otherwise issued notice blank. Readiness is
 not a promise that a later selection will succeed; that selection still repeats
-the existing live validation. A new listing clears the notice without executing
-the previously refused row.
+the existing live validation. A new listing clears a readiness notice without
+executing the previously refused row. If a cancelled operation still owns work,
+that listing requests cleanup and shows the fixed finishing notice instead.
 
 The notice needs an originating application/window lifetime even when source
 acquisition has already returned. The current candidate retains its one existing
 origin watcher after acquisition failure, without retaining a source worker,
 granting readiness or creating work for each row. A late selection from the
 still-open list can then report unavailability. Observed application departure,
-window change, different-source replacement and disposal clear feedback and
-retire the origin lease; native subscriptions remain until entered work returns.
+window change and different-source replacement clear feedback and retire the
+origin lease; native subscriptions remain until entered work returns. Idle
+disposal also clears it. Disposal with a retained selection keeps the existing
+origin lease solely to show "Editor selection is still finishing" and "Open the
+editor list to check again." Departure still clears that notice immediately;
+actual selection retirement clears it without granting readiness.
 Reacquisition replaces the old watcher only after old work returns. This is
 bounded current-origin state, with no timer that turns failure into success.
 The complete resource accounting and behavior of an abandoned listing remain
@@ -320,11 +329,11 @@ retirement and retirement waiting for admissible replacement form a cycle.
 The text composition reproduces and removes this cycle with one bounded retry
 entry, marking the retained invocation scheduled before releasing its mutex.
 A non-returning call or an unavailable completion channel can keep work parked.
-No timer, automatic retry
-loop or restart-continuation protocol substitutes for return. The real host's
-refusal feedback, transport observation limits and native integration remain
-design obligations. The experiment's messages and limits are not a production
-wire contract or native budget.
+No timer, automatic retry loop or restart-continuation protocol substitutes for
+return. Finishing feedback now has a native composition, while transport
+observation limits and the full native lifecycle matrix remain design obligations.
+The experiment's messages and limits are not a production wire contract or
+native budget.
 
 Disposal closes admission and cancels waiting work before requesting one bounded
 retirement attempt for any already parked invocation. The admission owner's
@@ -341,9 +350,19 @@ observation. A failed disposal attempt therefore retains cancelled work, even if
 the command subsequently returns, until a later explicit request observes its
 retirement. This is an availability limit, not eventual-cleanup assurance. The
 headless experiment verifies this boundary with the actual activation adapter,
-lost return/release replies and queued/entered native work. The complete image
-carrier still owes the lifecycle trigger for any further explicit cleanup,
-user-visible refusal, and native source teardown after all owned work returns.
+lost return/release replies and queued/entered native work.
+
+The composed image controller requests retirement from both the actual editor
+listing and a selected row, before disposal or readiness can refuse admission.
+Each request addresses only an already parked invocation; a running observation
+or native wait receives no extra queued drain. Listing creates no waiting
+selection and cannot replay the old navigation or native focus. The controlled
+navigation test parks after disposal, retries once while still held, and retires
+only on a later listing after actual command return. A separate held native-call
+test observes peer retirement first, keeps the controller's existing subscriptions
+until the focus closure returns, then removes them. This establishes those
+cleanup paths, not library-owner release, held source reads or replacement;
+those source-lifetime and remaining cancellation cases still need acceptance.
 
 ## Native observation and focus
 

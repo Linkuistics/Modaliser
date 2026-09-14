@@ -1,0 +1,179 @@
+{
+  "name": "final-hidden",
+  "initial": "hidden",
+  "arm": "candidate",
+  "started": "2026-09-14T10:58:12.562Z",
+  "ended": "2026-09-14T10:58:28.224Z",
+  "start": "final-hidden-start",
+  "before": "final-hidden-before",
+  "after": "final-hidden-after",
+  "terminalUnchanged": true,
+  "scrollBefore": 0,
+  "scrollAfter": 441,
+  "zoomBefore": "1",
+  "zoomAfter": "1",
+  "hostEvents": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu13ooh2-nd-p0fo.sock",
+      "seq": 7,
+      "time": 1789383503.433382
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu13ooh2-nd-p0fo.sock",
+      "seq": 8,
+      "time": 1789383504.620429,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 9,
+      "time": 1789383504.620504,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 10,
+      "time": 1789383504.6332998,
+      "token": 2
+    },
+    {
+      "beforeFocus": true,
+      "key": "999930a6-c27f-4da6-8a2a-826505b1e025",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 11,
+      "time": 1789383505.017329,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 71.6795833334345,
+          "reads": 869,
+          "result": "stale element: AXDOMIdentifier"
+        },
+        {
+          "elapsedMs": 125.57733333346732,
+          "reads": 1742,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 150.72637500020392,
+          "reads": 2108,
+          "result": "stale element: AXChildren"
+        },
+        {
+          "elapsedMs": 220.33412500013583,
+          "reads": 3603,
+          "result": "linked image web area: 0"
+        },
+        {
+          "elapsedMs": 302.5403333333543,
+          "reads": 5118,
+          "result": "resolved"
+        }
+      ],
+      "key": "999930a6-c27f-4da6-8a2a-826505b1e025",
+      "name": "image-observed",
+      "nodes": 453,
+      "outcome": "prepared",
+      "pid": 786,
+      "reads": 6635,
+      "seconds": 0.37529470833351297,
+      "seq": 12,
+      "time": 1789383505.017334,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 13,
+      "time": 1789383505.017348,
+      "token": 2
+    },
+    {
+      "name": "native-enter",
+      "seq": 14,
+      "time": 1789383505.01735,
+      "token": 2
+    },
+    {
+      "name": "native-return",
+      "seq": 15,
+      "time": 1789383505.017411,
+      "token": 2
+    },
+    {
+      "name": "native-returned",
+      "seq": 16,
+      "time": 1789383505.017539,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 17,
+      "time": 1789383505.025017,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 18,
+      "time": 1789383505.0250258,
+      "token": 2
+    },
+    {
+      "name": "result-returned",
+      "seq": 19,
+      "time": 1789383505.0251021,
+      "token": 2
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 52,
+      "name": "activation-enter",
+      "value": 2
+    },
+    {
+      "sequence": 53,
+      "name": "command-enter",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 54,
+      "name": "workbench-return",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 55,
+      "name": "command-return",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 56,
+      "name": "image-hook-enter",
+      "value": "999930a6-c27f-4da6-8a2a-826505b1e025"
+    },
+    {
+      "sequence": 57,
+      "name": "image-prepared",
+      "value": "999930a6-c27f-4da6-8a2a-826505b1e025"
+    },
+    {
+      "sequence": 58,
+      "name": "image-validated",
+      "value": "999930a6-c27f-4da6-8a2a-826505b1e025"
+    },
+    {
+      "sequence": 59,
+      "name": "image-hook-return",
+      "value": "999930a6-c27f-4da6-8a2a-826505b1e025"
+    },
+    {
+      "sequence": 60,
+      "name": "activation-return",
+      "value": 2
+    }
+  ]
+}

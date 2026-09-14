@@ -1,0 +1,61 @@
+{
+  "cleanup": {
+    "samples": 8,
+    "explicitDrains": 3,
+    "replayedEffects": 0
+  },
+  "nativeLifetime": {
+    "retainedAfterPeerReturn": true,
+    "extraDrainWhileRunning": false,
+    "noticeClearedOnDeparture": true
+  },
+  "keyboard": [
+    {
+      "name": "final-hidden",
+      "scroll": 441,
+      "zoom": "1",
+      "trustedImageSpaces": 2,
+      "preparationMs": 384.0482234954834,
+      "admissionToReturnMs": 404.67309951782227,
+      "nativeMs": 0.06103515625,
+      "reads": 6635,
+      "beforeFocus": true
+    },
+    {
+      "name": "final-selected",
+      "scroll": 441,
+      "zoom": "1",
+      "trustedImageSpaces": 2,
+      "preparationMs": 409.1320037841797,
+      "admissionToReturnMs": 421.80395126342773,
+      "nativeMs": 0.5857944488525391,
+      "reads": 4838,
+      "beforeFocus": true
+    }
+  ],
+  "idleDisposal": true,
+  "inheritedCounterexample": [
+    "listing did not schedule one drain",
+    "cleanup feedback absent",
+    "listing did not retire returned operation",
+    "watchers did not retire after all returns"
+  ],
+  "rejectedEvidenceMutations": [
+    "release while navigation held",
+    "missing finishing feedback",
+    "listing queues two drains",
+    "replayed navigation",
+    "peer return releases native call",
+    "teardown while native call held",
+    "departure leaves feedback",
+    "missing actual native return",
+    "untrusted image Space",
+    "image does not scroll",
+    "terminal receives selection input",
+    "changed image zoom",
+    "missing image hook return"
+  ],
+  "guestInputs": 3259,
+  "unchangedSchemeCacheFiles": 91,
+  "implementationStatus": "unshipped design experiment"
+}

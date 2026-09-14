@@ -1,6 +1,8 @@
-# custom-native-retained-lifetime-k148
+# custom-native-retained-lifetime-k148 — brief
 
 ## Goal
+This subtree retains the original charter below. Its children earn disposed cleanup through an actual listing, source cancellation and owner release, then the remaining composed cancellation matrix. The split follows independently reproducible lifecycle failures without narrowing acceptance.
+
 Complete the composed image operation's cancellation, parked-work cleanup and source lifetime through actual return.
 
 ## Context
@@ -15,3 +17,17 @@ Consume the selection-readiness result from k147 and the k139 prepared-dispatch,
 
 ## Notes
 Use the existing admission, companion activation and native observation seams. All GUI/native work belongs in a new owned pinned TestAnyware clone, stopped before retirement. Preserve predecessor evidence, the live-state ADR, browser/notebook scope, loading k32 and versioned installation k25. No host GUI/install, persistent recovery, custom waiver or production implementation planning from a partial result.
+
+## Decisions (running log)
+
+- Adopt the mandated design and live-state scope. The jj working copy starts
+  empty after k147. Tier 2 graph verification is available for
+  Users-antony-Development-Modaliser at full generation 2026-09-14T10:16:57Z;
+  checked source paths have no recorded gaps. Several heuristic trace edges
+  resolve to unrelated research copies; exact current source establishes them.
+- Preserve k147 and the predecessor subjects. Exercise the actual composed
+  controller/carrier at controlled pending-call boundaries, then retain a
+  real overlay image regression in a new owned TestAnyware clone. The question
+  concerns actual source/callback/native return, so another abstract model
+  would not establish it. Reuse the agreed admission, activation and native
+  seams without a new requirements interview or production implementation.
