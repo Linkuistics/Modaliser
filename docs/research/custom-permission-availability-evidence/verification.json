@@ -1,0 +1,57 @@
+{
+  "baselineFailure": "actual apiDisabled; row refused without actionable notice",
+  "sameModaliserPID": 886,
+  "sameCodePID": 783,
+  "guestInputs": 3263,
+  "sysInputs": 93,
+  "restored": {
+    "mapping": {
+      "column": 1,
+      "container": "c83e5b46-a63c-4a4c-8a0d-6e82b7aad1e3",
+      "groups": 1,
+      "leafPath": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "name": "focus.svg",
+      "placeholder": "webview-editor-element-e52bebc6-71ae-462f-b8c5-31752aa3cc07",
+      "slot": 0
+    },
+    "imageCount": 1,
+    "scroll": 441,
+    "nativeReads": 2038,
+    "seconds": 0.1304728333334424
+  },
+  "counterControlsRejected": [
+    "missing-native-denial",
+    "unexpected-native-focus",
+    "input-leaked-to-terminal",
+    "stale-readiness"
+  ],
+  "limitations": [
+    "initialFocus trust is historical until another successful initial read",
+    "OS revocation during held work and the repair remain unqualified"
+  ]
+}

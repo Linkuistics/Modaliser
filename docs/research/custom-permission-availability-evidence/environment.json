@@ -1,0 +1,9 @@
+{
+  "command": "sw_vers\nuname -m\npgrep -fl \"Modaliser|Code.app/Contents/MacOS/Code\"",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\narm64\n783 /Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one\n886 /Applications/Modaliser.app/Contents/MacOS/Modaliser\n1055 /Applications/Visual Studio Code.app/Contents/MacOS/Code /tmp/k141-terminal.mjs",
+  "timed_out": false
+}

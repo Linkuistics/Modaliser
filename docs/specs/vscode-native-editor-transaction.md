@@ -79,8 +79,13 @@ rejects further source observations after cancellation. A
 [composed cancellation experiment](../research/custom-native-cancellation-matrix.md)
 extends actual-return ownership to companion layout reads and closes request
 admission before hook cleanup. Independent held-call, lost-reply and native
-departure controls qualify that lifetime boundary. Unavailable-origin feedback,
-unqualified layout/permission cases, product limits and complete final acceptance
+departure controls qualify that lifetime boundary. A
+[permission baseline](../research/custom-native-permission-baseline.md) now
+reproduces silent refusal after actual Accessibility denial and successful
+explicit retry in the same processes after restoring permission. The refusal
+repair and revocation during outstanding work remain unqualified.
+Unavailable-origin feedback, unqualified layout/permission cases, product limits
+and complete final acceptance
 remain prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -214,7 +219,22 @@ that presenting feedback has not moved keyboard focus. The measured interval
 and existing read/time/traversal guards are experimental, not product limits or
 deadlines for entered native calls. Native image integration still owes feedback
 when no observable origin can be acquired, permission-loss policy and measured
-product limits.
+product limits. Actual Accessibility toggle-off now reproduces this gap:
+observer registration returns `apiDisabled` before the controller obtains an
+origin, and selecting the image row refuses without a notice. A successful
+`tccutil reset` alone did not reproduce denial in the same experiment. Permission
+qualification must use an actual native failure or fresh trust observation;
+the controller's saved initial-focus trust field may predate the loss.
+
+Report permission refusal even when no AX window can be acquired, with a
+demonstrated bounded lifetime and actionable instructions. A weaker application
+identity may scope feedback only; it cannot authorize image focus. Native setup
+failure must not depend on successful watcher registration to become visible.
+Observe permission outside Scheme admission, revoke future authority when loss
+is observed, and preserve actual-return ownership for existing work. Restoring
+permission must not replay the refused row. The baseline verifies a later fresh
+listing/selection and image keyboard effect without restarting either process;
+it does not yet qualify permission loss during held work or adopt a repair.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold

@@ -1,0 +1,51 @@
+{
+  "inheritedBuild": {
+    "path": "docs/research/custom-supported-layouts-evidence/final-build.json",
+    "sha256": "c3e84464742e0d2b481232be0097e4f1ca4499f72eb127eb88193cc044e59500",
+    "compiledSHA256": "38dddf21aa1b9a6703127fd8609d2fa0eda4b53eb0ebbb5c7cca5da8088647dc",
+    "injectedSources": {
+      "Sources/Modaliser/K149BindingObservation.swift": "9d26d4de041a3928ac0401488ac28e10b78d8ebb5fb5cdbbe1e53ae0147f5416",
+      "Sources/Modaliser/K149FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+      "Sources/Modaliser/K149FocusExperiment.swift": "93e7f33a1b0675036760e7f6a35bdd0755f7c52ec85da2138f1e4530010ed4b4",
+      "Sources/Modaliser/K149HostAdmission.swift": "0b442271e43151bcf8c992b98f38bfb5ff7c7c7246949902206d7b314e3c61fe",
+      "Sources/Modaliser/K149ImageObservation.swift": "8b9837055605e9f942cb1307345b33e7b0a3417420977960f70e6b570152234d",
+      "Sources/Modaliser/K149ImagePreparation.swift": "d02e431a968b6bb21c81811d116c75ac203e1a1cc19781a000fbb733a2fde9cf",
+      "Sources/Modaliser/K149ImageWire.swift": "a9e2f1cfdeb50ddf2be6a98366cad006771dbb2c96916a6f2387b19a032ff8c6",
+      "Sources/Modaliser/K149LifetimeProbe.swift": "e442c6f6f284c93769c2615a6a385df688ed6a9d66f776070cc8cca61ebd5b32",
+      "Sources/Modaliser/K149SourceWire.swift": "3e86236cd74115d70a95d2392d0ba4f9881a5abd6db548c310888222aeeba476",
+      "Sources/Modaliser/K149SwiftCarrier.swift": "3adc6b91755844d04d90ed7b8eb9673fbac3295f3a617cf50b83bf9dd7ee3664"
+    }
+  },
+  "inheritedCompanion": {
+    "path": "docs/research/custom-supported-layouts-evidence/final-causal-companion-build.json",
+    "sha256": "aa35e01a26b606daa909a353701f92be87e5cf2c3583848d06f5209281f3dd72",
+    "matchedOutputs": 40,
+    "locations": [
+      "installed extension out/src",
+      "bundled companion out/src"
+    ]
+  },
+  "archives": {
+    "/tmp/k15-modaliser-final.zip": {
+      "sha256": "f01c941ea03a9441341a034d12a33b76af85a9527fba623d0e7663854dffda37",
+      "bytes": 6344606
+    },
+    "/tmp/k15-vscode.zip": {
+      "sha256": "a40cc5910b863c49c4a39ad68f06818fa260a6261e6acf14aa5d1341b6db3b6c",
+      "bytes": 549757679
+    },
+    "/tmp/modaliser-k141-current.tgz": {
+      "sha256": "df48ec1efc258bf3fe8f2a0e3a5ce7da56924349d88d06fda41a8a96a4ebd61c",
+      "bytes": 1078809
+    },
+    "/tmp/modaliser-k155-companion.tgz": {
+      "sha256": "f7d970458dd955bb1483641211f7a0ad8398078375a156630cdb2c5881a16a45",
+      "bytes": 48835
+    },
+    "/tmp/modaliser-k155-inherited/Modaliser": {
+      "sha256": "38dddf21aa1b9a6703127fd8609d2fa0eda4b53eb0ebbb5c7cca5da8088647dc",
+      "bytes": 22695888
+    }
+  },
+  "qualification": "Original k149 native/peer code; no rebuild or behavioral edits in this baseline. Guest signing identity is checked separately."
+}
