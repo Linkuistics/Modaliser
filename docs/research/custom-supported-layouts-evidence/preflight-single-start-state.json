@@ -1,0 +1,217 @@
+{
+  "sample": "preflight-single-start",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "preflight-single-start",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "0FEB8676A2FAA8DB86FBE627CCB133E5",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "alpha.txt — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 3,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "-8723032212117309159.-3092082988099220222",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "0FEB8676A2FAA8DB86FBE627CCB133E5"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789393006728,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "TEXTAREA",
+                    "id": "",
+                    "classes": "xterm-helper-textarea",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900,
+                    "fullHeight": 900,
+                    "fullWidth": 1440
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [],
+                  "events": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789392998473,\"hex\":\"1b\",\"text\":\"\\u001b\"}\n{\"time\":1789393002852,\"hex\":\"50\",\"text\":\"P\"}\n{\"time\":1789393002957,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789393003062,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789393003168,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789393003274,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789393003377,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789393003484,\"hex\":\"47\",\"text\":\"G\"}\n{\"time\":1789393003588,\"hex\":\"48\",\"text\":\"H\"}\n{\"time\":1789393003694,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789393003801,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789393003907,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789393004015,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789393004118,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789393004220,\"hex\":\"47\",\"text\":\"G\"}\n{\"time\":1789393004324,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789393004430,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789393005498,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n",
+  "tabs": {
+    "time": 1789393001629,
+    "version": "1.137.0",
+    "focused": true,
+    "workspace": "k141-one",
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "ref": 1,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": false,
+            "viewType": "imagePreview.previewEditor",
+            "uri": "file:///tmp/k141-one/focus.svg",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": true,
+            "viewType": null,
+            "uri": "file:///tmp/k141-one/alpha.txt",
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"layout-before\",\"request\":{\"id\":\"eafb5760-4f2e-43c3-b8be-adff0a77462c\",\"action\":\"image\",\"column\":1},\"time\":1789392881502,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[]}]}\n{\"phase\":\"layout-return\",\"request\":{\"id\":\"eafb5760-4f2e-43c3-b8be-adff0a77462c\",\"action\":\"image\",\"column\":1},\"time\":1789392881543,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]}]}]}\n{\"phase\":\"layout-before\",\"request\":{\"id\":\"fbf38be2-7edc-47b3-9fa5-0dc0e823ec06\",\"action\":\"text\",\"column\":1},\"time\":1789392981079,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]}]}]}\n{\"phase\":\"layout-return\",\"request\":{\"id\":\"fbf38be2-7edc-47b3-9fa5-0dc0e823ec06\",\"action\":\"text\",\"column\":1},\"time\":1789392981151,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789393001626,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789393001628,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1aau75-pg-i9dq.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "publication": "/tmp/k154-response-9fc5265d-2a3f-4d1b-bc83-f164e0506bcc.json"
+  },
+  "host": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 888,
+        "seq": 1,
+        "time": 1789392805.0478292,
+        "trusted": true
+      }
+    ],
+    "feedback": null,
+    "focus": {},
+    "generation": 0,
+    "lastSequence": 1,
+    "lifetime": {
+      "armed": [],
+      "counters": {},
+      "events": [
+        {
+          "counters": {},
+          "name": "owner-installed",
+          "sequence": 1,
+          "stage": "owner",
+          "time": 478.644557
+        }
+      ],
+      "held": [],
+      "sequence": 1
+    },
+    "originWanted": false,
+    "ready": false,
+    "retained": 0,
+    "watching": false
+  },
+  "peer": {
+    "sequence": 0,
+    "events": [],
+    "image": null,
+    "transportEvents": [],
+    "sourceDeparture": {
+      "armed": false,
+      "held": false,
+      "events": []
+    },
+    "commandHeld": false,
+    "hookHeld": false,
+    "activationHeld": false,
+    "layoutHeld": false,
+    "publication": "/tmp/k154-response-658219d9-725f-4bdb-bcf2-fdf4e8fc842a.json"
+  }
+}

@@ -82,3 +82,26 @@ production planning; no narrower result closes this node.
 - Retained lifetime k148 is qualified by k152–k154. Consume `docs/research/custom-native-cancellation-matrix.md` and the final sources in `docs/research/custom-cancellation-evidence/`, especially `peer.ts`: a companion image invocation closes request admission synchronously before joining its one outstanding layout-response promise and removing its marker. Both independently held layout reads, navigation, native reads, queued/prepared/entered native work, hook/activation return, lost replies, supersession and stale callbacks pass in the real composition. Native app/window notifications each cancel before expiry with the competing companion source close held; this is independent causal evidence, not a promise that native notification always beats source EOF. The inherited k152 disposed-listing cleanup and k153 source/registration retirement remain required. No helper process belongs to the current candidate.
 - The k154 final cohort preserves 3,262 guest identities and 47 measurement inputs and delivers trusted Space scrolling of 441 px for hidden and selected images with unchanged zoom/terminal bytes. The 20 runtime checks, two executable ownership counterexamples, rejecting offline controls, source/deployment provenance and stopped-VM evidence are retained together. This closes only k148. Wider binding k149, acquisition/permission/unavailable-origin feedback/product limits k150 and complete final reconciliation/design review k151 remain live before production planning; preserve browser/notebook, k32, k25 and the live-state ADR.
 - k154 screenshot limitation: the real F6/h Scheme row route and image keyboard delivery are qualified, but its saved menu-mode frames do not show a painted panel. Do not use those frames as rendering proof. Keep loading k32 in its existing scope and require an actually visible panel in k151 final acceptance; the rendering cause was not established by k154.
+- k149 now qualifies current public-grid/native binding through the actual painted
+  overlay for both duplicate images, a group moved after its row was listed,
+  a nested split, another ordinary Code window and recreated content. Consume
+  `docs/research/custom-native-supported-layouts.md` and the final `peer.ts`,
+  `ImageObservation.swift` and `ImagePreparation.swift` in
+  `docs/research/custom-supported-layouts-evidence/`. Current public references,
+  columns and strips are checked around layout awaits; native attributes are
+  cached for one resolution pass only and reread after public validation. The
+  selected leaf's current content link replaces the former single-group guard.
+- Its six delivery cases, four refusal/cancellation controls and eight rejecting
+  effect-oracle corruptions pass with 42 unchanged host inputs and 3,263 unchanged
+  guest files, including the complete 93-file runtime sys tree. Use the corrected
+  offline checker at `custom-supported-layouts-evidence/analysis/verify.mjs`;
+  the report distinguishes its exact-inventory correction from the unchanged
+  frozen checker and the earlier repeated driver cohort. The final analysis also
+  independently checks captured frame geometry against the expected public
+  column: a swapped-frame counterexample passes the original effect-only oracle
+  and is rejected by this check. The owned VM is stopped.
+  Auxiliary routing, other native layout/tab-strip variants and a separately
+  injected ambiguous/permanently missing AX tree are not qualified by this run.
+  Missing/stale/ambiguous observations still cannot authorize focus. k150 owns
+  acquisition, permission and product bounds; k151 still owes the complete final
+  original/native cohort and adoption review. No narrower result closes k146.

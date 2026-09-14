@@ -1,0 +1,118 @@
+{
+  "name": "final-moved-listed",
+  "key": "h",
+  "targetColumn": 2,
+  "targetRef": 1,
+  "workspace": "k141-one",
+  "started": "2026-09-14T13:55:37.606Z",
+  "marker": "FINAL_MOVED_LISTED",
+  "movement": {
+    "request": {
+      "id": "e659daac-4a99-45a3-a1d5-f69657697d6f",
+      "action": "moveRight",
+      "delay": 1800
+    },
+    "layout": {
+      "orientation": 0,
+      "groups": [
+        {
+          "size": 541
+        },
+        {
+          "size": 541
+        }
+      ]
+    },
+    "time": 1789394143519,
+    "version": "1.137.0",
+    "focused": true,
+    "workspace": "k141-one",
+    "groups": [
+      {
+        "column": 2,
+        "active": true,
+        "ref": 1,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": false,
+            "viewType": "imagePreview.previewEditor",
+            "uri": "file:///tmp/k141-one/focus.svg",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": true,
+            "viewType": null,
+            "uri": "file:///tmp/k141-one/alpha.txt",
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      },
+      {
+        "column": 1,
+        "active": false,
+        "ref": 2,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": true,
+            "viewType": "imagePreview.previewEditor",
+            "uri": "file:///tmp/k141-one/focus.svg",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ended": "2026-09-14T13:55:46.704Z",
+  "proof": {
+    "mapping": {
+      "column": 2,
+      "container": "8658d2fc-2975-497b-bbe0-8dcdb1fd3826",
+      "groups": 2,
+      "leafPath": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "name": "focus.svg",
+      "placeholder": "webview-editor-element-36b71958-faae-49be-98d7-362d53982484",
+      "slot": 0
+    },
+    "imageCount": 3,
+    "scroll": 441,
+    "nativeReads": 4919,
+    "seconds": 0.29148254166670995
+  }
+}

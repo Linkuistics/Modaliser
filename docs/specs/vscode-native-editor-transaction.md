@@ -53,8 +53,14 @@ already-selected and explicitly recreated content. A
 [layout-refusal experiment](../research/custom-native-layout-refusal.md)
 qualifies duplicate-image, reordered and nested group refusals from fresh
 terminal input, with actual peer return and no native image focus dispatch.
-Single-group keyboard controls still pass after restoring the layout. These
-refusals do not establish multi-group keyboard delivery. A
+Single-group keyboard controls still pass after restoring the layout. Those
+refusals do not establish multi-group keyboard delivery. A later
+[supported-layout experiment](../research/custom-native-supported-layouts.md)
+delivers trusted Space through the actual painted overlay to both duplicate
+images, a group moved after listing, a nested split, another ordinary Code window
+and recreated content. It derives native leaves from current public columns and
+layout, and refuses layout/replacement races and an auxiliary-part mismatch
+before native focus. A
 [cold-source experiment](../research/custom-native-source-readiness.md) spaces
 unsuccessful source scans and obtains readiness in two fresh editor processes
 within the same read budget. An
@@ -74,8 +80,8 @@ rejects further source observations after cancellation. A
 extends actual-return ownership to companion layout reads and closes request
 admission before hook cleanup. Independent held-call, lost-reply and native
 departure controls qualify that lifetime boundary. Unavailable-origin feedback,
-wider binding, product limits and complete final acceptance remain prerequisites
-for adoption. State lives in memory under
+unqualified layout/permission cases, product limits and complete final acceptance
+remain prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -323,7 +329,9 @@ without claiming focus; cancellation and disposal keep their outcome precedence.
 The composed image experiment independently holds queued work, native reads and
 the prepared target-owning closure. Cancellation prevents its eventual focus
 claim. Separate actual-overlay trials establish keyboard delivery within the
-recorded single-group layout.
+recorded single, split and nested layouts, in another ordinary Code window and
+after content recreation. The supported-layout cohort also refuses a changed
+public group/strip during validation before any native focus claim.
 
 After current selector and native target revalidation, the native worker makes
 one synchronous dispatch claim immediately before entering the focus call.
@@ -444,23 +452,65 @@ native-first evidence belongs to the separate causal departure controls.
 
 ## Native observation and focus
 
-The established controls show an effective image-web-area AXFocused action and
-a native placeholder-to-content link. The companion's public layout and a
-peer/window marker now compose with automatic source association and the prepared
-carrier under actual activation in the single-group experiment. Image preparation
-uses the saved peer and invocation correlation to obtain and validate the public
-layout and marker, then re-resolves the same native image and captured source
-window before returning the final focus operation. The carrier owns preparation
-until return and claims dispatch immediately before the synchronous native setter.
-This composition does not establish wider group/window binding. The later
-retained-lifetime cohorts supply the independent cancellation and disposal
-controls described above. In the layout-refusal cohort, four warmed
-invocations select their saved peer/group/slot/name and return the explicit
-unsupported public-layout preparation failure in 14.2–48.1 ms. The current
-single-group guard rejects these layouts before image-target attribute traversal;
-source observation, accessibility setup and public navigation can still have
-native effects. These measured returns establish neither user-visible refusal
-feedback nor a product budget or permanent restriction to one group. See the
+The current unshipped resolver joins the saved live peer/group/slot/name to the
+captured native window and the current public layout. The
+[supported-layout cohort](../research/custom-native-supported-layouts.md)
+qualifies single, duplicate, reordered and nested main-window groups, another
+ordinary Code window and recreated image content through the actual overlay.
+The earlier single-group guard is no longer its binding rule. Its historical
+14.2–48.1 ms layout-refusal returns remain evidence about that earlier guard,
+without establishing a product budget or user-visible refusal feedback.
+
+```mermaid
+flowchart LR
+  S["Saved peer, live group, slot/name"] --> P["Current public columns, strips and layout"]
+  P --> G["Captured window's matching native grid"]
+  G --> L["Selected leaf's current content link"]
+  L --> V["Fresh public and native validation"]
+  V --> F["One synchronous focus claim"]
+  P -->|mismatch| R["Refuse this selection"]
+  G -->|missing or ambiguous| R
+  L -->|missing or ambiguous| R
+  V -->|changed or cancelled| R
+```
+
+The companion captures current group references, columns, active states and tab
+strips around each public layout await, checks them again on return, and requires
+the full prepared payload to agree during validation. Its closed-admission/joined
+hook lifetime remains unchanged. A saved group's column may change after listing:
+derive its location from the current validated layout. Never use public array
+creation order or a rendered group-description suffix as its native location.
+
+Within the captured source window, require one invocation marker and editor
+landmark. Match native split orientation, branch count, order and axis sizes
+recursively to the public grid. Current contiguous columns identify its leaves;
+every native tab strip must match public count, selected slot and exact name.
+Only that selected leaf's unique placeholder and unique current AX content link
+may identify its detached image container. The placeholder, container and image
+must each belong to the captured window. An image title checks the built-in
+provider after those relationships hold; it does not locate a resource or group.
+
+Native attribute caching is confined to one resolution pass and discarded on
+every exit. Public validation is followed by a wholly fresh native resolution,
+comparison of the prepared/final native window and image references, and an
+uncached focused-window check. These sequential readings are not an atomic AX
+snapshot. The carrier owns preparation until return and claims dispatch directly
+before the synchronous native setter, without another await or queued hop.
+Recreated content must be resolved from its current link even when its placeholder
+identifier is reused.
+
+Require the whole public group set to match the observed editor part. Auxiliary
+parts whose columns span more than that layout refuse; no offset or title-based
+resolver is implied. Missing/ambiguous required observations, failed reads,
+changed selectors, changed targets and foreign windows cannot authorize focus.
+Only the observed transient marker/image-area absences and invalid AX elements
+may discard the pass and retry within finite experimental guards. The cohort
+observes a stale AX element followed by auxiliary/layout refusal; it does not
+supply a separate injected ambiguous or permanently missing AX-tree trial.
+The native class/shape exposure remains a compatibility condition. Larger
+layouts, other tab-strip modes, hidden status UI and auxiliary routing remain
+unqualified for adoption. The retained-lifetime cohorts supply the independent
+cancellation and disposal controls described above. See the
 [native target](../research/custom-image-native-target.md),
 [content association](../research/custom-image-native-association.md),
 [peer/window observation](../research/custom-peer-native-window.md),
@@ -484,7 +534,11 @@ target revalidation; it earns no production carrier, queue or traversal budget.
 
 A setter return, selected flag or settable attribute is not proof of keyboard
 delivery. Verify the real effect with trusted Space scrolling and unchanged
-zoom. Keep content observation separate from command settlement and the 100 ms
+zoom. Independently associate the observed image frame with the expected source
+window and group; agreeing with the resolver's reported container alone is
+insufficient. The supported-layout oracle checks captured frame geometry and
+rejects a wrong-group placement that preserves the reported ID and keyboard
+effects. Keep content observation separate from command settlement and the 100 ms
 post-command API-progress window. Use finite observation and traversal budgets;
 no fixed readiness delay or unbounded retry. Unavailable or ambiguous targets
 produce a bounded refusal for that selection. A later user selection is fresh.
