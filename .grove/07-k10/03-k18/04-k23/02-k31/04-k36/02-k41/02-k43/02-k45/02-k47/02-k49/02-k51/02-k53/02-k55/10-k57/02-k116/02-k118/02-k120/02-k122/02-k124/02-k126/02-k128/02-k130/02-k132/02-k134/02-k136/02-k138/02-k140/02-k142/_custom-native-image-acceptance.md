@@ -1,4 +1,4 @@
-# custom-native-image-acceptance-k142
+# custom-native-image-acceptance-k142 — brief
 
 
 ## Goal
@@ -42,3 +42,32 @@ immutable experiment inputs. Do not infer full acceptance from one layout.
 Preserve browser/notebook scope, loading k32 and versioned installation k25.
 No host GUI or installation, persistent recovery, custom waiver, renewed causal
 diagnosis or adoption of trial caps as product budgets without measurements.
+
+## Decisions (running log)
+
+- Adopt the mandated design and live-state scope. The jj working copy starts
+  empty at k141. Tier 2 graph verification is available for
+  Users-antony-Development-Modaliser at generation 2026-09-14T07:42:13Z in full
+  mode; the checked composition sources have no recorded gaps. Preserve the
+  completed image and causal cohorts, including their cache-inventory limit.
+- Consume k139's prepared dispatch and k137's explicit retirement contract.
+  Inspect the complete source/carrier lifetime before expanding the GUI matrix;
+  a passing image selection does not establish teardown or parked availability.
+  Use the existing activation, admission and native seams. Native behavior still
+  requires an owned pinned TestAnyware clone; no abstract model can establish it.
+- The remaining lifecycle/availability work and the wider native layout matrix
+  need distinct runtime controls. First qualify the existing composition's
+  conservative layout refusal from fresh verified terminal input, with duplicate,
+  reordered/nested layouts and a passing single-group image control. This closes
+  the explicitly unqualified two-group observation without adopting a permanent
+  multi-group restriction. Keep every readiness, cleanup, permission, measured
+  product-bound and final acceptance obligation in the following live design.
+- k143 qualifies four duplicate, reordered and nested group refusals through the
+  actual overlay from fresh terminal input. Each returns its explicit layout
+  preparation failure without native image focus dispatch; restored single-group
+  and native keyboard controls pass. See
+  docs/research/custom-native-layout-refusal.md and its immutable evidence.
+  Before/after guest inventories now include the runtime Scheme cache. The
+  source was warmed after a failed cold listing, so readiness, visible feedback,
+  parked/disposal cleanup, pending-call lifetime, permission/replacement, wider
+  supported binding, measured product limits and full acceptance remain k144.

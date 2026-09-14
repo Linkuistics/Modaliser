@@ -1,0 +1,153 @@
+{
+  "name": "reordered-final",
+  "key": "h",
+  "target": {
+    "token": 2,
+    "label": "focus.svg",
+    "path": "/tmp/k141-one/focus.svg",
+    "active": true,
+    "dirty": false,
+    "group": 2
+  },
+  "groupCount": 2,
+  "start": "reordered-final-start",
+  "overlay": "reordered-final-overlay",
+  "after": "reordered-final-after",
+  "hostEvents": [
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+      "seq": 49,
+      "time": 1789373220.3905768,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 50,
+      "time": 1789373220.390621,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 51,
+      "time": 1789373220.417381,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 0.322750000123051,
+          "reads": 0,
+          "result": "unsupported public single-group shape"
+        }
+      ],
+      "key": "b1aea588-6bc5-43ce-83ea-a7802a9a784c",
+      "name": "image-observed",
+      "nodes": 0,
+      "outcome": "refused",
+      "pid": 714,
+      "reads": 0,
+      "seconds": 0.0003281666668044636,
+      "seq": 52,
+      "time": 1789373220.434583,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 53,
+      "time": 1789373220.434586,
+      "token": 2
+    },
+    {
+      "name": "preparation-failed",
+      "seq": 54,
+      "time": 1789373220.434588,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 55,
+      "time": 1789373220.438695,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 56,
+      "time": 1789373220.4386969,
+      "token": 2
+    },
+    {
+      "name": "result-failed",
+      "seq": 57,
+      "time": 1789373220.4387112,
+      "token": 2
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 27,
+      "name": "activation-enter",
+      "value": 2
+    },
+    {
+      "sequence": 28,
+      "name": "command-enter",
+      "value": "workbench.action.focusNextGroup"
+    },
+    {
+      "sequence": 29,
+      "name": "workbench-return",
+      "value": "workbench.action.focusNextGroup"
+    },
+    {
+      "sequence": 30,
+      "name": "command-enter",
+      "value": "workbench.action.focusActiveEditorGroup"
+    },
+    {
+      "sequence": 31,
+      "name": "workbench-return",
+      "value": "workbench.action.focusActiveEditorGroup"
+    },
+    {
+      "sequence": 32,
+      "name": "image-hook-enter",
+      "value": "b1aea588-6bc5-43ce-83ea-a7802a9a784c"
+    },
+    {
+      "sequence": 33,
+      "name": "image-prepared",
+      "value": "b1aea588-6bc5-43ce-83ea-a7802a9a784c"
+    },
+    {
+      "sequence": 34,
+      "name": "image-hook-return",
+      "value": "b1aea588-6bc5-43ce-83ea-a7802a9a784c"
+    },
+    {
+      "sequence": 35,
+      "name": "activation-return",
+      "value": 2
+    }
+  ],
+  "observation": {
+    "attempts": [
+      {
+        "elapsedMs": 0.322750000123051,
+        "reads": 0,
+        "result": "unsupported public single-group shape"
+      }
+    ],
+    "key": "b1aea588-6bc5-43ce-83ea-a7802a9a784c",
+    "name": "image-observed",
+    "nodes": 0,
+    "outcome": "refused",
+    "pid": 714,
+    "reads": 0,
+    "seconds": 0.0003281666668044636,
+    "seq": 52,
+    "time": 1789373220.434583,
+    "token": 2
+  },
+  "admissionToReturnMs": 48.13432693481445
+}

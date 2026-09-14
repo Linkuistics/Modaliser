@@ -1,0 +1,282 @@
+{
+  "sample": "single-before-start",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "single-before-start",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "8D3223D0263BED503FF300BC6B4703E5",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "alpha.txt — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 3,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "-7960063910212650868.-2260677266620730505",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "8D3223D0263BED503FF300BC6B4703E5"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789372677240,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "TEXTAREA",
+                    "id": "",
+                    "classes": "xterm-helper-textarea",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900,
+                    "fullHeight": 900,
+                    "fullWidth": 1440
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [],
+                  "events": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789372673692,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789372673796,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789372673900,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789372674005,\"hex\":\"47\",\"text\":\"G\"}\n{\"time\":1789372674108,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789372674211,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789372674315,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789372674418,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789372674523,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789372674627,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789372674730,\"hex\":\"4f\",\"text\":\"O\"}\n{\"time\":1789372674833,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789372674938,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789372676000,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n",
+  "tabs": {
+    "time": 1789372672476,
+    "version": "1.137.0",
+    "focused": true,
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": false,
+            "viewType": "imagePreview.previewEditor",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": true,
+            "viewType": null,
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789372672473,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789372672476,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "launcherTimedOut": false
+  },
+  "host": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 895,
+        "seq": 1,
+        "time": 1789372404.268622,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 2,
+        "time": 1789372491.514004
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 3,
+        "time": 1789372491.5215468
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 714,
+        "registered": 0,
+        "seq": 4,
+        "time": 1789372491.5251021
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 5,
+        "time": 1789372491.96575
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "reason": "refused(\"native-observation-bound\")",
+        "seq": 6,
+        "time": 1789372491.9659119
+      },
+      {
+        "attempts": 445,
+        "largestTree": 13,
+        "name": "binding-worker-return",
+        "reads": 12000,
+        "seconds": 0.4408068749999643,
+        "seq": 7,
+        "time": 1789372491.965939
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 8,
+        "time": 1789372491.9659882
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 9,
+        "time": 1789372491.969903
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 10,
+        "time": 1789372495.5310678
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 11,
+        "time": 1789372495.570307
+      },
+      {
+        "generation": 3,
+        "name": "watch-installed",
+        "pid": 714,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789372495.570993
+      },
+      {
+        "attempts": 2,
+        "largestTree": 441,
+        "marker": "antony.modaliser-companion.source-f00c4960-ae03-403b-a791-c6606158c2c2",
+        "name": "binding-observed",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "pid": 714,
+        "reads": 1765,
+        "seconds": 0.10383783333332985,
+        "seq": 13,
+        "time": 1789372495.6748672
+      },
+      {
+        "generation": 3,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "pid": 714,
+        "seq": 14,
+        "time": 1789372495.685653
+      }
+    ],
+    "focus": {
+      "pid": 714,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 14,
+    "ready": true,
+    "retained": 0
+  },
+  "peer": {
+    "sequence": 0,
+    "events": [],
+    "image": null,
+    "launcherTimedOut": false
+  }
+}

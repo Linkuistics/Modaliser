@@ -1,0 +1,25 @@
+{
+  "vm": "custom-layout-refusal-k143",
+  "screen": {
+    "width": 1920,
+    "height": 1080
+  },
+  "versionCommand": {
+    "started": "2026-09-14T08:09:59.343Z",
+    "ended": "2026-09-14T08:10:19.380Z",
+    "args": [
+      "file",
+      "exec",
+      "sw_vers && \"/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code\" --version",
+      "--timeout",
+      "20",
+      "--vm",
+      "custom-layout-refusal-k143",
+      "--json"
+    ],
+    "status": 0,
+    "stdout": "{\n  \"command\": \"sw_vers && \\\"/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code\\\" --version\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"Process timed out after 20s\",\n  \"stdout\": \"ProductName:\\t\\tmacOS\\nProductVersion:\\t\\t26.5\\nBuildVersion:\\t\\t25F71\\n1.137.0\\n645f29cc3176500b4b5762ba887cf2a7f0ffdf2c\\narm64\",\n  \"timed_out\": true\n}\n",
+    "stderr": ""
+  },
+  "qualification": "Version text was published, but the Code version launcher exceeded its 20-second tool deadline. This is environment identification, not worker-return evidence."
+}

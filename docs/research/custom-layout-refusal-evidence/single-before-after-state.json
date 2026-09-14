@@ -1,0 +1,706 @@
+{
+  "sample": "single-before-after",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "single-before-after",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "8D3223D0263BED503FF300BC6B4703E5",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "focus.svg — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 3,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "-7960063910212650868.-2260677266620730505",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "8D3223D0263BED503FF300BC6B4703E5"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789372684746,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "IFRAME",
+                    "id": "",
+                    "classes": "webview ready",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900,
+                    "fullHeight": 900,
+                    "fullWidth": 1440
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [
+                    {
+                      "id": "",
+                      "title": "",
+                      "src": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5/index.html?id=1e98528d-99ce-4381-bfc2-cc245cce43e4&parentId=1&origin=c1272961-5f31-4d10-a11e-4c55d37ff27c&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                      "visible": "visible",
+                      "rect": {
+                        "x": 353,
+                        "y": 90,
+                        "width": 786,
+                        "height": 481,
+                        "top": 90,
+                        "right": 1139,
+                        "bottom": 571,
+                        "left": 353
+                      }
+                    }
+                  ],
+                  "events": [
+                    {
+                      "time": 1789372683503,
+                      "type": "keydown",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": false,
+                      "target": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789372683661,
+                      "type": "keyup",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": false,
+                      "target": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "target": {
+          "id": "5D7D5621125C466D6A5CC1702FC7519B",
+          "type": "iframe",
+          "url": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5/index.html?id=1e98528d-99ce-4381-bfc2-cc245cce43e4&parentId=1&origin=c1272961-5f31-4d10-a11e-4c55d37ff27c&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+          "title": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5/index.html?id=1e98528d-99ce-4381-bfc2-cc245cce43e4&amp;parentId=1&amp;origin=c1272961-5f31-4d10-a11e-4c55d37ff27c&amp;swVersion=6&amp;extensionId=vscode.media-preview&amp;platform=electron&amp;vscode-resource-base-authority=vscode-resource.vscode-cdn.net&amp;parentOrigin=vscode-file%3A%2F%2Fvscode-app"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 6,
+              "origin": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5",
+              "name": "",
+              "uniqueId": "-1456984865444012120.820604757476476211",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "0DABD2926DF056F8C5D7EC47CF597B5A"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789372684749,
+                  "url": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5/index.html?id=1e98528d-99ce-4381-bfc2-cc245cce43e4&parentId=1&origin=c1272961-5f31-4d10-a11e-4c55d37ff27c&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 441,
+                    "width": 786,
+                    "height": 481,
+                    "fullHeight": 2400,
+                    "fullWidth": 771
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 400,
+                    "height": 2400,
+                    "zoom": "1",
+                    "rect": {
+                      "x": 185.5,
+                      "y": -441,
+                      "width": 400,
+                      "height": 2400,
+                      "top": -441,
+                      "right": 585.5,
+                      "bottom": 1959,
+                      "left": 185.5
+                    }
+                  },
+                  "frames": [],
+                  "events": [
+                    {
+                      "time": 1789372683502,
+                      "type": "keydown",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": true,
+                      "target": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789372683660,
+                      "type": "keyup",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": true,
+                      "target": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark vscode-using-screen-reader ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "context": {
+              "id": 5,
+              "origin": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5",
+              "name": "",
+              "uniqueId": "6787640689355737496.6388280414667680847",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "5D7D5621125C466D6A5CC1702FC7519B"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789372684750,
+                  "url": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5/index.html?id=1e98528d-99ce-4381-bfc2-cc245cce43e4&parentId=1&origin=c1272961-5f31-4d10-a11e-4c55d37ff27c&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "IFRAME",
+                    "id": "active-frame",
+                    "classes": "",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 786,
+                    "height": 481,
+                    "fullHeight": 481,
+                    "fullWidth": 786
+                  },
+                  "image": null,
+                  "frames": [
+                    {
+                      "id": "active-frame",
+                      "title": "undefined",
+                      "src": "vscode-webview://08h8e7drut5r9ucupovroe4b775me02lqrs5njensv9rfr1nekb5/fake.html?id=1e98528d-99ce-4381-bfc2-cc245cce43e4",
+                      "visible": "visible",
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 786,
+                        "height": 481,
+                        "top": 0,
+                        "right": 786,
+                        "bottom": 481,
+                        "left": 0
+                      }
+                    }
+                  ],
+                  "events": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789372673692,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789372673796,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789372673900,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789372674005,\"hex\":\"47\",\"text\":\"G\"}\n{\"time\":1789372674108,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789372674211,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789372674315,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789372674418,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789372674523,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789372674627,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789372674730,\"hex\":\"4f\",\"text\":\"O\"}\n{\"time\":1789372674833,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789372674938,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789372676000,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n",
+  "tabs": {
+    "time": 1789372678860,
+    "version": "1.137.0",
+    "focused": true,
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": true,
+            "viewType": "imagePreview.previewEditor",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": false,
+            "viewType": null,
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789372672473,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789372672476,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "launcherTimedOut": false
+  },
+  "host": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 895,
+        "seq": 1,
+        "time": 1789372404.268622,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 2,
+        "time": 1789372491.514004
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 3,
+        "time": 1789372491.5215468
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 714,
+        "registered": 0,
+        "seq": 4,
+        "time": 1789372491.5251021
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 5,
+        "time": 1789372491.96575
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "reason": "refused(\"native-observation-bound\")",
+        "seq": 6,
+        "time": 1789372491.9659119
+      },
+      {
+        "attempts": 445,
+        "largestTree": 13,
+        "name": "binding-worker-return",
+        "reads": 12000,
+        "seconds": 0.4408068749999643,
+        "seq": 7,
+        "time": 1789372491.965939
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 8,
+        "time": 1789372491.9659882
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 9,
+        "time": 1789372491.969903
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 10,
+        "time": 1789372495.5310678
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 11,
+        "time": 1789372495.570307
+      },
+      {
+        "generation": 3,
+        "name": "watch-installed",
+        "pid": 714,
+        "registered": 0,
+        "seq": 12,
+        "time": 1789372495.570993
+      },
+      {
+        "attempts": 2,
+        "largestTree": 441,
+        "marker": "antony.modaliser-companion.source-f00c4960-ae03-403b-a791-c6606158c2c2",
+        "name": "binding-observed",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "pid": 714,
+        "reads": 1765,
+        "seconds": 0.10383783333332985,
+        "seq": 13,
+        "time": 1789372495.6748672
+      },
+      {
+        "generation": 3,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "pid": 714,
+        "seq": 14,
+        "time": 1789372495.685653
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 15,
+        "time": 1789372677.6534572
+      },
+      {
+        "name": "admitted",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0y4qo6-pd-4p4g6.sock",
+        "seq": 16,
+        "time": 1789372678.85794,
+        "token": 2
+      },
+      {
+        "name": "connect",
+        "seq": 17,
+        "time": 1789372678.8579931,
+        "token": 2
+      },
+      {
+        "name": "preparation-enter",
+        "seq": 18,
+        "time": 1789372678.874632,
+        "token": 2
+      },
+      {
+        "beforeFocus": false,
+        "key": "e475ef8c-cd87-4b8d-9b1f-36b04ab2aca0",
+        "name": "image-observed",
+        "outcome": "prepared",
+        "seq": 19,
+        "time": 1789372679.201138,
+        "token": 2
+      },
+      {
+        "attempts": [
+          {
+            "elapsedMs": 52.3732083333357,
+            "reads": 903,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 106.61270833332992,
+            "reads": 1806,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 155.33187500000167,
+            "reads": 2709,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 231.1184583332988,
+            "reads": 4269,
+            "result": "resolved"
+          }
+        ],
+        "key": "e475ef8c-cd87-4b8d-9b1f-36b04ab2aca0",
+        "name": "image-observed",
+        "nodes": 468,
+        "outcome": "prepared",
+        "pid": 714,
+        "reads": 5831,
+        "seconds": 0.3151827916666434,
+        "seq": 20,
+        "time": 1789372679.201144,
+        "token": 2
+      },
+      {
+        "name": "preparation-return",
+        "seq": 21,
+        "time": 1789372679.201169,
+        "token": 2
+      },
+      {
+        "name": "native-enter",
+        "seq": 22,
+        "time": 1789372679.201171,
+        "token": 2
+      },
+      {
+        "name": "native-return",
+        "seq": 23,
+        "time": 1789372679.201247,
+        "token": 2
+      },
+      {
+        "name": "native-returned",
+        "seq": 24,
+        "time": 1789372679.201291,
+        "token": 2
+      },
+      {
+        "name": "peer-retired",
+        "seq": 25,
+        "time": 1789372679.208198,
+        "token": 2
+      },
+      {
+        "name": "native-wait",
+        "seq": 26,
+        "time": 1789372679.2082071,
+        "token": 2
+      },
+      {
+        "name": "result-returned",
+        "seq": 27,
+        "time": 1789372679.208249,
+        "token": 2
+      }
+    ],
+    "focus": {
+      "pid": 714,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 27,
+    "ready": true,
+    "retained": 0
+  },
+  "peer": {
+    "sequence": 8,
+    "events": [
+      {
+        "sequence": 1,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 2,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 3,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 4,
+        "name": "image-hook-enter",
+        "value": "e475ef8c-cd87-4b8d-9b1f-36b04ab2aca0"
+      },
+      {
+        "sequence": 5,
+        "name": "image-prepared",
+        "value": "e475ef8c-cd87-4b8d-9b1f-36b04ab2aca0"
+      },
+      {
+        "sequence": 6,
+        "name": "image-validated",
+        "value": "e475ef8c-cd87-4b8d-9b1f-36b04ab2aca0"
+      },
+      {
+        "sequence": 7,
+        "name": "image-hook-return",
+        "value": "e475ef8c-cd87-4b8d-9b1f-36b04ab2aca0"
+      },
+      {
+        "sequence": 8,
+        "name": "activation-return",
+        "value": 2
+      }
+    ],
+    "image": null,
+    "launcherTimedOut": true
+  }
+}

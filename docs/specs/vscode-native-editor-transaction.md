@@ -49,7 +49,12 @@ An [image composition experiment](../research/custom-native-image-composition.md
 now connects automatic source association, the prepared carrier and the native
 image focus action through the actual overlay. Six single-group trials deliver
 trusted Space scrolling with unchanged zoom and terminal bytes, including hidden,
-already-selected and explicitly recreated content. First-listing readiness,
+already-selected and explicitly recreated content. A
+[layout-refusal experiment](../research/custom-native-layout-refusal.md)
+qualifies duplicate-image, reordered and nested group refusals from fresh
+terminal input, with actual peer return and no native image focus dispatch.
+Single-group keyboard controls still pass after restoring the layout. These
+refusals do not establish multi-group keyboard delivery. First-listing readiness,
 complete lifecycle behavior, wider binding and product limits remain prerequisites
 for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -310,7 +315,13 @@ layout and marker, then re-resolves the same native image and captured source
 window before returning the final focus operation. The carrier owns preparation
 until return and claims dispatch immediately before the synchronous native setter.
 This composition does not establish wider group/window binding or the full live
-cancellation and disposal matrix. See the
+cancellation and disposal matrix. In the layout-refusal cohort, four warmed
+invocations select their saved peer/group/slot/name and return the explicit
+unsupported public-layout preparation failure in 14.2–48.1 ms. The current
+single-group guard rejects these layouts before image-target attribute traversal;
+source observation, accessibility setup and public navigation can still have
+native effects. These measured returns establish neither user-visible refusal
+feedback nor a product budget or permanent restriction to one group. See the
 [native target](../research/custom-image-native-target.md),
 [content association](../research/custom-image-native-association.md),
 [peer/window observation](../research/custom-peer-native-window.md),
