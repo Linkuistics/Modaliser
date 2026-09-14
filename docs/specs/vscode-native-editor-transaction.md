@@ -82,11 +82,14 @@ admission before hook cleanup. Independent held-call, lost-reply and native
 departure controls qualify that lifetime boundary. A
 [permission baseline](../research/custom-native-permission-baseline.md) now
 reproduces silent refusal after actual Accessibility denial and successful
-explicit retry in the same processes after restoring permission. The refusal
-repair and revocation during outstanding work remain unqualified.
-Unavailable-origin feedback, unqualified layout/permission cases, product limits
-and complete final acceptance
-remain prerequisites for adoption. State lives in memory under
+explicit retry in the same processes after restoring permission. The separate
+[permission-feedback candidate](../research/custom-native-permission-feedback.md)
+adds actionable native text with an application-only lifetime when AX cannot
+establish a window. It qualifies expiry during menu tracking and later explicit
+image selection. Revocation during outstanding work and keyboard availability
+while permission is denied remain unqualified. Outstanding layout cases,
+product limits and complete final acceptance also remain prerequisites for
+adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -217,24 +220,39 @@ Its native status notice states that preparation is pending, then asks the user
 to open the list and select again. Fresh terminal input after each state checks
 that presenting feedback has not moved keyboard focus. The measured interval
 and existing read/time/traversal guards are experimental, not product limits or
-deadlines for entered native calls. Native image integration still owes feedback
-when no observable origin can be acquired, permission-loss policy and measured
-product limits. Actual Accessibility toggle-off now reproduces this gap:
-observer registration returns `apiDisabled` before the controller obtains an
-origin, and selecting the image row refuses without a notice. A successful
+deadlines for entered native calls. Native image integration still owes the
+complete permission-loss policy and measured product limits. In the inherited
+candidate, actual Accessibility toggle-off makes observer registration return
+`apiDisabled` before the controller obtains an origin, and selecting the image
+row refuses without a notice. A successful
 `tccutil reset` alone did not reproduce denial in the same experiment. Permission
 qualification must use an actual native failure or fresh trust observation;
 the controller's saved initial-focus trust field may predate the loss.
 
-Report permission refusal even when no AX window can be acquired, with a
-demonstrated bounded lifetime and actionable instructions. A weaker application
-identity may scope feedback only; it cannot authorize image focus. Native setup
-failure must not depend on successful watcher registration to become visible.
+Report permission refusal even when no AX window can be acquired. Establish
+application departure observation before native window acquisition. A fresh,
+promptless calling-process trust check and actual acquisition failures run
+outside Scheme admission. A weaker application identity scopes feedback only;
+it cannot authorize image focus. Native setup failure must not depend on
+successful AX watcher registration to become visible.
+
+The permission-feedback candidate presents fixed native instructions to enable
+Modaliser in System Settings → Privacy & Security → Accessibility, then open
+the editor list and select again. The application-only notice expires, clears
+on application departure or idle disposal, and is replaced by later acquisition.
+Expiry must continue during native menu tracking; it must not move acquisition
+or Scheme work into that nested event loop. The experiment's eight-second lease
+is a qualification guard, not a chosen product display duration or a deadline
+for entered native work. A fresh printable key reaches the original terminal
+while this notice is shown. Other post-denial input was inconsistent, as in the
+baseline; normal keyboard availability under revoked permission remains open.
+
 Observe permission outside Scheme admission, revoke future authority when loss
 is observed, and preserve actual-return ownership for existing work. Restoring
-permission must not replay the refused row. The baseline verifies a later fresh
-listing/selection and image keyboard effect without restarting either process;
-it does not yet qualify permission loss during held work or adopt a repair.
+permission must not replay the refused row. The feedback candidate verifies a
+later fresh listing/selection and image keyboard effect without restarting
+either process. This qualifies acquisition refusal and explicit retry, not
+permission-first cancellation during ready, selected or held work.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold
@@ -245,9 +263,9 @@ executing the previously refused row. If a cancelled operation still owns work,
 that listing requests cleanup and shows the fixed finishing notice instead.
 
 The notice needs an originating application/window lifetime even when source
-acquisition has already returned. The current candidate retains its one existing
-origin watcher after acquisition failure, without retaining a source worker,
-granting readiness or creating work for each row. A late selection from the
+acquisition has already returned. When a native origin was acquired, retain its
+existing origin watcher after acquisition failure, without retaining a source
+worker, granting readiness or creating work for each row. A late selection from the
 still-open list can then report unavailability. Observed application departure,
 window change and different-source replacement clear feedback and retire the
 origin lease; native subscriptions remain until entered work returns. Idle

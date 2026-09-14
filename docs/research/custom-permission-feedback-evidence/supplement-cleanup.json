@@ -1,0 +1,638 @@
+{
+  "applicationNoticeDeadline": 0,
+  "axWatching": false,
+  "bindingRunning": false,
+  "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+  "command": "b066f8f1-e3ed-4150-87e5-2122d7615d0e",
+  "disposed": true,
+  "dropped": 0,
+  "error": null,
+  "events": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 1,
+      "time": 1789401049.2278
+    },
+    {
+      "name": "boot",
+      "pid": 1280,
+      "seq": 2,
+      "time": 1789401049.235793,
+      "trusted": true
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 3,
+      "time": 1789401049.2870069
+    },
+    {
+      "name": "permission-observed",
+      "seq": 4,
+      "stage": "acquisition",
+      "time": 1789401049.287466,
+      "trusted": true
+    },
+    {
+      "generation": 1,
+      "name": "watch-installed",
+      "pid": 747,
+      "registered": 0,
+      "seq": 5,
+      "time": 1789401049.28891
+    },
+    {
+      "attempts": 1,
+      "largestTree": 466,
+      "marker": "antony.modaliser-companion.source-065d45e3-9476-4478-a648-6d154c3806c0",
+      "name": "binding-observed",
+      "passes": [
+        {
+          "attempt": 1,
+          "ended": 0.047916333333432704,
+          "matches": 1,
+          "nodes": 466,
+          "reads": 932,
+          "started": 0.0006569583333657647
+        }
+      ],
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "pid": 747,
+      "pollInterval": 0.02,
+      "reads": 936,
+      "seconds": 0.0594476249998479,
+      "seq": 6,
+      "time": 1789401049.348391
+    },
+    {
+      "generation": 1,
+      "name": "binding-ready",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "pid": 747,
+      "seq": 7,
+      "time": 1789401049.400723
+    },
+    {
+      "name": "app-departure",
+      "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+      "pid": 747,
+      "seq": 8,
+      "time": 1789401072.739356
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "app-departure",
+      "seq": 9,
+      "time": 1789401072.7393641
+    },
+    {
+      "attempts": 1,
+      "largestTree": 466,
+      "name": "binding-worker-return",
+      "passes": [
+        {
+          "attempt": 1,
+          "ended": 0.047916333333432704,
+          "matches": 1,
+          "nodes": 466,
+          "reads": 932,
+          "started": 0.0006569583333657647
+        }
+      ],
+      "pollInterval": 0.02,
+      "reads": 936,
+      "seconds": 23.457527833333188,
+      "seq": 10,
+      "time": 1789401072.746438
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "binding-return",
+      "seq": 11,
+      "time": 1789401072.746567
+    },
+    {
+      "generation": 2,
+      "name": "watch-stopped",
+      "seq": 12,
+      "time": 1789401072.786446
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 13,
+      "time": 1789401075.877922
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 14,
+      "time": 1789401075.887282
+    },
+    {
+      "name": "permission-observed",
+      "seq": 15,
+      "stage": "acquisition",
+      "time": 1789401075.889813,
+      "trusted": false
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "permission-denied",
+      "seq": 16,
+      "time": 1789401075.88982
+    },
+    {
+      "name": "watch-refused",
+      "reason": "trust",
+      "seq": 17,
+      "time": 1789401075.889822
+    },
+    {
+      "detail": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again.",
+      "name": "feedback-shown",
+      "renderer": "native-text",
+      "scope": "application",
+      "seq": 18,
+      "state": "permission",
+      "time": 1789401075.8912148,
+      "title": "Accessibility permission is required"
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "admission-refused",
+      "seq": 19,
+      "time": 1789401076.761479
+    },
+    {
+      "name": "refused-unavailable",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "preparing": false,
+      "seq": 20,
+      "time": 1789401076.761483,
+      "token": 2
+    },
+    {
+      "name": "app-departure",
+      "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+      "pid": 747,
+      "seq": 21,
+      "time": 1789401078.251827
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "app-departure",
+      "seq": 22,
+      "time": 1789401078.2518349
+    },
+    {
+      "generation": 4,
+      "name": "watch-stopped",
+      "seq": 23,
+      "time": 1789401078.286892
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 24,
+      "time": 1789401078.2871761
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 25,
+      "time": 1789401087.221257
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 26,
+      "time": 1789401087.238473
+    },
+    {
+      "name": "permission-observed",
+      "seq": 27,
+      "stage": "acquisition",
+      "time": 1789401087.240339,
+      "trusted": true
+    },
+    {
+      "generation": 5,
+      "name": "watch-installed",
+      "pid": 747,
+      "registered": 0,
+      "seq": 28,
+      "time": 1789401087.241566
+    },
+    {
+      "attempts": 1,
+      "largestTree": 466,
+      "marker": "antony.modaliser-companion.source-d6b6e388-946e-4dc5-8b89-cea70646c8ad",
+      "name": "binding-observed",
+      "passes": [
+        {
+          "attempt": 1,
+          "ended": 0.046994416666620964,
+          "matches": 1,
+          "nodes": 466,
+          "reads": 932,
+          "started": 0.000734916666715435
+        }
+      ],
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "pid": 747,
+      "pollInterval": 0.02,
+      "reads": 936,
+      "seconds": 0.058672624999871914,
+      "seq": 29,
+      "time": 1789401087.300277
+    },
+    {
+      "generation": 5,
+      "name": "binding-ready",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "pid": 747,
+      "seq": 30,
+      "time": 1789401087.300303
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 31,
+      "time": 1789401088.608655,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 32,
+      "time": 1789401088.608695,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 33,
+      "time": 1789401088.611357,
+      "token": 2
+    },
+    {
+      "beforeFocus": true,
+      "key": "6a4013c6-64a2-4a1d-9fb2-03cef2a2d7ed",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 34,
+      "time": 1789401088.85701,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 50.28875000016342,
+          "reads": 933,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 92.87433333338413,
+          "reads": 1866,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 135.669875000076,
+          "reads": 2799,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 189.7722500002601,
+          "reads": 3815,
+          "result": "resolved"
+        }
+      ],
+      "key": "6a4013c6-64a2-4a1d-9fb2-03cef2a2d7ed",
+      "mapping": {
+        "column": 1,
+        "container": "2f3cf005-0545-4b3b-9450-63f408bddb1b",
+        "groups": 1,
+        "leafPath": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "name": "focus.svg",
+        "placeholder": "webview-editor-element-d5387b64-ab79-4997-acef-ade0df25a389",
+        "slot": 0
+      },
+      "name": "image-observed",
+      "nodes": 468,
+      "outcome": "prepared",
+      "pid": 747,
+      "reads": 4833,
+      "seconds": 0.24351549999983035,
+      "seq": 35,
+      "time": 1789401088.857014,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 36,
+      "time": 1789401088.857018,
+      "token": 2
+    },
+    {
+      "name": "native-enter",
+      "seq": 37,
+      "time": 1789401088.85702,
+      "token": 2
+    },
+    {
+      "name": "native-return",
+      "seq": 38,
+      "time": 1789401088.857078,
+      "token": 2
+    },
+    {
+      "name": "native-returned",
+      "seq": 39,
+      "time": 1789401088.857088,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 40,
+      "time": 1789401088.868322,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 41,
+      "time": 1789401088.868324,
+      "token": 2
+    },
+    {
+      "name": "result-returned",
+      "seq": 42,
+      "time": 1789401088.868334,
+      "token": 2
+    },
+    {
+      "id": "b066f8f1-e3ed-4150-87e5-2122d7615d0e",
+      "name": "command-return",
+      "seq": 43,
+      "time": 1789401216.989428
+    },
+    {
+      "attempts": 1,
+      "largestTree": 466,
+      "name": "binding-worker-return",
+      "passes": [
+        {
+          "attempt": 1,
+          "ended": 0.046994416666620964,
+          "matches": 1,
+          "nodes": 466,
+          "reads": 932,
+          "started": 0.000734916666715435
+        }
+      ],
+      "pollInterval": 0.02,
+      "reads": 936,
+      "seconds": 129.7611429583335,
+      "seq": 44,
+      "time": 1789401217.002554
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "binding-return",
+      "seq": 45,
+      "time": 1789401217.0025911
+    },
+    {
+      "generation": 6,
+      "name": "watch-stopped",
+      "seq": 46,
+      "time": 1789401217.037922
+    }
+  ],
+  "feedback": null,
+  "feedbackScope": null,
+  "focus": {
+    "pid": 747,
+    "read": 0,
+    "trusted": true
+  },
+  "generation": 6,
+  "lastSequence": 46,
+  "lifetime": {
+    "armed": [],
+    "counters": {
+      "image-read": 9666,
+      "source-enable": 4,
+      "source-read": 3668
+    },
+    "events": [
+      {
+        "counters": {},
+        "name": "owner-installed",
+        "sequence": 1,
+        "stage": "owner",
+        "time": 1306.7296909583333
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "object-released",
+        "sequence": 2,
+        "stage": "image-observation",
+        "time": 1986.5614808750001
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "object-released",
+        "sequence": 3,
+        "stage": "source-observation",
+        "time": 2041.7929310000002
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "registration-released",
+        "sequence": 4,
+        "stage": "owner",
+        "time": 2074.283740791667
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "controller-deinit",
+        "sequence": 5,
+        "stage": "owner",
+        "time": 2074.3429285833336
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "owner-installed",
+        "sequence": 6,
+        "stage": "owner",
+        "time": 2182.9690595833335
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 2,
+          "source-read": 1796
+        },
+        "name": "registration-released",
+        "sequence": 7,
+        "stage": "owner",
+        "time": 2183.0379850416666
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 2,
+          "source-read": 1796
+        },
+        "name": "object-released",
+        "sequence": 8,
+        "stage": "source-observation",
+        "time": 2183.0382443333333
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 2,
+          "source-read": 1796
+        },
+        "name": "controller-deinit",
+        "sequence": 9,
+        "stage": "owner",
+        "time": 2183.082564916667
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 2,
+          "source-read": 1796
+        },
+        "name": "owner-installed",
+        "sequence": 10,
+        "stage": "owner",
+        "time": 2294.4176099583333
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 2,
+          "source-read": 1796
+        },
+        "name": "registration-released",
+        "sequence": 11,
+        "stage": "owner",
+        "time": 2294.4890806666667
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 2,
+          "source-read": 1796
+        },
+        "name": "controller-deinit",
+        "sequence": 12,
+        "stage": "owner",
+        "time": 2294.5915988750003
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 2,
+          "source-read": 1796
+        },
+        "name": "owner-installed",
+        "sequence": 13,
+        "stage": "owner",
+        "time": 2355.0269797083333
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 3,
+          "source-read": 2732
+        },
+        "name": "object-released",
+        "sequence": 14,
+        "stage": "source-observation",
+        "time": 2378.5456890833334
+      },
+      {
+        "counters": {
+          "image-read": 9666,
+          "source-enable": 4,
+          "source-read": 3668
+        },
+        "name": "object-released",
+        "sequence": 15,
+        "stage": "image-observation",
+        "time": 2394.6562658750004
+      },
+      {
+        "counters": {
+          "image-read": 9666,
+          "source-enable": 4,
+          "source-read": 3668
+        },
+        "name": "object-released",
+        "sequence": 16,
+        "stage": "source-observation",
+        "time": 2522.8019940000004
+      }
+    ],
+    "held": [],
+    "sequence": 16
+  },
+  "originWanted": false,
+  "permissionObservation": {
+    "stage": "acquisition",
+    "time": 1789401087.2403312,
+    "trusted": true
+  },
+  "ready": false,
+  "renderedFeedback": null,
+  "retained": 0,
+  "watching": false
+}

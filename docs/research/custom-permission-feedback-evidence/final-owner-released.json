@@ -1,0 +1,801 @@
+{
+  "applicationNoticeDeadline": 0,
+  "axWatching": false,
+  "bindingRunning": false,
+  "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+  "command": "6c1d4956-71c1-455d-9e22-3fa6a5b4adbd",
+  "disposed": true,
+  "dropped": 0,
+  "error": null,
+  "events": [
+    {
+      "name": "boot",
+      "pid": 1280,
+      "seq": 1,
+      "time": 1789400000.9745631,
+      "trusted": true
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 2,
+      "time": 1789400220.2718248
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 3,
+      "time": 1789400220.2836208
+    },
+    {
+      "name": "permission-observed",
+      "seq": 4,
+      "stage": "acquisition",
+      "time": 1789400220.287194,
+      "trusted": false
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "permission-denied",
+      "seq": 5,
+      "time": 1789400220.287225
+    },
+    {
+      "name": "watch-refused",
+      "reason": "trust",
+      "seq": 6,
+      "time": 1789400220.287228
+    },
+    {
+      "detail": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again.",
+      "name": "feedback-shown",
+      "renderer": "native-text",
+      "scope": "application",
+      "seq": 7,
+      "state": "permission",
+      "time": 1789400220.290098,
+      "title": "Accessibility permission is required"
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "admission-refused",
+      "seq": 8,
+      "time": 1789400221.1323972
+    },
+    {
+      "name": "refused-unavailable",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "preparing": false,
+      "seq": 9,
+      "time": 1789400221.1324,
+      "token": 2
+    },
+    {
+      "generation": 1,
+      "mode": "kCFRunLoopDefaultMode",
+      "name": "application-notice-expired",
+      "seq": 10,
+      "time": 1789400228.289794
+    },
+    {
+      "generation": 2,
+      "name": "watch-stopped",
+      "seq": 11,
+      "time": 1789400228.2900062
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 12,
+      "time": 1789400228.290749
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 13,
+      "time": 1789400414.9848518
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 14,
+      "time": 1789400414.991519
+    },
+    {
+      "name": "permission-observed",
+      "seq": 15,
+      "stage": "acquisition",
+      "time": 1789400414.994063,
+      "trusted": false
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "permission-denied",
+      "seq": 16,
+      "time": 1789400414.99407
+    },
+    {
+      "name": "watch-refused",
+      "reason": "trust",
+      "seq": 17,
+      "time": 1789400414.994072
+    },
+    {
+      "detail": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again.",
+      "name": "feedback-shown",
+      "renderer": "native-text",
+      "scope": "application",
+      "seq": 18,
+      "state": "permission",
+      "time": 1789400414.995465,
+      "title": "Accessibility permission is required"
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "admission-refused",
+      "seq": 19,
+      "time": 1789400415.851846
+    },
+    {
+      "name": "refused-unavailable",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "preparing": false,
+      "seq": 20,
+      "time": 1789400415.851849,
+      "token": 2
+    },
+    {
+      "generation": 3,
+      "mode": "NSEventTrackingRunLoopMode",
+      "name": "application-notice-expired",
+      "seq": 21,
+      "time": 1789400422.994245
+    },
+    {
+      "generation": 4,
+      "name": "watch-stopped",
+      "seq": 22,
+      "time": 1789400422.994337
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 23,
+      "time": 1789400422.99471
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 24,
+      "time": 1789400532.602427
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 25,
+      "time": 1789400532.641593
+    },
+    {
+      "name": "permission-observed",
+      "seq": 26,
+      "stage": "acquisition",
+      "time": 1789400532.644207,
+      "trusted": false
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "permission-denied",
+      "seq": 27,
+      "time": 1789400532.644216
+    },
+    {
+      "name": "watch-refused",
+      "reason": "trust",
+      "seq": 28,
+      "time": 1789400532.644218
+    },
+    {
+      "detail": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again.",
+      "name": "feedback-shown",
+      "renderer": "native-text",
+      "scope": "application",
+      "seq": 29,
+      "state": "permission",
+      "time": 1789400532.645694,
+      "title": "Accessibility permission is required"
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "admission-refused",
+      "seq": 30,
+      "time": 1789400533.462405
+    },
+    {
+      "name": "refused-unavailable",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "preparing": false,
+      "seq": 31,
+      "time": 1789400533.462408,
+      "token": 2
+    },
+    {
+      "generation": 5,
+      "mode": "NSEventTrackingRunLoopMode",
+      "name": "application-notice-expired",
+      "seq": 32,
+      "time": 1789400540.644151
+    },
+    {
+      "generation": 6,
+      "name": "watch-stopped",
+      "seq": 33,
+      "time": 1789400540.644371
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 34,
+      "time": 1789400540.6448622
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 35,
+      "time": 1789400629.96842
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 36,
+      "time": 1789400630.001328
+    },
+    {
+      "name": "permission-observed",
+      "seq": 37,
+      "stage": "acquisition",
+      "time": 1789400630.003947,
+      "trusted": false
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "permission-denied",
+      "seq": 38,
+      "time": 1789400630.003955
+    },
+    {
+      "name": "watch-refused",
+      "reason": "trust",
+      "seq": 39,
+      "time": 1789400630.003957
+    },
+    {
+      "detail": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again.",
+      "name": "feedback-shown",
+      "renderer": "native-text",
+      "scope": "application",
+      "seq": 40,
+      "state": "permission",
+      "time": 1789400630.005365,
+      "title": "Accessibility permission is required"
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "admission-refused",
+      "seq": 41,
+      "time": 1789400630.833603
+    },
+    {
+      "name": "refused-unavailable",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "preparing": false,
+      "seq": 42,
+      "time": 1789400630.833607,
+      "token": 2
+    },
+    {
+      "generation": 7,
+      "mode": "NSEventTrackingRunLoopMode",
+      "name": "application-notice-expired",
+      "seq": 43,
+      "time": 1789400638.011675
+    },
+    {
+      "generation": 8,
+      "name": "watch-stopped",
+      "seq": 44,
+      "time": 1789400638.011761
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 45,
+      "time": 1789400638.012073
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 46,
+      "time": 1789400679.648099
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 47,
+      "time": 1789400679.686923
+    },
+    {
+      "name": "permission-observed",
+      "seq": 48,
+      "stage": "acquisition",
+      "time": 1789400679.688356,
+      "trusted": true
+    },
+    {
+      "generation": 9,
+      "name": "watch-installed",
+      "pid": 747,
+      "registered": 0,
+      "seq": 49,
+      "time": 1789400679.690853
+    },
+    {
+      "attempts": 2,
+      "largestTree": 447,
+      "marker": "antony.modaliser-companion.source-e449d901-5168-44cf-ad56-cbc9fc18fb4a",
+      "name": "binding-observed",
+      "passes": [
+        {
+          "attempt": 1,
+          "ended": 0.04822487500018724,
+          "matches": 0,
+          "nodes": 445,
+          "reads": 890,
+          "started": 0.0021092916667839745
+        },
+        {
+          "attempt": 2,
+          "ended": 0.11454429166678892,
+          "matches": 1,
+          "nodes": 447,
+          "reads": 894,
+          "started": 0.07352345833351137
+        }
+      ],
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "pid": 747,
+      "pollInterval": 0.02,
+      "reads": 1789,
+      "seconds": 0.12638154166666027,
+      "seq": 50,
+      "time": 1789400679.817267
+    },
+    {
+      "generation": 9,
+      "name": "binding-ready",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "pid": 747,
+      "seq": 51,
+      "time": 1789400679.817292
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 52,
+      "time": 1789400680.5058641,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 53,
+      "time": 1789400680.505934,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 54,
+      "time": 1789400680.50985,
+      "token": 2
+    },
+    {
+      "beforeFocus": true,
+      "key": "d73c9822-3940-406d-92ff-ae4633385446",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 55,
+      "time": 1789400680.7628179,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 48.97395833336304,
+          "reads": 933,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 94.22862499991425,
+          "reads": 1866,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 139.3463750000592,
+          "reads": 2799,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 194.7789166667917,
+          "reads": 3815,
+          "result": "resolved"
+        }
+      ],
+      "key": "d73c9822-3940-406d-92ff-ae4633385446",
+      "mapping": {
+        "column": 1,
+        "container": "2f3cf005-0545-4b3b-9450-63f408bddb1b",
+        "groups": 1,
+        "leafPath": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "name": "focus.svg",
+        "placeholder": "webview-editor-element-d5387b64-ab79-4997-acef-ade0df25a389",
+        "slot": 0
+      },
+      "name": "image-observed",
+      "nodes": 468,
+      "outcome": "prepared",
+      "pid": 747,
+      "reads": 4833,
+      "seconds": 0.2507554999999684,
+      "seq": 56,
+      "time": 1789400680.7628222,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 57,
+      "time": 1789400680.762827,
+      "token": 2
+    },
+    {
+      "name": "native-enter",
+      "seq": 58,
+      "time": 1789400680.7628288,
+      "token": 2
+    },
+    {
+      "name": "native-return",
+      "seq": 59,
+      "time": 1789400680.762888,
+      "token": 2
+    },
+    {
+      "name": "native-returned",
+      "seq": 60,
+      "time": 1789400680.76313,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 61,
+      "time": 1789400680.7670379,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 62,
+      "time": 1789400680.767043,
+      "token": 2
+    },
+    {
+      "name": "result-returned",
+      "seq": 63,
+      "time": 1789400680.767116,
+      "token": 2
+    },
+    {
+      "name": "app-departure",
+      "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+      "pid": 747,
+      "seq": 64,
+      "time": 1789400735.985486
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "app-departure",
+      "seq": 65,
+      "time": 1789400735.985496
+    },
+    {
+      "attempts": 2,
+      "largestTree": 447,
+      "name": "binding-worker-return",
+      "passes": [
+        {
+          "attempt": 1,
+          "ended": 0.04822487500018724,
+          "matches": 0,
+          "nodes": 445,
+          "reads": 890,
+          "started": 0.0021092916667839745
+        },
+        {
+          "attempt": 2,
+          "ended": 0.11454429166678892,
+          "matches": 1,
+          "nodes": 447,
+          "reads": 894,
+          "started": 0.07352345833351137
+        }
+      ],
+      "pollInterval": 0.02,
+      "reads": 1789,
+      "seconds": 56.303382916666806,
+      "seq": 66,
+      "time": 1789400735.99419
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "binding-return",
+      "seq": 67,
+      "time": 1789400735.994216
+    },
+    {
+      "generation": 10,
+      "name": "watch-stopped",
+      "seq": 68,
+      "time": 1789400736.0354419
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 69,
+      "time": 1789400739.119036
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 70,
+      "time": 1789400739.136704
+    },
+    {
+      "name": "permission-observed",
+      "seq": 71,
+      "stage": "acquisition",
+      "time": 1789400739.141314,
+      "trusted": false
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "permission-denied",
+      "seq": 72,
+      "time": 1789400739.1413279
+    },
+    {
+      "name": "watch-refused",
+      "reason": "trust",
+      "seq": 73,
+      "time": 1789400739.141331
+    },
+    {
+      "detail": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again.",
+      "name": "feedback-shown",
+      "renderer": "native-text",
+      "scope": "application",
+      "seq": 74,
+      "state": "permission",
+      "time": 1789400739.143849,
+      "title": "Accessibility permission is required"
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "admission-refused",
+      "seq": 75,
+      "time": 1789400740.009904
+    },
+    {
+      "name": "refused-unavailable",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "preparing": false,
+      "seq": 76,
+      "time": 1789400740.009908,
+      "token": 2
+    },
+    {
+      "name": "app-departure",
+      "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+      "pid": 747,
+      "seq": 77,
+      "time": 1789400741.610258
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "app-departure",
+      "seq": 78,
+      "time": 1789400741.6102672
+    },
+    {
+      "generation": 12,
+      "name": "watch-stopped",
+      "seq": 79,
+      "time": 1789400741.636261
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 80,
+      "time": 1789400741.6461868
+    },
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 81,
+      "time": 1789400764.779803
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "seq": 82,
+      "time": 1789400764.7884378
+    },
+    {
+      "name": "permission-observed",
+      "seq": 83,
+      "stage": "acquisition",
+      "time": 1789400764.7913918,
+      "trusted": false
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "permission-denied",
+      "seq": 84,
+      "time": 1789400764.7914
+    },
+    {
+      "name": "watch-refused",
+      "reason": "trust",
+      "seq": 85,
+      "time": 1789400764.7914019
+    },
+    {
+      "detail": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again.",
+      "name": "feedback-shown",
+      "renderer": "native-text",
+      "scope": "application",
+      "seq": 86,
+      "state": "permission",
+      "time": 1789400764.792935,
+      "title": "Accessibility permission is required"
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "admission-refused",
+      "seq": 87,
+      "time": 1789400765.6382651
+    },
+    {
+      "name": "refused-unavailable",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1dunkc-ly-644qw.sock",
+      "preparing": false,
+      "seq": 88,
+      "time": 1789400765.638268,
+      "token": 2
+    },
+    {
+      "id": "16bf000e-4d84-4260-8194-cb82843acf98",
+      "name": "command-return",
+      "seq": 89,
+      "time": 1789400767.134725
+    },
+    {
+      "generation": 14,
+      "name": "watch-stopped",
+      "seq": 90,
+      "time": 1789400767.134951
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 91,
+      "time": 1789400767.135443
+    },
+    {
+      "id": "6c1d4956-71c1-455d-9e22-3fa6a5b4adbd",
+      "name": "command-return",
+      "seq": 92,
+      "time": 1789400768.48497
+    },
+    {
+      "name": "controller-retired",
+      "seq": 93,
+      "time": 1789400768.5425959
+    }
+  ],
+  "feedback": null,
+  "feedbackScope": null,
+  "focus": {
+    "pid": 747,
+    "read": 0,
+    "trusted": true
+  },
+  "generation": 14,
+  "lastSequence": 92,
+  "lifetime": {
+    "armed": [],
+    "counters": {
+      "image-read": 4833,
+      "source-enable": 1,
+      "source-read": 1789
+    },
+    "events": [
+      {
+        "counters": {},
+        "name": "owner-installed",
+        "sequence": 1,
+        "stage": "owner",
+        "time": 1306.7296909583333
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "object-released",
+        "sequence": 2,
+        "stage": "image-observation",
+        "time": 1986.5614808750001
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "object-released",
+        "sequence": 3,
+        "stage": "source-observation",
+        "time": 2041.7929310000002
+      },
+      {
+        "counters": {
+          "image-read": 4833,
+          "source-enable": 1,
+          "source-read": 1789
+        },
+        "name": "registration-released",
+        "sequence": 4,
+        "stage": "owner",
+        "time": 2074.283740791667
+      }
+    ],
+    "held": [],
+    "sequence": 4
+  },
+  "originWanted": false,
+  "permissionObservation": {
+    "stage": "acquisition",
+    "time": 1789400764.7913861,
+    "trusted": false
+  },
+  "ready": false,
+  "renderedFeedback": null,
+  "retained": 0,
+  "watching": false
+}

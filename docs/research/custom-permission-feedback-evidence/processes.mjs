@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import { writeFileSync } from 'node:fs';
+import { run } from './drive.mjs';
+import { pause, read } from './guest.mjs';
+const phase = process.argv[2];
+assert(['before', 'after'].includes(phase));
+const path = '/tmp/k159-processes-' + phase;
+run('file', 'exec', `ps -axo pid,lstart,command > ${path}.next && mv ${path}.next ${path}.txt`, '--detach', '--timeout', '2');
+await pause(400);
+writeFileSync(new URL('processes-' + phase + '.txt', import.meta.url), read(path + '.txt'));
+console.log(phase + ': process identity captured');

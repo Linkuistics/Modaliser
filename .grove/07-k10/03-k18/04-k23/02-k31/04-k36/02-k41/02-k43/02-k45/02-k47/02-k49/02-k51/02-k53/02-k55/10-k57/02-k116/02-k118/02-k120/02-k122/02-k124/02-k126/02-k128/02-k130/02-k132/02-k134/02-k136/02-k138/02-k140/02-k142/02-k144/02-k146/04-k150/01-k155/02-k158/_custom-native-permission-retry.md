@@ -1,4 +1,4 @@
-# custom-native-permission-retry-k158
+# custom-native-permission-retry-k158 — brief
 
 ## Goal
 Resolve and qualify the actual permission denial established by custom-native-permission-baseline-k157, including refusal without a native origin and retained work through revocation.
@@ -16,3 +16,7 @@ Read docs/research/custom-native-permission-baseline.md and its exact evidence m
 
 ## Notes
 Use a new owned TestAnyware clone and a new evidence directory; the k157 VM is stopped and its artifacts remain immutable. The retained directory's drive.mjs pins custom-permission-k155 and is provenance, not permission to reuse an unavailable/default guest. No host GUI, crash recovery, notebook remedy, browser, loading or install/version policy change.
+
+## Decomposition
+
+The no-origin refusal/feedback and permission-first retained-work tests need separate runtime cohorts. custom-native-permission-feedback-k159 owns an independently verifiable denial repair, application-only notice lifetime and explicit retry. custom-native-permission-revocation-k160 consumes that candidate and qualifies actual loss through acquisition, ready/selected and held work. Every original completion condition above remains this node's obligation; neither a notice nor a restored-permission keyboard pass closes the retained-work matrix.

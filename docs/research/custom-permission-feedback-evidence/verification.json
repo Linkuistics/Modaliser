@@ -1,0 +1,25 @@
+{
+  "time": "2026-09-14T15:54:12.568Z",
+  "passed": true,
+  "buildStatus": 0,
+  "checks": [
+    {
+      "command": "node docs/research/custom-permission-feedback-evidence/verify.mjs",
+      "status": 0,
+      "stdout": "PASS: inherited failure; three actual denials; five rejected corruptions; native image retry; tracking expiry, departure, disposal; fixed processes and input identities",
+      "stderr": ""
+    },
+    {
+      "command": "node docs/research/custom-permission-feedback-evidence/painted-control/retry.mjs",
+      "status": 0,
+      "stdout": "{\"passed\":true,\"paintedRows\":true,\"samePID\":1280,\"proof\":{\"mapping\":{\"column\":1,\"container\":\"2f3cf005-0545-4b3b-9450-63f408bddb1b\",\"groups\":1,\"leafPath\":[0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,2,0,1,0,0,0,0,1,0],\"name\":\"focus.svg\",\"placeholder\":\"webview-editor-element-d5387b64-ab79-4997-acef-ade0df25a389\",\"slot\":0},\"imageCount\":1,\"scroll\":441,\"nativeReads\":4833,\"seconds\":0.24351549999983035},\"inputs\":38}",
+      "stderr": ""
+    }
+  ],
+  "vmStopped": {
+    "id": "custom-permission-feedback-k159",
+    "ok": true,
+    "schema_version": "1.0",
+    "stopped": true
+  }
+}

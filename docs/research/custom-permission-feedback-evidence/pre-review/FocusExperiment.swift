@@ -1,0 +1,744 @@
+import AppKit
+import ApplicationServices
+import Foundation
+import LispKit
+
+// Retained experiment, compiled into a temporary Modaliser build. The command
+// file and journal are instrumentation, never proposed product interfaces.
+private final class EventJournal {
+    private let lock = NSLock()
+    private var rows: [[String: Any]] = []
+    private var sequence = 0
+    private var dropped = 0
+
+    func add(_ name: String, _ fields: [String: Any] = [:]) {
+        lock.lock()
+        defer { lock.unlock() }
+        sequence += 1
+        if rows.count == 2048 {
+            dropped += 1
+            return
+        }
+        var row = fields
+        row["seq"] = sequence
+        row["name"] = name
+        row["time"] = Date().timeIntervalSince1970
+        rows.append(row)
+    }
+
+    func snapshot() -> [String: Any] {
+        lock.lock()
+        defer { lock.unlock() }
+        return ["events": rows, "lastSequence": sequence, "dropped": dropped]
+    }
+}
+
+// A single process-owned slot survives release of the Scheme registration.
+// A parked owner occupies this slot until explicit cleanup observes retirement.
+private final class FocusEventExperimentOwner {
+    static let shared = FocusEventExperimentOwner()
+    private var current: FocusEventExperiment?
+
+    func acquire() -> FocusEventExperiment? {
+        precondition(Thread.isMainThread)
+        guard current == nil else {
+            LifetimeProbe.shared.mark("replacement-refused")
+            return nil
+        }
+        let next = FocusEventExperiment()
+        current = next
+        next.didRetire = { [weak self, weak next] in
+            guard let self, let next, self.current === next else { return }
+            self.current = nil
+        }
+        LifetimeProbe.shared.mark("owner-installed")
+        return next
+    }
+
+    func requestCleanup(_ peer: String) {
+        precondition(Thread.isMainThread)
+        current?.prepare(peer)
+    }
+}
+
+private final class FocusEventExperimentRegistration {
+    let experiment: FocusEventExperiment
+    init(_ experiment: FocusEventExperiment) { self.experiment = experiment }
+    deinit {
+        let experiment = experiment
+        // The deferred branch is an explicitly selected broken control only.
+        let deferred = LifetimeProbe.shared.registrationCancellationDeferred
+        if !deferred { experiment.cancelRegistration() }
+        LifetimeProbe.shared.mark("registration-released")
+        LifetimeProbe.shared.enqueueCleanup {
+            if deferred { experiment.cancelRegistration() }
+            experiment.detachRegistration()
+        }
+    }
+}
+
+final class FocusEventExperimentLibrary: NativeLibrary {
+    private var registration: FocusEventExperimentRegistration?
+    override class var name: [String] { ["modaliser", "focus-event-experiment-native"] }
+    override func dependencies() { self.`import`(from: ["lispkit", "base"], "define") }
+    override func declarations() {
+        define(Procedure("focus-event-experiment-start", start))
+        define(Procedure("focus-event-experiment-admit", admit))
+        define(Procedure("focus-event-experiment-prepare", prepare))
+    }
+    private func attach() -> FocusEventExperiment? {
+        precondition(Thread.isMainThread)
+        if let registration { return registration.experiment }
+        guard let next = FocusEventExperimentOwner.shared.acquire() else { return nil }
+        next.initializeCarrier()
+        registration = FocusEventExperimentRegistration(next)
+        next.releaseRegistration = { [weak self] in self?.registration = nil }
+        DispatchQueue.main.async { next.beginControls() }
+        return next
+    }
+    private func start() -> Expr {
+        DispatchQueue.main.async { [weak self] in _ = self?.attach() }
+        return .void
+    }
+    private func prepare(_ peer: Expr) throws -> Expr {
+        let path = try peer.asString()
+        if let experiment = attach() { experiment.prepare(path) }
+        else { FocusEventExperimentOwner.shared.requestCleanup(path) }
+        return .void
+    }
+    private func admit(_ peer: Expr, _ token: Expr) throws -> Expr {
+        let path = try peer.asString()
+        let number = try token.asInt64()
+        if let registration { registration.experiment.admit(path, number) }
+        else { FocusEventExperimentOwner.shared.requestCleanup(path) }
+        return .void
+    }
+}
+
+private final class FocusEventExperiment {
+    private enum Feedback: String { case preparing, ready, unavailable, finishing, permission }
+    var evaluate: ((String) throws -> Void)?
+    var releaseRegistration: (() -> Void)?
+    var didRetire: (() -> Void)?
+    private var detached = false
+    private var registrationCancelled = false
+    deinit {
+        LifetimeProbe.shared.mark("controller-deinit")
+        DispatchQueue.main.async { LifetimeProbe.shared.publish() }
+    }
+    private let journal = EventJournal()
+    private let lock = NSLock()
+    // Serializes source publication/revocation with the whole admission handoff.
+    // Owner callbacks may reenter bounded memory work on the mutating thread.
+    // Neither this gate nor the state mutex spans socket or native I/O.
+    private let admissionLock = NSRecursiveLock()
+    private var ready = false
+    private var disposed = false
+    private var retained = 0
+    private var timer: Foundation.Timer?
+    private var lastCommand = ""
+    // The following state is used only by the main run loop.
+    private var workspaceObservers: [NSObjectProtocol] = []
+    private var axObserver: AXObserver?
+    private var axApplication: AXUIElement?
+    private var windowCookie: UInt?
+    private var previousCookie: UInt?
+    private var notification = kAXFocusedWindowChangedNotification as CFString
+    private var watchedPID: pid_t = 0
+    private var generation = 0
+    private var initialFocus: [String: Any] = [:]
+    private var lastFailure: String?
+    private var boundPeer: String?
+    private var pendingPeer: String?
+    private var autoEnabled = true
+    private var bindingWanted = false
+    private var bindingRunning = false
+    private var closing = false
+    private var nativeSource: (pid: pid_t, window: AXUIElement)?
+    private var feedback: Feedback?
+    // One native origin lease also covers a row selected after acquisition
+    // returns. Failure cannot leave a notice without departure observers.
+    private var originWanted = false
+    // An application-only origin may own a notice, never native readiness.
+    // Eight seconds is an experiment guard; product policy remains unchosen.
+    private var applicationNoticeDeadline: TimeInterval?
+    private var permissionDenied = false
+    private var permissionObservation: [String: Any] = [:]
+    // Rendered only on a later main-loop turn, outside Scheme admission.
+    private var shownFeedback: Feedback?
+    private var feedbackPanel: NSPanel?
+    private let bindingQueue = DispatchQueue(label: "modaliser.source-binding.io")
+
+    private lazy var carrier = SwiftCarrier(
+        observe: { [weak self] name, token in
+            guard let self else { return }
+            self.journal.add(name, ["token": token])
+            if name.hasPrefix("result-") {
+                self.state {
+                    self.retained -= 1
+                    if self.disposed && self.retained == 0 {
+                        self.originWanted = false
+                        self.feedback = nil
+                    }
+                }
+            }
+        },
+        prepare: { [weak self] target, key, current in
+            guard let self, let source = self.state({ self.ready ? self.nativeSource : nil }) else {
+                throw BindingRefusal.refused("native-source-unavailable")
+            }
+            return try prepareImage(target, key: key, source: source, current: current) { fields in
+                self.journal.add("image-observed", fields)
+            }
+        }
+    )
+
+    // Called under Scheme evaluation: bounded memory only. The timer consumes
+    // one latest peer; repeated listings never enqueue source setup jobs.
+    func prepare(_ peer: String) {
+        precondition(Thread.isMainThread)
+        // Listing is an explicit cleanup request, even when admission is closed.
+        // This only schedules an already parked invocation's finite observation.
+        carrier.retryRetirement()
+        if state({ boundPeer != nil && boundPeer != peer }) { revokeSource("different-preparation") }
+        state {
+            feedback = originWanted && retained > 0 && !ready ? .finishing : nil
+            guard !disposed && autoEnabled else { return }
+            if peer == boundPeer && (ready || bindingRunning && bindingWanted) { return }
+            pendingPeer = peer
+        }
+        journal.add("prepare-request", ["peer": peer])
+    }
+
+    private func preparePending() {
+        let peer = state { () -> String? in
+            guard retained == 0 && !bindingRunning && !disposed else { return nil }
+            let peer = pendingPeer
+            pendingPeer = nil
+            return peer
+        }
+        guard let peer else { return }
+        if !workspaceObservers.isEmpty { stopWatching(clearFeedback: false) }
+        boundPeer = peer
+        state {
+            closing = false
+            bindingWanted = true
+        }
+        journal.add("automatic-bind", ["peer": peer])
+        startWatching()
+    }
+
+    private func state<T>(_ body: () -> T) -> T {
+        lock.lock()
+        defer { lock.unlock() }
+        return body()
+    }
+
+    func admit(_ peer: String, _ token: Int64) {
+        precondition(Thread.isMainThread)
+        admissionLock.lock()
+        defer { admissionLock.unlock() }
+        let accepted = state { () -> Bool in
+            guard ready && !disposed && peer == boundPeer else { return false }
+            feedback = nil
+            retained += 1
+            return true
+        }
+        guard accepted else {
+            let preparing = state {
+                !disposed && autoEnabled && retained == 0
+                    && ((peer == boundPeer && bindingRunning && bindingWanted)
+                        || (peer == pendingPeer && !bindingRunning))
+            }
+            if !preparing { invalidateSource(peer == boundPeer ? "admission-refused" : "different-admission") }
+            state {
+                if originWanted && retained > 0 { feedback = .finishing }
+                else if !disposed {
+                    feedback = preparing ? .preparing : (originWanted ? (permissionDenied ? .permission : .unavailable) : nil)
+                }
+            }
+            journal.add("refused-unavailable", ["token": token, "peer": peer, "preparing": preparing])
+            carrier.retryRetirement()
+            return
+        }
+        journal.add("admitted", ["token": token, "peer": peer])
+        carrier.submit(peer, token)
+    }
+
+    func beginControls() {
+        precondition(Thread.isMainThread)
+        guard timer == nil else { return }
+        journal.add("boot", ["pid": getpid(), "trusted": AXIsProcessTrusted()])
+        timer = Foundation.Timer.scheduledTimer(withTimeInterval: 0.05, repeats: true) { [weak self] _ in
+            self?.tick()
+            LifetimeProbe.shared.pollRelease()
+        }
+    }
+
+    func initializeCarrier() {
+        precondition(Thread.isMainThread)
+        _ = carrier
+    }
+
+    // Called synchronously by ARC, including off the main loop. Both locks
+    // protect bounded memory only; no socket, native call or UI runs here.
+    func cancelRegistration() {
+        admissionLock.lock()
+        defer { admissionLock.unlock() }
+        let first = state { () -> Bool in
+            guard !registrationCancelled else { return false }
+            registrationCancelled = true
+            disposed = true
+            ready = false
+            bindingWanted = false
+            pendingPeer = nil
+            if retained == 0 { originWanted = false }
+            feedback = originWanted ? .finishing : nil
+            return true
+        }
+        if first { carrier.dispose() }
+    }
+
+    func detachRegistration() {
+        precondition(Thread.isMainThread)
+        detached = true
+    }
+
+    private func tick() {
+        precondition(Thread.isMainThread)
+        do {
+            preparePending()
+            if let deadline = applicationNoticeDeadline, ProcessInfo.processInfo.systemUptime >= deadline {
+                applicationNoticeDeadline = nil
+                state { originWanted = false; feedback = nil }
+                journal.add("application-notice-expired")
+            }
+            let url = URL(fileURLWithPath: "/tmp/k141-command.json")
+            if FileManager.default.fileExists(atPath: url.path) {
+                let data = try Data(contentsOf: url)
+                guard data.count < 4096 else { throw NSError(domain: "oversized-command", code: 1) }
+                if let command = try JSONSerialization.jsonObject(with: data) as? [String: Any],
+                    let id = command["id"] as? String, id != lastCommand
+                {
+                    lastCommand = id
+                    try control(command)
+                    journal.add("command-return", ["id": id])
+                }
+            }
+            if state({ (disposed || closing && !originWanted) && retained == 0 && !bindingRunning }) && !workspaceObservers.isEmpty {
+                stopWatching()
+            }
+            renderFeedback()
+            var value = journal.snapshot()
+            let status = state { (ready, disposed, retained) }
+            value["ready"] = status.0
+            value["disposed"] = status.1
+            value["retained"] = status.2
+            value["focus"] = initialFocus
+            value["command"] = lastCommand
+            value["error"] = lastFailure ?? NSNull()
+            value["boundPeer"] = boundPeer ?? NSNull()
+            value["bindingRunning"] = state { bindingRunning }
+            value["feedback"] = state { () -> Any in feedback?.rawValue ?? NSNull() }
+            value["originWanted"] = state { originWanted }
+            value["watching"] = !workspaceObservers.isEmpty
+            value["axWatching"] = axObserver != nil
+            value["feedbackScope"] = state { originWanted } ? (axObserver == nil ? "application" : "window") : NSNull()
+            value["permissionObservation"] = permissionObservation
+            value["applicationNoticeDeadline"] = applicationNoticeDeadline ?? 0
+            value["renderedFeedback"] = shownFeedback?.rawValue ?? NSNull()
+            value["generation"] = generation
+            value["lifetime"] = LifetimeProbe.shared.snapshot()
+            let retire = detached && state { retained == 0 && !bindingRunning } && workspaceObservers.isEmpty
+            if retire { journal.add("controller-retired"); value["events"] = journal.snapshot()["events"] }
+            let data = try JSONSerialization.data(withJSONObject: value, options: [.sortedKeys])
+            try data.write(to: URL(fileURLWithPath: "/tmp/k141-events.json"), options: .atomic)
+            if retire {
+                timer?.invalidate()
+                timer = nil
+                didRetire?()
+            }
+        } catch {
+            lastFailure = String(describing: error)
+            journal.add("instrument-error", ["error": String(describing: error)])
+        }
+    }
+
+    private func renderFeedback() {
+        precondition(Thread.isMainThread)
+        let next = state { originWanted ? feedback : nil }
+        guard next != shownFeedback else { return }
+        shownFeedback = next
+        feedbackPanel?.close()
+        feedbackPanel = nil
+        guard let next else {
+            journal.add("feedback-cleared")
+            return
+        }
+        let title: String
+        let detail: String
+        switch next {
+        case .preparing:
+            title = "Editor selection is preparing"
+            detail = "Open the editor list and select again when ready."
+        case .ready:
+            title = "Editor selection is ready"
+            detail = "Open the editor list and select your editor again."
+        case .unavailable:
+            title = "Editor selection is unavailable"
+            detail = "Open the editor list and try again."
+        case .finishing:
+            title = "Editor selection is still finishing"
+            detail = "Open the editor list to check again."
+        case .permission:
+            title = "Accessibility permission is required"
+            detail = "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again."
+        }
+        let width: CGFloat = next == .permission ? 600 : 480
+        let height: CGFloat = next == .permission ? 120 : 96
+        let panel = NSPanel(
+            contentRect: NSRect(x: 0, y: 0, width: width, height: height),
+            styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)
+        panel.title = title
+        panel.level = .floating
+        panel.hidesOnDeactivate = false
+        panel.isReleasedWhenClosed = false
+        panel.isMovableByWindowBackground = false
+        panel.ignoresMouseEvents = true
+        panel.backgroundColor = NSColor(white: 0.145, alpha: 1)
+        panel.hasShadow = true
+        let heading = NSTextField(labelWithString: title)
+        heading.frame = NSRect(x: 18, y: height - 40, width: width - 36, height: 22)
+        heading.font = .boldSystemFont(ofSize: 16)
+        heading.textColor = NSColor(white: 0.93, alpha: 1)
+        let instruction = NSTextField(wrappingLabelWithString: detail)
+        instruction.frame = NSRect(x: 18, y: 18, width: width - 36, height: height - 62)
+        instruction.font = .systemFont(ofSize: 14)
+        instruction.textColor = NSColor(white: 0.93, alpha: 1)
+        panel.contentView?.addSubview(heading)
+        panel.contentView?.addSubview(instruction)
+        if let frame = NSScreen.main?.visibleFrame {
+            panel.setFrameOrigin(NSPoint(x: frame.midX - width / 2, y: frame.maxY - frame.height * 0.2 - height))
+        }
+        feedbackPanel = panel
+        panel.orderFront(nil)
+        journal.add("feedback-shown", ["state": next.rawValue, "title": title, "detail": detail,
+            "scope": axObserver == nil ? "application" : "window", "renderer": "native-text"])
+    }
+
+    private func control(_ command: [String: Any]) throws {
+        let op = command["op"] as? String ?? ""
+        switch op {
+        // Test stimuli invoke the real OS action; only native notifications may
+        // cancel the selection. These controls do not call source invalidation.
+        case "depart-app":
+            guard let finder = NSRunningApplication.runningApplications(withBundleIdentifier: "com.apple.finder").first else {
+                throw NSError(domain: "departure-fixture-missing", code: 1)
+            }
+            journal.add("departure-action", ["kind": "application"])
+            finder.activate()
+        case "depart-window":
+            guard let title = command["title"] as? String, let application = axApplication else {
+                throw NSError(domain: "departure-fixture-missing", code: 2)
+            }
+            var value: CFTypeRef?
+            let read = AXUIElementCopyAttributeValue(application, kAXWindowsAttribute as CFString, &value)
+            guard read == .success, let windows = value as? [AXUIElement] else {
+                throw NSError(domain: "departure-fixture-read", code: Int(read.rawValue))
+            }
+            let targets = windows.filter { window in
+                var actual: CFTypeRef?
+                return AXUIElementCopyAttributeValue(window, kAXTitleAttribute as CFString, &actual) == .success
+                    && actual as? String == title
+            }
+            guard targets.count == 1 else { throw NSError(domain: "departure-fixture-ambiguous", code: targets.count) }
+            journal.add("departure-action", ["kind": "window", "title": title])
+            let raised = AXUIElementPerformAction(targets[0], kAXRaiseAction as CFString)
+            guard raised == .success else { throw NSError(domain: "departure-fixture-raise", code: Int(raised.rawValue)) }
+        case "prepare":
+            if let peer = command["peer"] as? String { prepare(peer) }
+        case "auto-off": state { autoEnabled = false }
+        case "auto-on": state { autoEnabled = true }
+        case "revoke": invalidateSource("explicit-control")
+        case "stale-event":
+            let delivered = FocusCallbackRoute.shared.deliver(
+                previousCookie.flatMap { UnsafeMutableRawPointer(bitPattern: $0) })
+            journal.add(delivered ? "raw-cookie-delivered" : "stale-window-event", ["cookie": previousCookie ?? 0])
+        case "admit":
+            guard let token = command["token"] as? Int64 else { return }
+            admit(command["peer"] as? String ?? boundPeer ?? "/missing", token)
+        case "release-owner":
+            releaseRegistration?()
+        case "registration-deferred":
+            LifetimeProbe.shared.deferRegistrationCancellation(command["value"] as? Bool ?? false)
+        case "dispose":
+            state {
+                disposed = true
+                ready = false
+                bindingWanted = false
+                if retained == 0 { originWanted = false }
+                feedback = originWanted ? .finishing : nil
+            }
+            carrier.dispose()
+        case "hold": if let stage = command["stage"] as? String { LifetimeProbe.shared.arm(stage, skip: command["skip"] as? Int ?? 0) }
+        case "release": if let stage = command["stage"] as? String { LifetimeProbe.shared.release(stage) }
+        case "snapshot": break
+        default: throw NSError(domain: "unknown-command", code: 1)
+        }
+    }
+
+    private func startWatching(mode: Int64? = nil) {
+        precondition(workspaceObservers.isEmpty)
+        guard let app = NSWorkspace.shared.frontmostApplication, app.bundleIdentifier == "com.microsoft.VSCode" else {
+            journal.add("watch-refused", ["reason": "Code must be frontmost"])
+            return
+        }
+        watchedPID = app.processIdentifier
+        generation += 1
+        let current = generation
+        // Workspace notifications do not require an AX window. Establish this
+        // weaker lease before native setup, including before the trust check.
+        let center = NSWorkspace.shared.notificationCenter
+        for name in [NSWorkspace.didDeactivateApplicationNotification, NSWorkspace.didTerminateApplicationNotification] {
+            workspaceObservers.append(
+                center.addObserver(forName: name, object: nil, queue: .main) { [weak self] note in
+                    guard let self, current == self.generation,
+                        let changed = note.userInfo?[NSWorkspace.applicationUserInfoKey] as? NSRunningApplication,
+                        changed.processIdentifier == self.watchedPID
+                    else { return }
+                    self.journal.add("app-departure", ["pid": changed.processIdentifier, "notification": name.rawValue])
+                    self.invalidateSource("app-departure")
+                })
+        }
+        state { originWanted = true }
+        applicationNoticeDeadline = ProcessInfo.processInfo.systemUptime + 8
+        let trusted = AXIsProcessTrusted()
+        permissionObservation = ["trusted": trusted, "time": Date().timeIntervalSince1970, "stage": "acquisition"]
+        journal.add("permission-observed", permissionObservation)
+        state { permissionDenied = !trusted }
+        guard trusted else {
+            refuseAcquisition("trust", permission: true)
+            return
+        }
+        let application = AXUIElementCreateApplication(watchedPID)
+        guard let cookie = FocusCallbackRoute.shared.install({ [weak self] in self?.windowChanged(current) }) else {
+            refuseAcquisition("route-unavailable")
+            return
+        }
+        var observer: AXObserver?
+        let created = AXObserverCreate(
+            watchedPID,
+            { _, _, _, refcon in
+                guard let refcon else { return }
+                FocusCallbackRoute.shared.deliver(refcon)
+            }, &observer)
+        guard created == .success, let observer else {
+            FocusCallbackRoute.shared.retire(cookie)
+            refuseAcquisition("create", error: created)
+            return
+        }
+        let notificationName = kAXFocusedWindowChangedNotification as CFString
+        let registered = AXObserverAddNotification(
+            observer, application, notificationName, UnsafeMutableRawPointer(bitPattern: cookie))
+        guard registered == .success else {
+            FocusCallbackRoute.shared.retire(cookie)
+            refuseAcquisition("register", error: registered)
+            return
+        }
+        axObserver = observer
+        axApplication = application
+        windowCookie = cookie
+        notification = notificationName
+        CFRunLoopAddSource(CFRunLoopGetMain(), AXObserverGetRunLoopSource(observer), .commonModes)
+        var window: CFTypeRef?
+        let result = AXUIElementCopyAttributeValue(application, kAXFocusedWindowAttribute as CFString, &window)
+        initialFocus = ["pid": watchedPID, "read": result.rawValue, "trusted": AXIsProcessTrusted()]
+        state { ready = false }
+        if result != .success {
+            stopNativeWatching()
+            refuseAcquisition("initial-read", error: result)
+            return
+        }
+        guard let window, CFGetTypeID(window) == AXUIElementGetTypeID(), let peer = boundPeer else {
+            stopNativeWatching()
+            refuseAcquisition("native-window-missing")
+            return
+        }
+        let expectedWindow = unsafeBitCast(window, to: AXUIElement.self)
+        applicationNoticeDeadline = nil
+        journal.add("watch-installed", ["pid": watchedPID, "generation": current, "registered": registered.rawValue])
+        state {
+            originWanted = true
+            bindingRunning = true
+        }
+        let pid = watchedPID
+        bindingQueue.async {
+            self.bind(peer, pid: pid, window: expectedWindow, generation: current, mode: mode)
+            // Publish retirement only after bind returned and released its local
+            // observation. The completion capture retains this owner until used.
+            DispatchQueue.main.async {
+                guard current == self.generation else { return }
+                self.state { self.bindingRunning = false }
+                self.invalidateSource("binding-return")
+            }
+        }
+    }
+
+    private func refuseAcquisition(_ reason: String, error: AXError? = nil, permission: Bool = false) {
+        precondition(Thread.isMainThread)
+        let denied = permission || error == .apiDisabled
+        revokeSource(denied ? "permission-denied" : "acquisition-failed")
+        state {
+            permissionDenied = denied
+            feedback = originWanted ? (denied ? .permission : .unavailable) : nil
+        }
+        var fields: [String: Any] = ["reason": reason]
+        if let error { fields["error"] = error.rawValue }
+        journal.add("watch-refused", fields)
+    }
+
+    fileprivate func windowChanged(_ eventGeneration: Int) {
+        precondition(Thread.isMainThread)
+        guard eventGeneration == generation else {
+            journal.add("stale-window-event", ["generation": eventGeneration])
+            return
+        }
+        journal.add("window-event", ["generation": eventGeneration])
+        invalidateSource("window-event")
+    }
+
+    private func invalidateSource(_ reason: String) {
+        precondition(Thread.isMainThread)
+        revokeSource(reason)
+    }
+
+    private func revokeSource(_ reason: String) {
+        admissionLock.lock()
+        defer { admissionLock.unlock() }
+        state {
+            ready = false
+            nativeSource = nil
+            bindingWanted = false
+            closing = true
+            if ["app-departure", "window-event", "different-preparation", "different-admission"].contains(reason) {
+                originWanted = false
+                feedback = nil
+            } else if disposed {
+                if retained == 0 { originWanted = false }
+                feedback = originWanted ? .finishing : nil
+            } else if feedback != nil {
+                feedback = originWanted ? (permissionDenied ? .permission : .unavailable) : nil
+            }
+        }
+        carrier.focusLost()
+        journal.add("source-invalidated", ["reason": reason])
+    }
+
+    private func bind(_ peer: String, pid: pid_t, window: AXUIElement, generation expected: Int, mode: Int64?) {
+        let wanted = { self.state { self.bindingWanted && !self.disposed } }
+        let observation = BindingObservation(pid: pid, window: window, current: wanted)
+        var wire: SourceWire?
+        defer {
+            LifetimeProbe.shared.checkpoint("source-return")
+            wire?.close()
+            journal.add(
+                "binding-worker-return",
+                [
+                    "reads": observation.reads, "attempts": observation.attempts,
+                    "largestTree": observation.largestTree, "seconds": observation.elapsed,
+                    "pollInterval": observation.pollInterval, "passes": observation.passes,
+                ])
+        }
+        do {
+            guard wanted() else { throw BindingRefusal.refused("source-cancelled") }
+            let connection = try SourceWire(peer)
+            wire = connection
+            try connection.send(.init(op: "source-bind", token: mode))
+            func receive() throws -> SourceFrame {
+                let deadline = SourceWire.now + SourceWire.interval
+                while wanted() {
+                    if let frame = try connection.next(deadline) {
+                        guard wanted() else { throw BindingRefusal.refused("source-cancelled") }
+                        return frame
+                    }
+                }
+                throw BindingRefusal.refused("source-cancelled")
+            }
+            let prepared = try receive()
+            guard prepared.op == "bound", let marker = prepared.key else {
+                throw BindingRefusal.refused("peer-refused")
+            }
+            try observation.find(marker)
+            guard wanted() else { throw BindingRefusal.refused("source-cancelled") }
+            try connection.send(.init(op: "validate", key: marker))
+            let live = try receive()
+            guard live.op == "live" && live.key == marker else { throw BindingRefusal.refused("peer-changed") }
+            // Reject already-buffered/available protocol violations before a
+            // queued main-loop publication can grant admission.
+            try connection.observeSilence()
+            _ = try observation.focusedWindow()
+            journal.add(
+                "binding-observed",
+                [
+                    "peer": peer, "pid": pid, "marker": marker,
+                    "reads": observation.reads, "attempts": observation.attempts,
+                    "largestTree": observation.largestTree, "seconds": observation.elapsed,
+                    "pollInterval": observation.pollInterval, "passes": observation.passes,
+                ])
+            DispatchQueue.main.async {
+                self.admissionLock.lock()
+                defer { self.admissionLock.unlock() }
+                guard expected == self.generation else { return }
+                let published = self.state { () -> Bool in
+                    guard self.bindingWanted && !self.disposed else { return false }
+                    self.ready = true
+                    self.nativeSource = (pid, window)
+                    if self.feedback == .preparing { self.feedback = .ready }
+                    return true
+                }
+                guard published else { return }
+                self.journal.add("binding-ready", ["peer": peer, "pid": pid, "generation": expected])
+            }
+            // One source worker, independent of active/waiting editor requests.
+            // A partial or unsolicited frame invalidates the source; silence
+            // does not require a heartbeat or periodic reconnection.
+            while wanted() {
+                try connection.observeSilence()
+            }
+        } catch {
+            // Invalidate memory on the observing worker, before main-loop
+            // cleanup: a queued readiness callback must see this refusal.
+            revokeSource("binding-failed")
+            journal.add("bind-refused", ["reason": String(describing: error), "peer": peer])
+        }
+    }
+
+    private func stopWatching(clearFeedback: Bool = true) {
+        precondition(Thread.isMainThread)
+        state {
+            ready = false
+            bindingWanted = false
+            originWanted = false
+            if clearFeedback { feedback = nil }
+        }
+        applicationNoticeDeadline = nil
+        generation += 1
+        stopNativeWatching()
+        for observer in workspaceObservers { NSWorkspace.shared.notificationCenter.removeObserver(observer) }
+        workspaceObservers.removeAll()
+        journal.add("watch-stopped", ["generation": generation])
+    }
+
+    private func stopNativeWatching() {
+        precondition(Thread.isMainThread)
+        if let cookie = windowCookie { FocusCallbackRoute.shared.retire(cookie) }
+        if let axObserver {
+            CFRunLoopRemoveSource(CFRunLoopGetMain(), AXObserverGetRunLoopSource(axObserver), .commonModes)
+            if let axApplication { AXObserverRemoveNotification(axObserver, axApplication, notification) }
+        }
+        axObserver = nil
+        axApplication = nil
+        previousCookie = windowCookie
+        windowCookie = nil
+    }
+}

@@ -1,0 +1,24 @@
+# custom-native-permission-revocation-k160
+
+
+## Goal
+Qualify actual Accessibility revocation during source acquisition, ready state and owned image work, composing the no-origin feedback candidate with the existing retained-return contracts.
+
+
+
+## Context
+Consume custom-native-permission-feedback-k159's retained candidate/report and k157's immutable baseline. Read the complete k158/k155 briefs and current native handoff spec. A Settings visit can cancel on application departure before permission changes; that is not permission-first cancellation.
+
+The durable handoff is docs/research/custom-native-permission-feedback.md and docs/research/custom-permission-feedback-evidence/subject.json. Candidate FocusExperiment.swift has SHA-256 1499035e0396d18a59c169140b25a1d5203449869dbd8452ff2a89e5bfcdc572; the compiled executable is 9ce5f0c86306b70ed2934fdbc8d533794138ec130539487a25f847c8413e8ce3. The inherited companion remains unchanged. Main verify.mjs and painted-control/retry.mjs both pass. Preserve the common-mode application-notice cleanup and the stronger painted-row oracle; controller/source work remains on its original scheduling. The clone is stopped, so start a new owned clone rather than reusing a live session.
+
+## Done when
+- Observe real guest permission loss during acquisition and ready/selected work outside Scheme admission, using fresh trust observations and actual AX errors. Do not substitute the fixture revoke control. Distinguish the observation time, already-returned OS calls, still-owned wrappers, pending reads and observed focus.
+- Revoke further authority immediately when loss is observed; prevent queued readiness, stale callbacks and refused rows from gaining authority later. Restore only through a later explicit listing/selection.
+- Independently qualify held source acquisition/read/return, image reads/prepared target/focus-return and parked ownership as material. Preserve source/selected work and subscriptions until actual outstanding work returns, including explicit cleanup and disposal. A timeout or permission loss is not return.
+- Preserve and rerun actionable bounded no-origin feedback, departure/expiry/positive input controls, and a successful actual painted-overlay/image keyboard retry after restoring permission on fixed final inputs including runtime sys.
+- Use and stop a new owned pinned TestAnyware clone. Retain exclusions, complete immutable identities and exact candidate inputs. Reconcile the durable report/spec, check every k158 and k155 Done when, and pass remaining numerical/acquisition/peer-replacement work to k156. k151 retains final acceptance; no broader adoption or production planning.
+
+## Notes
+The k159 no-origin notice cohort also found a real input limitation while denied: q arrived but an immediately following Down did not; a later Down arrived but its following x did not. Both controls arrived after restoration. The cause is unqualified. Consume the excluded-input and pilot-denied/restored-arrows records and resolve the permission-loss input behavior before claiming normal keyboard availability or final native adoption. The k159 printable-key control proves retained terminal focus only.
+
+Preserve all predecessor evidence and the live-state ADR. No host GUI/permissions/install, automatic restart remedy, crash recovery or notebook/browser/loading/versioning scope change.
