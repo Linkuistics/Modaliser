@@ -1,0 +1,66 @@
+{
+  "task": "custom-native-permission-tap-boundary-k166",
+  "parentTask": "custom-native-permission-transition-k165",
+  "experimental": true,
+  "vm": "custom-permission-transition-k165",
+  "predecessor": "../custom-permission-input-evidence/subject.json",
+  "bindings": {
+    "annotated": {
+      "replacements": {
+        "K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+        "K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+        "K162FocusExperiment.swift": "FocusExperiment.swift",
+        "K162BindingObservation.swift": "BindingObservation.swift",
+        "K162SourceWire.swift": "SourceWire.swift",
+        "K162SwiftCarrier.swift": "SwiftCarrier.swift",
+        "K162ImageObservation.swift": "ImageObservation.swift",
+        "K162ImageWire.swift": "ImageWire.swift",
+        "K162ImagePreparation.swift": "ImagePreparation.swift",
+        "K162LifetimeProbe.swift": "LifetimeProbe.swift",
+        "K162InputProbe.swift": "InputProbe.swift",
+        "KeyboardCapture.swift": "annotated-KeyboardCapture.swift",
+        "KeyboardLibrary.swift": "KeyboardLibrary.swift",
+        "KeyboardHandlerRegistry.swift": "KeyboardHandlerRegistry.swift",
+        "K162KeyboardPermissionGate.swift": "KeyboardPermissionGate.swift"
+      },
+      "build": "annotated-build.json",
+      "buildSHA256": "0938258fb68372399a8d858b5fc73de2283f0d32e83ce3f34e8cb5cda2a40cd3",
+      "binary": "annotated-binary-identity.json",
+      "compiledSHA256": "f001357253964c0b86c0a91613a1353dd687873e25c0b157025a9dde6aa392b8",
+      "deployedSHA256": "8c38c3c51035070e9577b2bd0518d201806a4644dbc3871d09c69f3a66b21e1a"
+    },
+    "passive": {
+      "replacements": {
+        "K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+        "K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+        "K162FocusExperiment.swift": "FocusExperiment.swift",
+        "K162BindingObservation.swift": "BindingObservation.swift",
+        "K162SourceWire.swift": "SourceWire.swift",
+        "K162SwiftCarrier.swift": "SwiftCarrier.swift",
+        "K162ImageObservation.swift": "ImageObservation.swift",
+        "K162ImageWire.swift": "ImageWire.swift",
+        "K162ImagePreparation.swift": "ImagePreparation.swift",
+        "K162LifetimeProbe.swift": "LifetimeProbe.swift",
+        "K162InputProbe.swift": "InputProbe.swift",
+        "KeyboardCapture.swift": "KeyboardCapture.swift",
+        "KeyboardLibrary.swift": "KeyboardLibrary.swift",
+        "KeyboardHandlerRegistry.swift": "KeyboardHandlerRegistry.swift",
+        "K162KeyboardPermissionGate.swift": "KeyboardPermissionGate.swift"
+      },
+      "build": "passive-build.json",
+      "buildSHA256": "eea0a2b7d996890c8a880f17bf429061a0c6b257965e922c193e47f6cf20b6f0",
+      "binary": "passive-binary-identity.json",
+      "compiledSHA256": "cd519606b8e0de999548fbc286fbdba9ee011c5615a8f45cbd0e765a9dfec110",
+      "deployedSHA256": "18de7f56436953173ab4253a5b98190e5e7ef0bc462972c285327502dc28fcd3"
+    }
+  },
+  "inheritance": "Controller lifetime/source behavior and all seven retained-work helpers remain byte-identical after removing the two explicit keyboard diagnostic commands.",
+  "finalArms": [
+    "passive-final",
+    "annotated-final-a",
+    "annotated-final-b",
+    "annotated-final-c"
+  ],
+  "attemptRule": "One passive observation and at most three annotated observations to encounter callback-first loss. Retain every attempted schedule; never treat early suspension as callback-first proof.",
+  "boundary": "Tap placement and passive option discrimination only. Independent listen consent remains k167, full input acceptance k168, source authority and held native work k163."
+}

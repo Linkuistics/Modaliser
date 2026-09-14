@@ -1,0 +1,18 @@
+{
+  "analyzedAt": "2026-09-14T18:38:53.758Z",
+  "status": 0,
+  "node": "v26.8.2",
+  "platform": "darwin",
+  "arch": "arm64",
+  "measuredVerifierSHA256": "9d9cb7bc2154e0119f4c6281ed9133143d0b5db1b2994f6f9d8006b9ea8155eb",
+  "analyzerSHA256": "03d6338daaf3f7ee353415f1b7505a329aa257ab166ca8290bbdc28eb35489c0",
+  "generatedVerifierSHA256": "b62e545c2e2bcf54dfe3240f5262d463c2bd0919c868b728ba955c7a9b389503",
+  "rewrites": {
+    "oldCondition": "if (checkEdge(subject).callbackFirst) mutations.push(",
+    "newCondition": "if (checkEdge(subject).callbackFirst && !checkEdge(subject).completeInput) mutations.push(",
+    "root": "file:///Users/antony/Development/Modaliser/docs/research/custom-permission-transition-evidence/"
+  },
+  "scope": "Only the loss-specific negative mutation group is restricted to a recorded loss. All original evidence, timing, source, inventory and identity assertions remain unchanged.",
+  "stdout": "{\n  \"task\": \"custom-native-permission-tap-boundary-k166\",\n  \"verifiedAt\": \"2026-09-14T18:38:53.753Z\",\n  \"hostInputs\": 170,\n  \"summaries\": [\n    {\n      \"label\": \"passive-final\",\n      \"process\": 1191,\n      \"targetPID\": 792,\n      \"input\": \"q\\u001b[Bx\\u001b[A\",\n      \"callbackFirst\": true,\n      \"completeInput\": true,\n      \"lossAfterSwitchReturnSeconds\": 0.08148598670959473,\n      \"terminalFirstAfterLossSeconds\": -0.0036089420318603516,\n      \"tapStages\": [\n        \"tap-entry\",\n        \"permission-suspended\",\n        \"permission-pass\",\n        \"tap-entry\",\n        \"permission-cleaned\",\n        \"permission-pass\"\n      ],\n      \"sourceStillReady\": true,\n      \"guestInputs\": 3264,\n      \"rejectedMutations\": [\n        \"missing input\",\n        \"uncompleted key\",\n        \"stale focus\",\n        \"reused after snapshot\",\n        \"contradictory trust journal\",\n        \"lost native interval\",\n        \"missing terminal input\",\n        \"synthetic target input\",\n        \"target input before denial\"\n      ]\n    },\n    {\n      \"label\": \"annotated-final-a\",\n      \"process\": 1476,\n      \"targetPID\": 792,\n      \"input\": \"\\u001b[Bx\\u001b[A\",\n      \"callbackFirst\": true,\n      \"completeInput\": false,\n      \"lossAfterSwitchReturnSeconds\": 0.06136202812194824,\n      \"terminalFirstAfterLossSeconds\": 0.44521212577819824,\n      \"tapStages\": [\n        \"tap-entry\",\n        \"permission-suspended\",\n        \"permission-pass\",\n        \"permission-cleaned\",\n        \"tap-entry\",\n        \"permission-pass\"\n      ],\n      \"sourceStillReady\": true,\n      \"guestInputs\": 3264,\n      \"rejectedMutations\": [\n        \"missing input\",\n        \"uncompleted key\",\n        \"stale focus\",\n        \"reused after snapshot\",\n        \"contradictory trust journal\",\n        \"lost native interval\",\n        \"missing terminal input\",\n        \"synthetic target input\",\n        \"target input before denial\",\n        \"false callback-first order\",\n        \"missing native key identity\",\n        \"callback after completed capture\",\n        \"loss after terminal input\"\n      ]\n    }\n  ],\n  \"exclusions\": [],\n  \"qualification\": \"Annotated active placement does not close the first-key gap. Passive schedules do not qualify modal suppression. k167/k168 remain open.\"\n}\n",
+  "stderr": ""
+}

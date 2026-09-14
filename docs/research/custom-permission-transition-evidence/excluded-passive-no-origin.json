@@ -1,0 +1,109 @@
+{
+  "applicationNoticeDeadline": 0,
+  "axWatching": false,
+  "bindingRunning": false,
+  "boundPeer": null,
+  "command": "c08ef79f-6de6-4bcf-8880-84406eecf33b",
+  "disposed": false,
+  "dropped": 0,
+  "error": "Error Domain=permission-sample-no-origin Code=1 \"(null)\"",
+  "events": [
+    {
+      "name": "boot",
+      "pid": 1161,
+      "seq": 1,
+      "time": 1789408860.36184,
+      "trusted": true
+    },
+    {
+      "id": "595b31bc-f2e2-44c5-9a29-baafc13b58bd",
+      "name": "keyboard-sample",
+      "probe": {
+        "dropped": 0,
+        "events": [
+          {
+            "eventTime": 600664642125,
+            "flags": 8388864,
+            "keyCode": 100,
+            "seq": 1,
+            "stage": "tap-entry",
+            "tag": 0,
+            "time": 1789408876.345073,
+            "type": 10
+          },
+          {
+            "eventTime": 600664642125,
+            "flags": 8388864,
+            "keyCode": 100,
+            "seq": 2,
+            "stage": "dispatch-pass",
+            "tag": 0,
+            "time": 1789408876.345097,
+            "type": 10
+          },
+          {
+            "eventTime": 600809598208,
+            "flags": 8388864,
+            "keyCode": 100,
+            "seq": 3,
+            "stage": "tap-entry",
+            "tag": 0,
+            "time": 1789408876.489832,
+            "type": 11
+          },
+          {
+            "eventTime": 600809598208,
+            "flags": 8388864,
+            "keyCode": 100,
+            "seq": 4,
+            "stage": "dispatch-pass",
+            "tag": 0,
+            "time": 1789408876.489857,
+            "type": 11
+          }
+        ],
+        "lastSequence": 4
+      },
+      "seq": 2,
+      "time": 1789408877.266372
+    },
+    {
+      "id": "595b31bc-f2e2-44c5-9a29-baafc13b58bd",
+      "name": "command-return",
+      "seq": 3,
+      "time": 1789408877.266375
+    },
+    {
+      "error": "Error Domain=permission-sample-no-origin Code=1 \"(null)\"",
+      "name": "instrument-error",
+      "seq": 4,
+      "time": 1789408880.114038
+    }
+  ],
+  "feedback": null,
+  "feedbackScope": null,
+  "focus": {},
+  "generation": 0,
+  "lastSequence": 4,
+  "lifetime": {
+    "armed": [],
+    "counters": {},
+    "events": [
+      {
+        "counters": {},
+        "name": "owner-installed",
+        "sequence": 1,
+        "stage": "owner",
+        "time": 584.6800582083333
+      }
+    ],
+    "held": [],
+    "sequence": 1
+  },
+  "originWanted": false,
+  "permissionObservation": {},
+  "ready": false,
+  "renderedFeedback": null,
+  "retained": 0,
+  "watching": false
+}

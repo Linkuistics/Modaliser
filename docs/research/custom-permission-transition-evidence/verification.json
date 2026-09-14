@@ -1,0 +1,75 @@
+{
+  "task": "custom-native-permission-tap-boundary-k166",
+  "verifiedAt": "2026-09-14T18:38:53.753Z",
+  "hostInputs": 170,
+  "summaries": [
+    {
+      "label": "passive-final",
+      "process": 1191,
+      "targetPID": 792,
+      "input": "q\u001b[Bx\u001b[A",
+      "callbackFirst": true,
+      "completeInput": true,
+      "lossAfterSwitchReturnSeconds": 0.08148598670959473,
+      "terminalFirstAfterLossSeconds": -0.0036089420318603516,
+      "tapStages": [
+        "tap-entry",
+        "permission-suspended",
+        "permission-pass",
+        "tap-entry",
+        "permission-cleaned",
+        "permission-pass"
+      ],
+      "sourceStillReady": true,
+      "guestInputs": 3264,
+      "rejectedMutations": [
+        "missing input",
+        "uncompleted key",
+        "stale focus",
+        "reused after snapshot",
+        "contradictory trust journal",
+        "lost native interval",
+        "missing terminal input",
+        "synthetic target input",
+        "target input before denial"
+      ]
+    },
+    {
+      "label": "annotated-final-a",
+      "process": 1476,
+      "targetPID": 792,
+      "input": "\u001b[Bx\u001b[A",
+      "callbackFirst": true,
+      "completeInput": false,
+      "lossAfterSwitchReturnSeconds": 0.06136202812194824,
+      "terminalFirstAfterLossSeconds": 0.44521212577819824,
+      "tapStages": [
+        "tap-entry",
+        "permission-suspended",
+        "permission-pass",
+        "permission-cleaned",
+        "tap-entry",
+        "permission-pass"
+      ],
+      "sourceStillReady": true,
+      "guestInputs": 3264,
+      "rejectedMutations": [
+        "missing input",
+        "uncompleted key",
+        "stale focus",
+        "reused after snapshot",
+        "contradictory trust journal",
+        "lost native interval",
+        "missing terminal input",
+        "synthetic target input",
+        "target input before denial",
+        "false callback-first order",
+        "missing native key identity",
+        "callback after completed capture",
+        "loss after terminal input"
+      ]
+    }
+  ],
+  "exclusions": [],
+  "qualification": "Annotated active placement does not close the first-key gap. Passive schedules do not qualify modal suppression. k167/k168 remain open."
+}

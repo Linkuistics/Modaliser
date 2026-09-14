@@ -97,7 +97,10 @@ with delivery returning when the tap stops. A suspension candidate preserves
 settled denied input, clears an old list, preserves native notice cleanup and
 supports a fresh painted image keyboard retry. It still loses the first key
 when that callback observes denial; callback-proxy forwarding also fails this
-case. Full transition availability, authority repair and revocation during
+case. A [tap-location comparison](../research/custom-native-permission-transition.md)
+also loses that key with an annotated-session active filter. A passive listener
+delivers the key in a callback-first run, but does not provide modal filtering.
+Full transition availability, authority repair and revocation during
 outstanding work remain unqualified. Outstanding layout cases,
 product limits and complete final acceptance also remain prerequisites for
 adoption. State lives in memory under
@@ -286,7 +289,11 @@ The old list does not become active again on restoration; a fresh listing and
 selection is required. The polling cadence is an experimental setting rather
 than a guaranteed detection deadline. An immediate first-key counterexample
 prevents treating this settled-input result as the full keyboard remedy. The
-source-ready flag during denial and held-return obligations remain independent
+annotated active-filter comparison reproduces that loss. Passive observation
+preserves ordinary input in a callback-first control, without qualifying a
+replacement for modal suppression. Independent Input Monitoring consent remains
+an untested permission hypothesis. The source-ready flag during denial and
+held-return obligations remain independent
 work; capture suspension does not repair or waive them.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop

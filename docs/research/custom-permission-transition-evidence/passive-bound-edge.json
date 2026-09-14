@@ -1,0 +1,266 @@
+{
+  "label": "passive-bound",
+  "off": {
+    "action": 0,
+    "actionReturned": 1789408955.9544039,
+    "after": 0,
+    "before": 1,
+    "ended": 1789408955.955824,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789408955.955806,
+        "value": 0
+      }
+    ],
+    "pidAfter": 792,
+    "pidBefore": 792,
+    "settingsPID": 886,
+    "started": 1789408955.954056,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789408958.7876139,
+    "after": 1,
+    "before": 0,
+    "ended": 1789408958.7897491,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789408958.789731,
+        "value": 1
+      }
+    ],
+    "pidAfter": 792,
+    "pidBefore": 792,
+    "settingsPID": 886,
+    "started": 1789408958.787256,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "beforeKeyboard": {
+    "id": "b2f72c2e-2223-495f-ba96-128382481b91",
+    "name": "keyboard-sample",
+    "probe": {
+      "dropped": 0,
+      "events": [
+        {
+          "eventTime": 678567872958,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 1,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789408954.2482429,
+          "type": 10
+        },
+        {
+          "eventTime": 678567872958,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 2,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789408954.248272,
+          "type": 10
+        },
+        {
+          "eventTime": 678697405500,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 3,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789408954.377555,
+          "type": 11
+        },
+        {
+          "eventTime": 678697405500,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 4,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789408954.377571,
+          "type": 11
+        }
+      ],
+      "lastSequence": 4
+    },
+    "seq": 9,
+    "time": 1789408955.1254091
+  },
+  "afterKeyboard": {
+    "id": "7080f1cf-a0e2-4692-ae31-0d998b08f7ca",
+    "name": "keyboard-sample",
+    "probe": {
+      "dropped": 0,
+      "events": [
+        {
+          "eventTime": 678567872958,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 1,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789408954.2482429,
+          "type": 10
+        },
+        {
+          "eventTime": 678567872958,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 2,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789408954.248272,
+          "type": 10
+        },
+        {
+          "eventTime": 678697405500,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 3,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789408954.377555,
+          "type": 11
+        },
+        {
+          "eventTime": 678697405500,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 4,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789408954.377571,
+          "type": 11
+        },
+        {
+          "enabled": false,
+          "seq": 5,
+          "stage": "permission-suspended",
+          "time": 1789408956.0086699,
+          "trusted": false
+        },
+        {
+          "seq": 6,
+          "stage": "permission-cleaned",
+          "time": 1789408956.0087218
+        },
+        {
+          "eventTime": 0,
+          "flags": 8388864,
+          "keyCode": 0,
+          "seq": 7,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789408956.008733,
+          "type": 4294967295
+        },
+        {
+          "eventTime": 0,
+          "flags": 8388864,
+          "keyCode": 0,
+          "seq": 8,
+          "stage": "permission-pass",
+          "tag": 0,
+          "time": 1789408956.008739,
+          "type": 4294967295
+        }
+      ],
+      "lastSequence": 8
+    },
+    "seq": 13,
+    "time": 1789408957.976284
+  },
+  "observation": {
+    "axError": -25211,
+    "ended": 1789408957.828423,
+    "frontPID": 792,
+    "id": "4d73f77e-6752-425a-a81c-e2d4279ca856",
+    "name": "permission-sample",
+    "process": 1191,
+    "ready": true,
+    "sameSourceWindow": false,
+    "seq": 11,
+    "started": 1789408957.82646,
+    "targetPID": 792,
+    "time": 1789408957.8284302,
+    "trustedAfter": false,
+    "trustedBefore": false,
+    "valuePresent": false
+  },
+  "input": [
+    {
+      "key": "q",
+      "started": "2026-09-14T18:02:36.056Z",
+      "down": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T18:02:36.493Z"
+    },
+    {
+      "key": "down",
+      "started": "2026-09-14T18:02:36.493Z",
+      "down": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T18:02:36.938Z"
+    },
+    {
+      "key": "x",
+      "started": "2026-09-14T18:02:36.938Z",
+      "down": {
+        "key": "x",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "x",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T18:02:37.388Z"
+    },
+    {
+      "key": "up",
+      "started": "2026-09-14T18:02:37.388Z",
+      "down": {
+        "key": "up",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "up",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T18:02:37.832Z"
+    }
+  ]
+}

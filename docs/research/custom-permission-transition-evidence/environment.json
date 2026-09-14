@@ -1,0 +1,48 @@
+{
+  "recordedAt": "2026-09-14T18:18:28.800Z",
+  "vm": "custom-permission-transition-k165",
+  "host": {
+    "os": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83",
+    "swift": "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0",
+    "xcode": "Xcode 26.6\nBuild version 17F113",
+    "testanyware": "testanyware 2.1.0",
+    "grove": "grove-llm 21.0.0"
+  },
+  "guest": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\narm64\n1.137.0\n",
+  "vmInventory": {
+    "items": [
+      {
+        "agent": null,
+        "backend": "qemu",
+        "kind": "golden",
+        "name": "testanyware-golden-windows-11",
+        "pid": null,
+        "platform": "windows",
+        "vnc": null
+      },
+      {
+        "agent": null,
+        "backend": "tart",
+        "kind": "golden",
+        "name": "testanyware-golden-linux-24.04",
+        "pid": null,
+        "platform": "linux",
+        "vnc": null
+      },
+      {
+        "agent": null,
+        "backend": "tart",
+        "kind": "golden",
+        "name": "testanyware-golden-macos-tahoe",
+        "pid": null,
+        "platform": "macos",
+        "vnc": null
+      }
+    ],
+    "ok": true,
+    "returned": 3,
+    "schema_version": "1.0",
+    "total": 3,
+    "truncated": false
+  }
+}
