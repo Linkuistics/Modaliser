@@ -1,0 +1,150 @@
+{
+  "task": "custom-native-disposal-retirement-k137",
+  "recordedAt": "2026-09-14T06:19:56.236Z",
+  "algorithm": "sha256",
+  "toolchain": {
+    "swift": "Apple Swift 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+    "node": "v26.8.2",
+    "platform": "macOS 26.6.2 (25G83), arm64"
+  },
+  "acceptedInputCount": 2802,
+  "acceptedInventoryHash": "9bb265abfbf08d1044284436eaaade46eec391f23fe386812f5a08deda38c40c",
+  "generatedInputs": {
+    "typeScriptSources": 35,
+    "typeScriptConfigurationFiles": 1,
+    "javaScriptOutputs": 35,
+    "swiftSubjects": 3
+  },
+  "acceptedRuns": [
+    {
+      "record": "docs/research/custom-disposal-retirement-evidence/verification.json",
+      "log": "docs/research/custom-disposal-retirement-evidence/baseline.log",
+      "checkerStatus": 0,
+      "testStatus": 0,
+      "passed": [
+        "schemeRowReachesThePeer",
+        "supersessionRetainsNativeReturn",
+        "pendingNavigationParksUntilExplicitRetry",
+        "lostOpeningCannotStartNavigation",
+        "lostReturnIsReadAgainWithoutReplay",
+        "lostReleaseReadsSameLivePeerAbsence",
+        "nativeFailureAndStaleSelectorDoNotRefocus",
+        "peerFocusLossAndDisposalKeepPendingCalls",
+        "queuedNativeJobCannotOutliveOwnership",
+        "incompleteAndMismatchedFramesRequireDrain",
+        "disposalRetiresReturnedParkedWork",
+        "disposedWorkRemainsExplicitlyRetryable",
+        "repeatedDisposalSharesOneRetirementAttempt",
+        "disposalRetainsQueuedNativeWork"
+      ],
+      "failed": []
+    },
+    {
+      "record": "docs/research/custom-disposal-retirement-evidence/red.json",
+      "log": "docs/research/custom-disposal-retirement-evidence/red.log",
+      "checkerStatus": 0,
+      "testStatus": 1,
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "disposalRetiresReturnedParkedWork"
+      ],
+      "assertion": "disposal must observe actual return of already parked work"
+    },
+    {
+      "record": "docs/research/custom-disposal-retirement-evidence/missing-disposal-request.json",
+      "log": "docs/research/custom-disposal-retirement-evidence/missing-disposal-request.log",
+      "checkerStatus": 0,
+      "testStatus": 1,
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "disposalRetiresReturnedParkedWork"
+      ],
+      "assertion": "disposal must observe actual return of already parked work"
+    },
+    {
+      "record": "docs/research/custom-disposal-retirement-evidence/unclaimed-retirement.json",
+      "log": "docs/research/custom-disposal-retirement-evidence/unclaimed-retirement.log",
+      "checkerStatus": 0,
+      "testStatus": 1,
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "repeatedDisposalSharesOneRetirementAttempt"
+      ],
+      "assertion": "cleanup callers must share one scheduled attempt"
+    },
+    {
+      "record": "docs/research/custom-disposal-retirement-evidence/late-retirement-claim.json",
+      "log": "docs/research/custom-disposal-retirement-evidence/late-retirement-claim.log",
+      "checkerStatus": 0,
+      "testStatus": 1,
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "repeatedDisposalSharesOneRetirementAttempt"
+      ],
+      "assertion": "cleanup must claim retirement before scheduling observers"
+    },
+    {
+      "record": "docs/research/custom-disposal-retirement-evidence/unowned-native-queue.json",
+      "log": "docs/research/custom-disposal-retirement-evidence/unowned-native-queue.log",
+      "checkerStatus": 0,
+      "testStatus": 1,
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "disposalRetainsQueuedNativeWork"
+      ],
+      "assertion": "disposed queued native work retains its invocation"
+    }
+  ],
+  "excludedRuns": [
+    {
+      "record": "docs/research/custom-disposal-retirement-evidence/setup-address-mismatch.json",
+      "log": "docs/research/custom-disposal-retirement-evidence/setup-address-mismatch.log",
+      "reason": "The initial listener lacked the adjacent .c suffix; its ordinary-row positive control failed. Retained only as setup-failure evidence."
+    }
+  ],
+  "verification": {
+    "inputInventoriesUnchanged": true,
+    "currentInputsMatchRecords": true,
+    "generatedTypeScriptIdenticalAcrossAcceptedRuns": true,
+    "swiftFormattingLint": "passed",
+    "javaScriptSyntaxCheck": "passed",
+    "temporarySwiftSourcesRemoved": true,
+    "fullApplicationSuiteRun": false,
+    "guiOrVMUsed": false
+  },
+  "artifacts": {
+    "docs/research/custom-disposal-retirement-evidence/DisposalTests.swift": "20610f744e3959f6d9b830ab5765064c1f9b96d384283caa91f2de833ac42850",
+    "docs/research/custom-disposal-retirement-evidence/SwiftCarrier.swift": "7bc3db21d0fcb5888d29d6c4c9d44436898178627ac6a065a5dcbb3f7a622d02",
+    "docs/research/custom-disposal-retirement-evidence/baseline.log": "bf0850cfb3e14c96a68ded440e3a4158f563554697aed94d22cfccb3f99781f8",
+    "docs/research/custom-disposal-retirement-evidence/check.mjs": "5b72eb255aa0ce5c227a45450bf5b350b39103fd6ed052f166f5ba32909dbd3e",
+    "docs/research/custom-disposal-retirement-evidence/graph-coverage.json": "5029f3ea8445b0a956ae0ef29dfe138d50d7cfe0d4b5759532fc7237634e872b",
+    "docs/research/custom-disposal-retirement-evidence/late-retirement-claim.json": "43909937657403308c8053f7c6c4b3ee2f9c1de36d25a9d86b8e32fbeef3f7c2",
+    "docs/research/custom-disposal-retirement-evidence/late-retirement-claim.log": "2d708a7485035f1e4d03807c15db44119d147f8cb2feb878c8d87e89a2664d4d",
+    "docs/research/custom-disposal-retirement-evidence/missing-disposal-request.json": "945db4464bfb42b3ce20016eb21ffe2d64f4c8906bd7eb7bb7e4a2a612c97d67",
+    "docs/research/custom-disposal-retirement-evidence/missing-disposal-request.log": "144beee0cff903c063bc3bbe3eacc98e44be57c1c4b8199368e8eef613038998",
+    "docs/research/custom-disposal-retirement-evidence/red.json": "c39fd7f4f7874bf72b62db114e0af0688bc4414e333552178b6fa07e19fc6dbb",
+    "docs/research/custom-disposal-retirement-evidence/red.log": "0c8870465b8de7aa3877c978db974e92f79250f4adb1ef458b4741c87413a196",
+    "docs/research/custom-disposal-retirement-evidence/review.md": "ead02fb1b645910ac177905ce4b0286d9202727e8d1e4ccf827f35a0b41c8ec1",
+    "docs/research/custom-disposal-retirement-evidence/setup-address-mismatch.json": "9dd739843ccb3c8e81783a8fd6a9eefc83064d77a3ed635c5c4be8d983988b4b",
+    "docs/research/custom-disposal-retirement-evidence/setup-address-mismatch.log": "afc42b7f0714e19573933d23764b37633bddc28e53831444f499b3169bd62ef0",
+    "docs/research/custom-disposal-retirement-evidence/unclaimed-retirement.json": "cec1c30661357b4de4059f5a5983e835cf824e175c0999ce4ac4cbc1e621d39d",
+    "docs/research/custom-disposal-retirement-evidence/unclaimed-retirement.log": "ef4097590f92bd798f7d9cb33845e3c3cc97b08a9fb48250b2ce540989a1bcb6",
+    "docs/research/custom-disposal-retirement-evidence/unowned-native-queue.json": "1fbc763cb4b70efc9cae493a1a6f49604c3d25f2e8900f8cdcbe3fa8a7e5ddf0",
+    "docs/research/custom-disposal-retirement-evidence/unowned-native-queue.log": "f5d7a44283605d5a15ba40bfd05db94a04d91d661153c06fef9d5c92844ac304",
+    "docs/research/custom-disposal-retirement-evidence/verification.json": "2f2a666bbdf5df2127c0e281da69f3613fac96ea1d8e1f1c26cce3e0886a3df2"
+  },
+  "documents": {
+    "docs/research/custom-native-disposal-retirement.md": "604a6f5b3b845f14568b73c80ccaa1d236b3c882132f7e1c82d0696c8dce9e99",
+    "docs/specs/vscode-native-editor-transaction.md": "043bd055c30d514ff4af485c5010146fca2515cd559bcba93c159be8e8fd5b24"
+  }
+}

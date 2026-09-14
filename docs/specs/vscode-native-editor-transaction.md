@@ -38,7 +38,10 @@ An [automatic text-carrier experiment](../research/custom-native-automatic-carri
 now prepares that source from the actual editor listing and sends ordinary text
 rows through the Swift owner, real companion carrier and activation adapter.
 It verifies keyboard delivery and keeps retirement retryable when source
-readiness refuses a later row. Native image integration and the wider binding
+readiness refuses a later row. A
+[disposal-retirement experiment](../research/custom-native-disposal-retirement.md)
+keeps that explicit cleanup available after admission closes, including when
+work was already parked. Native image integration and the wider binding
 matrix remain prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -254,8 +257,26 @@ No timer, automatic retry
 loop or restart-continuation protocol substitutes for return. The real host's
 refusal feedback, transport observation limits and native integration remain
 design obligations. The experiment's messages and limits are not a production
-wire contract or native budget. The text controls cover idle disposal; disposal
-with an already parked command remains an integration obligation.
+wire contract or native budget.
+
+Disposal closes admission and cancels waiting work before requesting one bounded
+retirement attempt for any already parked invocation. The admission owner's
+disposed state prevents new selection and native dispatch; it must not disable
+observation of existing work. Explicit cleanup remains available after disposal,
+addresses only the retained invocation, and creates no waiting selection. Publish
+the attempt as scheduled under the carrier mutex before enqueuing it, so concurrent
+cleanup requests share that attempt. Idle disposal creates no carrier task.
+
+An attempt already running at disposal continues to own its work. Disposal does
+not queue a second attempt behind it. If that observation fails and parks, another
+explicit cleanup request is required; returning later does not itself schedule
+observation. A failed disposal attempt therefore retains cancelled work, even if
+the command subsequently returns, until a later explicit request observes its
+retirement. This is an availability limit, not eventual-cleanup assurance. The
+headless experiment verifies this boundary with the actual activation adapter,
+lost return/release replies and queued/entered native work. The complete image
+carrier still owes the lifecycle trigger for any further explicit cleanup,
+user-visible refusal, and native source teardown after all owned work returns.
 
 ## Native observation and focus
 

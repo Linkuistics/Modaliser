@@ -1,0 +1,97 @@
+Test Suite 'Selected tests' started at 2026-09-14 16:13:30.685.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-14 16:13:30.686.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-14 16:13:30.686.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-14 16:13:30.686.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Swift live carrier experiment" started.
+􀟈  Test schemeRowReachesThePeer() started.
+2026-09-14 16:13:31.345 swiftpm-testing-helper[70554:257740] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test schemeRowReachesThePeer() passed after 0.880 seconds.
+􀟈  Test repeatedDisposalSharesOneRetirementAttempt() started.
+2026-09-14 16:13:31.948 swiftpm-testing-helper[70554:257742] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􀢄  Test repeatedDisposalSharesOneRetirementAttempt() recorded an issue at K137SwiftCarrierTests.swift:464:9: Expectation failed: (events.count("retirement-scheduled", 3) → 3) == 1
+􀄵  cleanup must claim retirement before scheduling observers
+􀢄  Test repeatedDisposalSharesOneRetirementAttempt() recorded an issue at K137SwiftCarrierTests.swift:473:9: Expectation failed: (events.count("retirement-scheduled", 3) → 3) == 1
+􀄵  cleanup callers must share one scheduled attempt
+􀢄  Test repeatedDisposalSharesOneRetirementAttempt() recorded an issue at K137SwiftCarrierTests.swift:477:9: Expectation failed: (events.count("peer-retired", 3) → 3) == 1
+􀢄  Test repeatedDisposalSharesOneRetirementAttempt() recorded an issue at K137SwiftCarrierTests.swift:481:9: Expectation failed: (events.count("retirement-scheduled", 3) → 3) == 1
+􀄵  idle cleanup schedules no task
+􀢄  Test repeatedDisposalSharesOneRetirementAttempt() failed after 1.615 seconds with 4 issues.
+􀄵  // Break: repeated cleanup queues a separate task for each caller while a
+􀄵  // retirement attempt is already scheduled or waiting for the command.
+􀢄  Suite "Swift live carrier experiment" failed after 2.496 seconds with 4 issues.
+􀢄  Test run with 2 tests in 1 suite failed after 2.496 seconds with 4 issues.
+[0/1] Planning build
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/7] Compiling ModaliserTests K137SwiftCarrier.swift
+[4/7] Emitting module ModaliserTests
+[5/7] Compiling ModaliserTests K137HostAdmission.swift
+[6/7] Compiling ModaliserTests K137SwiftCarrierTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:167:5: note: 'init(observe:scheduleNative:effect:)' declared here
+165 |     // Observers and capture cleanup must be bounded memory operations. They can
+166 |     // execute synchronously inside a Scheme admission, including cancellation.
+167 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+168 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+169 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:167:5: note: 'init(observe:scheduleNative:effect:)' declared here
+165 |     // Observers and capture cleanup must be bounded memory operations. They can
+166 |     // execute synchronously inside a Scheme admission, including cancellation.
+167 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+168 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+169 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:167:5: note: 'init(observe:scheduleNative:effect:)' declared here
+165 |     // Observers and capture cleanup must be bounded memory operations. They can
+166 |     // execute synchronously inside a Scheme admission, including cancellation.
+167 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+168 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+169 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[7/17] Compiling ModaliserTests ModaliserHandoffLibraryTests.swift
+[8/17] Compiling ModaliserTests JumpLabelsLibraryTests.swift
+[9/17] Compiling ModaliserTests ListCursorLibraryTests.swift
+[10/17] Compiling ModaliserTests ModaliserConfigurationLibraryTests.swift
+[11/17] Compiling ModaliserTests ModaliserAppsVscodeTransportTests.swift
+[12/17] Compiling ModaliserTests ModaliserAppsVscodePartPanelsTests.swift
+[13/17] Compiling ModaliserTests ConfigurationLoweringTests.swift
+[14/17] Compiling ModaliserTests ModaliserAppsVscodeLibraryTests.swift
+[15/17] Compiling ModaliserTests LibraryFragmentsTests.swift
+[16/17] Compiling ModaliserTests ContextMapActivationTests.swift
+[16/18] Write Objects.LinkFileList
+[17/18] Linking ModaliserPackageTests
+Build complete! (12.83s)

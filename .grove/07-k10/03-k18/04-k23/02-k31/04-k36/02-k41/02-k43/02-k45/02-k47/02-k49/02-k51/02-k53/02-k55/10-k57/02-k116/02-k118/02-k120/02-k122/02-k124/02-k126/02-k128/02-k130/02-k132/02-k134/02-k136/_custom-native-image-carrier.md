@@ -1,4 +1,4 @@
-# custom-native-image-carrier-k136
+# custom-native-image-carrier-k136 — brief
 
 ## Goal
 Complete real native image focus and every outstanding acceptance condition in
@@ -44,3 +44,26 @@ the prior source and carrier subjects were left immutable.
 No host GUI, host installation, custom waiver or persistent recovery. Do not
 repeat the completed causal comparison or turn experimental caps into product
 budgets without measurements.
+
+## Decisions (running log)
+
+- Adopt the mandated design and live-state scope. The jj working copy starts
+  empty at k135. Tier 2 graph verification is available at generation
+  2026-09-14T05:50:09Z; checked evidence paths have no recorded gaps. A disposal
+  trace resolves one callee to unrelated research code, so exact source, not
+  that edge, establishes the owner call.
+- The retained carrier forbids every retirement retry after disposal, even
+  though a cancelled companion activation may still occupy its parked slot.
+  Separate this concrete lifetime prerequisite from native image integration.
+  The first child will reproduce and resolve disposal/retirement through the
+  actual Swift owner and companion activation socket seam with controlled calls.
+  The following design retains every native image, readiness, permission,
+  feedback, measured-bound and GUI condition above. No production planning is
+  earned by this headless retirement result.
+- The first child isolates the disposal/retirement candidate in
+  `docs/research/custom-native-disposal-retirement.md` and its evidence directory.
+  Admission closes before one bounded cleanup request; an already running or
+  failed attempt remains owned, and later explicit cleanup stays available.
+  The complete image carrier must provide the lifecycle trigger and feedback
+  and keep the native source until actual work returns. k138 retains that
+  integration and all original acceptance conditions; this node remains live.

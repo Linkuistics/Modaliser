@@ -1,0 +1,702 @@
+Test Suite 'Selected tests' started at 2026-09-14 16:01:05.398.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-14 16:01:05.399.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-14 16:01:05.399.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-14 16:01:05.399.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Swift live carrier experiment" started.
+􀟈  Test schemeRowReachesThePeer() started.
+2026-09-14 16:01:06.079 swiftpm-testing-helper[56043:216077] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􀢄  Test schemeRowReachesThePeer() recorded an issue at K137SwiftCarrierTests.swift:142:9: Expectation failed: (state["activations"] as? [Int] → []) == [1]
+􀄵  actual peer must execute the Scheme row's token
+􀢄  Test schemeRowReachesThePeer() recorded an issue at K137SwiftCarrierTests.swift:143:9: Expectation failed: ((state["commands"] as? [String])?.count → 0) == 1
+􀢄  Test schemeRowReachesThePeer() failed after 2.845 seconds with 2 issues.
+􀄵  // Break: return locally without opening and executing the real peer adapter.
+􀟈  Test disposalRetiresReturnedParkedWork() started.
+2026-09-14 16:01:08.684 swiftpm-testing-helper[56043:216078] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􀢄  Test disposalRetiresReturnedParkedWork() recorded an issue at K137SwiftCarrierTests.swift:102:5: Expectation failed: try predicate()
+􀄵  condition must be observed before the harness guard
+􀢄  Test disposalRetiresReturnedParkedWork() recorded an issue at K137SwiftCarrierTests.swift:102:5: Expectation failed: try predicate()
+􀄵  condition must be observed before the harness guard
+􀢄  Test disposalRetiresReturnedParkedWork() recorded an issue at K137SwiftCarrierTests.swift:102:5: Expectation failed: try predicate()
+􀄵  condition must be observed before the harness guard
+􀢄  Test disposalRetiresReturnedParkedWork() recorded an issue at K137SwiftCarrierTests.swift:362:9: Expectation failed: (events.count("result-disposed", 1) → 0) == 1
+􀄵  disposal must drop waiting work
+􀢄  Test disposalRetiresReturnedParkedWork() recorded an issue at K137SwiftCarrierTests.swift:365:13: Expectation failed: try observed { events.count("result-disposed", 3) == 1 }
+􀄵  disposal must observe actual return of already parked work
+􀢄  Test disposalRetiresReturnedParkedWork() failed after 20.615 seconds with 5 issues.
+􀄵  // Break: disposal never asks a previously parked invocation to retire.
+􀢄  Suite "Swift live carrier experiment" failed after 23.460 seconds with 7 issues.
+􀢄  Test run with 2 tests in 1 suite failed after 23.461 seconds with 7 issues.
+[0/1] Planning build
+Building for debugging...
+[0/9] Write sources
+[2/8] Write swift-version--58304C5D6DBC2206.txt
+[4/48] Compiling Modaliser WindowCache.swift
+[5/48] Compiling Modaliser WindowEnumerator.swift
+[6/50] Compiling Modaliser LifecycleLibrary.swift
+[7/50] Compiling Modaliser LogLibrary.swift
+[8/50] Compiling Modaliser MediaKeyEmitter.swift
+[9/50] Emitting module Modaliser
+[10/50] Compiling Modaliser RequiredPermission.swift
+[11/50] Compiling Modaliser SchemeAlistLookup.swift
+[12/50] Compiling Modaliser AssetSchemeHandler.swift
+[13/50] Compiling Modaliser CapturedKeyEvent.swift
+[14/50] Compiling Modaliser ChipPlacement.swift
+[15/50] Compiling Modaliser KeyboardLibrary.swift
+[16/50] Compiling Modaliser KeystrokeEmitter.swift
+[17/50] Compiling Modaliser LibraryPathLibrary.swift
+[18/50] Compiling Modaliser KeyboardCapture.swift
+[19/50] Compiling Modaliser KeyboardCaptureError.swift
+[20/50] Compiling Modaliser KeyboardHandlerRegistry.swift
+[21/50] Compiling Modaliser SchemeEngine.swift
+[22/50] Compiling Modaliser ShellLibrary.swift
+[23/50] Compiling Modaliser WebViewLibrary.swift
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil
+[24/50] Compiling Modaliser WebViewManager.swift
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil
+[25/50] Compiling Modaliser ModaliserAppDelegate.swift
+[26/50] Compiling Modaliser PasteboardLibrary.swift
+[27/50] Compiling Modaliser PermissionOnboardingWindow.swift
+[28/50] Compiling Modaliser SysSync.swift
+[29/50] Compiling Modaliser UnixSocketLibrary.swift
+[30/50] Compiling Modaliser main.swift
+[31/50] Compiling Modaliser resource_bundle_accessor.swift
+[32/50] Compiling Modaliser WindowLibrary.swift
+[33/50] Compiling Modaliser WindowManipulator.swift
+[34/50] Compiling Modaliser AccessibilityLibrary.swift
+[35/50] Compiling Modaliser AppLibrary.swift
+[36/50] Compiling Modaliser AppScanner.swift
+[37/50] Compiling Modaliser HttpLibrary.swift
+[38/50] Compiling Modaliser InputLibrary.swift
+[39/50] Compiling Modaliser KeyCode.swift
+[40/50] Compiling Modaliser ChooserSearchEngine.swift
+[41/50] Compiling Modaliser ConfigurationLoader.swift
+[42/50] Compiling Modaliser CursorLibrary.swift
+[43/50] Compiling Modaliser FuzzyMatchLibrary.swift
+[44/50] Compiling Modaliser FuzzyMatcher.swift
+[45/50] Compiling Modaliser HintsLibrary.swift
+[45/50] Write Objects.LinkFileList
+[46/50] Linking Modaliser
+[47/50] Applying Modaliser
+[49/151] Compiling ModaliserTests FsmLoweringTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:72:13: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 70 |     @Test func fuzzyFilterReturnsMatchingItems() throws {
+ 71 |         let engine = try SchemeEngine()
+ 72 |         let result = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 73 |             (fuzzy-filter "saf" '("Safari" "Chrome" "Firefox" "Safeguard"))
+ 74 |             """)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:111:13: warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+109 |         let engine = try SchemeEngine()
+110 |         // Each result entry is (index score (matched-indices...))
+111 |         let entry = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+112 |             (car (fuzzy-filter "s" '("Safari")))
+113 |             """)
+[50/151] Compiling ModaliserTests FuzzyMatchLibraryTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:72:13: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 70 |     @Test func fuzzyFilterReturnsMatchingItems() throws {
+ 71 |         let engine = try SchemeEngine()
+ 72 |         let result = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 73 |             (fuzzy-filter "saf" '("Safari" "Chrome" "Firefox" "Safeguard"))
+ 74 |             """)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:111:13: warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+109 |         let engine = try SchemeEngine()
+110 |         // Each result entry is (index score (matched-indices...))
+111 |         let entry = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+112 |             (car (fuzzy-filter "s" '("Safari")))
+113 |             """)
+[51/151] Compiling ModaliserTests HintsLibraryTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:72:13: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 70 |     @Test func fuzzyFilterReturnsMatchingItems() throws {
+ 71 |         let engine = try SchemeEngine()
+ 72 |         let result = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 73 |             (fuzzy-filter "saf" '("Safari" "Chrome" "Firefox" "Safeguard"))
+ 74 |             """)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:111:13: warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+109 |         let engine = try SchemeEngine()
+110 |         // Each result entry is (index score (matched-indices...))
+111 |         let entry = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+112 |             (car (fuzzy-filter "s" '("Safari")))
+113 |             """)
+[52/151] Compiling ModaliserTests HttpLibraryTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:72:13: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 70 |     @Test func fuzzyFilterReturnsMatchingItems() throws {
+ 71 |         let engine = try SchemeEngine()
+ 72 |         let result = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 73 |             (fuzzy-filter "saf" '("Safari" "Chrome" "Firefox" "Safeguard"))
+ 74 |             """)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:111:13: warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+109 |         let engine = try SchemeEngine()
+110 |         // Each result entry is (index score (matched-indices...))
+111 |         let entry = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+112 |             (car (fuzzy-filter "s" '("Safari")))
+113 |             """)
+[53/151] Compiling ModaliserTests InputLibraryTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:72:13: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 70 |     @Test func fuzzyFilterReturnsMatchingItems() throws {
+ 71 |         let engine = try SchemeEngine()
+ 72 |         let result = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 73 |             (fuzzy-filter "saf" '("Safari" "Chrome" "Firefox" "Safeguard"))
+ 74 |             """)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:111:13: warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+109 |         let engine = try SchemeEngine()
+110 |         // Each result entry is (index score (matched-indices...))
+111 |         let entry = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+112 |             (car (fuzzy-filter "s" '("Safari")))
+113 |             """)
+[54/151] Compiling ModaliserTests InstrumentLibraryTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:72:13: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 70 |     @Test func fuzzyFilterReturnsMatchingItems() throws {
+ 71 |         let engine = try SchemeEngine()
+ 72 |         let result = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 73 |             (fuzzy-filter "saf" '("Safari" "Chrome" "Firefox" "Safeguard"))
+ 74 |             """)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:111:13: warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+109 |         let engine = try SchemeEngine()
+110 |         // Each result entry is (index score (matched-indices...))
+111 |         let entry = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+112 |             (car (fuzzy-filter "s" '("Safari")))
+113 |             """)
+[55/151] Compiling ModaliserTests JumpLabelsLibraryTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:72:13: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 70 |     @Test func fuzzyFilterReturnsMatchingItems() throws {
+ 71 |         let engine = try SchemeEngine()
+ 72 |         let result = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+ 73 |             (fuzzy-filter "saf" '("Safari" "Chrome" "Firefox" "Safeguard"))
+ 74 |             """)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/FuzzyMatchLibraryTests.swift:111:13: warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+109 |         let engine = try SchemeEngine()
+110 |         // Each result entry is (index score (matched-indices...))
+111 |         let entry = try engine.evaluate("""
+    |             `- warning: initialization of immutable value 'entry' was never used; consider replacing with assignment to '_' or removing it [#no-usage]
+112 |             (car (fuzzy-filter "s" '("Safari")))
+113 |             """)
+[56/157] Compiling ModaliserTests ModaliserTerminalLibraryTests.swift
+[57/157] Compiling ModaliserTests ModaliserThemingLibraryTests.swift
+[58/157] Compiling ModaliserTests ModaliserToolsGroveLibraryTests.swift
+[59/157] Compiling ModaliserTests ModaliserUtilLibraryTests.swift
+[60/157] Compiling ModaliserTests ModaliserVisualjjTests.swift
+[61/157] Compiling ModaliserTests ModaliserVscodeGroveCleanupTests.swift
+[62/157] Compiling ModaliserTests SchemeBaseProbeTests.swift
+[63/157] Compiling ModaliserTests SchemeCoreSmokeTests.swift
+[64/157] Compiling ModaliserTests SchemeEngineConcurrencyTests.swift
+[65/157] Compiling ModaliserTests ShellAsyncTests.swift
+[66/157] Compiling ModaliserTests ShellLibraryTests.swift
+[67/157] Compiling ModaliserTests SysSyncTests.swift
+[68/157] Compiling ModaliserTests OverlayRenderTests.swift
+[69/157] Compiling ModaliserTests OverlayRendererDispatchTests.swift
+[70/157] Compiling ModaliserTests PanelGridRendererTests.swift
+[71/157] Compiling ModaliserTests PasteboardLibraryTests.swift
+[72/157] Compiling ModaliserTests SameAppChipCollisionTests.swift
+[73/157] Compiling ModaliserTests SchemeAlistLookupTests.swift
+[74/157] Compiling ModaliserTests ModaliserWindowActionsLibraryTests.swift
+[75/157] Compiling ModaliserTests ModaliserWmsPaneruLibraryTests.swift
+[76/157] Compiling ModaliserTests ModaliserWmsPaneruStripTests.swift
+[77/157] Compiling ModaliserTests OverlayAssetRegistrationTests.swift
+[78/157] Compiling ModaliserTests OverlayHookSetterTests.swift
+[79/157] Compiling ModaliserTests OverlayIntegrationTests.swift
+[80/157] Compiling ModaliserTests ModaliserEventDispatchLibraryTests.swift
+[81/157] Compiling ModaliserTests ModaliserFsmFacadeTests.swift
+[82/157] Compiling ModaliserTests ModaliserFsmLibraryTests.swift
+[83/157] Compiling ModaliserTests ModaliserHandoffLibraryTests.swift
+[84/157] Compiling ModaliserTests ModaliserHttpLibraryTests.swift
+[85/157] Compiling ModaliserTests ModaliserJsonLibraryTests.swift
+[86/157] Compiling ModaliserTests ModaliserJumpListCompositionTests.swift
+[87/157] Compiling ModaliserTests CursorLibraryTests.swift
+[88/157] Compiling ModaliserTests DiagramPanelLibraryTests.swift
+[89/157] Compiling ModaliserTests DisplayDslTests.swift
+[90/157] Compiling ModaliserTests DomDslTests.swift
+[91/157] Compiling ModaliserTests DynamicChooserTests.swift
+[92/157] Compiling ModaliserTests EmbedRenderingTests.swift
+[93/157] Compiling ModaliserTests EndToEndSchemeModalTests.swift
+[94/157] Compiling ModaliserTests AppLibraryTests.swift
+[95/157] Compiling ModaliserTests AssetSchemeHandlerTests.swift
+[96/157] Compiling ModaliserTests BlocksDisplayListLibraryTests.swift
+[97/157] Compiling ModaliserTests BlocksWindowDiagramLibraryTests.swift
+[98/157] Compiling ModaliserTests BlocksWindowListLibraryTests.swift
+[99/157] Compiling ModaliserTests CapturedKeyEventTests.swift
+[100/157] Compiling ModaliserTests ChipPlacementTests.swift
+[101/157] Compiling ModaliserTests KeyboardLibraryTests.swift
+[102/157] Compiling ModaliserTests KeystrokeEmitterTests.swift
+[103/157] Compiling ModaliserTests LayoutDslTests.swift
+[104/157] Compiling ModaliserTests LibraryFragmentsTests.swift
+[105/157] Compiling ModaliserTests LibraryPathTests.swift
+[106/157] Compiling ModaliserTests LifecycleLibraryTests.swift
+[107/157] Compiling ModaliserTests LineResponderSocket.swift
+[108/157] Compiling ModaliserTests UnixSocketLibraryTests.swift
+[109/157] Compiling ModaliserTests WebSearchTests.swift
+[110/157] Compiling ModaliserTests WebViewLibraryTests.swift
+[111/157] Compiling ModaliserTests WindowFocusedIndexTests.swift
+[112/157] Compiling ModaliserTests WindowLibraryTests.swift
+[113/157] Compiling ModaliserTests WindowManipulatorTests.swift
+[114/157] Compiling ModaliserTests ChooserIntegrationTests.swift
+[115/157] Compiling ModaliserTests ChooserRenderTests.swift
+[116/157] Compiling ModaliserTests ConfigDslTests.swift
+[117/157] Compiling ModaliserTests ConfigRobustnessTests.swift
+[118/157] Compiling ModaliserTests ConfigurationLoweringTests.swift
+[119/157] Compiling ModaliserTests ContextMapActivationTests.swift
+[120/157] Compiling ModaliserTests CssDslTests.swift
+[121/157] Compiling ModaliserTests ListCursorDispatchTests.swift
+[122/157] Compiling ModaliserTests ListCursorLibraryTests.swift
+[123/157] Compiling ModaliserTests LogLibraryTests.swift
+[124/157] Compiling ModaliserTests MediaKeyEmitterTests.swift
+[125/157] Compiling ModaliserTests ModaliserAppsAlacrittyLibraryTests.swift
+[126/157] Compiling ModaliserTests ModaliserAppsBrowsersLibraryTests.swift
+[127/157] Compiling ModaliserTests ModaliserAppsGhosttyLibraryTests.swift
+[128/157] Compiling ModaliserTests K137HostAdmission.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[129/157] Compiling ModaliserTests K137SwiftCarrier.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[130/157] Compiling ModaliserTests K137SwiftCarrierTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[131/157] Compiling ModaliserTests KeyCodeTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[132/157] Compiling ModaliserTests KeyRangeTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[133/157] Compiling ModaliserTests KeyboardCaptureErrorTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[134/157] Compiling ModaliserTests KeyboardHandlerRegistryTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _ in throw NSError(domain: "controlled-native", code: 1) }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _ in release.wait() }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'effect' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K137SwiftCarrier.swift:168:5: note: 'init(observe:scheduleNative:effect:)' declared here
+166 |     // Observers and capture cleanup must be bounded memory operations. They can
+167 |     // execute synchronously inside a Scheme admission, including cancellation.
+168 |     init(
+    |     `- note: 'init(observe:scheduleNative:effect:)' declared here
+169 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+170 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[135/157] Compiling ModaliserTests ModaliserAppsWeztermLibraryTests.swift
+[136/157] Compiling ModaliserTests ModaliserAxHintsLibraryTests.swift
+[137/157] Compiling ModaliserTests ModaliserConfigurationLibraryTests.swift
+[138/157] Compiling ModaliserTests ModaliserDialogsLibraryTests.swift
+[139/157] Compiling ModaliserTests ModaliserDisplayActionsLibraryTests.swift
+[140/157] Compiling ModaliserTests ModaliserDslImportEndToEndTests.swift
+[141/157] Compiling ModaliserTests ModaliserDslLibraryTests.swift
+[142/157] Compiling ModaliserTests ModaliserAppsItermLibraryTests.swift
+[143/157] Compiling ModaliserTests ModaliserAppsKittyLibraryTests.swift
+[144/157] Compiling ModaliserTests ModaliserAppsVscodeCompanionInstallTests.swift
+[145/157] Compiling ModaliserTests ModaliserAppsVscodeLibraryTests.swift
+[146/157] Compiling ModaliserTests ModaliserAppsVscodePartPanelsTests.swift
+[147/157] Compiling ModaliserTests ModaliserAppsVscodeProjectPanelTests.swift
+[148/157] Compiling ModaliserTests ModaliserAppsVscodeTransportTests.swift
+[149/157] Emitting module ModaliserTests
+[150/157] Compiling ModaliserTests ModaliserJumpListLibraryTests.swift
+[151/157] Compiling ModaliserTests ModaliserKeymapLibraryTests.swift
+[152/157] Compiling ModaliserTests ModaliserMuxesHerdrLibraryTests.swift
+[153/157] Compiling ModaliserTests ModaliserMuxesTmuxLibraryTests.swift
+[154/157] Compiling ModaliserTests ModaliserMuxesZellijLibraryTests.swift
+[155/157] Compiling ModaliserTests ModaliserShellLibraryTests.swift
+[155/157] Write Objects.LinkFileList
+[156/157] Linking ModaliserPackageTests
+Build complete! (15.02s)
