@@ -1,0 +1,181 @@
+{
+  "inputCount": 2805,
+  "inputHash": "d41833fde3a8638a4062bca078d2b936b058f8cbea2886d70bd944670a34e0fd",
+  "evidenceRecords": [
+    "verification",
+    "red",
+    "lost-preparation-failure",
+    "unowned-preparation",
+    "cancelled-preparation-entry",
+    "unguarded-focus",
+    "missing-peer-focus-loss",
+    "suppressed-peer-cancellation"
+  ],
+  "unchangedBeforeAfter": true,
+  "currentInputsMatch": true,
+  "generatedTypeScriptInputs": 36,
+  "generatedTypeScriptOutputs": 35,
+  "generatedSwiftInputs": 3,
+  "passed": [
+    "schemeRowReachesThePeer",
+    "supersessionRetainsNativeReturn",
+    "pendingNavigationParksUntilExplicitRetry",
+    "lostOpeningCannotStartNavigation",
+    "lostReturnIsReadAgainWithoutReplay",
+    "lostReleaseReadsSameLivePeerAbsence",
+    "nativeFailureAndStaleSelectorDoNotRefocus",
+    "peerFocusLossAndDisposalKeepPendingCalls",
+    "queuedNativeJobCannotOutliveOwnership",
+    "incompleteAndMismatchedFramesRequireDrain",
+    "disposalRetiresReturnedParkedWork",
+    "disposedWorkRemainsExplicitlyRetryable",
+    "repeatedDisposalSharesOneRetirementAttempt",
+    "disposalRetainsQueuedNativeWork",
+    "cancellationDuringPreparationDoesNotDispatch",
+    "preparationFailureReportsFailureWithoutFocus",
+    "disposedPreparationRemainsOwnedUntilReturn",
+    "cancellationAtPreparationReturnRefusesClaim",
+    "cancelledQueuedPreparationDoesNotStart",
+    "peerCancellationDuringPreparationPreventsFocus",
+    "preparedFocusExecutesOnceForSavedTarget"
+  ],
+  "controls": [
+    {
+      "name": "red",
+      "target": "cancellationDuringPreparationDoesNotDispatch",
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "cancellationDuringPreparationDoesNotDispatch"
+      ],
+      "swiftDifferences": [
+        1
+      ],
+      "tsDifferences": [],
+      "outputDifferences": []
+    },
+    {
+      "name": "lost-preparation-failure",
+      "target": "preparationFailureReportsFailureWithoutFocus",
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "preparationFailureReportsFailureWithoutFocus"
+      ],
+      "swiftDifferences": [
+        1
+      ],
+      "tsDifferences": [],
+      "outputDifferences": []
+    },
+    {
+      "name": "unowned-preparation",
+      "target": "disposedPreparationRemainsOwnedUntilReturn",
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "disposedPreparationRemainsOwnedUntilReturn"
+      ],
+      "swiftDifferences": [
+        1
+      ],
+      "tsDifferences": [],
+      "outputDifferences": []
+    },
+    {
+      "name": "cancelled-preparation-entry",
+      "target": "cancelledQueuedPreparationDoesNotStart",
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "cancelledQueuedPreparationDoesNotStart"
+      ],
+      "swiftDifferences": [
+        1
+      ],
+      "tsDifferences": [],
+      "outputDifferences": []
+    },
+    {
+      "name": "unguarded-focus",
+      "target": "cancellationAtPreparationReturnRefusesClaim",
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "cancellationAtPreparationReturnRefusesClaim"
+      ],
+      "swiftDifferences": [
+        1
+      ],
+      "tsDifferences": [],
+      "outputDifferences": []
+    },
+    {
+      "name": "missing-peer-focus-loss",
+      "target": "peerCancellationDuringPreparationPreventsFocus",
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "peerCancellationDuringPreparationPreventsFocus"
+      ],
+      "swiftDifferences": [
+        2
+      ],
+      "tsDifferences": [],
+      "outputDifferences": []
+    },
+    {
+      "name": "suppressed-peer-cancellation",
+      "target": "peerCancellationDuringPreparationPreventsFocus",
+      "passed": [
+        "schemeRowReachesThePeer"
+      ],
+      "failed": [
+        "peerCancellationDuringPreparationPreventsFocus"
+      ],
+      "swiftDifferences": [],
+      "tsDifferences": [
+        "peer.ts"
+      ],
+      "outputDifferences": [
+        "out/peer.js"
+      ]
+    }
+  ],
+  "artifacts": {
+    "PreparationTests.swift": "f72fb3b384c7f3362a78ba7eeb06b883abe4ae892828043cf64f701a0a77a52d",
+    "SwiftCarrier.swift": "2a3670243a4fa631b2ae22bbdf318c816a81638e7e257def0fd199637b337aee",
+    "baseline.log": "a2d8e3c6f990fcb142dfdd144b5f54ddc4dedb570e25d339dc141fed79cbd610",
+    "cancelled-preparation-entry.json": "a6313f66f0d6925793983c947303c795c2d154fb519d4c7ad2548229a850b01e",
+    "cancelled-preparation-entry.log": "46cf630c649562570fb0a6711cc68d9452a85de8db7e151a8612236e629a2db3",
+    "check.mjs": "f3e333869bb5458560b5d98a07e2d63ef4dbf61ebd5e91d186ffcadfbce0f0f4",
+    "early-claim.swift": "0992f8b7dd4ba93c20653a8b86512ba373ff375e24b50837551a085c40deca09",
+    "environment.json": "6645b83600388e29557e51afef44c44cc6bf97c926b25d3d44080f75bf19e4f4",
+    "graph-coverage.json": "3144e24d50f7fff7d799d04b736822cb2ecb04eec4e061e54e9cc007e2488c9c",
+    "lost-preparation-failure.json": "88d3e15501a43ce2d6d304e411e12661959b46ef5d12febac9dc61aaad3b23a7",
+    "lost-preparation-failure.log": "9c846cf9d63ebe967bb314f5beb2ec6595a2f4abacc4b5d8f4159bdf48c0cfd2",
+    "missing-peer-focus-loss-before.json": "b2a984689178c785fd9290449622b2ac212100c71adc47eb4ac789ea0428258e",
+    "missing-peer-focus-loss-before.log": "70522b68e6cfcd94c19095170ccfe974c8e68865d963b5241d73b8220659957b",
+    "missing-peer-focus-loss.json": "9028cf59b5f9d1394791b6149023ee28a681a48beb2529ad6ec267259a4c35f2",
+    "missing-peer-focus-loss.log": "76d6040242244e6bfbe1595fb18467957e58680e2bfbf5097ca7fc00ac2746c9",
+    "red.json": "fe6ca46a272fab7d80eb2d51aee3f0064ab9a370b5e6d23db48799f271eb7b38",
+    "red.log": "b79f4a19580ddead85d0534a4f760d484b6fe6faaa0aa4bf5fbf9bdc09be1af8",
+    "review.md": "58a8cb416ccdb4fa488b38441340d59727f3d6149eddd7109148a74ac284295b",
+    "suppressed-peer-cancellation.json": "3fbd0c91b676ca8377ff0e5237f89969ba6f3216f23a4701d9629544ecd18ff9",
+    "suppressed-peer-cancellation.log": "ed5f7fe8e5fab48620520c3ca1f82b6d0c24cdcea755f234d8a2959c7425d82c",
+    "swift-format.json": "62a5e80d33b5466070ea0b354afeaa3ab62b2f500ab94d71893c51698091b38b",
+    "unguarded-focus.json": "5a8de5dcb8dd5c4de7668d3e1f58510d58c3e3ceca5962fcf0b09f55326d0b54",
+    "unguarded-focus.log": "83aa3207b1f7a05c6bc2065b815b90ae923cf307a4757ccb87d13767c46e016f",
+    "unowned-preparation.json": "8202524ada90ec66440feb6950b315ebeac4be3b19f3c7742d72bd4fe81afc6e",
+    "unowned-preparation.log": "6385a93f25832c82a245cc446f96d04b97c8d9b1ebd222369ec7cede32390728",
+    "verification.json": "eec2a3ec9d99b8317df66638f6f5562e24058cb646e6d1f9aa38f73c06b41304"
+  },
+  "excludedFromFinalCohort": "missing-peer-focus-loss-before.json and .log retain the reproduced pre-correction false pass.",
+  "qualification": "Named experimental inputs and generated compiler subjects are pinned. Native services and Code commands are controlled; this is not a hermetic OS/toolchain capture or GUI acceptance."
+}

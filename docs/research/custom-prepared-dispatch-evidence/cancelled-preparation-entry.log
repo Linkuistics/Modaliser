@@ -1,0 +1,161 @@
+Test Suite 'Selected tests' started at 2026-09-14 16:49:57.128.
+Test Suite 'ModaliserPackageTests.xctest' started at 2026-09-14 16:49:57.129.
+Test Suite 'ModaliserPackageTests.xctest' passed at 2026-09-14 16:49:57.129.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-09-14 16:49:57.129.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite "Swift live carrier experiment" started.
+􀟈  Test schemeRowReachesThePeer() started.
+2026-09-14 16:49:57.871 swiftpm-testing-helper[17908:386501] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􁁛  Test schemeRowReachesThePeer() passed after 1.029 seconds.
+􀟈  Test cancelledQueuedPreparationDoesNotStart() started.
+2026-09-14 16:49:58.551 swiftpm-testing-helper[17908:386500] SchemeEngine: Scheme directory at /Users/antony/Development/Modaliser/Sources/Modaliser/Scheme (bundle=/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme, resources=(none — not an installed .app))
+􀢄  Test cancelledQueuedPreparationDoesNotStart() recorded an issue at K139SwiftCarrierTests.swift:675:9: Expectation failed: (events.count("preparing", 2) → 1) == 0
+􀄵  cancelled queued work must not start preparation
+􀢄  Test cancelledQueuedPreparationDoesNotStart() failed after 0.638 seconds with 1 issue.
+􀄵  // Break: begin native reads even though cancellation won while queued.
+􀢄  Suite "Swift live carrier experiment" failed after 1.668 seconds with 1 issue.
+􀢄  Test run with 2 tests in 1 suite failed after 1.669 seconds with 1 issue.
+[0/1] Planning build
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version--58304C5D6DBC2206.txt
+[3/7] Emitting module ModaliserTests
+[4/7] Compiling ModaliserTests K139SwiftCarrierTests.swift
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:151:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+149 |         let events = Events()
+150 |         let release = DispatchSemaphore(value: 0)
+151 |         let carrier = SwiftCarrier(observe: events.add) { _, _ in { release.wait() } }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+152 |         defer {
+153 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:252:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+250 |         let peer = try PeerFixture()
+251 |         let events = Events()
+252 |         let carrier = SwiftCarrier(observe: events.add) { _, _ in { throw NSError(domain: "controlled-native", code: 1) } }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+253 |         defer { carrier.dispose() }
+254 |         let engine = try loaded(carrier)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:270:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+268 |         let events = Events()
+269 |         let release = DispatchSemaphore(value: 0)
+270 |         let carrier = SwiftCarrier(observe: events.add) { _, _ in { release.wait() } }
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+271 |         defer {
+272 |             release.signal()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:539:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+537 |         let events = Events()
+538 |         let release = DispatchSemaphore(value: 0)
+539 |         let carrier = SwiftCarrier(observe: events.add) { target, current in
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+540 |             events.add("preparing", target.token)
+541 |             release.wait()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:577:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+575 |         let peer = try PeerFixture()
+576 |         let events = Events()
+577 |         let carrier = SwiftCarrier(observe: events.add) { target, _ in
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+578 |             events.add("preparing", target.token)
+579 |             throw NSError(domain: "controlled-preparation", code: 1)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:600:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+598 |         let events = Events()
+599 |         let release = DispatchSemaphore(value: 0)
+600 |         let carrier = SwiftCarrier(observe: events.add) { target, _ in
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+601 |             events.add("preparing", target.token)
+602 |             release.wait()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:684:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+682 |         let events = Events()
+683 |         let release = DispatchSemaphore(value: 0)
+684 |         let carrier = SwiftCarrier(observe: events.add) { target, current in
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+685 |             events.add("preparing", target.token)
+686 |             release.wait()
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrierTests.swift:717:57: warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+715 |         let peer = try PeerFixture()
+716 |         let events = Events()
+717 |         let carrier = SwiftCarrier(observe: events.add) { target, current in
+    |                                                         `- warning: backward matching of the unlabeled trailing closure is deprecated; label the argument with 'prepare' to suppress this warning [#TrailingClosureMatching]
+718 |             #expect(current())
+719 |             #expect(target.peer == peer.path)
+
+/Users/antony/Development/Modaliser/Tests/ModaliserTests/K139SwiftCarrier.swift:182:5: note: 'init(observe:scheduleNative:prepare:)' declared here
+180 |     // Observers and capture cleanup must be bounded memory operations. They can
+181 |     // execute synchronously inside a Scheme admission, including cancellation.
+182 |     init(
+    |     `- note: 'init(observe:scheduleNative:prepare:)' declared here
+183 |         observe: @escaping (String, Int64) -> Void = { _, _ in },
+184 |         scheduleNative: HostAdmission.Schedule? = nil,
+
+[#TrailingClosureMatching]: <https://docs.swift.org/compiler/documentation/diagnostics/trailing-closure-matching>
+[5/7] Compiling ModaliserTests K139HostAdmission.swift
+[6/7] Compiling ModaliserTests K139SwiftCarrier.swift
+[6/8] Write Objects.LinkFileList
+[7/8] Linking ModaliserPackageTests
+Build complete! (7.95s)

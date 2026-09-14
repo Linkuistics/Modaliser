@@ -41,8 +41,12 @@ It verifies keyboard delivery and keeps retirement retryable when source
 readiness refuses a later row. A
 [disposal-retirement experiment](../research/custom-native-disposal-retirement.md)
 keeps that explicit cleanup available after admission closes, including when
-work was already parked. Native image integration and the wider binding
-matrix remain prerequisites for adoption. State lives in memory under
+work was already parked. A
+[prepared-dispatch experiment](../research/custom-native-prepared-dispatch.md)
+separates cancellable native preparation from the final focus claim, retaining
+preparation until return and reporting its failures through the host result.
+Its native services remain controlled. Native image integration and the wider
+binding matrix remain prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -195,6 +199,18 @@ live integration obligations. The separate
 source association checks do not establish those broader properties.
 
 ### Native dispatch and cancellation
+
+Native reads and companion validation belong to preparation before the focus
+claim. The current carrier candidate passes preparation the saved target and
+a current-invocation predicate; preparation returns one closure owning the
+prepared native target. The carrier owns the claim. The returned closure
+contains only the synchronous focus call, with no validation, await or queued
+hop. A cancelled queued job does not begin preparation. An already pending
+preparation stays owned until return, even if its peer hook returns first, and
+cannot authorize focus after cancellation. Preparation failure reports failure
+without claiming focus; cancellation and disposal keep their outcome precedence.
+The controlled-call experiment establishes this lifecycle boundary, not native
+target validity or real keyboard delivery.
 
 After current selector and native target revalidation, the native worker makes
 one synchronous dispatch claim immediately before entering the focus call.
