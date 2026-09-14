@@ -1,0 +1,3607 @@
+{
+  "arm": "candidate",
+  "stage": "source-read",
+  "samples": {
+    "start": {
+      "bindingRunning": false,
+      "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "command": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+      "disposed": false,
+      "dropped": 0,
+      "error": null,
+      "events": [
+        {
+          "name": "boot",
+          "pid": 1740,
+          "seq": 1,
+          "time": 1789386652.0375109,
+          "trusted": true
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 2,
+          "time": 1789386652.6166282
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 3,
+          "time": 1789386652.641786
+        },
+        {
+          "generation": 1,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 4,
+          "time": 1789386652.645292
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-74c3c5fc-2add-4813-b212-c685a33ec714",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.09847791666652483,
+          "seq": 5,
+          "time": 1789386652.743814
+        },
+        {
+          "generation": 1,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 6,
+          "time": 1789386652.793508
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 7,
+          "time": 1789386652.991719
+        },
+        {
+          "id": "5ad3e3f9-465c-4083-990b-14201b495bac",
+          "name": "command-return",
+          "seq": 8,
+          "time": 1789386652.991723
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.34988533333307714,
+          "seq": 9,
+          "time": 1789386652.995234
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 10,
+          "time": 1789386652.995318
+        },
+        {
+          "id": "73195460-7816-4276-b174-aa3e10b39380",
+          "name": "command-return",
+          "seq": 11,
+          "time": 1789386653.1938019
+        },
+        {
+          "id": "069080f2-892e-4f7c-812b-b12ab1473694",
+          "name": "command-return",
+          "seq": 12,
+          "time": 1789386653.3392081
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 13,
+          "time": 1789386653.6326752
+        },
+        {
+          "generation": 2,
+          "name": "watch-stopped",
+          "seq": 14,
+          "time": 1789386653.6414618
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 15,
+          "time": 1789386653.641473
+        },
+        {
+          "generation": 3,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 16,
+          "time": 1789386653.641965
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 17,
+          "time": 1789386653.79221
+        },
+        {
+          "id": "6803b533-b709-402d-b800-b533695506fb",
+          "name": "command-return",
+          "seq": 18,
+          "time": 1789386653.792213
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 19,
+          "time": 1789386653.915885
+        },
+        {
+          "id": "68683670-8883-4b04-9673-3ecca5b768ff",
+          "name": "command-return",
+          "seq": 20,
+          "time": 1789386654.2935371
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 21,
+          "time": 1789386654.2936711
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 22,
+          "time": 1789386654.294146
+        },
+        {
+          "id": "2d74a119-66c5-47cc-b5d0-2240b8beb7d5",
+          "name": "command-return",
+          "seq": 23,
+          "time": 1789386654.4957008
+        },
+        {
+          "attempts": 0,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 0,
+          "seconds": 0.8538880000000972,
+          "seq": 24,
+          "time": 1789386654.495867
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 25,
+          "time": 1789386654.528774
+        },
+        {
+          "generation": 4,
+          "name": "watch-stopped",
+          "seq": 26,
+          "time": 1789386654.539575
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 27,
+          "time": 1789386654.539578
+        },
+        {
+          "generation": 5,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 28,
+          "time": 1789386654.5403671
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-14fc6c47-74b6-4c19-89f6-5808b2d80c1f",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.22080199999982142,
+          "seq": 29,
+          "time": 1789386654.761476
+        },
+        {
+          "generation": 5,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 30,
+          "time": 1789386654.761503
+        },
+        {
+          "cookie": 2,
+          "name": "stale-window-event",
+          "seq": 31,
+          "time": 1789386654.9911308
+        },
+        {
+          "id": "a0301c41-6c77-4ac7-9864-6cb459d44247",
+          "name": "command-return",
+          "seq": 32,
+          "time": 1789386654.9911342
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 33,
+          "time": 1789386655.29141
+        },
+        {
+          "id": "3456bceb-88a8-41ac-a32a-6e15dc000df5",
+          "name": "command-return",
+          "seq": 34,
+          "time": 1789386655.291414
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.7544563333331098,
+          "seq": 35,
+          "time": 1789386655.295117
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 36,
+          "time": 1789386655.2968822
+        },
+        {
+          "id": "49d67f8c-cef9-401c-9267-6b591c06c078",
+          "name": "command-return",
+          "seq": 37,
+          "time": 1789386655.4947891
+        },
+        {
+          "id": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+          "name": "command-return",
+          "seq": 38,
+          "time": 1789386655.699844
+        }
+      ],
+      "feedback": null,
+      "focus": {
+        "pid": 788,
+        "read": 0,
+        "trusted": true
+      },
+      "generation": 5,
+      "lastSequence": 38,
+      "lifetime": {
+        "armed": [
+          "source-read",
+          "source-return"
+        ],
+        "counters": {
+          "source-enable": 2,
+          "source-read": 2939
+        },
+        "events": [
+          {
+            "counters": {},
+            "name": "owner-installed",
+            "sequence": 1,
+            "stage": "owner",
+            "time": 2192.8937039583334
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 2,
+            "stage": "source-observation",
+            "time": 2193.871044916667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 3,
+            "stage": "source-reply",
+            "time": 2194.0696016250004
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 4,
+            "stage": "source-return",
+            "time": 2194.215012125
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 5,
+            "stage": "source-reply",
+            "time": 2194.518297666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 6,
+            "stage": "source-reply",
+            "time": 2195.1693591666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 7,
+            "stage": "source-reply",
+            "time": 2195.1694675833332
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 8,
+            "stage": "source-return",
+            "time": 2195.169995875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 9,
+            "stage": "source-return",
+            "time": 2195.371522875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 10,
+            "stage": "source-return",
+            "time": 2195.371623
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 11,
+            "stage": "source-observation",
+            "time": 2195.371710666667
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "object-released",
+            "sequence": 12,
+            "stage": "source-observation",
+            "time": 2196.1709797083336
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 13,
+            "stage": "source-read",
+            "time": 2196.3706468333335
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 14,
+            "stage": "source-return",
+            "time": 2196.5757025000003
+          }
+        ],
+        "held": [],
+        "sequence": 14
+      },
+      "originWanted": true,
+      "ready": false,
+      "retained": 0,
+      "watching": true
+    },
+    "held": {
+      "bindingRunning": true,
+      "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "command": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+      "disposed": false,
+      "dropped": 0,
+      "error": null,
+      "events": [
+        {
+          "name": "boot",
+          "pid": 1740,
+          "seq": 1,
+          "time": 1789386652.0375109,
+          "trusted": true
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 2,
+          "time": 1789386652.6166282
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 3,
+          "time": 1789386652.641786
+        },
+        {
+          "generation": 1,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 4,
+          "time": 1789386652.645292
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-74c3c5fc-2add-4813-b212-c685a33ec714",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.09847791666652483,
+          "seq": 5,
+          "time": 1789386652.743814
+        },
+        {
+          "generation": 1,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 6,
+          "time": 1789386652.793508
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 7,
+          "time": 1789386652.991719
+        },
+        {
+          "id": "5ad3e3f9-465c-4083-990b-14201b495bac",
+          "name": "command-return",
+          "seq": 8,
+          "time": 1789386652.991723
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.34988533333307714,
+          "seq": 9,
+          "time": 1789386652.995234
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 10,
+          "time": 1789386652.995318
+        },
+        {
+          "id": "73195460-7816-4276-b174-aa3e10b39380",
+          "name": "command-return",
+          "seq": 11,
+          "time": 1789386653.1938019
+        },
+        {
+          "id": "069080f2-892e-4f7c-812b-b12ab1473694",
+          "name": "command-return",
+          "seq": 12,
+          "time": 1789386653.3392081
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 13,
+          "time": 1789386653.6326752
+        },
+        {
+          "generation": 2,
+          "name": "watch-stopped",
+          "seq": 14,
+          "time": 1789386653.6414618
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 15,
+          "time": 1789386653.641473
+        },
+        {
+          "generation": 3,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 16,
+          "time": 1789386653.641965
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 17,
+          "time": 1789386653.79221
+        },
+        {
+          "id": "6803b533-b709-402d-b800-b533695506fb",
+          "name": "command-return",
+          "seq": 18,
+          "time": 1789386653.792213
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 19,
+          "time": 1789386653.915885
+        },
+        {
+          "id": "68683670-8883-4b04-9673-3ecca5b768ff",
+          "name": "command-return",
+          "seq": 20,
+          "time": 1789386654.2935371
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 21,
+          "time": 1789386654.2936711
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 22,
+          "time": 1789386654.294146
+        },
+        {
+          "id": "2d74a119-66c5-47cc-b5d0-2240b8beb7d5",
+          "name": "command-return",
+          "seq": 23,
+          "time": 1789386654.4957008
+        },
+        {
+          "attempts": 0,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 0,
+          "seconds": 0.8538880000000972,
+          "seq": 24,
+          "time": 1789386654.495867
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 25,
+          "time": 1789386654.528774
+        },
+        {
+          "generation": 4,
+          "name": "watch-stopped",
+          "seq": 26,
+          "time": 1789386654.539575
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 27,
+          "time": 1789386654.539578
+        },
+        {
+          "generation": 5,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 28,
+          "time": 1789386654.5403671
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-14fc6c47-74b6-4c19-89f6-5808b2d80c1f",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.22080199999982142,
+          "seq": 29,
+          "time": 1789386654.761476
+        },
+        {
+          "generation": 5,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 30,
+          "time": 1789386654.761503
+        },
+        {
+          "cookie": 2,
+          "name": "stale-window-event",
+          "seq": 31,
+          "time": 1789386654.9911308
+        },
+        {
+          "id": "a0301c41-6c77-4ac7-9864-6cb459d44247",
+          "name": "command-return",
+          "seq": 32,
+          "time": 1789386654.9911342
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 33,
+          "time": 1789386655.29141
+        },
+        {
+          "id": "3456bceb-88a8-41ac-a32a-6e15dc000df5",
+          "name": "command-return",
+          "seq": 34,
+          "time": 1789386655.291414
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.7544563333331098,
+          "seq": 35,
+          "time": 1789386655.295117
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 36,
+          "time": 1789386655.2968822
+        },
+        {
+          "id": "49d67f8c-cef9-401c-9267-6b591c06c078",
+          "name": "command-return",
+          "seq": 37,
+          "time": 1789386655.4947891
+        },
+        {
+          "id": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+          "name": "command-return",
+          "seq": 38,
+          "time": 1789386655.699844
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 39,
+          "time": 1789386656.01718
+        },
+        {
+          "generation": 6,
+          "name": "watch-stopped",
+          "seq": 40,
+          "time": 1789386656.0462909
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 41,
+          "time": 1789386656.046294
+        },
+        {
+          "generation": 7,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 42,
+          "time": 1789386656.047169
+        }
+      ],
+      "feedback": null,
+      "focus": {
+        "pid": 788,
+        "read": 0,
+        "trusted": true
+      },
+      "generation": 7,
+      "lastSequence": 42,
+      "lifetime": {
+        "armed": [
+          "source-return"
+        ],
+        "counters": {
+          "source-enable": 3,
+          "source-read": 2941
+        },
+        "events": [
+          {
+            "counters": {},
+            "name": "owner-installed",
+            "sequence": 1,
+            "stage": "owner",
+            "time": 2192.8937039583334
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 2,
+            "stage": "source-observation",
+            "time": 2193.871044916667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 3,
+            "stage": "source-reply",
+            "time": 2194.0696016250004
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 4,
+            "stage": "source-return",
+            "time": 2194.215012125
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 5,
+            "stage": "source-reply",
+            "time": 2194.518297666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 6,
+            "stage": "source-reply",
+            "time": 2195.1693591666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 7,
+            "stage": "source-reply",
+            "time": 2195.1694675833332
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 8,
+            "stage": "source-return",
+            "time": 2195.169995875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 9,
+            "stage": "source-return",
+            "time": 2195.371522875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 10,
+            "stage": "source-return",
+            "time": 2195.371623
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 11,
+            "stage": "source-observation",
+            "time": 2195.371710666667
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "object-released",
+            "sequence": 12,
+            "stage": "source-observation",
+            "time": 2196.1709797083336
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 13,
+            "stage": "source-read",
+            "time": 2196.3706468333335
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 14,
+            "stage": "source-return",
+            "time": 2196.5757025000003
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 15,
+            "stage": "source-read",
+            "time": 2196.92382425
+          }
+        ],
+        "held": [
+          "source-read"
+        ],
+        "sequence": 15
+      },
+      "originWanted": true,
+      "ready": false,
+      "retained": 0,
+      "watching": true
+    },
+    "cancelled": {
+      "bindingRunning": true,
+      "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "command": "a895bf86-304e-4f8d-8cd8-649fce60c8d6",
+      "disposed": false,
+      "dropped": 0,
+      "error": null,
+      "events": [
+        {
+          "name": "boot",
+          "pid": 1740,
+          "seq": 1,
+          "time": 1789386652.0375109,
+          "trusted": true
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 2,
+          "time": 1789386652.6166282
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 3,
+          "time": 1789386652.641786
+        },
+        {
+          "generation": 1,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 4,
+          "time": 1789386652.645292
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-74c3c5fc-2add-4813-b212-c685a33ec714",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.09847791666652483,
+          "seq": 5,
+          "time": 1789386652.743814
+        },
+        {
+          "generation": 1,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 6,
+          "time": 1789386652.793508
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 7,
+          "time": 1789386652.991719
+        },
+        {
+          "id": "5ad3e3f9-465c-4083-990b-14201b495bac",
+          "name": "command-return",
+          "seq": 8,
+          "time": 1789386652.991723
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.34988533333307714,
+          "seq": 9,
+          "time": 1789386652.995234
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 10,
+          "time": 1789386652.995318
+        },
+        {
+          "id": "73195460-7816-4276-b174-aa3e10b39380",
+          "name": "command-return",
+          "seq": 11,
+          "time": 1789386653.1938019
+        },
+        {
+          "id": "069080f2-892e-4f7c-812b-b12ab1473694",
+          "name": "command-return",
+          "seq": 12,
+          "time": 1789386653.3392081
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 13,
+          "time": 1789386653.6326752
+        },
+        {
+          "generation": 2,
+          "name": "watch-stopped",
+          "seq": 14,
+          "time": 1789386653.6414618
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 15,
+          "time": 1789386653.641473
+        },
+        {
+          "generation": 3,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 16,
+          "time": 1789386653.641965
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 17,
+          "time": 1789386653.79221
+        },
+        {
+          "id": "6803b533-b709-402d-b800-b533695506fb",
+          "name": "command-return",
+          "seq": 18,
+          "time": 1789386653.792213
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 19,
+          "time": 1789386653.915885
+        },
+        {
+          "id": "68683670-8883-4b04-9673-3ecca5b768ff",
+          "name": "command-return",
+          "seq": 20,
+          "time": 1789386654.2935371
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 21,
+          "time": 1789386654.2936711
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 22,
+          "time": 1789386654.294146
+        },
+        {
+          "id": "2d74a119-66c5-47cc-b5d0-2240b8beb7d5",
+          "name": "command-return",
+          "seq": 23,
+          "time": 1789386654.4957008
+        },
+        {
+          "attempts": 0,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 0,
+          "seconds": 0.8538880000000972,
+          "seq": 24,
+          "time": 1789386654.495867
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 25,
+          "time": 1789386654.528774
+        },
+        {
+          "generation": 4,
+          "name": "watch-stopped",
+          "seq": 26,
+          "time": 1789386654.539575
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 27,
+          "time": 1789386654.539578
+        },
+        {
+          "generation": 5,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 28,
+          "time": 1789386654.5403671
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-14fc6c47-74b6-4c19-89f6-5808b2d80c1f",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.22080199999982142,
+          "seq": 29,
+          "time": 1789386654.761476
+        },
+        {
+          "generation": 5,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 30,
+          "time": 1789386654.761503
+        },
+        {
+          "cookie": 2,
+          "name": "stale-window-event",
+          "seq": 31,
+          "time": 1789386654.9911308
+        },
+        {
+          "id": "a0301c41-6c77-4ac7-9864-6cb459d44247",
+          "name": "command-return",
+          "seq": 32,
+          "time": 1789386654.9911342
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 33,
+          "time": 1789386655.29141
+        },
+        {
+          "id": "3456bceb-88a8-41ac-a32a-6e15dc000df5",
+          "name": "command-return",
+          "seq": 34,
+          "time": 1789386655.291414
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.7544563333331098,
+          "seq": 35,
+          "time": 1789386655.295117
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 36,
+          "time": 1789386655.2968822
+        },
+        {
+          "id": "49d67f8c-cef9-401c-9267-6b591c06c078",
+          "name": "command-return",
+          "seq": 37,
+          "time": 1789386655.4947891
+        },
+        {
+          "id": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+          "name": "command-return",
+          "seq": 38,
+          "time": 1789386655.699844
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 39,
+          "time": 1789386656.01718
+        },
+        {
+          "generation": 6,
+          "name": "watch-stopped",
+          "seq": 40,
+          "time": 1789386656.0462909
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 41,
+          "time": 1789386656.046294
+        },
+        {
+          "generation": 7,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 42,
+          "time": 1789386656.047169
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 43,
+          "time": 1789386656.249944
+        },
+        {
+          "id": "a895bf86-304e-4f8d-8cd8-649fce60c8d6",
+          "name": "command-return",
+          "seq": 44,
+          "time": 1789386656.249948
+        }
+      ],
+      "feedback": null,
+      "focus": {
+        "pid": 788,
+        "read": 0,
+        "trusted": true
+      },
+      "generation": 7,
+      "lastSequence": 44,
+      "lifetime": {
+        "armed": [
+          "source-return"
+        ],
+        "counters": {
+          "source-enable": 3,
+          "source-read": 2941
+        },
+        "events": [
+          {
+            "counters": {},
+            "name": "owner-installed",
+            "sequence": 1,
+            "stage": "owner",
+            "time": 2192.8937039583334
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 2,
+            "stage": "source-observation",
+            "time": 2193.871044916667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 3,
+            "stage": "source-reply",
+            "time": 2194.0696016250004
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 4,
+            "stage": "source-return",
+            "time": 2194.215012125
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 5,
+            "stage": "source-reply",
+            "time": 2194.518297666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 6,
+            "stage": "source-reply",
+            "time": 2195.1693591666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 7,
+            "stage": "source-reply",
+            "time": 2195.1694675833332
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 8,
+            "stage": "source-return",
+            "time": 2195.169995875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 9,
+            "stage": "source-return",
+            "time": 2195.371522875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 10,
+            "stage": "source-return",
+            "time": 2195.371623
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 11,
+            "stage": "source-observation",
+            "time": 2195.371710666667
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "object-released",
+            "sequence": 12,
+            "stage": "source-observation",
+            "time": 2196.1709797083336
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 13,
+            "stage": "source-read",
+            "time": 2196.3706468333335
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 14,
+            "stage": "source-return",
+            "time": 2196.5757025000003
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 15,
+            "stage": "source-read",
+            "time": 2196.92382425
+          }
+        ],
+        "held": [
+          "source-read"
+        ],
+        "sequence": 15
+      },
+      "originWanted": true,
+      "ready": false,
+      "retained": 0,
+      "watching": true
+    },
+    "return-held": {
+      "bindingRunning": true,
+      "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "command": "0fbdae14-6d4b-47fd-827f-f27714a3ed61",
+      "disposed": false,
+      "dropped": 0,
+      "error": null,
+      "events": [
+        {
+          "name": "boot",
+          "pid": 1740,
+          "seq": 1,
+          "time": 1789386652.0375109,
+          "trusted": true
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 2,
+          "time": 1789386652.6166282
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 3,
+          "time": 1789386652.641786
+        },
+        {
+          "generation": 1,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 4,
+          "time": 1789386652.645292
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-74c3c5fc-2add-4813-b212-c685a33ec714",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.09847791666652483,
+          "seq": 5,
+          "time": 1789386652.743814
+        },
+        {
+          "generation": 1,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 6,
+          "time": 1789386652.793508
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 7,
+          "time": 1789386652.991719
+        },
+        {
+          "id": "5ad3e3f9-465c-4083-990b-14201b495bac",
+          "name": "command-return",
+          "seq": 8,
+          "time": 1789386652.991723
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.34988533333307714,
+          "seq": 9,
+          "time": 1789386652.995234
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 10,
+          "time": 1789386652.995318
+        },
+        {
+          "id": "73195460-7816-4276-b174-aa3e10b39380",
+          "name": "command-return",
+          "seq": 11,
+          "time": 1789386653.1938019
+        },
+        {
+          "id": "069080f2-892e-4f7c-812b-b12ab1473694",
+          "name": "command-return",
+          "seq": 12,
+          "time": 1789386653.3392081
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 13,
+          "time": 1789386653.6326752
+        },
+        {
+          "generation": 2,
+          "name": "watch-stopped",
+          "seq": 14,
+          "time": 1789386653.6414618
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 15,
+          "time": 1789386653.641473
+        },
+        {
+          "generation": 3,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 16,
+          "time": 1789386653.641965
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 17,
+          "time": 1789386653.79221
+        },
+        {
+          "id": "6803b533-b709-402d-b800-b533695506fb",
+          "name": "command-return",
+          "seq": 18,
+          "time": 1789386653.792213
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 19,
+          "time": 1789386653.915885
+        },
+        {
+          "id": "68683670-8883-4b04-9673-3ecca5b768ff",
+          "name": "command-return",
+          "seq": 20,
+          "time": 1789386654.2935371
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 21,
+          "time": 1789386654.2936711
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 22,
+          "time": 1789386654.294146
+        },
+        {
+          "id": "2d74a119-66c5-47cc-b5d0-2240b8beb7d5",
+          "name": "command-return",
+          "seq": 23,
+          "time": 1789386654.4957008
+        },
+        {
+          "attempts": 0,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 0,
+          "seconds": 0.8538880000000972,
+          "seq": 24,
+          "time": 1789386654.495867
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 25,
+          "time": 1789386654.528774
+        },
+        {
+          "generation": 4,
+          "name": "watch-stopped",
+          "seq": 26,
+          "time": 1789386654.539575
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 27,
+          "time": 1789386654.539578
+        },
+        {
+          "generation": 5,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 28,
+          "time": 1789386654.5403671
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-14fc6c47-74b6-4c19-89f6-5808b2d80c1f",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.22080199999982142,
+          "seq": 29,
+          "time": 1789386654.761476
+        },
+        {
+          "generation": 5,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 30,
+          "time": 1789386654.761503
+        },
+        {
+          "cookie": 2,
+          "name": "stale-window-event",
+          "seq": 31,
+          "time": 1789386654.9911308
+        },
+        {
+          "id": "a0301c41-6c77-4ac7-9864-6cb459d44247",
+          "name": "command-return",
+          "seq": 32,
+          "time": 1789386654.9911342
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 33,
+          "time": 1789386655.29141
+        },
+        {
+          "id": "3456bceb-88a8-41ac-a32a-6e15dc000df5",
+          "name": "command-return",
+          "seq": 34,
+          "time": 1789386655.291414
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.7544563333331098,
+          "seq": 35,
+          "time": 1789386655.295117
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 36,
+          "time": 1789386655.2968822
+        },
+        {
+          "id": "49d67f8c-cef9-401c-9267-6b591c06c078",
+          "name": "command-return",
+          "seq": 37,
+          "time": 1789386655.4947891
+        },
+        {
+          "id": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+          "name": "command-return",
+          "seq": 38,
+          "time": 1789386655.699844
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 39,
+          "time": 1789386656.01718
+        },
+        {
+          "generation": 6,
+          "name": "watch-stopped",
+          "seq": 40,
+          "time": 1789386656.0462909
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 41,
+          "time": 1789386656.046294
+        },
+        {
+          "generation": 7,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 42,
+          "time": 1789386656.047169
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 43,
+          "time": 1789386656.249944
+        },
+        {
+          "id": "a895bf86-304e-4f8d-8cd8-649fce60c8d6",
+          "name": "command-return",
+          "seq": 44,
+          "time": 1789386656.249948
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 45,
+          "time": 1789386656.419373
+        },
+        {
+          "id": "0fbdae14-6d4b-47fd-827f-f27714a3ed61",
+          "name": "command-return",
+          "seq": 46,
+          "time": 1789386656.791778
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 47,
+          "time": 1789386656.792488
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 48,
+          "time": 1789386656.792629
+        }
+      ],
+      "feedback": null,
+      "focus": {
+        "pid": 788,
+        "read": 0,
+        "trusted": true
+      },
+      "generation": 7,
+      "lastSequence": 48,
+      "lifetime": {
+        "armed": [],
+        "counters": {
+          "source-enable": 3,
+          "source-read": 2941
+        },
+        "events": [
+          {
+            "counters": {},
+            "name": "owner-installed",
+            "sequence": 1,
+            "stage": "owner",
+            "time": 2192.8937039583334
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 2,
+            "stage": "source-observation",
+            "time": 2193.871044916667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 3,
+            "stage": "source-reply",
+            "time": 2194.0696016250004
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 4,
+            "stage": "source-return",
+            "time": 2194.215012125
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 5,
+            "stage": "source-reply",
+            "time": 2194.518297666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 6,
+            "stage": "source-reply",
+            "time": 2195.1693591666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 7,
+            "stage": "source-reply",
+            "time": 2195.1694675833332
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 8,
+            "stage": "source-return",
+            "time": 2195.169995875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 9,
+            "stage": "source-return",
+            "time": 2195.371522875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 10,
+            "stage": "source-return",
+            "time": 2195.371623
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 11,
+            "stage": "source-observation",
+            "time": 2195.371710666667
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "object-released",
+            "sequence": 12,
+            "stage": "source-observation",
+            "time": 2196.1709797083336
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 13,
+            "stage": "source-read",
+            "time": 2196.3706468333335
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 14,
+            "stage": "source-return",
+            "time": 2196.5757025000003
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 15,
+            "stage": "source-read",
+            "time": 2196.92382425
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "released",
+            "sequence": 16,
+            "stage": "source-read",
+            "time": 2197.667656875
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "returned",
+            "sequence": 17,
+            "stage": "source-read",
+            "time": 2197.6683690416667
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 18,
+            "stage": "source-return",
+            "time": 2197.6685305416668
+          }
+        ],
+        "held": [
+          "source-return"
+        ],
+        "sequence": 18
+      },
+      "originWanted": true,
+      "ready": false,
+      "retained": 0,
+      "watching": true
+    },
+    "replaced": {
+      "bindingRunning": true,
+      "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "command": "b9ab11c3-5b1b-4b6e-a055-9e36c38999fa",
+      "disposed": false,
+      "dropped": 0,
+      "error": null,
+      "events": [
+        {
+          "name": "boot",
+          "pid": 1740,
+          "seq": 1,
+          "time": 1789386652.0375109,
+          "trusted": true
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 2,
+          "time": 1789386652.6166282
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 3,
+          "time": 1789386652.641786
+        },
+        {
+          "generation": 1,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 4,
+          "time": 1789386652.645292
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-74c3c5fc-2add-4813-b212-c685a33ec714",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.09847791666652483,
+          "seq": 5,
+          "time": 1789386652.743814
+        },
+        {
+          "generation": 1,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 6,
+          "time": 1789386652.793508
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 7,
+          "time": 1789386652.991719
+        },
+        {
+          "id": "5ad3e3f9-465c-4083-990b-14201b495bac",
+          "name": "command-return",
+          "seq": 8,
+          "time": 1789386652.991723
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.34988533333307714,
+          "seq": 9,
+          "time": 1789386652.995234
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 10,
+          "time": 1789386652.995318
+        },
+        {
+          "id": "73195460-7816-4276-b174-aa3e10b39380",
+          "name": "command-return",
+          "seq": 11,
+          "time": 1789386653.1938019
+        },
+        {
+          "id": "069080f2-892e-4f7c-812b-b12ab1473694",
+          "name": "command-return",
+          "seq": 12,
+          "time": 1789386653.3392081
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 13,
+          "time": 1789386653.6326752
+        },
+        {
+          "generation": 2,
+          "name": "watch-stopped",
+          "seq": 14,
+          "time": 1789386653.6414618
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 15,
+          "time": 1789386653.641473
+        },
+        {
+          "generation": 3,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 16,
+          "time": 1789386653.641965
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 17,
+          "time": 1789386653.79221
+        },
+        {
+          "id": "6803b533-b709-402d-b800-b533695506fb",
+          "name": "command-return",
+          "seq": 18,
+          "time": 1789386653.792213
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 19,
+          "time": 1789386653.915885
+        },
+        {
+          "id": "68683670-8883-4b04-9673-3ecca5b768ff",
+          "name": "command-return",
+          "seq": 20,
+          "time": 1789386654.2935371
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 21,
+          "time": 1789386654.2936711
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 22,
+          "time": 1789386654.294146
+        },
+        {
+          "id": "2d74a119-66c5-47cc-b5d0-2240b8beb7d5",
+          "name": "command-return",
+          "seq": 23,
+          "time": 1789386654.4957008
+        },
+        {
+          "attempts": 0,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 0,
+          "seconds": 0.8538880000000972,
+          "seq": 24,
+          "time": 1789386654.495867
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 25,
+          "time": 1789386654.528774
+        },
+        {
+          "generation": 4,
+          "name": "watch-stopped",
+          "seq": 26,
+          "time": 1789386654.539575
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 27,
+          "time": 1789386654.539578
+        },
+        {
+          "generation": 5,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 28,
+          "time": 1789386654.5403671
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-14fc6c47-74b6-4c19-89f6-5808b2d80c1f",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.22080199999982142,
+          "seq": 29,
+          "time": 1789386654.761476
+        },
+        {
+          "generation": 5,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 30,
+          "time": 1789386654.761503
+        },
+        {
+          "cookie": 2,
+          "name": "stale-window-event",
+          "seq": 31,
+          "time": 1789386654.9911308
+        },
+        {
+          "id": "a0301c41-6c77-4ac7-9864-6cb459d44247",
+          "name": "command-return",
+          "seq": 32,
+          "time": 1789386654.9911342
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 33,
+          "time": 1789386655.29141
+        },
+        {
+          "id": "3456bceb-88a8-41ac-a32a-6e15dc000df5",
+          "name": "command-return",
+          "seq": 34,
+          "time": 1789386655.291414
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.7544563333331098,
+          "seq": 35,
+          "time": 1789386655.295117
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 36,
+          "time": 1789386655.2968822
+        },
+        {
+          "id": "49d67f8c-cef9-401c-9267-6b591c06c078",
+          "name": "command-return",
+          "seq": 37,
+          "time": 1789386655.4947891
+        },
+        {
+          "id": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+          "name": "command-return",
+          "seq": 38,
+          "time": 1789386655.699844
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 39,
+          "time": 1789386656.01718
+        },
+        {
+          "generation": 6,
+          "name": "watch-stopped",
+          "seq": 40,
+          "time": 1789386656.0462909
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 41,
+          "time": 1789386656.046294
+        },
+        {
+          "generation": 7,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 42,
+          "time": 1789386656.047169
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 43,
+          "time": 1789386656.249944
+        },
+        {
+          "id": "a895bf86-304e-4f8d-8cd8-649fce60c8d6",
+          "name": "command-return",
+          "seq": 44,
+          "time": 1789386656.249948
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 45,
+          "time": 1789386656.419373
+        },
+        {
+          "id": "0fbdae14-6d4b-47fd-827f-f27714a3ed61",
+          "name": "command-return",
+          "seq": 46,
+          "time": 1789386656.791778
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 47,
+          "time": 1789386656.792488
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 48,
+          "time": 1789386656.792629
+        },
+        {
+          "id": "b9ab11c3-5b1b-4b6e-a055-9e36c38999fa",
+          "name": "command-return",
+          "seq": 49,
+          "time": 1789386656.9921
+        },
+        {
+          "attempts": 1,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 2,
+          "seconds": 0.9456890000001295,
+          "seq": 50,
+          "time": 1789386656.9929829
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 51,
+          "time": 1789386656.996103
+        },
+        {
+          "generation": 8,
+          "name": "watch-stopped",
+          "seq": 52,
+          "time": 1789386657.042525
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 53,
+          "time": 1789386657.0425282
+        },
+        {
+          "generation": 9,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 54,
+          "time": 1789386657.043216
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-aa2f9f33-b19f-4011-96a2-10e0c6fc5e0d",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.049710249999861844,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0012199583329675079
+            },
+            {
+              "attempt": 2,
+              "ended": 0.12065312499998981,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.07485095833317246
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.1333474166663109,
+          "seq": 55,
+          "time": 1789386657.176986
+        },
+        {
+          "generation": 9,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 56,
+          "time": 1789386657.177011
+        }
+      ],
+      "feedback": null,
+      "focus": {
+        "pid": 788,
+        "read": 0,
+        "trusted": true
+      },
+      "generation": 9,
+      "lastSequence": 56,
+      "lifetime": {
+        "armed": [],
+        "counters": {
+          "source-enable": 4,
+          "source-read": 4898
+        },
+        "events": [
+          {
+            "counters": {},
+            "name": "owner-installed",
+            "sequence": 1,
+            "stage": "owner",
+            "time": 2192.8937039583334
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 2,
+            "stage": "source-observation",
+            "time": 2193.871044916667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 3,
+            "stage": "source-reply",
+            "time": 2194.0696016250004
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 4,
+            "stage": "source-return",
+            "time": 2194.215012125
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 5,
+            "stage": "source-reply",
+            "time": 2194.518297666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 6,
+            "stage": "source-reply",
+            "time": 2195.1693591666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 7,
+            "stage": "source-reply",
+            "time": 2195.1694675833332
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 8,
+            "stage": "source-return",
+            "time": 2195.169995875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 9,
+            "stage": "source-return",
+            "time": 2195.371522875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 10,
+            "stage": "source-return",
+            "time": 2195.371623
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 11,
+            "stage": "source-observation",
+            "time": 2195.371710666667
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "object-released",
+            "sequence": 12,
+            "stage": "source-observation",
+            "time": 2196.1709797083336
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 13,
+            "stage": "source-read",
+            "time": 2196.3706468333335
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 14,
+            "stage": "source-return",
+            "time": 2196.5757025000003
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 15,
+            "stage": "source-read",
+            "time": 2196.92382425
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "released",
+            "sequence": 16,
+            "stage": "source-read",
+            "time": 2197.667656875
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "returned",
+            "sequence": 17,
+            "stage": "source-read",
+            "time": 2197.6683690416667
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 18,
+            "stage": "source-return",
+            "time": 2197.6685305416668
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "released",
+            "sequence": 19,
+            "stage": "source-return",
+            "time": 2197.8679786666667
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "returned",
+            "sequence": 20,
+            "stage": "source-return",
+            "time": 2197.8688582916666
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "object-released",
+            "sequence": 21,
+            "stage": "source-observation",
+            "time": 2197.868887291667
+          }
+        ],
+        "held": [],
+        "sequence": 21
+      },
+      "originWanted": true,
+      "ready": true,
+      "retained": 0,
+      "watching": true
+    },
+    "stale-callback": {
+      "bindingRunning": true,
+      "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "command": "e7eead38-23b6-4ef9-b50d-40a31dddcbe8",
+      "disposed": false,
+      "dropped": 0,
+      "error": null,
+      "events": [
+        {
+          "name": "boot",
+          "pid": 1740,
+          "seq": 1,
+          "time": 1789386652.0375109,
+          "trusted": true
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 2,
+          "time": 1789386652.6166282
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 3,
+          "time": 1789386652.641786
+        },
+        {
+          "generation": 1,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 4,
+          "time": 1789386652.645292
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-74c3c5fc-2add-4813-b212-c685a33ec714",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.09847791666652483,
+          "seq": 5,
+          "time": 1789386652.743814
+        },
+        {
+          "generation": 1,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 6,
+          "time": 1789386652.793508
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 7,
+          "time": 1789386652.991719
+        },
+        {
+          "id": "5ad3e3f9-465c-4083-990b-14201b495bac",
+          "name": "command-return",
+          "seq": 8,
+          "time": 1789386652.991723
+        },
+        {
+          "attempts": 1,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08611350000001039,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.0013894583330511523
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 982,
+          "seconds": 0.34988533333307714,
+          "seq": 9,
+          "time": 1789386652.995234
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 10,
+          "time": 1789386652.995318
+        },
+        {
+          "id": "73195460-7816-4276-b174-aa3e10b39380",
+          "name": "command-return",
+          "seq": 11,
+          "time": 1789386653.1938019
+        },
+        {
+          "id": "069080f2-892e-4f7c-812b-b12ab1473694",
+          "name": "command-return",
+          "seq": 12,
+          "time": 1789386653.3392081
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 13,
+          "time": 1789386653.6326752
+        },
+        {
+          "generation": 2,
+          "name": "watch-stopped",
+          "seq": 14,
+          "time": 1789386653.6414618
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 15,
+          "time": 1789386653.641473
+        },
+        {
+          "generation": 3,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 16,
+          "time": 1789386653.641965
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 17,
+          "time": 1789386653.79221
+        },
+        {
+          "id": "6803b533-b709-402d-b800-b533695506fb",
+          "name": "command-return",
+          "seq": 18,
+          "time": 1789386653.792213
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 19,
+          "time": 1789386653.915885
+        },
+        {
+          "id": "68683670-8883-4b04-9673-3ecca5b768ff",
+          "name": "command-return",
+          "seq": 20,
+          "time": 1789386654.2935371
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 21,
+          "time": 1789386654.2936711
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 22,
+          "time": 1789386654.294146
+        },
+        {
+          "id": "2d74a119-66c5-47cc-b5d0-2240b8beb7d5",
+          "name": "command-return",
+          "seq": 23,
+          "time": 1789386654.4957008
+        },
+        {
+          "attempts": 0,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 0,
+          "seconds": 0.8538880000000972,
+          "seq": 24,
+          "time": 1789386654.495867
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 25,
+          "time": 1789386654.528774
+        },
+        {
+          "generation": 4,
+          "name": "watch-stopped",
+          "seq": 26,
+          "time": 1789386654.539575
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 27,
+          "time": 1789386654.539578
+        },
+        {
+          "generation": 5,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 28,
+          "time": 1789386654.5403671
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-14fc6c47-74b6-4c19-89f6-5808b2d80c1f",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.22080199999982142,
+          "seq": 29,
+          "time": 1789386654.761476
+        },
+        {
+          "generation": 5,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 30,
+          "time": 1789386654.761503
+        },
+        {
+          "cookie": 2,
+          "name": "stale-window-event",
+          "seq": 31,
+          "time": 1789386654.9911308
+        },
+        {
+          "id": "a0301c41-6c77-4ac7-9864-6cb459d44247",
+          "name": "command-return",
+          "seq": 32,
+          "time": 1789386654.9911342
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 33,
+          "time": 1789386655.29141
+        },
+        {
+          "id": "3456bceb-88a8-41ac-a32a-6e15dc000df5",
+          "name": "command-return",
+          "seq": 34,
+          "time": 1789386655.291414
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "name": "binding-worker-return",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.08119729166628531,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0007365416663560609
+            },
+            {
+              "attempt": 2,
+              "ended": 0.20797954166664567,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.10581045833305325
+            }
+          ],
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.7544563333331098,
+          "seq": 35,
+          "time": 1789386655.295117
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 36,
+          "time": 1789386655.2968822
+        },
+        {
+          "id": "49d67f8c-cef9-401c-9267-6b591c06c078",
+          "name": "command-return",
+          "seq": 37,
+          "time": 1789386655.4947891
+        },
+        {
+          "id": "3a9e8f3b-59dd-46a8-9297-a4acc1759d17",
+          "name": "command-return",
+          "seq": 38,
+          "time": 1789386655.699844
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 39,
+          "time": 1789386656.01718
+        },
+        {
+          "generation": 6,
+          "name": "watch-stopped",
+          "seq": 40,
+          "time": 1789386656.0462909
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 41,
+          "time": 1789386656.046294
+        },
+        {
+          "generation": 7,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 42,
+          "time": 1789386656.047169
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "explicit-control",
+          "seq": 43,
+          "time": 1789386656.249944
+        },
+        {
+          "id": "a895bf86-304e-4f8d-8cd8-649fce60c8d6",
+          "name": "command-return",
+          "seq": 44,
+          "time": 1789386656.249948
+        },
+        {
+          "name": "prepare-request",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 45,
+          "time": 1789386656.419373
+        },
+        {
+          "id": "0fbdae14-6d4b-47fd-827f-f27714a3ed61",
+          "name": "command-return",
+          "seq": 46,
+          "time": 1789386656.791778
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-failed",
+          "seq": 47,
+          "time": 1789386656.792488
+        },
+        {
+          "name": "bind-refused",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "reason": "refused(\"source-cancelled\")",
+          "seq": 48,
+          "time": 1789386656.792629
+        },
+        {
+          "id": "b9ab11c3-5b1b-4b6e-a055-9e36c38999fa",
+          "name": "command-return",
+          "seq": 49,
+          "time": 1789386656.9921
+        },
+        {
+          "attempts": 1,
+          "largestTree": 0,
+          "name": "binding-worker-return",
+          "passes": [],
+          "pollInterval": 0.02,
+          "reads": 2,
+          "seconds": 0.9456890000001295,
+          "seq": 50,
+          "time": 1789386656.9929829
+        },
+        {
+          "name": "source-invalidated",
+          "reason": "binding-return",
+          "seq": 51,
+          "time": 1789386656.996103
+        },
+        {
+          "generation": 8,
+          "name": "watch-stopped",
+          "seq": 52,
+          "time": 1789386657.042525
+        },
+        {
+          "name": "automatic-bind",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "seq": 53,
+          "time": 1789386657.0425282
+        },
+        {
+          "generation": 9,
+          "name": "watch-installed",
+          "pid": 788,
+          "registered": 0,
+          "seq": 54,
+          "time": 1789386657.043216
+        },
+        {
+          "attempts": 2,
+          "largestTree": 489,
+          "marker": "antony.modaliser-companion.source-aa2f9f33-b19f-4011-96a2-10e0c6fc5e0d",
+          "name": "binding-observed",
+          "passes": [
+            {
+              "attempt": 1,
+              "ended": 0.049710249999861844,
+              "matches": 0,
+              "nodes": 487,
+              "reads": 974,
+              "started": 0.0012199583329675079
+            },
+            {
+              "attempt": 2,
+              "ended": 0.12065312499998981,
+              "matches": 1,
+              "nodes": 489,
+              "reads": 978,
+              "started": 0.07485095833317246
+            }
+          ],
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "pollInterval": 0.02,
+          "reads": 1957,
+          "seconds": 0.1333474166663109,
+          "seq": 55,
+          "time": 1789386657.176986
+        },
+        {
+          "generation": 9,
+          "name": "binding-ready",
+          "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+          "pid": 788,
+          "seq": 56,
+          "time": 1789386657.177011
+        },
+        {
+          "cookie": 4,
+          "name": "stale-window-event",
+          "seq": 57,
+          "time": 1789386657.2883291
+        },
+        {
+          "id": "e7eead38-23b6-4ef9-b50d-40a31dddcbe8",
+          "name": "command-return",
+          "seq": 58,
+          "time": 1789386657.288331
+        }
+      ],
+      "feedback": null,
+      "focus": {
+        "pid": 788,
+        "read": 0,
+        "trusted": true
+      },
+      "generation": 9,
+      "lastSequence": 58,
+      "lifetime": {
+        "armed": [],
+        "counters": {
+          "source-enable": 4,
+          "source-read": 4898
+        },
+        "events": [
+          {
+            "counters": {},
+            "name": "owner-installed",
+            "sequence": 1,
+            "stage": "owner",
+            "time": 2192.8937039583334
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 2,
+            "stage": "source-observation",
+            "time": 2193.871044916667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 3,
+            "stage": "source-reply",
+            "time": 2194.0696016250004
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "armed",
+            "sequence": 4,
+            "stage": "source-return",
+            "time": 2194.215012125
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 5,
+            "stage": "source-reply",
+            "time": 2194.518297666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 6,
+            "stage": "source-reply",
+            "time": 2195.1693591666667
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 7,
+            "stage": "source-reply",
+            "time": 2195.1694675833332
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "held",
+            "sequence": 8,
+            "stage": "source-return",
+            "time": 2195.169995875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "released",
+            "sequence": 9,
+            "stage": "source-return",
+            "time": 2195.371522875
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "returned",
+            "sequence": 10,
+            "stage": "source-return",
+            "time": 2195.371623
+          },
+          {
+            "counters": {
+              "source-enable": 1,
+              "source-read": 982
+            },
+            "name": "object-released",
+            "sequence": 11,
+            "stage": "source-observation",
+            "time": 2195.371710666667
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "object-released",
+            "sequence": 12,
+            "stage": "source-observation",
+            "time": 2196.1709797083336
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 13,
+            "stage": "source-read",
+            "time": 2196.3706468333335
+          },
+          {
+            "counters": {
+              "source-enable": 2,
+              "source-read": 2939
+            },
+            "name": "armed",
+            "sequence": 14,
+            "stage": "source-return",
+            "time": 2196.5757025000003
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 15,
+            "stage": "source-read",
+            "time": 2196.92382425
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "released",
+            "sequence": 16,
+            "stage": "source-read",
+            "time": 2197.667656875
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "returned",
+            "sequence": 17,
+            "stage": "source-read",
+            "time": 2197.6683690416667
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "held",
+            "sequence": 18,
+            "stage": "source-return",
+            "time": 2197.6685305416668
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "released",
+            "sequence": 19,
+            "stage": "source-return",
+            "time": 2197.8679786666667
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "returned",
+            "sequence": 20,
+            "stage": "source-return",
+            "time": 2197.8688582916666
+          },
+          {
+            "counters": {
+              "source-enable": 3,
+              "source-read": 2941
+            },
+            "name": "object-released",
+            "sequence": 21,
+            "stage": "source-observation",
+            "time": 2197.868887291667
+          }
+        ],
+        "held": [],
+        "sequence": 21
+      },
+      "originWanted": true,
+      "ready": true,
+      "retained": 0,
+      "watching": true
+    }
+  },
+  "afterCancellation": 0
+}

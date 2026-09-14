@@ -1,0 +1,42 @@
+{
+  "generation": "2026-09-14T12:01:57Z",
+  "tier": "Tier 2",
+  "fallbacks": [
+    {
+      "path": "docs/research/custom-source-retirement-evidence/fixture/focus.svg",
+      "status": "excluded",
+      "freshness": "not_tracked",
+      "sourceSHA256": "9d0ebef85696473e556fb754da461058fb8b40a215e6346029a8282257ebf8ce",
+      "fallback": "Direct full-source read; SVG dimensions, settings, checker assertions and report claims inspected."
+    },
+    {
+      "path": "docs/research/custom-source-retirement-evidence/fixture/settings.json",
+      "status": "no_recorded_issue",
+      "freshness": "not_tracked",
+      "sourceSHA256": "2898c57daeae216238fe2b02797563083a496927e6486787af77c644e76d8cbf",
+      "fallback": "Direct full-source read; SVG dimensions, settings, checker assertions and report claims inspected."
+    },
+    {
+      "path": "docs/research/custom-source-retirement-evidence/verify.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_changed",
+      "sourceSHA256": "6b0be647502a59f331f9a93cbe44448347ac43ce7dcbc18488812075441b1664",
+      "fallback": "Direct full-source read; SVG dimensions, settings, checker assertions and report claims inspected."
+    },
+    {
+      "path": "docs/specs/vscode-native-editor-transaction.md",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_changed",
+      "sourceSHA256": "4e00327ebdc7a285e358324b1ceb3fc28c59d3fbeed6343076aa8c716dbe0b7b",
+      "fallback": "Direct read of changed ownership passages and grep of all source/registration lifetime mentions."
+    },
+    {
+      "path": "docs/research/custom-native-source-retirement.md",
+      "status": "no_recorded_issue",
+      "freshness": "not_tracked",
+      "sourceSHA256": "cdbac87513d1cab9f87c009704c623fe067cdf6dc60ca0fbebff23d40e76770c",
+      "fallback": "Direct full-source read; SVG dimensions, settings, checker assertions and report claims inspected."
+    }
+  ],
+  "qualification": "Coverage is best effort. Dependency and guest inventories establish byte identity, not a semantic graph audit of every dependency."
+}

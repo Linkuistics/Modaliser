@@ -1,0 +1,224 @@
+{
+  "bindingRunning": false,
+  "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+  "command": "cc3406b9-43c3-45b8-9866-5b99615f528c",
+  "disposed": true,
+  "dropped": 0,
+  "error": null,
+  "events": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "seq": 1,
+      "time": 1789386507.0413752
+    },
+    {
+      "name": "boot",
+      "pid": 1519,
+      "seq": 2,
+      "time": 1789386507.046727,
+      "trusted": true
+    },
+    {
+      "name": "automatic-bind",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "seq": 3,
+      "time": 1789386507.105075
+    },
+    {
+      "generation": 1,
+      "name": "watch-installed",
+      "pid": 788,
+      "registered": 0,
+      "seq": 4,
+      "time": 1789386507.105956
+    },
+    {
+      "id": "cc3406b9-43c3-45b8-9866-5b99615f528c",
+      "name": "command-return",
+      "seq": 5,
+      "time": 1789386507.106096
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "binding-failed",
+      "seq": 6,
+      "time": 1789386507.106164
+    },
+    {
+      "name": "bind-refused",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu15hz4q-n6-4ko3.sock",
+      "reason": "refused(\"source-cancelled\")",
+      "seq": 7,
+      "time": 1789386507.106369
+    },
+    {
+      "attempts": 0,
+      "largestTree": 0,
+      "name": "binding-worker-return",
+      "passes": [],
+      "pollInterval": 0.02,
+      "reads": 0,
+      "seconds": 0.0003936666666959354,
+      "seq": 8,
+      "time": 1789386507.106392
+    },
+    {
+      "name": "source-invalidated",
+      "reason": "binding-return",
+      "seq": 9,
+      "time": 1789386507.107922
+    },
+    {
+      "generation": 2,
+      "name": "watch-stopped",
+      "seq": 10,
+      "time": 1789386507.148498
+    },
+    {
+      "name": "controller-retired",
+      "seq": 11,
+      "time": 1789386507.1485128
+    }
+  ],
+  "feedback": null,
+  "focus": {
+    "pid": 788,
+    "read": 0,
+    "trusted": true
+  },
+  "generation": 2,
+  "lastSequence": 10,
+  "lifetime": {
+    "armed": [],
+    "counters": {
+      "source-enable": 1,
+      "source-read": 982
+    },
+    "events": [
+      {
+        "counters": {},
+        "name": "owner-installed",
+        "sequence": 1,
+        "stage": "owner",
+        "time": 2039.47572775
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "armed",
+        "sequence": 2,
+        "stage": "native-queue",
+        "time": 2040.3936783333334
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "held",
+        "sequence": 3,
+        "stage": "native-queue",
+        "time": 2041.3827673333335
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "object-released",
+        "sequence": 4,
+        "stage": "source-observation",
+        "time": 2041.7991274583335
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "registration-released",
+        "sequence": 5,
+        "stage": "owner",
+        "time": 2041.9437561666668
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "replacement-refused",
+        "sequence": 6,
+        "stage": "owner",
+        "time": 2042.4342175000002
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "released",
+        "sequence": 7,
+        "stage": "native-queue",
+        "time": 2044.1439654583335
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "returned",
+        "sequence": 8,
+        "stage": "native-queue",
+        "time": 2044.1440125416668
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "controller-deinit",
+        "sequence": 9,
+        "stage": "owner",
+        "time": 2044.1986415833335
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "owner-installed",
+        "sequence": 10,
+        "stage": "owner",
+        "time": 2047.9134215833335
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "registration-released",
+        "sequence": 11,
+        "stage": "owner",
+        "time": 2047.9781567916668
+      },
+      {
+        "counters": {
+          "source-enable": 1,
+          "source-read": 982
+        },
+        "name": "object-released",
+        "sequence": 12,
+        "stage": "source-observation",
+        "time": 2047.9784622500001
+      }
+    ],
+    "held": [],
+    "sequence": 12
+  },
+  "originWanted": false,
+  "ready": false,
+  "retained": 0,
+  "watching": false
+}

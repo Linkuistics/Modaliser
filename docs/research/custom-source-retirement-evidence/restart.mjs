@@ -1,0 +1,13 @@
+import { run } from './drive.mjs';
+import { snapshot, pause } from './control.mjs';
+import { until } from './ui.mjs';
+const old = snapshot();
+if (old.retained || old.bindingRunning) throw new Error('retire all calls before restarting');
+run('file', 'exec', 'pkill -x Modaliser && rm -f /tmp/k141-command.json /tmp/k141-events.json && /Applications/Modaliser.app/Contents/MacOS/Modaliser > /tmp/k148-app.log 2>&1', '--detach', '--timeout', '5');
+await pause(1500);
+await until(() => { try { return snapshot().events.some(e => e.name === 'boot' && e.pid !== old.events[0].pid); } catch { return false; } }, 'new boot');
+run('input', 'key', 'escape');
+run('input', 'key', 'f6');
+await until(() => snapshot().ready, 'source ready after explicit listing');
+run('input', 'key', 'escape');
+console.log('New controller acquired its source through the actual editor list.');

@@ -31,3 +31,16 @@ Use the existing admission, companion activation and native observation seams. A
   concerns actual source/callback/native return, so another abstract model
   would not establish it. Reuse the agreed admission, activation and native
   seams without a new requirements interview or production implementation.
+- Source-retirement k153 now delivers `docs/research/custom-native-source-retirement.md`
+  and its independent immutable evidence directory. A single process slot retains
+  the controller after real registration-token destruction; cancellation is
+  synchronous before queued main-loop cleanup. Executable controls reproduce and
+  prevent post-cancellation source enabling/reads and premature queued-work owner
+  destruction. Held source read/return gates refuse replacement; parked ownership
+  retires only on a later explicit listing. Both real image regressions pass.
+- k154 consumes the k153 Swift sources, review dispositions and final verifier,
+  while retaining k152's independent entered-focus and disposal-before-transport
+  evidence. The k153 parked-registration sample expires transport before disposal;
+  it is not first-native-cause evidence. The full cancellation/lost-reply matrix,
+  every independently pending preparation/hook/helper return, wider binding,
+  unavailable-origin feedback and product limits remain under the existing charter.

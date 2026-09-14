@@ -1,0 +1,119 @@
+{
+  "tier": "Tier 2",
+  "project": "Users-antony-Development-Modaliser",
+  "resumedCoverage": {
+    "project": "Users-antony-Development-Modaliser",
+    "signal": "best_effort",
+    "indexed_at": "2026-09-14T11:36:45Z",
+    "metadata": {
+      "generation": "2026-09-14T11:36:45Z",
+      "index_mode": "full",
+      "recorded_at": "2026-09-14T11:36:47Z",
+      "recording_status": "complete",
+      "ignored_files_stored": 791,
+      "ignored_files_total": 791,
+      "hash_records_complete": true,
+      "coverage_version": 3,
+      "generation_matches": true
+    },
+    "paths": [
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/FocusExperiment.swift",
+        "path": "docs/research/custom-source-retirement-evidence/FocusExperiment.swift",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      },
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/LifetimeProbe.swift",
+        "path": "docs/research/custom-source-retirement-evidence/LifetimeProbe.swift",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      },
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/BindingObservation.swift",
+        "path": "docs/research/custom-source-retirement-evidence/BindingObservation.swift",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      },
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/source-trial.mjs",
+        "path": "docs/research/custom-source-retirement-evidence/source-trial.mjs",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      },
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/owner-source-trial.mjs",
+        "path": "docs/research/custom-source-retirement-evidence/owner-source-trial.mjs",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      },
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/fresh.mjs",
+        "path": "docs/research/custom-source-retirement-evidence/fresh.mjs",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      },
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/owner-trial.mjs",
+        "path": "docs/research/custom-source-retirement-evidence/owner-trial.mjs",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      },
+      {
+        "requested_path": "docs/research/custom-source-retirement-evidence/control.mjs",
+        "path": "docs/research/custom-source-retirement-evidence/control.mjs",
+        "status": "no_recorded_issue",
+        "freshness": "metadata_match",
+        "recommended_action": "use_graph_with_best_effort_caveat",
+        "coverage": []
+      }
+    ],
+    "scopes": [],
+    "caveat": "Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable."
+  },
+  "queries": [
+    "total: 10\nresults: 10  (rows: name label lines in out; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperiment (docs/research/custom-source-retirement-evidence/FocusExperiment.swift):\n  bind Method 563-640 1 36\n  cancelRegistration Method 278-293 1 8\n  detachRegistration Method 295-298 1 0\n  tick Method 300-348 1 31\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperimentLibrary (docs/research/custom-source-retirement-evidence/FocusExperiment.swift):\n  attach Method 89-98 2 10\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment (docs/research/custom-source-retirement-evidence/FocusExperiment.swift):\n  FocusEventExperimentOwner Class 38-62 1 0\n  FocusEventExperimentRegistration Class 64-78 1 0\n  bindingQueue Variable 165-165 1 0\n  bindingRunning Variable 155-155 4 0\n  bindingWanted Variable 154-154 3 0\nhas_more: false\n",
+    "total: 4\nresults: 4  (rows: name label lines in out; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.BindingObservation.BindingObservation (docs/research/custom-source-retirement-evidence/BindingObservation.swift):\n  find Method 59-115 18 21\n  focusedWindow Method 48-58 15 6\n  read Method 36-47 0 7\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.BindingObservation (docs/research/custom-source-retirement-evidence/BindingObservation.swift):\n  reads Variable 15-15 2 0\nhas_more: false\n"
+  ],
+  "evidence": [
+    "function: Users-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperiment.cancelRegistration\ndirection: both\ncallees_total: 3\ncallees: 3  (rows: name hop strategy confidence; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.docs.research.custom-native-completion-evidence.carrier:\n  dispose 1 heuristic 0.90\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperiment:\n  state 1 heuristic 0.90\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment:\n  lock 1 heuristic 0.90\ncallers_total: 1\ncallers: 1  (rows: name hop strategy confidence; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence:\n  FocusExperiment 1 heuristic 0.75\n",
+    "function: Users-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperiment.bind\ndirection: both\ncallees_total: 15\ncallees: 15  (rows: name hop strategy confidence; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.docs.research.custom-automatic-carrier-evidence.FocusExperiment.EventJournal:\n  add 1 heuristic 0.85\nUsers-antony-Development-Modaliser.docs.research.custom-automatic-carrier-evidence.idle-disposal:\n  refused 1 heuristic 0.07\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.BindingObservation:\n  BindingObservation 1 heuristic 0.24\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.BindingObservation.BindingObservation:\n  find 1 heuristic 0.85\n  focusedWindow 1 heuristic 0.85\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.EventJournal:\n  add 1 heuristic 0.90\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperiment:\n  revokeSource 1 heuristic 0.90\n  state 1 heuristic 0.90\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment:\n  lock 1 heuristic 0.90\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.LifetimeProbe.LifetimeProbe:\n  checkpoint 1 heuristic 0.41\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.SourceWire:\n  SourceWire 1 heuristic 0.21\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.SourceWire.SourceWire:\n  close 1 heuristic 0.05\n  observeSilence 1 heuristic 0.10\n  send 1 heuristic 0.04\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.SwiftCarrier.SwiftCarrier:\n  receive 1 heuristic 0.09\ncallers_total: 1\ncallers: 1  (rows: name hop strategy confidence; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperiment:\n  startWatching 1 heuristic 0.14\n",
+    {
+      "name": "FocusEventExperimentRegistration",
+      "qualified_name": "Users-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperimentRegistration",
+      "label": "Class",
+      "file_path": "/Users/antony/Development/Modaliser/docs/research/custom-source-retirement-evidence/FocusExperiment.swift",
+      "start_line": 64,
+      "end_line": 78,
+      "source": "private final class FocusEventExperimentRegistration {\n    let experiment: FocusEventExperiment\n    init(_ experiment: FocusEventExperiment) { self.experiment = experiment }\n    deinit {\n        let experiment = experiment\n        // The deferred branch is an explicitly selected broken control only.\n        let deferred = LifetimeProbe.shared.registrationCancellationDeferred\n        if !deferred { experiment.cancelRegistration() }\n        LifetimeProbe.shared.mark(\"registration-released\")\n        LifetimeProbe.shared.enqueueCleanup {\n            if deferred { experiment.cancelRegistration() }\n            experiment.detachRegistration()\n        }\n    }\n}\n",
+      "callers": 1,
+      "callees": 0
+    },
+    {
+      "name": "cancelRegistration",
+      "qualified_name": "Users-antony-Development-Modaliser.docs.research.custom-source-retirement-evidence.FocusExperiment.FocusEventExperiment.cancelRegistration",
+      "label": "Method",
+      "file_path": "/Users/antony/Development/Modaliser/docs/research/custom-source-retirement-evidence/FocusExperiment.swift",
+      "start_line": 278,
+      "end_line": 293,
+      "source": "    func cancelRegistration() {\n        admissionLock.lock()\n        defer { admissionLock.unlock() }\n        let first = state { () -> Bool in\n            guard !registrationCancelled else { return false }\n            registrationCancelled = true\n            disposed = true\n            ready = false\n            bindingWanted = false\n            pendingPeer = nil\n            if retained == 0 { originWanted = false }\n            feedback = originWanted ? .finishing : nil\n            return true\n        }\n        if first { carrier.dispose() }\n    }\n",
+      "callers": 1,
+      "callees": 3
+    }
+  ],
+  "limits": "Both call directions, depth one, fully returned. Heuristic edges into unrelated predecessor copies and missing ARC/callback relationships require exact-source resolution; these are not exhaustive call-graph claims."
+}

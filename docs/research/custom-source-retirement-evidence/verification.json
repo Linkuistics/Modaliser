@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "controls": [
+    {
+      "arm": "inherited",
+      "stage": "source-reply",
+      "extra": 1
+    },
+    {
+      "arm": "inherited",
+      "stage": "source-read",
+      "extra": 1
+    },
+    {
+      "arm": "candidate",
+      "stage": "source-reply",
+      "extra": 0
+    },
+    {
+      "arm": "candidate",
+      "stage": "source-read",
+      "extra": 0
+    }
+  ],
+  "registrationControls": 2,
+  "sourceOwnerControls": 1,
+  "nativeOwnerControls": 3,
+  "images": [
+    {
+      "initial": "hidden",
+      "scrollBefore": 0,
+      "scrollAfter": 441,
+      "zoom": "1"
+    },
+    {
+      "initial": "selected",
+      "scrollBefore": 0,
+      "scrollAfter": 441,
+      "zoom": "1"
+    }
+  ],
+  "identities": {
+    "inherited-final": 3260,
+    "candidate-final": 3260
+  },
+  "localIdentities": 45,
+  "rejected": [
+    "source replacement before return",
+    "post-cancellation enabling",
+    "premature owner destruction",
+    "parked retirement without listing",
+    "synthetic keyboard evidence",
+    "changed guest identity"
+  ]
+}

@@ -65,8 +65,12 @@ selection; the user must select again after readiness. A
 [disposed-cleanup experiment](../research/custom-native-disposed-cleanup.md)
 connects later editor-list requests to one bounded retirement attempt, displays
 native finishing feedback, and keeps an entered native call and its watchers
-retained after the peer retires. Complete source-owner lifetime and cancellation
-coverage, unavailable-origin feedback, wider binding and product limits remain prerequisites
+retained after the peer retires. A
+[source-retirement experiment](../research/custom-native-source-retirement.md)
+now holds source reads and worker return independently, retains a released
+registration's controller through queued native work and parked cleanup, and
+rejects further source observations after cancellation. The remaining composed
+cancellation matrix, unavailable-origin feedback, wider binding and product limits remain prerequisites
 for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -226,6 +230,45 @@ bounded current-origin state, with no timer that turns failure into success.
 The complete resource accounting and behavior of an abandoned listing remain
 part of the lifecycle acceptance work.
 
+The candidate uses one process-owned slot for the current nonretired controller.
+The Scheme library holds a registration token; dropping that token cancels source
+and carrier admission synchronously in its ARC destructor, before scheduling
+main-loop detachment. Initialize the carrier before publishing the token, so
+destruction cannot race lazy initialization. Cancellation and capture cleanup
+remain bounded in-memory operations; no native I/O, socket wait or feedback
+rendering belongs in that destructor.
+
+The process slot retains the controller after registration release. Weak carrier,
+timer and callback routes and a numeric work count cannot provide that ownership.
+Keep the slot occupied while a source worker, queued native job, entered work or
+parked invocation remains owned. A new library registration cannot accumulate
+another controller behind it. An explicit listing or refused row can address the
+old slot's bounded cleanup entry without acquiring a new registration or waiting
+selection. Once the old work has actually retired and its watchers are removed,
+release the slot; a later explicit listing may acquire a fresh controller.
+There is no collection of abandoned owners or automatic parked-work retry.
+
+Retain each source observation's application/window references until its worker
+returns. Publish source-worker completion on the main loop only after the binding
+method has returned and released its local observation. In the controlled source
+tests, cancelling a held read and separately holding worker return preserves the
+old subscriptions and refuses replacement throughout; observation destruction
+precedes controller destruction after the return gate is released. Releasing the
+real registration property exercises its ARC destructor, also used when the
+library releases its stored properties. It does not test destruction of an entire
+LispKit context or every possible off-main destruction schedule.
+
+Recheck cancellation when a binding frame returns, before accessibility enabling,
+and before each source observation read. Each successful local check claims the
+next native call in the same synchronous worker turn, with no queued hop or
+controlled hold between them. The instrument updates a bounded probe counter
+before OS entry. Cancellation after the check, including during preemption or
+counter-lock contention, cannot retract the call; a check that observes
+cancellation must not begin it. The controlled returned-reply and held-read tests
+prevent the inherited extra enabling write and extra read. They do not assert
+that cancellation and OS call entry are one atomic event, or that an entered
+native call can be interrupted.
+
 Observe application departure and focused-window changes within that process.
 Conservatively cancel affected work on a window-change event without doing AX
 reads, target matching or Scheme evaluation in the callback. Registration success
@@ -361,8 +404,15 @@ navigation test parks after disposal, retries once while still held, and retires
 only on a later listing after actual command return. A separate held native-call
 test observes peer retirement first, keeps the controller's existing subscriptions
 until the focus closure returns, then removes them. This establishes those
-cleanup paths, not library-owner release, held source reads or replacement;
-those source-lifetime and remaining cancellation cases still need acceptance.
+cleanup paths. The source-retirement cohort additionally releases the actual
+Scheme registration property with queued native work and with parked navigation.
+The controller, watcher and finishing notice survive that release. Navigation
+return alone leaves parked work retained; a later listing observes retirement,
+removes the watchers and permits a fresh registration. Independent source-read
+and worker-return gates also prevent premature replacement. The remaining
+composed cancellation and lost-reply matrix still needs acceptance; the parked
+registration sample itself observes transport expiry before disposal and does
+not establish native departure as the first cancellation cause.
 
 ## Native observation and focus
 
