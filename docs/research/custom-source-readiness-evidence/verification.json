@@ -1,0 +1,104 @@
+{
+  "observations": [
+    {
+      "name": "baseline-cold",
+      "pid": 936,
+      "ready": false,
+      "attempts": 454,
+      "completedPasses": null,
+      "reads": 12000,
+      "largestCompletedTree": 13,
+      "seconds": 0.4657283333333453
+    },
+    {
+      "name": "baseline-later",
+      "pid": 936,
+      "ready": true,
+      "attempts": 1,
+      "completedPasses": null,
+      "reads": 766,
+      "largestCompletedTree": 381,
+      "seconds": 0.05019674999999779
+    },
+    {
+      "name": "immediate-a",
+      "pid": 1106,
+      "ready": false,
+      "attempts": 454,
+      "completedPasses": 453,
+      "reads": 12000,
+      "largestCompletedTree": 13,
+      "seconds": 0.45966570833331843
+    },
+    {
+      "name": "immediate-b",
+      "pid": 1175,
+      "ready": false,
+      "attempts": 453,
+      "completedPasses": 452,
+      "reads": 12000,
+      "largestCompletedTree": 13,
+      "seconds": 0.4531872499999281
+    },
+    {
+      "name": "paced-a",
+      "pid": 1244,
+      "ready": true,
+      "attempts": 75,
+      "completedPasses": 75,
+      "reads": 2748,
+      "largestCompletedTree": 378,
+      "seconds": 2.093383041666698
+    },
+    {
+      "name": "paced-e",
+      "pid": 1411,
+      "ready": true,
+      "attempts": 79,
+      "completedPasses": 79,
+      "reads": 2858,
+      "largestCompletedTree": 378,
+      "seconds": 2.0898977916665444
+    },
+    {
+      "name": "paced-later",
+      "pid": 1487,
+      "ready": true,
+      "attempts": 1,
+      "completedPasses": 1,
+      "reads": 892,
+      "largestCompletedTree": 444,
+      "seconds": 0.09542450000003555
+    }
+  ],
+  "earlyRow": {
+    "seconds": 0.16150458333322604,
+    "reads": 154,
+    "attempts": 6
+  },
+  "imageControl": {
+    "scrollBefore": 0,
+    "scrollAfter": 441,
+    "zoom": "1",
+    "terminalUnchanged": true
+  },
+  "guestInventories": [
+    3217,
+    3218,
+    3218
+  ],
+  "inheritedFiles": 158,
+  "restoredBuildInputs": 2442,
+  "rejectedMutants": [
+    "missing source marker",
+    "wrong published peer",
+    "missing actual worker return",
+    "synthetic Space",
+    "terminal input leak"
+  ],
+  "excluded": [
+    "immediate-a is preliminary: before inventory overlapped trial",
+    "paced-b is invalid: Code had quit and listing did not request acquisition",
+    "paced-c and paced-d aborted in restart setup before a listing"
+  ]
+}

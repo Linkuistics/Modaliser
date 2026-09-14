@@ -54,7 +54,11 @@ already-selected and explicitly recreated content. A
 qualifies duplicate-image, reordered and nested group refusals from fresh
 terminal input, with actual peer return and no native image focus dispatch.
 Single-group keyboard controls still pass after restoring the layout. These
-refusals do not establish multi-group keyboard delivery. First-listing readiness,
+refusals do not establish multi-group keyboard delivery. A
+[cold-source experiment](../research/custom-native-source-readiness.md) spaces
+unsuccessful source scans and obtains readiness in two fresh editor processes
+within the same read budget. An early row still refuses while acquisition is
+pending; a warmed image keyboard control passes. First-selection availability,
 complete lifecycle behavior, wider binding and product limits remain prerequisites
 for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -152,7 +156,10 @@ value; a later main-loop turn starts acquisition after prior source and carrier
 work returns. Repeated listings of a ready or currently acquiring peer do not
 enqueue additional workers. A different preparation revokes prior readiness.
 An early row is refused rather than queued behind acquisition. Neither source
-preparation nor focus gain revives a cancelled selection.
+preparation nor focus gain revives a cancelled selection. A bounded interval may
+pace complete unsuccessful source scans. Every repeat revalidates the source;
+elapsed time never grants readiness. Pacing uses the existing acquisition owner
+and preserves ownership of entered native calls until actual return.
 
 Only the checked source can publish readiness, and admission accepts its saved
 peer. Readiness publication, source revocation and the complete admission
@@ -171,10 +178,14 @@ the old work drains; neither a prior marker nor focus gain revives it. Native
 identifier exposure is a checked framework dependency, and a cold accessibility
 tree can exhaust the experiment's observation budget before a marker appears.
 The automatic text cohort reproduces that cold-tree refusal; an explicit later
-listing acquires the expanded tree without a manual bind. Native image
-integration still owes availability feedback, permission-loss policy and
-measured product limits. A passing later selection does not establish reliable
-first-listing availability.
+listing acquires the expanded tree without a manual bind. The cold-source image
+comparison obtains first-listing readiness after approximately two seconds by
+pacing unsuccessful scans, while the same binary's immediate loop spends its
+read budget on a shallow tree. Those limited successes do not establish reliable
+first-selection availability: an early row still refuses and cancels acquisition.
+The measured interval and existing read/time/traversal guards are experimental,
+not product limits or deadlines for entered native calls. Native image integration
+still owes availability feedback, permission-loss policy and measured product limits.
 
 Observe application departure and focused-window changes within that process.
 Conservatively cancel affected work on a window-change event without doing AX
