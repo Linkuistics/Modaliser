@@ -1,0 +1,719 @@
+{
+  "sample": "both-pilot-edge-before",
+  "publication": "both-pilot-edge-before-5a8ac106-fb27-4bf4-83f3-4739b1a04a24",
+  "captureStarted": "2026-09-14T18:58:12.474Z",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "both-pilot-edge-before-5a8ac106-fb27-4bf4-83f3-4739b1a04a24",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "4D72E3DD67DE308750FB7350DE8878E9",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "alpha.txt — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 1,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "7734736104557429974.-877858062618240194",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "4D72E3DD67DE308750FB7350DE8878E9"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789412292548,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "TEXTAREA",
+                    "id": "",
+                    "classes": "xterm-helper-textarea",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900,
+                    "fullHeight": 900,
+                    "fullWidth": 1440
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [],
+                  "events": [
+                    {
+                      "time": 1789411936360,
+                      "type": "keydown",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789411936498,
+                      "type": "keyup",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789411936812,
+                      "type": "keydown",
+                      "key": "x",
+                      "code": "KeyX",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789411936948,
+                      "type": "keyup",
+                      "key": "x",
+                      "code": "KeyX",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789411937263,
+                      "type": "keydown",
+                      "key": "ArrowUp",
+                      "code": "ArrowUp",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789411937394,
+                      "type": "keyup",
+                      "key": "ArrowUp",
+                      "code": "ArrowUp",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789412291444,
+                      "type": "keydown",
+                      "key": "F8",
+                      "code": "F8",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789412291570,
+                      "type": "keyup",
+                      "key": "F8",
+                      "code": "F8",
+                      "trusted": true,
+                      "target": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789411912428,\"hex\":\"71\",\"text\":\"q\"}\n{\"time\":1789411913275,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789411936361,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789411936813,\"hex\":\"78\",\"text\":\"x\"}\n{\"time\":1789411937265,\"hex\":\"1b5b41\",\"text\":\"\\u001b[A\"}\n",
+  "tabs": {
+    "time": 1789412291446,
+    "version": "1.137.0",
+    "focused": true,
+    "workspace": "k141-one",
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "ref": 1,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": false,
+            "viewType": "imagePreview.previewEditor",
+            "uri": "file:///tmp/k141-one/focus.svg",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": true,
+            "viewType": null,
+            "uri": "file:///tmp/k141-one/alpha.txt",
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"layout-before\",\"request\":{\"id\":\"8743a8d9-8b77-4c31-8665-b2083b486e39\",\"action\":\"open-original\",\"delay\":0},\"time\":1789411889805,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[]}]}\n{\"phase\":\"layout-before\",\"request\":{\"id\":\"6fe17698-8c3c-4650-a121-16c94b3d8b25\",\"action\":\"image\",\"delay\":0},\"time\":1789411911003,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[]}]}\n{\"phase\":\"layout-return\",\"request\":{\"id\":\"6fe17698-8c3c-4650-a121-16c94b3d8b25\",\"action\":\"image\",\"delay\":0},\"time\":1789411911114,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]}]}]}\n{\"phase\":\"layout-before\",\"request\":{\"id\":\"fbfbbe96-786f-4758-9494-5ba29d17c3b6\",\"action\":\"text\",\"delay\":0},\"time\":1789411911296,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]}]}]}\n{\"phase\":\"layout-return\",\"request\":{\"id\":\"fbfbbe96-786f-4758-9494-5ba29d17c3b6\",\"action\":\"text\",\"delay\":0},\"time\":1789411911453,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789411911627,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789411911631,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789411933319,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789411933320,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789412291445,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789412291446,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "publication": "/tmp/k154-response-f0405d79-9137-40d1-a634-21006d8c909e.json"
+  },
+  "host": {
+    "applicationNoticeDeadline": 0,
+    "axWatching": true,
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+    "command": "65d12ea5-6a1c-47f2-b2e0-74c2dfb1fb01",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1193,
+        "seq": 1,
+        "time": 1789412229.068459,
+        "trusted": true
+      },
+      {
+        "after": true,
+        "before": true,
+        "id": "c62a2206-c219-4be2-a1e1-73d59c327eaa",
+        "name": "listen-request",
+        "process": 1193,
+        "requested": true,
+        "seq": 2,
+        "time": 1789412229.120202,
+        "trusted": true
+      },
+      {
+        "id": "c62a2206-c219-4be2-a1e1-73d59c327eaa",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789412229.120208
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "seq": 4,
+        "time": 1789412272.504528
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "seq": 5,
+        "time": 1789412272.5208821
+      },
+      {
+        "name": "permission-observed",
+        "seq": 6,
+        "stage": "acquisition",
+        "time": 1789412272.521319,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 828,
+        "registered": 0,
+        "seq": 7,
+        "time": 1789412272.524085
+      },
+      {
+        "attempts": 2,
+        "largestTree": 455,
+        "marker": "antony.modaliser-companion.source-1f3c4bc4-79fc-43a2-8a2f-6e48a75d7156",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.047231666666675665,
+            "matches": 0,
+            "nodes": 453,
+            "reads": 906,
+            "started": 0.00085483333339198
+          },
+          {
+            "attempt": 2,
+            "ended": 0.11123550000002069,
+            "matches": 1,
+            "nodes": 455,
+            "reads": 910,
+            "started": 0.06970720833339783
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "pid": 828,
+        "pollInterval": 0.02,
+        "reads": 1821,
+        "seconds": 0.12273995833334084,
+        "seq": 8,
+        "time": 1789412272.646858
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "pid": 828,
+        "seq": 9,
+        "time": 1789412272.6629171
+      },
+      {
+        "id": "f77e8a4e-82f0-4db7-b83a-a2347c9d0a61",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1193,
+        "seq": 10,
+        "time": 1789412274.220124,
+        "trusted": true
+      },
+      {
+        "id": "f77e8a4e-82f0-4db7-b83a-a2347c9d0a61",
+        "name": "command-return",
+        "seq": 11,
+        "time": 1789412274.2201262
+      },
+      {
+        "id": "61bbe9de-dd82-4b48-b57c-2d5617953528",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1193,
+        "seq": 12,
+        "time": 1789412292.321,
+        "trusted": true
+      },
+      {
+        "id": "61bbe9de-dd82-4b48-b57c-2d5617953528",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789412292.321004
+      },
+      {
+        "id": "65d12ea5-6a1c-47f2-b2e0-74c2dfb1fb01",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 795001397041,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789412272.493887,
+              "type": 10
+            },
+            {
+              "eventTime": 795001397041,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 2,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789412272.493925,
+              "type": 10
+            },
+            {
+              "eventTime": 795131987250,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789412272.624265,
+              "type": 11
+            },
+            {
+              "eventTime": 795131987250,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789412272.6242728,
+              "type": 11
+            },
+            {
+              "eventTime": 795841379000,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789412273.3337111,
+              "type": 10
+            },
+            {
+              "eventTime": 795841379000,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 6,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789412273.3337379,
+              "type": 10
+            },
+            {
+              "eventTime": 795970690875,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789412273.462981,
+              "type": 11
+            },
+            {
+              "eventTime": 795970690875,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789412273.462995,
+              "type": 11
+            },
+            {
+              "eventTime": 813948079166,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789412291.440415,
+              "type": 10
+            },
+            {
+              "eventTime": 813948079166,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789412291.440433,
+              "type": 10
+            },
+            {
+              "eventTime": 814077422958,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789412291.569715,
+              "type": 11
+            },
+            {
+              "eventTime": 814077422958,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789412291.569728,
+              "type": 11
+            }
+          ],
+          "lastSequence": 12
+        },
+        "seq": 14,
+        "time": 1789412292.419773
+      },
+      {
+        "id": "65d12ea5-6a1c-47f2-b2e0-74c2dfb1fb01",
+        "name": "command-return",
+        "seq": 15,
+        "time": 1789412292.419776
+      }
+    ],
+    "feedback": null,
+    "feedbackScope": "window",
+    "focus": {
+      "pid": 828,
+      "read": 0,
+      "trusted": true
+    },
+    "generation": 1,
+    "lastSequence": 15,
+    "lifetime": {
+      "armed": [],
+      "counters": {
+        "source-enable": 1,
+        "source-read": 1821
+      },
+      "events": [
+        {
+          "counters": {},
+          "name": "owner-installed",
+          "sequence": 1,
+          "stage": "owner",
+          "time": 751.5629839166667
+        }
+      ],
+      "held": [],
+      "sequence": 1
+    },
+    "originWanted": true,
+    "permissionObservation": {
+      "stage": "acquisition",
+      "time": 1789412272.521315,
+      "trusted": true
+    },
+    "ready": true,
+    "renderedFeedback": null,
+    "retained": 0,
+    "watching": true
+  },
+  "peer": {
+    "sequence": 0,
+    "events": [],
+    "image": null,
+    "transportEvents": [],
+    "sourceDeparture": {
+      "armed": false,
+      "held": false,
+      "events": [
+        {
+          "name": "source-departure-close",
+          "time": 1789411975235
+        }
+      ]
+    },
+    "commandHeld": false,
+    "hookHeld": false,
+    "activationHeld": false,
+    "layoutHeld": false,
+    "publication": "/tmp/k154-response-e660d6c5-b540-4310-b9c2-b66c0e236301.json"
+  },
+  "capturedAt": "2026-09-14T18:58:13.093Z"
+}

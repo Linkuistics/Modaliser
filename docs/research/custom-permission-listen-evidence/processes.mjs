@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import { existsSync, writeFileSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
+import { run } from './drive.mjs';
+import { pause, read } from './guest.mjs';
+const phase = process.argv[2];
+assert(/^[a-z-]+-(before|after)$/.test(phase));
+const output = new URL('processes-' + phase + '.txt', import.meta.url);
+assert(!existsSync(output), 'preserve each process identity observation');
+const path = '/tmp/k165-processes-' + randomUUID();
+run('file', 'exec', `ps -axo pid,lstart,command > ${path}.next && mv ${path}.next ${path}.txt`, '--detach', '--timeout', '2');
+await pause(400);
+writeFileSync(output, read(path + '.txt'));
+console.log(phase + ': process identity captured');

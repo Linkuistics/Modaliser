@@ -1,0 +1,35 @@
+{
+  "before": {
+    "id": "3dc798c0-bd60-4500-9221-9a5cabc22855",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1611,
+    "seq": 4,
+    "time": 1789413818.876195,
+    "trusted": true
+  },
+  "response": {
+    "response": {
+      "command": "/tmp/k160-permission-stimulus off listen",
+      "exit_code": 1,
+      "ok": true,
+      "schema_version": "1.0",
+      "stderr": "Permission stimulus refused: refused(\"Code must remain frontmost for the permission-first control\")",
+      "stdout": "",
+      "timed_out": false
+    },
+    "error": "Error: {\n  \"command\": \"/tmp/k160-permission-stimulus off listen\",\n  \"exit_code\": 1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"Permission stimulus refused: refused(\\\"Code must remain frontmost for the permission-first control\\\")\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n"
+  },
+  "error": "Error: {\n  \"command\": \"/tmp/k160-permission-stimulus off listen\",\n  \"exit_code\": 1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"Permission stimulus refused: refused(\\\"Code must remain frontmost for the permission-first control\\\")\",\n  \"stdout\": \"\",\n  \"timed_out\": false\n}\n",
+  "after": {
+    "id": "add3869a-b663-4b45-94f6-87e9b1077e73",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1611,
+    "seq": 6,
+    "time": 1789413819.5756578,
+    "trusted": true
+  }
+}

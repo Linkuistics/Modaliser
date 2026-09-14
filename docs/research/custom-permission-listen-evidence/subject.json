@@ -1,0 +1,49 @@
+{
+  "task": "custom-native-permission-listen-consent-k167",
+  "vm": "custom-permission-listen-k167",
+  "tap": "annotatedSessionEventTap / headInsertEventTap / defaultTap",
+  "build": "candidate-build.json",
+  "replacements": {
+    "Sources/Modaliser/KeyboardCapture.swift": "KeyboardCapture.swift",
+    "Sources/Modaliser/KeyboardLibrary.swift": "KeyboardLibrary.swift",
+    "Sources/Modaliser/KeyboardHandlerRegistry.swift": "KeyboardHandlerRegistry.swift",
+    "Sources/Modaliser/K162InputProbe.swift": "InputProbe.swift",
+    "Sources/Modaliser/K162KeyboardPermissionGate.swift": "KeyboardPermissionGate.swift",
+    "Sources/Modaliser/K162FocusExperiment.swift": "FocusExperiment.swift",
+    "Sources/Modaliser/K162BindingObservation.swift": "BindingObservation.swift",
+    "Sources/Modaliser/K162SourceWire.swift": "SourceWire.swift",
+    "Sources/Modaliser/K162SwiftCarrier.swift": "SwiftCarrier.swift",
+    "Sources/Modaliser/K162ImageObservation.swift": "ImageObservation.swift",
+    "Sources/Modaliser/K162ImageWire.swift": "ImageWire.swift",
+    "Sources/Modaliser/K162ImagePreparation.swift": "ImagePreparation.swift",
+    "Sources/Modaliser/K162LifetimeProbe.swift": "LifetimeProbe.swift",
+    "Sources/Modaliser/K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+    "Sources/Modaliser/K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift"
+  },
+  "permission": "accessibility",
+  "groups": {
+    "ax-only": {
+      "listen": 0,
+      "arms": [
+        "ax-only-final-a",
+        "ax-only-final-b",
+        "ax-only-final-c"
+      ],
+      "listenState": "absent"
+    },
+    "both": {
+      "listen": 1,
+      "arms": [
+        "both-final-a",
+        "both-final-b",
+        "both-final-c"
+      ],
+      "listenState": "granted"
+    }
+  },
+  "selection": "Start each group with arm a; stop that group after an observed callback-first result or after three attempts. Preserve every attempt, including partial input and failed setup; no added attempts after freeze.",
+  "independentListen": "Separate authenticated Input Monitoring revocation is recorded with its system dialog and read-only TCC confirmation; no unchanged-focus input guarantee follows. Explicit denial prevents the active tap starting on relaunch, distinct from the original absent consent entry.",
+  "setup": "Explicit consent and any process relaunch precede a group inventory and its measured transitions. No relaunch inside a transition.",
+  "outcome": "Determine the bounded active-filter consent hypothesis; a failure requires an explicit human product decision.",
+  "consentDiagnostic": "After deep-link reuse and pending authorization produced misleading pane values, use app-specific read-only TCC rows plus calling-app AX reads to bind consent class. The private diagnostic is never a product API."
+}

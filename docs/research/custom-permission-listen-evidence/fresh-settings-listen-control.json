@@ -1,0 +1,84 @@
+{
+  "time": "2026-09-14T19:22:02.560Z",
+  "before": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789413722.122802,
+    "frontAfter": "com.apple.systempreferences",
+    "frontBefore": "com.apple.systempreferences",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 149,
+    "observations": [
+      {
+        "time": 1789413722.122717,
+        "value": 1
+      }
+    ],
+    "pane": "Input Monitoring",
+    "permission": "listen",
+    "pidAfter": 1547,
+    "pidBefore": 1547,
+    "settingsPID": 1547,
+    "started": 1789413722.121547,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "appBefore": {
+    "id": "ff79ef37-f5d3-4331-83b0-def90624617f",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1465,
+    "seq": 10,
+    "time": 1789413722.657804,
+    "trusted": false
+  },
+  "response": {
+    "response": {
+      "command": "/tmp/k160-permission-stimulus off listen",
+      "exit_code": 0,
+      "ok": true,
+      "schema_version": "1.0",
+      "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"action-enter\",\"pidBefore\":828,\"settingsPID\":1547,\"started\":1789413722.824337}\n{\"action\":0,\"actionReturned\":1789413722.826344,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"action-return\",\"pidBefore\":828,\"settingsPID\":1547,\"started\":1789413722.824337}\n{\"action\":0,\"actionReturned\":1789413722.826344,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"read-enter\",\"pidBefore\":828,\"settingsPID\":1547,\"started\":1789413722.824337}\n{\"action\":0,\"actionReturned\":1789413722.826344,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"observations\":[{\"time\":1789413722.8282261,\"value\":0}],\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"read-return\",\"pidBefore\":828,\"settingsPID\":1547,\"started\":1789413722.824337}",
+      "stdout": "{\"action\":0,\"actionReturned\":1789413722.826344,\"after\":0,\"before\":1,\"ended\":1789413722.828284,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"observations\":[{\"time\":1789413722.8282261,\"value\":0}],\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"pidAfter\":828,\"pidBefore\":828,\"settingsPID\":1547,\"started\":1789413722.824337}",
+      "timed_out": false
+    }
+  },
+  "off": {
+    "action": 0,
+    "actionReturned": 1789413722.826344,
+    "after": 0,
+    "before": 1,
+    "ended": 1789413722.828284,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 150,
+    "observations": [
+      {
+        "time": 1789413722.828226,
+        "value": 0
+      }
+    ],
+    "pane": "Input Monitoring",
+    "permission": "listen",
+    "pidAfter": 828,
+    "pidBefore": 828,
+    "settingsPID": 1547,
+    "started": 1789413722.824337,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "appAfter": {
+    "id": "8120f7c4-ec3c-4101-aae3-b96fa25b89ed",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1465,
+    "seq": 12,
+    "time": 1789413723.557767,
+    "trusted": false
+  }
+}

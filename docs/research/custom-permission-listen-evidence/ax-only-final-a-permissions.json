@@ -1,0 +1,54 @@
+{
+  "label": "ax-only-final-a",
+  "started": "2026-09-14T19:32:43.304Z",
+  "measured": "accessibility",
+  "accessibility": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789414365.2313251,
+    "frontAfter": "com.apple.systempreferences",
+    "frontBefore": "com.apple.systempreferences",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789414365.2312598,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 1803,
+    "pidBefore": 1803,
+    "settingsPID": 1803,
+    "started": 1789414365.230214,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "tcc": {
+    "publication": "/tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7",
+    "command": "sudo -n sqlite3 -readonly -json '/Library/Application Support/com.apple.TCC/TCC.db' \"SELECT service,client,auth_value,last_modified FROM access WHERE client='dev.antony.Modaliser' AND service IN ('kTCCServiceAccessibility','kTCCServiceListenEvent') ORDER BY service;\" > /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.next 2> /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.err && mv /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.next /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.json",
+    "started": "2026-09-14T19:32:45.211Z",
+    "ended": "2026-09-14T19:32:45.434Z",
+    "rows": [
+      {
+        "service": "kTCCServiceAccessibility",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 2,
+        "last_modified": 1789414325
+      }
+    ]
+  },
+  "callingApp": {
+    "id": "41ff84a5-62ac-4ff8-8f1a-e64e58e506d4",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1832,
+    "seq": 33,
+    "time": 1789414367.77698,
+    "trusted": true
+  },
+  "ended": "2026-09-14T19:32:47.803Z"
+}

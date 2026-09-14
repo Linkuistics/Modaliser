@@ -100,8 +100,15 @@ when that callback observes denial; callback-proxy forwarding also fails this
 case. A [tap-location comparison](../research/custom-native-permission-transition.md)
 also loses that key with an annotated-session active filter. A passive listener
 delivers the key in a callback-first run, but does not provide modal filtering.
-Full transition availability, authority repair and revocation during
-outstanding work remain unqualified. Outstanding layout cases,
+An [independent listen-consent comparison](../research/custom-native-permission-listen-consent.md)
+also loses callback-first input with both grants: the separate listen grant
+remains present while calling-process AX access is denied. An extra permission
+therefore does not qualify this active filter as the transition remedy. The
+accepted [permission-transition limitation](../adr/live-permission-changes-may-lose-input.md)
+permits input loss during live permission changes, with observed-loss suspension,
+stale-input cancellation and explicit retry, and adds no permission requirement.
+Final input acceptance under that boundary, authority repair and revocation
+during outstanding work remain unqualified. Outstanding layout cases,
 product limits and complete final acceptance also remain prerequisites for
 adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -261,7 +268,8 @@ for entered native work. Printable and arrow keys reach the original terminal
 with the suspension candidate's tap disabled. Its preservation controls use the
 existing prepare/admit fixture seam to show this notice while shortcuts are
 unavailable; they do not qualify an automatic feedback route from capture loss.
-Normal keyboard availability across the permission transition remains open.
+The accepted transition limitation below applies; settled ordinary input and
+the complete retry behavior still require final acceptance.
 
 Observe permission outside Scheme admission, revoke future authority when loss
 is observed, and preserve actual-return ownership for existing work. Restoring
@@ -291,10 +299,27 @@ than a guaranteed detection deadline. An immediate first-key counterexample
 prevents treating this settled-input result as the full keyboard remedy. The
 annotated active-filter comparison reproduces that loss. Passive observation
 preserves ordinary input in a callback-first control, without qualifying a
-replacement for modal suppression. Independent Input Monitoring consent remains
-an untested permission hypothesis. The source-ready flag during denial and
-held-return obligations remain independent
-work; capture suspension does not repair or waive them.
+replacement for modal suppression. The frozen independent Input Monitoring
+comparison also loses callback-first `q` while that separate grant remains
+present. Its early-suspension pass does not qualify the critical timing case.
+Explicit listen denial prevents this experimental active tap from starting on
+relaunch; absent listen consent is a distinct baseline. Separate listen
+revocation required Settings dialogs and does not establish unchanged-focus
+transition delivery. Read-only guest TCC records bind consent class in the
+experiment; they are not an application API.
+
+The accepted product boundary is that live permission transitions may lose
+ordinary input; capture suspends on observed loss, stale modal input is discarded,
+and restoration requires a fresh explicit retry, without an extra permission
+requirement or automatic restart remedy. This explicitly replaces loss-free
+acceptance only during live permission transitions. Settled granted, denied and
+restored ordinary input must still arrive without loss or duplication; neither
+duplicate delivery nor stale buffered keys or selections taking effect later is
+permitted during the transition. No bound on lost keys or permission-observation
+latency is established. The [decision record](../adr/live-permission-changes-may-lose-input.md)
+states the trade-off and the evidence needed to reopen the stronger guarantee.
+The source-ready flag during denial and held-return obligations remain
+independent work; capture suspension does not repair or waive them.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold
@@ -392,8 +417,10 @@ held, actual native application and same-application window departure each cance
 before transport expiry; returning focus does not revive that invocation. A
 natural application-departure run instead observed source EOF first, so these
 controls establish independent native cancellation rather than an ordering
-guarantee between event sources. Permission-loss policy, event-delivery latency
-bounds and wider AX handle races remain integration obligations.
+guarantee between event sources. Applying the accepted permission-loss policy
+through source and work lifetimes, other event-delivery latency bounds and wider
+AX handle races remain integration obligations. The live permission
+transition has no permission-observation deadline.
 
 ### Native dispatch and cancellation
 
@@ -637,6 +664,14 @@ native observations. Exercise live cancellation, supersession, focus loss,
 errors, disconnect/disposal and stale callback rejection through the same inert
 activation/host seams. Do not add crash, reboot, journal or lost-receipt recovery
 matrices. Neither a model nor a manual focus control replaces automatic delivery.
+
+Qualify granted, settled denied and restored printable/arrow input without loss
+or duplication, and exercise denial before capture suspension under the accepted
+live-transition limitation. Preserve exact input and timing evidence even when
+transition input is lost; an early-suspension pass is not that timing case. Check
+stale-input cancellation, no automatic restart, a fresh painted-image keyboard
+retry after restoration, no-origin notice departure/expiry and actual-return
+ownership. An accepted transition loss does not complete those other checks.
 
 Preserve Integrated Browser's passing page-reading controls, notebook row
 selection and the separately withdrawn notebook cell-focus remedy. Provider

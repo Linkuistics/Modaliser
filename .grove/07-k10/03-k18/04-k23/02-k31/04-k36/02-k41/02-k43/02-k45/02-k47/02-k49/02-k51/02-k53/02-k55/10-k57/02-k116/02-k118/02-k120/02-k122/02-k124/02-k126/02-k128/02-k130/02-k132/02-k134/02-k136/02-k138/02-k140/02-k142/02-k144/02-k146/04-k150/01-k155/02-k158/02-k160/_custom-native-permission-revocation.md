@@ -70,3 +70,15 @@ key can already be lost. The callback-proxy forwarding control also fails that
 case. Consume docs/research/custom-native-permission-input.md and complete k165
 before using the candidate for k163's independent source/retained-work lifecycle
 qualification. The inherited ready flag during denial remains a known defect.
+
+The human accepted the bounded permission-transition limitation established by
+k167: ordinary input may be lost during live permission changes, but observing
+loss must suspend capture, discard stale modal input and cancel future authority.
+Restoration requires a fresh explicit retry. No extra Input Monitoring grant,
+lost-key bound, polling deadline or automatic restart remedy is adopted. The
+durable decision is docs/adr/live-permission-changes-may-lose-input.md, with
+evidence in docs/research/custom-native-permission-listen-consent.md. Settled
+granted/denied/restored input, no duplication or stale replay, notice lifetime and
+fresh painted-image retry remain k168's acceptance work. k163 must still repair
+source authority and qualify every held-work/actual-return obligation above;
+the accepted input limitation does not waive any of them.

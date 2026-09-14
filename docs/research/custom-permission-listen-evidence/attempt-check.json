@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "retainedFailure": {
+    "label": "oracle-failed-attempt",
+    "started": "2026-09-14T23:57:30.162Z",
+    "status": "failed",
+    "evidence": {
+      "label": "oracle-failed-attempt",
+      "permission": "accessibility",
+      "input": []
+    },
+    "phase": "focus",
+    "ended": "2026-09-14T23:57:30.163Z",
+    "error": "Error: deliberate offline focus failure"
+  },
+  "partialKeyFailure": {
+    "label": "oracle-keyup-failure",
+    "started": "2026-09-14T23:57:30.165Z",
+    "status": "failed",
+    "evidence": {
+      "label": "oracle-keyup-failure",
+      "permission": "accessibility",
+      "input": [
+        {
+          "key": "q",
+          "started": "2026-09-14T23:57:30.165Z",
+          "downEntered": "2026-09-14T23:57:30.165Z",
+          "down": {
+            "ok": true,
+            "key": "q"
+          },
+          "upEntered": "2026-09-14T23:57:30.165Z"
+        }
+      ],
+      "consent": {},
+      "offResponse": {
+        "response": {
+          "mode": "off",
+          "permission": "accessibility",
+          "before": 1,
+          "after": 0,
+          "action": 0
+        }
+      },
+      "off": {
+        "mode": "off",
+        "permission": "accessibility",
+        "before": 1,
+        "after": 0,
+        "action": 0
+      }
+    },
+    "phase": "physical-input",
+    "ended": "2026-09-14T23:57:30.165Z",
+    "error": "Error: deliberate offline keyup failure"
+  },
+  "reusedLabelRejected": true,
+  "guestActions": 0
+}

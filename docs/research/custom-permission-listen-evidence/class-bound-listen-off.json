@@ -1,0 +1,103 @@
+{
+  "before": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789414005.829382,
+    "frontAfter": "com.apple.systempreferences",
+    "frontBefore": "com.apple.systempreferences",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 149,
+    "observations": [
+      {
+        "time": 1789414005.829185,
+        "value": 1
+      }
+    ],
+    "pane": "Input Monitoring",
+    "permission": "listen",
+    "pidAfter": 1666,
+    "pidBefore": 1666,
+    "settingsPID": 1666,
+    "started": 1789414005.827235,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "tccBefore": {
+    "publication": "/tmp/k167-consent-b8a010cc-3e24-4419-88f6-e43c3c60232f",
+    "command": "sudo -n sqlite3 -readonly -json '/Library/Application Support/com.apple.TCC/TCC.db' \"SELECT service,client,auth_value,last_modified FROM access WHERE client='dev.antony.Modaliser' AND service IN ('kTCCServiceAccessibility','kTCCServiceListenEvent') ORDER BY service;\" > /tmp/k167-consent-b8a010cc-3e24-4419-88f6-e43c3c60232f.next 2> /tmp/k167-consent-b8a010cc-3e24-4419-88f6-e43c3c60232f.err && mv /tmp/k167-consent-b8a010cc-3e24-4419-88f6-e43c3c60232f.next /tmp/k167-consent-b8a010cc-3e24-4419-88f6-e43c3c60232f.json",
+    "started": "2026-09-14T19:26:46.281Z",
+    "ended": "2026-09-14T19:26:46.541Z",
+    "rows": [
+      {
+        "service": "kTCCServiceAccessibility",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 0,
+        "last_modified": 1789413833
+      },
+      {
+        "service": "kTCCServiceListenEvent",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 2,
+        "last_modified": 1789413633
+      }
+    ]
+  },
+  "response": {
+    "response": {
+      "command": "/tmp/k160-permission-stimulus off listen",
+      "exit_code": 0,
+      "ok": true,
+      "schema_version": "1.0",
+      "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"action-enter\",\"pidBefore\":828,\"settingsPID\":1666,\"started\":1789414006.7113121}\n{\"action\":0,\"actionReturned\":1789414006.713932,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"action-return\",\"pidBefore\":828,\"settingsPID\":1666,\"started\":1789414006.7113121}\n{\"action\":0,\"actionReturned\":1789414006.713932,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"read-enter\",\"pidBefore\":828,\"settingsPID\":1666,\"started\":1789414006.7113121}\n{\"action\":0,\"actionReturned\":1789414006.713932,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"observations\":[{\"time\":1789414006.7163739,\"value\":0}],\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"phase\":\"read-return\",\"pidBefore\":828,\"settingsPID\":1666,\"started\":1789414006.7113121}",
+      "stdout": "{\"action\":0,\"actionReturned\":1789414006.713932,\"after\":0,\"before\":1,\"ended\":1789414006.716543,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":150,\"observations\":[{\"time\":1789414006.7163739,\"value\":0}],\"pane\":\"Input Monitoring\",\"permission\":\"listen\",\"pidAfter\":828,\"pidBefore\":828,\"settingsPID\":1666,\"started\":1789414006.7113121}",
+      "timed_out": false
+    }
+  },
+  "off": {
+    "action": 0,
+    "actionReturned": 1789414006.713932,
+    "after": 0,
+    "before": 1,
+    "ended": 1789414006.716543,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 150,
+    "observations": [
+      {
+        "time": 1789414006.716374,
+        "value": 0
+      }
+    ],
+    "pane": "Input Monitoring",
+    "permission": "listen",
+    "pidAfter": 828,
+    "pidBefore": 828,
+    "settingsPID": 1666,
+    "started": 1789414006.711312,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "tccAfter": {
+    "publication": "/tmp/k167-consent-2a9d898f-d6a6-4baf-b197-61946431bbea",
+    "command": "sudo -n sqlite3 -readonly -json '/Library/Application Support/com.apple.TCC/TCC.db' \"SELECT service,client,auth_value,last_modified FROM access WHERE client='dev.antony.Modaliser' AND service IN ('kTCCServiceAccessibility','kTCCServiceListenEvent') ORDER BY service;\" > /tmp/k167-consent-2a9d898f-d6a6-4baf-b197-61946431bbea.next 2> /tmp/k167-consent-2a9d898f-d6a6-4baf-b197-61946431bbea.err && mv /tmp/k167-consent-2a9d898f-d6a6-4baf-b197-61946431bbea.next /tmp/k167-consent-2a9d898f-d6a6-4baf-b197-61946431bbea.json",
+    "started": "2026-09-14T19:26:46.688Z",
+    "ended": "2026-09-14T19:26:46.933Z",
+    "rows": [
+      {
+        "service": "kTCCServiceAccessibility",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 0,
+        "last_modified": 1789413833
+      },
+      {
+        "service": "kTCCServiceListenEvent",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 2,
+        "last_modified": 1789413633
+      }
+    ]
+  }
+}

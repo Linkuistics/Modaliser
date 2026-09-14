@@ -1,0 +1,2375 @@
+{
+  "label": "ax-only-final-a",
+  "permission": "accessibility",
+  "input": [
+    {
+      "key": "q",
+      "started": "2026-09-14T19:32:49.790Z",
+      "downEntered": "2026-09-14T19:32:49.790Z",
+      "down": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "upEntered": "2026-09-14T19:32:49.920Z",
+      "up": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T19:32:50.274Z"
+    },
+    {
+      "key": "down",
+      "started": "2026-09-14T19:32:50.274Z",
+      "downEntered": "2026-09-14T19:32:50.274Z",
+      "down": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "upEntered": "2026-09-14T19:32:50.408Z",
+      "up": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T19:32:50.727Z"
+    },
+    {
+      "key": "x",
+      "started": "2026-09-14T19:32:50.727Z",
+      "downEntered": "2026-09-14T19:32:50.727Z",
+      "down": {
+        "key": "x",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "upEntered": "2026-09-14T19:32:50.903Z",
+      "up": {
+        "key": "x",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T19:32:51.219Z"
+    },
+    {
+      "key": "up",
+      "started": "2026-09-14T19:32:51.219Z",
+      "downEntered": "2026-09-14T19:32:51.219Z",
+      "down": {
+        "key": "up",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "upEntered": "2026-09-14T19:32:51.349Z",
+      "up": {
+        "key": "up",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-14T19:32:51.659Z"
+    }
+  ],
+  "consent": {
+    "label": "ax-only-final-a",
+    "started": "2026-09-14T19:32:43.304Z",
+    "measured": "accessibility",
+    "accessibility": {
+      "after": 1,
+      "before": 1,
+      "ended": 1789414365.2313251,
+      "frontAfter": "com.apple.systempreferences",
+      "frontBefore": "com.apple.systempreferences",
+      "helperTrusted": true,
+      "mode": "inspect",
+      "nodes": 154,
+      "observations": [
+        {
+          "time": 1789414365.2312598,
+          "value": 1
+        }
+      ],
+      "pane": "Accessibility",
+      "permission": "accessibility",
+      "pidAfter": 1803,
+      "pidBefore": 1803,
+      "settingsPID": 1803,
+      "started": 1789414365.230214,
+      "launcherTimedOut": false,
+      "launcherExit": 0
+    },
+    "tcc": {
+      "publication": "/tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7",
+      "command": "sudo -n sqlite3 -readonly -json '/Library/Application Support/com.apple.TCC/TCC.db' \"SELECT service,client,auth_value,last_modified FROM access WHERE client='dev.antony.Modaliser' AND service IN ('kTCCServiceAccessibility','kTCCServiceListenEvent') ORDER BY service;\" > /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.next 2> /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.err && mv /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.next /tmp/k167-consent-f735ae11-6501-4a23-b11e-2b0b12c41bd7.json",
+      "started": "2026-09-14T19:32:45.211Z",
+      "ended": "2026-09-14T19:32:45.434Z",
+      "rows": [
+        {
+          "service": "kTCCServiceAccessibility",
+          "client": "dev.antony.Modaliser",
+          "auth_value": 2,
+          "last_modified": 1789414325
+        }
+      ]
+    },
+    "callingApp": {
+      "id": "41ff84a5-62ac-4ff8-8f1a-e64e58e506d4",
+      "listening": true,
+      "name": "permission-state",
+      "posting": true,
+      "process": 1832,
+      "seq": 33,
+      "time": 1789414367.77698,
+      "trusted": true
+    },
+    "ended": "2026-09-14T19:32:47.803Z"
+  },
+  "permissionBefore": {
+    "id": "2a8ec7d6-25c8-4cd9-b609-9ae7562d8a01",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1832,
+    "seq": 35,
+    "time": 1789414368.7830958,
+    "trusted": true
+  },
+  "beforeKeyboard": {
+    "id": "f30726ca-4a2c-438f-aad4-4bf0c28c530b",
+    "name": "keyboard-sample",
+    "probe": {
+      "dropped": 0,
+      "events": [
+        {
+          "eventTime": 2817082748166,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 1,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414294.669852,
+          "type": 10
+        },
+        {
+          "eventTime": 2817082748166,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 2,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414294.6699018,
+          "type": 10
+        },
+        {
+          "eventTime": 2817213544958,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 3,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414294.8004088,
+          "type": 11
+        },
+        {
+          "eventTime": 2817213544958,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 4,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414294.800425,
+          "type": 11
+        },
+        {
+          "eventTime": 2817922898916,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 5,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414295.509834,
+          "type": 10
+        },
+        {
+          "eventTime": 2817922898916,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 6,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414295.509866,
+          "type": 10
+        },
+        {
+          "eventTime": 2818051531083,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 7,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414295.638438,
+          "type": 11
+        },
+        {
+          "eventTime": 2818051531083,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 8,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414295.638462,
+          "type": 11
+        },
+        {
+          "eventTime": 2842796288750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 9,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414320.383769,
+          "type": 10
+        },
+        {
+          "eventTime": 2842796288750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 10,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414320.3837972,
+          "type": 10
+        },
+        {
+          "eventTime": 2842926184750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 11,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414320.513634,
+          "type": 11
+        },
+        {
+          "eventTime": 2842926184750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 12,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414320.513655,
+          "type": 11
+        },
+        {
+          "eventTime": 2844608899000,
+          "flags": 256,
+          "keyCode": 12,
+          "seq": 13,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414322.196402,
+          "type": 10
+        },
+        {
+          "enabled": false,
+          "listening": true,
+          "seq": 14,
+          "stage": "permission-suspended",
+          "time": 1789414322.198658,
+          "trusted": false
+        },
+        {
+          "eventTime": 2844608899000,
+          "flags": 256,
+          "keyCode": 12,
+          "seq": 15,
+          "stage": "permission-pass",
+          "tag": 0,
+          "time": 1789414322.198684,
+          "type": 10
+        },
+        {
+          "seq": 16,
+          "stage": "permission-cleaned",
+          "time": 1789414322.198699
+        },
+        {
+          "eventTime": 0,
+          "flags": 256,
+          "keyCode": 0,
+          "seq": 17,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414322.198731,
+          "type": 4294967295
+        },
+        {
+          "eventTime": 0,
+          "flags": 256,
+          "keyCode": 0,
+          "seq": 18,
+          "stage": "permission-pass",
+          "tag": 0,
+          "time": 1789414322.198739,
+          "type": 4294967295
+        },
+        {
+          "enabled": true,
+          "listening": true,
+          "seq": 19,
+          "stage": "permission-resumed",
+          "time": 1789414325.27641,
+          "trusted": true
+        },
+        {
+          "eventTime": 2888487377041,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 20,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414366.075849,
+          "type": 10
+        },
+        {
+          "eventTime": 2888487377041,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 21,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414366.075885,
+          "type": 10
+        },
+        {
+          "eventTime": 2888617372416,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 22,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414366.2057939,
+          "type": 11
+        },
+        {
+          "eventTime": 2888617372416,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 23,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414366.205813,
+          "type": 11
+        },
+        {
+          "eventTime": 2889326662208,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 24,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414366.915144,
+          "type": 10
+        },
+        {
+          "eventTime": 2889326662208,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 25,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414366.915182,
+          "type": 10
+        },
+        {
+          "eventTime": 2889456074750,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 26,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414367.044518,
+          "type": 11
+        },
+        {
+          "eventTime": 2889456074750,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 27,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414367.044538,
+          "type": 11
+        },
+        {
+          "eventTime": 2890306582625,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 28,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414367.8950891,
+          "type": 10
+        },
+        {
+          "eventTime": 2890306582625,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 29,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414367.895114,
+          "type": 10
+        },
+        {
+          "eventTime": 2890435812375,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 30,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414368.024282,
+          "type": 11
+        },
+        {
+          "eventTime": 2890435812375,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 31,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414368.024303,
+          "type": 11
+        }
+      ],
+      "lastSequence": 31
+    },
+    "seq": 37,
+    "time": 1789414368.925962
+  },
+  "offResponse": {
+    "response": {
+      "command": "/tmp/k160-permission-stimulus off accessibility",
+      "exit_code": 0,
+      "ok": true,
+      "schema_version": "1.0",
+      "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414369.8182759}\n{\"action\":0,\"actionReturned\":1789414369.819654,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414369.8182759}\n{\"action\":0,\"actionReturned\":1789414369.819654,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414369.8182759}\n{\"action\":0,\"actionReturned\":1789414369.819654,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789414369.8251939,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414369.8182759}",
+      "stdout": "{\"action\":0,\"actionReturned\":1789414369.819654,\"after\":0,\"before\":1,\"ended\":1789414369.8253109,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789414369.8251939,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":828,\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414369.8182759}",
+      "timed_out": false
+    }
+  },
+  "off": {
+    "action": 0,
+    "actionReturned": 1789414369.819654,
+    "after": 0,
+    "before": 1,
+    "ended": 1789414369.825311,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789414369.825194,
+        "value": 0
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 828,
+    "pidBefore": 828,
+    "settingsPID": 1803,
+    "started": 1789414369.818276,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "observation": {
+    "axError": -25211,
+    "ended": 1789414371.779428,
+    "frontPID": 828,
+    "id": "bd5ad6fb-4452-4eae-b18a-5b3fd1673bb3",
+    "listeningAfter": true,
+    "listeningBefore": true,
+    "name": "permission-sample",
+    "process": 1832,
+    "ready": true,
+    "sameSourceWindow": false,
+    "seq": 39,
+    "started": 1789414371.777715,
+    "targetPID": 828,
+    "time": 1789414371.7794352,
+    "trustedAfter": false,
+    "trustedBefore": false,
+    "valuePresent": false
+  },
+  "afterKeyboard": {
+    "id": "174e9a29-1950-484a-9827-f4b33f0b3b9d",
+    "name": "keyboard-sample",
+    "probe": {
+      "dropped": 0,
+      "events": [
+        {
+          "eventTime": 2817082748166,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 1,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414294.669852,
+          "type": 10
+        },
+        {
+          "eventTime": 2817082748166,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 2,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414294.6699018,
+          "type": 10
+        },
+        {
+          "eventTime": 2817213544958,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 3,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414294.8004088,
+          "type": 11
+        },
+        {
+          "eventTime": 2817213544958,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 4,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414294.800425,
+          "type": 11
+        },
+        {
+          "eventTime": 2817922898916,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 5,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414295.509834,
+          "type": 10
+        },
+        {
+          "eventTime": 2817922898916,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 6,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414295.509866,
+          "type": 10
+        },
+        {
+          "eventTime": 2818051531083,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 7,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414295.638438,
+          "type": 11
+        },
+        {
+          "eventTime": 2818051531083,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 8,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414295.638462,
+          "type": 11
+        },
+        {
+          "eventTime": 2842796288750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 9,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414320.383769,
+          "type": 10
+        },
+        {
+          "eventTime": 2842796288750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 10,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414320.3837972,
+          "type": 10
+        },
+        {
+          "eventTime": 2842926184750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 11,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414320.513634,
+          "type": 11
+        },
+        {
+          "eventTime": 2842926184750,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 12,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414320.513655,
+          "type": 11
+        },
+        {
+          "eventTime": 2844608899000,
+          "flags": 256,
+          "keyCode": 12,
+          "seq": 13,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414322.196402,
+          "type": 10
+        },
+        {
+          "enabled": false,
+          "listening": true,
+          "seq": 14,
+          "stage": "permission-suspended",
+          "time": 1789414322.198658,
+          "trusted": false
+        },
+        {
+          "eventTime": 2844608899000,
+          "flags": 256,
+          "keyCode": 12,
+          "seq": 15,
+          "stage": "permission-pass",
+          "tag": 0,
+          "time": 1789414322.198684,
+          "type": 10
+        },
+        {
+          "seq": 16,
+          "stage": "permission-cleaned",
+          "time": 1789414322.198699
+        },
+        {
+          "eventTime": 0,
+          "flags": 256,
+          "keyCode": 0,
+          "seq": 17,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414322.198731,
+          "type": 4294967295
+        },
+        {
+          "eventTime": 0,
+          "flags": 256,
+          "keyCode": 0,
+          "seq": 18,
+          "stage": "permission-pass",
+          "tag": 0,
+          "time": 1789414322.198739,
+          "type": 4294967295
+        },
+        {
+          "enabled": true,
+          "listening": true,
+          "seq": 19,
+          "stage": "permission-resumed",
+          "time": 1789414325.27641,
+          "trusted": true
+        },
+        {
+          "eventTime": 2888487377041,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 20,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414366.075849,
+          "type": 10
+        },
+        {
+          "eventTime": 2888487377041,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 21,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414366.075885,
+          "type": 10
+        },
+        {
+          "eventTime": 2888617372416,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 22,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414366.2057939,
+          "type": 11
+        },
+        {
+          "eventTime": 2888617372416,
+          "flags": 8388864,
+          "keyCode": 97,
+          "seq": 23,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414366.205813,
+          "type": 11
+        },
+        {
+          "eventTime": 2889326662208,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 24,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414366.915144,
+          "type": 10
+        },
+        {
+          "eventTime": 2889326662208,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 25,
+          "stage": "dispatch-suppress",
+          "tag": 0,
+          "time": 1789414366.915182,
+          "type": 10
+        },
+        {
+          "eventTime": 2889456074750,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 26,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414367.044518,
+          "type": 11
+        },
+        {
+          "eventTime": 2889456074750,
+          "flags": 256,
+          "keyCode": 53,
+          "seq": 27,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414367.044538,
+          "type": 11
+        },
+        {
+          "eventTime": 2890306582625,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 28,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414367.8950891,
+          "type": 10
+        },
+        {
+          "eventTime": 2890306582625,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 29,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414367.895114,
+          "type": 10
+        },
+        {
+          "eventTime": 2890435812375,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 30,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414368.024282,
+          "type": 11
+        },
+        {
+          "eventTime": 2890435812375,
+          "flags": 8388864,
+          "keyCode": 100,
+          "seq": 31,
+          "stage": "dispatch-pass",
+          "tag": 0,
+          "time": 1789414368.024303,
+          "type": 11
+        },
+        {
+          "eventTime": 2892295010250,
+          "flags": 256,
+          "keyCode": 12,
+          "seq": 32,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414369.883584,
+          "type": 10
+        },
+        {
+          "enabled": false,
+          "listening": true,
+          "seq": 33,
+          "stage": "permission-suspended",
+          "time": 1789414369.88616,
+          "trusted": false
+        },
+        {
+          "eventTime": 2892295010250,
+          "flags": 256,
+          "keyCode": 12,
+          "seq": 34,
+          "stage": "permission-pass",
+          "tag": 0,
+          "time": 1789414369.8861752,
+          "type": 10
+        },
+        {
+          "seq": 35,
+          "stage": "permission-cleaned",
+          "time": 1789414369.886189
+        },
+        {
+          "eventTime": 0,
+          "flags": 256,
+          "keyCode": 0,
+          "seq": 36,
+          "stage": "tap-entry",
+          "tag": 0,
+          "time": 1789414369.886229,
+          "type": 4294967295
+        },
+        {
+          "eventTime": 0,
+          "flags": 256,
+          "keyCode": 0,
+          "seq": 37,
+          "stage": "permission-pass",
+          "tag": 0,
+          "time": 1789414369.8862371,
+          "type": 4294967295
+        }
+      ],
+      "lastSequence": 37
+    },
+    "seq": 41,
+    "time": 1789414371.927211
+  },
+  "consentAfter": {
+    "publication": "/tmp/k167-consent-eb616dfa-8fea-4ccb-a311-0637ddefcb91",
+    "command": "sudo -n sqlite3 -readonly -json '/Library/Application Support/com.apple.TCC/TCC.db' \"SELECT service,client,auth_value,last_modified FROM access WHERE client='dev.antony.Modaliser' AND service IN ('kTCCServiceAccessibility','kTCCServiceListenEvent') ORDER BY service;\" > /tmp/k167-consent-eb616dfa-8fea-4ccb-a311-0637ddefcb91.next 2> /tmp/k167-consent-eb616dfa-8fea-4ccb-a311-0637ddefcb91.err && mv /tmp/k167-consent-eb616dfa-8fea-4ccb-a311-0637ddefcb91.next /tmp/k167-consent-eb616dfa-8fea-4ccb-a311-0637ddefcb91.json",
+    "started": "2026-09-14T19:32:52.573Z",
+    "ended": "2026-09-14T19:32:52.795Z",
+    "rows": [
+      {
+        "service": "kTCCServiceAccessibility",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 0,
+        "last_modified": 1789414369
+      }
+    ]
+  },
+  "onResponse": {
+    "response": {
+      "command": "/tmp/k160-permission-stimulus on accessibility",
+      "exit_code": -1,
+      "ok": true,
+      "schema_version": "1.0",
+      "stderr": "{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414372.940726}\n{\"action\":0,\"actionReturned\":1789414372.9419689,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414372.940726}\n{\"action\":0,\"actionReturned\":1789414372.9419689,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414372.940726}\n{\"action\":0,\"actionReturned\":1789414372.9419689,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789414372.9435539,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414372.940726}\n[Process timed out after 5s]",
+      "stdout": "{\"action\":0,\"actionReturned\":1789414372.9419689,\"after\":1,\"before\":0,\"ended\":1789414372.94364,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789414372.9435539,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":828,\"pidBefore\":828,\"settingsPID\":1803,\"started\":1789414372.940726}",
+      "timed_out": true
+    }
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789414372.941969,
+    "after": 1,
+    "before": 0,
+    "ended": 1789414372.94364,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789414372.943554,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 828,
+    "pidBefore": 828,
+    "settingsPID": 1803,
+    "started": 1789414372.940726,
+    "launcherTimedOut": true,
+    "launcherExit": -1
+  },
+  "restoration": {
+    "applicationNoticeDeadline": 0,
+    "axWatching": true,
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+    "command": "02176b84-8ac8-4970-a278-63a5b2391673",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1832,
+        "seq": 1,
+        "time": 1789414291.573828,
+        "trusted": true
+      },
+      {
+        "id": "a781f1a7-f998-4152-bb6a-42f7cf652c64",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1832,
+        "seq": 2,
+        "time": 1789414291.625795,
+        "trusted": true
+      },
+      {
+        "id": "a781f1a7-f998-4152-bb6a-42f7cf652c64",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789414291.625798
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "seq": 4,
+        "time": 1789414294.6814141
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "seq": 5,
+        "time": 1789414294.6896958
+      },
+      {
+        "name": "permission-observed",
+        "seq": 6,
+        "stage": "acquisition",
+        "time": 1789414294.6901078,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 828,
+        "registered": 0,
+        "seq": 7,
+        "time": 1789414294.692858
+      },
+      {
+        "attempts": 3,
+        "largestTree": 462,
+        "marker": "antony.modaliser-companion.source-459fcc0b-42b4-4d0b-9726-6c0b51b07899",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.04629470833333471,
+            "matches": 0,
+            "nodes": 460,
+            "reads": 920,
+            "started": 0.0012008333333142218
+          },
+          {
+            "attempt": 2,
+            "ended": 0.11287562500001513,
+            "matches": 0,
+            "nodes": 460,
+            "reads": 920,
+            "started": 0.07089691666669751
+          },
+          {
+            "attempt": 3,
+            "ended": 0.1794704583330713,
+            "matches": 1,
+            "nodes": 462,
+            "reads": 924,
+            "started": 0.13684645833336617
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "pid": 828,
+        "pollInterval": 0.02,
+        "reads": 2770,
+        "seconds": 0.19184979166675475,
+        "seq": 8,
+        "time": 1789414294.884746
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "pid": 828,
+        "seq": 9,
+        "time": 1789414294.884767
+      },
+      {
+        "id": "1b3f3720-7b7e-462b-bd2b-fe9047c1b9d9",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1832,
+        "seq": 10,
+        "time": 1789414296.375078,
+        "trusted": true
+      },
+      {
+        "id": "1b3f3720-7b7e-462b-bd2b-fe9047c1b9d9",
+        "name": "command-return",
+        "seq": 11,
+        "time": 1789414296.37508
+      },
+      {
+        "id": "9660bd27-2e3c-4c16-b9d4-108166cb24b1",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1832,
+        "seq": 12,
+        "time": 1789414321.277416,
+        "trusted": true
+      },
+      {
+        "id": "9660bd27-2e3c-4c16-b9d4-108166cb24b1",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789414321.2774181
+      },
+      {
+        "id": "0add90a0-937e-4b26-a44d-56f9aecb0417",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.669852,
+              "type": 10
+            },
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 2,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414294.6699018,
+              "type": 10
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.8004088,
+              "type": 11
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414294.800425,
+              "type": 11
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.509834,
+              "type": 10
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 6,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414295.509866,
+              "type": 10
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.638438,
+              "type": 11
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414295.638462,
+              "type": 11
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.383769,
+              "type": 10
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.3837972,
+              "type": 10
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.513634,
+              "type": 11
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.513655,
+              "type": 11
+            }
+          ],
+          "lastSequence": 12
+        },
+        "seq": 14,
+        "time": 1789414321.3769531
+      },
+      {
+        "id": "0add90a0-937e-4b26-a44d-56f9aecb0417",
+        "name": "command-return",
+        "seq": 15,
+        "time": 1789414321.376955
+      },
+      {
+        "axError": -25211,
+        "ended": 1789414324.02812,
+        "frontPID": 828,
+        "id": "a11e248b-7572-4837-b872-4ab587ad410f",
+        "listeningAfter": true,
+        "listeningBefore": true,
+        "name": "permission-sample",
+        "process": 1832,
+        "ready": true,
+        "sameSourceWindow": false,
+        "seq": 16,
+        "started": 1789414324.026484,
+        "targetPID": 828,
+        "time": 1789414324.028125,
+        "trustedAfter": false,
+        "trustedBefore": false,
+        "valuePresent": false
+      },
+      {
+        "id": "a11e248b-7572-4837-b872-4ab587ad410f",
+        "name": "command-return",
+        "seq": 17,
+        "time": 1789414324.0281281
+      },
+      {
+        "id": "e8ff8552-54c7-483b-84d5-0ffba09330ba",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.669852,
+              "type": 10
+            },
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 2,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414294.6699018,
+              "type": 10
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.8004088,
+              "type": 11
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414294.800425,
+              "type": 11
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.509834,
+              "type": 10
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 6,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414295.509866,
+              "type": 10
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.638438,
+              "type": 11
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414295.638462,
+              "type": 11
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.383769,
+              "type": 10
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.3837972,
+              "type": 10
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.513634,
+              "type": 11
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.513655,
+              "type": 11
+            },
+            {
+              "eventTime": 2844608899000,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 13,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414322.196402,
+              "type": 10
+            },
+            {
+              "enabled": false,
+              "listening": true,
+              "seq": 14,
+              "stage": "permission-suspended",
+              "time": 1789414322.198658,
+              "trusted": false
+            },
+            {
+              "eventTime": 2844608899000,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 15,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414322.198684,
+              "type": 10
+            },
+            {
+              "seq": 16,
+              "stage": "permission-cleaned",
+              "time": 1789414322.198699
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 17,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414322.198731,
+              "type": 4294967295
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 18,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414322.198739,
+              "type": 4294967295
+            }
+          ],
+          "lastSequence": 18
+        },
+        "seq": 18,
+        "time": 1789414324.12655
+      },
+      {
+        "id": "e8ff8552-54c7-483b-84d5-0ffba09330ba",
+        "name": "command-return",
+        "seq": 19,
+        "time": 1789414324.1265512
+      },
+      {
+        "id": "321e7a3a-4623-4be9-ac5d-9d8fda46f146",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1832,
+        "seq": 20,
+        "time": 1789414325.82647,
+        "trusted": true
+      },
+      {
+        "id": "321e7a3a-4623-4be9-ac5d-9d8fda46f146",
+        "name": "command-return",
+        "seq": 21,
+        "time": 1789414325.826473
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidDeactivateApplicationNotification",
+        "pid": 828,
+        "seq": 22,
+        "time": 1789414363.412516
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "app-departure",
+        "seq": 23,
+        "time": 1789414363.412544
+      },
+      {
+        "attempts": 3,
+        "largestTree": 462,
+        "name": "binding-worker-return",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.04629470833333471,
+            "matches": 0,
+            "nodes": 460,
+            "reads": 920,
+            "started": 0.0012008333333142218
+          },
+          {
+            "attempt": 2,
+            "ended": 0.11287562500001513,
+            "matches": 0,
+            "nodes": 460,
+            "reads": 920,
+            "started": 0.07089691666669751
+          },
+          {
+            "attempt": 3,
+            "ended": 0.1794704583330713,
+            "matches": 1,
+            "nodes": 462,
+            "reads": 924,
+            "started": 0.13684645833336617
+          }
+        ],
+        "pollInterval": 0.02,
+        "reads": 2770,
+        "seconds": 68.7182572083334,
+        "seq": 24,
+        "time": 1789414363.412641
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 25,
+        "time": 1789414363.4126759
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 26,
+        "time": 1789414363.4284039
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "seq": 27,
+        "time": 1789414366.086509
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "seq": 28,
+        "time": 1789414366.093152
+      },
+      {
+        "name": "permission-observed",
+        "seq": 29,
+        "stage": "acquisition",
+        "time": 1789414366.093499,
+        "trusted": true
+      },
+      {
+        "generation": 3,
+        "name": "watch-installed",
+        "pid": 828,
+        "registered": 0,
+        "seq": 30,
+        "time": 1789414366.09367
+      },
+      {
+        "attempts": 1,
+        "largestTree": 462,
+        "marker": "antony.modaliser-companion.source-3e02ef04-1327-4d3b-b39e-333dce66c39c",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.04532570833362115,
+            "matches": 1,
+            "nodes": 462,
+            "reads": 924,
+            "started": 0.0005505416665982921
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "pid": 828,
+        "pollInterval": 0.02,
+        "reads": 928,
+        "seconds": 0.05661908333331667,
+        "seq": 31,
+        "time": 1789414366.15032
+      },
+      {
+        "generation": 3,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1lj2ue-o7-3z83u.sock",
+        "pid": 828,
+        "seq": 32,
+        "time": 1789414366.150342
+      },
+      {
+        "id": "41ff84a5-62ac-4ff8-8f1a-e64e58e506d4",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1832,
+        "seq": 33,
+        "time": 1789414367.77698,
+        "trusted": true
+      },
+      {
+        "id": "41ff84a5-62ac-4ff8-8f1a-e64e58e506d4",
+        "name": "command-return",
+        "seq": 34,
+        "time": 1789414367.776983
+      },
+      {
+        "id": "2a8ec7d6-25c8-4cd9-b609-9ae7562d8a01",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1832,
+        "seq": 35,
+        "time": 1789414368.7830958,
+        "trusted": true
+      },
+      {
+        "id": "2a8ec7d6-25c8-4cd9-b609-9ae7562d8a01",
+        "name": "command-return",
+        "seq": 36,
+        "time": 1789414368.783098
+      },
+      {
+        "id": "f30726ca-4a2c-438f-aad4-4bf0c28c530b",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.669852,
+              "type": 10
+            },
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 2,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414294.6699018,
+              "type": 10
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.8004088,
+              "type": 11
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414294.800425,
+              "type": 11
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.509834,
+              "type": 10
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 6,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414295.509866,
+              "type": 10
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.638438,
+              "type": 11
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414295.638462,
+              "type": 11
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.383769,
+              "type": 10
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.3837972,
+              "type": 10
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.513634,
+              "type": 11
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.513655,
+              "type": 11
+            },
+            {
+              "eventTime": 2844608899000,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 13,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414322.196402,
+              "type": 10
+            },
+            {
+              "enabled": false,
+              "listening": true,
+              "seq": 14,
+              "stage": "permission-suspended",
+              "time": 1789414322.198658,
+              "trusted": false
+            },
+            {
+              "eventTime": 2844608899000,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 15,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414322.198684,
+              "type": 10
+            },
+            {
+              "seq": 16,
+              "stage": "permission-cleaned",
+              "time": 1789414322.198699
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 17,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414322.198731,
+              "type": 4294967295
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 18,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414322.198739,
+              "type": 4294967295
+            },
+            {
+              "enabled": true,
+              "listening": true,
+              "seq": 19,
+              "stage": "permission-resumed",
+              "time": 1789414325.27641,
+              "trusted": true
+            },
+            {
+              "eventTime": 2888487377041,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 20,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414366.075849,
+              "type": 10
+            },
+            {
+              "eventTime": 2888487377041,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 21,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414366.075885,
+              "type": 10
+            },
+            {
+              "eventTime": 2888617372416,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 22,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414366.2057939,
+              "type": 11
+            },
+            {
+              "eventTime": 2888617372416,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 23,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414366.205813,
+              "type": 11
+            },
+            {
+              "eventTime": 2889326662208,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 24,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414366.915144,
+              "type": 10
+            },
+            {
+              "eventTime": 2889326662208,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 25,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414366.915182,
+              "type": 10
+            },
+            {
+              "eventTime": 2889456074750,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 26,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414367.044518,
+              "type": 11
+            },
+            {
+              "eventTime": 2889456074750,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 27,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414367.044538,
+              "type": 11
+            },
+            {
+              "eventTime": 2890306582625,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 28,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414367.8950891,
+              "type": 10
+            },
+            {
+              "eventTime": 2890306582625,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 29,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414367.895114,
+              "type": 10
+            },
+            {
+              "eventTime": 2890435812375,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 30,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414368.024282,
+              "type": 11
+            },
+            {
+              "eventTime": 2890435812375,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 31,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414368.024303,
+              "type": 11
+            }
+          ],
+          "lastSequence": 31
+        },
+        "seq": 37,
+        "time": 1789414368.925962
+      },
+      {
+        "id": "f30726ca-4a2c-438f-aad4-4bf0c28c530b",
+        "name": "command-return",
+        "seq": 38,
+        "time": 1789414368.925966
+      },
+      {
+        "axError": -25211,
+        "ended": 1789414371.779428,
+        "frontPID": 828,
+        "id": "bd5ad6fb-4452-4eae-b18a-5b3fd1673bb3",
+        "listeningAfter": true,
+        "listeningBefore": true,
+        "name": "permission-sample",
+        "process": 1832,
+        "ready": true,
+        "sameSourceWindow": false,
+        "seq": 39,
+        "started": 1789414371.777715,
+        "targetPID": 828,
+        "time": 1789414371.7794352,
+        "trustedAfter": false,
+        "trustedBefore": false,
+        "valuePresent": false
+      },
+      {
+        "id": "bd5ad6fb-4452-4eae-b18a-5b3fd1673bb3",
+        "name": "command-return",
+        "seq": 40,
+        "time": 1789414371.779439
+      },
+      {
+        "id": "174e9a29-1950-484a-9827-f4b33f0b3b9d",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.669852,
+              "type": 10
+            },
+            {
+              "eventTime": 2817082748166,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 2,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414294.6699018,
+              "type": 10
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414294.8004088,
+              "type": 11
+            },
+            {
+              "eventTime": 2817213544958,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414294.800425,
+              "type": 11
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.509834,
+              "type": 10
+            },
+            {
+              "eventTime": 2817922898916,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 6,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414295.509866,
+              "type": 10
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414295.638438,
+              "type": 11
+            },
+            {
+              "eventTime": 2818051531083,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414295.638462,
+              "type": 11
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.383769,
+              "type": 10
+            },
+            {
+              "eventTime": 2842796288750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.3837972,
+              "type": 10
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414320.513634,
+              "type": 11
+            },
+            {
+              "eventTime": 2842926184750,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414320.513655,
+              "type": 11
+            },
+            {
+              "eventTime": 2844608899000,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 13,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414322.196402,
+              "type": 10
+            },
+            {
+              "enabled": false,
+              "listening": true,
+              "seq": 14,
+              "stage": "permission-suspended",
+              "time": 1789414322.198658,
+              "trusted": false
+            },
+            {
+              "eventTime": 2844608899000,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 15,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414322.198684,
+              "type": 10
+            },
+            {
+              "seq": 16,
+              "stage": "permission-cleaned",
+              "time": 1789414322.198699
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 17,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414322.198731,
+              "type": 4294967295
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 18,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414322.198739,
+              "type": 4294967295
+            },
+            {
+              "enabled": true,
+              "listening": true,
+              "seq": 19,
+              "stage": "permission-resumed",
+              "time": 1789414325.27641,
+              "trusted": true
+            },
+            {
+              "eventTime": 2888487377041,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 20,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414366.075849,
+              "type": 10
+            },
+            {
+              "eventTime": 2888487377041,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 21,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414366.075885,
+              "type": 10
+            },
+            {
+              "eventTime": 2888617372416,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 22,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414366.2057939,
+              "type": 11
+            },
+            {
+              "eventTime": 2888617372416,
+              "flags": 8388864,
+              "keyCode": 97,
+              "seq": 23,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414366.205813,
+              "type": 11
+            },
+            {
+              "eventTime": 2889326662208,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 24,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414366.915144,
+              "type": 10
+            },
+            {
+              "eventTime": 2889326662208,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 25,
+              "stage": "dispatch-suppress",
+              "tag": 0,
+              "time": 1789414366.915182,
+              "type": 10
+            },
+            {
+              "eventTime": 2889456074750,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 26,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414367.044518,
+              "type": 11
+            },
+            {
+              "eventTime": 2889456074750,
+              "flags": 256,
+              "keyCode": 53,
+              "seq": 27,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414367.044538,
+              "type": 11
+            },
+            {
+              "eventTime": 2890306582625,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 28,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414367.8950891,
+              "type": 10
+            },
+            {
+              "eventTime": 2890306582625,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 29,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414367.895114,
+              "type": 10
+            },
+            {
+              "eventTime": 2890435812375,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 30,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414368.024282,
+              "type": 11
+            },
+            {
+              "eventTime": 2890435812375,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 31,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789414368.024303,
+              "type": 11
+            },
+            {
+              "eventTime": 2892295010250,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 32,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414369.883584,
+              "type": 10
+            },
+            {
+              "enabled": false,
+              "listening": true,
+              "seq": 33,
+              "stage": "permission-suspended",
+              "time": 1789414369.88616,
+              "trusted": false
+            },
+            {
+              "eventTime": 2892295010250,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 34,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414369.8861752,
+              "type": 10
+            },
+            {
+              "seq": 35,
+              "stage": "permission-cleaned",
+              "time": 1789414369.886189
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 36,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789414369.886229,
+              "type": 4294967295
+            },
+            {
+              "eventTime": 0,
+              "flags": 256,
+              "keyCode": 0,
+              "seq": 37,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789414369.8862371,
+              "type": 4294967295
+            }
+          ],
+          "lastSequence": 37
+        },
+        "seq": 41,
+        "time": 1789414371.927211
+      },
+      {
+        "id": "174e9a29-1950-484a-9827-f4b33f0b3b9d",
+        "name": "command-return",
+        "seq": 42,
+        "time": 1789414371.927213
+      },
+      {
+        "id": "02176b84-8ac8-4970-a278-63a5b2391673",
+        "listening": true,
+        "name": "permission-state",
+        "posting": true,
+        "process": 1832,
+        "seq": 43,
+        "time": 1789414378.526997,
+        "trusted": true
+      },
+      {
+        "id": "02176b84-8ac8-4970-a278-63a5b2391673",
+        "name": "command-return",
+        "seq": 44,
+        "time": 1789414378.526999
+      }
+    ],
+    "feedback": null,
+    "feedbackScope": "window",
+    "focus": {
+      "pid": 828,
+      "read": 0,
+      "trusted": true
+    },
+    "generation": 3,
+    "lastSequence": 44,
+    "lifetime": {
+      "armed": [],
+      "counters": {
+        "source-enable": 2,
+        "source-read": 3698
+      },
+      "events": [
+        {
+          "counters": {},
+          "name": "owner-installed",
+          "sequence": 1,
+          "stage": "owner",
+          "time": 2813.9836936250003
+        },
+        {
+          "counters": {
+            "source-enable": 1,
+            "source-read": 2770
+          },
+          "name": "object-released",
+          "sequence": 2,
+          "stage": "source-observation",
+          "time": 2885.824429166667
+        }
+      ],
+      "held": [],
+      "sequence": 2
+    },
+    "originWanted": true,
+    "permissionObservation": {
+      "stage": "acquisition",
+      "time": 1789414366.0934958,
+      "trusted": true
+    },
+    "ready": true,
+    "renderedFeedback": null,
+    "retained": 0,
+    "watching": true
+  },
+  "permissionRestored": {
+    "id": "02176b84-8ac8-4970-a278-63a5b2391673",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1832,
+    "seq": 43,
+    "time": 1789414378.526997,
+    "trusted": true
+  }
+}

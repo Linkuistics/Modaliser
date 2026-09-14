@@ -1,0 +1,64 @@
+{
+  "label": "listen-pilot",
+  "started": "2026-09-14T18:59:37.361Z",
+  "measured": "listen",
+  "accessibility": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789412377.64467,
+    "frontAfter": "com.apple.systempreferences",
+    "frontBefore": "com.apple.systempreferences",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789412377.6446471,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 925,
+    "pidBefore": 925,
+    "settingsPID": 925,
+    "started": 1789412377.6442618,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "listen": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789412377.978397,
+    "frontAfter": "com.apple.systempreferences",
+    "frontBefore": "com.apple.systempreferences",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 150,
+    "observations": [
+      {
+        "time": 1789412377.978373,
+        "value": 1
+      }
+    ],
+    "pane": "Input Monitoring",
+    "permission": "listen",
+    "pidAfter": 925,
+    "pidBefore": 925,
+    "settingsPID": 925,
+    "started": 1789412377.978104,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "callingApp": {
+    "id": "d7f3c63d-15c1-4184-ac30-7200e0ad24b0",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 1193,
+    "seq": 43,
+    "time": 1789412380.2700639,
+    "trusted": true
+  },
+  "ended": "2026-09-14T18:59:40.406Z"
+}

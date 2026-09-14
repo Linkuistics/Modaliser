@@ -1,0 +1,60 @@
+{
+  "label": "both-final-b",
+  "started": "2026-09-14T19:35:50.502Z",
+  "measured": "accessibility",
+  "accessibility": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789414552.432197,
+    "frontAfter": "com.apple.systempreferences",
+    "frontBefore": "com.apple.systempreferences",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789414552.432142,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 1972,
+    "pidBefore": 1972,
+    "settingsPID": 1972,
+    "started": 1789414552.431078,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "tcc": {
+    "publication": "/tmp/k167-consent-1a02d459-cbfd-4ee3-bef7-86963b227ae0",
+    "command": "sudo -n sqlite3 -readonly -json '/Library/Application Support/com.apple.TCC/TCC.db' \"SELECT service,client,auth_value,last_modified FROM access WHERE client='dev.antony.Modaliser' AND service IN ('kTCCServiceAccessibility','kTCCServiceListenEvent') ORDER BY service;\" > /tmp/k167-consent-1a02d459-cbfd-4ee3-bef7-86963b227ae0.next 2> /tmp/k167-consent-1a02d459-cbfd-4ee3-bef7-86963b227ae0.err && mv /tmp/k167-consent-1a02d459-cbfd-4ee3-bef7-86963b227ae0.next /tmp/k167-consent-1a02d459-cbfd-4ee3-bef7-86963b227ae0.json",
+    "started": "2026-09-14T19:35:52.337Z",
+    "ended": "2026-09-14T19:35:52.559Z",
+    "rows": [
+      {
+        "service": "kTCCServiceAccessibility",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 2,
+        "last_modified": 1789414549
+      },
+      {
+        "service": "kTCCServiceListenEvent",
+        "client": "dev.antony.Modaliser",
+        "auth_value": 2,
+        "last_modified": 1789414453
+      }
+    ]
+  },
+  "callingApp": {
+    "id": "bdabea6d-97ae-4976-abd7-290477df6c06",
+    "listening": true,
+    "name": "permission-state",
+    "posting": true,
+    "process": 2005,
+    "seq": 33,
+    "time": 1789414554.950945,
+    "trusted": true
+  },
+  "ended": "2026-09-14T19:35:54.922Z"
+}

@@ -20,8 +20,10 @@ repair source authority.
   target focus with the smallest exact experiment. Do not infer the cause from
   missing terminal bytes or treat a requested F8 as proof it ran.
 - Qualify a bounded experimental remedy or supported refusal that preserves
-  ordinary printable and arrow input during denial, without automatic restart,
-  effects from stale selections, or changes to the live-state contract.
+  ordinary printable and arrow input during settled denial, with the explicitly
+  accepted live-transition exception below. Preserve no duplication, no effects
+  from stale selections and the live-state contract; no automatic restart remedy
+  or extra permission requirement is adopted.
 - Demonstrate granted/denied/restored input and an actual painted-overlay image
   selection with a trusted keyboard effect after explicit fresh retry. Preserve
   no-origin notice departure and expiry semantics and retained-return ownership.
@@ -46,6 +48,16 @@ and settled suspension behavior, with immutable positive controls and two
 first-event counterexamples. Both returning the current event and forwarding it
 through the callback proxy lose the first q when denial is observed in that
 callback. custom-native-permission-transition-k165 owns this precise remaining
-input boundary. No original Done when above is waived; k162 remains live and
-must close before custom-native-permission-retention-k163. Source authority and
-held native work remain that later leaf's work.
+input boundary. The human explicitly accepted k167's live-transition limitation:
+input can be lost during a live permission change; observing loss suspends
+capture, discards stale modal input and cancels future authority, with a fresh
+explicit retry after restoration. This is the sole exception to loss-free input
+acceptance, not permission for duplication or stale replay, a polling deadline,
+or a bound on lost keys. See docs/adr/live-permission-changes-may-lose-input.md
+and docs/research/custom-native-permission-listen-consent.md.
+
+custom-native-permission-input-acceptance-k168 still owes settled granted/denied/
+restored input, the denial-before-suspension control under this boundary, fresh
+painted-image retry, notice lifetime and retained-return preservation. k162
+remains live and must close before custom-native-permission-retention-k163.
+Source authority and held native work remain that later leaf's work.

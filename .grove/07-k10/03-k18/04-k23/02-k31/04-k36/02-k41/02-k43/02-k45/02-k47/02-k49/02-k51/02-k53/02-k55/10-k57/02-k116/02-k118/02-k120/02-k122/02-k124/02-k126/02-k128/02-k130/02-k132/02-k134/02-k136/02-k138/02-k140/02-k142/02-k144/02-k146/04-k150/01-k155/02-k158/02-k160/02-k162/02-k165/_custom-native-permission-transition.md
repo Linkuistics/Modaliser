@@ -2,8 +2,8 @@
 
 ## Goal
 
-Resolve the first ordinary key lost when actual Accessibility denial reaches an
-active event tap before suspension, then complete k162's full input contract.
+Resolve the immediate-transition capture boundary under the human-accepted
+permission-transition limitation, then complete k162's remaining input contract.
 
 ## Context
 
@@ -23,15 +23,20 @@ faster polling and a post-switch sleep do not close this transition gap.
 ## Done when
 
 - Establish a supported capture/ordinary-input design or explicit supported
-  refusal that covers the immediate transition without losing or duplicating
-  ordinary keys, replaying stale buffered keys/selections, or automatic restart.
+  refusal under the accepted live-transition limitation: input may be lost
+  during a live permission change, but observed loss must suspend capture and
+  discard stale modal input. Preserve settled ordinary input without loss or
+  duplication, permit no duplicate delivery or stale keys/selections taking
+  effect during the transition, and require explicit retry after restoration.
+  Add no permission requirement or automatic restart remedy.
   Investigate a precise next hypothesis; avoid a broad keyboard rewrite or an
   undocumented-API assumption without evidence. Preserve real input timing.
 - If the existing default event-tap contract cannot support the requirement,
   make that design conflict explicit and resolve the permitted product behavior;
   do not re-label settled input as full availability or silently relax the parent.
-- Reconcile every original k162 Done when, including fresh actual painted image
-  keyboard retry, notice departure/expiry and retained-return ownership.
+- Reconcile every k162 Done when with that explicit transition exception,
+  including fresh actual painted image keyboard retry, notice departure/expiry
+  and retained-return ownership.
 - Use a new owned pinned guest and stop it. Freeze build and runtime inputs
   including sys before final measurements; keep nonce capture, five rejected
   oracle counterexamples, first-event controls, complete identities and verifier.
@@ -96,6 +101,22 @@ ordered dependencies, not permission to close the parent after a control passes.
 The k166 frozen comparison again loses q at the annotated active filter, while
 an annotated passive listener delivers q in a callback-first schedule. The
 passive pilot instead suspended earlier. Passive observation is not the modal
-suppression contract. Independent Input Monitoring consent is still unmeasured.
-The durable report carries the exact provenance, exclusions and post-measurement
-oracle correction. Every original completion condition above remains binding.
+suppression contract. The k167 frozen comparison also loses callback-first q
+with independent Input Monitoring consent still granted; its early-suspension
+control delivers every key but does not qualify that timing case. Its report is
+docs/research/custom-native-permission-listen-consent.md. Absent listen consent
+and explicit denial are distinct setup controls; the latter prevents the active
+tap starting after relaunch in this guest. No extra permission or private
+diagnostic API is adopted as a remedy.
+
+The human explicitly accepted k167's permission-transition limitation for k168.
+The durable decision is docs/adr/live-permission-changes-may-lose-input.md.
+Live permission changes may lose ordinary input; observing loss suspends capture,
+discards stale modal input and cancels future authority. Restoration requires a
+fresh explicit retry. No extra permission, lost-key bound, polling deadline or
+automatic restart remedy is adopted. Only loss-free transition acceptance is
+relaxed; settled input, no duplication or stale replay, fresh painted-image retry,
+notice lifetime and actual-return ownership remain required. k168 must qualify
+those conditions before k165 or k162 closes. k163 continues to own the known
+source-authority defect and held native work; capture suspension alone does not
+resolve them. The k167 evidence is frozen and its owned VM is stopped.
