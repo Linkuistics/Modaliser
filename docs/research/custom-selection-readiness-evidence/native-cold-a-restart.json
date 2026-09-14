@@ -1,0 +1,67 @@
+{
+  "started": "2026-09-14T09:45:01.348Z",
+  "previousProcesses": "2148\n2380",
+  "quitTimedOut": false,
+  "absent": true,
+  "openTimedOut": false,
+  "newProcesses": "2526",
+  "ended": "2026-09-14T09:45:09.708Z",
+  "before": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "cedc3fc5-8f58-4596-b284-593139606e08",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 2491,
+        "seq": 1,
+        "time": 1789379072.948512,
+        "trusted": true
+      },
+      {
+        "id": "cedc3fc5-8f58-4596-b284-593139606e08",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789379072.998856
+      }
+    ],
+    "feedback": null,
+    "focus": {},
+    "lastSequence": 2,
+    "originWanted": false,
+    "ready": false,
+    "retained": 0
+  },
+  "after": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "cedc3fc5-8f58-4596-b284-593139606e08",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 2511,
+        "seq": 1,
+        "time": 1789379102.661055,
+        "trusted": true
+      },
+      {
+        "id": "cedc3fc5-8f58-4596-b284-593139606e08",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789379102.712358
+      }
+    ],
+    "feedback": null,
+    "focus": {},
+    "lastSequence": 2,
+    "originWanted": false,
+    "ready": false,
+    "retained": 0
+  }
+}

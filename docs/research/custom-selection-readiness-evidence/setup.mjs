@@ -1,0 +1,23 @@
+import { run } from './drive.mjs';
+
+run('file', 'upload', '/tmp/modaliser-k141-current.tgz', '/tmp/k141-current.tgz');
+run('file', 'exec', `set -eu
+ditto -x -k /tmp/k141-modaliser.zip /Applications
+ditto -x -k /tmp/k141-vscode.zip /Applications
+mkdir -p /tmp/k141-current /tmp/k141-one /tmp/k141-two /tmp/k141-profile/User /tmp/k141-extensions /Users/admin/.config/modaliser
+tar -xzf /tmp/k141-current.tgz -C /tmp/k141-current
+rm -rf /Applications/Modaliser.app/Contents/Resources/Modaliser_Modaliser.bundle /Applications/Modaliser.app/Contents/Resources/LispKitLibraries /Applications/Modaliser.app/Contents/Resources/ModaliserCompanion
+cp -R /tmp/k141-current/Modaliser_Modaliser.bundle /tmp/k141-current/LispKitLibraries /Applications/Modaliser.app/Contents/Resources/
+cp /tmp/k141-current/Info.plist /Applications/Modaliser.app/Contents/Info.plist
+cp -R /tmp/k141-current/companion /Applications/Modaliser.app/Contents/Resources/ModaliserCompanion
+cp -R /tmp/k141-current/companion /tmp/k141-extensions/antony.modaliser-companion-dev
+touch /tmp/k141-one/alpha.txt /tmp/k141-two/beta.txt`, '--timeout', '40');
+run('file', 'upload', '/tmp/modaliser-k145-final/Modaliser', '/Applications/Modaliser.app/Contents/MacOS/Modaliser');
+run('file', 'upload', new URL('config.scm', import.meta.url).pathname, '/Users/admin/.config/modaliser/config.scm');
+run('file', 'exec', `set -eu
+chmod +x /Applications/Modaliser.app/Contents/MacOS/Modaliser
+chmod -R u+w /Applications/Modaliser.app
+codesign --force --deep --sign - /Applications/Modaliser.app
+xattr -cr /Applications/Modaliser.app
+open /Applications/Modaliser.app
+open -n "/Applications/Visual Studio Code.app" --args --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one`, '--timeout', '25');

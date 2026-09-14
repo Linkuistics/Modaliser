@@ -1,0 +1,79 @@
+{
+  "started": "2026-09-14T09:40:03.843Z",
+  "previousProcesses": "1803\n2037",
+  "quitTimedOut": false,
+  "absent": true,
+  "openTimedOut": false,
+  "newProcesses": "2148",
+  "ended": "2026-09-14T09:40:12.269Z",
+  "before": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "4d6e590c-ec73-444f-84a6-d467793d99af",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 2111,
+        "seq": 1,
+        "time": 1789378752.946326,
+        "trusted": true
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "explicit-control",
+        "seq": 2,
+        "time": 1789378752.996896
+      },
+      {
+        "id": "4d6e590c-ec73-444f-84a6-d467793d99af",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789378752.9968982
+      }
+    ],
+    "feedback": null,
+    "focus": {},
+    "lastSequence": 3,
+    "originWanted": false,
+    "ready": false,
+    "retained": 0
+  },
+  "after": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "4d6e590c-ec73-444f-84a6-d467793d99af",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 2133,
+        "seq": 1,
+        "time": 1789378805.118628,
+        "trusted": true
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "explicit-control",
+        "seq": 2,
+        "time": 1789378805.1698918
+      },
+      {
+        "id": "4d6e590c-ec73-444f-84a6-d467793d99af",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789378805.1698952
+      }
+    ],
+    "feedback": null,
+    "focus": {},
+    "lastSequence": 3,
+    "originWanted": false,
+    "ready": false,
+    "retained": 0
+  }
+}

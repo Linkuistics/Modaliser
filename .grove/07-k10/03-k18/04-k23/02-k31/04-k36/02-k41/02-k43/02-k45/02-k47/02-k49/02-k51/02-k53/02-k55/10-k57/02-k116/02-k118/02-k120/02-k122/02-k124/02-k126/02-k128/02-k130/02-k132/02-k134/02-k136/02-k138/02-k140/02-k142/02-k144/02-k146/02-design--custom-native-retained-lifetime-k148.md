@@ -1,0 +1,17 @@
+# custom-native-retained-lifetime-k148
+
+## Goal
+Complete the composed image operation's cancellation, parked-work cleanup and source lifetime through actual return.
+
+## Context
+Consume the selection-readiness result from k147 and the k139 prepared-dispatch, k137 disposal-retirement and k141 image-composition contracts. Their narrow checks do not establish full source/subscription lifetime. The k146 node retains the whole acceptance charter.
+
+## Done when
+- Exercise held navigation, preparation reads, queued and entered native focus, hook return and any helper return independently through the composed Swift/companion path. Losing opening, return or release replies and disconnect before/after dispatch must not release actual pending work or replay effects.
+- Establish native app/window departure as the first cancellation cause before transport expiry; include supersession and stale callbacks. Waiting selections own no work, and focus regain never revives a cancelled row.
+- Integrate explicit cleanup after disposal, including an observation that parks after disposal and a later request that retires it. Define the actual lifecycle trigger and bounded user feedback when the drain remains unavailable. Preserve retry on an explicit row that source readiness refuses.
+- Keep source subscriptions, callback captures and native targets/read workers until their owned calls return; prove teardown and replacement follow actual retirement. EOF, timeout and a missing marker do not establish return.
+- Retain final immutable subjects, executable counterexamples at controlled pending-call seams and a real overlay image keyboard regression. Update the current spec with earned behavior and limitations. Wider binding stays k149, acquisition/permission/product limits k150 and final reconciliation k151.
+
+## Notes
+Use the existing admission, companion activation and native observation seams. All GUI/native work belongs in a new owned pinned TestAnyware clone, stopped before retirement. Preserve predecessor evidence, the live-state ADR, browser/notebook scope, loading k32 and versioned installation k25. No host GUI/install, persistent recovery, custom waiver or production implementation planning from a partial result.

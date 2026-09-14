@@ -1,0 +1,229 @@
+{
+  "started": "2026-09-14T09:22:42.959Z",
+  "previousProcesses": "1014\n1224",
+  "quitTimedOut": false,
+  "absent": true,
+  "openTimedOut": false,
+  "newProcesses": "1290",
+  "ended": "2026-09-14T09:22:51.269Z",
+  "before": {
+    "bindingRunning": false,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 990,
+        "seq": 1,
+        "time": 1789377184.135948,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+        "seq": 2,
+        "time": 1789377313.3854809
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+        "seq": 3,
+        "time": 1789377313.3926039
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 1014,
+        "registered": 0,
+        "seq": 4,
+        "time": 1789377313.3969889
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "admission-refused",
+        "seq": 5,
+        "time": 1789377313.42999
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 6,
+        "time": 1789377313.429992,
+        "token": 2
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 7,
+        "time": 1789377313.4524531
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+        "reason": "refused(\"source-cancelled\")",
+        "seq": 8,
+        "time": 1789377313.4527059
+      },
+      {
+        "attempts": 2,
+        "largestTree": 12,
+        "name": "binding-worker-return",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.005145249999998214,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.00134741666664695
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03226091666664388,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0305414166666651
+          }
+        ],
+        "pollInterval": 0.02,
+        "reads": 50,
+        "seconds": 0.055723958333317114,
+        "seq": 9,
+        "time": 1789377313.452743
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 10,
+        "time": 1789377313.452769
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789377313.487167
+      }
+    ],
+    "focus": {
+      "pid": 1014,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 11,
+    "ready": false,
+    "retained": 0
+  },
+  "after": {
+    "bindingRunning": false,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 990,
+        "seq": 1,
+        "time": 1789377184.135948,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+        "seq": 2,
+        "time": 1789377313.3854809
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+        "seq": 3,
+        "time": 1789377313.3926039
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 1014,
+        "registered": 0,
+        "seq": 4,
+        "time": 1789377313.3969889
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "admission-refused",
+        "seq": 5,
+        "time": 1789377313.42999
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 6,
+        "time": 1789377313.429992,
+        "token": 2
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 7,
+        "time": 1789377313.4524531
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu10z50e-sx-34zjy.sock",
+        "reason": "refused(\"source-cancelled\")",
+        "seq": 8,
+        "time": 1789377313.4527059
+      },
+      {
+        "attempts": 2,
+        "largestTree": 12,
+        "name": "binding-worker-return",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.005145249999998214,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.00134741666664695
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03226091666664388,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0305414166666651
+          }
+        ],
+        "pollInterval": 0.02,
+        "reads": 50,
+        "seconds": 0.055723958333317114,
+        "seq": 9,
+        "time": 1789377313.452743
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 10,
+        "time": 1789377313.452769
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 11,
+        "time": 1789377313.487167
+      }
+    ],
+    "focus": {
+      "pid": 1014,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 11,
+    "ready": false,
+    "retained": 0
+  }
+}

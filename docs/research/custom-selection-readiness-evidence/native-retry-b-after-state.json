@@ -1,0 +1,2845 @@
+{
+  "sample": "native-retry-b-after",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "native-retry-b-after",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "D8B4C41C354314E4919DE30EABFEC7EB",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "focus.svg — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 1,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "7319636144145208158.8464328199015028975",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "D8B4C41C354314E4919DE30EABFEC7EB"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789379646681,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "IFRAME",
+                    "id": "",
+                    "classes": "webview ready",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 972,
+                    "fullHeight": 972,
+                    "fullWidth": 1920
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [
+                    {
+                      "id": "",
+                      "title": "",
+                      "src": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3/index.html?id=daa05096-726f-4491-924a-a2b5462a1b63&parentId=1&origin=ffe6c7e0-7693-4088-9584-ecc9b9390f0d&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                      "visible": "visible",
+                      "rect": {
+                        "x": 353,
+                        "y": 90,
+                        "width": 1266,
+                        "height": 553,
+                        "top": 90,
+                        "right": 1619,
+                        "bottom": 643,
+                        "left": 353
+                      }
+                    }
+                  ],
+                  "events": [
+                    {
+                      "time": 1789379645420,
+                      "type": "keydown",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": false,
+                      "target": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789379645578,
+                      "type": "keyup",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": false,
+                      "target": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "IFRAME",
+                        "id": "",
+                        "classes": "webview ready",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "target": {
+          "id": "4D001D1F4666602240F8979CB3938F19",
+          "type": "iframe",
+          "url": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3/index.html?id=daa05096-726f-4491-924a-a2b5462a1b63&parentId=1&origin=ffe6c7e0-7693-4088-9584-ecc9b9390f0d&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+          "title": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3/index.html?id=daa05096-726f-4491-924a-a2b5462a1b63&amp;parentId=1&amp;origin=ffe6c7e0-7693-4088-9584-ecc9b9390f0d&amp;swVersion=6&amp;extensionId=vscode.media-preview&amp;platform=electron&amp;vscode-resource-base-authority=vscode-resource.vscode-cdn.net&amp;parentOrigin=vscode-file%3A%2F%2Fvscode-app"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 4,
+              "origin": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3",
+              "name": "",
+              "uniqueId": "-774775777510317977.26366182508315031",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "441353B5AAE4A22E463E1FEBA0C288E6"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789379646686,
+                  "url": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3/index.html?id=daa05096-726f-4491-924a-a2b5462a1b63&parentId=1&origin=ffe6c7e0-7693-4088-9584-ecc9b9390f0d&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 513,
+                    "width": 1266,
+                    "height": 553,
+                    "fullHeight": 2400,
+                    "fullWidth": 1251
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 400,
+                    "height": 2400,
+                    "zoom": "1",
+                    "rect": {
+                      "x": 425.5,
+                      "y": -513,
+                      "width": 400,
+                      "height": 2400,
+                      "top": -513,
+                      "right": 825.5,
+                      "bottom": 1887,
+                      "left": 425.5
+                    }
+                  },
+                  "frames": [],
+                  "events": [
+                    {
+                      "time": 1789379645420,
+                      "type": "keydown",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": true,
+                      "target": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789379645577,
+                      "type": "keyup",
+                      "key": " ",
+                      "code": "Space",
+                      "trusted": true,
+                      "target": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "focused": true,
+                      "active": {
+                        "tag": "BODY",
+                        "id": "",
+                        "classes": "container image scale-to-fit vscode-dark ready zoom-in",
+                        "role": "document",
+                        "tabIndex": -1
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "context": {
+              "id": 3,
+              "origin": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3",
+              "name": "",
+              "uniqueId": "-5335527044407058569.3226011861153412274",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "4D001D1F4666602240F8979CB3938F19"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789379646686,
+                  "url": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3/index.html?id=daa05096-726f-4491-924a-a2b5462a1b63&parentId=1&origin=ffe6c7e0-7693-4088-9584-ecc9b9390f0d&swVersion=6&extensionId=vscode.media-preview&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "IFRAME",
+                    "id": "active-frame",
+                    "classes": "",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "",
+                    "role": "document",
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1266,
+                    "height": 553,
+                    "fullHeight": 553,
+                    "fullWidth": 1266
+                  },
+                  "image": null,
+                  "frames": [
+                    {
+                      "id": "active-frame",
+                      "title": "focus.svg",
+                      "src": "vscode-webview://16hfh5cod87dajrspsuqm4e2tcpljs36u3uh898g669hnlcag6p3/fake.html?id=daa05096-726f-4491-924a-a2b5462a1b63",
+                      "visible": "visible",
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 1266,
+                        "height": 553,
+                        "top": 0,
+                        "right": 1266,
+                        "bottom": 553,
+                        "left": 0
+                      }
+                    }
+                  ],
+                  "events": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789377311538,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789377311640,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789377311744,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789377311851,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789377311955,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789377312060,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789377312164,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789377312268,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789377312372,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789377312478,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789377312584,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789377312689,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789377312795,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789377312901,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789377312971,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378002250,\"hex\":\"43\",\"text\":\"C\"}\n{\"time\":1789378002353,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378002459,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378002561,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378002668,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378002772,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378002875,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378002980,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378003088,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378003191,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378003297,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378003402,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378003508,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378003611,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378003717,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378003823,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378003925,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378004011,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378192330,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378192433,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378192537,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378192643,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378192750,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378192852,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378192958,\"hex\":\"48\",\"text\":\"H\"}\n{\"time\":1789378193067,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378193172,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378193274,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378193380,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378193485,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378193587,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378193691,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378194752,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378543940,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378544046,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378544149,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789378544255,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378544361,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378544466,\"hex\":\"57\",\"text\":\"W\"}\n{\"time\":1789378544570,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378544675,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378544780,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378544886,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378544990,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378545094,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378545200,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378545306,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378545412,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378545495,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378856656,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378856762,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378856865,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378856973,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378857079,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378857182,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378857288,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378857394,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378857499,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378857603,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378857709,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378857811,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378857918,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378857993,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378862261,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378862367,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378862473,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378862577,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378862683,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378862784,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378862890,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378862995,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378863099,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378863205,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378863310,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378863415,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378863520,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378863624,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378863729,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378863834,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378863938,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378864043,\"hex\":\"55\",\"text\":\"U\"}\n{\"time\":1789378864146,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789378864251,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378864360,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378864426,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378864865,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378864969,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378865072,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378865177,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378865281,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378865386,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378865494,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378865595,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378865699,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378865804,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378865910,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378866011,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378866118,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378866222,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378866327,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378866429,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378866532,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378866636,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378866743,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378866810,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378872707,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378872813,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378872917,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378873024,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378873128,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378873233,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378873337,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378873443,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378873547,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378873657,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378873762,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378873866,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378873973,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378875036,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379185129,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379185233,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379185336,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379185442,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379185545,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379185653,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379185755,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379185862,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379185965,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379186071,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379186174,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789379186280,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379186386,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379186493,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379186569,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379187891,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379187996,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379188103,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379188206,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379188311,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379188415,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379188520,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379188624,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379188728,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379188832,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379188937,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789379189041,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379189146,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379189250,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379189360,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379189466,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379189579,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379189689,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789379189790,\"hex\":\"55\",\"text\":\"U\"}\n{\"time\":1789379189904,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789379190004,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379190115,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789379190204,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379190630,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379190736,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379190840,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379190945,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379191047,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379191151,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379191255,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379191361,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379191466,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379191571,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379191678,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789379191781,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379191886,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379191991,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379192095,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379192203,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379192304,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379192410,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379192516,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789379192621,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379192687,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379212450,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379212558,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379212665,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379212771,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379212874,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379212979,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379213084,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379213191,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379213295,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379213400,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379213508,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379213613,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379213718,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379213822,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379214900,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379586239,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379586343,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379586451,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379586556,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379586661,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379586765,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379586869,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379586975,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379587079,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379587182,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379587287,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789379587393,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379587499,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379587603,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789379587665,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379589016,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379589122,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379589227,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379589332,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379589436,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379589540,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379589645,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379589751,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379589854,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379589961,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379590067,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789379590171,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379590275,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379590382,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789379590485,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379590589,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379590693,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379590799,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789379590902,\"hex\":\"55\",\"text\":\"U\"}\n{\"time\":1789379591005,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789379591109,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379591217,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789379591282,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379591732,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379591836,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379591938,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379592043,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379592149,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379592250,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379592356,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379592462,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379592569,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379592673,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379592778,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789379592882,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379592985,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379593091,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789379593196,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379593302,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379593406,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379593511,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379593616,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789379593720,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379593781,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789379638505,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789379638608,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789379638711,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379638817,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789379638921,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789379639024,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379639130,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379639234,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379639341,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789379639448,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789379639553,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789379639657,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789379639762,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789379639867,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789379640930,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n",
+  "tabs": {
+    "time": 1789379643849,
+    "version": "1.137.0",
+    "focused": true,
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": true,
+            "viewType": "imagePreview.previewEditor",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": false,
+            "viewType": null,
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377292654,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377292718,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377311173,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377311174,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377967454,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377967459,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378001880,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378001882,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378191102,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378191111,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378463172,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378463177,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378543873,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378543875,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378826434,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378826437,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378856284,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378856285,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378871479,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378871481,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379159960,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379159963,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379184762,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379184764,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379211221,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379211224,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379470736,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379470739,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379585870,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379585871,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379637274,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789379637278,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/private/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "launcherTimedOut": false
+  },
+  "host": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+    "command": "cedc3fc5-8f58-4596-b284-593139606e08",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 2511,
+        "seq": 1,
+        "time": 1789379102.661055,
+        "trusted": true
+      },
+      {
+        "id": "cedc3fc5-8f58-4596-b284-593139606e08",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789379102.712358
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "seq": 3,
+        "time": 1789379186.987903
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "seq": 4,
+        "time": 1789379187.014363
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 2526,
+        "registered": 0,
+        "seq": 5,
+        "time": 1789379187.0188
+      },
+      {
+        "name": "refused-unavailable",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "preparing": true,
+        "seq": 6,
+        "time": 1789379187.032072,
+        "token": 2
+      },
+      {
+        "name": "feedback-shown",
+        "renderer": "native-text",
+        "seq": 7,
+        "state": "preparing",
+        "time": 1789379187.072376,
+        "title": "Editor selection is preparing"
+      },
+      {
+        "attempts": 80,
+        "largestTree": 455,
+        "marker": "antony.modaliser-companion.source-2d9396d7-d11f-4eda-8fed-19afd7156efc",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.006780499999877065,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0010165416665586235
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03323649999992995,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.03206604166689431
+          },
+          {
+            "attempt": 3,
+            "ended": 0.0597635833332788,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.05851791666691497
+          },
+          {
+            "attempt": 4,
+            "ended": 0.08669166666686579,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.08506820833326856
+          },
+          {
+            "attempt": 5,
+            "ended": 0.11398637499996767,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.11299266666674157
+          },
+          {
+            "attempt": 6,
+            "ended": 0.1382275833334461,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.134147750000011
+          },
+          {
+            "attempt": 7,
+            "ended": 0.1603197916665522,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.15900862499984214
+          },
+          {
+            "attempt": 8,
+            "ended": 0.18679058333327703,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.18563787499988393
+          },
+          {
+            "attempt": 9,
+            "ended": 0.21187125000005835,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2105902916669038
+          },
+          {
+            "attempt": 10,
+            "ended": 0.23504224999987855,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2333153750000747
+          },
+          {
+            "attempt": 11,
+            "ended": 0.2606774166665673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.25916716666688444
+          },
+          {
+            "attempt": 12,
+            "ended": 0.2871597500002281,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2858752083334366
+          },
+          {
+            "attempt": 13,
+            "ended": 0.31076737500006857,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3093673333332845
+          },
+          {
+            "attempt": 14,
+            "ended": 0.3376078750002307,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.33622795833343844
+          },
+          {
+            "attempt": 15,
+            "ended": 0.3607997083331611,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3592631666665511
+          },
+          {
+            "attempt": 16,
+            "ended": 0.38734658333351035,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.38614195833315534
+          },
+          {
+            "attempt": 17,
+            "ended": 0.4104093333335186,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4089901249999457
+          },
+          {
+            "attempt": 18,
+            "ended": 0.43589716666656386,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4343658333332314
+          },
+          {
+            "attempt": 19,
+            "ended": 0.46239550000018426,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4612305416667368
+          },
+          {
+            "attempt": 20,
+            "ended": 0.4877805833334605,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4865802916665416
+          },
+          {
+            "attempt": 21,
+            "ended": 0.51197083333318,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.510837249999895
+          },
+          {
+            "attempt": 22,
+            "ended": 0.5355169166668929,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5341459583332835
+          },
+          {
+            "attempt": 23,
+            "ended": 0.56041895833323,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5589952916666334
+          },
+          {
+            "attempt": 24,
+            "ended": 0.5867192916666681,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5854346666665151
+          },
+          {
+            "attempt": 25,
+            "ended": 0.6140452083332093,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.612899541666593
+          },
+          {
+            "attempt": 26,
+            "ended": 0.6387300833334848,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.637608583333531
+          },
+          {
+            "attempt": 27,
+            "ended": 0.6676131250001163,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6664542916669234
+          },
+          {
+            "attempt": 28,
+            "ended": 0.6936565000000883,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6922673750000286
+          },
+          {
+            "attempt": 29,
+            "ended": 0.7201798750002126,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7189905416666988
+          },
+          {
+            "attempt": 30,
+            "ended": 0.7437914583333622,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7423115000001417
+          },
+          {
+            "attempt": 31,
+            "ended": 0.7709912083332711,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7692606250002427
+          },
+          {
+            "attempt": 32,
+            "ended": 0.7976351666666233,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7963510416666395
+          },
+          {
+            "attempt": 33,
+            "ended": 0.8243899583335406,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8233349166666812
+          },
+          {
+            "attempt": 34,
+            "ended": 0.8513354166666431,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8500971250000475
+          },
+          {
+            "attempt": 35,
+            "ended": 0.8776170000001002,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8765302083334063
+          },
+          {
+            "attempt": 36,
+            "ended": 0.9047442500000216,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9031527083334367
+          },
+          {
+            "attempt": 37,
+            "ended": 0.9272761666666156,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9259098333332076
+          },
+          {
+            "attempt": 38,
+            "ended": 0.9540179999999054,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9527091666668639
+          },
+          {
+            "attempt": 39,
+            "ended": 0.9807139166669003,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9795816666664905
+          },
+          {
+            "attempt": 40,
+            "ended": 1.0035827500000778,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.00230108333335
+          },
+          {
+            "attempt": 41,
+            "ended": 1.0270928750001076,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0255289166666444
+          },
+          {
+            "attempt": 42,
+            "ended": 1.0542690416668847,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0531756666669025
+          },
+          {
+            "attempt": 43,
+            "ended": 1.0766213333331507,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0755366666667214
+          },
+          {
+            "attempt": 44,
+            "ended": 1.1033846666668978,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1018827500001862
+          },
+          {
+            "attempt": 45,
+            "ended": 1.1281847916666266,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1269530833333192
+          },
+          {
+            "attempt": 46,
+            "ended": 1.1547337083334241,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.153612874999908
+          },
+          {
+            "attempt": 47,
+            "ended": 1.176539000000048,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1753499166666188
+          },
+          {
+            "attempt": 48,
+            "ended": 1.201780291666637,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2003454166665506
+          },
+          {
+            "attempt": 49,
+            "ended": 1.2288924583335756,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2276828750000277
+          },
+          {
+            "attempt": 50,
+            "ended": 1.255240541666808,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2542476666667426
+          },
+          {
+            "attempt": 51,
+            "ended": 1.277127291666602,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2760265416668517
+          },
+          {
+            "attempt": 52,
+            "ended": 1.3016458749998492,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3003757083333767
+          },
+          {
+            "attempt": 53,
+            "ended": 1.3283474166664746,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3267197083332576
+          },
+          {
+            "attempt": 54,
+            "ended": 1.3627887500001634,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3520072083333616
+          },
+          {
+            "attempt": 55,
+            "ended": 1.3927031666667062,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.391302541666846
+          },
+          {
+            "attempt": 56,
+            "ended": 1.4210333750002064,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4194492916667514
+          },
+          {
+            "attempt": 57,
+            "ended": 1.4442517500001486,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.442928750000192
+          },
+          {
+            "attempt": 58,
+            "ended": 1.4710934166669176,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4699337083334285
+          },
+          {
+            "attempt": 59,
+            "ended": 1.4949084583331569,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4937135416666933
+          },
+          {
+            "attempt": 60,
+            "ended": 1.519278000000213,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5181131250001272
+          },
+          {
+            "attempt": 61,
+            "ended": 1.5443489583335577,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5428474166665183
+          },
+          {
+            "attempt": 62,
+            "ended": 1.5694989166668165,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5682093333334706
+          },
+          {
+            "attempt": 63,
+            "ended": 1.5932975000000624,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5922021666665387
+          },
+          {
+            "attempt": 64,
+            "ended": 1.6182705416667886,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6167985000001863
+          },
+          {
+            "attempt": 65,
+            "ended": 1.643359374999818,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6422596249999515
+          },
+          {
+            "attempt": 66,
+            "ended": 1.666746458333364,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6656105000001844
+          },
+          {
+            "attempt": 67,
+            "ended": 1.692873208333367,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6918606250001176
+          },
+          {
+            "attempt": 68,
+            "ended": 1.719410708333271,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7182006666666894
+          },
+          {
+            "attempt": 69,
+            "ended": 1.7443338749999384,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7428189583333733
+          },
+          {
+            "attempt": 70,
+            "ended": 1.769840916666908,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.768629041666827
+          },
+          {
+            "attempt": 71,
+            "ended": 1.7968790416666707,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7956366666667236
+          },
+          {
+            "attempt": 72,
+            "ended": 1.8229895833333103,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8219410416668325
+          },
+          {
+            "attempt": 73,
+            "ended": 1.8497804583334982,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.848358083333551
+          },
+          {
+            "attempt": 74,
+            "ended": 1.876189458333556,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8749521250001635
+          },
+          {
+            "attempt": 75,
+            "ended": 1.9043877083331608,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9031816249998883
+          },
+          {
+            "attempt": 76,
+            "ended": 1.9281146250000347,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9265051249999487
+          },
+          {
+            "attempt": 77,
+            "ended": 1.9547272499999053,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9535570833331803
+          },
+          {
+            "attempt": 78,
+            "ended": 1.976708208333548,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9756142916667159
+          },
+          {
+            "attempt": 79,
+            "ended": 2.00410358333329,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 2.0028716666665787
+          },
+          {
+            "attempt": 80,
+            "ended": 2.0729429166667614,
+            "matches": 1,
+            "nodes": 455,
+            "reads": 910,
+            "started": 2.0295655833333512
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "pid": 2526,
+        "pollInterval": 0.02,
+        "reads": 3037,
+        "seconds": 2.0852387499999168,
+        "seq": 8,
+        "time": 1789379189.104137
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "pid": 2526,
+        "seq": 9,
+        "time": 1789379189.104173
+      },
+      {
+        "name": "feedback-shown",
+        "renderer": "native-text",
+        "seq": 10,
+        "state": "ready",
+        "time": 1789379189.117663,
+        "title": "Editor selection is ready"
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "seq": 11,
+        "time": 1789379216.713838
+      },
+      {
+        "name": "feedback-cleared",
+        "seq": 12,
+        "time": 1789379216.71946
+      },
+      {
+        "name": "admitted",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "seq": 13,
+        "time": 1789379217.926265,
+        "token": 2
+      },
+      {
+        "name": "connect",
+        "seq": 14,
+        "time": 1789379217.926765,
+        "token": 2
+      },
+      {
+        "name": "preparation-enter",
+        "seq": 15,
+        "time": 1789379217.957207,
+        "token": 2
+      },
+      {
+        "beforeFocus": true,
+        "key": "8ffd7ba2-1a13-4383-9079-d8137e1b00e3",
+        "name": "image-observed",
+        "outcome": "prepared",
+        "seq": 16,
+        "time": 1789379218.500698,
+        "token": 2
+      },
+      {
+        "attempts": [
+          {
+            "elapsedMs": 172.9753750000782,
+            "reads": 861,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 326.6362500003197,
+            "reads": 2338,
+            "result": "linked image web area: 0"
+          },
+          {
+            "elapsedMs": 414.75512500028344,
+            "reads": 3835,
+            "result": "resolved"
+          }
+        ],
+        "key": "8ffd7ba2-1a13-4383-9079-d8137e1b00e3",
+        "name": "image-observed",
+        "nodes": 447,
+        "outcome": "prepared",
+        "pid": 2526,
+        "reads": 5334,
+        "seconds": 0.48765562500011583,
+        "seq": 17,
+        "time": 1789379218.5007029,
+        "token": 2
+      },
+      {
+        "name": "preparation-return",
+        "seq": 18,
+        "time": 1789379218.500721,
+        "token": 2
+      },
+      {
+        "name": "native-enter",
+        "seq": 19,
+        "time": 1789379218.500723,
+        "token": 2
+      },
+      {
+        "name": "native-return",
+        "seq": 20,
+        "time": 1789379218.500799,
+        "token": 2
+      },
+      {
+        "name": "native-returned",
+        "seq": 21,
+        "time": 1789379218.501027,
+        "token": 2
+      },
+      {
+        "name": "peer-retired",
+        "seq": 22,
+        "time": 1789379218.51298,
+        "token": 2
+      },
+      {
+        "name": "native-wait",
+        "seq": 23,
+        "time": 1789379218.5129828,
+        "token": 2
+      },
+      {
+        "name": "result-returned",
+        "seq": 24,
+        "time": 1789379218.513054,
+        "token": 2
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 25,
+        "time": 1789379320.954566
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1249fa-1za-7o3ga.sock",
+        "reason": "transport",
+        "seq": 26,
+        "time": 1789379320.954646
+      },
+      {
+        "attempts": 80,
+        "largestTree": 455,
+        "name": "binding-worker-return",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.006780499999877065,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0010165416665586235
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03323649999992995,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.03206604166689431
+          },
+          {
+            "attempt": 3,
+            "ended": 0.0597635833332788,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.05851791666691497
+          },
+          {
+            "attempt": 4,
+            "ended": 0.08669166666686579,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.08506820833326856
+          },
+          {
+            "attempt": 5,
+            "ended": 0.11398637499996767,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.11299266666674157
+          },
+          {
+            "attempt": 6,
+            "ended": 0.1382275833334461,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.134147750000011
+          },
+          {
+            "attempt": 7,
+            "ended": 0.1603197916665522,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.15900862499984214
+          },
+          {
+            "attempt": 8,
+            "ended": 0.18679058333327703,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.18563787499988393
+          },
+          {
+            "attempt": 9,
+            "ended": 0.21187125000005835,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2105902916669038
+          },
+          {
+            "attempt": 10,
+            "ended": 0.23504224999987855,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2333153750000747
+          },
+          {
+            "attempt": 11,
+            "ended": 0.2606774166665673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.25916716666688444
+          },
+          {
+            "attempt": 12,
+            "ended": 0.2871597500002281,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2858752083334366
+          },
+          {
+            "attempt": 13,
+            "ended": 0.31076737500006857,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3093673333332845
+          },
+          {
+            "attempt": 14,
+            "ended": 0.3376078750002307,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.33622795833343844
+          },
+          {
+            "attempt": 15,
+            "ended": 0.3607997083331611,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3592631666665511
+          },
+          {
+            "attempt": 16,
+            "ended": 0.38734658333351035,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.38614195833315534
+          },
+          {
+            "attempt": 17,
+            "ended": 0.4104093333335186,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4089901249999457
+          },
+          {
+            "attempt": 18,
+            "ended": 0.43589716666656386,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4343658333332314
+          },
+          {
+            "attempt": 19,
+            "ended": 0.46239550000018426,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4612305416667368
+          },
+          {
+            "attempt": 20,
+            "ended": 0.4877805833334605,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4865802916665416
+          },
+          {
+            "attempt": 21,
+            "ended": 0.51197083333318,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.510837249999895
+          },
+          {
+            "attempt": 22,
+            "ended": 0.5355169166668929,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5341459583332835
+          },
+          {
+            "attempt": 23,
+            "ended": 0.56041895833323,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5589952916666334
+          },
+          {
+            "attempt": 24,
+            "ended": 0.5867192916666681,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5854346666665151
+          },
+          {
+            "attempt": 25,
+            "ended": 0.6140452083332093,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.612899541666593
+          },
+          {
+            "attempt": 26,
+            "ended": 0.6387300833334848,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.637608583333531
+          },
+          {
+            "attempt": 27,
+            "ended": 0.6676131250001163,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6664542916669234
+          },
+          {
+            "attempt": 28,
+            "ended": 0.6936565000000883,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6922673750000286
+          },
+          {
+            "attempt": 29,
+            "ended": 0.7201798750002126,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7189905416666988
+          },
+          {
+            "attempt": 30,
+            "ended": 0.7437914583333622,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7423115000001417
+          },
+          {
+            "attempt": 31,
+            "ended": 0.7709912083332711,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7692606250002427
+          },
+          {
+            "attempt": 32,
+            "ended": 0.7976351666666233,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7963510416666395
+          },
+          {
+            "attempt": 33,
+            "ended": 0.8243899583335406,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8233349166666812
+          },
+          {
+            "attempt": 34,
+            "ended": 0.8513354166666431,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8500971250000475
+          },
+          {
+            "attempt": 35,
+            "ended": 0.8776170000001002,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8765302083334063
+          },
+          {
+            "attempt": 36,
+            "ended": 0.9047442500000216,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9031527083334367
+          },
+          {
+            "attempt": 37,
+            "ended": 0.9272761666666156,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9259098333332076
+          },
+          {
+            "attempt": 38,
+            "ended": 0.9540179999999054,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9527091666668639
+          },
+          {
+            "attempt": 39,
+            "ended": 0.9807139166669003,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9795816666664905
+          },
+          {
+            "attempt": 40,
+            "ended": 1.0035827500000778,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.00230108333335
+          },
+          {
+            "attempt": 41,
+            "ended": 1.0270928750001076,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0255289166666444
+          },
+          {
+            "attempt": 42,
+            "ended": 1.0542690416668847,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0531756666669025
+          },
+          {
+            "attempt": 43,
+            "ended": 1.0766213333331507,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0755366666667214
+          },
+          {
+            "attempt": 44,
+            "ended": 1.1033846666668978,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1018827500001862
+          },
+          {
+            "attempt": 45,
+            "ended": 1.1281847916666266,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1269530833333192
+          },
+          {
+            "attempt": 46,
+            "ended": 1.1547337083334241,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.153612874999908
+          },
+          {
+            "attempt": 47,
+            "ended": 1.176539000000048,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1753499166666188
+          },
+          {
+            "attempt": 48,
+            "ended": 1.201780291666637,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2003454166665506
+          },
+          {
+            "attempt": 49,
+            "ended": 1.2288924583335756,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2276828750000277
+          },
+          {
+            "attempt": 50,
+            "ended": 1.255240541666808,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2542476666667426
+          },
+          {
+            "attempt": 51,
+            "ended": 1.277127291666602,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2760265416668517
+          },
+          {
+            "attempt": 52,
+            "ended": 1.3016458749998492,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3003757083333767
+          },
+          {
+            "attempt": 53,
+            "ended": 1.3283474166664746,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3267197083332576
+          },
+          {
+            "attempt": 54,
+            "ended": 1.3627887500001634,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3520072083333616
+          },
+          {
+            "attempt": 55,
+            "ended": 1.3927031666667062,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.391302541666846
+          },
+          {
+            "attempt": 56,
+            "ended": 1.4210333750002064,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4194492916667514
+          },
+          {
+            "attempt": 57,
+            "ended": 1.4442517500001486,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.442928750000192
+          },
+          {
+            "attempt": 58,
+            "ended": 1.4710934166669176,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4699337083334285
+          },
+          {
+            "attempt": 59,
+            "ended": 1.4949084583331569,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4937135416666933
+          },
+          {
+            "attempt": 60,
+            "ended": 1.519278000000213,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5181131250001272
+          },
+          {
+            "attempt": 61,
+            "ended": 1.5443489583335577,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5428474166665183
+          },
+          {
+            "attempt": 62,
+            "ended": 1.5694989166668165,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5682093333334706
+          },
+          {
+            "attempt": 63,
+            "ended": 1.5932975000000624,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5922021666665387
+          },
+          {
+            "attempt": 64,
+            "ended": 1.6182705416667886,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6167985000001863
+          },
+          {
+            "attempt": 65,
+            "ended": 1.643359374999818,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6422596249999515
+          },
+          {
+            "attempt": 66,
+            "ended": 1.666746458333364,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6656105000001844
+          },
+          {
+            "attempt": 67,
+            "ended": 1.692873208333367,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6918606250001176
+          },
+          {
+            "attempt": 68,
+            "ended": 1.719410708333271,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7182006666666894
+          },
+          {
+            "attempt": 69,
+            "ended": 1.7443338749999384,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7428189583333733
+          },
+          {
+            "attempt": 70,
+            "ended": 1.769840916666908,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.768629041666827
+          },
+          {
+            "attempt": 71,
+            "ended": 1.7968790416666707,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7956366666667236
+          },
+          {
+            "attempt": 72,
+            "ended": 1.8229895833333103,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8219410416668325
+          },
+          {
+            "attempt": 73,
+            "ended": 1.8497804583334982,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.848358083333551
+          },
+          {
+            "attempt": 74,
+            "ended": 1.876189458333556,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8749521250001635
+          },
+          {
+            "attempt": 75,
+            "ended": 1.9043877083331608,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9031816249998883
+          },
+          {
+            "attempt": 76,
+            "ended": 1.9281146250000347,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9265051249999487
+          },
+          {
+            "attempt": 77,
+            "ended": 1.9547272499999053,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9535570833331803
+          },
+          {
+            "attempt": 78,
+            "ended": 1.976708208333548,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9756142916667159
+          },
+          {
+            "attempt": 79,
+            "ended": 2.00410358333329,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 2.0028716666665787
+          },
+          {
+            "attempt": 80,
+            "ended": 2.0729429166667614,
+            "matches": 1,
+            "nodes": 455,
+            "reads": 910,
+            "started": 2.0295655833333512
+          }
+        ],
+        "pollInterval": 0.02,
+        "reads": 3037,
+        "seconds": 133.9318194166667,
+        "seq": 27,
+        "time": 1789379320.954665
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 28,
+        "time": 1789379320.954719
+      },
+      {
+        "name": "app-departure",
+        "notification": "NSWorkspaceDidTerminateApplicationNotification",
+        "pid": 2526,
+        "seq": 29,
+        "time": 1789379321.0978808
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "app-departure",
+        "seq": 30,
+        "time": 1789379321.097894
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 31,
+        "time": 1789379321.119029
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "different-preparation",
+        "seq": 32,
+        "time": 1789379588.1068401
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+        "seq": 33,
+        "time": 1789379588.106842
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+        "seq": 34,
+        "time": 1789379588.127445
+      },
+      {
+        "generation": 3,
+        "name": "watch-installed",
+        "pid": 2845,
+        "registered": 0,
+        "seq": 35,
+        "time": 1789379588.130681
+      },
+      {
+        "name": "refused-unavailable",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+        "preparing": true,
+        "seq": 36,
+        "time": 1789379588.14872,
+        "token": 2
+      },
+      {
+        "name": "feedback-shown",
+        "renderer": "native-text",
+        "seq": 37,
+        "state": "preparing",
+        "time": 1789379588.1783462,
+        "title": "Editor selection is preparing"
+      },
+      {
+        "attempts": 80,
+        "largestTree": 455,
+        "marker": "antony.modaliser-companion.source-b59d72c3-7414-4f73-938f-a544649567ef",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.005596541666818666,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0007212083332888142
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03234683333312205,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.031202791666601115
+          },
+          {
+            "attempt": 3,
+            "ended": 0.05589000000009037,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.054565124999953696
+          },
+          {
+            "attempt": 4,
+            "ended": 0.07789937500001543,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.07674320833348247
+          },
+          {
+            "attempt": 5,
+            "ended": 0.10630541666660065,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.1032815833332279
+          },
+          {
+            "attempt": 6,
+            "ended": 0.13316050000003088,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.13148591666686116
+          },
+          {
+            "attempt": 7,
+            "ended": 0.16049141666644573,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.15866550000009738
+          },
+          {
+            "attempt": 8,
+            "ended": 0.18716441666674655,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.18597708333345508
+          },
+          {
+            "attempt": 9,
+            "ended": 0.21421937500008426,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.21307870833334164
+          },
+          {
+            "attempt": 10,
+            "ended": 0.23837666666668156,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.23721962499985239
+          },
+          {
+            "attempt": 11,
+            "ended": 0.2620174583335029,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2606877083330801
+          },
+          {
+            "attempt": 12,
+            "ended": 0.28926195833309976,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2878288333331511
+          },
+          {
+            "attempt": 13,
+            "ended": 0.31715445833333433,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3156242083332472
+          },
+          {
+            "attempt": 14,
+            "ended": 0.34407566666641287,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.34229529166668726
+          },
+          {
+            "attempt": 15,
+            "ended": 0.36659558333349196,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3648571250000714
+          },
+          {
+            "attempt": 16,
+            "ended": 0.3887753750000229,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.38696829166656244
+          },
+          {
+            "attempt": 17,
+            "ended": 0.4119087499998386,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4102272916666152
+          },
+          {
+            "attempt": 18,
+            "ended": 0.4379841250001846,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4364740000000893
+          },
+          {
+            "attempt": 19,
+            "ended": 0.4625527499997588,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.460822666666445
+          },
+          {
+            "attempt": 20,
+            "ended": 0.4900113333333138,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.48843299999998635
+          },
+          {
+            "attempt": 21,
+            "ended": 0.5193795000000136,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5174954166668613
+          },
+          {
+            "attempt": 22,
+            "ended": 0.5466049583333188,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5447300833334339
+          },
+          {
+            "attempt": 23,
+            "ended": 0.5733024583332735,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5719370416668426
+          },
+          {
+            "attempt": 24,
+            "ended": 0.5997234999999819,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5986365833332457
+          },
+          {
+            "attempt": 25,
+            "ended": 0.6218712916665936,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6205707916665233
+          },
+          {
+            "attempt": 26,
+            "ended": 0.6488638750001883,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6472906666667768
+          },
+          {
+            "attempt": 27,
+            "ended": 0.6717922083334997,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6700196666665761
+          },
+          {
+            "attempt": 28,
+            "ended": 0.6940887083333109,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6924802499997895
+          },
+          {
+            "attempt": 29,
+            "ended": 0.7208599166665408,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7188825416665168
+          },
+          {
+            "attempt": 30,
+            "ended": 0.7479366666666465,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7461431666665703
+          },
+          {
+            "attempt": 31,
+            "ended": 0.7760128750001059,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7741441250000207
+          },
+          {
+            "attempt": 32,
+            "ended": 0.8026297916667318,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8013792500000818
+          },
+          {
+            "attempt": 33,
+            "ended": 0.8260841666665328,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.824595749999844
+          },
+          {
+            "attempt": 34,
+            "ended": 0.8479241250001905,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8466967499998646
+          },
+          {
+            "attempt": 35,
+            "ended": 0.8747637083333757,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.873661541666479
+          },
+          {
+            "attempt": 36,
+            "ended": 0.9015770000000884,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9005184166667277
+          },
+          {
+            "attempt": 37,
+            "ended": 0.9282419583332739,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9267521249998936
+          },
+          {
+            "attempt": 38,
+            "ended": 0.9548488750001525,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9537297500000932
+          },
+          {
+            "attempt": 39,
+            "ended": 0.9776642500000889,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9763128333333952
+          },
+          {
+            "attempt": 40,
+            "ended": 0.999509124999804,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9983799583333166
+          },
+          {
+            "attempt": 41,
+            "ended": 1.0273119583334847,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0259912916667417
+          },
+          {
+            "attempt": 42,
+            "ended": 1.0546125833334372,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0534207499999866
+          },
+          {
+            "attempt": 43,
+            "ended": 1.0790067916664157,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0779117916667929
+          },
+          {
+            "attempt": 44,
+            "ended": 1.105286041666659,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.104259541666579
+          },
+          {
+            "attempt": 45,
+            "ended": 1.1283119583331427,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1266704166664567
+          },
+          {
+            "attempt": 46,
+            "ended": 1.1544199999998455,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1534336666668423
+          },
+          {
+            "attempt": 47,
+            "ended": 1.179888208333523,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1786925416668055
+          },
+          {
+            "attempt": 48,
+            "ended": 1.2028280833333156,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2007262500001161
+          },
+          {
+            "attempt": 49,
+            "ended": 1.2273556249997455,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2256530833333272
+          },
+          {
+            "attempt": 50,
+            "ended": 1.253786666666656,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2526030833332698
+          },
+          {
+            "attempt": 51,
+            "ended": 1.2771619166665005,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2759485416668213
+          },
+          {
+            "attempt": 52,
+            "ended": 1.3013357083332266,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3002645416668202
+          },
+          {
+            "attempt": 53,
+            "ended": 1.3282205416667239,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3265040000001136
+          },
+          {
+            "attempt": 54,
+            "ended": 1.3558440833335226,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.354659041666764
+          },
+          {
+            "attempt": 55,
+            "ended": 1.3822457500000382,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3810331250001582
+          },
+          {
+            "attempt": 56,
+            "ended": 1.4106097083331406,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.407470958333306
+          },
+          {
+            "attempt": 57,
+            "ended": 1.4378827499999716,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.436374375000014
+          },
+          {
+            "attempt": 58,
+            "ended": 1.4665040833333478,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4638799583331092
+          },
+          {
+            "attempt": 59,
+            "ended": 1.493656583333177,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4922040416668096
+          },
+          {
+            "attempt": 60,
+            "ended": 1.5172482083335126,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5152607499999249
+          },
+          {
+            "attempt": 61,
+            "ended": 1.5438302916668363,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.542151499999818
+          },
+          {
+            "attempt": 62,
+            "ended": 1.5712457083332083,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5696469583331236
+          },
+          {
+            "attempt": 63,
+            "ended": 1.5934256666664623,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.591619458333298
+          },
+          {
+            "attempt": 64,
+            "ended": 1.6221459166667955,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6190470833334984
+          },
+          {
+            "attempt": 65,
+            "ended": 1.6471491666666225,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.645344333333469
+          },
+          {
+            "attempt": 66,
+            "ended": 1.6733322083332496,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.671736458333271
+          },
+          {
+            "attempt": 67,
+            "ended": 1.699161125000046,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6974157083332102
+          },
+          {
+            "attempt": 68,
+            "ended": 1.7265633749998415,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7245241666664697
+          },
+          {
+            "attempt": 69,
+            "ended": 1.7541462499998488,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7521605416668535
+          },
+          {
+            "attempt": 70,
+            "ended": 1.7793913333334785,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7777022916666283
+          },
+          {
+            "attempt": 71,
+            "ended": 1.8063316249999843,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8047935833333213
+          },
+          {
+            "attempt": 72,
+            "ended": 1.8283295416667897,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8266067916665634
+          },
+          {
+            "attempt": 73,
+            "ended": 1.8529372499997407,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8506727083331498
+          },
+          {
+            "attempt": 74,
+            "ended": 1.8794020000000273,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8779525833333537
+          },
+          {
+            "attempt": 75,
+            "ended": 1.9061362083334643,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.904755749999822
+          },
+          {
+            "attempt": 76,
+            "ended": 1.9318346250001923,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9301561666666203
+          },
+          {
+            "attempt": 77,
+            "ended": 1.9554100416667097,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9534750416664792
+          },
+          {
+            "attempt": 78,
+            "ended": 1.9810037083334464,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9793978333332234
+          },
+          {
+            "attempt": 79,
+            "ended": 2.0089446249999128,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 2.0072991249999177
+          },
+          {
+            "attempt": 80,
+            "ended": 2.0752519583334106,
+            "matches": 1,
+            "nodes": 455,
+            "reads": 910,
+            "started": 2.0341084166666406
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+        "pid": 2845,
+        "pollInterval": 0.02,
+        "reads": 3039,
+        "seconds": 2.0873240000000806,
+        "seq": 38,
+        "time": 1789379590.218101
+      },
+      {
+        "generation": 3,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+        "pid": 2845,
+        "seq": 39,
+        "time": 1789379590.2181249
+      },
+      {
+        "name": "feedback-shown",
+        "renderer": "native-text",
+        "seq": 40,
+        "state": "ready",
+        "time": 1789379590.229557,
+        "title": "Editor selection is ready"
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+        "seq": 41,
+        "time": 1789379642.656443
+      },
+      {
+        "name": "feedback-cleared",
+        "seq": 42,
+        "time": 1789379642.68232
+      },
+      {
+        "name": "admitted",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu128ygz-27o-1x6im.sock",
+        "seq": 43,
+        "time": 1789379643.847024,
+        "token": 2
+      },
+      {
+        "name": "connect",
+        "seq": 44,
+        "time": 1789379643.847079,
+        "token": 2
+      },
+      {
+        "name": "preparation-enter",
+        "seq": 45,
+        "time": 1789379643.860805,
+        "token": 2
+      },
+      {
+        "beforeFocus": false,
+        "key": "494ecf80-62d3-4338-b88c-8a3a94c25f29",
+        "name": "image-observed",
+        "outcome": "prepared",
+        "seq": 46,
+        "time": 1789379644.170895,
+        "token": 2
+      },
+      {
+        "attempts": [
+          {
+            "elapsedMs": 67.48591666655557,
+            "reads": 861,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 112.04975000009654,
+            "reads": 1722,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 155.92654166675857,
+            "reads": 2583,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 222.7855000001,
+            "reads": 4080,
+            "result": "resolved"
+          }
+        ],
+        "key": "494ecf80-62d3-4338-b88c-8a3a94c25f29",
+        "name": "image-observed",
+        "nodes": 447,
+        "outcome": "prepared",
+        "pid": 2845,
+        "reads": 5579,
+        "seconds": 0.29845366666677364,
+        "seq": 47,
+        "time": 1789379644.1708999,
+        "token": 2
+      },
+      {
+        "name": "preparation-return",
+        "seq": 48,
+        "time": 1789379644.1709042,
+        "token": 2
+      },
+      {
+        "name": "native-enter",
+        "seq": 49,
+        "time": 1789379644.170905,
+        "token": 2
+      },
+      {
+        "name": "native-return",
+        "seq": 50,
+        "time": 1789379644.170978,
+        "token": 2
+      },
+      {
+        "name": "native-returned",
+        "seq": 51,
+        "time": 1789379644.170989,
+        "token": 2
+      },
+      {
+        "name": "peer-retired",
+        "seq": 52,
+        "time": 1789379644.173884,
+        "token": 2
+      },
+      {
+        "name": "native-wait",
+        "seq": 53,
+        "time": 1789379644.173887,
+        "token": 2
+      },
+      {
+        "name": "result-returned",
+        "seq": 54,
+        "time": 1789379644.173898,
+        "token": 2
+      }
+    ],
+    "feedback": null,
+    "focus": {
+      "pid": 2845,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 54,
+    "originWanted": true,
+    "ready": true,
+    "retained": 0
+  },
+  "peer": {
+    "sequence": 8,
+    "events": [
+      {
+        "sequence": 1,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 2,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 3,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 4,
+        "name": "image-hook-enter",
+        "value": "494ecf80-62d3-4338-b88c-8a3a94c25f29"
+      },
+      {
+        "sequence": 5,
+        "name": "image-prepared",
+        "value": "494ecf80-62d3-4338-b88c-8a3a94c25f29"
+      },
+      {
+        "sequence": 6,
+        "name": "image-validated",
+        "value": "494ecf80-62d3-4338-b88c-8a3a94c25f29"
+      },
+      {
+        "sequence": 7,
+        "name": "image-hook-return",
+        "value": "494ecf80-62d3-4338-b88c-8a3a94c25f29"
+      },
+      {
+        "sequence": 8,
+        "name": "activation-return",
+        "value": 2
+      }
+    ],
+    "image": null,
+    "launcherTimedOut": false
+  }
+}

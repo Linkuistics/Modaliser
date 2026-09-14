@@ -1,0 +1,110 @@
+[
+  {
+    "name": "baseline",
+    "compiled": {
+      "path": "/tmp/modaliser-k145-final/Modaliser",
+      "sha256": "2a51e3833c9b15ef5fe185ed8b3e19d7bd2653b9ace13f1509de28e37a38c8ab",
+      "bytes": 22560128,
+      "signature": {
+        "commandOffset": 7960,
+        "offset": 22497408,
+        "size": 62720
+      },
+      "linkedit": {
+        "commandOffset": 3520,
+        "offset": 13008896,
+        "size": 9551232
+      },
+      "normalizedSHA256": "1d65799817f9e7554eb53279c2cb514e967d82e8eee3860722630941c5cd57e2"
+    },
+    "deployed": {
+      "path": "/tmp/k147-baseline-Modaliser",
+      "sha256": "f72f1bd20ce335e0225b0e9f96f59431eb7d32aed0af2817bfdbc8c91b604d16",
+      "bytes": 22559648,
+      "signature": {
+        "commandOffset": 7960,
+        "offset": 22497408,
+        "size": 62240
+      },
+      "linkedit": {
+        "commandOffset": 3520,
+        "offset": 13008896,
+        "size": 9550752
+      },
+      "normalizedSHA256": "1d65799817f9e7554eb53279c2cb514e967d82e8eee3860722630941c5cd57e2"
+    },
+    "buildPath": "docs/research/custom-source-readiness-evidence/final-build.json"
+  },
+  {
+    "name": "candidate",
+    "compiled": {
+      "path": "/tmp/modaliser-k147-pre-review/Modaliser",
+      "sha256": "06252d459a2bd11f1f3c715fbb663c69a4972f90a8cd9fb91d25865de93ac9af",
+      "bytes": 22585328,
+      "signature": {
+        "commandOffset": 7960,
+        "offset": 22522576,
+        "size": 62752
+      },
+      "linkedit": {
+        "commandOffset": 3520,
+        "offset": 13025280,
+        "size": 9560048
+      },
+      "normalizedSHA256": "5cbc797ebfaabdf45d9d625b1651064236a4d73c66292e73a76492c780aed4cf"
+    },
+    "deployed": {
+      "path": "/tmp/k147-pre-review-signed",
+      "sha256": "bda3bdb872d4a2df6e08aa5d29ac31c55bc25c3026f652392a058259ea0e6305",
+      "bytes": 22584848,
+      "signature": {
+        "commandOffset": 7960,
+        "offset": 22522576,
+        "size": 62272
+      },
+      "linkedit": {
+        "commandOffset": 3520,
+        "offset": 13025280,
+        "size": 9559568
+      },
+      "normalizedSHA256": "5cbc797ebfaabdf45d9d625b1651064236a4d73c66292e73a76492c780aed4cf"
+    },
+    "buildPath": "docs/research/custom-selection-readiness-evidence/pre-review/final-build.json"
+  },
+  {
+    "name": "final",
+    "compiled": {
+      "path": "/tmp/modaliser-k147-webview/Modaliser",
+      "sha256": "e983f2390f6731dcf338adfbd8475aec6b16e5d5a5ff67b5ca2ccb74a7d440b7",
+      "bytes": 22586224,
+      "signature": {
+        "commandOffset": 7960,
+        "offset": 22523472,
+        "size": 62752
+      },
+      "linkedit": {
+        "commandOffset": 3520,
+        "offset": 13025280,
+        "size": 9560944
+      },
+      "normalizedSHA256": "888a31026eacc076d9e36c9917c4395a4f811651b00ea691e9d5105ed83f3283"
+    },
+    "deployed": {
+      "path": "/tmp/k147-webview-signed",
+      "sha256": "9338c0e8bbc91813295cfc5a9a7c7c3eed0db9e1cdbcd34db0498dd40545ab3b",
+      "bytes": 22585744,
+      "signature": {
+        "commandOffset": 7960,
+        "offset": 22523472,
+        "size": 62272
+      },
+      "linkedit": {
+        "commandOffset": 3520,
+        "offset": 13025280,
+        "size": 9560464
+      },
+      "normalizedSHA256": "888a31026eacc076d9e36c9917c4395a4f811651b00ea691e9d5105ed83f3283"
+    },
+    "buildPath": "docs/research/custom-selection-readiness-evidence/webview-feedback/final-build.json"
+  }
+]

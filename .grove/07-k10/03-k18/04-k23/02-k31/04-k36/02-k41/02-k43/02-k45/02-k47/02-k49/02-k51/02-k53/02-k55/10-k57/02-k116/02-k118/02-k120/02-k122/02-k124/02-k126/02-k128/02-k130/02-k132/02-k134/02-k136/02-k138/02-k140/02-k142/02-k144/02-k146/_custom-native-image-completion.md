@@ -1,4 +1,4 @@
-# custom-native-image-completion-k146
+# custom-native-image-completion-k146 — brief
 
 
 ## Goal
@@ -11,6 +11,17 @@ availability-k144 after consuming custom-native-source-readiness-k145.
 Read the k144 brief and complete k142/k140/k57 charter, current handoff spec,
 k141 composition, k143 qualified layout refusals and k145's outcome and limits.
 Preserve every predecessor subject and completed causal control.
+
+The k147 selection policy and final native-text experiment are recorded in
+docs/research/custom-native-selection-readiness.md. The final subject is
+docs/research/custom-selection-readiness-evidence/FocusExperiment.swift, with
+its build, deployed-byte identities and replayable verification beside it.
+An early row remains refused while same-peer acquisition continues; a later
+explicit selection is required. One existing origin watcher can outlive failed
+acquisition to own late refusal feedback, without keeping a source worker or
+granting readiness. Include that idle origin lease and abandoned-list behavior
+in the complete lifetime accounting. Feedback without an observable origin,
+actual permission loss, wider binding and product limits remain unqualified.
 
 ## Done when
 - Resolve first-selection behavior, visible refusal and parked availability;
@@ -46,3 +57,24 @@ No host GUI/install, persistent recovery, custom waiver or assumed product caps.
   experiment inputs. k145 measures read-bound refusal and early cancellation,
   not a paced missing-marker timeout or pending/hung native-call lifetime.
   Preserve those distinctions in the complete native/transport bound matrix.
+
+- Adopt the mandated design and live-state scope. Tier 2 graph verification is
+  available for Users-antony-Development-Modaliser at generation
+  2026-09-14T08:59:44Z. Checked candidate source paths have no recorded gap.
+  Admission traces resolve several edges to older research copies, so the exact
+  current source establishes those calls. The jj working copy starts empty.
+- The complete availability, lifetime and supported-layout matrix exceeds one
+  focused session. First settle early selection and its feedback through the
+  existing listing/source/admission path. Preserve every other completion
+  condition here and assign explicit subsequent design slices. No requirements
+  re-interview, production implementation or planning is earned by this slice.
+
+## Decomposition
+
+The known remaining work is partitioned into explicit sibling design slices:
+selection readiness and visible refusal k147; retained-call/source lifetime and
+parked/disposal cleanup k148; supported group/window binding k149; acquisition,
+permission and measured product limits k150; and final immutable acceptance and
+earned design review k151. Each consumes the preceding candidate and preserves
+all original obligations. The final slice reconciles the complete charter before
+production planning; no narrower result closes this node.

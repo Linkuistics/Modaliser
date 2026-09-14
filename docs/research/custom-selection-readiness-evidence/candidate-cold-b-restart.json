@@ -1,0 +1,2282 @@
+{
+  "started": "2026-09-14T09:30:32.807Z",
+  "previousProcesses": "1480\n1695",
+  "quitTimedOut": false,
+  "absent": true,
+  "openTimedOut": false,
+  "newProcesses": "1803",
+  "ended": "2026-09-14T09:30:41.724Z",
+  "before": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1450,
+        "seq": 1,
+        "time": 1789377921.374247,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 2,
+        "time": 1789378007.430759
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 3,
+        "time": 1789378007.4400148
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 1480,
+        "registered": 0,
+        "seq": 4,
+        "time": 1789378007.446706
+      },
+      {
+        "name": "refused-unavailable",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "preparing": true,
+        "seq": 5,
+        "time": 1789378007.4854531,
+        "token": 2
+      },
+      {
+        "name": "feedback-shown",
+        "seq": 6,
+        "state": "preparing",
+        "time": 1789378007.650624,
+        "title": "Editor selection is preparing"
+      },
+      {
+        "attempts": 76,
+        "largestTree": 457,
+        "marker": "antony.modaliser-companion.source-7f6aca50-c9af-4a8a-9515-1acff9fa4bd2",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.007140500000105021,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0012894999999844003
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03439350000007835,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0319136250000156
+          },
+          {
+            "attempt": 3,
+            "ended": 0.059598750000077416,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.05704266666680269
+          },
+          {
+            "attempt": 4,
+            "ended": 0.08267370833345922,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0814058749999731
+          },
+          {
+            "attempt": 5,
+            "ended": 0.10788212500006011,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.1061536250001609
+          },
+          {
+            "attempt": 6,
+            "ended": 0.13410608333333585,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.1332199583334841
+          },
+          {
+            "attempt": 7,
+            "ended": 0.1595100833333163,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.15575829166664334
+          },
+          {
+            "attempt": 8,
+            "ended": 0.1910897500001738,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.18182512500015946
+          },
+          {
+            "attempt": 9,
+            "ended": 0.21662754166663944,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.21537687500017455
+          },
+          {
+            "attempt": 10,
+            "ended": 0.24370170833344673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2420276666666723
+          },
+          {
+            "attempt": 11,
+            "ended": 0.26896737500010204,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.26565583333331233
+          },
+          {
+            "attempt": 12,
+            "ended": 0.293694749999986,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.29158079166677453
+          },
+          {
+            "attempt": 13,
+            "ended": 0.3215362083333275,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3194527499999822
+          },
+          {
+            "attempt": 14,
+            "ended": 0.34842600000001767,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3455018750000818
+          },
+          {
+            "attempt": 15,
+            "ended": 0.37937154166684195,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3770521666667719
+          },
+          {
+            "attempt": 16,
+            "ended": 0.4070068749999791,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4048625833333972
+          },
+          {
+            "attempt": 17,
+            "ended": 0.43321945833349673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.43223070833346355
+          },
+          {
+            "attempt": 18,
+            "ended": 0.4587501666667322,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4564602083335103
+          },
+          {
+            "attempt": 19,
+            "ended": 0.48710637500016674,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4842260416667159
+          },
+          {
+            "attempt": 20,
+            "ended": 0.5168633333335038,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5149532083335089
+          },
+          {
+            "attempt": 21,
+            "ended": 0.540561499999967,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5388359583334932
+          },
+          {
+            "attempt": 22,
+            "ended": 0.5704572916667985,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5684796666666898
+          },
+          {
+            "attempt": 23,
+            "ended": 0.5929458333334878,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5908692083335154
+          },
+          {
+            "attempt": 24,
+            "ended": 0.6215552083333478,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6191186666667363
+          },
+          {
+            "attempt": 25,
+            "ended": 0.6475227916666881,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6457033750000392
+          },
+          {
+            "attempt": 26,
+            "ended": 0.6703130833334399,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6686928750000334
+          },
+          {
+            "attempt": 27,
+            "ended": 0.7004811250001239,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6972418750001452
+          },
+          {
+            "attempt": 28,
+            "ended": 0.7279146666667202,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.726242458333445
+          },
+          {
+            "attempt": 29,
+            "ended": 0.7554826250000133,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7533966250000503
+          },
+          {
+            "attempt": 30,
+            "ended": 0.7845596666668371,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7823216250001224
+          },
+          {
+            "attempt": 31,
+            "ended": 0.8098252500001308,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8078777916666695
+          },
+          {
+            "attempt": 32,
+            "ended": 0.8381641250000484,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8353944583334396
+          },
+          {
+            "attempt": 33,
+            "ended": 0.8608193750001192,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8592008333334888
+          },
+          {
+            "attempt": 34,
+            "ended": 0.8898208750001686,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8872640833333207
+          },
+          {
+            "attempt": 35,
+            "ended": 0.9173075416667871,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9152137916667016
+          },
+          {
+            "attempt": 36,
+            "ended": 0.94416183333351,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9428862916668095
+          },
+          {
+            "attempt": 37,
+            "ended": 0.9740624166668113,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9724904166666875
+          },
+          {
+            "attempt": 38,
+            "ended": 0.9999513333334562,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9987189583334839
+          },
+          {
+            "attempt": 39,
+            "ended": 1.0267174583334508,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0252700000000914
+          },
+          {
+            "attempt": 40,
+            "ended": 1.0556421666667575,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.053661083333509
+          },
+          {
+            "attempt": 41,
+            "ended": 1.081464708333442,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0796540416667995
+          },
+          {
+            "attempt": 42,
+            "ended": 1.108904458333427,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.106815291666635
+          },
+          {
+            "attempt": 43,
+            "ended": 1.1324355833335176,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.130935291666674
+          },
+          {
+            "attempt": 44,
+            "ended": 1.1594127083333206,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1573128333334353
+          },
+          {
+            "attempt": 45,
+            "ended": 1.18755087500017,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1853573333335135
+          },
+          {
+            "attempt": 46,
+            "ended": 1.2144850833333294,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2133957500000179
+          },
+          {
+            "attempt": 47,
+            "ended": 1.247026041666686,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2449816250000367
+          },
+          {
+            "attempt": 48,
+            "ended": 1.273916541666722,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2727122916667213
+          },
+          {
+            "attempt": 49,
+            "ended": 1.301573875000031,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2996183750001364
+          },
+          {
+            "attempt": 50,
+            "ended": 1.3288045833335218,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3273877916667516
+          },
+          {
+            "attempt": 51,
+            "ended": 1.354649583333412,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3523782083334481
+          },
+          {
+            "attempt": 52,
+            "ended": 1.3798722083333814,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3782487500000116
+          },
+          {
+            "attempt": 53,
+            "ended": 1.4070492916666808,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.404241916666706
+          },
+          {
+            "attempt": 54,
+            "ended": 1.4346874166667476,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4322997916667646
+          },
+          {
+            "attempt": 55,
+            "ended": 1.4637675833334924,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4616650833334006
+          },
+          {
+            "attempt": 56,
+            "ended": 1.4906468333333578,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4894322083334828
+          },
+          {
+            "attempt": 57,
+            "ended": 1.5182289583333386,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5167051666667248
+          },
+          {
+            "attempt": 58,
+            "ended": 1.5411419583333554,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.539553666666734
+          },
+          {
+            "attempt": 59,
+            "ended": 1.5684068333334835,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5665220833334388
+          },
+          {
+            "attempt": 60,
+            "ended": 1.5925488750001477,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5906790416668173
+          },
+          {
+            "attempt": 61,
+            "ended": 1.6193469166667,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6178029583334137
+          },
+          {
+            "attempt": 62,
+            "ended": 1.6427330416668156,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6409988333334695
+          },
+          {
+            "attempt": 63,
+            "ended": 1.6720273333335172,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6700807916668055
+          },
+          {
+            "attempt": 64,
+            "ended": 1.698976249999987,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.697601666666742
+          },
+          {
+            "attempt": 65,
+            "ended": 1.728621083333337,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7257750416667932
+          },
+          {
+            "attempt": 66,
+            "ended": 1.7527858749999723,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7514564166667697
+          },
+          {
+            "attempt": 67,
+            "ended": 1.7802985833334333,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7791279166667664
+          },
+          {
+            "attempt": 68,
+            "ended": 1.808287166666787,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8068347083333265
+          },
+          {
+            "attempt": 69,
+            "ended": 1.8370404583333766,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8352675416667807
+          },
+          {
+            "attempt": 70,
+            "ended": 1.864056625000103,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.862472208333429
+          },
+          {
+            "attempt": 71,
+            "ended": 1.892393958333514,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8902990833335025
+          },
+          {
+            "attempt": 72,
+            "ended": 1.9237655833333065,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9221043750001172
+          },
+          {
+            "attempt": 73,
+            "ended": 1.947598166666694,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9462416250000842
+          },
+          {
+            "attempt": 74,
+            "ended": 1.9781884999999875,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9767575416667569
+          },
+          {
+            "attempt": 75,
+            "ended": 2.0088294583333663,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 2.0067193750001024
+          },
+          {
+            "attempt": 76,
+            "ended": 2.096387125000092,
+            "matches": 1,
+            "nodes": 457,
+            "reads": 914,
+            "started": 2.0326100833333385
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "pid": 1480,
+        "pollInterval": 0.02,
+        "reads": 2929,
+        "seconds": 2.109265041666731,
+        "seq": 7,
+        "time": 1789378009.556066
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "pid": 1480,
+        "seq": 8,
+        "time": 1789378009.556085
+      },
+      {
+        "name": "feedback-shown",
+        "seq": 9,
+        "state": "ready",
+        "time": 1789378009.612581,
+        "title": "Editor selection is ready"
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 10,
+        "time": 1789378202.35881
+      },
+      {
+        "name": "feedback-cleared",
+        "seq": 11,
+        "time": 1789378202.38546
+      },
+      {
+        "name": "admitted",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 12,
+        "time": 1789378203.555252,
+        "token": 2
+      },
+      {
+        "name": "connect",
+        "seq": 13,
+        "time": 1789378203.5553498,
+        "token": 2
+      },
+      {
+        "name": "preparation-enter",
+        "seq": 14,
+        "time": 1789378203.569341,
+        "token": 2
+      },
+      {
+        "beforeFocus": false,
+        "key": "dd229ce8-edec-43c9-9765-2d2a5eefb0c9",
+        "name": "image-observed",
+        "outcome": "prepared",
+        "seq": 15,
+        "time": 1789378203.879984,
+        "token": 2
+      },
+      {
+        "attempts": [
+          {
+            "elapsedMs": 56.34708333332128,
+            "reads": 865,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 100.89495833312867,
+            "reads": 1730,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 146.93212499992114,
+            "reads": 2595,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 219.54145833319672,
+            "reads": 4098,
+            "result": "resolved"
+          }
+        ],
+        "key": "dd229ce8-edec-43c9-9765-2d2a5eefb0c9",
+        "name": "image-observed",
+        "nodes": 449,
+        "outcome": "prepared",
+        "pid": 1480,
+        "reads": 5603,
+        "seconds": 0.29880070833314676,
+        "seq": 16,
+        "time": 1789378203.8799891,
+        "token": 2
+      },
+      {
+        "name": "preparation-return",
+        "seq": 17,
+        "time": 1789378203.880011,
+        "token": 2
+      },
+      {
+        "name": "native-enter",
+        "seq": 18,
+        "time": 1789378203.880013,
+        "token": 2
+      },
+      {
+        "name": "native-return",
+        "seq": 19,
+        "time": 1789378203.880079,
+        "token": 2
+      },
+      {
+        "name": "native-returned",
+        "seq": 20,
+        "time": 1789378203.880266,
+        "token": 2
+      },
+      {
+        "name": "peer-retired",
+        "seq": 21,
+        "time": 1789378203.881997,
+        "token": 2
+      },
+      {
+        "name": "native-wait",
+        "seq": 22,
+        "time": 1789378203.881999,
+        "token": 2
+      },
+      {
+        "name": "result-returned",
+        "seq": 23,
+        "time": 1789378203.8820329,
+        "token": 2
+      }
+    ],
+    "feedback": null,
+    "focus": {
+      "pid": 1480,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 23,
+    "ready": true,
+    "retained": 0
+  },
+  "after": {
+    "bindingRunning": false,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+    "command": "",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1450,
+        "seq": 1,
+        "time": 1789377921.374247,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 2,
+        "time": 1789378007.430759
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 3,
+        "time": 1789378007.4400148
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 1480,
+        "registered": 0,
+        "seq": 4,
+        "time": 1789378007.446706
+      },
+      {
+        "name": "refused-unavailable",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "preparing": true,
+        "seq": 5,
+        "time": 1789378007.4854531,
+        "token": 2
+      },
+      {
+        "name": "feedback-shown",
+        "seq": 6,
+        "state": "preparing",
+        "time": 1789378007.650624,
+        "title": "Editor selection is preparing"
+      },
+      {
+        "attempts": 76,
+        "largestTree": 457,
+        "marker": "antony.modaliser-companion.source-7f6aca50-c9af-4a8a-9515-1acff9fa4bd2",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.007140500000105021,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0012894999999844003
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03439350000007835,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0319136250000156
+          },
+          {
+            "attempt": 3,
+            "ended": 0.059598750000077416,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.05704266666680269
+          },
+          {
+            "attempt": 4,
+            "ended": 0.08267370833345922,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0814058749999731
+          },
+          {
+            "attempt": 5,
+            "ended": 0.10788212500006011,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.1061536250001609
+          },
+          {
+            "attempt": 6,
+            "ended": 0.13410608333333585,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.1332199583334841
+          },
+          {
+            "attempt": 7,
+            "ended": 0.1595100833333163,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.15575829166664334
+          },
+          {
+            "attempt": 8,
+            "ended": 0.1910897500001738,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.18182512500015946
+          },
+          {
+            "attempt": 9,
+            "ended": 0.21662754166663944,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.21537687500017455
+          },
+          {
+            "attempt": 10,
+            "ended": 0.24370170833344673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2420276666666723
+          },
+          {
+            "attempt": 11,
+            "ended": 0.26896737500010204,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.26565583333331233
+          },
+          {
+            "attempt": 12,
+            "ended": 0.293694749999986,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.29158079166677453
+          },
+          {
+            "attempt": 13,
+            "ended": 0.3215362083333275,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3194527499999822
+          },
+          {
+            "attempt": 14,
+            "ended": 0.34842600000001767,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3455018750000818
+          },
+          {
+            "attempt": 15,
+            "ended": 0.37937154166684195,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3770521666667719
+          },
+          {
+            "attempt": 16,
+            "ended": 0.4070068749999791,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4048625833333972
+          },
+          {
+            "attempt": 17,
+            "ended": 0.43321945833349673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.43223070833346355
+          },
+          {
+            "attempt": 18,
+            "ended": 0.4587501666667322,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4564602083335103
+          },
+          {
+            "attempt": 19,
+            "ended": 0.48710637500016674,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4842260416667159
+          },
+          {
+            "attempt": 20,
+            "ended": 0.5168633333335038,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5149532083335089
+          },
+          {
+            "attempt": 21,
+            "ended": 0.540561499999967,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5388359583334932
+          },
+          {
+            "attempt": 22,
+            "ended": 0.5704572916667985,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5684796666666898
+          },
+          {
+            "attempt": 23,
+            "ended": 0.5929458333334878,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5908692083335154
+          },
+          {
+            "attempt": 24,
+            "ended": 0.6215552083333478,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6191186666667363
+          },
+          {
+            "attempt": 25,
+            "ended": 0.6475227916666881,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6457033750000392
+          },
+          {
+            "attempt": 26,
+            "ended": 0.6703130833334399,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6686928750000334
+          },
+          {
+            "attempt": 27,
+            "ended": 0.7004811250001239,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6972418750001452
+          },
+          {
+            "attempt": 28,
+            "ended": 0.7279146666667202,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.726242458333445
+          },
+          {
+            "attempt": 29,
+            "ended": 0.7554826250000133,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7533966250000503
+          },
+          {
+            "attempt": 30,
+            "ended": 0.7845596666668371,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7823216250001224
+          },
+          {
+            "attempt": 31,
+            "ended": 0.8098252500001308,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8078777916666695
+          },
+          {
+            "attempt": 32,
+            "ended": 0.8381641250000484,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8353944583334396
+          },
+          {
+            "attempt": 33,
+            "ended": 0.8608193750001192,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8592008333334888
+          },
+          {
+            "attempt": 34,
+            "ended": 0.8898208750001686,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8872640833333207
+          },
+          {
+            "attempt": 35,
+            "ended": 0.9173075416667871,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9152137916667016
+          },
+          {
+            "attempt": 36,
+            "ended": 0.94416183333351,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9428862916668095
+          },
+          {
+            "attempt": 37,
+            "ended": 0.9740624166668113,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9724904166666875
+          },
+          {
+            "attempt": 38,
+            "ended": 0.9999513333334562,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9987189583334839
+          },
+          {
+            "attempt": 39,
+            "ended": 1.0267174583334508,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0252700000000914
+          },
+          {
+            "attempt": 40,
+            "ended": 1.0556421666667575,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.053661083333509
+          },
+          {
+            "attempt": 41,
+            "ended": 1.081464708333442,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0796540416667995
+          },
+          {
+            "attempt": 42,
+            "ended": 1.108904458333427,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.106815291666635
+          },
+          {
+            "attempt": 43,
+            "ended": 1.1324355833335176,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.130935291666674
+          },
+          {
+            "attempt": 44,
+            "ended": 1.1594127083333206,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1573128333334353
+          },
+          {
+            "attempt": 45,
+            "ended": 1.18755087500017,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1853573333335135
+          },
+          {
+            "attempt": 46,
+            "ended": 1.2144850833333294,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2133957500000179
+          },
+          {
+            "attempt": 47,
+            "ended": 1.247026041666686,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2449816250000367
+          },
+          {
+            "attempt": 48,
+            "ended": 1.273916541666722,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2727122916667213
+          },
+          {
+            "attempt": 49,
+            "ended": 1.301573875000031,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2996183750001364
+          },
+          {
+            "attempt": 50,
+            "ended": 1.3288045833335218,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3273877916667516
+          },
+          {
+            "attempt": 51,
+            "ended": 1.354649583333412,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3523782083334481
+          },
+          {
+            "attempt": 52,
+            "ended": 1.3798722083333814,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3782487500000116
+          },
+          {
+            "attempt": 53,
+            "ended": 1.4070492916666808,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.404241916666706
+          },
+          {
+            "attempt": 54,
+            "ended": 1.4346874166667476,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4322997916667646
+          },
+          {
+            "attempt": 55,
+            "ended": 1.4637675833334924,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4616650833334006
+          },
+          {
+            "attempt": 56,
+            "ended": 1.4906468333333578,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4894322083334828
+          },
+          {
+            "attempt": 57,
+            "ended": 1.5182289583333386,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5167051666667248
+          },
+          {
+            "attempt": 58,
+            "ended": 1.5411419583333554,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.539553666666734
+          },
+          {
+            "attempt": 59,
+            "ended": 1.5684068333334835,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5665220833334388
+          },
+          {
+            "attempt": 60,
+            "ended": 1.5925488750001477,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5906790416668173
+          },
+          {
+            "attempt": 61,
+            "ended": 1.6193469166667,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6178029583334137
+          },
+          {
+            "attempt": 62,
+            "ended": 1.6427330416668156,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6409988333334695
+          },
+          {
+            "attempt": 63,
+            "ended": 1.6720273333335172,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6700807916668055
+          },
+          {
+            "attempt": 64,
+            "ended": 1.698976249999987,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.697601666666742
+          },
+          {
+            "attempt": 65,
+            "ended": 1.728621083333337,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7257750416667932
+          },
+          {
+            "attempt": 66,
+            "ended": 1.7527858749999723,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7514564166667697
+          },
+          {
+            "attempt": 67,
+            "ended": 1.7802985833334333,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7791279166667664
+          },
+          {
+            "attempt": 68,
+            "ended": 1.808287166666787,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8068347083333265
+          },
+          {
+            "attempt": 69,
+            "ended": 1.8370404583333766,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8352675416667807
+          },
+          {
+            "attempt": 70,
+            "ended": 1.864056625000103,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.862472208333429
+          },
+          {
+            "attempt": 71,
+            "ended": 1.892393958333514,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8902990833335025
+          },
+          {
+            "attempt": 72,
+            "ended": 1.9237655833333065,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9221043750001172
+          },
+          {
+            "attempt": 73,
+            "ended": 1.947598166666694,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9462416250000842
+          },
+          {
+            "attempt": 74,
+            "ended": 1.9781884999999875,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9767575416667569
+          },
+          {
+            "attempt": 75,
+            "ended": 2.0088294583333663,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 2.0067193750001024
+          },
+          {
+            "attempt": 76,
+            "ended": 2.096387125000092,
+            "matches": 1,
+            "nodes": 457,
+            "reads": 914,
+            "started": 2.0326100833333385
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "pid": 1480,
+        "pollInterval": 0.02,
+        "reads": 2929,
+        "seconds": 2.109265041666731,
+        "seq": 7,
+        "time": 1789378009.556066
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "pid": 1480,
+        "seq": 8,
+        "time": 1789378009.556085
+      },
+      {
+        "name": "feedback-shown",
+        "seq": 9,
+        "state": "ready",
+        "time": 1789378009.612581,
+        "title": "Editor selection is ready"
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 10,
+        "time": 1789378202.35881
+      },
+      {
+        "name": "feedback-cleared",
+        "seq": 11,
+        "time": 1789378202.38546
+      },
+      {
+        "name": "admitted",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "seq": 12,
+        "time": 1789378203.555252,
+        "token": 2
+      },
+      {
+        "name": "connect",
+        "seq": 13,
+        "time": 1789378203.5553498,
+        "token": 2
+      },
+      {
+        "name": "preparation-enter",
+        "seq": 14,
+        "time": 1789378203.569341,
+        "token": 2
+      },
+      {
+        "beforeFocus": false,
+        "key": "dd229ce8-edec-43c9-9765-2d2a5eefb0c9",
+        "name": "image-observed",
+        "outcome": "prepared",
+        "seq": 15,
+        "time": 1789378203.879984,
+        "token": 2
+      },
+      {
+        "attempts": [
+          {
+            "elapsedMs": 56.34708333332128,
+            "reads": 865,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 100.89495833312867,
+            "reads": 1730,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 146.93212499992114,
+            "reads": 2595,
+            "result": "invocation marker: 0"
+          },
+          {
+            "elapsedMs": 219.54145833319672,
+            "reads": 4098,
+            "result": "resolved"
+          }
+        ],
+        "key": "dd229ce8-edec-43c9-9765-2d2a5eefb0c9",
+        "name": "image-observed",
+        "nodes": 449,
+        "outcome": "prepared",
+        "pid": 1480,
+        "reads": 5603,
+        "seconds": 0.29880070833314676,
+        "seq": 16,
+        "time": 1789378203.8799891,
+        "token": 2
+      },
+      {
+        "name": "preparation-return",
+        "seq": 17,
+        "time": 1789378203.880011,
+        "token": 2
+      },
+      {
+        "name": "native-enter",
+        "seq": 18,
+        "time": 1789378203.880013,
+        "token": 2
+      },
+      {
+        "name": "native-return",
+        "seq": 19,
+        "time": 1789378203.880079,
+        "token": 2
+      },
+      {
+        "name": "native-returned",
+        "seq": 20,
+        "time": 1789378203.880266,
+        "token": 2
+      },
+      {
+        "name": "peer-retired",
+        "seq": 21,
+        "time": 1789378203.881997,
+        "token": 2
+      },
+      {
+        "name": "native-wait",
+        "seq": 22,
+        "time": 1789378203.881999,
+        "token": 2
+      },
+      {
+        "name": "result-returned",
+        "seq": 23,
+        "time": 1789378203.8820329,
+        "token": 2
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 24,
+        "time": 1789378233.285867
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11f5bd-15r-7zpns.sock",
+        "reason": "transport",
+        "seq": 25,
+        "time": 1789378233.28595
+      },
+      {
+        "attempts": 76,
+        "largestTree": 457,
+        "name": "binding-worker-return",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.007140500000105021,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0012894999999844003
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03439350000007835,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0319136250000156
+          },
+          {
+            "attempt": 3,
+            "ended": 0.059598750000077416,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.05704266666680269
+          },
+          {
+            "attempt": 4,
+            "ended": 0.08267370833345922,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0814058749999731
+          },
+          {
+            "attempt": 5,
+            "ended": 0.10788212500006011,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.1061536250001609
+          },
+          {
+            "attempt": 6,
+            "ended": 0.13410608333333585,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.1332199583334841
+          },
+          {
+            "attempt": 7,
+            "ended": 0.1595100833333163,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.15575829166664334
+          },
+          {
+            "attempt": 8,
+            "ended": 0.1910897500001738,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.18182512500015946
+          },
+          {
+            "attempt": 9,
+            "ended": 0.21662754166663944,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.21537687500017455
+          },
+          {
+            "attempt": 10,
+            "ended": 0.24370170833344673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2420276666666723
+          },
+          {
+            "attempt": 11,
+            "ended": 0.26896737500010204,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.26565583333331233
+          },
+          {
+            "attempt": 12,
+            "ended": 0.293694749999986,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.29158079166677453
+          },
+          {
+            "attempt": 13,
+            "ended": 0.3215362083333275,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3194527499999822
+          },
+          {
+            "attempt": 14,
+            "ended": 0.34842600000001767,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3455018750000818
+          },
+          {
+            "attempt": 15,
+            "ended": 0.37937154166684195,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3770521666667719
+          },
+          {
+            "attempt": 16,
+            "ended": 0.4070068749999791,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4048625833333972
+          },
+          {
+            "attempt": 17,
+            "ended": 0.43321945833349673,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.43223070833346355
+          },
+          {
+            "attempt": 18,
+            "ended": 0.4587501666667322,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4564602083335103
+          },
+          {
+            "attempt": 19,
+            "ended": 0.48710637500016674,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4842260416667159
+          },
+          {
+            "attempt": 20,
+            "ended": 0.5168633333335038,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5149532083335089
+          },
+          {
+            "attempt": 21,
+            "ended": 0.540561499999967,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5388359583334932
+          },
+          {
+            "attempt": 22,
+            "ended": 0.5704572916667985,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5684796666666898
+          },
+          {
+            "attempt": 23,
+            "ended": 0.5929458333334878,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5908692083335154
+          },
+          {
+            "attempt": 24,
+            "ended": 0.6215552083333478,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6191186666667363
+          },
+          {
+            "attempt": 25,
+            "ended": 0.6475227916666881,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6457033750000392
+          },
+          {
+            "attempt": 26,
+            "ended": 0.6703130833334399,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6686928750000334
+          },
+          {
+            "attempt": 27,
+            "ended": 0.7004811250001239,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6972418750001452
+          },
+          {
+            "attempt": 28,
+            "ended": 0.7279146666667202,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.726242458333445
+          },
+          {
+            "attempt": 29,
+            "ended": 0.7554826250000133,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7533966250000503
+          },
+          {
+            "attempt": 30,
+            "ended": 0.7845596666668371,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7823216250001224
+          },
+          {
+            "attempt": 31,
+            "ended": 0.8098252500001308,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8078777916666695
+          },
+          {
+            "attempt": 32,
+            "ended": 0.8381641250000484,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8353944583334396
+          },
+          {
+            "attempt": 33,
+            "ended": 0.8608193750001192,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8592008333334888
+          },
+          {
+            "attempt": 34,
+            "ended": 0.8898208750001686,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8872640833333207
+          },
+          {
+            "attempt": 35,
+            "ended": 0.9173075416667871,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9152137916667016
+          },
+          {
+            "attempt": 36,
+            "ended": 0.94416183333351,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9428862916668095
+          },
+          {
+            "attempt": 37,
+            "ended": 0.9740624166668113,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9724904166666875
+          },
+          {
+            "attempt": 38,
+            "ended": 0.9999513333334562,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9987189583334839
+          },
+          {
+            "attempt": 39,
+            "ended": 1.0267174583334508,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0252700000000914
+          },
+          {
+            "attempt": 40,
+            "ended": 1.0556421666667575,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.053661083333509
+          },
+          {
+            "attempt": 41,
+            "ended": 1.081464708333442,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0796540416667995
+          },
+          {
+            "attempt": 42,
+            "ended": 1.108904458333427,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.106815291666635
+          },
+          {
+            "attempt": 43,
+            "ended": 1.1324355833335176,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.130935291666674
+          },
+          {
+            "attempt": 44,
+            "ended": 1.1594127083333206,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1573128333334353
+          },
+          {
+            "attempt": 45,
+            "ended": 1.18755087500017,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1853573333335135
+          },
+          {
+            "attempt": 46,
+            "ended": 1.2144850833333294,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2133957500000179
+          },
+          {
+            "attempt": 47,
+            "ended": 1.247026041666686,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2449816250000367
+          },
+          {
+            "attempt": 48,
+            "ended": 1.273916541666722,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2727122916667213
+          },
+          {
+            "attempt": 49,
+            "ended": 1.301573875000031,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2996183750001364
+          },
+          {
+            "attempt": 50,
+            "ended": 1.3288045833335218,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3273877916667516
+          },
+          {
+            "attempt": 51,
+            "ended": 1.354649583333412,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3523782083334481
+          },
+          {
+            "attempt": 52,
+            "ended": 1.3798722083333814,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3782487500000116
+          },
+          {
+            "attempt": 53,
+            "ended": 1.4070492916666808,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.404241916666706
+          },
+          {
+            "attempt": 54,
+            "ended": 1.4346874166667476,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4322997916667646
+          },
+          {
+            "attempt": 55,
+            "ended": 1.4637675833334924,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4616650833334006
+          },
+          {
+            "attempt": 56,
+            "ended": 1.4906468333333578,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4894322083334828
+          },
+          {
+            "attempt": 57,
+            "ended": 1.5182289583333386,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5167051666667248
+          },
+          {
+            "attempt": 58,
+            "ended": 1.5411419583333554,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.539553666666734
+          },
+          {
+            "attempt": 59,
+            "ended": 1.5684068333334835,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5665220833334388
+          },
+          {
+            "attempt": 60,
+            "ended": 1.5925488750001477,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5906790416668173
+          },
+          {
+            "attempt": 61,
+            "ended": 1.6193469166667,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6178029583334137
+          },
+          {
+            "attempt": 62,
+            "ended": 1.6427330416668156,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6409988333334695
+          },
+          {
+            "attempt": 63,
+            "ended": 1.6720273333335172,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6700807916668055
+          },
+          {
+            "attempt": 64,
+            "ended": 1.698976249999987,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.697601666666742
+          },
+          {
+            "attempt": 65,
+            "ended": 1.728621083333337,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7257750416667932
+          },
+          {
+            "attempt": 66,
+            "ended": 1.7527858749999723,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7514564166667697
+          },
+          {
+            "attempt": 67,
+            "ended": 1.7802985833334333,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7791279166667664
+          },
+          {
+            "attempt": 68,
+            "ended": 1.808287166666787,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8068347083333265
+          },
+          {
+            "attempt": 69,
+            "ended": 1.8370404583333766,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8352675416667807
+          },
+          {
+            "attempt": 70,
+            "ended": 1.864056625000103,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.862472208333429
+          },
+          {
+            "attempt": 71,
+            "ended": 1.892393958333514,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8902990833335025
+          },
+          {
+            "attempt": 72,
+            "ended": 1.9237655833333065,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9221043750001172
+          },
+          {
+            "attempt": 73,
+            "ended": 1.947598166666694,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9462416250000842
+          },
+          {
+            "attempt": 74,
+            "ended": 1.9781884999999875,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9767575416667569
+          },
+          {
+            "attempt": 75,
+            "ended": 2.0088294583333663,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 2.0067193750001024
+          },
+          {
+            "attempt": 76,
+            "ended": 2.096387125000092,
+            "matches": 1,
+            "nodes": 457,
+            "reads": 914,
+            "started": 2.0326100833333385
+          }
+        ],
+        "pollInterval": 0.02,
+        "reads": 2929,
+        "seconds": 225.83246229166684,
+        "seq": 26,
+        "time": 1789378233.285969
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 27,
+        "time": 1789378233.286615
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 28,
+        "time": 1789378233.335047
+      }
+    ],
+    "feedback": null,
+    "focus": {
+      "pid": 1480,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 28,
+    "ready": false,
+    "retained": 0
+  }
+}

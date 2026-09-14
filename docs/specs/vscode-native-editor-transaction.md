@@ -57,9 +57,12 @@ Single-group keyboard controls still pass after restoring the layout. These
 refusals do not establish multi-group keyboard delivery. A
 [cold-source experiment](../research/custom-native-source-readiness.md) spaces
 unsuccessful source scans and obtains readiness in two fresh editor processes
-within the same read budget. An early row still refuses while acquisition is
-pending; a warmed image keyboard control passes. First-selection availability,
-complete lifecycle behavior, wider binding and product limits remain prerequisites
+within the same read budget. An
+[explicit-retry experiment](../research/custom-native-selection-readiness.md)
+preserves same-peer acquisition after an early refusal and presents native text
+feedback without moving terminal focus. The refused row never becomes a
+selection; the user must select again after readiness. Complete lifecycle
+behavior, unavailable-origin feedback, wider binding and product limits remain prerequisites
 for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
@@ -155,8 +158,11 @@ reads its saved peer. Under the Scheme fence it retains only one latest peer
 value; a later main-loop turn starts acquisition after prior source and carrier
 work returns. Repeated listings of a ready or currently acquiring peer do not
 enqueue additional workers. A different preparation revokes prior readiness.
-An early row is refused rather than queued behind acquisition. Neither source
-preparation nor focus gain revives a cancelled selection. A bounded interval may
+An early row is refused rather than queued behind acquisition. When the listing
+has already requested the same peer and no selection work is retained, that
+refusal preserves the one bounded acquisition. It retains no editor invocation
+and cannot dispatch when readiness arrives. Neither source preparation nor
+focus gain revives a cancelled selection. A bounded interval may
 pace complete unsuccessful source scans. Every repeat revalidates the source;
 elapsed time never grants readiness. Pacing uses the existing acquisition owner
 and preserves ownership of entered native calls until actual return.
@@ -182,10 +188,34 @@ listing acquires the expanded tree without a manual bind. The cold-source image
 comparison obtains first-listing readiness after approximately two seconds by
 pacing unsuccessful scans, while the same binary's immediate loop spends its
 read budget on a shallow tree. Those limited successes do not establish reliable
-first-selection availability: an early row still refuses and cancels acquisition.
-The measured interval and existing read/time/traversal guards are experimental,
-not product limits or deadlines for entered native calls. Native image integration
-still owes availability feedback, permission-loss policy and measured product limits.
+first-selection availability. The explicit-retry candidate keeps acquisition
+alive after the early refusal and requires a fresh row action after readiness.
+Its native status notice states that preparation is pending, then asks the user
+to open the list and select again. Fresh terminal input after each state checks
+that presenting feedback has not moved keyboard focus. The measured interval
+and existing read/time/traversal guards are experimental, not product limits or
+deadlines for entered native calls. Native image integration still owes feedback
+when no observable origin can be acquired, permission-loss policy and measured
+product limits.
+
+Keep feedback as one latest in-memory value and render it on a later main-loop
+turn outside Scheme admission. Use fixed native text for this status: a cold
+web content process can leave an otherwise issued notice blank. Readiness is
+not a promise that a later selection will succeed; that selection still repeats
+the existing live validation. A new listing clears the notice without executing
+the previously refused row.
+
+The notice needs an originating application/window lifetime even when source
+acquisition has already returned. The current candidate retains its one existing
+origin watcher after acquisition failure, without retaining a source worker,
+granting readiness or creating work for each row. A late selection from the
+still-open list can then report unavailability. Observed application departure,
+window change, different-source replacement and disposal clear feedback and
+retire the origin lease; native subscriptions remain until entered work returns.
+Reacquisition replaces the old watcher only after old work returns. This is
+bounded current-origin state, with no timer that turns failure into success.
+The complete resource accounting and behavior of an abandoned listing remain
+part of the lifecycle acceptance work.
 
 Observe application departure and focused-window changes within that process.
 Conservatively cancel affected work on a window-change event without doing AX

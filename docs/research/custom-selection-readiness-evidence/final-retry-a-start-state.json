@@ -1,0 +1,907 @@
+{
+  "sample": "final-retry-a-start",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "final-retry-a-start",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "A9ADA9960BAA4A4472AF7B281BC48612",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "alpha.txt — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 1,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "2316905309344700364.6663487563268112368",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "A9ADA9960BAA4A4472AF7B281BC48612"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789378876272,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "tag": "TEXTAREA",
+                    "id": "",
+                    "classes": "xterm-helper-textarea",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 972,
+                    "fullHeight": 972,
+                    "fullWidth": 1920
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [],
+                  "events": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789377311538,\"hex\":\"42\",\"text\":\"B\"}\n{\"time\":1789377311640,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789377311744,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789377311851,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789377311955,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789377312060,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789377312164,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789377312268,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789377312372,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789377312478,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789377312584,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789377312689,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789377312795,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789377312901,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789377312971,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378002250,\"hex\":\"43\",\"text\":\"C\"}\n{\"time\":1789378002353,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378002459,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378002561,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378002668,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378002772,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378002875,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378002980,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378003088,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378003191,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378003297,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378003402,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378003508,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378003611,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378003717,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378003823,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378003925,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378004011,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378192330,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378192433,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378192537,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378192643,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378192750,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378192852,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378192958,\"hex\":\"48\",\"text\":\"H\"}\n{\"time\":1789378193067,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378193172,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378193274,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378193380,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378193485,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378193587,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378193691,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378194752,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378543940,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378544046,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378544149,\"hex\":\"56\",\"text\":\"V\"}\n{\"time\":1789378544255,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378544361,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378544466,\"hex\":\"57\",\"text\":\"W\"}\n{\"time\":1789378544570,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378544675,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378544780,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378544886,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378544990,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378545094,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378545200,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378545306,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378545412,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378545495,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378856656,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378856762,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378856865,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378856973,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378857079,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378857182,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378857288,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378857394,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378857499,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378857603,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378857709,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378857811,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378857918,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378857993,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378862261,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378862367,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378862473,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378862577,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378862683,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378862784,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378862890,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378862995,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378863099,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378863205,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378863310,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378863415,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378863520,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378863624,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378863729,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378863834,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378863938,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378864043,\"hex\":\"55\",\"text\":\"U\"}\n{\"time\":1789378864146,\"hex\":\"53\",\"text\":\"S\"}\n{\"time\":1789378864251,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378864360,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378864426,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378864865,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378864969,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378865072,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378865177,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378865281,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378865386,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378865494,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378865595,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378865699,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378865804,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378865910,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378866011,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378866118,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378866222,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378866327,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378866429,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378866532,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378866636,\"hex\":\"44\",\"text\":\"D\"}\n{\"time\":1789378866743,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378866810,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789378872707,\"hex\":\"46\",\"text\":\"F\"}\n{\"time\":1789378872813,\"hex\":\"49\",\"text\":\"I\"}\n{\"time\":1789378872917,\"hex\":\"4e\",\"text\":\"N\"}\n{\"time\":1789378873024,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378873128,\"hex\":\"4c\",\"text\":\"L\"}\n{\"time\":1789378873233,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378873337,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378873443,\"hex\":\"45\",\"text\":\"E\"}\n{\"time\":1789378873547,\"hex\":\"54\",\"text\":\"T\"}\n{\"time\":1789378873657,\"hex\":\"52\",\"text\":\"R\"}\n{\"time\":1789378873762,\"hex\":\"59\",\"text\":\"Y\"}\n{\"time\":1789378873866,\"hex\":\"5f\",\"text\":\"_\"}\n{\"time\":1789378873973,\"hex\":\"41\",\"text\":\"A\"}\n{\"time\":1789378875036,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n",
+  "tabs": {
+    "time": 1789378871481,
+    "version": "1.137.0",
+    "focused": true,
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": false,
+            "viewType": "imagePreview.previewEditor",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": true,
+            "viewType": null,
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377292654,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377292718,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377311173,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377311174,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377967454,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789377967459,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378001880,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378001882,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378191102,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378191111,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378463172,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378463177,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378543873,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378543875,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378826434,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378826437,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378856284,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378856285,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378871479,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789378871481,\"version\":\"1.137.0\",\"focused\":true,\"groups\":[{\"column\":1,\"active\":true,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/private/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "launcherTimedOut": false
+  },
+  "host": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+    "command": "4d6e590c-ec73-444f-84a6-d467793d99af",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 2133,
+        "seq": 1,
+        "time": 1789378805.118628,
+        "trusted": true
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "explicit-control",
+        "seq": 2,
+        "time": 1789378805.1698918
+      },
+      {
+        "id": "4d6e590c-ec73-444f-84a6-d467793d99af",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789378805.1698952
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+        "seq": 4,
+        "time": 1789378861.364149
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+        "seq": 5,
+        "time": 1789378861.371917
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 2148,
+        "registered": 0,
+        "seq": 6,
+        "time": 1789378861.376206
+      },
+      {
+        "name": "refused-unavailable",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+        "preparing": true,
+        "seq": 7,
+        "time": 1789378861.4076881,
+        "token": 2
+      },
+      {
+        "name": "feedback-shown",
+        "seq": 8,
+        "state": "preparing",
+        "time": 1789378861.477318,
+        "title": "Editor selection is preparing"
+      },
+      {
+        "attempts": 80,
+        "largestTree": 455,
+        "marker": "antony.modaliser-companion.source-c1785fb6-3e8e-4abf-8d3a-e7e042242c1a",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.005803249999871696,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.0010169583333663468
+          },
+          {
+            "attempt": 2,
+            "ended": 0.03231958333321927,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.031172416666549907
+          },
+          {
+            "attempt": 3,
+            "ended": 0.05850125000006301,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.05732479166658777
+          },
+          {
+            "attempt": 4,
+            "ended": 0.08476379166654624,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.08299479166657875
+          },
+          {
+            "attempt": 5,
+            "ended": 0.11119158333326595,
+            "matches": 0,
+            "nodes": 12,
+            "reads": 24,
+            "started": 0.11006729166660989
+          },
+          {
+            "attempt": 6,
+            "ended": 0.13792866666653936,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.13443050000000767
+          },
+          {
+            "attempt": 7,
+            "ended": 0.15968854166658275,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.15853083333331597
+          },
+          {
+            "attempt": 8,
+            "ended": 0.18323566666663282,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.18213775000003807
+          },
+          {
+            "attempt": 9,
+            "ended": 0.20979612499991163,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.20873970833326894
+          },
+          {
+            "attempt": 10,
+            "ended": 0.2312377916666719,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.23017287499988015
+          },
+          {
+            "attempt": 11,
+            "ended": 0.2605511666665734,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.2595641666666779
+          },
+          {
+            "attempt": 12,
+            "ended": 0.2872190833334116,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.28612841666654276
+          },
+          {
+            "attempt": 13,
+            "ended": 0.3117542916666025,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3106530833333636
+          },
+          {
+            "attempt": 14,
+            "ended": 0.34061637500008146,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.33946845833338557
+          },
+          {
+            "attempt": 15,
+            "ended": 0.367336000000023,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.36630429166666545
+          },
+          {
+            "attempt": 16,
+            "ended": 0.3943459583333606,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.3933517083332845
+          },
+          {
+            "attempt": 17,
+            "ended": 0.4205678749999606,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.41954549999991286
+          },
+          {
+            "attempt": 18,
+            "ended": 0.447309791666612,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.44634883333333164
+          },
+          {
+            "attempt": 19,
+            "ended": 0.4716004583333415,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.4705307916667607
+          },
+          {
+            "attempt": 20,
+            "ended": 0.49333291666675905,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.49219845833340514
+          },
+          {
+            "attempt": 21,
+            "ended": 0.5190271250000933,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5179622916666631
+          },
+          {
+            "attempt": 22,
+            "ended": 0.545040333333418,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5439881249999416
+          },
+          {
+            "attempt": 23,
+            "ended": 0.5714817499999754,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.5703839166667422
+          },
+          {
+            "attempt": 24,
+            "ended": 0.594154458333378,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.593139249999922
+          },
+          {
+            "attempt": 25,
+            "ended": 0.6204195416667062,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6194207916666983
+          },
+          {
+            "attempt": 26,
+            "ended": 0.642563999999993,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6415563749999365
+          },
+          {
+            "attempt": 27,
+            "ended": 0.6706547500000397,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6697113749999062
+          },
+          {
+            "attempt": 28,
+            "ended": 0.6979188333332331,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.6968800416666454
+          },
+          {
+            "attempt": 29,
+            "ended": 0.7246130416665437,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7236572916665409
+          },
+          {
+            "attempt": 30,
+            "ended": 0.7523470416665532,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.7513723333333928
+          },
+          {
+            "attempt": 31,
+            "ended": 0.7759161250000943,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.774824874999922
+          },
+          {
+            "attempt": 32,
+            "ended": 0.8029078750000735,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8018093333332672
+          },
+          {
+            "attempt": 33,
+            "ended": 0.8257857500000227,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8244357916667013
+          },
+          {
+            "attempt": 34,
+            "ended": 0.8526939999999286,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8515692916666922
+          },
+          {
+            "attempt": 35,
+            "ended": 0.879007750000028,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.8780059583332331
+          },
+          {
+            "attempt": 36,
+            "ended": 0.9043962916666715,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9034069166666541
+          },
+          {
+            "attempt": 37,
+            "ended": 0.9263852500000667,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9249343750000207
+          },
+          {
+            "attempt": 38,
+            "ended": 0.9536815416665831,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9517821666665895
+          },
+          {
+            "attempt": 39,
+            "ended": 0.9775797083332236,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 0.9762533333332613
+          },
+          {
+            "attempt": 40,
+            "ended": 1.0043401666666796,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.002551583333343
+          },
+          {
+            "attempt": 41,
+            "ended": 1.0315332499999386,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0303289166665763
+          },
+          {
+            "attempt": 42,
+            "ended": 1.057942500000081,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0567822499999693
+          },
+          {
+            "attempt": 43,
+            "ended": 1.0815560000000914,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.0804550833333906
+          },
+          {
+            "attempt": 44,
+            "ended": 1.108563791666711,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1071380000000772
+          },
+          {
+            "attempt": 45,
+            "ended": 1.1364244999999755,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1351377916666934
+          },
+          {
+            "attempt": 46,
+            "ended": 1.159904083333231,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1587880416666394
+          },
+          {
+            "attempt": 47,
+            "ended": 1.186583333333374,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.1856277916665476
+          },
+          {
+            "attempt": 48,
+            "ended": 1.2092021666667279,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2078375833332302
+          },
+          {
+            "attempt": 49,
+            "ended": 1.2361809166666262,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2345606250000856
+          },
+          {
+            "attempt": 50,
+            "ended": 1.2634431250000944,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2623182499999075
+          },
+          {
+            "attempt": 51,
+            "ended": 1.2930762916666936,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.2920893749999323
+          },
+          {
+            "attempt": 52,
+            "ended": 1.3198297083333728,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.318860000000086
+          },
+          {
+            "attempt": 53,
+            "ended": 1.3438737916667378,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3423064166665881
+          },
+          {
+            "attempt": 54,
+            "ended": 1.368124625000064,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3669830833332526
+          },
+          {
+            "attempt": 55,
+            "ended": 1.3931615833332671,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.3921870416666025
+          },
+          {
+            "attempt": 56,
+            "ended": 1.416921333333221,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4152238750000379
+          },
+          {
+            "attempt": 57,
+            "ended": 1.442990958333212,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4418498333332082
+          },
+          {
+            "attempt": 58,
+            "ended": 1.4690545416665373,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4679554166666549
+          },
+          {
+            "attempt": 59,
+            "ended": 1.4915587916666482,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.4906597083333963
+          },
+          {
+            "attempt": 60,
+            "ended": 1.517582291666713,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.516405124999892
+          },
+          {
+            "attempt": 61,
+            "ended": 1.5413192916666958,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5405348333333677
+          },
+          {
+            "attempt": 62,
+            "ended": 1.5678355833333626,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5665907083332513
+          },
+          {
+            "attempt": 63,
+            "ended": 1.5923123333332114,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.5912949999999455
+          },
+          {
+            "attempt": 64,
+            "ended": 1.6197861666666995,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6167453749999368
+          },
+          {
+            "attempt": 65,
+            "ended": 1.6432519583333942,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6416956250000112
+          },
+          {
+            "attempt": 66,
+            "ended": 1.6700142916665754,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6685423333333347
+          },
+          {
+            "attempt": 67,
+            "ended": 1.692743124999879,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.6917112916667065
+          },
+          {
+            "attempt": 68,
+            "ended": 1.7195926666665855,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7185924166667519
+          },
+          {
+            "attempt": 69,
+            "ended": 1.7439502083332172,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7421070000000327
+          },
+          {
+            "attempt": 70,
+            "ended": 1.7700897083332165,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7689823333332697
+          },
+          {
+            "attempt": 71,
+            "ended": 1.7938987499999257,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.7928558749999866
+          },
+          {
+            "attempt": 72,
+            "ended": 1.8216131249998853,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8205851666666604
+          },
+          {
+            "attempt": 73,
+            "ended": 1.846556875000033,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8448411249999026
+          },
+          {
+            "attempt": 74,
+            "ended": 1.870114249999915,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.868735708333361
+          },
+          {
+            "attempt": 75,
+            "ended": 1.8941684583332972,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.8931316666667044
+          },
+          {
+            "attempt": 76,
+            "ended": 1.91660458333331,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9156219999999848
+          },
+          {
+            "attempt": 77,
+            "ended": 1.9428753333334043,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9417435000000296
+          },
+          {
+            "attempt": 78,
+            "ended": 1.9704107083332474,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9684760833333712
+          },
+          {
+            "attempt": 79,
+            "ended": 1.9937879583333142,
+            "matches": 0,
+            "nodes": 13,
+            "reads": 26,
+            "started": 1.9926546666665672
+          },
+          {
+            "attempt": 80,
+            "ended": 2.064221625000073,
+            "matches": 1,
+            "nodes": 455,
+            "reads": 910,
+            "started": 2.0194469583332193
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+        "pid": 2148,
+        "pollInterval": 0.02,
+        "reads": 3037,
+        "seconds": 2.0758957499999724,
+        "seq": 9,
+        "time": 1789378863.452199
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+        "pid": 2148,
+        "seq": 10,
+        "time": 1789378863.452232
+      },
+      {
+        "name": "feedback-shown",
+        "seq": 11,
+        "state": "ready",
+        "time": 1789378863.4926128,
+        "title": "Editor selection is ready"
+      }
+    ],
+    "feedback": "ready",
+    "focus": {
+      "pid": 2148,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 11,
+    "originWanted": true,
+    "ready": true,
+    "retained": 0
+  },
+  "peer": {
+    "sequence": 0,
+    "events": [],
+    "image": null,
+    "launcherTimedOut": true
+  }
+}

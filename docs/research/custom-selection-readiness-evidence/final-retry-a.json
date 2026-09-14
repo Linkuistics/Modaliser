@@ -1,0 +1,174 @@
+{
+  "name": "final-retry-a",
+  "initial": "hidden",
+  "arm": "candidate",
+  "started": "2026-09-14T09:41:08.271Z",
+  "ended": "2026-09-14T09:41:32.935Z",
+  "start": "final-retry-a-start",
+  "before": "final-retry-a-before",
+  "after": "final-retry-a-after",
+  "terminalUnchanged": true,
+  "scrollBefore": 0,
+  "scrollAfter": 513,
+  "zoomBefore": "1",
+  "zoomAfter": "1",
+  "hostEvents": [
+    {
+      "name": "prepare-request",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+      "seq": 12,
+      "time": 1789378879.708292
+    },
+    {
+      "name": "feedback-cleared",
+      "seq": 13,
+      "time": 1789378879.723743
+    },
+    {
+      "name": "admitted",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu11xvs2-1op-2tkms.sock",
+      "seq": 14,
+      "time": 1789378880.905936,
+      "token": 2
+    },
+    {
+      "name": "connect",
+      "seq": 15,
+      "time": 1789378880.9059958,
+      "token": 2
+    },
+    {
+      "name": "preparation-enter",
+      "seq": 16,
+      "time": 1789378880.920583,
+      "token": 2
+    },
+    {
+      "beforeFocus": false,
+      "key": "07a0e7de-7fdc-4caa-b89c-496ba41cdb91",
+      "name": "image-observed",
+      "outcome": "prepared",
+      "seq": 17,
+      "time": 1789378881.239263,
+      "token": 2
+    },
+    {
+      "attempts": [
+        {
+          "elapsedMs": 58.91533333351617,
+          "reads": 861,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 102.13075000001481,
+          "reads": 1722,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 151.00391666692303,
+          "reads": 2583,
+          "result": "invocation marker: 0"
+        },
+        {
+          "elapsedMs": 225.45508333359976,
+          "reads": 4080,
+          "result": "resolved"
+        }
+      ],
+      "key": "07a0e7de-7fdc-4caa-b89c-496ba41cdb91",
+      "name": "image-observed",
+      "nodes": 447,
+      "outcome": "prepared",
+      "pid": 2148,
+      "reads": 5579,
+      "seconds": 0.30824554166702,
+      "seq": 18,
+      "time": 1789378881.2392678,
+      "token": 2
+    },
+    {
+      "name": "preparation-return",
+      "seq": 19,
+      "time": 1789378881.239289,
+      "token": 2
+    },
+    {
+      "name": "native-enter",
+      "seq": 20,
+      "time": 1789378881.239291,
+      "token": 2
+    },
+    {
+      "name": "native-return",
+      "seq": 21,
+      "time": 1789378881.239353,
+      "token": 2
+    },
+    {
+      "name": "native-returned",
+      "seq": 22,
+      "time": 1789378881.239466,
+      "token": 2
+    },
+    {
+      "name": "peer-retired",
+      "seq": 23,
+      "time": 1789378881.242721,
+      "token": 2
+    },
+    {
+      "name": "native-wait",
+      "seq": 24,
+      "time": 1789378881.2427301,
+      "token": 2
+    },
+    {
+      "name": "result-returned",
+      "seq": 25,
+      "time": 1789378881.242772,
+      "token": 2
+    }
+  ],
+  "peerEvents": [
+    {
+      "sequence": 1,
+      "name": "activation-enter",
+      "value": 2
+    },
+    {
+      "sequence": 2,
+      "name": "command-enter",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 3,
+      "name": "workbench-return",
+      "value": "workbench.action.nextEditorInGroup"
+    },
+    {
+      "sequence": 4,
+      "name": "image-hook-enter",
+      "value": "07a0e7de-7fdc-4caa-b89c-496ba41cdb91"
+    },
+    {
+      "sequence": 5,
+      "name": "image-prepared",
+      "value": "07a0e7de-7fdc-4caa-b89c-496ba41cdb91"
+    },
+    {
+      "sequence": 6,
+      "name": "image-validated",
+      "value": "07a0e7de-7fdc-4caa-b89c-496ba41cdb91"
+    },
+    {
+      "sequence": 7,
+      "name": "image-hook-return",
+      "value": "07a0e7de-7fdc-4caa-b89c-496ba41cdb91"
+    },
+    {
+      "sequence": 8,
+      "name": "activation-return",
+      "value": 2
+    }
+  ]
+}

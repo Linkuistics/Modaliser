@@ -1,0 +1,27 @@
+{
+  "earlyControls": [
+    "native-early-a",
+    "native-early-b",
+    "native-early-depart-fast",
+    "native-early-window"
+  ],
+  "lateControls": [
+    "native-late",
+    "native-dispose"
+  ],
+  "imageControls": [
+    "native-retry-a",
+    "native-retry-b"
+  ],
+  "guestInputsPerCohort": 3218,
+  "predecessorFiles": 96,
+  "restoredBuildInputs": 2442,
+  "mutationsRejected": [
+    "early row later dispatches",
+    "refusal steals terminal focus",
+    "readiness belongs to another peer",
+    "cancellation lacks actual worker return",
+    "synthetic image input",
+    "Space changes zoom"
+  ]
+}
