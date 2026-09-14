@@ -1,0 +1,18 @@
+{
+  "sourceSHA256": "36432549410cdefc3926ab1d0cd129a3c8cdb3a13112a9cc9805e79ec02a9da8",
+  "corrected": true,
+  "results": [
+    {
+      "mutant": false,
+      "status": 0,
+      "stdout": "six detached-buffer/native-admission schedules pass\n",
+      "stderr": ""
+    },
+    {
+      "mutant": true,
+      "status": 1,
+      "stdout": "replay violations: [\"detached-denied\", \"detached-restored\", \"construction-restored\", \"between-posts\"]\n",
+      "stderr": ""
+    }
+  ]
+}

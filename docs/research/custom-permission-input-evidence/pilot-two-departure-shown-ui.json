@@ -1,0 +1,5221 @@
+{
+  "ok": true,
+  "schema_version": "1.0",
+  "windows": [
+    {
+      "appName": "Modaliser",
+      "elements": [
+        {
+          "actions": [
+            "AXShowMenu"
+          ],
+          "childCount": 0,
+          "description": "text",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXStaticText",
+          "positionX": 679,
+          "positionY": 268,
+          "role": "text",
+          "sizeHeight": 60,
+          "sizeWidth": 562,
+          "value": "Enable Modaliser in System Settings → Privacy & Security → Accessibility.\nThen open the editor list and select again."
+        }
+      ],
+      "focused": false,
+      "positionX": 660,
+      "positionY": 225,
+      "sizeHeight": 120,
+      "sizeWidth": 600,
+      "title": "Accessibility permission is required",
+      "windowType": "systemDialog"
+    },
+    {
+      "appName": "Code",
+      "elements": [
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "close button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 250,
+          "positionY": 99,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress",
+            "AXZoomWindow",
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "description": "this button also has an action to zoom the window",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 296,
+          "positionY": 99,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "minimize button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 273,
+          "positionY": 99,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        }
+      ],
+      "focused": true,
+      "positionX": 240,
+      "positionY": 90,
+      "sizeHeight": 900,
+      "sizeWidth": 1440,
+      "title": "focus.svg — k141-one",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Finder",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 3,
+          "children": [
+            {
+              "actions": [
+                "AXScrollLeftByPage",
+                "AXScrollRightByPage",
+                "AXScrollUpByPage",
+                "AXScrollDownByPage"
+              ],
+              "childCount": 2,
+              "children": [
+                {
+                  "actions": [
+                    "AXShowMenu"
+                  ],
+                  "childCount": 24,
+                  "description": "outline",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_NS:8",
+                  "label": "sidebar",
+                  "platformRole": "AXOutline",
+                  "positionX": 507,
+                  "positionY": 215,
+                  "role": "tree",
+                  "sizeHeight": 748,
+                  "sizeWidth": 162
+                }
+              ],
+              "description": "scroll area",
+              "enabled": false,
+              "focused": false,
+              "id": "_NS:61",
+              "platformRole": "AXScrollArea",
+              "positionX": 508,
+              "positionY": 216,
+              "role": "scroll-area",
+              "sizeHeight": 376,
+              "sizeWidth": 177
+            },
+            {
+              "actions": [],
+              "childCount": 3,
+              "children": [
+                {
+                  "actions": [
+                    "AXScrollLeftByPage",
+                    "AXScrollRightByPage",
+                    "AXScrollUpByPage",
+                    "AXScrollDownByPage"
+                  ],
+                  "childCount": 1,
+                  "description": "scroll area",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "_NS:23",
+                  "platformRole": "AXScrollArea",
+                  "positionX": 685,
+                  "positionY": 216,
+                  "role": "scroll-area",
+                  "sizeHeight": 384,
+                  "sizeWidth": 735
+                }
+              ],
+              "description": "split group",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXSplitGroup",
+              "positionX": 500,
+              "positionY": 164,
+              "role": "splitter",
+              "sizeHeight": 436,
+              "sizeWidth": 920
+            }
+          ],
+          "description": "split group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXSplitGroup",
+          "positionX": 500,
+          "positionY": 164,
+          "role": "splitter",
+          "sizeHeight": 436,
+          "sizeWidth": 920
+        },
+        {
+          "actions": [
+            "AXShowMenu"
+          ],
+          "childCount": 7,
+          "children": [
+            {
+              "actions": [
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "description": "See folders you viewed previously",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 689,
+              "positionY": 164,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 81
+            },
+            {
+              "actions": [
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "description": "Show items as icons, in a list, in columns, or in a gallery",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 1011,
+              "positionY": 164,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 156
+            },
+            {
+              "actions": [
+                "AXShowMenu",
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Change the item grouping (hold down Option to change the sort)",
+              "enabled": true,
+              "focused": false,
+              "label": "Group",
+              "platformRole": "AXMenuButton",
+              "positionX": 1175,
+              "positionY": 164,
+              "role": "menu-item",
+              "sizeHeight": 52,
+              "sizeWidth": 58
+            },
+            {
+              "actions": [
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Share the selected items",
+              "enabled": false,
+              "focused": false,
+              "label": "Share",
+              "platformRole": "AXButton",
+              "positionX": 1241,
+              "positionY": 164,
+              "role": "button",
+              "sizeHeight": 52,
+              "sizeWidth": 41
+            },
+            {
+              "actions": [
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Edit Tags",
+              "enabled": false,
+              "focused": false,
+              "label": "Edit Tags",
+              "platformRole": "AXButton",
+              "positionX": 1282,
+              "positionY": 164,
+              "role": "button",
+              "sizeHeight": 52,
+              "sizeWidth": 40
+            },
+            {
+              "actions": [
+                "AXShowMenu",
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Perform tasks with the selected items",
+              "enabled": true,
+              "focused": false,
+              "label": "Action",
+              "platformRole": "AXMenuButton",
+              "positionX": 1322,
+              "positionY": 164,
+              "role": "menu-item",
+              "sizeHeight": 52,
+              "sizeWidth": 41
+            },
+            {
+              "actions": [
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "children": [
+                {
+                  "actions": [
+                    "AXPress"
+                  ],
+                  "childCount": 0,
+                  "description": "button",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Search",
+                  "platformRole": "AXButton",
+                  "positionX": 1374,
+                  "positionY": 171,
+                  "role": "button",
+                  "sizeHeight": 38,
+                  "sizeWidth": 39
+                }
+              ],
+              "description": "group",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 1371,
+              "positionY": 164,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 45
+            }
+          ],
+          "description": "toolbar",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXToolbar",
+          "positionX": 500,
+          "positionY": 164,
+          "role": "toolbar",
+          "sizeHeight": 52,
+          "sizeWidth": 920
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "close button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 518,
+          "positionY": 182,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress",
+            "AXZoomWindow",
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "description": "this button also has an action to zoom the window",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 564,
+          "positionY": 182,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "minimize button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 541,
+          "positionY": 182,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "text",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXStaticText",
+          "positionX": 770,
+          "positionY": 164,
+          "role": "text",
+          "sizeHeight": 52,
+          "sizeWidth": 241,
+          "value": "Recents"
+        }
+      ],
+      "focused": false,
+      "positionX": 500,
+      "positionY": 164,
+      "sizeHeight": 436,
+      "sizeWidth": 920,
+      "title": "Recents",
+      "windowType": "standard"
+    },
+    {
+      "appName": "universalAccessAuthWarn",
+      "elements": [
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "button",
+          "enabled": true,
+          "focused": true,
+          "id": "_NS:67",
+          "label": "Open System Settings",
+          "platformRole": "AXButton",
+          "positionX": 972,
+          "positionY": 393,
+          "role": "button",
+          "sizeHeight": 26,
+          "sizeWidth": 161
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "button",
+          "enabled": true,
+          "focused": false,
+          "id": "_NS:60",
+          "label": "Deny",
+          "platformRole": "AXButton",
+          "positionX": 1143,
+          "positionY": 393,
+          "role": "button",
+          "sizeHeight": 26,
+          "sizeWidth": 57
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "button",
+          "enabled": true,
+          "focused": false,
+          "id": "_NS:55",
+          "label": "Help",
+          "platformRole": "AXButton",
+          "positionX": 777,
+          "positionY": 393,
+          "role": "button",
+          "sizeHeight": 26,
+          "sizeWidth": 26
+        }
+      ],
+      "focused": false,
+      "positionX": 758,
+      "positionY": 257,
+      "sizeHeight": 181,
+      "sizeWidth": 461,
+      "title": "Screen Recording",
+      "windowType": "standard"
+    },
+    {
+      "appName": "System Settings",
+      "elements": [
+        {
+          "actions": [
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "description": "group",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 824,
+              "positionY": 132,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 81
+            }
+          ],
+          "description": "toolbar",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXToolbar",
+          "positionX": 597,
+          "positionY": 132,
+          "role": "toolbar",
+          "sizeHeight": 52,
+          "sizeWidth": 723
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "close button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 615,
+          "positionY": 150,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress",
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "description": "zoom button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 661,
+          "positionY": 150,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "minimize button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 638,
+          "positionY": 150,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "text",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXStaticText",
+          "positionX": 905,
+          "positionY": 132,
+          "role": "text",
+          "sizeHeight": 52,
+          "sizeWidth": 403,
+          "value": "Accessibility"
+        }
+      ],
+      "focused": false,
+      "positionX": 597,
+      "positionY": 132,
+      "sizeHeight": 625,
+      "sizeWidth": 723,
+      "title": "Accessibility",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Notification Center",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXShowMenu"
+              ],
+              "childCount": 2,
+              "description": "widget",
+              "enabled": true,
+              "focused": false,
+              "id": "widget-local:com.apple.Photos:com.apple.Photos.PhotosReliveWidget:com.apple.Photos.PhotosReliveWidget",
+              "label": "Photos",
+              "platformRole": "AXGroup",
+              "positionX": 16,
+              "positionY": 226,
+              "role": "group",
+              "sizeHeight": 164,
+              "sizeWidth": 344
+            }
+          ],
+          "description": "group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXGroup",
+          "positionX": 8,
+          "positionY": 218,
+          "role": "group",
+          "sizeHeight": 180,
+          "sizeWidth": 360
+        }
+      ],
+      "focused": false,
+      "positionX": 8,
+      "positionY": 218,
+      "sizeHeight": 180,
+      "sizeWidth": 360,
+      "title": "Featured",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Notification Center",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXShowMenu"
+              ],
+              "childCount": 1,
+              "description": "widget",
+              "enabled": true,
+              "focused": false,
+              "id": "widget-local:com.apple.weather:com.apple.weather.widget:com.apple.weather",
+              "label": "Weather",
+              "platformRole": "AXGroup",
+              "positionX": 196,
+              "positionY": 46,
+              "role": "group",
+              "sizeHeight": 164,
+              "sizeWidth": 164
+            }
+          ],
+          "description": "group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXGroup",
+          "positionX": 188,
+          "positionY": 38,
+          "role": "group",
+          "sizeHeight": 180,
+          "sizeWidth": 180
+        }
+      ],
+      "focused": false,
+      "positionX": 188,
+      "positionY": 38,
+      "sizeHeight": 180,
+      "sizeWidth": 180,
+      "title": "Forecast",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Notification Center",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXShowMenu"
+              ],
+              "childCount": 1,
+              "description": "widget",
+              "enabled": true,
+              "focused": false,
+              "id": "widget-local:com.apple.iCal:com.apple.iCal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarMonthWidget",
+              "label": "Calendar",
+              "platformRole": "AXGroup",
+              "positionX": 16,
+              "positionY": 46,
+              "role": "group",
+              "sizeHeight": 164,
+              "sizeWidth": 164
+            }
+          ],
+          "description": "group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXGroup",
+          "positionX": 8,
+          "positionY": 38,
+          "role": "group",
+          "sizeHeight": 180,
+          "sizeWidth": 180
+        }
+      ],
+      "focused": false,
+      "positionX": 8,
+      "positionY": 38,
+      "sizeHeight": 180,
+      "sizeWidth": 180,
+      "title": "Month",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Code",
+      "elements": [
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 21,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_aboutThisMacRequested:",
+                  "label": "About This Mac",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_systemInformationRequested:",
+                  "label": "System Information",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_systemSettingsRequested:",
+                  "label": "System Settings…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_appStoreRequested:",
+                  "label": "App Store",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_recentsRequested:",
+                  "label": "Recent Items",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_forceQuitPanelRequested:",
+                  "label": "Force Quit…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_forceQuitRequested:",
+                  "label": "Force Quit Code",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_sleepRequested:",
+                  "label": "Sleep",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_restartRequested:",
+                  "label": "Restart…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_restartNowRequested:",
+                  "label": "Restart",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_shutDownRequested:",
+                  "label": "Shut Down…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_shutDownNowRequested:",
+                  "label": "Shut Down",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_lockScreenRequested:",
+                  "label": "Lock Screen",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_logOutRequested:",
+                  "label": "Log Out Managed via Tart…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_logOutNowRequested:",
+                  "label": "Log Out Managed via Tart",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Apple",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 10,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 34
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 12,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "About Visual Studio Code",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Check for Updates…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Preferences",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Services",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "hide:",
+                  "label": "Hide Visual Studio Code",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "hideOtherApplications:",
+                  "label": "Hide Others",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "unhideAllApplications:",
+                  "label": "Show All",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Quit Visual Studio Code",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Code",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 44,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 54
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 26,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "New Text File",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "New File…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "New Window",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "New Window with Profile",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Open…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Open Folder…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Open Workspace from File…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Open Recent",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Add Folder to Workspace…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Save Workspace As…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Duplicate Workspace",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Save",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Save As…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Save All",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Share",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Auto Save",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Revert File",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Close Editor",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Close Folder [⌘K F]",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Close Window",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "File",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 98,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 42
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 20,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Undo",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Redo",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "cut:",
+                  "label": "Cut",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "copy:",
+                  "label": "Copy",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "paste:",
+                  "label": "Paste",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Find",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Replace",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Find in Files",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Replace in Files",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Toggle Line Comment",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Toggle Block Comment",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Emmet: Expand Abbreviation",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_NSMenuItemAutoFillIdentifier",
+                  "label": "AutoFill",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "startDictation:",
+                  "label": "Start Dictation…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "orderFrontCharacterPalette:",
+                  "label": "Emoji & Symbols",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Edit",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 140,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 44
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 19,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Select All",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Expand Selection",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Shrink Selection",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Copy Line Up",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Copy Line Down",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Move Line Up",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Move Line Down",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Duplicate Selection",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Add Cursor Above",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Add Cursor Below",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Add Cursors to Line Ends",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Add Next Occurrence",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Add Previous Occurrence",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Select All Occurrences",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Switch to Cmd+Click for Multi-Cursor",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Column Selection Mode",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Selection",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 184,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 77
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 22,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Command Palette…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Open View…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Appearance",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Editor Layout",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Explorer",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Search",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Source Control",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Run",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Extensions",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Chat",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Browser",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Problems",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Output",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Debug Console",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Terminal",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Word Wrap",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "toggleFullScreen:",
+                  "label": "Enter Full Screen",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "View",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 261,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 50
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 25,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Back",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Forward",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Last Edit Location [⌘K ⌘Q]",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Switch Editor",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Switch Group",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to File…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Symbol in Workspace…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Symbol in Editor…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Definition",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Declaration",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Type Definition",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Implementations",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to References",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Line/Column…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Go to Bracket",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Next Problem",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Previous Problem",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Next Change",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Previous Change",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Go",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 311,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 38
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 21,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Start Debugging",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Run Without Debugging",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Stop Debugging",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Restart Debugging",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Open Configurations",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Add Configuration…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Step Over",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Step Into",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Step Out",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Continue",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Toggle Breakpoint",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "New Breakpoint",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Enable All Breakpoints",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Disable All Breakpoints",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Remove All Breakpoints",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Install Additional Debuggers…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Run",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 349,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 44
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 15,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "New Terminal",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Split Terminal",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "New Terminal Window",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Run Task…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Run Build Task…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Run Active File",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Run Selected Text",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Show Running Tasks…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Restart Running Task…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Terminate Task…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Configure Tasks…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Configure Default Build Task…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Terminal",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 393,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 72
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 18,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "performMiniaturize:",
+                  "label": "Minimize",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "miniaturizeAll:",
+                  "label": "Minimize All",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "performZoom:",
+                  "label": "Zoom",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "zoomAll:",
+                  "label": "Zoom All",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_zoomFill:",
+                  "label": "Fill",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_zoomCenter:",
+                  "label": "Center",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Move & Resize",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 1,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Full Screen Tile",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_removeWindowFromStageManagerSet:",
+                  "label": "Remove Window from Set",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Switch Window…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "arrangeInFront:",
+                  "label": "Bring All to Front",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "alternateArrangeInFront:",
+                  "label": "Arrange in Front",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "makeKeyAndOrderFront:",
+                  "label": "focus.svg — k141-one",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Window",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 465,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 69
+        },
+        {
+          "actions": [
+            "AXCancel",
+            "AXPress",
+            "AXPick"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXCancel"
+              ],
+              "childCount": 22,
+              "children": [
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Welcome",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Show All Commands",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Documentation",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Editor Playground",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Open Walkthrough…",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Show Release Notes",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Get Started with Accessibility Features",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Ask @vscode",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Keyboard Shortcuts Reference [⌘K ⌘R]",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Video Tutorials",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Tips and Tricks",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Join Us on YouTube",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Search Feature Requests",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Report Issue",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "View License",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Privacy Statement",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": false,
+                  "focused": false,
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Toggle Developer Tools",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                },
+                {
+                  "actions": [
+                    "AXCancel",
+                    "AXPress",
+                    "AXPick"
+                  ],
+                  "childCount": 0,
+                  "description": "menu item",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "itemSelected:",
+                  "label": "Open Process Explorer",
+                  "platformRole": "AXMenuItem",
+                  "positionX": 0,
+                  "positionY": 1080,
+                  "role": "menu-item",
+                  "sizeHeight": 0,
+                  "sizeWidth": 0
+                }
+              ],
+              "description": "menu",
+              "enabled": true,
+              "focused": false,
+              "platformRole": "AXMenu",
+              "positionX": 0,
+              "positionY": 1080,
+              "role": "menu",
+              "sizeHeight": 0,
+              "sizeWidth": 0
+            }
+          ],
+          "description": "menu bar item",
+          "enabled": true,
+          "focused": false,
+          "label": "Help",
+          "platformRole": "AXMenuBarItem",
+          "positionX": 534,
+          "positionY": 0,
+          "role": "menu-item",
+          "sizeHeight": 30,
+          "sizeWidth": 48
+        }
+      ],
+      "focused": false,
+      "positionX": 0,
+      "positionY": 0,
+      "sizeHeight": 30,
+      "sizeWidth": 1920,
+      "title": "Menu Bar",
+      "windowType": "menuBar"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "pilot-two-stale",
+  "started": "2026-09-14T17:18:06.931Z",
+  "off": {
+    "action": 0,
+    "actionReturned": 1789406290.086102,
+    "after": 0,
+    "before": 1,
+    "ended": 1789406290.087718,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789406290.0877,
+        "value": 0
+      }
+    ],
+    "pidAfter": 777,
+    "pidBefore": 777,
+    "settingsPID": 818,
+    "started": 1789406290.085722,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789406293.749198,
+    "after": 1,
+    "before": 0,
+    "ended": 1789406293.751363,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789406293.751344,
+        "value": 1
+      }
+    ],
+    "pidAfter": 777,
+    "pidBefore": 777,
+    "settingsPID": 818,
+    "started": 1789406293.748783,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "ended": "2026-09-14T17:18:15.780Z"
+}

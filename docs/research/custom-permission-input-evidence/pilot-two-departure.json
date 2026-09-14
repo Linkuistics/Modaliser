@@ -1,0 +1,54 @@
+{
+  "name": "pilot-two-departure",
+  "started": "2026-09-14T17:18:42.819Z",
+  "fixtureSeam": "prepare/admit while keyboard capture is suspended",
+  "off": {
+    "action": 0,
+    "actionReturned": 1789406326.033365,
+    "after": 0,
+    "before": 1,
+    "ended": 1789406326.03549,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789406326.0354738,
+        "value": 0
+      }
+    ],
+    "pidAfter": 777,
+    "pidBefore": 777,
+    "settingsPID": 818,
+    "started": 1789406326.032975,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789406332.223186,
+    "after": 1,
+    "before": 0,
+    "ended": 1789406332.224594,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789406332.224576,
+        "value": 1
+      }
+    ],
+    "pidAfter": 777,
+    "pidBefore": 777,
+    "settingsPID": 818,
+    "started": 1789406332.2227612,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "ended": "2026-09-14T17:18:53.653Z"
+}

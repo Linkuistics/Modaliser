@@ -91,8 +91,14 @@ image selection. A
 now confirms loss on an existing ready source without reported application
 departure: fresh trust is false and AX returns apiDisabled, yet readiness
 persists. Terminal input stops in the denied cohort and returns after
-restoration. The authority repair, revocation during outstanding work and
-keyboard availability while denied remain unqualified. Outstanding layout cases,
+restoration. An [input-path experiment](../research/custom-native-permission-input.md)
+now observes every denied key entering the tap and passing through its callback,
+with delivery returning when the tap stops. A suspension candidate preserves
+settled denied input, clears an old list, preserves native notice cleanup and
+supports a fresh painted image keyboard retry. It still loses the first key
+when that callback observes denial; callback-proxy forwarding also fails this
+case. Full transition availability, authority repair and revocation during
+outstanding work remain unqualified. Outstanding layout cases,
 product limits and complete final acceptance also remain prerequisites for
 adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -248,9 +254,11 @@ on application departure or idle disposal, and is replaced by later acquisition.
 Expiry must continue during native menu tracking; it must not move acquisition
 or Scheme work into that nested event loop. The experiment's eight-second lease
 is a qualification guard, not a chosen product display duration or a deadline
-for entered native work. A fresh printable key reaches the original terminal
-while this notice is shown. Other post-denial input was inconsistent, as in the
-baseline; normal keyboard availability under revoked permission remains open.
+for entered native work. Printable and arrow keys reach the original terminal
+with the suspension candidate's tap disabled. Its preservation controls use the
+existing prepare/admit fixture seam to show this notice while shortcuts are
+unavailable; they do not qualify an automatic feedback route from capture loss.
+Normal keyboard availability across the permission transition remains open.
 
 Observe permission outside Scheme admission, revoke future authority when loss
 is observed, and preserve actual-return ownership for existing work. Restoring
@@ -267,6 +275,19 @@ the diagnostic sample deliberately changes no authority. Ordinary printable and
 arrow input must also be qualified under denial before adoption. Granted and
 restored terminal controls do not substitute for that denied-input requirement
 or the later explicit painted-overlay image retry.
+
+The keyboard suspension experiment invalidates queued keyboard generations,
+discards transient buffering and catch-all state, and runs canonical modal
+cleanup through the existing evaluation fence. Capture can resume only after
+cleanup and a fresh granted observation. Detached buffers keep their original
+generation through each dispatch/posting admission check. These checks do not
+cancel already admitted synchronous calls or Scheme work already executing.
+The old list does not become active again on restoration; a fresh listing and
+selection is required. The polling cadence is an experimental setting rather
+than a guaranteed detection deadline. An immediate first-key counterexample
+prevents treating this settled-input result as the full keyboard remedy. The
+source-ready flag during denial and held-return obligations remain independent
+work; capture suspension does not repair or waive them.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold

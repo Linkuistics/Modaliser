@@ -1,0 +1,139 @@
+{
+  "label": "final",
+  "verifiedAt": "2026-09-14T17:45:57.824Z",
+  "summary": {
+    "granted": {
+      "process": 1672,
+      "targetPID": 777,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789407099.925819,
+      "sourceGeneration": 1,
+      "tapCallbacks": 8
+    },
+    "denied": {
+      "process": 1672,
+      "targetPID": 777,
+      "trusted": false,
+      "axError": -25211,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789407105.678308,
+      "sourceGeneration": 1,
+      "tapCallbacks": 0
+    },
+    "restored": {
+      "process": 1672,
+      "targetPID": 777,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789407111.430018,
+      "sourceGeneration": 1,
+      "tapCallbacks": 8
+    }
+  },
+  "guestInputs": 3264,
+  "hostInputs": 71,
+  "rejectedMutations": [
+    "missing input",
+    "uncompleted key",
+    "stale focus",
+    "reused after snapshot",
+    "contradictory trust journal",
+    "lost native interval",
+    "false input success"
+  ],
+  "lifecycle": {
+    "pid": 1672,
+    "proof": {
+      "mapping": {
+        "column": 1,
+        "container": "8f01a7a1-5c3e-4b8a-ad80-8a1dfc2805f2",
+        "groups": 1,
+        "leafPath": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "name": "focus.svg",
+        "placeholder": "webview-editor-element-f03034f2-a4c9-42ca-9b0c-4b4efa8e3a53",
+        "slot": 0
+      },
+      "imageCount": 1,
+      "scroll": 441,
+      "nativeReads": 3796,
+      "seconds": 0.4404301250001481
+    },
+    "staleSelection": "discarded",
+    "feedback": "application notice via fixture seam, expiry during tracking and actual departure"
+  },
+  "transitions": [
+    {
+      "label": "pilot",
+      "input": "\u001b[Bx\u001b[A",
+      "lossAfterSwitchReturn": 0.06333208084106445,
+      "tapStages": [
+        "tap-entry",
+        "permission-suspended",
+        "permission-pass",
+        "permission-cleaned",
+        "tap-entry",
+        "permission-pass"
+      ],
+      "passed": false
+    },
+    {
+      "label": "proxy",
+      "input": "\u001b[Bx\u001b[A",
+      "lossAfterSwitchReturn": 0.08129596710205078,
+      "tapStages": [
+        "tap-entry",
+        "permission-suspended",
+        "permission-pass",
+        "permission-forward",
+        "permission-cleaned",
+        "tap-entry",
+        "permission-pass"
+      ],
+      "passed": false
+    },
+    {
+      "label": "final",
+      "input": "q\u001b[Bx\u001b[A",
+      "lossAfterSwitchReturn": 0.13395905494689941,
+      "tapStages": [
+        "permission-suspended",
+        "permission-cleaned",
+        "tap-entry",
+        "permission-pass"
+      ],
+      "passed": true
+    }
+  ],
+  "qualification": "settled suspension only; first-key transition remains k165; source authority and held native work remain k163"
+}

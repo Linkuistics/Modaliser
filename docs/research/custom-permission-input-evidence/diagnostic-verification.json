@@ -1,0 +1,57 @@
+{
+  "label": "diagnostic",
+  "summary": {
+    "granted": {
+      "process": 891,
+      "targetPID": 777,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789404942.947346,
+      "sourceGeneration": 1,
+      "tapCallbacks": 8
+    },
+    "denied": {
+      "process": 891,
+      "targetPID": 777,
+      "trusted": false,
+      "axError": -25211,
+      "ready": true,
+      "input": "",
+      "sampleTime": 1789404949.60112,
+      "sourceGeneration": 1,
+      "tapCallbacks": 8
+    },
+    "stopped": {
+      "process": 891,
+      "targetPID": 777,
+      "trusted": false,
+      "axError": -25211,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789404955.792726,
+      "sourceGeneration": 1,
+      "tapCallbacks": 0
+    },
+    "restored": {
+      "process": 891,
+      "targetPID": 777,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789404961.751978,
+      "sourceGeneration": 1,
+      "tapCallbacks": 0
+    }
+  },
+  "rejectedMutations": [
+    "missing input",
+    "uncompleted key",
+    "stale focus",
+    "reused after snapshot",
+    "contradictory trust journal",
+    "lost native interval"
+  ]
+}

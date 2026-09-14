@@ -1,0 +1,58 @@
+{
+  "name": "pilot-two-tracking",
+  "started": "2026-09-14T17:18:15.780Z",
+  "fixtureSeam": "prepare/admit while keyboard capture is suspended",
+  "off": {
+    "action": 0,
+    "actionReturned": 1789406299.0882978,
+    "after": 0,
+    "before": 1,
+    "ended": 1789406299.090529,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789406299.090508,
+        "value": 0
+      }
+    ],
+    "pidAfter": 777,
+    "pidBefore": 777,
+    "settingsPID": 818,
+    "started": 1789406299.087884,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "expiry": {
+    "mode": "NSEventTrackingRunLoopMode",
+    "seconds": 8.001897096633911
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789406316.739799,
+    "after": 1,
+    "before": 0,
+    "ended": 1789406316.742157,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789406316.742137,
+        "value": 1
+      }
+    ],
+    "pidAfter": 777,
+    "pidBefore": 777,
+    "settingsPID": 818,
+    "started": 1789406316.739362,
+    "launcherTimedOut": true,
+    "launcherExit": -1
+  },
+  "ended": "2026-09-14T17:18:42.819Z"
+}

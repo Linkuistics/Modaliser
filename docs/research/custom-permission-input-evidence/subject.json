@@ -1,0 +1,82 @@
+{
+  "task": "custom-native-permission-suspension-k164",
+  "parentTask": "custom-native-permission-input-k162",
+  "experimental": true,
+  "vm": "custom-permission-input-k162",
+  "predecessor": "../custom-permission-revocation-evidence/subject.json",
+  "bindings": {
+    "diagnostic": {
+      "replacements": {
+        "K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+        "K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+        "K162FocusExperiment.swift": "diagnostic-source/FocusExperiment.swift",
+        "K162BindingObservation.swift": "BindingObservation.swift",
+        "K162SourceWire.swift": "SourceWire.swift",
+        "K162SwiftCarrier.swift": "SwiftCarrier.swift",
+        "K162ImageObservation.swift": "ImageObservation.swift",
+        "K162ImageWire.swift": "ImageWire.swift",
+        "K162ImagePreparation.swift": "ImagePreparation.swift",
+        "K162LifetimeProbe.swift": "LifetimeProbe.swift",
+        "K162InputProbe.swift": "diagnostic-source/InputProbe.swift",
+        "KeyboardCapture.swift": "diagnostic-source/KeyboardCapture.swift",
+        "KeyboardLibrary.swift": "diagnostic-source/KeyboardLibrary.swift"
+      },
+      "build": "diagnostic-build.json",
+      "buildSHA256": "a733489eecefa1963b94efca66ee7ec163381a7c8911bb88bca126f386fe83cb",
+      "binary": "diagnostic-binary-identity.json",
+      "compiledSHA256": "720234119ffd5b30231d690e1dba2d28a3f15d35c280860ab91f13777703ca99",
+      "deployedSHA256": "b547162642f89756395616fec728c05f8d2e906ed2cb860668b5637a5fca69a0"
+    },
+    "candidate": {
+      "replacements": {
+        "K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+        "K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+        "K162FocusExperiment.swift": "FocusExperiment.swift",
+        "K162BindingObservation.swift": "BindingObservation.swift",
+        "K162SourceWire.swift": "SourceWire.swift",
+        "K162SwiftCarrier.swift": "SwiftCarrier.swift",
+        "K162ImageObservation.swift": "ImageObservation.swift",
+        "K162ImageWire.swift": "ImageWire.swift",
+        "K162ImagePreparation.swift": "ImagePreparation.swift",
+        "K162LifetimeProbe.swift": "LifetimeProbe.swift",
+        "K162InputProbe.swift": "InputProbe.swift",
+        "KeyboardCapture.swift": "KeyboardCapture.swift",
+        "KeyboardLibrary.swift": "KeyboardLibrary.swift",
+        "KeyboardHandlerRegistry.swift": "KeyboardHandlerRegistry.swift",
+        "K162KeyboardPermissionGate.swift": "KeyboardPermissionGate.swift"
+      },
+      "build": "candidate-build.json",
+      "buildSHA256": "9795c5338dd9f8a3059412ad6e570fdf4ea7325029e63e3da65105817b5cda9e",
+      "binary": "candidate-binary-identity.json",
+      "compiledSHA256": "bf23b86fb4edc8740354c07cb529f25ee7a06299489375fb4a15d907a582350e",
+      "deployedSHA256": "0113b10e758421acdef3d85749a4ca701970ab5483f2bd8a4e11f92b526f9000"
+    },
+    "proxy": {
+      "replacements": {
+        "K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+        "K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+        "K162FocusExperiment.swift": "FocusExperiment.swift",
+        "K162BindingObservation.swift": "BindingObservation.swift",
+        "K162SourceWire.swift": "SourceWire.swift",
+        "K162SwiftCarrier.swift": "SwiftCarrier.swift",
+        "K162ImageObservation.swift": "ImageObservation.swift",
+        "K162ImageWire.swift": "ImageWire.swift",
+        "K162ImagePreparation.swift": "ImagePreparation.swift",
+        "K162LifetimeProbe.swift": "LifetimeProbe.swift",
+        "K162InputProbe.swift": "InputProbe.swift",
+        "KeyboardCapture.swift": "proxy-KeyboardCapture.swift",
+        "KeyboardLibrary.swift": "KeyboardLibrary.swift",
+        "KeyboardHandlerRegistry.swift": "KeyboardHandlerRegistry.swift",
+        "K162KeyboardPermissionGate.swift": "KeyboardPermissionGate.swift"
+      },
+      "build": "proxy-build.json",
+      "buildSHA256": "44c9469fcc95682e2116a3c6a16a9ca7e506e888da49f3f63a48e09bb4658096",
+      "binary": "proxy-binary-identity.json",
+      "compiledSHA256": "d41b288db2aec87c2643f35882a343e46374c1bff660277e1a219426930d6e1a",
+      "deployedSHA256": "b13b677ccab024bcfcdaef328fc14d88b48a0f42bc955134a196216b6e0ffb7e"
+    }
+  },
+  "inheritance": "Controller lifetime/source behavior and all seven retained-work helpers remain byte-identical after removing the two explicit keyboard diagnostic commands.",
+  "finalVariant": "candidate",
+  "boundary": "Settled keyboard capture/queued callbacks only. First-event transition loss remains k165. Source authority, entered Scheme/native work and held return qualification belong to k163."
+}

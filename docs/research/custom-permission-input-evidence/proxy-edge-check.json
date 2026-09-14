@@ -1,0 +1,15 @@
+{
+  "label": "proxy",
+  "input": "\u001b[Bx\u001b[A",
+  "lossAfterSwitchReturn": 0.08129596710205078,
+  "tapStages": [
+    "tap-entry",
+    "permission-suspended",
+    "permission-pass",
+    "permission-forward",
+    "permission-cleaned",
+    "tap-entry",
+    "permission-pass"
+  ],
+  "passed": false
+}

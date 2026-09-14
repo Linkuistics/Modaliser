@@ -60,3 +60,13 @@ Preserve all predecessor evidence and the live-state ADR. No host GUI/permission
   baseline; then resolve denied keyboard availability; then compose loss
   observation with all retained-work and feedback conditions above. Only the
   first child runs in this session.
+
+## Input transition qualification
+
+k162 decomposed into custom-native-permission-suspension-k164 and
+custom-native-permission-transition-k165. The suspension candidate restores
+ordinary input after denial is observed and capture is disabled, but the first
+key can already be lost. The callback-proxy forwarding control also fails that
+case. Consume docs/research/custom-native-permission-input.md and complete k165
+before using the candidate for k163's independent source/retained-work lifecycle
+qualification. The inherited ready flag during denial remains a known defect.

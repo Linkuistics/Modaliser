@@ -1,4 +1,4 @@
-# custom-native-permission-input-k162
+# custom-native-permission-input-k162 — brief
 
 
 ## Goal
@@ -38,3 +38,14 @@ The helper readback may lag its press return; complete output after a launcher
 timeout proves those returned reads, not helper process exit. Compare receipt
 and AX/CDP timestamps only within their respective host and guest clocks.
 Keep the nonce-based capture and five rejected oracle counterexamples.
+
+## Decomposition decision
+
+custom-native-permission-suspension-k164 establishes the active-tap diagnosis
+and settled suspension behavior, with immutable positive controls and two
+first-event counterexamples. Both returning the current event and forwarding it
+through the callback proxy lose the first q when denial is observed in that
+callback. custom-native-permission-transition-k165 owns this precise remaining
+input boundary. No original Done when above is waived; k162 remains live and
+must close before custom-native-permission-retention-k163. Source authority and
+held native work remain that later leaf's work.
