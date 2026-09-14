@@ -1,0 +1,89 @@
+{
+  "kind": "diagnostic baseline, no lifecycle remedy",
+  "task": "custom-native-permission-stimulus-k161",
+  "parent": "custom-native-permission-revocation-k160",
+  "vm": "custom-permission-revocation-k160",
+  "inherited": {
+    "manifest": "../custom-permission-feedback-evidence/subject.json",
+    "manifestSHA256": "b63698474cc6c36fa5503ab9df8a18d10abd08ecdd534a3901576ae04b8c523e",
+    "FocusExperimentSHA256": "1499035e0396d18a59c169140b25a1d5203449869dbd8452ff2a89e5bfcdc572",
+    "binarySHA256": "9ce5f0c86306b70ed2934fdbc8d533794138ec130539487a25f847c8413e8ce3"
+  },
+  "sources": [
+    {
+      "name": "HostAdmission",
+      "path": "docs/research/custom-native-host-evidence/HostAdmission.swift",
+      "sha256": "0b442271e43151bcf8c992b98f38bfb5ff7c7c7246949902206d7b314e3c61fe"
+    },
+    {
+      "name": "FocusExperiment",
+      "path": "docs/research/custom-permission-revocation-evidence/FocusExperiment.swift",
+      "sha256": "30b2d6c8821b5da435cc7aa5cfb1f59f00044b9c734bef8050d9c9909462d9eb"
+    },
+    {
+      "name": "FocusCallbackRoute",
+      "path": "docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+      "sha256": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554"
+    },
+    {
+      "name": "BindingObservation",
+      "path": "docs/research/custom-permission-revocation-evidence/BindingObservation.swift",
+      "sha256": "9d26d4de041a3928ac0401488ac28e10b78d8ebb5fb5cdbbe1e53ae0147f5416"
+    },
+    {
+      "name": "SourceWire",
+      "path": "docs/research/custom-permission-revocation-evidence/SourceWire.swift",
+      "sha256": "3e86236cd74115d70a95d2392d0ba4f9881a5abd6db548c310888222aeeba476"
+    },
+    {
+      "name": "SwiftCarrier",
+      "path": "docs/research/custom-permission-revocation-evidence/SwiftCarrier.swift",
+      "sha256": "3adc6b91755844d04d90ed7b8eb9673fbac3295f3a617cf50b83bf9dd7ee3664"
+    },
+    {
+      "name": "ImageObservation",
+      "path": "docs/research/custom-permission-revocation-evidence/ImageObservation.swift",
+      "sha256": "8b9837055605e9f942cb1307345b33e7b0a3417420977960f70e6b570152234d"
+    },
+    {
+      "name": "ImageWire",
+      "path": "docs/research/custom-permission-revocation-evidence/ImageWire.swift",
+      "sha256": "a9e2f1cfdeb50ddf2be6a98366cad006771dbb2c96916a6f2387b19a032ff8c6"
+    },
+    {
+      "name": "ImagePreparation",
+      "path": "docs/research/custom-permission-revocation-evidence/ImagePreparation.swift",
+      "sha256": "d02e431a968b6bb21c81811d116c75ac203e1a1cc19781a000fbb733a2fde9cf"
+    },
+    {
+      "name": "LifetimeProbe",
+      "path": "docs/research/custom-permission-revocation-evidence/LifetimeProbe.swift",
+      "sha256": "e442c6f6f284c93769c2615a6a385df688ed6a9d66f776070cc8cca61ebd5b32"
+    }
+  ],
+  "onlyCandidateChange": "One explicit permission-sample fixture case; removing that case yields byte-identical k159 FocusExperiment.swift. Other candidate Swift sources are unchanged.",
+  "compiledBinary": "/tmp/modaliser-k161-diagnostic/Modaliser",
+  "compiledSHA256": "977bc562a60fe898e5ec30a2b4c155ca37fba0861b9ffa3986f2c80fb4c5c1b5",
+  "deployedSHA256": "2639b13b1517f67e8d249d8e64073a71214e548ecdc10dc1f32539ce81782ddd",
+  "stimulus": {
+    "source": "PermissionStimulus.swift",
+    "sourceSHA256": "8fa81318343da9b12944cb31dc3a6a00f748ab9bb59b55084b90e295c6290d4e",
+    "binary": "/tmp/k161-permission-stimulus",
+    "guestBinary": "/tmp/k160-permission-stimulus",
+    "binarySHA256": "a080eeb7186fbecce114627d1d2f30ec7ef6ef71cfda9a7cfbc55e9b3ffb75d3",
+    "command": [
+      "swiftc",
+      "docs/research/custom-permission-revocation-evidence/PermissionStimulus.swift",
+      "-o",
+      "/tmp/k161-permission-stimulus",
+      "-framework",
+      "AppKit",
+      "-framework",
+      "ApplicationServices"
+    ],
+    "qualification": "Guest-only stimulus; helper trust does not describe Modaliser"
+  },
+  "hostInputs": "measurement-before.json",
+  "guestInputs": "final-before-identity.txt",
+  "result": "verification.json"
+}

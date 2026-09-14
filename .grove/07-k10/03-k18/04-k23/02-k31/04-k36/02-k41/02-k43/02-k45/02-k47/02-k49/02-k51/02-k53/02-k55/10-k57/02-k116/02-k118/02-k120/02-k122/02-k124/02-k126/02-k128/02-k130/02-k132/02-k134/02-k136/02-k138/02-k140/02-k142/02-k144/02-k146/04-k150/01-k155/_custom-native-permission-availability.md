@@ -21,3 +21,8 @@ Use the agreed native/admission/activation seams and only the owned, pinned cust
 - Adopt the first child of the mandated k150 decomposition. Test permission and user-visible refusal at the real runtime before changing the candidate. No further requirements interview is needed; the existing seams and explicit-retry contract bind.
 - The OS stimulus needed its own qualification: tccutil reset removed the Settings row while existing AX reads and image focus still succeeded. A real toggle-off instead produced apiDisabled during observer registration and no feedback. Decompose at this new evidence boundary: k157 establishes and verifies the baseline and restored-permission control; k158 owns the repair and retained-work qualification. The full parent contract remains unchanged.
 - k157 delivers `docs/research/custom-native-permission-baseline.md`: actual F6/h denial, same-process explicit retry and trusted image scrolling, fixed sys-inclusive identity, rejected evidence counter-controls and stopped VM. Its saved trust field is historical at denied registration. The repair and held-work tests remain with k158; consult the report's exclusions before reusing any observation.
+- k161 adds docs/research/custom-native-permission-revocation.md: a real background
+  permission stimulus, fresh false trust/apiDisabled while readiness persists,
+  and granted/denied/restored terminal controls on fixed inputs. k158 remains
+  live through k160's input and retained-work children. No held-work,
+  denied-input remedy, numerical limit or final adoption condition closes here.

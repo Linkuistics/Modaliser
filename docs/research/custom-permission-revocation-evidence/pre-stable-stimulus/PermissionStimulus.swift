@@ -1,0 +1,75 @@
+// TestAnyware guest-only stimulus. Acts on the real Settings permission switch
+// without activating Settings or invoking a Modaliser cancellation fixture.
+import AppKit
+import ApplicationServices
+import Foundation
+
+enum StimulusFailure: Error { case refused(String) }
+
+func attribute(_ element: AXUIElement, _ name: String) throws -> CFTypeRef? {
+    var value: CFTypeRef?
+    let error = AXUIElementCopyAttributeValue(element, name as CFString, &value)
+    if error == .noValue || error == .attributeUnsupported { return nil }
+    guard error == .success else { throw StimulusFailure.refused("\(name): \(error.rawValue)") }
+    return value
+}
+
+func run() throws -> [String: Any] {
+    guard CommandLine.arguments.count == 2,
+          ["inspect", "off", "on"].contains(CommandLine.arguments[1])
+    else { throw StimulusFailure.refused("expected inspect, off or on") }
+    let mode = CommandLine.arguments[1]
+    guard let settings = NSRunningApplication.runningApplications(withBundleIdentifier: "com.apple.systempreferences").first
+    else { throw StimulusFailure.refused("Settings must already be open") }
+    let app = AXUIElementCreateApplication(settings.processIdentifier)
+    guard let windows = try attribute(app, "AXWindows") as? [AXUIElement]
+    else { throw StimulusFailure.refused("Settings windows unavailable") }
+    var candidates: [AXUIElement] = []
+    var count = 0
+    func walk(_ element: AXUIElement, depth: Int) throws {
+        count += 1
+        guard count <= 1200, depth <= 24 else { throw StimulusFailure.refused("bounded Settings tree exceeded") }
+        if try attribute(element, "AXIdentifier") as? String == "Modaliser_Toggle" {
+            candidates.append(element)
+        }
+        if let children = try attribute(element, "AXChildren") as? [AXUIElement] {
+            for child in children { try walk(child, depth: depth + 1) }
+        }
+    }
+    for window in windows where try attribute(window, "AXTitle") as? String == "Accessibility" {
+        try walk(window, depth: 0)
+    }
+    guard candidates.count == 1, let target = candidates.first,
+          try attribute(target, "AXRole") as? String == "AXCheckBox",
+          let oldValue = try attribute(target, "AXValue") as? NSNumber
+    else { throw StimulusFailure.refused("expected one identified Modaliser permission checkbox") }
+    let front = NSWorkspace.shared.frontmostApplication
+    var result: [String: Any] = [
+        "mode": mode, "before": oldValue.intValue, "nodes": count,
+        "settingsPID": settings.processIdentifier, "helperTrusted": AXIsProcessTrusted(),
+        "frontBefore": front?.bundleIdentifier ?? "", "pidBefore": front?.processIdentifier ?? 0,
+        "started": Date().timeIntervalSince1970,
+    ]
+    if mode != "inspect" {
+        guard front?.bundleIdentifier == "com.microsoft.VSCode" else {
+            throw StimulusFailure.refused("Code must remain frontmost for the permission-first control")
+        }
+        let desired = mode == "on" ? 1 : 0
+        guard oldValue.intValue != desired else { throw StimulusFailure.refused("switch already in requested state") }
+        result["action"] = AXUIElementPerformAction(target, kAXPressAction as CFString).rawValue
+    }
+    result["after"] = (try attribute(target, "AXValue") as? NSNumber)?.intValue ?? -1
+    result["frontAfter"] = NSWorkspace.shared.frontmostApplication?.bundleIdentifier ?? ""
+    result["pidAfter"] = NSWorkspace.shared.frontmostApplication?.processIdentifier ?? 0
+    result["ended"] = Date().timeIntervalSince1970
+    return result
+}
+
+do {
+    let result = try run()
+    let data = try JSONSerialization.data(withJSONObject: result, options: [.sortedKeys])
+    print(String(decoding: data, as: UTF8.self))
+} catch {
+    fputs("Permission stimulus refused: \(error)\n", stderr)
+    exit(1)
+}

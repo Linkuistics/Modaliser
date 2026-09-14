@@ -1,0 +1,217 @@
+{
+  "response": {
+    "command": "/tmp/k160-permission-stimulus inspect",
+    "exit_code": 0,
+    "ok": true,
+    "schema_version": "1.0",
+    "stderr": "",
+    "stdout": "{\"after\":0,\"before\":0,\"ended\":1789403568.1701159,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pidAfter\":757,\"pidBefore\":757,\"settingsPID\":845,\"started\":1789403568.169986}",
+    "timed_out": false
+  },
+  "state": {
+    "applicationNoticeDeadline": 0,
+    "axWatching": true,
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu1fo00j-m6-7n78s.sock",
+    "command": "4fe0b801-ccb4-449d-943f-bedd5f27a196",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1234,
+        "seq": 1,
+        "time": 1789403293.810083,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1fo00j-m6-7n78s.sock",
+        "seq": 2,
+        "time": 1789403327.689168
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1fo00j-m6-7n78s.sock",
+        "seq": 3,
+        "time": 1789403327.709655
+      },
+      {
+        "name": "permission-observed",
+        "seq": 4,
+        "stage": "acquisition",
+        "time": 1789403327.710068,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 757,
+        "registered": 0,
+        "seq": 5,
+        "time": 1789403327.712951
+      },
+      {
+        "attempts": 1,
+        "largestTree": 451,
+        "marker": "antony.modaliser-companion.source-0ad66730-e657-4c45-b3c8-d90f59ebb4f9",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.04732600000011189,
+            "matches": 1,
+            "nodes": 451,
+            "reads": 902,
+            "started": 0.0014315000000806322
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1fo00j-m6-7n78s.sock",
+        "pid": 757,
+        "pollInterval": 0.02,
+        "reads": 906,
+        "seconds": 0.05893912500005172,
+        "seq": 6,
+        "time": 1789403327.7719169
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu1fo00j-m6-7n78s.sock",
+        "pid": 757,
+        "seq": 7,
+        "time": 1789403327.771934
+      },
+      {
+        "axError": 0,
+        "ended": 1789403331.910102,
+        "frontPID": 757,
+        "id": "1af0b560-75b7-4fc5-9ca3-322a48b8034c",
+        "name": "permission-sample",
+        "process": 1234,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 8,
+        "started": 1789403331.90981,
+        "targetPID": 757,
+        "time": 1789403331.910109,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      {
+        "id": "1af0b560-75b7-4fc5-9ca3-322a48b8034c",
+        "name": "command-return",
+        "seq": 9,
+        "time": 1789403331.910112
+      },
+      {
+        "axError": 0,
+        "ended": 1789403506.800267,
+        "frontPID": 757,
+        "id": "d8d643c3-0f1c-4839-a285-a31a271cf21f",
+        "name": "permission-sample",
+        "process": 1234,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 10,
+        "started": 1789403506.799941,
+        "targetPID": 757,
+        "time": 1789403506.800274,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      {
+        "id": "d8d643c3-0f1c-4839-a285-a31a271cf21f",
+        "name": "command-return",
+        "seq": 11,
+        "time": 1789403506.800277
+      },
+      {
+        "axError": 0,
+        "ended": 1789403511.049938,
+        "frontPID": 757,
+        "id": "d55fca2c-c23c-4595-a714-892b13395c2b",
+        "name": "permission-sample",
+        "process": 1234,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 12,
+        "started": 1789403511.049631,
+        "targetPID": 757,
+        "time": 1789403511.049944,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      {
+        "id": "d55fca2c-c23c-4595-a714-892b13395c2b",
+        "name": "command-return",
+        "seq": 13,
+        "time": 1789403511.049947
+      },
+      {
+        "axError": -25211,
+        "ended": 1789403568.199397,
+        "frontPID": 757,
+        "id": "4fe0b801-ccb4-449d-943f-bedd5f27a196",
+        "name": "permission-sample",
+        "process": 1234,
+        "ready": true,
+        "sameSourceWindow": false,
+        "seq": 14,
+        "started": 1789403568.1957068,
+        "targetPID": 757,
+        "time": 1789403568.199404,
+        "trustedAfter": false,
+        "trustedBefore": false,
+        "valuePresent": false
+      },
+      {
+        "id": "4fe0b801-ccb4-449d-943f-bedd5f27a196",
+        "name": "command-return",
+        "seq": 15,
+        "time": 1789403568.1994061
+      }
+    ],
+    "feedback": null,
+    "feedbackScope": "window",
+    "focus": {
+      "pid": 757,
+      "read": 0,
+      "trusted": true
+    },
+    "generation": 1,
+    "lastSequence": 15,
+    "lifetime": {
+      "armed": [],
+      "counters": {
+        "source-enable": 1,
+        "source-read": 906
+      },
+      "events": [
+        {
+          "counters": {},
+          "name": "owner-installed",
+          "sequence": 1,
+          "stage": "owner",
+          "time": 1565.620371125
+        }
+      ],
+      "held": [],
+      "sequence": 1
+    },
+    "originWanted": true,
+    "permissionObservation": {
+      "stage": "acquisition",
+      "time": 1789403327.710064,
+      "trusted": true
+    },
+    "ready": true,
+    "renderedFeedback": null,
+    "retained": 0,
+    "watching": true
+  }
+}

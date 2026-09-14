@@ -86,8 +86,13 @@ explicit retry in the same processes after restoring permission. The separate
 [permission-feedback candidate](../research/custom-native-permission-feedback.md)
 adds actionable native text with an application-only lifetime when AX cannot
 establish a window. It qualifies expiry during menu tracking and later explicit
-image selection. Revocation during outstanding work and keyboard availability
-while permission is denied remain unqualified. Outstanding layout cases,
+image selection. A
+[permission-first diagnostic](../research/custom-native-permission-revocation.md)
+now confirms loss on an existing ready source without reported application
+departure: fresh trust is false and AX returns apiDisabled, yet readiness
+persists. Terminal input stops in the denied cohort and returns after
+restoration. The authority repair, revocation during outstanding work and
+keyboard availability while denied remain unqualified. Outstanding layout cases,
 product limits and complete final acceptance also remain prerequisites for
 adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -253,6 +258,15 @@ permission must not replay the refused row. The feedback candidate verifies a
 later fresh listing/selection and image keyboard effect without restarting
 either process. This qualifies acquisition refusal and explicit retry, not
 permission-first cancellation during ready, selected or held work.
+
+The permission-first diagnostic samples an already ready source after a real
+background Settings switch action. It observes calling-process denial and
+apiDisabled while the inherited source remains ready, with the same generation
+and no reported departure. This establishes the failing ready-state baseline;
+the diagnostic sample deliberately changes no authority. Ordinary printable and
+arrow input must also be qualified under denial before adoption. Granted and
+restored terminal controls do not substitute for that denied-input requirement
+or the later explicit painted-overlay image retry.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold

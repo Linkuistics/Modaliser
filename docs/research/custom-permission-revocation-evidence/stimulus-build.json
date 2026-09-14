@@ -1,0 +1,18 @@
+{
+  "source": "PermissionStimulus.swift",
+  "sourceSHA256": "8fa81318343da9b12944cb31dc3a6a00f748ab9bb59b55084b90e295c6290d4e",
+  "binary": "/tmp/k161-permission-stimulus",
+  "guestBinary": "/tmp/k160-permission-stimulus",
+  "binarySHA256": "a080eeb7186fbecce114627d1d2f30ec7ef6ef71cfda9a7cfbc55e9b3ffb75d3",
+  "command": [
+    "swiftc",
+    "docs/research/custom-permission-revocation-evidence/PermissionStimulus.swift",
+    "-o",
+    "/tmp/k161-permission-stimulus",
+    "-framework",
+    "AppKit",
+    "-framework",
+    "ApplicationServices"
+  ],
+  "qualification": "Guest-only stimulus; helper trust does not describe Modaliser"
+}

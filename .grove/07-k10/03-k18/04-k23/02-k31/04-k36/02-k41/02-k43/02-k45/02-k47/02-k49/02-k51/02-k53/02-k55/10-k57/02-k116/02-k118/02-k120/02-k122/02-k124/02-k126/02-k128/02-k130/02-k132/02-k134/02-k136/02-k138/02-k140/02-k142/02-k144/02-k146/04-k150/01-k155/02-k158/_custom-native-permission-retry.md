@@ -20,3 +20,11 @@ Use a new owned TestAnyware clone and a new evidence directory; the k157 VM is s
 ## Decomposition
 
 The no-origin refusal/feedback and permission-first retained-work tests need separate runtime cohorts. custom-native-permission-feedback-k159 owns an independently verifiable denial repair, application-only notice lifetime and explicit retry. custom-native-permission-revocation-k160 consumes that candidate and qualifies actual loss through acquisition, ready/selected and held work. Every original completion condition above remains this node's obligation; neither a notice nor a restored-permission keyboard pass closes the retained-work matrix.
+
+k160 has decomposed at its real stimulus/input prerequisite. k161 records fresh
+calling-process denial and apiDisabled on a ready source without reported
+departure, plus failing denied terminal controls. The durable handoff is
+docs/research/custom-native-permission-revocation.md. k162 owns input recovery;
+k163 owns the original acquisition/selected/held-work and full rollup. This node
+remains live; k159's feedback and painted-image controls still require rerunning
+on the eventual permission-loss candidate.

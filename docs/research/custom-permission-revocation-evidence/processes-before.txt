@@ -1,0 +1,552 @@
+  PID STARTED                      COMMAND
+    1 Mon Sep 14 16:02:08 2026     /sbin/launchd
+   86 Mon Sep 14 16:02:10 2026     /usr/libexec/logd
+   87 Mon Sep 14 16:02:10 2026     /usr/libexec/smd
+   88 Mon Sep 14 16:02:10 2026     /usr/libexec/UserEventAgent (System)
+   90 Mon Sep 14 16:02:10 2026     /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+   91 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+   94 Mon Sep 14 16:02:10 2026     /usr/sbin/systemstats --daemon
+   96 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd 120
+   97 Mon Sep 14 16:02:10 2026     /usr/libexec/uarpassetmanagerd
+   98 Mon Sep 14 16:02:10 2026     /usr/libexec/configd
+   99 Mon Sep 14 16:02:10 2026     endpointsecurityd
+  100 Mon Sep 14 16:02:10 2026     /System/Library/CoreServices/powerd.bundle/powerd
+  101 Mon Sep 14 16:02:10 2026     /usr/libexec/IOMFB_bics_daemon
+  103 Mon Sep 14 16:02:10 2026     /usr/libexec/amfid
+  105 Mon Sep 14 16:02:10 2026     /usr/libexec/remoted
+  107 Mon Sep 14 16:02:10 2026     /usr/libexec/keybagd -t 15
+  108 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated
+  109 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+  115 Mon Sep 14 16:02:10 2026     /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+  116 Mon Sep 14 16:02:10 2026     /System/Library/CoreServices/iconservicesd
+  117 Mon Sep 14 16:02:10 2026     /usr/libexec/kernelmanagerd
+  118 Mon Sep 14 16:02:10 2026     /usr/libexec/diskarbitrationd
+  121 Mon Sep 14 16:02:10 2026     /usr/libexec/coreduetd
+  122 Mon Sep 14 16:02:10 2026     /usr/sbin/syslogd
+  124 Mon Sep 14 16:02:10 2026     /usr/libexec/thermalmonitord
+  125 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+  126 Mon Sep 14 16:02:10 2026     /usr/libexec/xprotectd
+  127 Mon Sep 14 16:02:10 2026     /usr/libexec/opendirectoryd
+  128 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  129 Mon Sep 14 16:02:10 2026     /System/Library/CoreServices/launchservicesd
+  130 Mon Sep 14 16:02:10 2026     /usr/libexec/timed
+  131 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+  132 Mon Sep 14 16:02:10 2026     /usr/sbin/securityd -i
+  134 Mon Sep 14 16:02:10 2026     /usr/libexec/locationd
+  135 Mon Sep 14 16:02:10 2026     /usr/libexec/nesessionmanager
+  137 Mon Sep 14 16:02:10 2026     autofsd
+  138 Mon Sep 14 16:02:10 2026     /usr/libexec/dasd
+  139 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/Heimdal.framework/Helpers/kdc
+  140 Mon Sep 14 16:02:10 2026     /usr/libexec/corerepaird
+  142 Mon Sep 14 16:02:10 2026     /usr/sbin/distnoted daemon
+  143 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/AppleCredentialManager.framework/AppleCredentialManagerDaemon
+  145 Mon Sep 14 16:02:10 2026     /usr/libexec/dirhelper
+  146 Mon Sep 14 16:02:10 2026     /System/Library/CoreServices/logind
+  147 Mon Sep 14 16:02:10 2026     /System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/Support/revisiond
+  148 Mon Sep 14 16:02:10 2026     /usr/sbin/KernelEventAgent
+  150 Mon Sep 14 16:02:10 2026     /usr/libexec/usermanagerd -t 15
+  152 Mon Sep 14 16:02:10 2026     /usr/sbin/bluetoothd
+  153 Mon Sep 14 16:02:10 2026     /usr/sbin/notifyd
+  154 Mon Sep 14 16:02:10 2026     /usr/libexec/sandboxd
+  155 Mon Sep 14 16:02:10 2026     /usr/libexec/corebrightnessd --launchd
+  156 Mon Sep 14 16:02:10 2026     /usr/libexec/AirPlayXPCHelper
+  157 Mon Sep 14 16:02:10 2026     /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/com.apple.cmio.registerassistantservice
+  158 Mon Sep 14 16:02:11 2026     aslmanager
+  159 Mon Sep 14 16:02:11 2026     /System/Library/PrivateFrameworks/TCC.framework/Support/tccd system
+  160 Mon Sep 14 16:02:11 2026     /usr/sbin/cfprefsd daemon
+  161 Mon Sep 14 16:02:11 2026     /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow console
+  162 Mon Sep 14 16:02:11 2026     /usr/libexec/powerexperienced
+  163 Mon Sep 14 16:02:11 2026     /System/Library/CoreServices/coreservicesd
+  164 Mon Sep 14 16:02:11 2026     /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+  165 Mon Sep 14 16:02:11 2026     /usr/libexec/runningboardd
+  166 Mon Sep 14 16:02:11 2026     /usr/libexec/lsd runAsRoot
+  167 Mon Sep 14 16:02:11 2026     /usr/libexec/trustd
+  168 Mon Sep 14 16:02:11 2026     /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+  169 Mon Sep 14 16:02:11 2026     /usr/libexec/fskitd
+  170 Mon Sep 14 16:02:11 2026     /usr/sbin/coreaudiod
+  171 Mon Sep 14 16:02:11 2026     /usr/libexec/PowerUIAgent
+  174 Mon Sep 14 16:02:11 2026     /usr/libexec/containermanagerd_system --runmode=privileged --user-container-mode=current --bundle-container-mode=global --bundle-container-owner=_appinstalld --system-container-mode=none
+  177 Mon Sep 14 16:02:11 2026     /System/Library/PrivateFrameworks/SystemStatusServer.framework/Support/systemstatusd
+  180 Mon Sep 14 16:02:11 2026     /usr/sbin/distnoted agent
+  181 Mon Sep 14 16:02:11 2026     /usr/libexec/eligibilityd
+  182 Mon Sep 14 16:02:11 2026     /usr/libexec/hidd
+  183 Mon Sep 14 16:02:11 2026     /usr/libexec/trustdFileHelper
+  186 Mon Sep 14 16:02:12 2026     /usr/libexec/mobileassetd
+  187 Mon Sep 14 16:02:12 2026     /usr/libexec/findmydeviced
+  190 Mon Sep 14 16:02:12 2026     /usr/libexec/airportd
+  191 Mon Sep 14 16:02:12 2026     /usr/sbin/mDNSResponder
+  192 Mon Sep 14 16:02:12 2026     /usr/libexec/nehelper
+  193 Mon Sep 14 16:02:12 2026     /usr/sbin/distnoted agent
+  195 Mon Sep 14 16:02:12 2026     /usr/libexec/symptomsd
+  198 Mon Sep 14 16:02:12 2026     /usr/libexec/secinitd
+  205 Mon Sep 14 16:02:12 2026     /usr/sbin/mDNSResponderHelper
+  210 Mon Sep 14 16:02:13 2026     /usr/libexec/colorsync.displayservices
+  211 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  212 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+  213 Mon Sep 14 16:02:13 2026     Core Audio Driver (ParrotAudioPlugin.driver)
+  214 Mon Sep 14 16:02:13 2026     /usr/sbin/distnoted agent
+  215 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/CoreAudio.framework/Versions/A/XPCServices/com.apple.audio.DriverHelper.xpc/Contents/MacOS/com.apple.audio.DriverHelper
+  216 Mon Sep 14 16:02:13 2026     /usr/libexec/colorsyncd
+  217 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/com.apple.CodeSigningHelper.xpc/Contents/MacOS/com.apple.CodeSigningHelper
+  218 Mon Sep 14 16:02:13 2026     /usr/libexec/syspolicyd
+  219 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar -daemon
+  220 Mon Sep 14 16:02:13 2026     /System/Library/CoreServices/appleeventsd --server
+  221 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  222 Mon Sep 14 16:02:13 2026     /System/Library/CoreServices/TimeMachine/backupd
+  223 Mon Sep 14 16:02:13 2026     /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd --system
+  224 Mon Sep 14 16:02:13 2026     /usr/sbin/WirelessRadioManagerd
+  225 Mon Sep 14 16:02:13 2026     /usr/libexec/findmybeaconingd
+  227 Mon Sep 14 16:02:13 2026     /usr/libexec/audioclocksyncd
+  228 Mon Sep 14 16:02:13 2026     /System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial com.apple.IOUserDockChannelSerial 0x10000030b com.apple.DriverKit-IOUserDockChannelSerial
+  229 Mon Sep 14 16:02:13 2026     /usr/libexec/securityd_system
+  239 Mon Sep 14 16:02:13 2026     /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+  244 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+  252 Mon Sep 14 16:02:13 2026     /usr/libexec/bootinstalld
+  262 Mon Sep 14 16:02:13 2026     /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers com.apple.driverkit.AppleUserHIDDrivers 0x10000030c com.apple.AppleUserHIDDrivers
+  263 Mon Sep 14 16:02:13 2026     /usr/libexec/storagekitd
+  264 Mon Sep 14 16:02:13 2026     /usr/sbin/distnoted agent
+  265 Mon Sep 14 16:02:13 2026     /System/Library/Frameworks/SystemExtensions.framework/Versions/A/Helpers/sysextd
+  268 Mon Sep 14 16:02:13 2026     /usr/libexec/mobileactivationd
+  270 Mon Sep 14 16:02:13 2026     /usr/libexec/nsurlsessiond --privileged
+  274 Mon Sep 14 16:02:13 2026     /System/Library/CoreServices/Software Update.app/Contents/Resources/suhelperd
+  281 Mon Sep 14 16:02:14 2026     /usr/libexec/audiomxd
+  285 Mon Sep 14 16:02:14 2026     /System/Library/CoreServices/osanalyticshelper server-init
+  286 Mon Sep 14 16:02:14 2026     /usr/sbin/distnoted agent
+  287 Mon Sep 14 16:02:14 2026     /System/Library/PrivateFrameworks/MobileAssetDaemon.framework/Versions/A/XPCServices/com.apple.MobileAsset.DownloadService.Builtin.xpc/Contents/MacOS/com.apple.MobileAsset.DownloadService.Builtin
+  288 Mon Sep 14 16:02:14 2026     /usr/libexec/triald_system
+  289 Mon Sep 14 16:02:14 2026     /usr/libexec/com.apple.cmio.videodriverkithostextension.systemextension/Contents/MacOS/com.apple.cmio.videodriverkithostextension
+  291 Mon Sep 14 16:02:14 2026     /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Resources/backgroundtaskmanagementd -daemon
+  292 Mon Sep 14 16:02:14 2026     /System/Library/CoreServices/Software Update.app/Contents/Resources/softwareupdated
+  293 Mon Sep 14 16:02:14 2026     /usr/libexec/ApplicationFirewall/socketfilterfw
+  294 Mon Sep 14 16:02:14 2026     /System/Library/CoreServices/liquiddetectiond.app/liquiddetectiond
+  296 Mon Sep 14 16:02:14 2026     /System/Library/CryptoTokenKit/com.apple.ifdreader.slotd/Contents/MacOS/com.apple.ifdreader
+  297 Mon Sep 14 16:02:14 2026     /usr/libexec/cameracaptured
+  298 Mon Sep 14 16:02:14 2026     /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+  302 Mon Sep 14 16:02:14 2026     /usr/libexec/apfsd
+  303 Mon Sep 14 16:02:14 2026     /usr/libexec/rtcreportingd
+  304 Mon Sep 14 16:02:14 2026     /usr/libexec/countryd
+  305 Mon Sep 14 16:02:14 2026     /usr/sbin/distnoted agent
+  306 Mon Sep 14 16:02:14 2026     /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+  307 Mon Sep 14 16:02:14 2026     /usr/libexec/secinitd
+  308 Mon Sep 14 16:02:14 2026     /System/Library/CoreServices/TimeMachine/backupd-helper -launchd
+  309 Mon Sep 14 16:02:14 2026     /usr/libexec/AppleQEMUGuestAgent
+  310 Mon Sep 14 16:02:14 2026     /usr/sbin/cfprefsd agent
+  311 Mon Sep 14 16:02:14 2026     /usr/sbin/distnoted agent
+  312 Mon Sep 14 16:02:14 2026     /usr/libexec/trustd --agent
+  315 Mon Sep 14 16:02:14 2026     /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+  317 Mon Sep 14 16:02:14 2026     /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/modelcatalogd
+  318 Mon Sep 14 16:02:14 2026     /usr/libexec/AppleVirtualPlatformHIDBridge
+  319 Mon Sep 14 16:02:14 2026     /usr/libexec/cryptexd
+  320 Mon Sep 14 16:02:14 2026     /usr/libexec/searchpartyd
+  322 Mon Sep 14 16:02:14 2026     /System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/XPCServices/PerfPowerTelemetryClientRegistrationService.xpc/Contents/MacOS/PerfPowerTelemetryClientRegistrationService
+  323 Mon Sep 14 16:02:14 2026     /System/Library/Frameworks/GSS.framework/Helpers/GSSCred
+  324 Mon Sep 14 16:02:15 2026     /usr/sbin/distnoted agent
+  325 Mon Sep 14 16:02:15 2026     /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+  329 Mon Sep 14 16:02:15 2026     /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  330 Mon Sep 14 16:02:15 2026     /usr/libexec/applekeystored
+  331 Mon Sep 14 16:02:15 2026     /usr/libexec/biometrickitd --launchd
+  332 Mon Sep 14 16:02:15 2026     /usr/sbin/distnoted agent
+  333 Mon Sep 14 16:02:15 2026     /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  334 Mon Sep 14 16:02:15 2026     /usr/sbin/cfprefsd agent
+  336 Mon Sep 14 16:02:15 2026     /usr/libexec/secd
+  340 Mon Sep 14 16:02:15 2026     /usr/libexec/UserEventAgent (Aqua)
+  341 Mon Sep 14 16:02:15 2026     /usr/libexec/gamecontrollerd
+  342 Mon Sep 14 16:02:15 2026     /usr/libexec/seld
+  343 Mon Sep 14 16:02:15 2026     /usr/libexec/uarpd
+  345 Mon Sep 14 16:02:15 2026     /usr/libexec/knowledge-agent
+  346 Mon Sep 14 16:02:15 2026     /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+  347 Mon Sep 14 16:02:15 2026     /usr/sbin/universalaccessd launchd -s
+  348 Mon Sep 14 16:02:15 2026     /usr/libexec/pboard
+  349 Mon Sep 14 16:02:15 2026     /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+  350 Mon Sep 14 16:02:15 2026     /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+  351 Mon Sep 14 16:02:15 2026     /usr/libexec/lsd
+  352 Mon Sep 14 16:02:15 2026     /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+  353 Mon Sep 14 16:02:15 2026     /System/Library/CoreServices/talagentd
+  354 Mon Sep 14 16:02:15 2026     /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+  355 Mon Sep 14 16:02:15 2026     /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+  356 Mon Sep 14 16:02:15 2026     /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+  357 Mon Sep 14 16:02:15 2026     /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  360 Mon Sep 14 16:02:15 2026     /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/XPCServices/csnameddatad.xpc/Contents/MacOS/csnameddatad
+  361 Mon Sep 14 16:02:15 2026     /System/Library/PrivateFrameworks/CloudServices.framework/Helpers/com.apple.sbd
+  362 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+  363 Mon Sep 14 16:02:16 2026     /usr/sbin/distnoted agent
+  364 Mon Sep 14 16:02:16 2026     /usr/libexec/dmd
+  365 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+  366 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+  367 Mon Sep 14 16:02:16 2026     /usr/libexec/linkd
+  368 Mon Sep 14 16:02:16 2026     /usr/libexec/secinitd
+  369 Mon Sep 14 16:02:16 2026     /usr/libexec/trustd --agent
+  370 Mon Sep 14 16:02:16 2026     automountd
+  371 Mon Sep 14 16:02:16 2026     /usr/libexec/rapportd
+  372 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/sharedfilelistd
+  373 Mon Sep 14 16:02:16 2026     /usr/sbin/filecoordinationd
+  374 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+  375 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+  377 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+  379 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+  380 Mon Sep 14 16:02:16 2026     /usr/libexec/pkd
+  381 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+  382 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+  383 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter -L
+  384 Mon Sep 14 16:02:16 2026     /usr/libexec/nsurlsessiond
+  385 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/SocialLayer.framework/sociallayerd.app/Contents/MacOS/sociallayerd
+  386 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  387 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/iconservicesagent
+  388 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+  389 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+  390 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+  391 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+  392 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/APFSUserAgent
+  393 Mon Sep 14 16:02:16 2026     /usr/libexec/ContinuityCaptureAgent server
+  394 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+  395 Mon Sep 14 16:02:16 2026     /usr/sbin/usernoted
+  396 Mon Sep 14 16:02:16 2026     /usr/libexec/routined LAUNCHED_BY_LAUNCHD
+  397 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/IOUIAgent.app/Contents/MacOS/IOUIAgent
+  399 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+  400 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+  401 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer
+  402 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+  403 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+  404 Mon Sep 14 16:02:16 2026     /usr/sbin/systemsoundserverd
+  405 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+  406 Mon Sep 14 16:02:16 2026     /usr/libexec/sharingd
+  407 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/Contacts.framework/Support/contactsd
+  408 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+  409 Mon Sep 14 16:02:16 2026     /usr/sbin/distnoted agent
+  410 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+  411 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+  412 Mon Sep 14 16:02:16 2026     /usr/libexec/intelligentroutingd
+  413 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+  414 Mon Sep 14 16:02:16 2026     /System/Library/CoreServices/audioaccessoryd
+  415 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+  416 Mon Sep 14 16:02:16 2026     /usr/libexec/replayd
+  417 Mon Sep 14 16:02:16 2026     /usr/libexec/wallpaperexportd
+  418 Mon Sep 14 16:02:16 2026     /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+  419 Mon Sep 14 16:02:16 2026     /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+  420 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Support/fontworker
+  421 Mon Sep 14 16:02:17 2026     /usr/libexec/wifip2pd
+  422 Mon Sep 14 16:02:17 2026     /System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperAerialsExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS53YWxscGFwZXIuZXh0ZW5zaW9uLmFlcmlhbHMiLCJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+  423 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+  424 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/HearingCore.framework/heard
+  425 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+  427 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+  430 Mon Sep 14 16:02:17 2026     /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+  431 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+  433 Mon Sep 14 16:02:17 2026     /usr/local/bin/testanyware-agent
+  434 Mon Sep 14 16:02:17 2026     /System/Library/Image Capture/Support/icdd
+  435 Mon Sep 14 16:02:17 2026     /System/Library/CoreServices/appplaceholdersyncd
+  436 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/AskPermission.framework/Versions/A/Resources/askpermissiond
+  438 Mon Sep 14 16:02:17 2026     /usr/libexec/mobilerepaird
+  439 Mon Sep 14 16:02:17 2026     /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent --launchd
+  440 Mon Sep 14 16:02:17 2026     /System/Library/CoreServices/diagnostics_agent
+  441 Mon Sep 14 16:02:17 2026     /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+  443 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+  445 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp -d
+  446 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/FindMyMac.framework/Resources/FindMyMacd
+  447 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Resources/SoftwareUpdateNotificationManager.app/Contents/MacOS/SoftwareUpdateNotificationManager
+  448 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+  449 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/IntlPreferences.framework/Support/localizationswitcherd
+  450 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/CommunicationTrust.framework/Support/communicationtrustd
+  451 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+  452 Mon Sep 14 16:02:17 2026     /usr/libexec/nearbyd
+  453 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/CryptoTokenKit.framework/ctkd -tw
+  454 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+  455 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  456 Mon Sep 14 16:02:17 2026     /usr/libexec/neagent
+  457 Mon Sep 14 16:02:17 2026     /usr/libexec/transparencyd
+  458 Mon Sep 14 16:02:17 2026     /System/Library/CoreServices/pbs
+  459 Mon Sep 14 16:02:17 2026     /System/Library/ExtensionKit/Extensions/WallpaperImageExtension.appex/Contents/MacOS/WallpaperImageExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS53YWxscGFwZXIuZXh0ZW5zaW9uLmltYWdlIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2UsInR5cGUiOjF9
+  460 Mon Sep 14 16:02:17 2026     /usr/libexec/symptomsd-diag
+  461 Mon Sep 14 16:02:17 2026     /System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+  462 Mon Sep 14 16:02:17 2026     /System/Library/CoreServices/TextInputSwitcher.app/Contents/MacOS/TextInputSwitcher
+  463 Mon Sep 14 16:02:17 2026     /System/Library/Frameworks/CryptoTokenKit.framework/ctkd -st
+  464 Mon Sep 14 16:02:18 2026     /usr/libexec/findmylocateagent
+  465 Mon Sep 14 16:02:18 2026     /System/Library/CoreServices/Spotlight.app/Contents/MacOS/Spotlight
+  466 Mon Sep 14 16:02:18 2026     /System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService
+  468 Mon Sep 14 16:02:18 2026     /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+  469 Mon Sep 14 16:02:18 2026     /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+  470 Mon Sep 14 16:02:18 2026     /System/Library/PrivateFrameworks/ReplicatorCore.framework/Support/replicatord
+  471 Mon Sep 14 16:02:18 2026     /System/Library/PrivateFrameworks/login.framework/Versions/A/XPCServices/LoginUserService.xpc/Contents/MacOS/LoginUserService
+  473 Mon Sep 14 16:02:18 2026     /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+  474 Mon Sep 14 16:02:18 2026     /usr/libexec/duetexpertd
+  475 Mon Sep 14 16:02:18 2026     /Library/Apple/System/Library/PrivateFrameworks/DeviceInterface.framework/Support/deviceinterfaced
+  476 Mon Sep 14 16:02:19 2026     /usr/libexec/spotlightknowledged.updater -u
+  477 Mon Sep 14 16:02:19 2026     /usr/libexec/kernelmanager_helper
+  479 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
+  480 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+  481 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+  482 Mon Sep 14 16:02:19 2026     /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacOS/com.apple.dock.extra
+  483 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/CoreFollowUp.framework/Versions/A/Support/followupd
+  484 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+  485 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/CacheDelete.framework/deleted_helper
+  486 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent
+  487 Mon Sep 14 16:02:19 2026     /System/Library/PrivateFrameworks/iTunesCloud.framework/Support/itunescloudd
+  488 Mon Sep 14 16:02:19 2026     /usr/libexec/networkserviceproxy
+  489 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistoryPluginHelper
+  490 Mon Sep 14 16:02:20 2026     /usr/libexec/triald
+  492 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/ContinuousDialogManagerService.framework/assistant_cdmd
+  493 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon
+  494 Mon Sep 14 16:02:20 2026     /usr/libexec/AssetCache/AssetCache
+  495 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+  496 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+  497 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+  498 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/XPCServices/AssetCacheTetheratorService.xpc/Contents/MacOS/AssetCacheTetheratorService
+  499 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+  501 Mon Sep 14 16:02:20 2026     /System/Library/CoreServices/ScopedBookmarkAgent
+  502 Mon Sep 14 16:02:20 2026     /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+  503 Mon Sep 14 16:02:20 2026     /usr/libexec/appleaccountd
+  504 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/PackageKit.framework/Resources/system_installd
+  505 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+  506 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+  507 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+  508 Mon Sep 14 16:02:20 2026     /usr/libexec/assessmentagent
+  509 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+  510 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/PackageKit.framework/Resources/installd
+  511 Mon Sep 14 16:02:20 2026     /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+  512 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent
+  513 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/CoreADI.framework/adid
+  514 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/CoreCDP.framework/Versions/A/Resources/cdpd
+  515 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/AppleVirtualPlatform.framework/Versions/A/XPCServices/AppleVirtualPlatformIdentityService.xpc/Contents/MacOS/com.apple.Virtualization.AppleVirtualPlatformIdentity
+  516 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+  517 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/Contents/MacOS/com.apple.MobileInstallationHelperService
+  518 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/ContactsDonation.framework/Versions/A/Support/contactsdonationagent
+  519 Mon Sep 14 16:02:21 2026     /usr/sbin/distnoted agent
+  520 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+  521 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Versions/A/XPCServices/com.apple.AppStoreDaemon.StorePrivilegedODRService.xpc/Contents/MacOS/com.apple.AppStoreDaemon.StorePrivilegedODRService
+  522 Mon Sep 14 16:02:21 2026     /usr/libexec/promotedcontentd
+  523 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+  524 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/Versions/A/generativeexperiencesd
+  525 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Versions/A/XPCServices/com.apple.MobileSoftwareUpdate.CleanupPreparePathService.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.CleanupPreparePathService
+  526 Mon Sep 14 16:02:21 2026     /usr/libexec/frauddefensed
+  528 Mon Sep 14 16:02:21 2026     /usr/libexec/fairplaydeviceidentityd
+  529 Mon Sep 14 16:02:21 2026     /System/Library/CoreServices/ReportCrash agent
+  530 Mon Sep 14 16:02:21 2026     /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Contents/MacOS/localspeechrecognition
+  531 Mon Sep 14 16:02:21 2026     /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+  533 Mon Sep 14 16:02:22 2026     /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+  534 Mon Sep 14 16:02:22 2026     /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5pQ2FsLkNhbGVuZGFyV2lkZ2V0RXh0ZW5zaW9uIiwidHlwZSI6MSwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2V9
+  535 Mon Sep 14 16:02:22 2026     /System/Applications/Photos.app/Contents/PlugIns/PhotosReliveWidget.appex/Contents/MacOS/PhotosReliveWidget -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuUGhvdG9zLlBob3Rvc1JlbGl2ZVdpZGdldCJ9
+  536 Mon Sep 14 16:02:22 2026     /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUud2VhdGhlci53aWRnZXQifQ==
+  537 Mon Sep 14 16:02:22 2026     /System/Applications/News.app/Contents/PlugIns/NewsToday2.appex/Contents/MacOS/NewsToday2 -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUubmV3cy53aWRnZXQifQ==
+  538 Mon Sep 14 16:02:22 2026     /System/Applications/News.app/Contents/PlugIns/NewsTag.appex/Contents/MacOS/NewsTag -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUubmV3cy50YWcifQ==
+  540 Mon Sep 14 16:02:22 2026     /System/Applications/Clock.app/Contents/PlugIns/WorldClockWidget.appex/Contents/MacOS/WorldClockWidget -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuY2xvY2suV29ybGRDbG9ja1dpZGdldCJ9
+  542 Mon Sep 14 16:02:22 2026     /usr/sbin/distnoted agent
+  543 Mon Sep 14 16:02:22 2026     /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetPeople.appex/Contents/MacOS/FindMyWidgetPeople -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuZmluZG15LkZpbmRNeVdpZGdldFBlb3BsZSJ9
+  546 Mon Sep 14 16:02:23 2026     /System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem system_app_start
+  548 Mon Sep 14 16:02:23 2026     /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetItems.appex/Contents/MacOS/FindMyWidgetItems -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuZmluZG15LkZpbmRNeVdpZGdldEl0ZW1zIn0=
+  549 Mon Sep 14 16:02:23 2026     /System/Applications/Podcasts.app/Contents/PlugIns/PodcastsWidget.appex/Contents/MacOS/PodcastsWidget -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUucG9kY2FzdHMud2lkZ2V0In0=
+  550 Mon Sep 14 16:02:23 2026     /System/Library/PrivateFrameworks/MobileTimer.framework/PlugIns/MobileTimerIntents.appex/Contents/MacOS/MobileTimerIntents -AppleLanguages ("en-US")
+  551 Mon Sep 14 16:02:23 2026     /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuc3RvY2tzLndpZGdldCJ9
+  552 Mon Sep 14 16:02:23 2026     /usr/libexec/searchpartyuseragent
+  553 Mon Sep 14 16:02:23 2026     /System/Applications/Weather.app/Contents/PlugIns/WeatherIntents.appex/Contents/MacOS/WeatherIntents -AppleLanguages ("en-US")
+  554 Mon Sep 14 16:02:23 2026     /System/Library/CoreServices/Screen Time.app/Contents/PlugIns/ScreenTimeWidgetExtension.appex/Contents/MacOS/ScreenTimeWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuU2NyZWVuVGltZVdpZGdldEFwcGxpY2F0aW9uLlNjcmVlblRpbWVXaWRnZXRFeHRlbnNpb24ifQ==
+  555 Mon Sep 14 16:02:23 2026     /System/Applications/News.app/Contents/PlugIns/NewsTodayIntents.appex/Contents/MacOS/NewsTodayIntents -AppleLanguages ("en-US")
+  556 Mon Sep 14 16:02:23 2026     /System/Library/PrivateFrameworks/AmbientDisplay.framework/Versions/A/XPCServices/com.apple.AmbientDisplayAgent.xpc/Contents/MacOS/com.apple.AmbientDisplayAgent
+  557 Mon Sep 14 16:02:23 2026     /System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+  558 Mon Sep 14 16:02:23 2026     /System/Applications/Home.app/Contents/PlugIns/HomeEnergyWidgetsExtension.appex/Contents/MacOS/HomeEnergyWidgetsExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuSG9tZS5Ib21lRW5lcmd5V2lkZ2V0cyJ9
+  559 Mon Sep 14 16:02:23 2026     /System/Applications/VoiceMemos.app/Contents/PlugIns/VoiceMemosSettingsWidgetExtension.appex/Contents/MacOS/VoiceMemosSettingsWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuVm9pY2VNZW1vcy5Wb2ljZU1lbW9zU2V0dGluZ3NXaWRnZXQifQ==
+  560 Mon Sep 14 16:02:23 2026     /System/Library/CoreServices/Screen Time.app/Contents/PlugIns/ScreenTimeWidgetIntentsExtension.appex/Contents/MacOS/ScreenTimeWidgetIntentsExtension -AppleLanguages ("en-US")
+  561 Mon Sep 14 16:02:23 2026     /System/Applications/Journal.app/Contents/PlugIns/JournalWidgets.appex/Contents/MacOS/JournalWidgets -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuam91cm5hbC53aWRnZXRzIn0=
+  562 Mon Sep 14 16:02:24 2026     /System/Library/PrivateFrameworks/UARPAssetManager.framework/XPCServices/UARPAssetManagerServiceMobileAsset.xpc/Contents/MacOS/UARPAssetManagerServiceMobileAsset
+  563 Mon Sep 14 16:02:24 2026     /System/Applications/Journal.app/Contents/PlugIns/JournalWidgetsSecure.appex/Contents/MacOS/JournalWidgetsSecure -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuam91cm5hbC53aWRnZXRzLnNlY3VyZSJ9
+  566 Mon Sep 14 16:02:24 2026     /System/Applications/VoiceMemos.app/Contents/PlugIns/RecordWidgetExtension.appex/Contents/MacOS/RecordWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuVm9pY2VNZW1vcy5SZWNvcmRXaWRnZXQifQ==
+  567 Mon Sep 14 16:02:24 2026     /System/Library/CoreServices/Batteries.app/Contents/PlugIns/BatteriesAvocadoWidgetExtension.appex/Contents/MacOS/BatteriesAvocadoWidgetExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuQmF0dGVyaWVzLkJhdHRlcmllc0F2b2NhZG9XaWRnZXRFeHRlbnNpb24ifQ==
+  568 Mon Sep 14 16:02:24 2026     /System/Applications/Home.app/Contents/PlugIns/HomeWidget.appex/Contents/MacOS/HomeWidget -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuSG9tZS5Ib21lV2lkZ2V0LkludGVyYWN0aXZlIn0=
+  569 Mon Sep 14 16:02:24 2026     /System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd
+  570 Mon Sep 14 16:02:24 2026     /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+  571 Mon Sep 14 16:02:24 2026     /usr/libexec/inputanalyticsd
+  572 Mon Sep 14 16:02:24 2026     /usr/libexec/logd_helper
+  573 Mon Sep 14 16:02:25 2026     /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+  574 Mon Sep 14 16:02:25 2026     /usr/sbin/netbiosd
+  575 Mon Sep 14 16:02:25 2026     /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+  576 Mon Sep 14 16:02:26 2026     /usr/sbin/distnoted agent
+  577 Mon Sep 14 16:02:26 2026     /System/Library/PrivateFrameworks/AppleVirtualPlatform.framework/Versions/A/XPCServices/AppleVirtualPlatformIdentityService.xpc/Contents/MacOS/com.apple.Virtualization.AppleVirtualPlatformIdentity
+  578 Mon Sep 14 16:02:26 2026     /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginService.xpc/Contents/MacOS/XProtectPluginService
+  579 Mon Sep 14 16:02:26 2026     /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+  580 Mon Sep 14 16:02:26 2026     /System/Library/PrivateFrameworks/WiFiPolicy.framework/XPCServices/WiFiCloudAssetsXPCService.xpc/Contents/MacOS/WiFiCloudAssetsXPCService
+  586 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/TelephonyUtilities.framework/XPCServices/com.apple.FaceTime.FTConversationService.xpc/Contents/MacOS/com.apple.FaceTime.FTConversationService
+  587 Mon Sep 14 16:02:27 2026     /usr/libexec/milod
+  588 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd
+  589 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Contents/MacOS/localspeechrecognition
+  590 Mon Sep 14 16:02:27 2026     /usr/libexec/avconferenced
+  591 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+  592 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+  593 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  594 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport -s mdworker-bundle -c MDSImporterBundleFinder -m com.apple.metadata.mdbulkimport
+  595 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/AudioConverterService.xpc/Contents/MacOS/AudioConverterService
+  596 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/AudioConverterHardenedService.xpc/Contents/MacOS/AudioConverterHardenedService
+  597 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  598 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  599 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  600 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/MacinTalk.framework/PlugIns/WardaSynthesizer.appex/Contents/MacOS/WardaSynthesizer -AppleLanguages ("en-US")
+  601 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistorySyncHelper
+  602 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/MacinTalk.framework/PlugIns/MacinTalkAUSP.appex/Contents/MacOS/MacinTalkAUSP -AppleLanguages ("en-US")
+  603 Mon Sep 14 16:02:27 2026     /System/iOSSupport/System/Library/ExtensionKit/Extensions/KonaSynthesizer.appex/Contents/MacOS/KonaSynthesizer -AppleLanguages ("en-US")
+  604 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  605 Mon Sep 14 16:02:27 2026     /System/iOSSupport/System/Library/ExtensionKit/Extensions/SiriAUSP.appex/Contents/MacOS/SiriAUSP -AppleLanguages ("en-US")
+  606 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework/Support/voicebankingd
+  607 Mon Sep 14 16:02:27 2026     /System/iOSSupport/System/Library/ExtensionKit/Extensions/MauiAUSP.appex/Contents/MacOS/MauiAUSP -AppleLanguages ("en-US")
+  608 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  609 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/AUCrashHandlerService.xpc/Contents/MacOS/AUCrashHandlerService
+  610 Mon Sep 14 16:02:27 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  611 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent
+  612 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/AppleVirtualPlatform.framework/Versions/A/XPCServices/AppleVirtualPlatformIdentityService.xpc/Contents/MacOS/com.apple.Virtualization.AppleVirtualPlatformIdentity
+  613 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+  614 Mon Sep 14 16:02:27 2026     /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService
+  617 Mon Sep 14 16:02:28 2026     /System/Library/CoreServices/ReportCrash daemon
+  618 Mon Sep 14 16:02:28 2026     /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+  619 Mon Sep 14 16:02:28 2026     /System/Library/PrivateFrameworks/CoreThreadCommissionerService.framework/CoreThreadCommissionerServiced
+  620 Mon Sep 14 16:02:28 2026     /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+  621 Mon Sep 14 16:02:28 2026     /usr/libexec/siriknowledged
+  622 Mon Sep 14 16:02:28 2026     /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+  625 Mon Sep 14 16:02:28 2026     /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+  626 Mon Sep 14 16:02:28 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  627 Mon Sep 14 16:02:28 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  629 Mon Sep 14 16:02:29 2026     /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceDisplay.xpc/Contents/MacOS/UARPUpdaterServiceDisplay
+  630 Mon Sep 14 16:02:29 2026     /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceLegacyAudio.xpc/Contents/MacOS/UARPUpdaterServiceLegacyAudio
+  631 Mon Sep 14 16:02:29 2026     /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceAFU.xpc/Contents/MacOS/UARPUpdaterServiceAFU
+  632 Mon Sep 14 16:02:29 2026     /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceHID.xpc/Contents/MacOS/UARPUpdaterServiceHID
+  633 Mon Sep 14 16:02:29 2026     /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceUSBPD.xpc/Contents/MacOS/UARPUpdaterServiceUSBPD
+  635 Mon Sep 14 16:02:29 2026     /System/Library/CoreServices/SubmitDiagInfo server-init
+  636 Mon Sep 14 16:02:29 2026     /usr/sbin/distnoted agent
+  637 Mon Sep 14 16:02:29 2026     /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+  638 Mon Sep 14 16:02:29 2026     /usr/libexec/swcd
+  640 Mon Sep 14 16:02:30 2026     /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService -d
+  641 Mon Sep 14 16:02:31 2026     /usr/libexec/gamecontrolleragentd
+  642 Mon Sep 14 16:02:31 2026     /usr/libexec/gamepolicyd
+  643 Mon Sep 14 16:02:31 2026     /System/Library/PrivateFrameworks/StocksKit.framework/XPCServices/StocksKitService.xpc/Contents/MacOS/StocksKitService
+  644 Mon Sep 14 16:02:31 2026     /usr/libexec/modelmanagerd
+  645 Mon Sep 14 16:02:32 2026     /usr/libexec/assetsubscriptiond
+  646 Mon Sep 14 16:02:32 2026     /usr/libexec/sysmond
+  647 Mon Sep 14 16:02:32 2026     /usr/libexec/nfcd
+  648 Mon Sep 14 16:02:32 2026     /usr/libexec/tailspind
+  649 Mon Sep 14 16:02:32 2026     /usr/libexec/ospredictiond
+  650 Mon Sep 14 16:02:32 2026     /usr/sbin/systemstats --logger-helper /private/var/db/systemstats
+  651 Mon Sep 14 16:02:32 2026     /System/Library/CoreServices/CrashReporterSupportHelper server-init
+  652 Mon Sep 14 16:02:33 2026     /System/Library/Frameworks/FinanceKit.framework/financed
+  653 Mon Sep 14 16:02:33 2026     /System/Library/PrivateFrameworks/LockdownMode.framework/Versions/A/XPCServices/lockdownmoded
+  654 Mon Sep 14 16:02:33 2026     /System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+  655 Mon Sep 14 16:02:34 2026     /System/Library/PrivateFrameworks/StreamingExtractor.framework/Versions/A/XPCServices/STExtractionService.privileged.xpc/Contents/MacOS/STExtractionService.privileged
+  656 Mon Sep 14 16:02:34 2026     /System/Library/ExtensionKit/Extensions/HostInferenceProviderService.appex/Contents/MacOS/HostInferenceProviderService -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5Ib3N0SW5mZXJlbmNlUHJvdmlkZXJTZXJ2aWNlIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2UsInR5cGUiOjh9
+  657 Mon Sep 14 16:02:34 2026     /usr/sbin/distnoted agent
+  658 Mon Sep 14 16:02:34 2026     /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/ModelCatalogAgent
+  659 Mon Sep 14 16:02:34 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  660 Mon Sep 14 16:02:35 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+  661 Mon Sep 14 16:02:36 2026     /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+  662 Mon Sep 14 16:02:36 2026     /System/Library/PrivateFrameworks/iCloudNotification.framework/iCloudNotificationAgent
+  664 Mon Sep 14 16:02:36 2026     /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Contents/MacOS/ShortcutsViewService
+  666 Mon Sep 14 16:02:37 2026     /System/Library/PrivateFrameworks/IMTransferServices.framework/IMTransferAgent.app/Contents/MacOS/IMTransferAgent
+  667 Mon Sep 14 16:02:38 2026     /usr/libexec/PerfPowerServices
+  669 Mon Sep 14 16:02:43 2026     /System/Library/PrivateFrameworks/HomeKitEvents.framework/Support/homeeventsd
+  670 Mon Sep 14 16:02:43 2026     /System/Library/PrivateFrameworks/SiriInference.framework/Versions/A/siriinferenced
+  671 Mon Sep 14 16:02:43 2026     /usr/libexec/diagnosticextensionsd
+  672 Mon Sep 14 16:02:44 2026     /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+  673 Mon Sep 14 16:02:44 2026     /System/Applications/Calendar.app/Contents/Extensions/CalendarIntentsExtension.appex/Contents/MacOS/CalendarIntentsExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuY2FsZW5kYXIuQ2FsZW5kYXJJbnRlbnRzRXh0ZW5zaW9uIn0=
+  674 Mon Sep 14 16:02:44 2026     /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariLinkExtension.appex/Contents/MacOS/SafariLinkExtension -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5TYWZhcmkuU2FmYXJpTGlua0V4dGVuc2lvbiIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==
+  675 Mon Sep 14 16:02:44 2026     /System/Applications/Messages.app/Contents/Extensions/MessagesActionExtension.appex/Contents/MacOS/MessagesActionExtension -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5Nb2JpbGVTTVMuTWVzc2FnZXNBY3Rpb25FeHRlbnNpb24iLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+  677 Mon Sep 14 16:02:45 2026     /System/Library/PrivateFrameworks/SiriSuggestionsSupport.framework/Versions/A/XPCServices/SiriSuggestionsBookkeepingService.xpc/Contents/MacOS/SiriSuggestionsBookkeepingService
+  678 Mon Sep 14 16:02:46 2026     /System/Library/PrivateFrameworks/JetCore.framework/Support/jetpackassetd
+  679 Mon Sep 14 16:02:46 2026     /usr/libexec/adprivacyd
+  680 Mon Sep 14 16:02:46 2026     /System/Library/PrivateFrameworks/WeatherDaemon.framework/weatherd
+  705 Mon Sep 14 16:03:24 2026     /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/fudHelperAgent
+  712 Mon Sep 14 16:03:30 2026     /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker
+  729 Mon Sep 14 16:04:00 2026     /usr/libexec/aneuserd
+  730 Mon Sep 14 16:04:00 2026     /usr/libexec/aned
+  731 Mon Sep 14 16:04:00 2026     /usr/libexec/online-auth-agent
+  735 Mon Sep 14 16:04:01 2026     /usr/libexec/MTLAssetUpgraderD
+  736 Mon Sep 14 16:04:01 2026     /System/Library/Frameworks/MediaExtension.framework/Versions/A/Helpers/MENotificationAgent
+  737 Mon Sep 14 16:04:01 2026     /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManagementAgent.app/Contents/MacOS/BackgroundTaskManagementAgent
+  738 Mon Sep 14 16:04:01 2026     /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+  748 Mon Sep 14 16:04:03 2026     /usr/sbin/spindump
+  757 Mon Sep 14 16:04:04 2026     /Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one
+  759 Mon Sep 14 16:04:05 2026     /System/Library/Frameworks/ColorSync.framework/Support/colorsync.useragent
+  760 Mon Sep 14 16:04:05 2026     /System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+  772 Mon Sep 14 16:04:06 2026     /System/Library/PrivateFrameworks/UniversalAccess.framework/Versions/A/Resources/universalAccessAuthWarn.app/Contents/MacOS/universalAccessAuthWarn launchd -s
+  773 Mon Sep 14 16:04:08 2026     /System/Library/PrivateFrameworks/IntelligencePlatformCompute.framework/Versions/A/XPCServices/IntelligencePlatformComputeService.xpc/Contents/MacOS/IntelligencePlatformComputeService
+  774 Mon Sep 14 16:04:08 2026     /System/Library/PrivateFrameworks/IntelligenceFlowContextRuntime.framework/Versions/A/intelligencecontextd
+  775 Mon Sep 14 16:04:12 2026     /System/Cryptexes/App/usr/libexec/SafariBookmarksSyncAgent
+  776 Mon Sep 14 16:04:12 2026     /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+  778 Mon Sep 14 16:04:17 2026     /System/Library/Frameworks/StoreKit.framework/Support/storekitagent
+  779 Mon Sep 14 16:04:17 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=gpu-process --user-data-dir=/tmp/k141-profile --gpu-preferences=SAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAAwAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31
+  780 Mon Sep 14 16:04:17 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=network --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31
+  781 Mon Sep 14 16:04:17 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer) --type=renderer --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/Applications/Visual Studio Code.app/Contents/Resources/app --enable-sandbox --enable-blink-features=HighlightAPI --max-active-webgl-contexts=32 --remote-debugging-port=9222 --disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom, --lang=en-US --num-raster-threads=2 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --time-ticks-at-unix-epoch=-1789401728306857 --launch-time-ticks=129473692 --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708990060038890 --vscode-window-config=vscode:988bc6b4-7f77-4e0f-9652-25ec4e6a6001 --seatbelt-client=45
+  794 Mon Sep 14 16:04:18 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708990997080739
+  795 Mon Sep 14 16:04:18 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708991934122588
+  796 Mon Sep 14 16:04:18 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708992871164437
+  797 Mon Sep 14 16:04:18 2026     /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+  798 Mon Sep 14 16:04:18 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Plugin).app/Contents/MacOS/Code Helper (Plugin) --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --dns-result-order=ipv4first --experimental-network-inspection --inspect-port=0 --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708993808206286
+  799 Mon Sep 14 16:04:18 2026     /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+  827 Mon Sep 14 16:04:20 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper /Applications/Visual Studio Code.app/Contents/Resources/app/node_modules.asar.unpacked/@github/copilot-darwin-arm64/index.js --headless --no-auto-update --log-level info --stdio --no-auto-login
+  845 Mon Sep 14 16:04:25 2026     /System/Applications/System Settings.app/Contents/MacOS/System Settings
+  846 Mon Sep 14 16:04:25 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd
+  847 Mon Sep 14 16:04:26 2026     /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+  848 Mon Sep 14 16:04:26 2026     /System/Library/ExtensionKit/Extensions/AppleIDSettings.appex/Contents/MacOS/AppleIDSettings -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5zeXN0ZW1wcmVmZXJlbmNlcy5BcHBsZUlEU2V0dGluZ3MiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6Mn0=
+  849 Mon Sep 14 16:04:26 2026     /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+  850 Mon Sep 14 16:04:26 2026     /System/Applications/System Settings.app/Contents/PlugIns/GeneralSettings.appex/Contents/MacOS/GeneralSettings -LaunchArguments eyJ0eXBlIjoyLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5zeXN0ZW1wcmVmZXJlbmNlcy5HZW5lcmFsU2V0dGluZ3MiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+  851 Mon Sep 14 16:04:26 2026     /System/Library/ExtensionKit/Extensions/SecurityPrivacyExtension.appex/Contents/MacOS/SecurityPrivacyExtension -LaunchArguments eyJ0eXBlIjoyLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5zZXR0aW5ncy5Qcml2YWN5U2VjdXJpdHkuZXh0ZW5zaW9uIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2V9
+  853 Mon Sep 14 16:04:26 2026     /usr/libexec/icloudwebd
+  854 Mon Sep 14 16:04:26 2026     /System/Library/ExtensionKit/Extensions/VPN.appex/Contents/MacOS/VPN -LaunchArguments eyJ0eXBlIjoyLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5OZXR3b3JrRXh0ZW5zaW9uU2V0dGluZ3NVSS5ORVNldHRpbmdzVUlFeHRlbnNpb24iLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+  855 Mon Sep 14 16:04:26 2026     /System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+  858 Mon Sep 14 16:04:27 2026     /System/Library/ExtensionKit/Extensions/FamilySettings.appex/Contents/MacOS/FamilySettings -LaunchArguments eyJ0eXBlIjoyLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5GYW1pbHktU2V0dGluZ3MuZXh0ZW5zaW9uIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2V9
+  859 Mon Sep 14 16:04:27 2026     /System/Library/ExtensionKit/Extensions/FollowUpSettingsExtension.appex/Contents/MacOS/FollowUpSettingsExtension -LaunchArguments eyJ0eXBlIjoyLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5Gb2xsb3dVcFNldHRpbmdzLkZvbGxvd1VwU2V0dGluZ3NFeHRlbnNpb24iLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=
+  860 Mon Sep 14 16:04:27 2026     /System/Library/ExtensionKit/Extensions/HeadphoneSettingsExtension.appex/Contents/MacOS/HeadphoneSettingsExtension -LaunchArguments eyJ0eXBlIjoyLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5IZWFkcGhvbmVTZXR0aW5ncyIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==
+  861 Mon Sep 14 16:04:27 2026     /System/Library/ExtensionKit/Extensions/ClassroomSettings.appex/Contents/MacOS/ClassroomSettings -LaunchArguments eyJ0eXBlIjoyLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5DbGFzc3Jvb20tU2V0dGluZ3MuZXh0ZW5zaW9uIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2V9
+  862 Mon Sep 14 16:04:27 2026     /usr/libexec/studentd
+  864 Mon Sep 14 16:04:30 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/Contents/MacOS/SecuritySubscriber
+  865 Mon Sep 14 16:04:30 2026     /usr/sbin/distnoted agent
+  866 Mon Sep 14 16:04:30 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfilesSubscriber.xpc/Contents/MacOS/InteractiveLegacyProfilesSubscriber
+  867 Mon Sep 14 16:04:30 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.xpc/Contents/MacOS/ScreenSharingSubscriber
+  868 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/Contents/MacOS/LegacyProfilesSubscriber
+  869 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/Contents/MacOS/PasscodeSettingsSubscriber
+  870 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/DiskManagementSubscriber.xpc/Contents/MacOS/DiskManagementSubscriber
+  871 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedPreferencesSubscriber.xpc/Contents/MacOS/ManagedPreferencesSubscriber
+  872 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SoftwareUpdateSubscriber.xpc/Contents/MacOS/SoftwareUpdateSubscriber
+  873 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/MigrationSubscriber.xpc/Contents/MacOS/MigrationSubscriber
+  874 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/SystemMigration.framework/Resources/systemmigrationd
+  875 Mon Sep 14 16:04:31 2026     /System/Library/CoreServices/iconservicesagent runAsRoot
+  876 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedAppsSubscriber.xpc/Contents/MacOS/ManagedAppsSubscriber
+  877 Mon Sep 14 16:04:31 2026     /System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributiond
+  878 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/Contents/MacOS/ManagementTestSubscriber
+  879 Mon Sep 14 16:04:31 2026     /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedConfigurationFilesSubscriber.xpc/Contents/MacOS/ManagedConfigurationFilesSubscriber
+  880 Mon Sep 14 16:04:37 2026     /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+  881 Mon Sep 14 16:04:55 2026     /System/Library/PrivateFrameworks/LocalAuthenticationUI.framework/Versions/A/XPCServices/LocalAuthenticationRemoteService.xpc/Contents/MacOS/LocalAuthenticationRemoteService
+  882 Mon Sep 14 16:05:30 2026     /usr/libexec/tipsd
+  884 Mon Sep 14 16:05:42 2026     /System/Library/PrivateFrameworks/SystemAdministration.framework/XPCServices/writeconfig.xpc/Contents/MacOS/writeconfig
+  901 Mon Sep 14 16:05:44 2026     /System/Library/PrivateFrameworks/WebPrivacy.framework/webprivacyd
+  903 Mon Sep 14 16:05:44 2026     /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/CVMServer
+  906 Mon Sep 14 16:05:44 2026     /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+  912 Mon Sep 14 16:06:10 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708994745248135
+ 1057 Mon Sep 14 16:06:28 2026     /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer) --type=renderer --user-data-dir=/tmp/k141-profile --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/Applications/Visual Studio Code.app/Contents/Resources/app --enable-sandbox --enable-blink-features=HighlightAPI --max-active-webgl-contexts=32 --remote-debugging-port=9222 --disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom, --lang=en-US --num-raster-threads=2 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=10 --time-ticks-at-unix-epoch=-1789401728306857 --launch-time-ticks=260393932 --shared-files --field-trial-handle=1718379636,r,15697399795077378925,17072588881111754197,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,13974439307454947826,8428823518166498911,4 --trace-process-track-uuid=3190708995682289984 --vscode-window-config=vscode:988bc6b4-7f77-4e0f-9652-25ec4e6a6001 --seatbelt-client=106
+ 1058 Mon Sep 14 16:06:36 2026     /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+ 1066 Mon Sep 14 16:06:56 2026     /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService -a
+ 1071 Mon Sep 14 16:07:38 2026     /usr/libexec/mlhostd
+ 1072 Mon Sep 14 16:07:38 2026     /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+ 1075 Mon Sep 14 16:07:53 2026     /usr/libexec/ASPCarryLog
+ 1095 Mon Sep 14 16:13:29 2026     /usr/libexec/betaenrollmentagent
+ 1096 Mon Sep 14 16:13:30 2026     /usr/libexec/betaenrollmentd
+ 1098 Mon Sep 14 16:16:44 2026     /usr/libexec/metrickitd
+ 1139 Mon Sep 14 16:20:31 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+ 1140 Mon Sep 14 16:20:31 2026     /usr/libexec/audioanalyticsd
+ 1141 Mon Sep 14 16:20:31 2026     /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+ 1142 Mon Sep 14 16:20:31 2026     /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+ 1152 Mon Sep 14 16:21:25 2026     /System/Library/Frameworks/CoreSpotlight.framework/CoreSpotlightService
+ 1164 Mon Sep 14 16:23:03 2026     /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 1206 Mon Sep 14 16:26:12 2026     /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+ 1207 Mon Sep 14 16:26:12 2026     /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+ 1208 Mon Sep 14 16:26:12 2026     /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+ 1213 Mon Sep 14 16:26:43 2026     /System/Library/PrivateFrameworks/HelpData.framework/Versions/A/Resources/helpd
+ 1215 Mon Sep 14 16:26:44 2026     /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservice.xpc/Contents/MacOS/extensionkitservice
+ 1216 Mon Sep 14 16:26:44 2026     /System/Library/ExtensionKit/Extensions/PackageThumbnailExtension.appex/Contents/MacOS/PackageThumbnailExtension -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUucXVpY2tsb29rLnRodW1ibmFpbC5QYWNrYWdlRXh0ZW5zaW9uIiwidHlwZSI6MX0=
+ 1217 Mon Sep 14 16:26:44 2026     /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 1219 Mon Sep 14 16:26:54 2026     /System/Library/Services/AppleSpell.service/Contents/MacOS/AppleSpell
+ 1220 Mon Sep 14 16:26:54 2026     /usr/libexec/naturallanguaged
+ 1221 Mon Sep 14 16:26:54 2026     /usr/libexec/keyboardservicesd
+ 1224 Mon Sep 14 16:27:15 2026     /System/iOSSupport/System/Library/PrivateFrameworks/HomeEnergyDaemon.framework/Support/homeenergyd
+ 1234 Mon Sep 14 16:28:12 2026     /Applications/Modaliser.app/Contents/MacOS/Modaliser
+ 1246 Mon Sep 14 16:28:13 2026     /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+ 1247 Mon Sep 14 16:28:13 2026     /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+ 1249 Mon Sep 14 16:28:14 2026     /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+ 1259 Mon Sep 14 16:28:47 2026     /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+ 1267 Mon Sep 14 16:29:53 2026     /bin/bash -c ps -axo pid,lstart,command > /tmp/k161-processes-before.next && mv /tmp/k161-processes-before.next /tmp/k161-processes-before.txt
+ 1268 Mon Sep 14 16:29:53 2026     ps -axo pid,lstart,command
+  913 Mon Sep 14 16:06:10 2026     /bin/zsh -il
+ 1052 Mon Sep 14 16:06:14 2026     /Applications/Visual Studio Code.app/Contents/MacOS/Code /tmp/k141-terminal.mjs

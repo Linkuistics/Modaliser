@@ -1,4 +1,4 @@
-# custom-native-permission-revocation-k160
+# custom-native-permission-revocation-k160 — brief
 
 
 ## Goal
@@ -18,7 +18,45 @@ The durable handoff is docs/research/custom-native-permission-feedback.md and do
 - Preserve and rerun actionable bounded no-origin feedback, departure/expiry/positive input controls, and a successful actual painted-overlay/image keyboard retry after restoring permission on fixed final inputs including runtime sys.
 - Use and stop a new owned pinned TestAnyware clone. Retain exclusions, complete immutable identities and exact candidate inputs. Reconcile the durable report/spec, check every k158 and k155 Done when, and pass remaining numerical/acquisition/peer-replacement work to k156. k151 retains final acceptance; no broader adoption or production planning.
 
+## Decomposition
+
+- custom-native-permission-stimulus-k161 qualifies the background permission
+  stimulus, fresh in-process denial and granted/denied/restored input baseline.
+- custom-native-permission-input-k162 resolves denied ordinary input and passes
+  a qualified experimental candidate onward.
+- custom-native-permission-retention-k163 satisfies all original Done when
+  conditions above, including held work, feedback, explicit retry and rollup.
+
+The durable current handoff is docs/research/custom-native-permission-revocation.md
+and docs/research/custom-permission-revocation-evidence/subject.json. k161's
+diagnostic establishes false fresh trust/apiDisabled with readiness retained and
+zero denied terminal controls, then restored input in the same processes. It is
+not the remedy candidate. The owned guest is stopped; each following leaf starts
+its own explicitly pinned clone. No original Done when is removed.
+
 ## Notes
 The k159 no-origin notice cohort also found a real input limitation while denied: q arrived but an immediately following Down did not; a later Down arrived but its following x did not. Both controls arrived after restoration. The cause is unqualified. Consume the excluded-input and pilot-denied/restored-arrows records and resolve the permission-loss input behavior before claiming normal keyboard availability or final native adoption. The k159 printable-key control proves retained terminal focus only.
 
 Preserve all predecessor evidence and the live-state ADR. No host GUI/permissions/install, automatic restart remedy, crash recovery or notebook/browser/loading/versioning scope change.
+
+## Decisions (running log)
+
+- Adopt the mandated design and existing permission/retained-return contract.
+  Tier 2 graph verification is available for Users-antony-Development-Modaliser
+  at generation 2026-09-14T15:54:31Z; checked candidate paths have matching
+  metadata with no recorded gaps. Heuristic traces mix research copies, so
+  exact current source establishes material relationships.
+- Preserve k159's candidate and k157's baseline. Use a new owned, explicitly
+  pinned TestAnyware clone custom-permission-revocation-k160. First distinguish
+  actual permission loss from application-departure cancellation and qualify
+  denied physical input, before extending permission observation into held work.
+  Existing admission, activation and native seams remain the test surfaces;
+  runtime evidence, rather than another abstract model, answers these questions.
+- The guest Settings checkbox accepts a background AX press without activating
+  Settings. Preliminary revocation leaves the inherited source ready; established
+  terminal input stops and returns after restoration. This is a concrete
+  prerequisite boundary, not enough evidence to attribute the input failure.
+  Decompose: first qualify the real stimulus and fresh in-process denial
+  baseline; then resolve denied keyboard availability; then compose loss
+  observation with all retained-work and feedback conditions above. Only the
+  first child runs in this session.

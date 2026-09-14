@@ -1,0 +1,46 @@
+{
+  "label": "final",
+  "verifiedAt": "2026-09-14T16:44:33.597Z",
+  "summary": {
+    "granted": {
+      "process": 1234,
+      "targetPID": 757,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789403768.2762651,
+      "sourceGeneration": 1
+    },
+    "denied": {
+      "process": 1234,
+      "targetPID": 757,
+      "trusted": false,
+      "axError": -25211,
+      "ready": true,
+      "input": "",
+      "sampleTime": 1789403773.8794332,
+      "sourceGeneration": 1
+    },
+    "restored": {
+      "process": 1234,
+      "targetPID": 757,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789403784.2274761,
+      "sourceGeneration": 1
+    }
+  },
+  "guestInputs": 3264,
+  "hostInputs": 39,
+  "rejectedMutations": [
+    "missing input",
+    "uncompleted key",
+    "stale focus",
+    "reused after snapshot",
+    "contradictory trust journal"
+  ],
+  "qualification": "stimulus and failing baseline only"
+}

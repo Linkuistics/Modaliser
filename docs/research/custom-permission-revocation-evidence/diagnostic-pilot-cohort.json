@@ -1,0 +1,122 @@
+{
+  "label": "diagnostic-pilot",
+  "started": "2026-09-14T16:31:45.959Z",
+  "phases": {
+    "granted": {
+      "observation": {
+        "axError": 0,
+        "ended": 1789403506.800267,
+        "frontPID": 757,
+        "id": "d8d643c3-0f1c-4839-a285-a31a271cf21f",
+        "name": "permission-sample",
+        "process": 1234,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 10,
+        "started": 1789403506.799941,
+        "targetPID": 757,
+        "time": 1789403506.800274,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      "before": "diagnostic-pilot-granted-before",
+      "input": [
+        {
+          "key": "q",
+          "started": "2026-09-14T16:31:47.755Z",
+          "down": {
+            "key": "q",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "up": {
+            "key": "q",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "ended": "2026-09-14T16:31:48.649Z"
+        },
+        {
+          "key": "down",
+          "started": "2026-09-14T16:31:48.649Z",
+          "down": {
+            "key": "down",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "up": {
+            "key": "down",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "ended": "2026-09-14T16:31:49.514Z"
+        },
+        {
+          "key": "x",
+          "started": "2026-09-14T16:31:49.514Z",
+          "down": {
+            "key": "x",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "up": {
+            "key": "x",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "ended": "2026-09-14T16:31:50.351Z"
+        },
+        {
+          "key": "up",
+          "started": "2026-09-14T16:31:50.351Z",
+          "down": {
+            "key": "up",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "up": {
+            "key": "up",
+            "ok": true,
+            "schema_version": "1.0"
+          },
+          "ended": "2026-09-14T16:31:51.190Z"
+        }
+      ],
+      "afterObservation": {
+        "axError": 0,
+        "ended": 1789403511.049938,
+        "frontPID": 757,
+        "id": "d55fca2c-c23c-4595-a714-892b13395c2b",
+        "name": "permission-sample",
+        "process": 1234,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 12,
+        "started": 1789403511.049631,
+        "targetPID": 757,
+        "time": 1789403511.049944,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      "after": "diagnostic-pilot-granted-after"
+    }
+  },
+  "initial": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789403505.881136,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "pidAfter": 757,
+    "pidBefore": 757,
+    "settingsPID": 845,
+    "started": 1789403505.8809838,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  }
+}
