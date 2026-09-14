@@ -1,0 +1,158 @@
+{
+  "before": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "60a36420-157d-4ccb-adf9-7656c3a4043f",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 894,
+        "seq": 1,
+        "time": 1789362596.908409,
+        "trusted": true
+      },
+      {
+        "id": "60a36420-157d-4ccb-adf9-7656c3a4043f",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789362689.9103699
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0s8344-nj-e6a0.sock",
+        "seq": 3,
+        "time": 1789362690.0551848
+      }
+    ],
+    "focus": {},
+    "lastSequence": 3,
+    "ready": false,
+    "retained": 0
+  },
+  "selectedBefore": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0s8344-nj-e6a0.sock",
+      "workspace": "/tmp/k135-one",
+      "terminals": [],
+      "editors": [
+        {
+          "token": 1,
+          "label": "alpha.txt",
+          "path": "/private/tmp/k135-one/alpha.txt",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 2,
+          "label": "alpha.txt",
+          "path": "/tmp/k135-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "beta.txt",
+          "path": "/tmp/k135-one/beta.txt",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    }
+  },
+  "after": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "60a36420-157d-4ccb-adf9-7656c3a4043f",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 894,
+        "seq": 1,
+        "time": 1789362596.908409,
+        "trusted": true
+      },
+      {
+        "id": "60a36420-157d-4ccb-adf9-7656c3a4043f",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789362689.9103699
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0s8344-nj-e6a0.sock",
+        "seq": 3,
+        "time": 1789362690.0551848
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "admission-refused",
+        "seq": 4,
+        "time": 1789362990.078178
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 5,
+        "time": 1789362990.078181,
+        "token": 3
+      }
+    ],
+    "focus": {},
+    "lastSequence": 5,
+    "ready": false,
+    "retained": 0
+  },
+  "selectedAfter": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0s8344-nj-e6a0.sock",
+      "workspace": "/tmp/k135-one",
+      "terminals": [],
+      "editors": [
+        {
+          "token": 1,
+          "label": "alpha.txt",
+          "path": "/private/tmp/k135-one/alpha.txt",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 2,
+          "label": "alpha.txt",
+          "path": "/tmp/k135-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "beta.txt",
+          "path": "/tmp/k135-one/beta.txt",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    }
+  }
+}

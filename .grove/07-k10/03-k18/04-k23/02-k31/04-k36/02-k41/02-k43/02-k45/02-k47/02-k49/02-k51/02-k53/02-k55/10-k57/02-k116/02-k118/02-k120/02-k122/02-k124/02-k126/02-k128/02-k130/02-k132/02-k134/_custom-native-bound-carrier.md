@@ -1,4 +1,4 @@
-# custom-native-bound-carrier-k134
+# custom-native-bound-carrier-k134 — brief
 
 
 ## Goal
@@ -18,6 +18,14 @@ automatic acquisition, permission loss and full carrier composition remain here.
 The owned k133 clone is stopped. Its prior review allowance is spent and its
 executable correction is verified; this leaf commissions its own earned review
 of the composed live design.
+
+The first composition increment is now `docs/research/custom-native-automatic-carrier.md`
+and `custom-automatic-carrier-evidence/`: automatic preparation from the actual
+listing, real ordinary-text carrier and keyboard delivery, native departure,
+bounded latest waiting and retirement retry even when readiness refuses a row.
+The k135 clone is stopped and its one review finding has executable RED/GREEN
+resolution. The following child retains all native image and wider acceptance
+work, cold-start availability and disposal after a command has already parked.
 
 ## Done when
 - Compose every real editor row with synchronous ordered admission, source
@@ -40,6 +48,27 @@ of the composed live design.
   a new owned, explicitly pinned TestAnyware clone.
 
 ## Notes
-The first child establishes source association, not native image keyboard
-delivery. Preserve browser reading, notebook scope, loading k32 and versioned
+The first child establishes ordinary text delivery with an automatically
+acquired source; native image delivery remains here. Preserve browser reading,
+notebook scope, loading k32 and versioned
 installation k25. No host GUI, host installation or crash recovery.
+
+## Decisions (running log)
+
+- Adopt the mandated design and live-state scope. The jj working copy starts
+  empty at k133. Graph project Users-antony-Development-Modaliser is available
+  at generation 2026-09-14T04:52:44Z in full mode. Exact evidence paths have no
+  recorded gaps; Scheme definitions require direct reads because freshness is
+  not tracked. Search and both-direction action traces guide bounded source reads.
+- Complete a narrow end-to-end editor path before the wider native image matrix:
+  automatic peer-source preparation from the actual editor listing, synchronous
+  row admission and the real Swift/companion carrier selecting a text editor.
+  The existing source experiment needs explicit setup and its worker is inert;
+  the existing carrier has no native source. Their composition is the first
+  independently observable delivery increment. Native image target integration,
+  the full refusal/permission matrix and production limits stay with the following
+  design. Preserve all original completion conditions in this node.
+- Reuse the agreed Scheme notification, activation and native source seams.
+  Actual association and keyboard results need an owned TestAnyware clone;
+  another abstract model cannot establish them. No production implementation,
+  host installation, crash recovery or renewed focus-causality investigation.

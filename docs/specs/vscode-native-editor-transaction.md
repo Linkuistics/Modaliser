@@ -34,8 +34,12 @@ binds the saved companion peer to the native process/window watched before
 admission, using a connection-owned marker and a second live-peer validation.
 It exercises actual window/app events and peer replacement with controlled
 pending work, including an actual overlay row reaching that bound owner.
-Live Modaliser/native integration and the wider binding matrix remain
-prerequisites for adoption. State lives in memory under
+An [automatic text-carrier experiment](../research/custom-native-automatic-carrier.md)
+now prepares that source from the actual editor listing and sends ordinary text
+rows through the Swift owner, real companion carrier and activation adapter.
+It verifies keyboard delivery and keeps retirement retryable when source
+readiness refuses a later row. Native image integration and the wider binding
+matrix remain prerequisites for adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
 Modaliser has no crash-recovery requirement: interrupted selections are not
 resumed or replayed, and a later explicit selection uses current editor state.
@@ -100,10 +104,10 @@ waiting; focus gain does not revive cancelled work. Release each ticket's
 callbacks when it is displaced or complete. Both the Node host prototype and
 the Swift port compose with a real local socket carrier and the companion
 activation adapter. The Swift experiment enters through the actual Scheme
-notification operation, with a test-installed native bridge. Native
-application/window events have separately reached that owner. Connecting the
-shipping host seam, native watcher and qualified target to this carrier remains
-unbuilt.
+notification operation, with a test-installed native bridge. Actual application
+departure now revokes readiness in the automatic text composition while pending
+work retains its source subscriptions. The shipping bridge and integration of a
+qualified image target remain unbuilt.
 
 Use a synchronous native entry for ownership and enqueue only the active worker.
 The state mutex protects short in-memory transitions; callbacks and blocking
@@ -125,6 +129,14 @@ the same live connection to validate the marker and peer focus again. A
 coincident foreground process or a marker in another window cannot substitute.
 
 Source acquisition and observation run outside synchronous Scheme admission.
+The automatic text candidate requests preparation when the actual listing
+reads its saved peer. Under the Scheme fence it retains only one latest peer
+value; a later main-loop turn starts acquisition after prior source and carrier
+work returns. Repeated listings of a ready or currently acquiring peer do not
+enqueue additional workers. A different preparation revokes prior readiness.
+An early row is refused rather than queued behind acquisition. Neither source
+preparation nor focus gain revives a cancelled selection.
+
 Only the checked source can publish readiness, and admission accepts its saved
 peer. Readiness publication, source revocation and the complete admission
 handoff share one in-memory arbitration boundary. A worker that observes
@@ -141,8 +153,11 @@ refuse readiness. Replacement obtains fresh connection and marker state after
 the old work drains; neither a prior marker nor focus gain revives it. Native
 identifier exposure is a checked framework dependency, and a cold accessibility
 tree can exhaust the experiment's observation budget before a marker appears.
-The full carrier still owes acquisition scheduling, availability feedback,
-permission-loss policy and measured product limits.
+The automatic text cohort reproduces that cold-tree refusal; an explicit later
+listing acquires the expanded tree without a manual bind. Native image
+integration still owes availability feedback, permission-loss policy and
+measured product limits. A passing later selection does not establish reliable
+first-listing availability.
 
 Observe application departure and focused-window changes within that process.
 Conservatively cancel affected work on a window-change event without doing AX
@@ -171,9 +186,9 @@ The event and callback experiments establish these cancellation and retention
 paths in a pinned runtime, including native delivery after repeated source
 replacement and rejection of old raw cookies after capture release. Synthetic
 old-cookie delivery does not assert an actual queued macOS callback after
-removal. Automatic binding within the complete carrier, actual acquisition
-errors and permission-loss policy, event-delivery latency bounds, wider AX
-handle races and focus success remain live integration obligations. The separate
+removal. Automatic binding within the image carrier, permission-loss policy,
+event-delivery latency bounds, wider AX handle races and focus success remain
+live integration obligations. The separate
 source association checks do not establish those broader properties.
 
 ### Native dispatch and cancellation
@@ -228,12 +243,19 @@ the existing action.
 
 One failed drain attempt leaves the active invocation cancelled and retained.
 A later explicit selection can retry its retirement while staying the latest
-waiting value; it cannot start in parallel. A non-returning call or an
-unavailable completion channel can keep work parked. No timer, automatic retry
+waiting value; it cannot start in parallel. If source readiness refuses that
+selection, it must still be able to request retirement of the retained work
+without becoming a waiting ticket. Otherwise source replacement waiting for
+retirement and retirement waiting for admissible replacement form a cycle.
+The text composition reproduces and removes this cycle with one bounded retry
+entry, marking the retained invocation scheduled before releasing its mutex.
+A non-returning call or an unavailable completion channel can keep work parked.
+No timer, automatic retry
 loop or restart-continuation protocol substitutes for return. The real host's
 refusal feedback, transport observation limits and native integration remain
 design obligations. The experiment's messages and limits are not a production
-wire contract or native budget.
+wire contract or native budget. The text controls cover idle disposal; disposal
+with an already parked command remains an integration obligation.
 
 ## Native observation and focus
 

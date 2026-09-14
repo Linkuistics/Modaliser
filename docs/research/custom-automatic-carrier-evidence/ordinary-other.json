@@ -1,0 +1,680 @@
+{
+  "label": "ordinary-other",
+  "target": "alpha.txt",
+  "terminalInitial": "SETUP-TERMINAL\u001b[B",
+  "terminalMarker": "TERMINAL-63f47a78-930f-4f15-a44e-ea772ec8b998",
+  "terminalBefore": "SETUP-TERMINAL\u001b[BTERMINAL-63f47a78-930f-4f15-a44e-ea772ec8b998\u001b[B",
+  "listing": {
+    "protocol": 1,
+    "capabilities": [
+      "focus-visualjj"
+    ],
+    "focused": true,
+    "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+    "workspace": "/tmp/k135-one",
+    "terminals": [
+      {
+        "token": 1,
+        "name": "cat",
+        "cwd": "/tmp/k135-one",
+        "active": true
+      }
+    ],
+    "editors": [
+      {
+        "token": 2,
+        "label": "alpha.txt",
+        "path": "/tmp/k135-one/alpha.txt",
+        "active": false,
+        "dirty": false,
+        "group": 1
+      },
+      {
+        "token": 3,
+        "label": "beta.txt",
+        "path": "/tmp/k135-one/beta.txt",
+        "active": true,
+        "dirty": false,
+        "group": 1
+      }
+    ]
+  },
+  "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+  "savedRow": {
+    "token": 2,
+    "label": "alpha.txt",
+    "path": "/tmp/k135-one/alpha.txt",
+    "active": false,
+    "dirty": false,
+    "group": 1
+  },
+  "token": 2,
+  "key": "h",
+  "before": {
+    "bindingRunning": false,
+    "boundPeer": null,
+    "command": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1430,
+        "seq": 1,
+        "time": 1789363734.2532082,
+        "trusted": true
+      },
+      {
+        "id": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789363734.3041549
+      }
+    ],
+    "focus": {},
+    "lastSequence": 2,
+    "ready": false,
+    "retained": 0
+  },
+  "companionBefore": {
+    "hold": false,
+    "held": false,
+    "sequence": 0,
+    "events": [],
+    "launcherTimedOut": false
+  },
+  "coldRefusals": [
+    {
+      "acquired": {
+        "bindingRunning": false,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "command": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1430,
+            "seq": 1,
+            "time": 1789363734.2532082,
+            "trusted": true
+          },
+          {
+            "id": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+            "name": "command-return",
+            "seq": 2,
+            "time": 1789363734.3041549
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+            "seq": 3,
+            "time": 1789363815.366065
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+            "seq": 4,
+            "time": 1789363815.37296
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1148,
+            "registered": 0,
+            "seq": 5,
+            "time": 1789363815.3763208
+          },
+          {
+            "name": "source-invalidated",
+            "reason": "binding-failed",
+            "seq": 6,
+            "time": 1789363815.847544
+          },
+          {
+            "name": "bind-refused",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+            "reason": "refused(\"native-observation-bound\")",
+            "seq": 7,
+            "time": 1789363815.847719
+          },
+          {
+            "attempts": 453,
+            "largestTree": 13,
+            "name": "binding-worker-return",
+            "reads": 12000,
+            "seconds": 0.47137262499995813,
+            "seq": 8,
+            "time": 1789363815.8477411
+          },
+          {
+            "name": "source-invalidated",
+            "reason": "binding-return",
+            "seq": 9,
+            "time": 1789363815.8477721
+          },
+          {
+            "generation": 2,
+            "name": "watch-stopped",
+            "seq": 10,
+            "time": 1789363815.858994
+          }
+        ],
+        "focus": {
+          "pid": 1148,
+          "read": 0,
+          "trusted": true
+        },
+        "lastSequence": 10,
+        "ready": false,
+        "retained": 0
+      },
+      "refused": {
+        "bindingRunning": false,
+        "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "command": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+        "disposed": false,
+        "dropped": 0,
+        "error": null,
+        "events": [
+          {
+            "name": "boot",
+            "pid": 1430,
+            "seq": 1,
+            "time": 1789363734.2532082,
+            "trusted": true
+          },
+          {
+            "id": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+            "name": "command-return",
+            "seq": 2,
+            "time": 1789363734.3041549
+          },
+          {
+            "name": "prepare-request",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+            "seq": 3,
+            "time": 1789363815.366065
+          },
+          {
+            "name": "automatic-bind",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+            "seq": 4,
+            "time": 1789363815.37296
+          },
+          {
+            "generation": 1,
+            "name": "watch-installed",
+            "pid": 1148,
+            "registered": 0,
+            "seq": 5,
+            "time": 1789363815.3763208
+          },
+          {
+            "name": "source-invalidated",
+            "reason": "binding-failed",
+            "seq": 6,
+            "time": 1789363815.847544
+          },
+          {
+            "name": "bind-refused",
+            "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+            "reason": "refused(\"native-observation-bound\")",
+            "seq": 7,
+            "time": 1789363815.847719
+          },
+          {
+            "attempts": 453,
+            "largestTree": 13,
+            "name": "binding-worker-return",
+            "reads": 12000,
+            "seconds": 0.47137262499995813,
+            "seq": 8,
+            "time": 1789363815.8477411
+          },
+          {
+            "name": "source-invalidated",
+            "reason": "binding-return",
+            "seq": 9,
+            "time": 1789363815.8477721
+          },
+          {
+            "generation": 2,
+            "name": "watch-stopped",
+            "seq": 10,
+            "time": 1789363815.858994
+          },
+          {
+            "name": "source-invalidated",
+            "reason": "admission-refused",
+            "seq": 11,
+            "time": 1789363815.91931
+          },
+          {
+            "name": "refused-unavailable",
+            "seq": 12,
+            "time": 1789363815.919312,
+            "token": 2
+          }
+        ],
+        "focus": {
+          "pid": 1148,
+          "read": 0,
+          "trusted": true
+        },
+        "lastSequence": 12,
+        "ready": false,
+        "retained": 0
+      },
+      "selected": {
+        "protocol": 1,
+        "capabilities": [
+          "focus-visualjj"
+        ],
+        "focused": true,
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "workspace": "/tmp/k135-one",
+        "terminals": [
+          {
+            "token": 1,
+            "name": "cat",
+            "cwd": "/tmp/k135-one",
+            "active": true
+          }
+        ],
+        "editors": [
+          {
+            "token": 2,
+            "label": "alpha.txt",
+            "path": "/tmp/k135-one/alpha.txt",
+            "active": false,
+            "dirty": false,
+            "group": 1
+          },
+          {
+            "token": 3,
+            "label": "beta.txt",
+            "path": "/tmp/k135-one/beta.txt",
+            "active": true,
+            "dirty": false,
+            "group": 1
+          }
+        ]
+      }
+    }
+  ],
+  "ready": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+    "command": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1430,
+        "seq": 1,
+        "time": 1789363734.2532082,
+        "trusted": true
+      },
+      {
+        "id": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789363734.3041549
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 3,
+        "time": 1789363815.366065
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 4,
+        "time": 1789363815.37296
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 1148,
+        "registered": 0,
+        "seq": 5,
+        "time": 1789363815.3763208
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 6,
+        "time": 1789363815.847544
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "reason": "refused(\"native-observation-bound\")",
+        "seq": 7,
+        "time": 1789363815.847719
+      },
+      {
+        "attempts": 453,
+        "largestTree": 13,
+        "name": "binding-worker-return",
+        "reads": 12000,
+        "seconds": 0.47137262499995813,
+        "seq": 8,
+        "time": 1789363815.8477411
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 9,
+        "time": 1789363815.8477721
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 10,
+        "time": 1789363815.858994
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "admission-refused",
+        "seq": 11,
+        "time": 1789363815.91931
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 12,
+        "time": 1789363815.919312,
+        "token": 2
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 13,
+        "time": 1789363819.082837
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 14,
+        "time": 1789363819.1098928
+      },
+      {
+        "generation": 3,
+        "name": "watch-installed",
+        "pid": 1148,
+        "registered": 0,
+        "seq": 15,
+        "time": 1789363819.110538
+      },
+      {
+        "attempts": 2,
+        "largestTree": 447,
+        "marker": "antony.modaliser-companion.source-6fc73e70-68c4-4f63-beba-78fc5a6ef16a",
+        "name": "binding-observed",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "pid": 1148,
+        "reads": 1789,
+        "seconds": 0.10222520833326598,
+        "seq": 16,
+        "time": 1789363819.212799
+      },
+      {
+        "generation": 3,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "pid": 1148,
+        "seq": 17,
+        "time": 1789363819.259532
+      }
+    ],
+    "focus": {
+      "pid": 1148,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 17,
+    "ready": true,
+    "retained": 0
+  },
+  "selectionSequence": 17,
+  "selection": {
+    "protocol": 1,
+    "capabilities": [
+      "focus-visualjj"
+    ],
+    "focused": true,
+    "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+    "workspace": "/tmp/k135-one",
+    "terminals": [
+      {
+        "token": 1,
+        "name": "cat",
+        "cwd": "/tmp/k135-one",
+        "active": true
+      }
+    ],
+    "editors": [
+      {
+        "token": 2,
+        "label": "alpha.txt",
+        "path": "/tmp/k135-one/alpha.txt",
+        "active": true,
+        "dirty": false,
+        "group": 1
+      },
+      {
+        "token": 3,
+        "label": "beta.txt",
+        "path": "/tmp/k135-one/beta.txt",
+        "active": false,
+        "dirty": false,
+        "group": 1
+      }
+    ]
+  },
+  "selected": true,
+  "input": "EDITOR-036eebff-2f20-418e-9eed-0d1c59a75b46",
+  "editorAfter": "EDITOR-036eebff-2f20-418e-9eed-0d1c59a75b46",
+  "terminalAfter": "SETUP-TERMINAL\u001b[BTERMINAL-63f47a78-930f-4f15-a44e-ea772ec8b998\u001b[B",
+  "after": {
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+    "command": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1430,
+        "seq": 1,
+        "time": 1789363734.2532082,
+        "trusted": true
+      },
+      {
+        "id": "cf1540d3-3e03-4b51-b204-f48bd3e636d3",
+        "name": "command-return",
+        "seq": 2,
+        "time": 1789363734.3041549
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 3,
+        "time": 1789363815.366065
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 4,
+        "time": 1789363815.37296
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 1148,
+        "registered": 0,
+        "seq": 5,
+        "time": 1789363815.3763208
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-failed",
+        "seq": 6,
+        "time": 1789363815.847544
+      },
+      {
+        "name": "bind-refused",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "reason": "refused(\"native-observation-bound\")",
+        "seq": 7,
+        "time": 1789363815.847719
+      },
+      {
+        "attempts": 453,
+        "largestTree": 13,
+        "name": "binding-worker-return",
+        "reads": 12000,
+        "seconds": 0.47137262499995813,
+        "seq": 8,
+        "time": 1789363815.8477411
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "binding-return",
+        "seq": 9,
+        "time": 1789363815.8477721
+      },
+      {
+        "generation": 2,
+        "name": "watch-stopped",
+        "seq": 10,
+        "time": 1789363815.858994
+      },
+      {
+        "name": "source-invalidated",
+        "reason": "admission-refused",
+        "seq": 11,
+        "time": 1789363815.91931
+      },
+      {
+        "name": "refused-unavailable",
+        "seq": 12,
+        "time": 1789363815.919312,
+        "token": 2
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 13,
+        "time": 1789363819.082837
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 14,
+        "time": 1789363819.1098928
+      },
+      {
+        "generation": 3,
+        "name": "watch-installed",
+        "pid": 1148,
+        "registered": 0,
+        "seq": 15,
+        "time": 1789363819.110538
+      },
+      {
+        "attempts": 2,
+        "largestTree": 447,
+        "marker": "antony.modaliser-companion.source-6fc73e70-68c4-4f63-beba-78fc5a6ef16a",
+        "name": "binding-observed",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "pid": 1148,
+        "reads": 1789,
+        "seconds": 0.10222520833326598,
+        "seq": 16,
+        "time": 1789363819.212799
+      },
+      {
+        "generation": 3,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "pid": 1148,
+        "seq": 17,
+        "time": 1789363819.259532
+      },
+      {
+        "name": "admitted",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu0srr5x-wf-6f9er.sock",
+        "seq": 18,
+        "time": 1789363819.4531841,
+        "token": 2
+      },
+      {
+        "name": "connect",
+        "seq": 19,
+        "time": 1789363819.453269,
+        "token": 2
+      },
+      {
+        "name": "peer-retired",
+        "seq": 20,
+        "time": 1789363819.492713,
+        "token": 2
+      },
+      {
+        "name": "result-returned",
+        "seq": 21,
+        "time": 1789363819.492753,
+        "token": 2
+      }
+    ],
+    "focus": {
+      "pid": 1148,
+      "read": 0,
+      "trusted": true
+    },
+    "lastSequence": 21,
+    "ready": true,
+    "retained": 0
+  },
+  "companionAfter": {
+    "hold": false,
+    "held": false,
+    "sequence": 5,
+    "events": [
+      {
+        "sequence": 1,
+        "name": "activation-enter",
+        "value": 2
+      },
+      {
+        "sequence": 2,
+        "name": "command-enter",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 3,
+        "name": "workbench-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 4,
+        "name": "adapter-command-return",
+        "value": "workbench.action.nextEditorInGroup"
+      },
+      {
+        "sequence": 5,
+        "name": "activation-return",
+        "value": 2
+      }
+    ],
+    "launcherTimedOut": false
+  }
+}
