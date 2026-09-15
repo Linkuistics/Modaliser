@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "plan": {
+    "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared-freeze/freeze/plan.json",
+    "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared-freeze/freeze/plan.json",
+    "sha256": "aa7aa1c142c7648edd242c8bab558beee5b26e009b38046f5714e6a9888b8cf0",
+    "roots": [
+      {
+        "path": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+        "canonical": "/opt/homebrew/Cellar/node/26.8.2/bin/node"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/commands.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/commands.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/deployment.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/deployment.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared-freeze/plan.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared-freeze/plan.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/actions.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/actions.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/actions.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/actions.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/automaticCarrier.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/automaticCarrier.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/automaticCarrier.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/automaticCarrier.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/carrier.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/carrier.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/carrier.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/carrier.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/coordinator.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/coordinator.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/coordinator.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/coordinator.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/dispatch.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/dispatch.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/dispatch.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/dispatch.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/editorActivation.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/editorActivation.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/editorActivation.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/editorActivation.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/extension.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/extension.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/extension.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/extension.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/focusPointer.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/focusPointer.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/focusPointer.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/focusPointer.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/parts.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/parts.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/parts.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/parts.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/paths.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/paths.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/paths.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/paths.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/peerEnv.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/peerEnv.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/peerEnv.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/peerEnv.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/pointer.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/pointer.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/pointer.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/pointer.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/protocol.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/protocol.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/protocol.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/protocol.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/registry.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/registry.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/registry.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/registry.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/server.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/server.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/server.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/server.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sourceBinding.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sourceBinding.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sourceBinding.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sourceBinding.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sweep.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sweep.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sweep.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/sweep.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/tabKind.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/tabKind.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/tabKind.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/tabKind.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjj.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjj.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjj.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjj.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjjAdapter.js",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjjAdapter.js"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjjAdapter.js.map",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/out/src/visualjjAdapter.js.map"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/package.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/package.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/README.md",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/antony.modaliser-companion-dev/README.md"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/fixture.k41-observer/observer.cjs",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/fixture.k41-observer/observer.cjs"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/fixture.k41-observer/package.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-extensions/fixture.k41-observer/package.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-one/alpha.txt",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-one/alpha.txt"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-one/focus.svg",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-one/focus.svg"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-profile/User/keybindings.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-profile/User/keybindings.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-profile/User/settings.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-profile/User/settings.json"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-runtime.mjs",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-runtime.mjs"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-terminal.mjs",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-terminal.mjs"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-two/alpha.txt",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-two/alpha.txt"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-two/beta.txt",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k141-two/beta.txt"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k145-acquisition-mode.txt",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k145-acquisition-mode.txt"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k148-dispose-trigger.mjs",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k148-dispose-trigger.mjs"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k148-request.mjs",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k148-request.mjs"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k154-matrix-trigger.mjs",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/tmp/k154-matrix-trigger.mjs"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/Users/admin/.config/modaliser/config.scm",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/work/Users/admin/.config/modaliser/config.scm"
+      },
+      {
+        "path": "/private/tmp/modaliser-k159-companion.tgz",
+        "canonical": "/private/tmp/modaliser-k159-companion.tgz"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/actions.jsonl",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/actions.jsonl"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/config.scm",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/config.scm"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/dispose-trigger.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/dispose-trigger.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/focus.svg",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/focus.svg"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/keybindings.json",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/keybindings.json"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/matrix-trigger.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/matrix-trigger.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/observer.cjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/observer.cjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/package.json",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/package.json"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/request.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/request.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/runtime.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/runtime.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/settings.json",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/settings.json"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/terminal.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/fixture/terminal.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/setup-archives.json",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/setup-archives.json"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/controls.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/controls.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/FREEZE.md",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/FREEZE.md"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.test.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.test.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/build.json",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/build.json"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/metadata-reader",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/metadata-reader"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.test.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.test.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/controls.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/controls.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/LARGE-METADATA.md",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/LARGE-METADATA.md"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/read.c",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/read.c"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/controls.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/controls.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/LINK-FREEZE.md",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/LINK-FREEZE.md"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.test.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.test.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/controls.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/controls.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/FIXTURES.md",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/FIXTURES.md"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/prepare.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/prepare.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/recipe.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/recipe.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/recipe.test.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/recipe.test.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/check.test.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/check.test.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/controls.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/controls.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/prepare.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/prepare.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/PREPARED.md",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/PREPARED.md"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/binary.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/binary.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/binary.test.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/binary.test.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/check.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/check.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/check.test.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/check.test.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/controls.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/controls.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/fixtures.mjs",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/fixtures.mjs"
+      },
+      {
+        "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/SIGNING.md",
+        "canonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/signing-identity/SIGNING.md"
+      },
+      {
+        "path": "/usr/bin/bsdtar",
+        "canonical": "/usr/bin/bsdtar"
+      },
+      {
+        "path": "/usr/bin/xattr",
+        "canonical": "/usr/bin/xattr"
+      },
+      {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared-freeze/freeze/topology.json",
+        "canonical": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared-freeze/freeze/topology.json"
+      }
+    ],
+    "exclusions": []
+  },
+  "outputDirectory": "/private/tmp/k246-fixture-controls-GmUg95/prepared/prepared-freeze/freeze/files",
+  "startedAtMs": 1789498120402,
+  "completedAtMs": 1789498120412,
+  "before": "cffe563a0229e34f156c31bc4b9b02483e9f782568b36920661d4e222022e069",
+  "after": "cffe563a0229e34f156c31bc4b9b02483e9f782568b36920661d4e222022e069",
+  "nativeAdmission": false,
+  "nativeQualification": false
+}

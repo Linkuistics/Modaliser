@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "predecessorCases": [
+    "complete expanded Code 1.137.0 consumes",
+    "changed Code resource refuses",
+    "missing Code resource refuses",
+    "unenumerated Code resource refuses",
+    "changed Code mode refuses",
+    "changed Code xattr refuses",
+    "late undeclared Code input refuses",
+    "Code completion at original start refuses",
+    "replaced external Code digest refuses",
+    "ok 1 - the retained Code version must agree in both bundle and package identity",
+    "ok 2 - a same-version substitute app cannot supply Code identity",
+    "ok 3 - a missing completion refuses before native inspection"
+  ],
+  "checked": {
+    "request": {
+      "anchor": {
+        "path": "/private/tmp/k246-fixture-controls-GmUg95/prepared/completed.json",
+        "sha256": "6c07332fcd54eb295587b3a39dc37f43e9f3c3ed23089d13a0935097c91ef1a9",
+        "publishedAtMs": 1789498121415
+      },
+      "originalStartupMs": 1789498121417
+    },
+    "identity": {
+      "uploads": 11,
+      "generated": 4,
+      "companion": {
+        "name": "modaliser-companion",
+        "publisher": "antony",
+        "version": "1.3.0"
+      },
+      "updateMode": null
+    },
+    "cases": [
+      "complete prepared fixtures consume",
+      "changed profile refuses",
+      "missing profile refuses",
+      "unenumerated fixture refuses",
+      "changed companion resource refuses",
+      "changed profile mode refuses",
+      "changed profile xattr refuses",
+      "late undeclared fixture root refuses",
+      "fixture completion at original start refuses",
+      "replaced external fixture digest refuses",
+      "ok 1 - retained profile and scripts map to their original guest paths",
+      "ok 2 - missing, duplicate, failed and redirected uploads refuse",
+      "ok 3 - changed acquisition generation refuses",
+      "ok 4 - missing, failed and redirected companion archive uploads refuse",
+      "ok 5 - guest paths map inside a scratch tree and traversal refuses"
+    ]
+  },
+  "outputs": {
+    "after.json": {
+      "kind": "file",
+      "sha256": "7ac20eff20207ad22ecba98c43cc4f8c20628db285b89fd12b4972f2504d2273"
+    },
+    "before.json": {
+      "kind": "file",
+      "sha256": "7ac20eff20207ad22ecba98c43cc4f8c20628db285b89fd12b4972f2504d2273"
+    },
+    "mutation-commands.json": {
+      "kind": "file",
+      "sha256": "d407acfb3112009d69db37cec354dfd490a42d03f55ecb55c20cc4ddfbec301d"
+    },
+    "predecessor.json": {
+      "kind": "file",
+      "sha256": "2b43f9ed8ac07934ddefa605136f822740e0c80e009779e28db70b2180ae2908"
+    },
+    "prepared-receipts": {
+      "kind": "directory"
+    },
+    "prepared-receipts/commands.json": {
+      "kind": "file",
+      "sha256": "71632aca7a4039e247e662a3176ae9206ff7fd2ac5da5a0bf8648f61c5097215"
+    },
+    "prepared-receipts/completed.json": {
+      "kind": "file",
+      "sha256": "6c07332fcd54eb295587b3a39dc37f43e9f3c3ed23089d13a0935097c91ef1a9"
+    },
+    "prepared-receipts/deployment.json": {
+      "kind": "file",
+      "sha256": "0759c0f5d2af99591594e772e38d4588ab5f7666f7f43decd6c27eb5c01602d6"
+    },
+    "prepared-receipts/input-freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "65be1bd5191f634e8915ab08d0fb61f276fbd248acc5ff95de8fd6136020934e"
+    },
+    "prepared-receipts/input-freeze/freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "e3a706177de6a3ea3571633ba5c30b52ea138c149929ad3809ca8d18ed412d51"
+    },
+    "prepared-receipts/input-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "9b649f9b7cfcd0f9a7223b0b89c2690bacf08e9daaa3a0ae60a0914da1631e05"
+    },
+    "prepared-receipts/input-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "9b649f9b7cfcd0f9a7223b0b89c2690bacf08e9daaa3a0ae60a0914da1631e05"
+    },
+    "prepared-receipts/input-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "75e770167e4ff03132eaad4f5c864258ecabbe3854c6570d5dd677b45e1dd553"
+    },
+    "prepared-receipts/input-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "6b3a55b91de0237eea8d9412b2f75f840b5e67facbfbe9fb8afe5a67e23cb406"
+    },
+    "prepared-receipts/input-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "0e37e273fa4d39947a12089dee396e80a8f4f724eb38277328a698c71d37df31"
+    },
+    "prepared-receipts/input-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "4fdc4aaa69c0030fdc340549268b3b44aa8d43a6e2ce51813cc0a3e8ce256cf2"
+    },
+    "prepared-receipts/inputs.json": {
+      "kind": "file",
+      "sha256": "3032d66967561c0a14453e661a84d092c591d713818f387e151e20b9e3cd8123"
+    },
+    "prepared-receipts/prepared-freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "bba2815afb2c706524de738bca9391d88521aa3ffa39d43bda18ac6e3ae74ded"
+    },
+    "prepared-receipts/prepared-freeze/freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "dd95241c5db91f8e8998ca1e8e9b6c2c7c35b217ffcf908047540456783b594d"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "cffe563a0229e34f156c31bc4b9b02483e9f782568b36920661d4e222022e069"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "cffe563a0229e34f156c31bc4b9b02483e9f782568b36920661d4e222022e069"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "3c693c9abb1042e7508d4a33f03c52e168bfebe63001c9e9fdaa1e4bf59857f8"
+    },
+    "prepared-receipts/prepared-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "aa7aa1c142c7648edd242c8bab558beee5b26e009b38046f5714e6a9888b8cf0"
+    },
+    "prepared-receipts/prepared-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "549bb835d8d6c02e5f5bb4a97826bafa12c43e3eec7005df3b141a2937909160"
+    },
+    "prepared-receipts/prepared-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "c18fe5b18ff71f8f5d733e88661f00c5e32479765ce454213ae9ecb8805e9b4a"
+    },
+    "prepared-receipts/prepared.json": {
+      "kind": "file",
+      "sha256": "870101f46fc5a612451515644ca16a4446ac5c924e41674dbeaf3800dc4d08f7"
+    },
+    "request.json": {
+      "kind": "file",
+      "sha256": "2aef554cf69e8498f9af2b09fcf3b34e5680f60abdac0f2b1ff333a872e85fc8"
+    },
+    "unit-tests.json": {
+      "kind": "file",
+      "sha256": "d654635c51fd8aba1a16070e26e66b25335ab37f8c34ae7d72647ea78d04241f"
+    }
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "signatureTrustVerified": false,
+  "fixturesDeployed": false,
+  "guestSlotsReserved": 0
+}

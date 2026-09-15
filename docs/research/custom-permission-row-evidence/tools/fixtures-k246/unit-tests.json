@@ -1,0 +1,16 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "--test",
+    "--test-reporter=tap",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/recipe.test.mjs"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "startedAtMs": 1789498125089,
+  "completedAtMs": 1789498125188,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "TAP version 13\n# Subtest: retained profile and scripts map to their original guest paths\nok 1 - retained profile and scripts map to their original guest paths\n  ---\n  duration_ms: 3.236\n  type: 'test'\n  ...\n# Subtest: missing, duplicate, failed and redirected uploads refuse\nok 2 - missing, duplicate, failed and redirected uploads refuse\n  ---\n  duration_ms: 11.285666\n  type: 'test'\n  ...\n# Subtest: changed acquisition generation refuses\nok 3 - changed acquisition generation refuses\n  ---\n  duration_ms: 2.077291\n  type: 'test'\n  ...\n# Subtest: missing, failed and redirected companion archive uploads refuse\nok 4 - missing, failed and redirected companion archive uploads refuse\n  ---\n  duration_ms: 7.615625\n  type: 'test'\n  ...\n# Subtest: guest paths map inside a scratch tree and traversal refuses\nok 5 - guest paths map inside a scratch tree and traversal refuses\n  ---\n  duration_ms: 0.190541\n  type: 'test'\n  ...\n1..5\n# tests 5\n# suites 0\n# pass 5\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 67.155375\n",
+  "stderr": ""
+}

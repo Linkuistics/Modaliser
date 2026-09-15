@@ -1,0 +1,16 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-code/controls.mjs",
+    "--verify",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/code-k244"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "startedAtMs": 1789497635114,
+  "completedAtMs": 1789498119764,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "{\"revalidated\":true,\"cases\":[\"complete expanded Code 1.137.0 consumes\",\"changed Code resource refuses\",\"missing Code resource refuses\",\"unenumerated Code resource refuses\",\"changed Code mode refuses\",\"changed Code xattr refuses\",\"late undeclared Code input refuses\",\"Code completion at original start refuses\",\"replaced external Code digest refuses\",\"ok 1 - the retained Code version must agree in both bundle and package identity\",\"ok 2 - a same-version substitute app cannot supply Code identity\",\"ok 3 - a missing completion refuses before native inspection\"],\"identity\":{\"version\":\"1.137.0\",\"bundleIdentifier\":\"com.microsoft.VSCode\",\"executable\":\"Code\",\"executableSHA256\":\"fc77f1fe87fbdf5aabd78eec40aafd60d5f76128b8ffa8560f91da6efe445eaa\"},\"replay\":\"/tmp/k244-code-replay-reR2Df\",\"completeEnvironment\":false,\"nativeAdmission\":false,\"nativeQualification\":false,\"signatureTrustVerified\":false,\"codeDeployed\":false,\"guestSlotsReserved\":0}\n",
+  "stderr": ""
+}
