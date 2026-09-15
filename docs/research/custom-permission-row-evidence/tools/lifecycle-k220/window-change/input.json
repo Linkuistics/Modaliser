@@ -1,0 +1,56 @@
+{
+  "lifecycle": [
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/window-change/lifecycle/setup",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 2498,
+        "sha256": "56abdb3a234d8ea33f9bc4db5fbb2c7c76decf2f4c594684fd38dd282b895cdb"
+      }
+    },
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/window-change/lifecycle/measurement",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 894,
+        "sha256": "468884dacced691d254bf96937ff286dd29eea65a34111756761d9e1f6a4ae96"
+      }
+    },
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/window-change/lifecycle/cleanup",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 546,
+        "sha256": "f386816342a52df9a83b51879d65bfb660303f7a525565d9e35bcdd62f9cdb87"
+      }
+    }
+  ],
+  "worker": {
+    "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/window-change/worker/measurement",
+    "receipt": {
+      "file": "seal.json",
+      "bytes": 319,
+      "sha256": "9e10a9c9d8b4e43aa4658eea409c3d6f882b8118e9cc112e2a439d54cc4ea7d5"
+    }
+  },
+  "interval": {
+    "startMs": 1000,
+    "endMs": 1400,
+    "code": {
+      "pid": 10,
+      "start": "100:1",
+      "bundle": "com.microsoft.VSCode"
+    },
+    "candidate": {
+      "pid": 20,
+      "start": "100:2",
+      "bundle": "com.modaliser"
+    },
+    "window": "1"
+  },
+  "controlProcess": {
+    "pid": 30,
+    "start": "100:3",
+    "bundle": "fixture.harmless"
+  }
+}

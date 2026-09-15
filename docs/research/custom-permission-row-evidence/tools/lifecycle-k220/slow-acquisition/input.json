@@ -1,0 +1,56 @@
+{
+  "lifecycle": [
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/slow-acquisition/lifecycle/setup",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 2498,
+        "sha256": "84de5538e1ebac68dab9899c133e3c010fa517e03c71ed18c2fafc9eb110eded"
+      }
+    },
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/slow-acquisition/lifecycle/measurement",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 779,
+        "sha256": "67e0a7b8102da6907bcc8cd9ba1bed5c5effd1a96894ab3e71f83f038ef51074"
+      }
+    },
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/slow-acquisition/lifecycle/cleanup",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 546,
+        "sha256": "890b2e254dfbb6bcb2ce4e996131021bfcf819a40289e7d04154797ca04da5e9"
+      }
+    }
+  ],
+  "worker": {
+    "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/slow-acquisition/worker/measurement",
+    "receipt": {
+      "file": "seal.json",
+      "bytes": 319,
+      "sha256": "9e10a9c9d8b4e43aa4658eea409c3d6f882b8118e9cc112e2a439d54cc4ea7d5"
+    }
+  },
+  "interval": {
+    "startMs": 1000,
+    "endMs": 1400,
+    "code": {
+      "pid": 10,
+      "start": "100:1",
+      "bundle": "com.microsoft.VSCode"
+    },
+    "candidate": {
+      "pid": 20,
+      "start": "100:2",
+      "bundle": "com.modaliser"
+    },
+    "window": "1"
+  },
+  "controlProcess": {
+    "pid": 30,
+    "start": "100:3",
+    "bundle": "fixture.harmless"
+  }
+}

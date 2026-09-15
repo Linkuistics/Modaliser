@@ -1,0 +1,9 @@
+Independent guest-local lifecycle monitor. JSONL stdout; no GUI actions or consent requests.
+Usage: monitor --record SECONDS CODE_BUNDLE CANDIDATE_BUNDLE
+       monitor --replay < synthetic-events.jsonl
+Start recording BEFORE Code/candidate launches in an owned guest only.
+--replay uses the same encoder, assigns sequence/session, and accesses no desktop.
+Exit 0: recording ended (inspect error rows offline). Exit 1: I/O. Exit 2: usage.
+Examples: monitor --record 1200 com.microsoft.VSCode com.modaliser > lifecycle.jsonl
+          monitor --replay < fixture.jsonl > replay.jsonl
+See LIFECYCLE.md for archives, controls, observation limits and native admission.

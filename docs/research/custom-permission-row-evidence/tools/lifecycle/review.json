@@ -1,0 +1,13 @@
+{
+  "scope": "one fresh-context review of Monitor.swift and lifecycle reader timing/identity contract",
+  "findings": [
+    {
+      "finding": "Completion timestamps can hide stale frontmost acquisitions and incomplete end coverage.",
+      "classification": "valid-and-actionable",
+      "resolution": "Record frontmost acquisition start/end separately; validate all acquisition timestamps, whole-sample cost and conservative frontmost coverage. Require acquisition after interval end rather than late completion of an earlier acquisition.",
+      "regressions": ["slow acquisition hidden by completion cadence", "invalid acquisition timestamp"],
+      "verification": "Both new regressions first accepted incorrectly and failed their assertions; both pass after the correction. Native callbacks were not run."
+    }
+  ],
+  "reviewLimit": "One in-session reviewer; executable regressions cover the correction. Native event delivery and load feasibility remain guest controls."
+}

@@ -1,0 +1,59 @@
+{
+  "lifecycle": {
+    "lifecycleComplete": false,
+    "reason": "frontmost sample gap",
+    "nativeQualification": false
+  },
+  "worker": {
+    "archiveConsistent": true,
+    "sealed": true,
+    "phase": "measurement",
+    "snapshots": 1,
+    "prefixError": null,
+    "incompleteFiles": [],
+    "workerComplete": true,
+    "workerReason": null,
+    "strictWitness": {
+      "passed": true,
+      "result": {
+        "events": 15,
+        "observations": 2,
+        "disagreement": 1,
+        "recoveries": 1,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      }
+    },
+    "causalWitness": {
+      "passed": true,
+      "result": {
+        "strict": {
+          "events": 15,
+          "observations": 2,
+          "disagreement": 1,
+          "recoveries": 1,
+          "pendingAtEnd": false,
+          "nativeQualification": false
+        },
+        "qualifying": [
+          {
+            "observation": "1",
+            "revision": "0",
+            "sourceIdentity": "1"
+          }
+        ],
+        "rejected": [],
+        "nativeQualification": false
+      }
+    },
+    "nativeQualification": false
+  },
+  "setupControls": {
+    "observed": true,
+    "native": false,
+    "reason": null
+  },
+  "consistent": false,
+  "nativeAdmission": false,
+  "nativeQualification": false
+}

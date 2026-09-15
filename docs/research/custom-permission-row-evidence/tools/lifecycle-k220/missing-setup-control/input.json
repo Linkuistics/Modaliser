@@ -1,0 +1,56 @@
+{
+  "lifecycle": [
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/missing-setup-control/lifecycle/setup",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 2383,
+        "sha256": "773ba6c912b808dccf7cfc642799047001eb6dc5a405c66b2825bdb28eb054d1"
+      }
+    },
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/missing-setup-control/lifecycle/measurement",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 779,
+        "sha256": "f6e68e825bd551c6732fe2ee205321841e74ad304333332ece41cf6d98fae091"
+      }
+    },
+    {
+      "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/missing-setup-control/lifecycle/cleanup",
+      "receipt": {
+        "file": "seal.json",
+        "bytes": 546,
+        "sha256": "8adb94774657e9fb3f76b01077e16f068906eb5296eefa76fdd16c835bd379ec"
+      }
+    }
+  ],
+  "worker": {
+    "directory": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/lifecycle-k220/missing-setup-control/worker/measurement",
+    "receipt": {
+      "file": "seal.json",
+      "bytes": 319,
+      "sha256": "9e10a9c9d8b4e43aa4658eea409c3d6f882b8118e9cc112e2a439d54cc4ea7d5"
+    }
+  },
+  "interval": {
+    "startMs": 1000,
+    "endMs": 1400,
+    "code": {
+      "pid": 10,
+      "start": "100:1",
+      "bundle": "com.microsoft.VSCode"
+    },
+    "candidate": {
+      "pid": 20,
+      "start": "100:2",
+      "bundle": "com.modaliser"
+    },
+    "window": "1"
+  },
+  "controlProcess": {
+    "pid": 30,
+    "start": "100:3",
+    "bundle": "fixture.harmless"
+  }
+}

@@ -1,0 +1,27 @@
+✔ continuous unchanged protected interval is consistent but never native qualification (7.2385ms)
+✔ missing sequence (4.485ms)
+✔ missing sample with renumbered stream (3.766625ms)
+✔ departure and return between samples (4.60925ms)
+✔ same PID replacement (3.94425ms)
+✔ window replacement (3.503459ms)
+✔ native window event between samples (3.683792ms)
+✔ process exit during interval (3.364791ms)
+✔ native observer error (3.3455ms)
+✔ missing interval end (2.293792ms)
+✔ session replacement (3.343708ms)
+✔ already running before recorder (3.197292ms)
+✔ slow acquisition hidden by completion cadence (3.819875ms)
+✔ invalid acquisition timestamp (3.5585ms)
+✔ empty or reversed protected interval refuses (3.447167ms)
+✔ live recorder writes three independent phase archives consumed by the offline reader (8.498542ms)
+✔ trailing data after end cannot publish a successful receipt root (3.516167ms)
+✔ missing end preserves incomplete prefix without publishing receipts (3.165708ms)
+✔ cap overrun cannot be repaired by appending cleanup (1.112208ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101.768667

@@ -39,3 +39,21 @@ k220 owns the guest-local native lifecycle monitor plus its actual offline
 archive consumer, build, synthetic controls and full original k214 rollup.
 Actual setup positive controls remain prerequisites to native admission.
 Every original condition above remains binding; this node stays live.
+
+## k214 reconciliation
+
+k219 and k220 deliver the original offline lifecycle/recorder goal. The complete
+condition map is in tools/lifecycle/LIFECYCLE.md, alongside the built native
+collector, streaming lifecycle archive adapter and composed offline checker.
+Consume tools/lifecycle-k220/result.json and replay with tools/lifecycle/controls.mjs
+--verify. These paths are beneath docs/research/custom-permission-row-evidence.
+The final evidence includes 19 Node tests and 10 built-encoder archive cases;
+k219/k203 revalidate without modification. Acquisition timestamps close the
+reviewed completion-cadence gap. Original strict/full-worker and no-cleanup-tail
+conditions are preserved.
+
+Actual native monitoring/load, setup departure/return and harmless-application
+launch/exit controls remain required before native admission. The monitor's
+NSWorkspace scope and observation limits are explicit; no synthetic case grants
+native qualification. Full transitive guest/runtime freeze, process-launch
+receipts, readiness, schedules and admission remain with k209's queued work.

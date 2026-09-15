@@ -72,3 +72,25 @@ investigation in a preserved copy and consumes the k213 controller. The later
 instrument must use those checked bytes and retain every lifecycle, startup,
 freeze, readiness, schedule, archive and native qualification obligation above.
 No guest or admission follows from this handoff.
+
+## k214 lifecycle/archive handoff
+
+Consume tools/lifecycle/LIFECYCLE.md and revalidate tools/lifecycle-k220 with
+`node tools/lifecycle/controls.mjs --verify tools/lifecycle-k220` from
+`docs/research/custom-permission-row-evidence`, or use the repository-root
+commands in that document. k219 supplies unchanged immutable phase archives and
+complete worker joins; k220 adds the built native collector, streaming independent
+lifecycle archives and composed offline reader. Its receipt root binds build,
+transitive compiler scan inputs, encoder replay, phase archives and named results.
+19 Node tests and 10 composed cases pass; k219/k203 revalidate unchanged.
+
+This closes the k214 offline increment only. Native admission remains false.
+k215 must bind full toolchain/guest runtime closure, responsible observer process,
+clock correspondence and launcher completion; k216/k217 must require actual setup
+departure/return and harmless-application launch/exit controls, observed cadence,
+all startup/readiness/ownership and serialized schedule conditions. The monitor
+observes NSWorkspace application processes, not arbitrary Unix children; retain
+independent launcher receipts. Its 100 ms acquisition-bound checks may refuse
+native load even when completion cadence appears regular. Never change those
+bounds during a native slot, infer success from replay or join cleanup to a
+missing worker return. Every original k192 obligation above remains binding.

@@ -1,0 +1,37 @@
+{
+  "lifecycle": {
+    "lifecycleComplete": true,
+    "reason": null,
+    "nativeQualification": false,
+    "samples": 5,
+    "mode": "synthetic",
+    "setupControlsRequired": true
+  },
+  "worker": {
+    "archiveConsistent": true,
+    "sealed": true,
+    "phase": "measurement",
+    "snapshots": 2,
+    "prefixError": null,
+    "incompleteFiles": [],
+    "workerComplete": false,
+    "workerReason": "incomplete worker interval: missing matching raw finish",
+    "strictWitness": {
+      "passed": false,
+      "reason": "incomplete worker interval"
+    },
+    "causalWitness": {
+      "passed": false,
+      "reason": "incomplete worker interval"
+    },
+    "nativeQualification": false
+  },
+  "setupControls": {
+    "observed": true,
+    "native": false,
+    "reason": null
+  },
+  "consistent": false,
+  "nativeAdmission": false,
+  "nativeQualification": false
+}
