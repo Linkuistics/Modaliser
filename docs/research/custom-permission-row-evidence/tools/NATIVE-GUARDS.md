@@ -1,6 +1,6 @@
 # Extracted native mutation guards
 
-k208, repaired by k211, executes the frozen k207 SettingsAX Swift mutation guards using synthetic
+k208, repaired by k211 and replay-corrected by k212, executes the frozen k207 SettingsAX Swift mutation guards using synthetic
 observations. The native helper bytes and its previous receipt roots are unchanged.
 This supplies extracted stale-target, supplied-parent-chain, Remove, Add and Open
 guard controls from the k206/k207 prerequisite. HELPER.md's original handoff bullet
@@ -16,7 +16,7 @@ node docs/research/custom-permission-row-evidence/tools/check-native-guards.mjs 
 node docs/research/custom-permission-row-evidence/tools/check-native-guards.mjs --verify /tmp/new-native-guards
 ```
 
-The retained run for k209 to consume is `native-guards-k211/` beside this document. Substitute
+The retained run for k209 to consume is `native-guards-k212/` beside this document. Substitute
 that directory for the last command to revalidate it. Every build uses a new
 directory. Failed receipts remain; no run overwrites them. The script returns
 JSON and exits nonzero on a missing input, changed source, failed command or
@@ -38,6 +38,10 @@ the failed verification; do not substitute a new binary or treat it as admission
 The immutable `native-guards-k208/` root binds the earlier runner, document and
 fixtures at producer commit `20e5926f`; use that revision's inputs to replay it.
 The current runner and inputs intentionally do not revalidate that historical root.
+The k211 root also remains historical: its remove-selection mutant reads an
+unordered Dictionary.first after removing the uniqueness guard. Independent
+launches produced both acceptance and association refusal for the selected-sibling
+fixture, so exact replay failed. k212 preserves that root without rewriting it.
 
 ## What runs
 
@@ -70,11 +74,24 @@ The sibling selected-row case rejects at `changed row selection`. The retained
 nested-row case is deliberately synthetic: either dictionary iteration choice
 still contains the one checkbox, making the selection-count mutant deterministic.
 
+The remove-selection mutant additionally sorts selected rows by key before taking
+first. This explicitly fixes the choice introduced by removing uniqueness; it is
+a second, mutant-only source edit, checked at a unique anchor. It does not sort
+or alter the baseline extraction or native helper. Both selected-row fixtures
+now admit under that mutant; the unchanged baseline refuses both. All original
+fixtures remain, and no result is normalized or accepted as a set of alternatives.
+See [Swift Dictionary ordering](https://developer.apple.com/documentation/swift/dictionary).
+
 Each deliberately weakened Swift copy must admit its named invalid fixture while
 retaining all positive cases. This demonstrates sensitivity to those guard
 removals. The unmodified copy must match every expected result. Verification
 checks the retained source, fixtures and complete output inventory, reruns all
-retained executables and compares outcomes item by item. Extraction and mutation
+retained executables and compares outcomes item by item. `native-replay-controls.mjs` additionally
+replays all eleven executables sixteen times each against their retained raw
+result arrays, both during build and verification. This regression failed on
+the original k211 executable; repeated success alone is not a general proof of
+determinism. The sorted mutant choice removes the diagnosed ambiguity.
+Extraction and mutation
 anchors must be unique or the run fails; this is bounded source extraction, not
 a general Swift parser.
 

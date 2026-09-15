@@ -11,7 +11,7 @@ const subject = `${root}/SettingsAX.swift`;
 const hash = path => createHash('sha256').update(readFileSync(path)).digest('hex');
 const json = path => JSON.parse(readFileSync(path, 'utf8'));
 const write = (path, value) => writeFileSync(path, JSON.stringify(value, null, 2) + '\n', { flag: 'wx' });
-const inputs = [subject, `${root}/check-native-guards.mjs`, `${root}/native-guard-fixtures.mjs`, `${root}/NATIVE-GUARDS.md`, `${root}/helper-result.json`];
+const inputs = [subject, `${root}/check-native-guards.mjs`, `${root}/native-guard-fixtures.mjs`, `${root}/native-replay-controls.mjs`, `${root}/NATIVE-GUARDS.md`, `${root}/helper-result.json`];
 const instrumentPath = 'docs/research/custom-permission-row-evidence/instrument-result.json';
 const inventory = () => {
   const helper = json(`${root}/helper-result.json`);
@@ -96,6 +96,19 @@ const mutations = [
 ];
 
 function expectedRows(cases) { return cases.map(({ name, expected }) => ({ name, error: expected })); }
+function mutate(code, name, needle, replacement) {
+  assert.equal(code.split(needle).length, 2, `mutation must be unique: ${name}`);
+  code = code.replace(needle, replacement);
+  if (name === 'remove-selection') {
+    // Dictionary order is unspecified: https://developer.apple.com/documentation/swift/dictionary
+    // Only this mutant removes uniqueness. Pin its newly ambiguous choice;
+    // the baseline keeps the exact native source and requires one selected row.
+    const choice = 'guard let row = selected.first';
+    assert.equal(code.split(choice).length, 2, 'mutant row choice must be unique');
+    code = code.replace(choice, 'guard let row = selected.sorted(by: { $0.key < $1.key }).first');
+  }
+  return code;
+}
 function command(output, name, executable, args, input) {
   const result = spawnSync(executable, args, { input, encoding: 'utf8' });
   write(join(output, name + '.json'), { executable, args, status: result.status, signal: result.signal,
@@ -151,9 +164,11 @@ Inventory mismatches report missing/added/changed paths; missing files name the 
       else {
         const mutation = mutations.find(row => row[0] === name);
         assert.equal(rows.find(row => row.name === mutation[3]).error, null, name);
-        assert.equal(readFileSync(join(output, name + '.swift'), 'utf8'), extracted.replace(mutation[1], mutation[2]));
+        assert.equal(readFileSync(join(output, name + '.swift'), 'utf8'), mutate(extracted, name, mutation[1], mutation[2]));
       }
     }
+    const repeated = spawnSync(process.execPath, [`${root}/native-replay-controls.mjs`, output], { encoding: 'utf8' });
+    assert.equal(repeated.status, 0, repeated.stderr);
     requireInventory(before, inventory(), 'inputs changed during verification');
     console.log(JSON.stringify({ revalidated: true, cases: cases.length, mutations: mutations.length, nativeAdmission: false }));
     return;
@@ -167,8 +182,7 @@ Inventory mismatches report missing/added/changed paths; missing files name the 
   for (const [name, needle, replacement, control] of [['guards'], ...mutations]) {
     let code = extracted;
     if (needle) {
-      assert.equal(code.split(needle).length, 2, `mutation must be unique: ${name}`);
-      code = code.replace(needle, replacement);
+      code = mutate(code, name, needle, replacement);
     }
     writeFileSync(join(output, name + '.swift'), code, { flag: 'wx' });
     command(output, name + '-build', 'swiftc', [join(output, name + '.swift'), '-o', join(output, name)]);
@@ -182,11 +196,12 @@ Inventory mismatches report missing/added/changed paths; missing files name the 
       }
     }
   }
+  command(output, 'repeated-replay', process.execPath, [`${root}/native-replay-controls.mjs`, output]);
   const after = inventory();
   write(join(output, 'inputs-after.json'), after);
   requireInventory(before, after, 'inputs changed during measurement');
   const receipts = Object.fromEntries(readdirSync(output).sort().map(path => [path, hash(join(output, path))]));
-  write(join(output, 'result.json'), { schema: 1, task: 'custom-native-permission-helper-guards-k211', passed: true,
+  write(join(output, 'result.json'), { schema: 1, task: 'custom-native-permission-guard-replay-k212', passed: true,
     inputs: before, receipts, cases: cases.length, mutations: mutations.length,
     nativeAdmission: false, nativeQualification: false, guestSlotsReserved: 0 });
   console.log(JSON.stringify({ passed: true, cases: cases.length, mutations: mutations.length, nativeAdmission: false, output }));
