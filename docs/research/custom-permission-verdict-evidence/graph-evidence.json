@@ -1,0 +1,453 @@
+{
+  "tier": "Tier 2 verification",
+  "project": "Users-antony-Development-Modaliser",
+  "generation": "2026-09-15T04:57:34Z",
+  "metadata": {
+    "generation": "2026-09-15T04:57:34Z",
+    "index_mode": "full",
+    "recorded_at": "2026-09-15T04:57:47Z",
+    "recording_status": "complete",
+    "ignored_files_stored": 1384,
+    "ignored_files_total": 1384,
+    "hash_records_complete": true,
+    "coverage_version": 3,
+    "generation_matches": true
+  },
+  "discovery": {
+    "generation": "2026-09-15T04:29:30Z",
+    "queries": [
+      {
+        "name_pattern": "^(NativePermissionProbe|PermissionAccessWorker|PermissionCaptureGate|PermissionLossRoute)$",
+        "total": 7,
+        "has_more": false
+      },
+      {
+        "file_pattern": "*custom-permission-runtime-evidence*swift",
+        "name_pattern": ".*(Permission|observe|resume|cleanup|sample|request|poll).*",
+        "limit": 70,
+        "total": 65,
+        "has_more": false
+      }
+    ],
+    "trace": {
+      "symbol": "Users-antony-Development-Modaliser.docs.research.custom-permission-runtime-evidence.PermissionAccessWorker.PermissionAccessWorker.request",
+      "direction": "both",
+      "depth": 1,
+      "callers": 1,
+      "callees": 5,
+      "has_more": false,
+      "limitation": "beginObservation resolved into a predecessor copy; the exact worker and gate source establish the candidate relationship."
+    },
+    "exactSnippets": [
+      "NativePermissionProbe",
+      "PermissionAccessWorker",
+      "KeyboardPermissionGate"
+    ],
+    "queryCorrection": "file_pattern is a glob. The initial regex-shaped pattern returned zero and supported no negative claim."
+  },
+  "coverage": [
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/BindingObservation.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/FocusExperiment.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/ImageObservation.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/ImagePreparation.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/ImageWire.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/InputProbe.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/KeyboardCapture.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/KeyboardHandlerRegistry.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/KeyboardLibrary.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/KeyboardPermissionGate.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/LifetimeProbe.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/NativePermissionProbe.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/PermissionAccessWorker.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/PermissionLossRoute.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/PermissionStimulus.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/SourceWire.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/SwiftCarrier.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/access-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/access-gate-red.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/access-worker-check.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/arbitration-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/build.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/escape-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/gate-check.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/native-read-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/replay-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/review-controls.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/tap-cleanup-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/trace-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_changed",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/verify.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "not_tracked",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/witness-oracle.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/BindingObservation.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/FocusExperiment.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/ImageObservation.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/ImagePreparation.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/ImageWire.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/InputProbe.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/KeyboardCapture.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/KeyboardHandlerRegistry.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/KeyboardLibrary.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/KeyboardPermissionGate.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/LifetimeProbe.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/NativePermissionProbe.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/PermissionAccessWorker.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/PermissionLossRoute.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/PermissionStimulus.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/SourceWire.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/SwiftCarrier.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/access-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/access-gate-red.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/access-worker-check.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/arbitration-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/build.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/escape-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/gate-check.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/replay-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-permission-runtime-evidence/tap-cleanup-check.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-native-host-evidence/HostAdmission.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-native-permission-runtime-cohort.md",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-native-permission-coordination.md",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-native-permission-observations.md",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/research/custom-native-permission-verdict-instrument.md",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    },
+    {
+      "path": "docs/specs/vscode-native-editor-transaction.md",
+      "status": "no_recorded_issue",
+      "freshness": "metadata_match",
+      "coverage": []
+    }
+  ],
+  "fallback": [
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/trace-check.mjs",
+      "scope": "entire current file",
+      "reason": "metadata_changed",
+      "action": "Read exact current source after adding the complete overlapping-snapshot control."
+    },
+    {
+      "path": "docs/research/custom-permission-verdict-evidence/verify.mjs",
+      "scope": "entire current file",
+      "reason": "not_tracked",
+      "action": "Read exact current source; the file is new and the watcher has not recorded it yet."
+    }
+  ],
+  "limitations": [
+    "Coverage is a best-effort signal, not completeness proof.",
+    "Runtime/evaluator/OS behavior is not established by graph edges.",
+    "Build inventory hashes identify compilation inputs; no exhaustive structural claim is made about all dependencies."
+  ]
+}

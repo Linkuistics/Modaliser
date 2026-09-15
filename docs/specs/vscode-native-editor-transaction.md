@@ -377,8 +377,13 @@ also passes its measured false-trust input, four source-authority cases,
 common-mode notice expiry and a final painted-image retry in unchanged
 Modaliser/Code processes. Full qualification still fails: the new guest never
 exercised true-trust/apiDisabled, and the worker's false-trust branch skips
-AXRole. Its role value and observation revision are not exposed by the runtime
-record. The trial native observation/recovery mechanism remains unqualified for
+AXRole. Its frozen runtime record omits the role value and observation revision.
+The [k178 witness instrument](../research/custom-native-permission-verdict-instrument.md)
+now binds raw read fields to worker/gate admission, canonical cleanup and actual
+tap-enable readback in a separate compiled candidate. Exact-method controlled
+checks and rejecting evidence controls qualify that instrument only; k179 retains
+the actual native true-trust/apiDisabled and same-process acceptance conditions.
+The trial native observation/recovery mechanism remains unqualified for
 the demonstrated disagreement; unknown errors and self/missing targets cannot
 qualify recovery. The final painted retry also does not establish reliable
 first-attempt painting; earlier blank/invalid attempts remain recorded.

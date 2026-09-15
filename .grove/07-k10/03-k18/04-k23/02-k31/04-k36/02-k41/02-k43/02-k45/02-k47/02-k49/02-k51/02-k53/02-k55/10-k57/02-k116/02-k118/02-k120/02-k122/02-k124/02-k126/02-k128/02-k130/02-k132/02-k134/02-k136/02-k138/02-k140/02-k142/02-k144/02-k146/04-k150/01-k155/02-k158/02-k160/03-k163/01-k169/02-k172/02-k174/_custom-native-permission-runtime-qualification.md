@@ -58,6 +58,12 @@ k171 setup required actual removal/re-addition of the newly signed Accessibility
 row and Screen Recording setup. Use fresh semantic/visual evidence, not stale
 coordinates. k173 stops its clone; no guest is handed forward.
 
+The k178 witness instrument is now compiled and checked; see
+docs/research/custom-native-permission-verdict-instrument.md. k176 was decomposed
+into that bounded instrument and k179's actual native qualification. k179 keeps
+all original k176 native conditions. k177 retains the complete k174/k172/k169
+rollup; these parents remain live and no guest is handed forward from k178.
+
 The two in-session findings have executable counter-controls. Neither those
 checks nor compilation settles native AX observation, capture delivery,
 common-mode behavior or final image retry. Those are this leaf's work.

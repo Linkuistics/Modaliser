@@ -1,0 +1,11 @@
+{
+  "name": "replay-check",
+  "command": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/replay-check.mjs"
+  ],
+  "status": 0,
+  "signal": null,
+  "stdout": "{\"sourceSHA256\":\"79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87\",\"corrected\":true,\"results\":[{\"mutant\":false,\"status\":0,\"stdout\":\"six detached-buffer/native-admission schedules pass\\n\",\"stderr\":\"\"},{\"mutant\":true,\"status\":1,\"stdout\":\"replay violations: [\\\"detached-denied\\\", \\\"detached-restored\\\", \\\"construction-restored\\\", \\\"between-posts\\\"]\\n\",\"stderr\":\"\"}]}\n",
+  "stderr": ""
+}
