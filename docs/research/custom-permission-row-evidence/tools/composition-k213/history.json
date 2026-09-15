@@ -1,0 +1,4182 @@
+{
+  "line": 384,
+  "gaps": [
+    {
+      "path": "0.0.0",
+      "reported": 4,
+      "retained": 3
+    },
+    {
+      "path": "0.0.0.0.0.0",
+      "reported": 37,
+      "retained": 36
+    },
+    {
+      "path": "0.0.0.0.0.0.0.0",
+      "reported": 1,
+      "retained": 0
+    },
+    {
+      "path": "0.0.0.0.0.0.2.0",
+      "reported": 1,
+      "retained": 0
+    },
+    {
+      "path": "0.0.0.0.0.0.7.0",
+      "reported": 1,
+      "retained": 0
+    },
+    {
+      "path": "0.0.0.0.0.0.17.0",
+      "reported": 1,
+      "retained": 0
+    },
+    {
+      "path": "0.0.0.0.0.0.22.0",
+      "reported": 1,
+      "retained": 0
+    },
+    {
+      "path": "0.0.0.0.0.0.27.0",
+      "reported": 1,
+      "retained": 0
+    },
+    {
+      "path": "0.0.0.0.0.0.32.0",
+      "reported": 1,
+      "retained": 0
+    },
+    {
+      "path": "0.0.0.0.0.1",
+      "reported": 5,
+      "retained": 4
+    },
+    {
+      "path": "0.0.0.2.0.0.0",
+      "reported": 4,
+      "retained": 3
+    },
+    {
+      "path": "0.0.0.2.0.0.0.0.0",
+      "reported": 2,
+      "retained": 1
+    },
+    {
+      "path": "0.0.0.2.0.0.0.0.0.0.0",
+      "reported": 2,
+      "retained": 1
+    },
+    {
+      "path": "0.3",
+      "reported": 1,
+      "retained": 0
+    }
+  ],
+  "snapshot": {
+    "complete": false,
+    "frontPID": 7,
+    "settingsPID": 8,
+    "roots": [
+      {
+        "role": "AXWindow",
+        "title": "Accessibility",
+        "key": "0",
+        "children": [
+          {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0",
+            "children": [
+              {
+                "role": "AXSplitGroup",
+                "identifier": "main, SidebarNavigationSplitView",
+                "enabled": false,
+                "actions": [],
+                "label": "split group",
+                "key": "0.0.0",
+                "children": [
+                  {
+                    "role": "AXGroup",
+                    "enabled": false,
+                    "actions": [],
+                    "label": "group",
+                    "key": "0.0.0.0",
+                    "children": [
+                      {
+                        "role": "AXScrollArea",
+                        "enabled": false,
+                        "actions": [
+                          "AXScrollLeftByPage",
+                          "AXScrollRightByPage",
+                          "AXScrollUpByPage",
+                          "AXScrollDownByPage"
+                        ],
+                        "label": "scroll area",
+                        "key": "0.0.0.0.0",
+                        "children": [
+                          {
+                            "role": "AXOutline",
+                            "enabled": true,
+                            "actions": [
+                              "AXShowMenu"
+                            ],
+                            "title": "Sidebar",
+                            "label": "Sidebar",
+                            "key": "0.0.0.0.0.0",
+                            "children": [
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.0",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.0.0",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.1",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.1.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.systempreferences.AppleIDSettings*AppleIDSettings",
+                                        "enabled": true,
+                                        "value": "Sign in, with your Apple Account",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.1.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.2",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.2.0",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.3",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.3.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.wifi-settings-extension",
+                                        "enabled": true,
+                                        "value": "Wi‑Fi",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.3.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.4",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.4.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.BluetoothSettings",
+                                        "enabled": true,
+                                        "value": "Bluetooth",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.4.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.5",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.5.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Network-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Network",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.5.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.6",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.6.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Battery-Settings.extension*BatteryPreferences",
+                                        "enabled": true,
+                                        "value": "Energy",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.6.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.7",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.7.0",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.8",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.8.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.systempreferences.GeneralSettings",
+                                        "enabled": true,
+                                        "value": "General",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.8.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.9",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.9.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Accessibility-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Accessibility",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.9.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.10",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.10.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Appearance-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Appearance",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.10.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.11",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.11.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Desktop-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Desktop & Dock",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.11.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.12",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.12.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Displays-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Displays",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.12.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.13",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.13.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.ControlCenter-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Menu Bar",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.13.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.14",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.14.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Siri-Settings.extension*siri-non-sae",
+                                        "enabled": true,
+                                        "value": "Siri",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.14.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.15",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.15.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Spotlight-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Spotlight",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.15.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.16",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.16.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Wallpaper-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Wallpaper",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.16.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.17",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.17.0",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.18",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.18.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Notifications-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Notifications",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.18.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.19",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.19.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Sound-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Sound",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.19.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.20",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.20.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Focus-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Focus",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.20.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.21",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.21.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Screen-Time-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Screen Time",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.21.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.22",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.22.0",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.23",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.23.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Lock-Screen-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Lock Screen",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.23.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.24",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.24.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.settings.PrivacySecurity.extension",
+                                        "enabled": true,
+                                        "value": "Privacy & Security",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.24.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.25",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.25.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Touch-ID-Settings.extension*TouchIDPasswordPrefs",
+                                        "enabled": true,
+                                        "value": "Login Password",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.25.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.26",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.26.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Users-Groups-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Users & Groups",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.26.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.27",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.27.0",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.28",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.28.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Internet-Accounts-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Internet Accounts",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.28.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.29",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.29.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Game-Center-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Game Center",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.29.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.30",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.30.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.systempreferences.AppleIDSettings:icloud",
+                                        "enabled": true,
+                                        "value": "iCloud",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.30.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.31",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.31.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.WalletSettingsExtension",
+                                        "enabled": true,
+                                        "value": "Wallet & Apple Pay",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.31.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.32",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.32.0",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.33",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.33.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Keyboard-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Keyboard",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.33.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.34",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.34.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Mouse-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Mouse",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.34.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "role": "AXRow",
+                                "enabled": false,
+                                "actions": [
+                                  "AXShowDefaultUI",
+                                  "AXShowAlternateUI"
+                                ],
+                                "label": "outline row",
+                                "key": "0.0.0.0.0.0.35",
+                                "children": [
+                                  {
+                                    "role": "AXCell",
+                                    "enabled": true,
+                                    "actions": [],
+                                    "label": "cell",
+                                    "key": "0.0.0.0.0.0.35.0",
+                                    "children": [
+                                      {
+                                        "role": "AXStaticText",
+                                        "identifier": "com.apple.Print-Scan-Settings.extension",
+                                        "enabled": true,
+                                        "value": "Printers & Scanners",
+                                        "actions": [
+                                          "AXShowMenu"
+                                        ],
+                                        "label": "text",
+                                        "key": "0.0.0.0.0.0.35.0.0",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "role": "AXScrollBar",
+                            "enabled": true,
+                            "value": "0",
+                            "actions": [],
+                            "label": "scroll bar",
+                            "key": "0.0.0.0.0.1",
+                            "children": [
+                              {
+                                "role": "AXButton",
+                                "enabled": false,
+                                "actions": [
+                                  "AXPress"
+                                ],
+                                "label": "increment arrow button",
+                                "key": "0.0.0.0.0.1.0",
+                                "children": []
+                              },
+                              {
+                                "role": "AXButton",
+                                "enabled": false,
+                                "actions": [
+                                  "AXPress"
+                                ],
+                                "label": "decrement arrow button",
+                                "key": "0.0.0.0.0.1.1",
+                                "children": []
+                              },
+                              {
+                                "role": "AXButton",
+                                "enabled": false,
+                                "actions": [
+                                  "AXPress"
+                                ],
+                                "label": "increment page button",
+                                "key": "0.0.0.0.0.1.2",
+                                "children": []
+                              },
+                              {
+                                "role": "AXButton",
+                                "enabled": false,
+                                "actions": [
+                                  "AXPress"
+                                ],
+                                "label": "decrement page button",
+                                "key": "0.0.0.0.0.1.3",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "role": "AXGroup",
+                    "enabled": false,
+                    "actions": [],
+                    "label": "group",
+                    "key": "0.0.0.1",
+                    "children": [
+                      {
+                        "role": "AXTextField",
+                        "enabled": true,
+                        "value": "",
+                        "actions": [
+                          "AXShowMenu",
+                          "AXConfirm"
+                        ],
+                        "title": "Search",
+                        "label": "Search",
+                        "key": "0.0.0.1.0",
+                        "children": [
+                          {
+                            "role": "AXButton",
+                            "enabled": true,
+                            "actions": [
+                              "AXPress"
+                            ],
+                            "title": "Search",
+                            "label": "Search",
+                            "key": "0.0.0.1.0.0",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "role": "AXGroup",
+                    "enabled": false,
+                    "actions": [],
+                    "label": "group",
+                    "key": "0.0.0.2",
+                    "children": [
+                      {
+                        "role": "AXGroup",
+                        "enabled": false,
+                        "actions": [],
+                        "label": "group",
+                        "key": "0.0.0.2.0",
+                        "children": [
+                          {
+                            "role": "AXScrollArea",
+                            "enabled": false,
+                            "actions": [
+                              "AXScrollLeftByPage",
+                              "AXScrollRightByPage",
+                              "AXScrollUpByPage",
+                              "AXScrollDownByPage",
+                              "AXCancel"
+                            ],
+                            "label": "scroll area",
+                            "key": "0.0.0.2.0.0",
+                            "children": [
+                              {
+                                "role": "AXGroup",
+                                "enabled": true,
+                                "actions": [],
+                                "label": "group",
+                                "key": "0.0.0.2.0.0.0",
+                                "children": [
+                                  {
+                                    "role": "AXScrollArea",
+                                    "enabled": false,
+                                    "actions": [
+                                      "AXScrollLeftByPage",
+                                      "AXScrollRightByPage",
+                                      "AXScrollUpByPage",
+                                      "AXScrollDownByPage"
+                                    ],
+                                    "label": "scroll area",
+                                    "key": "0.0.0.2.0.0.0.0",
+                                    "children": [
+                                      {
+                                        "role": "AXOutline",
+                                        "enabled": true,
+                                        "actions": [],
+                                        "label": "list",
+                                        "key": "0.0.0.2.0.0.0.0.0",
+                                        "children": [
+                                          {
+                                            "role": "AXRow",
+                                            "enabled": false,
+                                            "actions": [
+                                              "AXShowDefaultUI",
+                                              "AXShowAlternateUI"
+                                            ],
+                                            "label": "outline row",
+                                            "key": "0.0.0.2.0.0.0.0.0.0",
+                                            "children": [
+                                              {
+                                                "role": "AXCell",
+                                                "enabled": true,
+                                                "actions": [],
+                                                "label": "cell",
+                                                "key": "0.0.0.2.0.0.0.0.0.0.0",
+                                                "children": [
+                                                  {
+                                                    "role": "AXCheckBox",
+                                                    "identifier": "testanyware-agent_Toggle",
+                                                    "enabled": true,
+                                                    "value": "1",
+                                                    "actions": [
+                                                      "AXPress",
+                                                      "AXPress",
+                                                      "AXShowMenu"
+                                                    ],
+                                                    "label": "switch",
+                                                    "key": "0.0.0.2.0.0.0.0.0.0.0.0",
+                                                    "children": []
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "role": "AXButton",
+                                    "enabled": true,
+                                    "actions": [
+                                      "AXPress"
+                                    ],
+                                    "title": "Add",
+                                    "label": "Add",
+                                    "key": "0.0.0.2.0.0.0.1",
+                                    "children": []
+                                  },
+                                  {
+                                    "role": "AXButton",
+                                    "enabled": false,
+                                    "actions": [
+                                      "AXPress"
+                                    ],
+                                    "title": "Remove",
+                                    "label": "Remove",
+                                    "key": "0.0.0.2.0.0.0.2",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "AXToolbar",
+            "enabled": false,
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "toolbar",
+            "key": "0.1",
+            "children": [
+              {
+                "role": "AXGroup",
+                "enabled": false,
+                "actions": [
+                  "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                  "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+                ],
+                "label": "group",
+                "key": "0.1.0",
+                "children": [
+                  {
+                    "role": "AXGroup",
+                    "enabled": true,
+                    "actions": [],
+                    "label": "group",
+                    "key": "0.1.0.0",
+                    "children": [
+                      {
+                        "role": "AXButton",
+                        "identifier": "go back",
+                        "enabled": true,
+                        "actions": [
+                          "AXPress",
+                          "AXShowMenu"
+                        ],
+                        "title": "Back",
+                        "label": "Back",
+                        "key": "0.1.0.0.0",
+                        "children": []
+                      },
+                      {
+                        "role": "AXMenuButton",
+                        "identifier": "go forward",
+                        "enabled": false,
+                        "actions": [
+                          "AXPress",
+                          "AXShowMenu"
+                        ],
+                        "title": "Forward",
+                        "label": "Forward",
+                        "key": "0.1.0.0.1",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "close button",
+            "key": "0.2",
+            "children": []
+          },
+          {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "label": "zoom button",
+            "key": "0.3",
+            "children": []
+          },
+          {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "minimize button",
+            "key": "0.4",
+            "children": []
+          },
+          {
+            "role": "AXStaticText",
+            "enabled": true,
+            "value": "Accessibility",
+            "actions": [
+              "AXPress"
+            ],
+            "label": "text",
+            "key": "0.5",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "requests": [
+    {
+      "name": "history retained-node Add projection",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "title": "Add",
+          "label": "Add",
+          "key": "0.0.0.2.0.0.0.1",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.2.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0.2.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0.0.2.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0.2",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "title": "Accessibility",
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXSplitGroup",
+            "identifier": "main, SidebarNavigationSplitView",
+            "enabled": false,
+            "actions": [],
+            "label": "split group",
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": false,
+            "actions": [
+              "AXScrollLeftByPage",
+              "AXScrollRightByPage",
+              "AXScrollUpByPage",
+              "AXScrollDownByPage"
+            ],
+            "label": "scroll area",
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXOutline",
+            "enabled": true,
+            "actions": [
+              "AXShowMenu"
+            ],
+            "title": "Sidebar",
+            "label": "Sidebar",
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.0"
+          },
+          "0.0.0.0.0.0.0.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.0.0"
+          },
+          "0.0.0.0.0.0.1": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.1"
+          },
+          "0.0.0.0.0.0.1.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.1.0"
+          },
+          "0.0.0.0.0.0.1.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.systempreferences.AppleIDSettings*AppleIDSettings",
+            "enabled": true,
+            "value": "Sign in, with your Apple Account",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.1.0.0"
+          },
+          "0.0.0.0.0.0.2": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.2"
+          },
+          "0.0.0.0.0.0.2.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.2.0"
+          },
+          "0.0.0.0.0.0.3": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.3"
+          },
+          "0.0.0.0.0.0.3.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.3.0"
+          },
+          "0.0.0.0.0.0.3.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.wifi-settings-extension",
+            "enabled": true,
+            "value": "Wi‑Fi",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.3.0.0"
+          },
+          "0.0.0.0.0.0.4": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.4"
+          },
+          "0.0.0.0.0.0.4.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.4.0"
+          },
+          "0.0.0.0.0.0.4.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.BluetoothSettings",
+            "enabled": true,
+            "value": "Bluetooth",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.4.0.0"
+          },
+          "0.0.0.0.0.0.5": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.5"
+          },
+          "0.0.0.0.0.0.5.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.5.0"
+          },
+          "0.0.0.0.0.0.5.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Network-Settings.extension",
+            "enabled": true,
+            "value": "Network",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.5.0.0"
+          },
+          "0.0.0.0.0.0.6": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.6"
+          },
+          "0.0.0.0.0.0.6.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.6.0"
+          },
+          "0.0.0.0.0.0.6.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Battery-Settings.extension*BatteryPreferences",
+            "enabled": true,
+            "value": "Energy",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.6.0.0"
+          },
+          "0.0.0.0.0.0.7": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.7"
+          },
+          "0.0.0.0.0.0.7.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.7.0"
+          },
+          "0.0.0.0.0.0.8": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.8"
+          },
+          "0.0.0.0.0.0.8.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.8.0"
+          },
+          "0.0.0.0.0.0.8.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.systempreferences.GeneralSettings",
+            "enabled": true,
+            "value": "General",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.8.0.0"
+          },
+          "0.0.0.0.0.0.9": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.9"
+          },
+          "0.0.0.0.0.0.9.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.9.0"
+          },
+          "0.0.0.0.0.0.9.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Accessibility-Settings.extension",
+            "enabled": true,
+            "value": "Accessibility",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.9.0.0"
+          },
+          "0.0.0.0.0.0.10": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.10"
+          },
+          "0.0.0.0.0.0.10.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.10.0"
+          },
+          "0.0.0.0.0.0.10.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Appearance-Settings.extension",
+            "enabled": true,
+            "value": "Appearance",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.10.0.0"
+          },
+          "0.0.0.0.0.0.11": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.11"
+          },
+          "0.0.0.0.0.0.11.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.11.0"
+          },
+          "0.0.0.0.0.0.11.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Desktop-Settings.extension",
+            "enabled": true,
+            "value": "Desktop & Dock",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.11.0.0"
+          },
+          "0.0.0.0.0.0.12": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.12"
+          },
+          "0.0.0.0.0.0.12.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.12.0"
+          },
+          "0.0.0.0.0.0.12.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Displays-Settings.extension",
+            "enabled": true,
+            "value": "Displays",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.12.0.0"
+          },
+          "0.0.0.0.0.0.13": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.13"
+          },
+          "0.0.0.0.0.0.13.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.13.0"
+          },
+          "0.0.0.0.0.0.13.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.ControlCenter-Settings.extension",
+            "enabled": true,
+            "value": "Menu Bar",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.13.0.0"
+          },
+          "0.0.0.0.0.0.14": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.14"
+          },
+          "0.0.0.0.0.0.14.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.14.0"
+          },
+          "0.0.0.0.0.0.14.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Siri-Settings.extension*siri-non-sae",
+            "enabled": true,
+            "value": "Siri",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.14.0.0"
+          },
+          "0.0.0.0.0.0.15": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.15"
+          },
+          "0.0.0.0.0.0.15.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.15.0"
+          },
+          "0.0.0.0.0.0.15.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Spotlight-Settings.extension",
+            "enabled": true,
+            "value": "Spotlight",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.15.0.0"
+          },
+          "0.0.0.0.0.0.16": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.16"
+          },
+          "0.0.0.0.0.0.16.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.16.0"
+          },
+          "0.0.0.0.0.0.16.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Wallpaper-Settings.extension",
+            "enabled": true,
+            "value": "Wallpaper",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.16.0.0"
+          },
+          "0.0.0.0.0.0.17": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.17"
+          },
+          "0.0.0.0.0.0.17.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.17.0"
+          },
+          "0.0.0.0.0.0.18": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.18"
+          },
+          "0.0.0.0.0.0.18.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.18.0"
+          },
+          "0.0.0.0.0.0.18.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Notifications-Settings.extension",
+            "enabled": true,
+            "value": "Notifications",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.18.0.0"
+          },
+          "0.0.0.0.0.0.19": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.19"
+          },
+          "0.0.0.0.0.0.19.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.19.0"
+          },
+          "0.0.0.0.0.0.19.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Sound-Settings.extension",
+            "enabled": true,
+            "value": "Sound",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.19.0.0"
+          },
+          "0.0.0.0.0.0.20": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.20"
+          },
+          "0.0.0.0.0.0.20.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.20.0"
+          },
+          "0.0.0.0.0.0.20.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Focus-Settings.extension",
+            "enabled": true,
+            "value": "Focus",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.20.0.0"
+          },
+          "0.0.0.0.0.0.21": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.21"
+          },
+          "0.0.0.0.0.0.21.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.21.0"
+          },
+          "0.0.0.0.0.0.21.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Screen-Time-Settings.extension",
+            "enabled": true,
+            "value": "Screen Time",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.21.0.0"
+          },
+          "0.0.0.0.0.0.22": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.22"
+          },
+          "0.0.0.0.0.0.22.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.22.0"
+          },
+          "0.0.0.0.0.0.23": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.23"
+          },
+          "0.0.0.0.0.0.23.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.23.0"
+          },
+          "0.0.0.0.0.0.23.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Lock-Screen-Settings.extension",
+            "enabled": true,
+            "value": "Lock Screen",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.23.0.0"
+          },
+          "0.0.0.0.0.0.24": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.24"
+          },
+          "0.0.0.0.0.0.24.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.24.0"
+          },
+          "0.0.0.0.0.0.24.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.settings.PrivacySecurity.extension",
+            "enabled": true,
+            "value": "Privacy & Security",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.24.0.0"
+          },
+          "0.0.0.0.0.0.25": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.25"
+          },
+          "0.0.0.0.0.0.25.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.25.0"
+          },
+          "0.0.0.0.0.0.25.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Touch-ID-Settings.extension*TouchIDPasswordPrefs",
+            "enabled": true,
+            "value": "Login Password",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.25.0.0"
+          },
+          "0.0.0.0.0.0.26": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.26"
+          },
+          "0.0.0.0.0.0.26.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.26.0"
+          },
+          "0.0.0.0.0.0.26.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Users-Groups-Settings.extension",
+            "enabled": true,
+            "value": "Users & Groups",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.26.0.0"
+          },
+          "0.0.0.0.0.0.27": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.27"
+          },
+          "0.0.0.0.0.0.27.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.27.0"
+          },
+          "0.0.0.0.0.0.28": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.28"
+          },
+          "0.0.0.0.0.0.28.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.28.0"
+          },
+          "0.0.0.0.0.0.28.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Internet-Accounts-Settings.extension",
+            "enabled": true,
+            "value": "Internet Accounts",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.28.0.0"
+          },
+          "0.0.0.0.0.0.29": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.29"
+          },
+          "0.0.0.0.0.0.29.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.29.0"
+          },
+          "0.0.0.0.0.0.29.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Game-Center-Settings.extension",
+            "enabled": true,
+            "value": "Game Center",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.29.0.0"
+          },
+          "0.0.0.0.0.0.30": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.30"
+          },
+          "0.0.0.0.0.0.30.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.30.0"
+          },
+          "0.0.0.0.0.0.30.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.systempreferences.AppleIDSettings:icloud",
+            "enabled": true,
+            "value": "iCloud",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.30.0.0"
+          },
+          "0.0.0.0.0.0.31": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.31"
+          },
+          "0.0.0.0.0.0.31.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.31.0"
+          },
+          "0.0.0.0.0.0.31.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.WalletSettingsExtension",
+            "enabled": true,
+            "value": "Wallet & Apple Pay",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.31.0.0"
+          },
+          "0.0.0.0.0.0.32": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.32"
+          },
+          "0.0.0.0.0.0.32.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.32.0"
+          },
+          "0.0.0.0.0.0.33": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.33"
+          },
+          "0.0.0.0.0.0.33.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.33.0"
+          },
+          "0.0.0.0.0.0.33.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Keyboard-Settings.extension",
+            "enabled": true,
+            "value": "Keyboard",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.33.0.0"
+          },
+          "0.0.0.0.0.0.34": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.34"
+          },
+          "0.0.0.0.0.0.34.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.34.0"
+          },
+          "0.0.0.0.0.0.34.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Mouse-Settings.extension",
+            "enabled": true,
+            "value": "Mouse",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.34.0.0"
+          },
+          "0.0.0.0.0.0.35": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.35"
+          },
+          "0.0.0.0.0.0.35.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.35.0"
+          },
+          "0.0.0.0.0.0.35.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Print-Scan-Settings.extension",
+            "enabled": true,
+            "value": "Printers & Scanners",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.35.0.0"
+          },
+          "0.0.0.0.0.1": {
+            "role": "AXScrollBar",
+            "enabled": true,
+            "value": "0",
+            "actions": [],
+            "label": "scroll bar",
+            "key": "0.0.0.0.0.1"
+          },
+          "0.0.0.0.0.1.0": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "increment arrow button",
+            "key": "0.0.0.0.0.1.0"
+          },
+          "0.0.0.0.0.1.1": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "decrement arrow button",
+            "key": "0.0.0.0.0.1.1"
+          },
+          "0.0.0.0.0.1.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "increment page button",
+            "key": "0.0.0.0.0.1.2"
+          },
+          "0.0.0.0.0.1.3": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "decrement page button",
+            "key": "0.0.0.0.0.1.3"
+          },
+          "0.0.0.1": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.1"
+          },
+          "0.0.0.1.0": {
+            "role": "AXTextField",
+            "enabled": true,
+            "value": "",
+            "actions": [
+              "AXShowMenu",
+              "AXConfirm"
+            ],
+            "title": "Search",
+            "label": "Search",
+            "key": "0.0.0.1.0"
+          },
+          "0.0.0.1.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "title": "Search",
+            "label": "Search",
+            "key": "0.0.0.1.0.0"
+          },
+          "0.0.0.2": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.2"
+          },
+          "0.0.0.2.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.2.0"
+          },
+          "0.0.0.2.0.0": {
+            "role": "AXScrollArea",
+            "enabled": false,
+            "actions": [
+              "AXScrollLeftByPage",
+              "AXScrollRightByPage",
+              "AXScrollUpByPage",
+              "AXScrollDownByPage",
+              "AXCancel"
+            ],
+            "label": "scroll area",
+            "key": "0.0.0.2.0.0"
+          },
+          "0.0.0.2.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.2.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": false,
+            "actions": [
+              "AXScrollLeftByPage",
+              "AXScrollRightByPage",
+              "AXScrollUpByPage",
+              "AXScrollDownByPage"
+            ],
+            "label": "scroll area",
+            "key": "0.0.0.2.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0": {
+            "role": "AXOutline",
+            "enabled": true,
+            "actions": [],
+            "label": "list",
+            "key": "0.0.0.2.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.2.0.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0.0.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.2.0.0.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "identifier": "testanyware-agent_Toggle",
+            "enabled": true,
+            "value": "1",
+            "actions": [
+              "AXPress",
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "label": "switch",
+            "key": "0.0.0.2.0.0.0.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "title": "Add",
+            "label": "Add",
+            "key": "0.0.0.2.0.0.0.1"
+          },
+          "0.0.0.2.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "title": "Remove",
+            "label": "Remove",
+            "key": "0.0.0.2.0.0.0.2"
+          },
+          "0.1": {
+            "role": "AXToolbar",
+            "enabled": false,
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "toolbar",
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [
+              "Name:Move previous\nTarget:0x0\nSelector:(null)",
+              "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+            ],
+            "label": "group",
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "label": "group",
+            "key": "0.1.0.0"
+          },
+          "0.1.0.0.0": {
+            "role": "AXButton",
+            "identifier": "go back",
+            "enabled": true,
+            "actions": [
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "title": "Back",
+            "label": "Back",
+            "key": "0.1.0.0.0"
+          },
+          "0.1.0.0.1": {
+            "role": "AXMenuButton",
+            "identifier": "go forward",
+            "enabled": false,
+            "actions": [
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "title": "Forward",
+            "label": "Forward",
+            "key": "0.1.0.0.1"
+          },
+          "0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "close button",
+            "key": "0.2"
+          },
+          "0.3": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "label": "zoom button",
+            "key": "0.3"
+          },
+          "0.4": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "minimize button",
+            "key": "0.4"
+          },
+          "0.5": {
+            "role": "AXStaticText",
+            "enabled": true,
+            "value": "Accessibility",
+            "actions": [
+              "AXPress"
+            ],
+            "label": "text",
+            "key": "0.5"
+          }
+        }
+      }
+    },
+    {
+      "name": "history projection reappearance",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "title": "Add",
+          "label": "Add",
+          "key": "0.0.0.2.0.0.0.1",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.2.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0.2.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0.0.2.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0.2",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "title": "Accessibility",
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXSplitGroup",
+            "identifier": "main, SidebarNavigationSplitView",
+            "enabled": false,
+            "actions": [],
+            "label": "split group",
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": false,
+            "actions": [
+              "AXScrollLeftByPage",
+              "AXScrollRightByPage",
+              "AXScrollUpByPage",
+              "AXScrollDownByPage"
+            ],
+            "label": "scroll area",
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXOutline",
+            "enabled": true,
+            "actions": [
+              "AXShowMenu"
+            ],
+            "title": "Sidebar",
+            "label": "Sidebar",
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.0"
+          },
+          "0.0.0.0.0.0.0.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.0.0"
+          },
+          "0.0.0.0.0.0.1": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.1"
+          },
+          "0.0.0.0.0.0.1.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.1.0"
+          },
+          "0.0.0.0.0.0.1.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.systempreferences.AppleIDSettings*AppleIDSettings",
+            "enabled": true,
+            "value": "Sign in, with your Apple Account",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.1.0.0"
+          },
+          "0.0.0.0.0.0.2": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.2"
+          },
+          "0.0.0.0.0.0.2.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.2.0"
+          },
+          "0.0.0.0.0.0.3": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.3"
+          },
+          "0.0.0.0.0.0.3.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.3.0"
+          },
+          "0.0.0.0.0.0.3.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.wifi-settings-extension",
+            "enabled": true,
+            "value": "Wi‑Fi",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.3.0.0"
+          },
+          "0.0.0.0.0.0.4": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.4"
+          },
+          "0.0.0.0.0.0.4.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.4.0"
+          },
+          "0.0.0.0.0.0.4.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.BluetoothSettings",
+            "enabled": true,
+            "value": "Bluetooth",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.4.0.0"
+          },
+          "0.0.0.0.0.0.5": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.5"
+          },
+          "0.0.0.0.0.0.5.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.5.0"
+          },
+          "0.0.0.0.0.0.5.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Network-Settings.extension",
+            "enabled": true,
+            "value": "Network",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.5.0.0"
+          },
+          "0.0.0.0.0.0.6": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.6"
+          },
+          "0.0.0.0.0.0.6.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.6.0"
+          },
+          "0.0.0.0.0.0.6.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Battery-Settings.extension*BatteryPreferences",
+            "enabled": true,
+            "value": "Energy",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.6.0.0"
+          },
+          "0.0.0.0.0.0.7": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.7"
+          },
+          "0.0.0.0.0.0.7.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.7.0"
+          },
+          "0.0.0.0.0.0.8": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.8"
+          },
+          "0.0.0.0.0.0.8.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.8.0"
+          },
+          "0.0.0.0.0.0.8.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.systempreferences.GeneralSettings",
+            "enabled": true,
+            "value": "General",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.8.0.0"
+          },
+          "0.0.0.0.0.0.9": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.9"
+          },
+          "0.0.0.0.0.0.9.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.9.0"
+          },
+          "0.0.0.0.0.0.9.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Accessibility-Settings.extension",
+            "enabled": true,
+            "value": "Accessibility",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.9.0.0"
+          },
+          "0.0.0.0.0.0.10": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.10"
+          },
+          "0.0.0.0.0.0.10.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.10.0"
+          },
+          "0.0.0.0.0.0.10.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Appearance-Settings.extension",
+            "enabled": true,
+            "value": "Appearance",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.10.0.0"
+          },
+          "0.0.0.0.0.0.11": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.11"
+          },
+          "0.0.0.0.0.0.11.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.11.0"
+          },
+          "0.0.0.0.0.0.11.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Desktop-Settings.extension",
+            "enabled": true,
+            "value": "Desktop & Dock",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.11.0.0"
+          },
+          "0.0.0.0.0.0.12": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.12"
+          },
+          "0.0.0.0.0.0.12.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.12.0"
+          },
+          "0.0.0.0.0.0.12.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Displays-Settings.extension",
+            "enabled": true,
+            "value": "Displays",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.12.0.0"
+          },
+          "0.0.0.0.0.0.13": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.13"
+          },
+          "0.0.0.0.0.0.13.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.13.0"
+          },
+          "0.0.0.0.0.0.13.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.ControlCenter-Settings.extension",
+            "enabled": true,
+            "value": "Menu Bar",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.13.0.0"
+          },
+          "0.0.0.0.0.0.14": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.14"
+          },
+          "0.0.0.0.0.0.14.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.14.0"
+          },
+          "0.0.0.0.0.0.14.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Siri-Settings.extension*siri-non-sae",
+            "enabled": true,
+            "value": "Siri",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.14.0.0"
+          },
+          "0.0.0.0.0.0.15": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.15"
+          },
+          "0.0.0.0.0.0.15.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.15.0"
+          },
+          "0.0.0.0.0.0.15.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Spotlight-Settings.extension",
+            "enabled": true,
+            "value": "Spotlight",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.15.0.0"
+          },
+          "0.0.0.0.0.0.16": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.16"
+          },
+          "0.0.0.0.0.0.16.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.16.0"
+          },
+          "0.0.0.0.0.0.16.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Wallpaper-Settings.extension",
+            "enabled": true,
+            "value": "Wallpaper",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.16.0.0"
+          },
+          "0.0.0.0.0.0.17": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.17"
+          },
+          "0.0.0.0.0.0.17.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.17.0"
+          },
+          "0.0.0.0.0.0.18": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.18"
+          },
+          "0.0.0.0.0.0.18.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.18.0"
+          },
+          "0.0.0.0.0.0.18.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Notifications-Settings.extension",
+            "enabled": true,
+            "value": "Notifications",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.18.0.0"
+          },
+          "0.0.0.0.0.0.19": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.19"
+          },
+          "0.0.0.0.0.0.19.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.19.0"
+          },
+          "0.0.0.0.0.0.19.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Sound-Settings.extension",
+            "enabled": true,
+            "value": "Sound",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.19.0.0"
+          },
+          "0.0.0.0.0.0.20": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.20"
+          },
+          "0.0.0.0.0.0.20.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.20.0"
+          },
+          "0.0.0.0.0.0.20.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Focus-Settings.extension",
+            "enabled": true,
+            "value": "Focus",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.20.0.0"
+          },
+          "0.0.0.0.0.0.21": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.21"
+          },
+          "0.0.0.0.0.0.21.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.21.0"
+          },
+          "0.0.0.0.0.0.21.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Screen-Time-Settings.extension",
+            "enabled": true,
+            "value": "Screen Time",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.21.0.0"
+          },
+          "0.0.0.0.0.0.22": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.22"
+          },
+          "0.0.0.0.0.0.22.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.22.0"
+          },
+          "0.0.0.0.0.0.23": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.23"
+          },
+          "0.0.0.0.0.0.23.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.23.0"
+          },
+          "0.0.0.0.0.0.23.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Lock-Screen-Settings.extension",
+            "enabled": true,
+            "value": "Lock Screen",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.23.0.0"
+          },
+          "0.0.0.0.0.0.24": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.24"
+          },
+          "0.0.0.0.0.0.24.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.24.0"
+          },
+          "0.0.0.0.0.0.24.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.settings.PrivacySecurity.extension",
+            "enabled": true,
+            "value": "Privacy & Security",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.24.0.0"
+          },
+          "0.0.0.0.0.0.25": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.25"
+          },
+          "0.0.0.0.0.0.25.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.25.0"
+          },
+          "0.0.0.0.0.0.25.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Touch-ID-Settings.extension*TouchIDPasswordPrefs",
+            "enabled": true,
+            "value": "Login Password",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.25.0.0"
+          },
+          "0.0.0.0.0.0.26": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.26"
+          },
+          "0.0.0.0.0.0.26.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.26.0"
+          },
+          "0.0.0.0.0.0.26.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Users-Groups-Settings.extension",
+            "enabled": true,
+            "value": "Users & Groups",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.26.0.0"
+          },
+          "0.0.0.0.0.0.27": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.27"
+          },
+          "0.0.0.0.0.0.27.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.27.0"
+          },
+          "0.0.0.0.0.0.28": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.28"
+          },
+          "0.0.0.0.0.0.28.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.28.0"
+          },
+          "0.0.0.0.0.0.28.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Internet-Accounts-Settings.extension",
+            "enabled": true,
+            "value": "Internet Accounts",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.28.0.0"
+          },
+          "0.0.0.0.0.0.29": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.29"
+          },
+          "0.0.0.0.0.0.29.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.29.0"
+          },
+          "0.0.0.0.0.0.29.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Game-Center-Settings.extension",
+            "enabled": true,
+            "value": "Game Center",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.29.0.0"
+          },
+          "0.0.0.0.0.0.30": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.30"
+          },
+          "0.0.0.0.0.0.30.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.30.0"
+          },
+          "0.0.0.0.0.0.30.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.systempreferences.AppleIDSettings:icloud",
+            "enabled": true,
+            "value": "iCloud",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.30.0.0"
+          },
+          "0.0.0.0.0.0.31": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.31"
+          },
+          "0.0.0.0.0.0.31.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.31.0"
+          },
+          "0.0.0.0.0.0.31.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.WalletSettingsExtension",
+            "enabled": true,
+            "value": "Wallet & Apple Pay",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.31.0.0"
+          },
+          "0.0.0.0.0.0.32": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.32"
+          },
+          "0.0.0.0.0.0.32.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.32.0"
+          },
+          "0.0.0.0.0.0.33": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.33"
+          },
+          "0.0.0.0.0.0.33.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.33.0"
+          },
+          "0.0.0.0.0.0.33.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Keyboard-Settings.extension",
+            "enabled": true,
+            "value": "Keyboard",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.33.0.0"
+          },
+          "0.0.0.0.0.0.34": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.34"
+          },
+          "0.0.0.0.0.0.34.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.34.0"
+          },
+          "0.0.0.0.0.0.34.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Mouse-Settings.extension",
+            "enabled": true,
+            "value": "Mouse",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.34.0.0"
+          },
+          "0.0.0.0.0.0.35": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.0.0.0.35"
+          },
+          "0.0.0.0.0.0.35.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.0.0.0.35.0"
+          },
+          "0.0.0.0.0.0.35.0.0": {
+            "role": "AXStaticText",
+            "identifier": "com.apple.Print-Scan-Settings.extension",
+            "enabled": true,
+            "value": "Printers & Scanners",
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "text",
+            "key": "0.0.0.0.0.0.35.0.0"
+          },
+          "0.0.0.0.0.1": {
+            "role": "AXScrollBar",
+            "enabled": true,
+            "value": "0",
+            "actions": [],
+            "label": "scroll bar",
+            "key": "0.0.0.0.0.1"
+          },
+          "0.0.0.0.0.1.0": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "increment arrow button",
+            "key": "0.0.0.0.0.1.0"
+          },
+          "0.0.0.0.0.1.1": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "decrement arrow button",
+            "key": "0.0.0.0.0.1.1"
+          },
+          "0.0.0.0.0.1.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "increment page button",
+            "key": "0.0.0.0.0.1.2"
+          },
+          "0.0.0.0.0.1.3": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "decrement page button",
+            "key": "0.0.0.0.0.1.3"
+          },
+          "0.0.0.1": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.1"
+          },
+          "0.0.0.1.0": {
+            "role": "AXTextField",
+            "enabled": true,
+            "value": "",
+            "actions": [
+              "AXShowMenu",
+              "AXConfirm"
+            ],
+            "title": "Search",
+            "label": "Search",
+            "key": "0.0.0.1.0"
+          },
+          "0.0.0.1.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "title": "Search",
+            "label": "Search",
+            "key": "0.0.0.1.0.0"
+          },
+          "0.0.0.2": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.2"
+          },
+          "0.0.0.2.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.2.0"
+          },
+          "0.0.0.2.0.0": {
+            "role": "AXScrollArea",
+            "enabled": false,
+            "actions": [
+              "AXScrollLeftByPage",
+              "AXScrollRightByPage",
+              "AXScrollUpByPage",
+              "AXScrollDownByPage",
+              "AXCancel"
+            ],
+            "label": "scroll area",
+            "key": "0.0.0.2.0.0"
+          },
+          "0.0.0.2.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "label": "group",
+            "key": "0.0.0.2.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": false,
+            "actions": [
+              "AXScrollLeftByPage",
+              "AXScrollRightByPage",
+              "AXScrollUpByPage",
+              "AXScrollDownByPage"
+            ],
+            "label": "scroll area",
+            "key": "0.0.0.2.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0": {
+            "role": "AXOutline",
+            "enabled": true,
+            "actions": [],
+            "label": "list",
+            "key": "0.0.0.2.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [
+              "AXShowDefaultUI",
+              "AXShowAlternateUI"
+            ],
+            "label": "outline row",
+            "key": "0.0.0.2.0.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0.0.0": {
+            "role": "AXCell",
+            "enabled": true,
+            "actions": [],
+            "label": "cell",
+            "key": "0.0.0.2.0.0.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "identifier": "testanyware-agent_Toggle",
+            "enabled": true,
+            "value": "1",
+            "actions": [
+              "AXPress",
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "label": "switch",
+            "key": "0.0.0.2.0.0.0.0.0.0.0.0"
+          },
+          "0.0.0.2.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "title": "Add",
+            "label": "Add",
+            "key": "0.0.0.2.0.0.0.1"
+          },
+          "0.0.0.2.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "title": "Remove",
+            "label": "Remove",
+            "key": "0.0.0.2.0.0.0.2"
+          },
+          "0.1": {
+            "role": "AXToolbar",
+            "enabled": false,
+            "actions": [
+              "AXShowMenu"
+            ],
+            "label": "toolbar",
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": false,
+            "actions": [
+              "Name:Move previous\nTarget:0x0\nSelector:(null)",
+              "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+            ],
+            "label": "group",
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "label": "group",
+            "key": "0.1.0.0"
+          },
+          "0.1.0.0.0": {
+            "role": "AXButton",
+            "identifier": "go back",
+            "enabled": true,
+            "actions": [
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "title": "Back",
+            "label": "Back",
+            "key": "0.1.0.0.0"
+          },
+          "0.1.0.0.1": {
+            "role": "AXMenuButton",
+            "identifier": "go forward",
+            "enabled": false,
+            "actions": [
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "title": "Forward",
+            "label": "Forward",
+            "key": "0.1.0.0.1"
+          },
+          "0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "close button",
+            "key": "0.2"
+          },
+          "0.3": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress",
+              "AXShowMenu"
+            ],
+            "label": "zoom button",
+            "key": "0.3"
+          },
+          "0.4": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "minimize button",
+            "key": "0.4"
+          },
+          "0.5": {
+            "role": "AXStaticText",
+            "enabled": true,
+            "value": "Accessibility",
+            "actions": [
+              "AXPress"
+            ],
+            "label": "text",
+            "key": "0.5"
+          },
+          "0.999": {
+            "key": "0.999",
+            "identifier": "Modaliser_Toggle"
+          }
+        }
+      }
+    }
+  ],
+  "nativeResults": [
+    {
+      "error": null,
+      "name": "history retained-node Add projection"
+    },
+    {
+      "error": "row reappeared before Add",
+      "name": "history projection reappearance"
+    }
+  ],
+  "fullController": {
+    "error": "incomplete enumeration",
+    "nativeGuardCalls": 0
+  },
+  "limitations": [
+    "omitted children",
+    "no URL or selection exposure",
+    "reconstructed window role and numeric keys",
+    "projected Add guard acceptance is synthetic only"
+  ]
+}

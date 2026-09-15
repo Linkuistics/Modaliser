@@ -1,0 +1,12 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "docs/research/custom-permission-row-evidence/tools/check-native-guards.mjs",
+    "--verify",
+    "docs/research/custom-permission-row-evidence/tools/native-guards-k212"
+  ],
+  "status": 0,
+  "signal": null,
+  "stdout": "{\"revalidated\":true,\"cases\":48,\"mutations\":10,\"nativeAdmission\":false}\n",
+  "stderr": ""
+}

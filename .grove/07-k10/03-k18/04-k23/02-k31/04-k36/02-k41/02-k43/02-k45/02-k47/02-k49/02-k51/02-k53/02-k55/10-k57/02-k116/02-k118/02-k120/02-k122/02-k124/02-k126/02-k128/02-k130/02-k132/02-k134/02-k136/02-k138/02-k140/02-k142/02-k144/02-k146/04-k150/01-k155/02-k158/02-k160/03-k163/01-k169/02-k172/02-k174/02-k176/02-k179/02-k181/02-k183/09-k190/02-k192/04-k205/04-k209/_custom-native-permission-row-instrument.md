@@ -51,3 +51,24 @@ ownership, and the complete serialized execution/checker composition. Each slice
 includes coherent fixtures and rejecting controls; none is schema-only. Original
 k192 items 1–9 remain the completion checklist, and the final child reconciles
 every item. No native slot is granted by this decomposition or prerequisite repair.
+
+## k213 composition handoff
+
+Consume `tools/composition/COMPOSITION.md` and revalidate
+`tools/composition-k213/` with `tools/composition/check.mjs --verify` from the
+repository root (all beneath docs/research/custom-permission-row-evidence).
+The copied controller preserves sheet outer ancestors and refuses incomplete
+numeric parent chains; the unchanged native guard still accepts valid short
+supplied chains in isolation. The built composed controls pass 35 positive
+requests and 94 refusals. Original k207 and k212 frozen files remain unchanged.
+
+The history line-384 tree has omitted children and no URL/selection exposure.
+Its full-controller Add refuses incomplete enumeration; the projected retained-
+node Add control is synthetic field compatibility only, never native absence.
+
+The original guest launcher still imports the frozen original controller. New
+k218, inserted before k217, owns its capture-scope/evidenceComplete defect
+investigation in a preserved copy and consumes the k213 controller. The later
+instrument must use those checked bytes and retain every lifecycle, startup,
+freeze, readiness, schedule, archive and native qualification obligation above.
+No guest or admission follows from this handoff.

@@ -1,0 +1,106 @@
+{
+  "request": {
+    "operation": "press",
+    "target": {
+      "role": "AXButton",
+      "enabled": true,
+      "actions": [
+        "AXPress"
+      ],
+      "label": "Add",
+      "title": "Add",
+      "selectable": false,
+      "key": "0.0.0.0.0",
+      "children": [],
+      "parents": [
+        {
+          "key": "0.0.0.0",
+          "role": "AXGroup"
+        },
+        {
+          "key": "0.0.0",
+          "role": "AXScrollArea"
+        },
+        {
+          "key": "0.0",
+          "role": "AXSplitGroup"
+        }
+      ]
+    },
+    "deadline": 15,
+    "settingsPID": 8,
+    "codePID": 7,
+    "identity": {
+      "path": "/Applications/Modaliser.app",
+      "bundleID": "test.modaliser",
+      "requirement": "test requirement",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "observedIdentity": {
+      "path": "/Applications/Modaliser.app",
+      "bundleID": "test.modaliser",
+      "requirement": "test requirement",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "records": {
+      "0": {
+        "role": "AXWindow",
+        "enabled": true,
+        "actions": [],
+        "title": "Accessibility",
+        "label": "Accessibility",
+        "selectable": false,
+        "key": "0"
+      },
+      "0.0": {
+        "role": "AXSplitGroup",
+        "enabled": true,
+        "actions": [],
+        "selectable": false,
+        "key": "0.0"
+      },
+      "0.0.0": {
+        "role": "AXScrollArea",
+        "enabled": true,
+        "actions": [],
+        "selectable": false,
+        "key": "0.0.0"
+      },
+      "0.0.0.0": {
+        "role": "AXGroup",
+        "enabled": true,
+        "actions": [],
+        "selectable": false,
+        "key": "0.0.0.0"
+      },
+      "0.0.0.0.0": {
+        "role": "AXButton",
+        "enabled": true,
+        "actions": [
+          "AXPress"
+        ],
+        "label": "Add",
+        "title": "Add",
+        "selectable": false,
+        "key": "0.0.0.0.0"
+      },
+      "0.0.0.0.1": {
+        "role": "AXButton",
+        "enabled": true,
+        "actions": [
+          "AXPress"
+        ],
+        "label": "Remove",
+        "title": "Remove",
+        "selectable": false,
+        "key": "0.0.0.0.1"
+      }
+    }
+  },
+  "nativeAlone": {
+    "error": null,
+    "name": "short Add chain"
+  },
+  "composedError": "incomplete semantic parent chain",
+  "nativeGuardCalls": 0
+}

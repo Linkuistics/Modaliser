@@ -1,0 +1,13 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "docs/research/custom-permission-row-evidence/tools/composition/controls.mjs",
+    "docs/research/custom-permission-row-evidence/tools/settings-helper.mjs",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition-k213/guards"
+  ],
+  "status": 1,
+  "signal": null,
+  "stdout": "",
+  "stderr": "AssertionError [ERR_ASSERTION]: complete ancestors: nested sheet/3/select/file:///Applications\n+ actual - expected\n... Skipped lines\n\n  [\n    {\n      key: '0.1.0',\n      role: 'AXGroup'\n    },\n...\n    },\n-   {\n-     key: '0',\n-     role: 'AXWindow'\n-   }\n  ]\n\n    at Object.mutate (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/controls.mjs:69:12)\n    at SettingsHelper.mutate (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/settings-helper.mjs:101:31)\n    at SettingsHelper.select (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/settings-helper.mjs:111:35)\n    at SettingsHelper.run (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/settings-helper.mjs:29:15)\n    at async scenario (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/controls.mjs:87:3)\n    at async controls (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/controls.mjs:93:2)\n    at async file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/controls.mjs:100:20 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: [Array],\n  expected: [Array],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n",
+  "reason": "complete ancestors: nested sheet/3/select/file:///Applications"
+}

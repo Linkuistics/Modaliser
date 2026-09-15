@@ -1,0 +1,4849 @@
+{
+  "requests": [
+    {
+      "name": "nested sheet/0/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": false,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selectable": true,
+          "selected": false,
+          "key": "0.0.0.0.0",
+          "children": [
+            {
+              "role": "AXCheckBox",
+              "enabled": true,
+              "actions": [
+                "AXPress"
+              ],
+              "identifier": "Modaliser_Toggle",
+              "value": 1,
+              "selectable": false,
+              "key": "0.0.0.0.0.0",
+              "children": []
+            }
+          ],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "nested sheet/1/press/Remove",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Remove",
+          "title": "Remove",
+          "selectable": false,
+          "key": "0.0.0.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": true,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "nested sheet/2/press/Add",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Add",
+          "title": "Add",
+          "selectable": false,
+          "key": "0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "nested sheet/3/select/file:///Applications",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications",
+          "selected": false,
+          "selectable": true,
+          "key": "0.1.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "nested sheet/4/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selected": false,
+          "selectable": true,
+          "key": "0.1.0.1",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "nested sheet/5/press/Open",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Open",
+          "title": "Open",
+          "selectable": false,
+          "key": "0.1.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "nested sheet/6/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 1,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "nested sheet/7/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 0,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 0,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/0/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": false,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selectable": true,
+          "selected": false,
+          "key": "0.0.0.0.0",
+          "children": [
+            {
+              "role": "AXCheckBox",
+              "enabled": true,
+              "actions": [
+                "AXPress"
+              ],
+              "identifier": "Modaliser_Toggle",
+              "value": 1,
+              "selectable": false,
+              "key": "0.0.0.0.0.0",
+              "children": []
+            }
+          ],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/1/press/Remove",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Remove",
+          "title": "Remove",
+          "selectable": false,
+          "key": "0.0.0.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": true,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/2/press/Add",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Add",
+          "title": "Add",
+          "selectable": false,
+          "key": "0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/3/select/file:///Applications",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications",
+          "selected": false,
+          "selectable": true,
+          "key": "1.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "1",
+              "role": "AXSheet"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "1"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "1.0"
+          },
+          "1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": false,
+            "selectable": true,
+            "key": "1.0.0"
+          },
+          "1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "1.0.1"
+          },
+          "1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/4/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selected": false,
+          "selectable": true,
+          "key": "1.0.1",
+          "children": [],
+          "parents": [
+            {
+              "key": "1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "1",
+              "role": "AXSheet"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "1"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "1.0"
+          },
+          "1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "1.0.0"
+          },
+          "1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "1.0.1"
+          },
+          "1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/5/press/Open",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Open",
+          "title": "Open",
+          "selectable": false,
+          "key": "1.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "1",
+              "role": "AXSheet"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "1"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "1.0"
+          },
+          "1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "1.0.0"
+          },
+          "1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": true,
+            "selectable": true,
+            "key": "1.0.1"
+          },
+          "1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/6/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 1,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "root sheet/7/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 0,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 0,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/0/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": false,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selectable": true,
+          "selected": false,
+          "key": "0.0.0.0.0",
+          "children": [
+            {
+              "role": "AXCheckBox",
+              "enabled": true,
+              "actions": [
+                "AXPress"
+              ],
+              "identifier": "Modaliser_Toggle",
+              "value": 1,
+              "selectable": false,
+              "key": "0.0.0.0.0.0",
+              "children": []
+            }
+          ],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/1/press/Remove",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Remove",
+          "title": "Remove",
+          "selectable": false,
+          "key": "0.0.0.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": true,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/2/press/Remove",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Remove",
+          "title": "Remove",
+          "selectable": false,
+          "key": "0.1.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": true,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Remove Modaliser?",
+            "label": "Remove Modaliser?",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.1.0.0"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/3/press/Add",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Add",
+          "title": "Add",
+          "selectable": false,
+          "key": "0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/4/select/file:///Applications",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications",
+          "selected": false,
+          "selectable": true,
+          "key": "0.1.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/5/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selected": false,
+          "selectable": true,
+          "key": "0.1.0.1",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/6/press/Open",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Open",
+          "title": "Open",
+          "selectable": false,
+          "key": "0.1.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/7/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 1,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "confirmation/8/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 0,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 0,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/0/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": false,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selectable": true,
+          "selected": false,
+          "key": "0.0.0.0.0",
+          "children": [
+            {
+              "role": "AXCheckBox",
+              "enabled": true,
+              "actions": [
+                "AXPress"
+              ],
+              "identifier": "Modaliser_Toggle",
+              "value": 1,
+              "selectable": false,
+              "key": "0.0.0.0.0.0",
+              "children": []
+            }
+          ],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": false,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/1/press/Remove",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Remove",
+          "title": "Remove",
+          "selectable": false,
+          "key": "0.0.0.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": true,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/2/press/Add",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Add",
+          "title": "Add",
+          "selectable": false,
+          "key": "0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/3/select/file:///Applications",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications",
+          "selected": false,
+          "selectable": true,
+          "key": "0.1.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/4/select/file:///Applications/Modaliser.app",
+      "request": {
+        "operation": "select",
+        "target": {
+          "role": "AXRow",
+          "enabled": true,
+          "actions": [],
+          "url": "file:///Applications/Modaliser.app",
+          "selected": false,
+          "selectable": true,
+          "key": "0.1.0.1",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/5/press/Open",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Open",
+          "title": "Open",
+          "selectable": false,
+          "key": "0.1.0.2",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Choose an application",
+            "label": "Choose an application",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.0"
+          },
+          "0.1.0.1": {
+            "role": "AXRow",
+            "enabled": true,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selected": true,
+            "selectable": true,
+            "key": "0.1.0.1"
+          },
+          "0.1.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Open",
+            "title": "Open",
+            "selectable": false,
+            "key": "0.1.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/6/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 0,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 0,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/7/press/Later",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXButton",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "label": "Later",
+          "title": "Later",
+          "selectable": false,
+          "key": "0.1.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.1.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.1",
+              "role": "AXSheet"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          },
+          "0.1": {
+            "role": "AXSheet",
+            "enabled": true,
+            "actions": [],
+            "title": "Restart advisory",
+            "label": "Restart advisory",
+            "selectable": false,
+            "key": "0.1"
+          },
+          "0.1.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.1.0"
+          },
+          "0.1.0.0": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Later",
+            "title": "Later",
+            "selectable": false,
+            "key": "0.1.0.0"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/8/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 1,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 1,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    },
+    {
+      "name": "enable and Later/9/press/Modaliser_Toggle",
+      "request": {
+        "operation": "press",
+        "target": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [
+            "AXPress"
+          ],
+          "identifier": "Modaliser_Toggle",
+          "value": 0,
+          "selectable": false,
+          "key": "0.0.0.0.0.0",
+          "children": [],
+          "parents": [
+            {
+              "key": "0.0.0.0.0",
+              "role": "AXRow"
+            },
+            {
+              "key": "0.0.0.0",
+              "role": "AXGroup"
+            },
+            {
+              "key": "0.0.0",
+              "role": "AXScrollArea"
+            },
+            {
+              "key": "0.0",
+              "role": "AXSplitGroup"
+            },
+            {
+              "key": "0",
+              "role": "AXWindow"
+            }
+          ]
+        },
+        "deadline": 15,
+        "settingsPID": 8,
+        "codePID": 7,
+        "identity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "observedIdentity": {
+          "path": "/Applications/Modaliser.app",
+          "bundleID": "test.modaliser",
+          "requirement": "test requirement",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "records": {
+          "0": {
+            "role": "AXWindow",
+            "enabled": true,
+            "actions": [],
+            "title": "Accessibility",
+            "label": "Accessibility",
+            "selectable": false,
+            "key": "0"
+          },
+          "0.0": {
+            "role": "AXSplitGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0"
+          },
+          "0.0.0": {
+            "role": "AXScrollArea",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0"
+          },
+          "0.0.0.0": {
+            "role": "AXGroup",
+            "enabled": true,
+            "actions": [],
+            "selectable": false,
+            "key": "0.0.0.0"
+          },
+          "0.0.0.0.0": {
+            "role": "AXRow",
+            "enabled": false,
+            "actions": [],
+            "url": "file:///Applications/Modaliser.app",
+            "selectable": true,
+            "selected": false,
+            "key": "0.0.0.0.0"
+          },
+          "0.0.0.0.0.0": {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "identifier": "Modaliser_Toggle",
+            "value": 0,
+            "selectable": false,
+            "key": "0.0.0.0.0.0"
+          },
+          "0.0.0.0.1": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Add",
+            "title": "Add",
+            "selectable": false,
+            "key": "0.0.0.0.1"
+          },
+          "0.0.0.0.2": {
+            "role": "AXButton",
+            "enabled": true,
+            "actions": [
+              "AXPress"
+            ],
+            "label": "Remove",
+            "title": "Remove",
+            "selectable": false,
+            "key": "0.0.0.0.2"
+          }
+        }
+      },
+      "expected": null,
+      "actual": null
+    }
+  ],
+  "runs": [
+    {
+      "name": "nested sheet",
+      "applied": [
+        "file:///Applications/Modaliser.app",
+        "Remove",
+        "Add",
+        "file:///Applications",
+        "file:///Applications/Modaliser.app",
+        "Open",
+        "Modaliser_Toggle",
+        "Modaliser_Toggle"
+      ]
+    },
+    {
+      "name": "root sheet",
+      "applied": [
+        "file:///Applications/Modaliser.app",
+        "Remove",
+        "Add",
+        "file:///Applications",
+        "file:///Applications/Modaliser.app",
+        "Open",
+        "Modaliser_Toggle",
+        "Modaliser_Toggle"
+      ]
+    },
+    {
+      "name": "confirmation",
+      "applied": [
+        "file:///Applications/Modaliser.app",
+        "Remove",
+        "Remove",
+        "Add",
+        "file:///Applications",
+        "file:///Applications/Modaliser.app",
+        "Open",
+        "Modaliser_Toggle",
+        "Modaliser_Toggle"
+      ]
+    },
+    {
+      "name": "enable and Later",
+      "applied": [
+        "file:///Applications/Modaliser.app",
+        "Remove",
+        "Add",
+        "file:///Applications",
+        "file:///Applications/Modaliser.app",
+        "Open",
+        "Modaliser_Toggle",
+        "Later",
+        "Modaliser_Toggle",
+        "Modaliser_Toggle"
+      ]
+    }
+  ],
+  "mapping": {
+    "raw": {
+      "role": "AXCheckBox",
+      "enabled": true,
+      "actions": [],
+      "title": "Title wins",
+      "label": "description",
+      "identifier": "mapping",
+      "value": true,
+      "url": "file:///Applications/Modaliser.app///",
+      "selected": false,
+      "children": []
+    },
+    "expected": {
+      "key": "0",
+      "role": "AXCheckBox",
+      "enabled": true,
+      "actions": [],
+      "title": "Title wins",
+      "label": "Title wins",
+      "identifier": "mapping",
+      "value": 1,
+      "url": "file:///Applications/Modaliser.app",
+      "selected": false,
+      "selectable": false
+    },
+    "actual": {
+      "snapshot": {
+        "complete": true,
+        "frontPID": 7,
+        "settingsPID": 8,
+        "roots": [
+          {
+            "role": "AXCheckBox",
+            "enabled": true,
+            "actions": [],
+            "title": "Title wins",
+            "label": "Title wins",
+            "identifier": "mapping",
+            "value": 1,
+            "url": "file:///Applications/Modaliser.app",
+            "selected": false,
+            "selectable": false,
+            "key": "0",
+            "children": []
+          }
+        ]
+      },
+      "records": {
+        "0": {
+          "role": "AXCheckBox",
+          "enabled": true,
+          "actions": [],
+          "title": "Title wins",
+          "label": "Title wins",
+          "identifier": "mapping",
+          "value": 1,
+          "url": "file:///Applications/Modaliser.app",
+          "selected": false,
+          "selectable": false,
+          "key": "0"
+        }
+      }
+    },
+    "falseValue": {
+      "role": "AXCheckBox",
+      "enabled": true,
+      "actions": [],
+      "value": 0,
+      "selectable": false,
+      "key": "0"
+    }
+  }
+}
