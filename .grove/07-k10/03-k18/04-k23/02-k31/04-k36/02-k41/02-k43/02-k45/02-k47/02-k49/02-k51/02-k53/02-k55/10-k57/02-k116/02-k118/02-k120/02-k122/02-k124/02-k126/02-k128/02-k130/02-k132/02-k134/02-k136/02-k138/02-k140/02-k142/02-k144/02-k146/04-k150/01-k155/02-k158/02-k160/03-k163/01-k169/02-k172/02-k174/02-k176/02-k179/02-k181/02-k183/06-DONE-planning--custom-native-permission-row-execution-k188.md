@@ -72,3 +72,57 @@ UI. No new Input Monitoring consent, restart remedy inside measurement,
 production adoption, crash recovery, browser/notebook or numeric policy change
 is authorized. Guest budgets belong to the experiment and never reset when a
 leaf decomposes or a session ends.
+
+## Decisions (running log)
+
+- Consume the reconciled k189 protocol: all eight k187 findings have explicit
+  dispositions. The remaining work is instrument materialization and bounded
+  execution, with no open design finding silently delegated as an assumption.
+  Preflight must sustain the measured workload; conditional admission needs
+  both complete matched arms and first-window final-case reproduction.
+- Separate independently verifiable increments: offline causal instrumentation
+  and protocol execution controls; one feasibility result; a matched primary
+  comparison; then final report/contract reconciliation. The two primary arms
+  belong to one comparison increment. Every runtime leaf evaluates admission
+  before allocation and can deliver a documented refusal without a guest.
+  Cut the conditional repaired leaf only after its frozen prerequisite passes.
+- Plan one explicit Modaliser launch, at most one Accessibility-onboarding
+  automatic relaunch, and at most one Screen Recording Quit & Reopen. The
+  existing lifecycle source supports these branches; observed receipts must
+  still establish the actual sequence. No inherited-candidate installation,
+  preliminary cohort, blanket kill/relaunch or fourth start belongs to setup.
+  The exact copied candidate/bootstrap must be checked before allocation.
+- Cut k190's two offline instrument leaves, feasibility k193, comparison k194
+  with ordered primary leaves k195/k196, and final reconciliation k197. The
+  shared charter in k183 carries setup, immutable evidence and global budgets;
+  no separate plan/status artifact or speculative conditional run was created.
+- This decomposition controls finite native slots and causal acceptance, so it
+  earns a review-planning leaf. k198 is inserted before the first live execution
+  node; its later integration, if any, must also precede that node. No in-session
+  reviewer is spent beside the scheduled review.
+- Tier 2 graph verification uses full generation 2026-09-15T11:17:09Z. The
+  worker, route, arbitration and lifecycle evidence paths have matching metadata
+  and no recorded gaps. Traces cross into unrelated research copies, so exact
+  source establishes the material relationships. Current briefs/spec/glossary
+  have changed metadata and new task files are not tracked by that generation;
+  direct Markdown/source reads and tree validation supply the fallback.
+- Verification checks stable task headers/keys, live ordering, eight inherited
+  brief chains, all task-key references and Markdown links, with deliberately
+  invalid reference/header/key controls. The complete changed-path set contains
+  only this planning leaf, its parent brief, two new node briefs and seven new
+  leaves. Digests match before/after verification. No native build, guest or
+  measurement is part of this planning task.
+
+## Completion coverage
+
+| Mandated condition | Concrete ownership |
+| --- | --- |
+| Reviewed design and independently useful increments | k189 reconciled contract; k190/k193/k194/k197, reviewed next by k198 |
+| Copied tools, causal join, identities and rejecting controls | k191 + k192; pre-allocation instrumentation stop |
+| One feasibility attempt before primary admission | k193; k195/k196 require its successful frozen result |
+| Global slots, timing, launch caps and conditional selection | k183 Row execution charter; k196 alone cuts the gated repaired child |
+| Immutable freezes, typed receipts, raw coverage and real return | k192 materializes; every runtime leaf verifies; k197 reconciles |
+| Complete final report and outstanding native/outer ownership | k197, including protocol retirement and criterion-preserving scope handoff |
+
+No ADR decision changed. Retiring this planning leaf leaves k198 and the new
+execution increments live in k183, so no parent-chain closure is due.

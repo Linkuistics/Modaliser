@@ -1,0 +1,47 @@
+# custom-native-permission-row-feasibility-k193
+
+## Goal
+Decide and, only if admitted, execute the single disposable feasibility attempt.
+Publish a frozen go/no-go result that binds later primary admission.
+
+## Context
+Consume k190's checked frozen instrument and setup recipe. Follow the parent
+Row execution charter and the complete reviewed protocol. Load using-testanyware
+before GUI operations and own/pin a fresh guest; no predecessor VM is reused.
+
+## Done when
+1. Check instrument/setup admission before allocation. On a concrete upstream
+   limit, write a no-allocation feasibility result with exact references and
+   stop native work. Otherwise create the sole feasibility reservation before
+   preparation; failure or interruption consumes it across every successor.
+2. Complete the unchanged common setup within 20 minutes and its launch caps.
+   Validate the monitor with actual known departure/return and launch/exit controls
+   during setup. Finish terminal handshake, fresh input, acquired origin/granted
+   read, identities, launch receipts and all freezes; validate the preflight
+   readiness receipt before the driver start. Earlier instrument errors fail setup.
+3. Within 600 active seconds perform exactly one checkbox off/on cycle and one
+   remove/absent/add cycle on rejected bytes, with held queued publication and
+   held return in each. Use four full 15-second windows. Release and observe
+   actual source/subscription drain between cycles; reset departure stays outside
+   protected intervals. No semantic mutation is retried.
+4. All go conditions pass: complete unique row/path/prompt bindings and absence;
+   unchanged Modaliser/Code PID/start/window and continuously frontmost Code;
+   live source/pending/held publication before mutation; no premature departure
+   cancellation; completed launch/origin/terminal/archival controls. Run the full
+   measured serialized schedule in all windows and prove sustainable cadence,
+   per-command costs, UI start/end and <=5-second gaps, and complete overlapping
+   witness coverage. No tuning or editing during the attempt.
+5. Seal the prefix, restore row/grant, release gates and observe real return/drain
+   within separate 120-second cleanup. Preserve unfinished calls, final process
+   identities, restoration/stop failures and after-freezes; stop only this guest.
+6. Run the retained offline checker and freeze feasibility/result.json with
+   operation-specific prompts/semantic bindings, exact common setup and all
+   input/output roots. Go requires every condition; otherwise report infeasible
+   under this protocol with its concrete evidence limit.
+
+## Stop consequence
+A no-go admits neither primary guest. The later comparison leaves record their
+admission refusal without allocating, preserving the slots as unreserved; k197
+still consolidates the terminal report. No second preflight, relaxed cadence,
+foreground variant or equivalent run is cut. Qualification and the human's
+criterion remain intact.

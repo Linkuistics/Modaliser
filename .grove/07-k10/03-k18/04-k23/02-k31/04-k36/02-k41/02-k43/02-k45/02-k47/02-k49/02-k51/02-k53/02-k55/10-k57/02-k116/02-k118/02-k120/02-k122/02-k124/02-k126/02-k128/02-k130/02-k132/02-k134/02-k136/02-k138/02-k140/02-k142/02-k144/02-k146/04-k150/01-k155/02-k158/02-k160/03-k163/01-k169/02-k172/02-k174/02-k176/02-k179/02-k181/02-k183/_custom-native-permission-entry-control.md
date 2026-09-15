@@ -151,3 +151,193 @@ ownership, cleanup, authority, input and image criteria remain binding. If the
 inputs cannot be established or the condition remains absent at this bound,
 preserve the evidence and return to the human scope decision. No repeated-run
 series or acceptance-scope change has been authorized.
+
+## Row execution charter
+
+custom-native-permission-row-execution-k188 plans the reconciled k189 protocol.
+This charter applies to k190, k193, k194, any conditional child and k197; it
+supersedes the earlier clean/history execution budgets only for this distinct
+row experiment. Original acceptance criteria and the exhausted k185 budget stand.
+
+### Working increments and shared artifacts
+
+- k190: independently checked offline causal instrument and complete execution/
+  recording/admission harness; no guest.
+- k193: the single feasibility decision and frozen go/no-go evidence.
+- k194: one matched primary comparison, checkbox k195 before row k196.
+- Only after k196's frozen gate opens: one conditional repaired child of k194.
+- k197: final report, complete acceptance crosswalk and protocol disposition.
+
+Each native leaf first decides admission. A failed prerequisite delivers an
+immutable refusal without allocating a guest, without spending an unreserved
+slot and without claiming a measured negative. This allows final reconciliation
+even after infeasibility. No leaf repairs setup by resetting a reservation.
+
+Create artifacts lazily under docs/research/custom-permission-row-evidence:
+repaired/ owns the candidate copy and causal controls; tools/ owns all copied
+helpers, monitor, driver, recorder/checker and controls; protocol.md and
+setup-recipe.json freeze the actual contract; feasibility/, checkbox/, row/
+and (only if admitted) repaired-run/ separate phase outputs. Declare each
+phase's setup, measurement and cleanup subdirectories before freeze. Shared
+results are instrument-result.json, controls-result.json,
+comparison-result.json and conditional-admission.json; readiness and manifest
+roots name exact files and digests, never mutable "latest" aliases.
+
+The final report is docs/research/custom-native-permission-row-execution.md.
+It cites docs/specs/vscode-native-editor-transaction.md as acceptance authority.
+No output path named here is an instruction to create an empty artifact now.
+
+### One global allowance, across all successors
+
+| Slot/resource | Bound |
+| --- | --- |
+| Feasibility | One guest slot; one checkbox cycle then one row cycle |
+| Primary | Two guest slots, checkbox first then row, one measurement each |
+| Conditional repaired | At most one slot, reserved only after its checked gate |
+| Setup per reserved guest | 20 minutes from clone start; at most three Modaliser starts, including automatic starts; one Code main-process start |
+| Active feasibility | 600 seconds, four 15-second windows |
+| Active primary | 900 seconds per arm, including two full 180-second windows |
+| Active repaired | 1,200 seconds, one selected sequence including input/image |
+| Source-state wait | 15 seconds, approximately 200 ms snapshots |
+| Settings semantic step | 15 seconds, one mutation; inherited checkbox postcondition cap two seconds/100 reads |
+| Settings discovery | At most 1,200 nodes and depth 24; truncated traversal cannot establish absence |
+| Witness/UI streams | Due every second; each stream serialized with all fixture commands; UI completed-observation gaps at most five seconds with start/end coverage |
+| Diagnostic | Immediately before/after stimuli and due every five seconds |
+| Lifecycle | Native activation/window/process events and 100 ms frontmost samples |
+| Cleanup | Separate 120 seconds, after sealed measurement |
+
+Reservation is an immutable receipt created when that slot's guest preparation
+starts, before further setup. Driver admission creates the separate consumed-
+measurement receipt after its phase readiness passes. A setup failure,
+interrupted preparation, partial cycle, timeout or incomplete dwell spends the
+reserved slot; no retry follows under a new name or child key. The recorder
+checks all fixed slot receipts across phases. These are experiment provenance,
+not a runtime recovery mechanism. No mutable phase/status file belongs in .grove/.
+
+Setup and measurement use one fresh owned explicitly pinned TestAnyware guest
+per reserved slot. Read using-testanyware before operating it. No native GUI
+testing, permissions, application restart or installation on the host. No new
+Input Monitoring consent, production integration, runtime recovery or numeric
+policy change. Cleanup cannot fill a measurement gap. A deadline stops new work
+and leaves entered AX/native/peer work owned until actual return; VM stop after
+120 seconds of unfinished drain is teardown, never a return receipt.
+
+### Common startup recipe and every admitted launch branch
+
+k192 materializes and checks this sequence against the exact copied bootstrap,
+then freezes it before any guest. k193 binds its successful observed sequence;
+each primary and repaired setup must match that sequence and launch branch.
+A new OS/golden/architecture cohort needs reconciliation before allocation.
+
+1. Identify the golden image by immutable identity, actual OS build/architecture
+   and display, retained Code 1.137.0 archive, app resources, companion, fixtures,
+   profile and complete runtime sys. Install the final candidate once while
+   stopped; sign once and verify it. Do not install/run an inherited intermediate
+   candidate or repeat the old history recipe.
+2. Prepare the helper/monitor, terminal/image/text fixtures, static settings and
+   command/output boundary while applications are stopped. Authenticate Settings
+   during setup if needed. Start lifecycle recording before the first Modaliser
+   or Code launch. Validate monitor launch/exit recording with a separately
+   identified harmless control process; it is not an extra candidate/Code start.
+3. Issue one explicit Modaliser launch. If Accessibility is missing, complete its
+   ordinary onboarding grant once and await that process's exit and automatic
+   relaunch. The inherited ensurePermissionsFunction runs the pollable gate
+   before Screen Recording; PermissionOnboardingWindow refreshStatuses invokes
+   performRelaunch after all pollable grants. No simultaneous manual restart.
+4. In the resulting process, grant Screen Recording if requested and accept its
+   one Quit & Reopen during setup. Await the resulting exit and replacement.
+   If it is already granted, do not toggle it. No discretionary final restart.
+5. Launch Code once with the prepared fixture/profile. Finish Settings/background
+   pane setup and record one known departure/return monitor control outside any
+   protected interval. Establish fresh terminal input and the exact Code window.
+   Create the empty terminal output file and await probe readiness before capture.
+   Acquire origin before the diagnostic and require a granted remote read.
+6. Await and record every explicit, automatic and detached launcher's completion,
+   all process start/exit outcomes and a stable sole candidate/Code main process.
+   Finish all uploads, runtime-sys collection, compiled/deployed comparisons and
+   freezes. An earlier diagnostic/fixture error is a failed setup. Admit only
+   with the correct completed readiness receipt; a detached launch or ongoing
+   freeze cannot establish readiness.
+
+| Initial missing grants | Admitted process-start sequence | Modaliser total |
+| --- | --- | --- |
+| Neither | Explicit start | 1 |
+| Accessibility only | Explicit start -> one onboarding relaunch | 2 |
+| Screen Recording only | Explicit start -> one OS Quit & Reopen | 2 |
+| Both | Explicit start -> onboarding relaunch -> OS Quit & Reopen | 3 |
+
+This is a source-grounded bounded recipe, not a native claim that the sequence
+will work. k192 must confirm the copied candidate/bootstrap preserves those
+paths and account for any additional automatic start before allocation. If it
+cannot, record setup infeasibility without increasing the cap. At runtime an
+unexpected launch, duplicate process, missing completion, extra onboarding cycle
+or need for a repair restart fails that slot. Source branches do not replace
+lifecycle receipts. Common setup differences invalidate matching; operation-
+specific confirmation/picker/Later branches match each operation's own preflight.
+
+### Immutable admission and evidence
+
+The rejected reference hash is
+a813743c621a8485b1151e4e9836b117c019810a554100c5c40cf51b08adb615;
+the original repaired reference is
+02de70cc65c0b4c3bbd702b99cafd1030adb7de6f659c2eb62bdf3e8cc620754.
+Verify availability or rebuild separate copies with original-to-new mappings.
+k191's instrumented repaired binary has its own hash. Before any guest starts,
+all source/build/control identities are checked; before driver admission,
+deployed identities and completed guest freezes are additionally checked.
+Preserve the recorded signature-tail exclusion and two signing-size field
+normalizations; never broaden them to hide a mismatch.
+
+Preflight readiness binds completed controls, setup/terminal/origin/launcher/
+freeze receipts and exact protocol/helper/subject digests. Measurement readiness
+also binds the successful frozen preflight, matched setup and semantic/prompt
+branch, plus the exact identified arm. The conditional receipt additionally
+binds the checked pair and selection. No self-referential manifest or unawaited
+freeze; a phase result is an input only to later phases.
+
+Archive each full snapshot once with independent compressed/decoded lengths and
+digests. Aggregates contain references, one writer owns each output, both bounded
+streams need agreeing overlapping exports and continuous sequence coverage.
+Keep raw row/prompt/process/window observations, native trust/error/target/caller
+data and source/pending/held state. Preserve failures and actual call returns;
+neither UI state nor archive consistency supplies native qualification.
+
+### Conditional handoff, cut only after the gate opens
+
+k196 cuts exactly one design child only when both primary arms are complete,
+valid and matched and at least one final first window reproduces the fresh
+same-process AXFocusedWindow true/-25211/true diagnostic. Select checkbox if
+its first window reproduces, otherwise row. A second-window-only or prelude-only
+reproduction or an incomplete partner keeps the slot unreserved. Inherent
+prompt differences across operations are allowed only as bound by preflight.
+
+The new body's exact frozen identities must carry these obligations:
+
+- One fresh guest, the same frozen common setup and selected stimulus, the
+  instrumented repaired candidate's checked identity, the same readiness
+  dependencies and global reservation/launch/setup caps.
+- The full unchanged ready/repeated-loss and held-read preludes, then held
+  publication/return through two 180-second windows; at most 1,200 active seconds.
+  No new listing during either window or second treatment cycle.
+- Actual off-main remote AXRole true/-25211/true, complete unchanged strict
+  witness and the separate causal before/after denial-delivery transition.
+  Earlier false-trust/departure revocation cannot supply coupled revocation.
+  Worker occupation, current revision and canonical cleanup must lead to the
+  linked actual tap enable/readback; record the native-enter limitation.
+- Granted q/Down/x/Up before the final stimulus; settled-denied input once within
+  window 1 only after actual denial/capture suspension; restored input once in
+  window 2 only after linked usable/cleanup/enable. Use 120 ms holds and 700 ms
+  spacing, retain actual trusted down/up and exact fresh terminal bytes 71,
+  1b5b42, 78, 1b5b41. Unreached settled predicates remain unqualified.
+- After old-row/publication refusal and actual source drain, fresh explicit
+  listing/selection in the same processes, freshly verified terminal input,
+  actual painted image row/label, and one trusted Space scroll with unchanged
+  zoom and no new terminal bytes. A blank frame consumes the attempt.
+- Full provenance, after-freezes and separate restoration/actual drain/stop
+  receipts, including failure; an unqualified cap cuts no equivalent successor.
+  k197 owns final analysis against every original native acceptance-map row.
+
+At any infeasible/exhausted bound, k197 preserves the exact remaining evidence
+and presents the scope decision with criterion and experimental status retained.
+k177, k170, k156, k151 and k25 keep their original obligations. No qualified
+handoff or ancestor closure follows merely from completing these planned leaves.
