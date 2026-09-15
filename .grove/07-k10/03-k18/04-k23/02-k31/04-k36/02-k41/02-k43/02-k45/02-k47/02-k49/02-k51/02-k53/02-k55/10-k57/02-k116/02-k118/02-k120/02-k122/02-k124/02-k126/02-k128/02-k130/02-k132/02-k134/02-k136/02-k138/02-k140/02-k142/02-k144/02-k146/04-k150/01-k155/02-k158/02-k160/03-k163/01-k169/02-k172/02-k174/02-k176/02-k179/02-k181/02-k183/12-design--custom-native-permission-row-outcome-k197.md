@@ -11,6 +11,13 @@ including admission refusals and any lazily cut repaired leaf under k194.
 docs/specs/native-permission-row-entry.md is the execution contract to archive;
 docs/specs/vscode-native-editor-transaction.md remains acceptance authority.
 
+k248's helper-prerequisite/PREREQUISITE.md under
+docs/research/custom-permission-row-evidence/tools records the concrete missing
+checked launcher and fixes its task ordering: k218 precedes environment k249.
+Its inert callback diagnostics establish no whole-launcher or native result.
+Reconcile the eventual repair/full environment evidence; do not count the
+diagnostic as a reserved slot, terminal no-go or impossible native protocol.
+
 ## Done when
 1. Run the retained offline checker with completed before/after checker hashes
    and command receipts. Compare per-path inputs, raw archive references,

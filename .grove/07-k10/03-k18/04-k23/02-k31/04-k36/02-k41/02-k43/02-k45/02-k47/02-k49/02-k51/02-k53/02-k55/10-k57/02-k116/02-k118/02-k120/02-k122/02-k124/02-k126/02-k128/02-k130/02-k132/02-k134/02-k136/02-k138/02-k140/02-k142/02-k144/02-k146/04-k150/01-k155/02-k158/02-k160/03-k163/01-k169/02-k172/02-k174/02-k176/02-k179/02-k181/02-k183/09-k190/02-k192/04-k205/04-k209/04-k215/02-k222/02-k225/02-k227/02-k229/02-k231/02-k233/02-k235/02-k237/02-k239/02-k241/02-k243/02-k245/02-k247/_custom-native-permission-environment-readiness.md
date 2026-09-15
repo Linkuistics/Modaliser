@@ -1,4 +1,4 @@
-# custom-native-permission-environment-readiness-k247
+# custom-native-permission-environment-readiness-k247 — brief
 
 ## Goal
 Deliver the complete preparation/readiness environment consumer using actual
@@ -39,3 +39,40 @@ Retain every k245 condition too. Prepared static resources close no environment
 ancestor. Bind later row helper/monitor artifacts rather than silently selecting
 the old history permission helper. Actual runtime-sys generation rules, inputs,
 completed guest freezes and all remaining two-stage consuming checks are required.
+
+## Decisions (running log)
+
+- Adopt the two-stage environment contract and preserve all frozen predecessor
+  bytes. The k246 recipe tests pass; its exact retained replay is running.
+  Tier 2 graph generation 2026-09-15T18:50:30Z reports matching metadata for
+  inspected helper/preparation sources, but structural search returns no
+  functions. Direct source reads supply the evidence.
+- The existing k218 repair is scheduled after the environment that needs its
+  output. k213 explicitly requires its complete-ancestry controller in the
+  adapted launcher; the retained launcher still imports the original controller.
+  Its capture callback also references native-local variables, and its final
+  evidenceComplete flag never changes. Reproduce these bounded defects offline,
+  then move the existing repair ahead of the remaining consumer. Do not prepare
+  an obsolete helper, duplicate k218, or reinterpret this as native infeasibility.
+- Decompose at the concrete prerequisite: first deliver runnable source-exact
+  capture diagnostics and correct task ordering; then run existing k218; then
+  resume complete environment consumption. Keep all original conditions here.
+  The diagnostic uses inert capture only and cannot establish GUI behavior.
+
+## Prerequisite ordering
+
+k248 retains source-exact inert diagnostics in tools/helper-prerequisite beneath
+docs/research/custom-permission-row-evidence. The pre-existing k218 repair is
+moved here, ahead of k249's complete environment consumer, with its original key
+and contract. k218 still hands its checked launcher to k217 as well as k249.
+No new repair is invented and no criterion is retired by this ordering change.
+The original helper imports the old controller; the complete consumer must use
+the repaired launcher and k213's complete-ancestry controller. k220's monitor
+remains a separate required subject. k249 retains every original Done when
+condition above and the two-stage environment boundary. No ancestor closes.
+
+k248's exact k246 replay passed all 15 named outcomes and its predecessor chain;
+its diagnostic replay passed 12 named observations. See the diagnostic's retained
+result and reproduction command. The source-exact fragment is not a deployable
+launcher: k218 must still exercise its real copied launcher with inert executable
+seams, then k249 must consume that actual resource with the complete environment.

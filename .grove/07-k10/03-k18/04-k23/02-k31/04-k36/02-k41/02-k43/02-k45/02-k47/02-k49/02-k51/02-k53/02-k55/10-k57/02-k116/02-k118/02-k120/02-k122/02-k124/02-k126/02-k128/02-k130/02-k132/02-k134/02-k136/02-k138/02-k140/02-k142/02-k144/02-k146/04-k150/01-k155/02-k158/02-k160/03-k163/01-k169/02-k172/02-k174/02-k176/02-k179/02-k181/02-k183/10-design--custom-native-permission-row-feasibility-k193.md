@@ -9,6 +9,14 @@ Consume k190's checked frozen instrument and setup recipe. Follow the parent
 Row execution charter and the complete reviewed protocol. Load using-testanyware
 before GUI operations and own/pin a fresh guest; no predecessor VM is reused.
 
+k248 identified a concrete missing preparation subject: the checked adapted
+guest launcher is still owned by k218, now ordered ahead of the complete
+environment consumer k249. See tools/helper-prerequisite/PREREQUISITE.md under
+docs/research/custom-permission-row-evidence. Frozen helper.mjs has reproduced
+capture-scope/completion-flag defects and imports the old controller. Require
+the actual repaired output and full environment checks; this diagnostic is
+not a sealed native no-go, reservation or proof of impossible capped setup.
+
 ## Done when
 1. On every entry check the fixed feasibility reservation, including this same
    leaf key after interruption. If present, apply the charter's re-entry rule:

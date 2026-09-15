@@ -1,0 +1,532 @@
+{
+  "before": {
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-prerequisite/diagnose.mjs": "ecce76013818ba7b295e61efd8364fcde95825e79e52e02eb50b1f530f4703cc",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper.mjs": "ff51d7177f68c1f41dbd0ae9e2fc9815fb4dbe1e898f55aba1b21f76bffc5808",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-prerequisite/PREREQUISITE.md": "7afcd20828ec5bc8f6692b8051550d60ea51351de2d4e45a206b9f1d66c0ee43",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/settings-helper.mjs": "2a8afd27d7d227b5c66d86af1e8ed99a63b55b97130fe67c6559fb23bc959bea",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/settings-helper.mjs": "7ab848a516813caaf23fb6bbcca3879952211f12b8a49601dc4205c3fe207c31",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/COMPOSITION.md": "2d2a1ec78540d1627a1d62bc0d3566afd230daa015caaaaddc645880120a6a57",
+    "/opt/homebrew/Cellar/node/26.8.2/bin/node": "902b6a6984d5d825829ea9064ab73b734548df37bc0683990dca31c8dc2a9253"
+  },
+  "after": {
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-prerequisite/diagnose.mjs": "ecce76013818ba7b295e61efd8364fcde95825e79e52e02eb50b1f530f4703cc",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper.mjs": "ff51d7177f68c1f41dbd0ae9e2fc9815fb4dbe1e898f55aba1b21f76bffc5808",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-prerequisite/PREREQUISITE.md": "7afcd20828ec5bc8f6692b8051550d60ea51351de2d4e45a206b9f1d66c0ee43",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/settings-helper.mjs": "2a8afd27d7d227b5c66d86af1e8ed99a63b55b97130fe67c6559fb23bc959bea",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/settings-helper.mjs": "7ab848a516813caaf23fb6bbcca3879952211f12b8a49601dc4205c3fe207c31",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/COMPOSITION.md": "2d2a1ec78540d1627a1d62bc0d3566afd230daa015caaaaddc645880120a6a57",
+    "/opt/homebrew/Cellar/node/26.8.2/bin/node": "902b6a6984d5d825829ea9064ab73b734548df37bc0683990dca31c8dc2a9253"
+  },
+  "result": {
+    "cases": [
+      {
+        "name": "original direct capture status 0",
+        "observed": {
+          "returned": null,
+          "error": {
+            "name": "ReferenceError",
+            "message": "operation is not defined"
+          },
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 0,
+              "stderr": ""
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "original controller suppresses scope error at status 0",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 0,
+              "stderr": ""
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "operation is not defined",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "composed controller suppresses scope error at status 0",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 0,
+              "stderr": ""
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "operation is not defined",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "original direct capture status 1",
+        "observed": {
+          "returned": null,
+          "error": {
+            "name": "ReferenceError",
+            "message": "operation is not defined"
+          },
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 1,
+              "stderr": "synthetic capture failure"
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "original controller suppresses scope error at status 1",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 1,
+              "stderr": "synthetic capture failure"
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "operation is not defined",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "composed controller suppresses scope error at status 1",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 1,
+              "stderr": "synthetic capture failure"
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "operation is not defined",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "original direct capture status null",
+        "observed": {
+          "returned": null,
+          "error": {
+            "name": "ReferenceError",
+            "message": "operation is not defined"
+          },
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": null,
+              "stderr": "synthetic capture failure"
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "original controller suppresses scope error at status null",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": null,
+              "stderr": "synthetic capture failure"
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "operation is not defined",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "composed controller suppresses scope error at status null",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": null,
+              "stderr": "synthetic capture failure"
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "operation is not defined",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "removing stray classifier distinguishes successful capture",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 0,
+              "stderr": ""
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "scope correction alone leaves failed capture completion true",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": true,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 1,
+              "stderr": "synthetic capture failure"
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "screen capture failed",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "marking capture failure distinguishes outer completion state",
+        "observed": {
+          "returned": null,
+          "error": null,
+          "state": {
+            "evidenceComplete": false,
+            "nativeCalls": []
+          },
+          "journal": [
+            {
+              "phase": "capture-enter",
+              "name": "screen-1.png",
+              "time": 1
+            },
+            {
+              "phase": "capture-return",
+              "name": "screen-1.png",
+              "time": 1,
+              "status": 1,
+              "stderr": "synthetic capture failure"
+            },
+            {
+              "phase": "capture-failed",
+              "time": 1,
+              "error": "screen capture failed",
+              "evidenceComplete": false
+            }
+          ],
+          "commands": [
+            {
+              "executable": "/usr/sbin/screencapture",
+              "args": [
+                "-x",
+                "/synthetic-output/screen-1.png"
+              ],
+              "options": {
+                "encoding": "utf8"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "callbackSha256": "046dec46450d1948d7c05743b251ae91a34d568951edab445b8f9de124f3dd76",
+    "originalControllerBinding": "./settings-helper.mjs",
+    "completeEnvironment": false,
+    "wholeLauncherExercised": false,
+    "nativeAdmission": false,
+    "nativeQualification": false,
+    "guestSlotsReserved": 0
+  }
+}
