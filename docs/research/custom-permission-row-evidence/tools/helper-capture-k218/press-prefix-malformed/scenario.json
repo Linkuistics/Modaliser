@@ -1,0 +1,13 @@
+{
+  "identity": {
+    "path": "/Applications/Modaliser.app",
+    "bundleID": "test.modaliser",
+    "requirement": "test requirement",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "mode": "off",
+  "prefix": "malformed",
+  "expectedActions": [
+    "Modaliser_Toggle"
+  ]
+}

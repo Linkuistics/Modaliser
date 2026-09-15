@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+    "--import",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-capture/preload.mjs",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-capture/helper.mjs",
+    "remove",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-capture-k218/prefix-malformed/config.json",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-capture-k218/prefix-malformed/output"
+  ],
+  "status": 1,
+  "signal": null,
+  "stdout": "",
+  "stderr": "{\"completed\":false,\"error\":\"native operation failed; preserve 5.stderr; no retry\",\"nativeCalls\":[{\"sequence\":5,\"operation\":\"select\",\"classification\":\"indeterminate-prefix\"}],\"evidenceComplete\":false,\"nativeAdmission\":false,\"nativeQualification\":false}\n"
+}

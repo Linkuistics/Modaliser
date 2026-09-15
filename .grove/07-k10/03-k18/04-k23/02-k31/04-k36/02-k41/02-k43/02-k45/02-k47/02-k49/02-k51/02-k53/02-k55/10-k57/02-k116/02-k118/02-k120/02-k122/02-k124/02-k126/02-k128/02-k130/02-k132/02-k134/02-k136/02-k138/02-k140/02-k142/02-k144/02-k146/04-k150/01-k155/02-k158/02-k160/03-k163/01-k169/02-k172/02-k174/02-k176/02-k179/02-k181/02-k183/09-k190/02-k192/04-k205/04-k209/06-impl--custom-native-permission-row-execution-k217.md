@@ -23,3 +23,15 @@ verify all helper/monitor builds and transitive input closure. Audit k192 items
 1–9 item by item rather than inferring completeness from children. Any concrete
 instrument/subject/capped setup limit closes k193/k197 admission without a
 compensating attempt. No guest; synthetic success is never native acceptance.
+
+## k218 checked launcher handoff
+
+Consume docs/research/custom-permission-row-evidence/tools/helper-capture/helper.mjs
+with its unchanged imports ../composition/settings-helper.mjs and
+../native-receipt.mjs. CAPTURE.md beside it documents the exact whole-launcher
+replay against tools/helper-capture-k218/result.json and the separate k213
+revalidation. Do not substitute old helper.mjs or callback-only diagnostics.
+A completed semantic sequence may still report evidenceComplete:false; consume
+that field independently of completed/exit status. These inert controls establish
+no PNG/content/permission acceptance, environment closure, guest or admission.
+All original native/runtime and complete-consumer requirements remain.

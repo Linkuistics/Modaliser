@@ -1,0 +1,26 @@
+{
+  "mode": "add",
+  "config": {
+    "identity": {
+      "path": "/Applications/Modaliser.app",
+      "bundleID": "test.modaliser",
+      "requirement": "test requirement",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "nativeExecutable": "/inert/SettingsAX",
+    "codePID": 7,
+    "settingsPID": 8,
+    "binding": {
+      "rowRole": "AXRow",
+      "parentRoles": [
+        "AXGroup",
+        "AXScrollArea"
+      ],
+      "confirmation": false,
+      "later": true,
+      "pickerTitle": "Choose",
+      "confirmationTitle": "Remove",
+      "laterTitle": "Later"
+    }
+  }
+}

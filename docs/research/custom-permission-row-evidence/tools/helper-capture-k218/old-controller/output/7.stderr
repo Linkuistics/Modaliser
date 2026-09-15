@@ -1,0 +1,41 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: complete ancestry reaches AXWindow
++ actual - expected
+... Skipped lines
+
+  [
+    {
+      key: '0.1.0',
+      role: 'AXGroup'
+    },
+...
+    },
+-   {
+-     key: '0',
+-     role: 'AXWindow'
+-   }
+  ]
+
+    at file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/helper-capture/inert-process.mjs:52:14
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [
+    { key: '0.1.0', role: 'AXGroup' },
+    { key: '0.1', role: 'AXSheet' }
+  ],
+  expected: [
+    { key: '0.1.0', role: 'AXGroup' },
+    { key: '0.1', role: 'AXSheet' },
+    { key: '0', role: 'AXWindow' }
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.8.2

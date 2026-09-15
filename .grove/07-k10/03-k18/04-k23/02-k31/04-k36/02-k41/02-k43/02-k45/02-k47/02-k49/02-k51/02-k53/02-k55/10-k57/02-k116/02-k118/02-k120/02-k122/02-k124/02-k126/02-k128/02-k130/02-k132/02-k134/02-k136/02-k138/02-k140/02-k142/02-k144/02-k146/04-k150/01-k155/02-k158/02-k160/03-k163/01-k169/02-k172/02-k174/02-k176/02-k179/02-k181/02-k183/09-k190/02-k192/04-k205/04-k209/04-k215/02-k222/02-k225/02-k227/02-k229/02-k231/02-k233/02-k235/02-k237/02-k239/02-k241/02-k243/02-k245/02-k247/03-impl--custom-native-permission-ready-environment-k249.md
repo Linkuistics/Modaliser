@@ -41,3 +41,15 @@ k223 owns startup-recipe wiring. update.mode is absent from the static profile,
 not disabled. runtime.mjs is a fixture script, not runtime-sys. Offline prepared
 metadata is not guest deployment metadata. Predecessor false flags and the
 repairable launcher defect establish no native infeasibility.
+
+## k218 checked launcher handoff
+
+Consume docs/research/custom-permission-row-evidence/tools/helper-capture/helper.mjs
+with its unchanged imports ../composition/settings-helper.mjs and
+../native-receipt.mjs. CAPTURE.md beside it documents the exact whole-launcher
+replay against tools/helper-capture-k218/result.json and the separate k213
+revalidation. Do not substitute old helper.mjs or callback-only diagnostics.
+A completed semantic sequence may still report evidenceComplete:false; consume
+that field independently of completed/exit status. These inert controls establish
+no PNG/content/permission acceptance, environment closure, guest or admission.
+All original native/runtime and complete-consumer requirements remain.

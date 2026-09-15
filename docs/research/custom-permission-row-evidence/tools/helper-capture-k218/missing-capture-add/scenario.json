@@ -1,0 +1,20 @@
+{
+  "identity": {
+    "path": "/Applications/Modaliser.app",
+    "bundleID": "test.modaliser",
+    "requirement": "test requirement",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "mode": "add",
+  "confirmation": false,
+  "later": true,
+  "capture": "failure",
+  "expectedActions": [
+    "Add",
+    "file:///Applications",
+    "file:///Applications/Modaliser.app",
+    "Open",
+    "Modaliser_Toggle",
+    "Later"
+  ]
+}
