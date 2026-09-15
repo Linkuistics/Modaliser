@@ -805,6 +805,67 @@ native window corresponding to a current companion activation. Visibility alone
 grants no permission to focus an editor, and a stale marker cannot name a new
 invocation.
 
+**Native source** (native editor handoff) — the live acquisition and observation
+of a saved peer's native window, with readiness and subscriptions owned for that
+source lifetime. _Avoid_: treating retained subscriptions as permission to admit
+another editor action after source authority is revoked.
+
+**Native origin** (native editor handoff) — the acquired association with the
+originating app/window used by a native observation. _Avoid_: an arbitrary
+frontmost process or a displayed window title as an equivalent origin.
+
+**Readiness publication** (native editor handoff) — the source's queued attempt
+to make its acquired binding available for row admission. _Avoid_: equating a
+queued publication with published readiness or current authority.
+
+**Held source read** (permission experiment) — a fixture pause after an actual
+source AX read has returned. _Avoid_: calling it an AX call held inside macOS.
+
+**Held source publication** (permission experiment) — a fixture pause of the
+exact queued **Readiness publication**. _Avoid_: treating release of that pause
+as permission to publish a source that has since lost authority.
+
+**Held source return** (permission experiment) — a fixture pause before the
+source wrapper's actual return and subscription drain. _Avoid_: equating a
+cancelled source or expired wait with a completed return.
+
+**Occupied permission worker** — the single permission-observation slot owned
+from queued reservation through read completion and synchronous loss delivery.
+_Avoid_: treating reservation as native entry, or a deadline as release of the
+slot.
+
+**Permission loss revision** — the generation against which a permission worker's
+result is checked for current recovery authority. _Avoid_: admitting a stale
+usable result merely because its native read succeeded.
+
+**Canonical tap cleanup** — the input-state cleanup acknowledged in event-tap
+order before capture may resume under a current usable permission verdict.
+_Avoid_: treating an on checkbox or a successful read alone as completed recovery.
+
+**Protected interval** (permission experiment) — the interval from a case's
+acquired-state receipt through its stimuli and observations during which Code's
+foreground window and both app process identities must remain unchanged.
+_Avoid_: repairing an observed departure by activating Code again.
+
+**Permission observation window** — a timed, sampled UI-state interval: an
+absence window has no matching Accessibility row, an off window has that row
+disabled, and an on window has it enabled. _Avoid_: calling absence or off a
+denied-access window, or on a recovered-access window, without native evidence.
+
+**Permission witness ring** — the bounded diagnostic sequence joining native
+verdict, worker, revision, cleanup and tap records in the experimental candidate.
+_Avoid_: treating a snapshot containing old rows as a fresh observation or an
+incomplete export as a continuous witness.
+
+**Denial-delivery record** — the proposed non-authoritative causal record joining
+one permission observation to its own before/after source-authority transition
+and synchronous delivery return. _Avoid_: substituting nearby timestamps or an
+earlier loss for that causal join.
+
+Permission example: “The row is absent; did that qualifying denial revoke the
+source?” “The denial-delivery record must show its own transition; a later
+disagreement after earlier loss is native entry evidence, not coupled revocation.”
+
 **Workspace** (VSCode) — the folder a VSCode window is rooted at, as a real
 absolute **path**. The counterpart to **Project**, which is the same folder's
 *name*: a project is what a window is called, a workspace is where it is. Only

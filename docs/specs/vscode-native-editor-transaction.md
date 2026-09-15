@@ -399,8 +399,19 @@ processes against a checkbox-only control. The
 [row-entry protocol](native-permission-row-entry.md) defines the exact operations,
 bounded feasibility preflight, source states, immutable startup, comparison
 windows and conditional repaired acceptance. Background row replacement remains
-unproved; no measured arm may start without a successful preflight. The k185
-budget and every acceptance condition remain unchanged.
+unproved; no measured arm may start without a successful preflight, including
+the serialized sampling-load check. Conditional admission requires both complete
+matched primary arms and a first-window final-case reproduction. A
+second-window-only reproduction leaves the conditional slot unreserved for a
+human decision about a new sequence: prior loss may have removed the authority
+whose revocation must be caused by the qualifying read. Prelude-only reproduction
+or an incomplete partner likewise does not open that slot under this deliberate
+experimental limit. Common setup matches across guests; operation-specific
+prompts match each operation's successful preflight branch. The protocol's
+execution details will retire into retained research evidence when the bounded
+work ends; this contract remains the durable acceptance authority. The k185
+budget, row experiment's guest allowance and every acceptance condition remain
+unchanged.
 The trial native observation/recovery mechanism remains unqualified for
 the demonstrated disagreement; unknown errors and self/missing targets cannot
 qualify recovery. The final painted retry also does not establish reliable

@@ -124,6 +124,14 @@ and rebuild a new subject if necessary without replacing predecessor receipts.
   and finite execution. Any review integration precedes that planning leaf.
   The experiment's one feasibility, two primary and at most one conditional
   repaired guest allowance is global across successors; failures consume slots.
+  k189 reconciles the protocol before k188: preflight must sustain the measured
+  sampling load, and conditional admission requires a complete matched pair and
+  first-window final-case reproduction. Second-window-only or prelude-only
+  reproduction and an incomplete partner preserve useful evidence but leave
+  the conditional slot unreserved pending a human decision. Prompt branches
+  match each operation's own preflight; common setup still matches across guests.
+  k188 must enumerate the new setup recipe within the retained three-start cap
+  and plan the execution-specific spec's retirement into frozen research evidence.
   The current node and original ancestors retain unresolved qualification;
   no final candidate passes to k177 yet, and the k185 budget remains exhausted.
 

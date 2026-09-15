@@ -33,8 +33,10 @@ prelude and one held queued-publication case. Only that final case differs:
 | Checkbox control | One enabled Modaliser row | Switch the existing row off | 180 seconds off | Switch the same row on | 180 seconds on |
 | Row treatment | One enabled Modaliser row | Remove that row from Settings | 180 seconds absent | Add the same installed app and enable its new row | 180 seconds on |
 
-Observe both windows because re-addition may be the relevant event. An absent
-row, an off switch, a successful Settings action and actual denied AX access are
+Observe both windows because re-addition may be the relevant event. A
+second-window-only reproduction is useful entry evidence but does not open the
+conditional repaired arm under this fixed sequence; see the outcome rules below.
+An absent row, an off switch, a successful Settings action and actual denied AX access are
 four different facts. A window starts only after the stated UI postcondition
 is observed; also retain the action entry/return and all intervening native
 samples. Do not rename an absence window a denied window without native evidence.
@@ -43,7 +45,10 @@ Use one fresh guest per primary arm, checkbox first. Match the golden image,
 OS build/architecture/display, Code version, app resources, signing procedure,
 companion, fixture, static profile, helper, setup action sequence and sampling.
 This is a finite discriminator with one observation per arm, not a statistical
-estimate. Elapsed times and prompt differences are retained treatment details.
+estimate. Elapsed times and the declared operation-specific prompt differences
+are retained treatment details. Common setup must match across guests; each
+measured operation must match its own successful preflight branch, as defined
+below.
 
 The compiled reference identities are:
 
@@ -79,6 +84,19 @@ after. This supports the checkbox mechanism only. Its two-second/100-read
 postcondition guard and bounded tree search are experiment settings, not AX-call
 deadlines; copy it before extending it.
 
+The nearest row-replacement evidence is the foreground setup in the
+[history comparison](../research/custom-native-permission-entry-history.md)
+and its [common setup recipe](../research/custom-permission-entry-history-evidence/comparison.json).
+The retained [pane snapshot](../research/custom-permission-entry-history-evidence/procedure/actions.jsonl)
+(08:30:33.304Z, journal line 384) exposes Add and Remove as `AXButton` elements
+with `AXPress`, labels and no recorded identifier, under the pane's scroll-area
+group. Remove is disabled in that snapshot. The foreground flow establishes
+row removal/re-addition on that cohort; it does not establish background row
+selection, enabling Remove, the picker's AX selection, removal confirmation or
+unchanged Code focus. Bind controls by their observed role, label and parent
+relationship where no identifier is exposed, and verify enabled state before
+pressing.
+
 For row replacement, the prospective helper must perform this exact sequence:
 
 1. Re-discover the Accessibility pane and the unique row enclosing the validated
@@ -101,8 +119,9 @@ For row replacement, the prospective helper must perform this exact sequence:
    identity. Never infer the new permission from an old AX element.
 
 The preflight binds these semantic operations to the actual exposed control
-roles, identifiers and parent relationships. Their existence and focus behavior
-are unknown until observed; hard-coded coordinates and guessed AX actions do
+roles, labels, available identifiers and parent relationships. The retained
+buttons guide discovery; the complete background sequence and its focus behavior
+remain unproved. Hard-coded coordinates and guessed AX actions do
 not complete this binding. Apple's [Accessibility permission guide](https://support.apple.com/guide/mac-help/allow-accessibility-apps-to-access-your-mac-mh43185/mac)
 documents the Add/select/Open flow, but promises neither background execution
 nor continued native access for a running app.
@@ -117,6 +136,14 @@ duplicate row or unexpected automatic row reappearance ends that attempt.
 Capture the prompt before cleanup. Cancel/Later in cleanup cannot turn failure
 into a completed operation. Direct TCC database edits, `tccutil reset`, signing
 changes and reinstalling the app are different stimuli and cannot substitute.
+
+The successful preflight records a branch for each operation: the checkbox
+cycle and the row cycle separately. A removal confirmation, file picker and
+one postponed restart advisory are permitted only where that operation's
+preflight actually observed and completed them. Their inherent differences
+across the two operations are not setup mismatches. A changed prompt branch
+within the same operation, or any undeclared prompt, fails that attempt;
+permission to handle a prompt in one operation does not permit it in the other.
 
 ## Feasibility and startup admission
 
@@ -151,6 +178,15 @@ instrument or search indefinitely for a workable UI sequence.
 - The terminal artifact exists, its ready handshake and fresh input control
   pass, the diagnostic has an acquired origin, all launchers have completion
   receipts, and snapshots, archives and raw witness export work without gaps.
+- All four 15-second windows run the measured arm's serialized command schedule:
+  witness export and Settings observation due every second, diagnostics due
+  every five seconds and the same archive/monitor work. Retain per-stream due,
+  start, completion and archive times, per-command cost and missed ticks. Each
+  stream must sustain its declared cadence without overlap or catch-up bursts;
+  completed Settings observations, including start/end coverage, must have no
+  gap over five seconds, and witness exports must provide continuous coverage.
+  A cadence failure is a failed go condition even if ring overlap salvages the
+  witness. Do not tune the schedule inside preflight or a primary slot.
 
 The external monitor observes; it never changes the candidate's permission
 verdict, focus, source authority or capture. Validate it during setup with one
@@ -158,6 +194,13 @@ known departure/return and recorded launch/exit controls. Polling and native
 events are evidence with an explicit observation limit, not proof that macOS
 can never omit an event. Missing sequence, monitor failure or unaccounted process
 start fails feasibility rather than being read as no departure.
+
+This load check is necessary because the retained
+[clean comparison](../research/custom-native-permission-entry-control.md)
+measured complete sample costs up to 2.472688 seconds. A short successful
+preflight establishes feasibility for that observed load only; the longer
+measured windows must independently meet every coverage rule. It cannot
+guarantee later sampling latency.
 
 If any go condition fails, publish **infeasible under this protocol** and start
 neither primary arm. Preserve the partial observation, restore and stop the
@@ -189,9 +232,18 @@ both primary arms must match that result without editing the recipe or helper.
 Permit at most three Modaliser process starts per guest, counting automatic
 starts, one Code main-process start
 and 20 minutes from clone start to setup readiness. A recipe needing more is
-infeasible at this bound. Do not try extra repairs in a measurement slot. Retain
-the full setup action and process journals; unmatched branches, launch counts or
-inputs make the primary comparison inconclusive, even if both apps later work.
+infeasible at this bound. Three starts is a deliberate ceiling on setup churn,
+not a launch count established by the history experiment, whose automatic
+starts were incompletely observed. Before allocating the feasibility guest,
+the plan must enumerate every explicit and possible automatic start in the new
+common recipe and show each admitted branch fits the cap. The old history
+recipe's intermediate installations and repeated relaunches are not an approved
+startup recipe here. If no recipe fits, report setup infeasibility before
+allocation and return to a human decision without increasing the cap.
+Do not try extra repairs in a measurement slot. Retain the full setup action
+and process journals; unmatched common-setup branches, launch counts or inputs
+make the primary comparison inconclusive, even if both apps later work.
+Operation-specific prompt branches match as specified above.
 
 Before the first terminal capture, create the empty output artifact and await
 the terminal probe's ready handshake. Acquire a native origin before invoking
@@ -336,17 +388,38 @@ cannot become the final-case comparison result. Verify the raw return, target,
 calling process, timestamps and exact action association, not a console flag.
 
 Only after both primary arms finish valid, matched setup/entry/windows and their
-evidence checks pass may one conditional repaired arm start, and only if at
-least one final-case reproduction exists. Choose the row sequence when only row
-reproduces; choose checkbox when it reproduces, including when both do. The
-repaired arm uses its own fresh guest and the same frozen setup/stimulus recipe.
-It adds no second treatment cycle or retry to chase a missing native condition.
+evidence checks pass may one conditional repaired arm start. This deliberately
+couples conditional admission to a complete operation comparison and excludes
+prelude-only reproduction. The last slot tests the declared discriminator with
+a replayable matched baseline. The cost is that a complete, frozen reproducing
+arm with an incomplete partner, or a prelude-only reproduction, cannot open it.
+Those observations remain evidence; changing the route requires a human decision.
+This is an experimental limit, not an additional native acceptance criterion.
+
+There must also be at least one **first-window** final-case reproduction
+(off or absent). Select checkbox if its first window reproduces; otherwise
+select row if its first window reproduces. Report second-window observations
+separately without allowing them to change that selection. The repaired arm uses
+its own fresh guest and the same frozen setup/stimulus recipe. It adds no second
+treatment cycle, in-window listing or retry to chase a missing native condition.
+
+If reproduction occurs only in a second window, keep the conditional slot
+unreserved and return to a human decision before any preparation of that guest.
+In the repaired sequence, first-window false-trust loss can already have revoked
+source/pending authority. The held publication and return stay held in window 2,
+and no fresh listing may restore authority there. A later qualifying native
+read after that loss cannot demonstrate coupled revocation of then-live
+authority. Resolving that entry needs a separately designed sequence; preserving
+the criterion does not authorize one here. First-window reproduction also does
+not guarantee coupled revocation: the repaired causal witness must still reject
+any earlier loss as a substitute for the qualifying read's own transition.
 
 | Primary result | Meaning and next action |
 | --- | --- |
-| Row only | An observed difference under this protocol; run the one conditional row repaired arm |
-| Checkbox only | Checkbox demonstrates entry; run the one conditional checkbox repaired arm |
-| Both | Row replacement was not needed in these observations; use checkbox for the conditional arm |
+| Row only | An observed difference under this protocol; use row only if its first window reproduces and all conditional prerequisites pass |
+| Checkbox only | Checkbox demonstrates entry; use checkbox only if its first window reproduces and all conditional prerequisites pass |
+| Both | Row replacement was not needed in these observations; select checkbox if its first window reproduces, otherwise row if its first window reproduces |
+| Reproduction only in second windows (overrides the three rows above) | Preserve native entry evidence; leave the conditional slot unreserved and return to a human decision about a new sequence |
 | Neither, both complete | No entry within these declared windows; preserve criterion and stop at the cap |
 | Infeasible, unmatched, timeout, partial or incomplete evidence | Comparison inconclusive; retain individual observations; conditional gate stays closed |
 
@@ -471,6 +544,14 @@ candidate method/gate, stale/stop/unknown/self/missing, tap cleanup,
 Escape/replay and source-arbitration
 controls through their existing copied inert seams before measurement.
 
+The new protocol checker must also reject conditional admission based only on
+second-window or prelude reproduction, an incomplete partner arm, a failed
+preflight cadence check or a changed operation-specific prompt branch. Positive
+controls must admit an otherwise valid complete matched pair with first-window reproduction and
+the selected operation's own observed prompt branch; inherent cross-operation
+prompt differences alone must not reject that pair. These admission checks do
+not alter the strict native oracle.
+
 The checker must run from retained files without a guest and emit separate
 evidence-consistency, feasibility, comparison-completion, per-arm reproduction
 and native-qualification results with reasons and exact references. Invoke the
@@ -482,8 +563,10 @@ receipts and before/after checker hashes are part of its evidence.
 
 ## Complete native acceptance map
 
-Every row below must be addressed in the future repaired report. This design
-discharges none of the native conditions inherited through k183/k181/k179/k176.
+Every row below must be addressed in the future repaired report. This is an
+evidence crosswalk to the [native editor handoff contract](vscode-native-editor-transaction.md),
+not an independent acceptance contract. This design discharges none of the
+native conditions inherited through k183/k181/k179/k176.
 
 | Required condition | Future evidence that can satisfy it |
 | --- | --- |
@@ -511,3 +594,15 @@ k156 retains policy/acquisition limits, k151 final acceptance/review and k25
 versioned installation. Their ancestors remain live. Native results here must
 be reconciled against the original criteria before any handoff as qualified;
 browser/notebook, crash recovery and product-policy scope do not change.
+
+## Disposition after the bounded experiment
+
+The execution plan must name a research report and evidence directory for the
+frozen protocol, manifests, outcomes and exact remaining limits. Preserve the
+executed protocol there as an immutable input even when feasibility fails or
+the conditional gate stays closed. When the bounded work ends, reconcile any
+durable observation/acceptance conclusions into the transaction spec, then
+remove this execution-specific spec and reconcile every inbound link to the
+report or durable contract. The research report cites that contract instead of
+introducing a second acceptance authority. Native qualification and downstream
+owners remain unresolved wherever the evidence does not satisfy their criteria.
