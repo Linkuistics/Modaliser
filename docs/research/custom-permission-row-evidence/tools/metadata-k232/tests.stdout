@@ -1,0 +1,202 @@
+TAP version 13
+# Subtest: unchanged bytes and binary metadata consume without native admission
+ok 1 - unchanged bytes and binary metadata consume without native admission
+  ---
+  duration_ms: 236.767791
+  type: 'test'
+  ...
+# Subtest: consumer refuses xattr-only change with identical ordinary bytes
+ok 2 - consumer refuses xattr-only change with identical ordinary bytes
+  ---
+  duration_ms: 189.471333
+  type: 'test'
+  ...
+# Subtest: consumer refuses new empty xattr with identical ordinary bytes
+ok 3 - consumer refuses new empty xattr with identical ordinary bytes
+  ---
+  duration_ms: 189.629584
+  type: 'test'
+  ...
+# Subtest: consumer refuses removed xattr with identical ordinary bytes
+ok 4 - consumer refuses removed xattr with identical ordinary bytes
+  ---
+  duration_ms: 188.566125
+  type: 'test'
+  ...
+# Subtest: consumer refuses resource fork change with identical ordinary bytes
+ok 5 - consumer refuses resource fork change with identical ordinary bytes
+  ---
+  duration_ms: 186.587917
+  type: 'test'
+  ...
+# Subtest: consumer refuses ACL-only change with identical ordinary bytes
+ok 6 - consumer refuses ACL-only change with identical ordinary bytes
+  ---
+  duration_ms: 200.490125
+  type: 'test'
+  ...
+# Subtest: consumer refuses removed ACL with identical ordinary bytes
+ok 7 - consumer refuses removed ACL with identical ordinary bytes
+  ---
+  duration_ms: 195.153458
+  type: 'test'
+  ...
+# Subtest: consumer refuses file flags with identical ordinary bytes
+ok 8 - consumer refuses file flags with identical ordinary bytes
+  ---
+  duration_ms: 183.5285
+  type: 'test'
+  ...
+# Subtest: newline attribute names remain unambiguous
+ok 9 - newline attribute names remain unambiguous
+  ---
+  duration_ms: 186.8525
+  type: 'test'
+  ...
+# Subtest: consumer refuses changed file
+ok 10 - consumer refuses changed file
+  ---
+  duration_ms: 150.130708
+  type: 'test'
+  ...
+# Subtest: consumer refuses missing file
+ok 11 - consumer refuses missing file
+  ---
+  duration_ms: 149.51975
+  type: 'test'
+  ...
+# Subtest: consumer refuses file mode
+ok 12 - consumer refuses file mode
+  ---
+  duration_ms: 149.718708
+  type: 'test'
+  ...
+# Subtest: recursive directory metadata is included
+ok 13 - recursive directory metadata is included
+  ---
+  duration_ms: 190.128083
+  type: 'test'
+  ...
+# Subtest: added directory member refuses
+ok 14 - added directory member refuses
+  ---
+  duration_ms: 149.917167
+  type: 'test'
+  ...
+# Subtest: link metadata and final resolved target are separate
+ok 15 - link metadata and final resolved target are separate
+  ---
+  duration_ms: 190.321292
+  type: 'test'
+  ...
+# Subtest: link-own xattr refuses without changing resolved target
+ok 16 - link-own xattr refuses without changing resolved target
+  ---
+  duration_ms: 187.961958
+  type: 'test'
+  ...
+# Subtest: ancestor alias target metadata is covered but sibling contents are outside scope
+ok 17 - ancestor alias target metadata is covered but sibling contents are outside scope
+  ---
+  duration_ms: 271.918584
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated uid metadata
+ok 18 - consumer rejects fabricated uid metadata
+  ---
+  duration_ms: 191.484083
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated gid metadata
+ok 19 - consumer rejects fabricated gid metadata
+  ---
+  duration_ms: 188.4545
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated flags metadata
+ok 20 - consumer rejects fabricated flags metadata
+  ---
+  duration_ms: 178.923041
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated acl metadata
+ok 21 - consumer rejects fabricated acl metadata
+  ---
+  duration_ms: 184.040041
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated xattrs metadata
+ok 22 - consumer rejects fabricated xattrs metadata
+  ---
+  duration_ms: 187.569125
+  type: 'test'
+  ...
+# Subtest: consumer rejects omitted metadata path under a fresh trusted outer anchor
+ok 23 - consumer rejects omitted metadata path under a fresh trusted outer anchor
+  ---
+  duration_ms: 179.810542
+  type: 'test'
+  ...
+# Subtest: consumer rejects late publication and original startup substitution
+ok 24 - consumer rejects late publication and original startup substitution
+  ---
+  duration_ms: 149.644959
+  type: 'test'
+  ...
+# Subtest: consumer rejects changed outer receipt bytes
+ok 25 - consumer rejects changed outer receipt bytes
+  ---
+  duration_ms: 149.564291
+  type: 'test'
+  ...
+# Subtest: consumer rejects unexpected output members
+ok 26 - consumer rejects unexpected output members
+  ---
+  duration_ms: 149.995584
+  type: 'test'
+  ...
+# Subtest: creation preserves an existing output directory
+ok 27 - creation preserves an existing output directory
+  ---
+  duration_ms: 149.58275
+  type: 'test'
+  ...
+# Subtest: creation refuses nonempty exclusions
+ok 28 - creation refuses nonempty exclusions
+  ---
+  duration_ms: 150.089083
+  type: 'test'
+  ...
+# Subtest: consumer rejects self-consistent inner freeze omitting the reader root
+ok 29 - consumer rejects self-consistent inner freeze omitting the reader root
+  ---
+  duration_ms: 157.984
+  type: 'test'
+  ...
+# Subtest: consumer rejects omitted declared alias even with matching target bytes
+ok 30 - consumer rejects omitted declared alias even with matching target bytes
+  ---
+  duration_ms: 164.58325
+  type: 'test'
+  ...
+# Subtest: native reader refuses missing input and invalid invocation
+ok 31 - native reader refuses missing input and invalid invocation
+  ---
+  duration_ms: 3.223416
+  type: 'test'
+  ...
+# Subtest: native reader refuses an oversized resource fork without truncation
+ok 32 - native reader refuses an oversized resource fork without truncation
+  ---
+  duration_ms: 4.662708
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5429.997042

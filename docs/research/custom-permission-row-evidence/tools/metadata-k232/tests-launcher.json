@@ -1,0 +1,17 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "--test",
+    "--test-reporter=tap",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/resource-metadata/check.test.mjs"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "environment": {
+    "METADATA_READER": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/metadata-k232/metadata-reader"
+  },
+  "startedAtMs": 1789490061800,
+  "completedAtMs": 1789490067263,
+  "status": 0,
+  "signal": null,
+  "error": null
+}

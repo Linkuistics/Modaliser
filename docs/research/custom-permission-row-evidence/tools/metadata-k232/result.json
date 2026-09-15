@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "prerequisite": {
+    "revalidated": true,
+    "cases": 46,
+    "nativeAdmission": false,
+    "completeEnvironment": false,
+    "signatureTrustVerified": false,
+    "instrumentDeployed": false
+  },
+  "checks": [
+    "ok 1 - unchanged bytes and binary metadata consume without native admission",
+    "ok 2 - consumer refuses xattr-only change with identical ordinary bytes",
+    "ok 3 - consumer refuses new empty xattr with identical ordinary bytes",
+    "ok 4 - consumer refuses removed xattr with identical ordinary bytes",
+    "ok 5 - consumer refuses resource fork change with identical ordinary bytes",
+    "ok 6 - consumer refuses ACL-only change with identical ordinary bytes",
+    "ok 7 - consumer refuses removed ACL with identical ordinary bytes",
+    "ok 8 - consumer refuses file flags with identical ordinary bytes",
+    "ok 9 - newline attribute names remain unambiguous",
+    "ok 10 - consumer refuses changed file",
+    "ok 11 - consumer refuses missing file",
+    "ok 12 - consumer refuses file mode",
+    "ok 13 - recursive directory metadata is included",
+    "ok 14 - added directory member refuses",
+    "ok 15 - link metadata and final resolved target are separate",
+    "ok 16 - link-own xattr refuses without changing resolved target",
+    "ok 17 - ancestor alias target metadata is covered but sibling contents are outside scope",
+    "ok 18 - consumer rejects fabricated uid metadata",
+    "ok 19 - consumer rejects fabricated gid metadata",
+    "ok 20 - consumer rejects fabricated flags metadata",
+    "ok 21 - consumer rejects fabricated acl metadata",
+    "ok 22 - consumer rejects fabricated xattrs metadata",
+    "ok 23 - consumer rejects omitted metadata path under a fresh trusted outer anchor",
+    "ok 24 - consumer rejects late publication and original startup substitution",
+    "ok 25 - consumer rejects changed outer receipt bytes",
+    "ok 26 - consumer rejects unexpected output members",
+    "ok 27 - creation preserves an existing output directory",
+    "ok 28 - creation refuses nonempty exclusions",
+    "ok 29 - consumer rejects self-consistent inner freeze omitting the reader root",
+    "ok 30 - consumer rejects omitted declared alias even with matching target bytes",
+    "ok 31 - native reader refuses missing input and invalid invocation",
+    "ok 32 - native reader refuses an oversized resource fork without truncation"
+  ],
+  "code": {
+    "version": "1.137.0",
+    "packageSHA256": "7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd"
+  },
+  "actual": {
+    "/tmp/k15-modaliser-final.zip": {
+      "bytes": 6344606,
+      "sha256": "f01c941ea03a9441341a034d12a33b76af85a9527fba623d0e7663854dffda37"
+    },
+    "/tmp/k15-vscode.zip": {
+      "bytes": 549757679,
+      "sha256": "a40cc5910b863c49c4a39ad68f06818fa260a6261e6acf14aa5d1341b6db3b6c"
+    },
+    "/tmp/modaliser-k141-current.tgz": {
+      "bytes": 1078809,
+      "sha256": "df48ec1efc258bf3fe8f2a0e3a5ce7da56924349d88d06fda41a8a96a4ebd61c"
+    },
+    "/tmp/modaliser-k159-companion.tgz": {
+      "bytes": 48835,
+      "sha256": "f7d970458dd955bb1483641211f7a0ad8398078375a156630cdb2c5881a16a45"
+    }
+  },
+  "compilerLimit": {
+    "status": 1,
+    "signal": null,
+    "stdoutSHA256": "2e318d77aea98a919d7680c0ead60a90f49489f97e72d3c1556033747a2e7cc2",
+    "stderr": "xattr com.apple.ResourceFork reports 47514278 bytes\nmetadata exceeds 16 MiB: File too large\n"
+  },
+  "buildAnchor": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/metadata-k232/build-inputs/completed.json",
+    "sha256": "76706afd20075ab3f1786074d2b014fd3d765e6fa2dcfc8820db0eb557e33c45",
+    "publishedAtMs": 1789490056589
+  },
+  "buildStartupMs": 1789490056590,
+  "node": {
+    "path": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+    "version": "v26.8.2"
+  },
+  "outputs": {
+    "build-inputs/completed.json": "76706afd20075ab3f1786074d2b014fd3d765e6fa2dcfc8820db0eb557e33c45",
+    "build-inputs/files/after.json": "936387d0d1dd43d743d3959c6fb59878be1e93e7c4b8b063a4f3c3f94c5c08b1",
+    "build-inputs/files/before.json": "936387d0d1dd43d743d3959c6fb59878be1e93e7c4b8b063a4f3c3f94c5c08b1",
+    "build-inputs/files/completed.json": "982602531de5158d060d7ca63a0c4e012ac4498a5f6e39be5cde96dde7854e80",
+    "build-inputs/plan.json": "1ebbf55b3998e733b1e49cb22bc11548910122bb741f99ff5824050ec8dbf3e6",
+    "build-inputs/topology.json": "b619ee1522e8fc92b50ca3aa81bceff313c5965f3a4e6051ebdbbade8a084112",
+    "build-inputs-plan.json": "067e908471dea4c01476ff05cde6e2cc107f91ab9d84891190423f7a60d0e942",
+    "build-launcher.json": "17b11454e10d6fd9f4a2373b4b391655d153cb654349231ff0adcb8bd41b167a",
+    "build.json": "1aa34e72f50897aabad4083d7dbb4e69815d12fc024255c159d648c2a14660b3",
+    "build.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code-package-launcher.json": "f3731f51e775e763631adb07b2e6787ed0d824a8552d79a6eeef4bb5a4bc5432",
+    "code-package.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code-package.stdout": "7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd",
+    "compiler-metadata-limit-launcher.json": "36c6427a1ccd2bbc770ed7c8aee21801af852264d8b5bd5da5717e5dd5fb444d",
+    "compiler-metadata-limit.stderr": "f438edcaf65dbca29d54a1aa754ebba9392b0230e3a542fa978bd1f91e828ae0",
+    "compiler-metadata-limit.stdout": "2e318d77aea98a919d7680c0ead60a90f49489f97e72d3c1556033747a2e7cc2",
+    "compiler-path-launcher.json": "01d25cc2d697420ec74df3defdbd2b8461a26a91125185e5c896349e40fa00e6",
+    "compiler-path.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compiler-path.stdout": "083060ae79a9cc17bc69cb6166b1e16396c638b533de036324d8c6d49b77af24",
+    "compiler-version-launcher.json": "eb4886cc9ee61ddae31fa3feff446607a7ba2671f88bf619dff3035116041a98",
+    "compiler-version.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compiler-version.stdout": "d23e1e266991777af51323c8a611147c28082ac12f936caa38bc345779f78483",
+    "dependencies-launcher.json": "f2d6db145c9d4463a8a8bdf8a1324ddbefc4787005f9359160c7ee4d3a8cf12a",
+    "dependencies.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dependencies.stdout": "4a4db17b3b8fbf030bde1d3f0186616019f1e652bc48d7428a93ae73226975ee",
+    "metadata/completed.json": "f0fef6759836fcf73df9c4918f48c5de81b0575eb715325a80157d46c55ded45",
+    "metadata/freeze/completed.json": "575d3e79e849822ca239069a3eb08acf2c7d35d10dfccf4588c5770392192223",
+    "metadata/freeze/files/after.json": "9cdffb19658b03a9aa11e691bf74e042870897ac6d5e530b8f4af2de4d21258c",
+    "metadata/freeze/files/before.json": "9cdffb19658b03a9aa11e691bf74e042870897ac6d5e530b8f4af2de4d21258c",
+    "metadata/freeze/files/completed.json": "10a93c52d1a61686356f68d3c5772d0664d2533727c1f6e9492c20a9d5bd7944",
+    "metadata/freeze/plan.json": "b2a5fc46863c446e652986e6b25915b7c0d7755106058df24d0b7222754b3d12",
+    "metadata/freeze/topology.json": "43e9342793aa9f379ff744dddefa88d09316b237b12073025d895820fd4f0e39",
+    "metadata/plan.json": "19e35731309c60ddb2edee8ca9646773b46c120cb25f94e69631e3cc38be7583",
+    "metadata-reader": "086c18238a0b3c567842f44c63ec501c6b13a5192b96c6ed2e8780b7af85d0ec",
+    "request.json": "6d1a7cebc596c2c408e638af4221f1c1e29ecf4da72e10ded37d3970a811aad6",
+    "sdk-path-launcher.json": "72e2d5ce7ceb154a30d1210165271e338faa07bacfb802021f670711f9e891fc",
+    "sdk-path.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sdk-path.stdout": "5cb2cff3541ae65432805aa9d9bbfa3454381ef60694cc7b47eed0e2bf973aaf",
+    "signing-predecessor-launcher.json": "a28186781083ff5a10a98cbcfc7e6487237929108a12c58f8df84e780b162c2e",
+    "signing-predecessor.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signing-predecessor.stdout": "8d593a07abc41469bb906c01aac95a9868e3f0a9a73a5c69d363850ac336a7ea",
+    "spec.json": "5a9a11a453953088ea823f7b701b87bef72063162bd77d3788de53d93af1a397",
+    "tests-launcher.json": "23627c5a8c6bab3150bf028fcc5def179be751762e8f22f220f2db718d6a08c5",
+    "tests.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests.stdout": "fddfa46b18eb915e4f05f062a05af8f19817280b996b8c7518eb258930db5d66",
+    "verification-after.json": "ef9fe3802273a6a1d8dd3027f4be68edde3e2e2dd2e62b1c3d3c5cd3bbe8b991",
+    "verification-before.json": "ef9fe3802273a6a1d8dd3027f4be68edde3e2e2dd2e62b1c3d3c5cd3bbe8b991"
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "signatureTrustVerified": false,
+  "guestSlotsReserved": 0
+}

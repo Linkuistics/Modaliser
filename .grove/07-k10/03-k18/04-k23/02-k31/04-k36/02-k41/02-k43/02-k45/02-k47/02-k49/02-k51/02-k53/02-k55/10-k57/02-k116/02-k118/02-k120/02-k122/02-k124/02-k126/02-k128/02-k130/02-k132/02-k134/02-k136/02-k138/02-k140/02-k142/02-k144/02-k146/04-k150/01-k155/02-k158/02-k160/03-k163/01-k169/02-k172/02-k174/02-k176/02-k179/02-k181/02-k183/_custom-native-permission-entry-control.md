@@ -396,3 +396,18 @@ At any infeasible/exhausted bound, k197 preserves the exact remaining evidence
 and presents the scope decision with criterion and experimental status retained.
 k177, k170, k156, k151 and k25 keep their original obligations. No qualified
 handoff or ancestor closure follows merely from completing these planned leaves.
+
+
+## Resource-metadata admission boundary (k232)
+
+The k231 environment subtree now supplies a metadata consumer for declared
+filesystem roots, with actual archive evidence in
+`docs/research/custom-permission-row-evidence/tools/resource-metadata/METADATA.md`
+and `tools/metadata-k232/` beneath the same row-evidence root. The native reader
+refuses the current Clang executable's 47,514,278-byte com.apple.ResourceFork at
+its 16 MiB cap; compiler/header bytes remain separately frozen through k224.
+This is a concrete offline instrument limit, not full toolchain metadata closure
+or native behavioral infeasibility. k233 owns handling/reconciling the limit and
+all remaining full-environment work. k193 and k197 must consume its unresolved
+status as non-admission; a guest cannot supply missing closure. No native slot
+was reserved, and no permission criterion or original condition is withdrawn.
