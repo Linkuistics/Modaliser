@@ -1,4 +1,4 @@
-# custom-native-permission-row-consumer-k205
+# custom-native-permission-row-consumer-k205 — brief
 
 ## Goal
 Consume the checked Settings helper from custom-native-permission-settings-helper-k204
@@ -30,3 +30,20 @@ feasibility. Bind real semantic/prompt branches only through the frozen protocol
 Retain k192's precise non-admission consequence for any instrument, subject or
 capped startup limitation; k193 and k197 consume it without compensating attempts.
 Native qualification and ancestor obligations remain open.
+
+## Decisions (running log)
+
+The k203 causal instrument and k207 helper retained receipts both revalidated
+before use. The complete harness plus k206's remaining extracted Swift guard
+controls exceeds one focused session. Decompose at the independently executable
+native mutation-guard control seam, then consume it with the checked helper in
+the complete harness. This does not withdraw any k192 item, allocate any guest,
+or establish a concrete native infeasibility. All native gates remain closed.
+
+## Decomposition
+
+k208 supplies executable extracted Swift mutation-guard controls from k207,
+reviewed by k210. k209 consumes that evidence and the checked helper in the full
+remaining k192 instrument. This is an independently runnable prerequisite, not
+a schema-only slice. The original done conditions above remain intact. No node
+closes and no native slot opens merely because k208's synthetic controls pass.
