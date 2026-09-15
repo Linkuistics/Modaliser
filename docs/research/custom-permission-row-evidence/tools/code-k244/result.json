@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "predecessorCases": [
+    "actual prepared bundle consumes with unchanged normalized prefix",
+    "changed bundle resource refuses",
+    "missing bundle resource refuses",
+    "added bundle resource refuses",
+    "bundle mode mutation refuses",
+    "signature-tail mutation refuses",
+    "executable-prefix mutation refuses",
+    "late undeclared input refuses",
+    "completion at original start refuses",
+    "changed completion refuses",
+    "restored receipt bytes cannot erase late publication",
+    "ok 1 - native implicit ad hoc requirement remains an explicit identity",
+    "ok 2 - control output inventory excludes only its own result manifest",
+    "ok 3 - preparation canonicalizes a scratch output before writing",
+    "ok 4 - preparation refuses an installed-app directory and its alias before writing",
+    "ok 5 - missing completion refuses before any native command",
+    "ok 6 - replacement completion refuses at external digest"
+  ],
+  "checked": {
+    "request": {
+      "anchor": {
+        "path": "/private/tmp/k244-code-controls-flC7Fw/prepared/completed.json",
+        "sha256": "e2bb859504a38b61e9fa280dd6d189bd1bdbed02d5313b0f4216da1f8f95a8eb",
+        "publishedAtMs": 1789496282795
+      },
+      "originalStartupMs": 1789496282796
+    },
+    "identity": {
+      "version": "1.137.0",
+      "bundleIdentifier": "com.microsoft.VSCode",
+      "executable": "Code",
+      "executableSHA256": "fc77f1fe87fbdf5aabd78eec40aafd60d5f76128b8ffa8560f91da6efe445eaa"
+    },
+    "cases": [
+      "complete expanded Code 1.137.0 consumes",
+      "changed Code resource refuses",
+      "missing Code resource refuses",
+      "unenumerated Code resource refuses",
+      "changed Code mode refuses",
+      "changed Code xattr refuses",
+      "late undeclared Code input refuses",
+      "Code completion at original start refuses",
+      "replaced external Code digest refuses",
+      "ok 1 - the retained Code version must agree in both bundle and package identity",
+      "ok 2 - a same-version substitute app cannot supply Code identity",
+      "ok 3 - a missing completion refuses before native inspection"
+    ]
+  },
+  "outputs": {
+    "after.json": {
+      "kind": "file",
+      "sha256": "7a7df1abf317160149508cab1d5e74588d887db4953c601eb2f81a3276593a51"
+    },
+    "before.json": {
+      "kind": "file",
+      "sha256": "a08866b0a4b73cc1c00a8ef6f4dbd8a956d207ceab2a435d3722b4713c550cb7"
+    },
+    "predecessor.json": {
+      "kind": "file",
+      "sha256": "1ff6db51c41c9846f9b0cb7e0f733d4c1f1d765f54942fa2450e1e76c306cd05"
+    },
+    "prepared-receipts": {
+      "kind": "directory"
+    },
+    "prepared-receipts/commands.json": {
+      "kind": "file",
+      "sha256": "be8b19ac804bcfa72a4c96f71dffd05d8e03064cdc396e9fbc74af710200fbeb"
+    },
+    "prepared-receipts/completed.json": {
+      "kind": "file",
+      "sha256": "e2bb859504a38b61e9fa280dd6d189bd1bdbed02d5313b0f4216da1f8f95a8eb"
+    },
+    "prepared-receipts/input-freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "dbb3ada200e300d26d59bef6545595f79ed3663635f4dd7d2b9798e4a09a002f"
+    },
+    "prepared-receipts/input-freeze/freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "d3b0ffffe6d484f6b559d6f03bcaa2b046e8c8793fda5b050c12abadd5367e07"
+    },
+    "prepared-receipts/input-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "f52b9fe76e43cf38a35cfdcb421733a9cf267c83fa6b0e8454c242da1b2bad1f"
+    },
+    "prepared-receipts/input-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "f52b9fe76e43cf38a35cfdcb421733a9cf267c83fa6b0e8454c242da1b2bad1f"
+    },
+    "prepared-receipts/input-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "e46c417059bf6bab3439e916fbe9315e84eebe8ae9c2783552190a4f62a54684"
+    },
+    "prepared-receipts/input-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "e0565fa93c206d41b8356cd4b5b551b545becf13d1e5b14f1c6440cb881b633f"
+    },
+    "prepared-receipts/input-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "4fc95a4a23731cb3a22eac6ff00ff8f544063a54e45b5d824443aa8fe4bc6478"
+    },
+    "prepared-receipts/input-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "5f585d359d1115f9b9b9caace3e03bf20bd89110c3d696d7b067d86483a38242"
+    },
+    "prepared-receipts/inputs.json": {
+      "kind": "file",
+      "sha256": "90b7acf4dab9669cea20f61f2fc6e8710d418e7271b23eaf595d1d5b6f71b4f1"
+    },
+    "prepared-receipts/prepared-freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "83b25f8cb7f27a29d67fb40100ec2350f822530d02e1e63a737eb3f29b160a27"
+    },
+    "prepared-receipts/prepared-freeze/freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "93acfdfb6204234e72bd82aec7b11fa9fdd8c7df6d8cdb7feaaf92141af6cfdd"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "00d63cf67f8e889c810cfc33083dce54e9fd2346f643839cc683c10ba66caa3e"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "00d63cf67f8e889c810cfc33083dce54e9fd2346f643839cc683c10ba66caa3e"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "b1159d043d4c97dfa37ca33fbe5ddf71a90782482bdd4d050e6594b32c78e86a"
+    },
+    "prepared-receipts/prepared-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "a9c6323b99f9b0176ba93feb48898035154ca65321993b2a5f4bf38c7bbc36d8"
+    },
+    "prepared-receipts/prepared-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "0e57455e64d9df60d41542d762fbd6fa723645a94810be4902118e052d72dc18"
+    },
+    "prepared-receipts/prepared-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "d0f796cef123e32827561fad8d87561578dcbc80ac0812538d14d5a9f6ba8a45"
+    },
+    "prepared-receipts/prepared.json": {
+      "kind": "file",
+      "sha256": "460a48baedc8250bac4f329ecf351b6724b7516d8909441d160e90cfd8b47b64"
+    },
+    "request.json": {
+      "kind": "file",
+      "sha256": "c4b266aa059d66559163e4d380320352d68fc98a6b81749ea252bba2ec2b5315"
+    },
+    "unit-tests.json": {
+      "kind": "file",
+      "sha256": "2534f9b535ff9ad65d7401af9c6919a1fe85cd6e901097d683678c8754067319"
+    },
+    "xattr-add.json": {
+      "kind": "file",
+      "sha256": "f75ce5632a6c5ecc5b20496246290f64395a0617e4529d3fbf1b9d7c738e83e7"
+    },
+    "xattr-remove.json": {
+      "kind": "file",
+      "sha256": "1444b2d78f43a167eb80663d71ea02b4fe5dfe4548601359bf92b043f73ab27e"
+    }
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "signatureTrustVerified": false,
+  "codeDeployed": false,
+  "guestSlotsReserved": 0
+}

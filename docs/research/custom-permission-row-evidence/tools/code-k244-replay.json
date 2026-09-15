@@ -1,0 +1,30 @@
+{
+  "args": [
+    "node",
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/controls.mjs",
+    "--verify",
+    "docs/research/custom-permission-row-evidence/tools/code-k244"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "startedAtMs": 1789496454260,
+  "completedAtMs": 1789496958154,
+  "status": 0,
+  "stdout": "{\"revalidated\":true,\"cases\":[\"complete expanded Code 1.137.0 consumes\",\"changed Code resource refuses\",\"missing Code resource refuses\",\"unenumerated Code resource refuses\",\"changed Code mode refuses\",\"changed Code xattr refuses\",\"late undeclared Code input refuses\",\"Code completion at original start refuses\",\"replaced external Code digest refuses\",\"ok 1 - the retained Code version must agree in both bundle and package identity\",\"ok 2 - a same-version substitute app cannot supply Code identity\",\"ok 3 - a missing completion refuses before native inspection\"],\"identity\":{\"version\":\"1.137.0\",\"bundleIdentifier\":\"com.microsoft.VSCode\",\"executable\":\"Code\",\"executableSHA256\":\"fc77f1fe87fbdf5aabd78eec40aafd60d5f76128b8ffa8560f91da6efe445eaa\"},\"replay\":\"/tmp/k244-code-replay-FnXigz\",\"completeEnvironment\":false,\"nativeAdmission\":false,\"nativeQualification\":false,\"signatureTrustVerified\":false,\"codeDeployed\":false,\"guestSlotsReserved\":0}\n",
+  "stderr": "",
+  "before": {
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/CODE.md": "098c27c59e9403b778d190f781b2bcf364245e1b9dc01334c70f6d447e028066",
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/check.test.mjs": "885d9fc8aaeb6fc9518972f22221a49431a9f5bfd9535a6dc36bce709622bb21",
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/controls.mjs": "80de6bd3e9e428376e30a0b6294cc8ee84f861552ff0739405e42473123628e8",
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/prepare.mjs": "b191304e444f1b2d57a40c5492777a9d76d82f350b506f49fe58ed30287b037e",
+    "docs/research/custom-permission-row-evidence/tools/code-k244/result.json": "80e8a767e44d4e53aab26d76df3c1c20d99dfb0eac88aa149d92cedf02e4ea86",
+    "docs/research/custom-permission-row-evidence/tools/code-k244/request.json": "c4b266aa059d66559163e4d380320352d68fc98a6b81749ea252bba2ec2b5315"
+  },
+  "after": {
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/CODE.md": "098c27c59e9403b778d190f781b2bcf364245e1b9dc01334c70f6d447e028066",
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/check.test.mjs": "885d9fc8aaeb6fc9518972f22221a49431a9f5bfd9535a6dc36bce709622bb21",
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/controls.mjs": "80de6bd3e9e428376e30a0b6294cc8ee84f861552ff0739405e42473123628e8",
+    "docs/research/custom-permission-row-evidence/tools/prepared-code/prepare.mjs": "b191304e444f1b2d57a40c5492777a9d76d82f350b506f49fe58ed30287b037e",
+    "docs/research/custom-permission-row-evidence/tools/code-k244/result.json": "80e8a767e44d4e53aab26d76df3c1c20d99dfb0eac88aa149d92cedf02e4ea86",
+    "docs/research/custom-permission-row-evidence/tools/code-k244/request.json": "c4b266aa059d66559163e4d380320352d68fc98a6b81749ea252bba2ec2b5315"
+  }
+}

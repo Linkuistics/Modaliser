@@ -1,4 +1,4 @@
-# custom-native-permission-complete-consumption-k243
+# custom-native-permission-complete-consumption-k243 — brief
 
 ## Goal
 Deliver the complete environment enumerator and actual two-stage consumer,
@@ -41,3 +41,38 @@ closes this task. Investigate unresolved resources and report concrete missing
 subjects/impossible capped setup precisely to k193/k197. Allocate no guest,
 reserve no slot, grant no native admission and preserve live state/no crash
 recovery. Do not infer native infeasibility from any predecessor's false flags.
+
+## Decisions (running log)
+
+- Exact k242 retained replay passed on 2026-09-16, including all 17 named
+  controls and its unchanged predecessor chain. Complete environment and native
+  admission remain false; the replay scratch root is /tmp/k242-controls-replay-qQzlbx.
+- Direct otool inspection of the actual k203 instrument shows system library
+  install names. Its build-directory run paths alone do not establish a missing
+  dependency; guest loader/shared-cache resolution remains required.
+- Full preparation/readiness consumption exceeds one focused session. First
+  materialize and consume the complete retained Code 1.137.0 bundle, including
+  metadata and actual changed/missing/added-resource controls. This is a
+  independently usable prepared resource, not full closure. Preserve every
+  original completion condition in the consuming successor.
+- Plan: tests first for Code identity and completion timing; exact archive
+  extraction into owned scratch; unchanged k234 full-tree metadata consumption;
+  immutable receipts and actual resource mutations; bounded review and replay.
+  Never launch Code or allocate a guest.
+
+## Decomposition and prepared Code handoff
+
+k244 delivers the complete offline Code 1.137.0 resource and its consuming
+checks in docs/research/custom-permission-row-evidence/tools/prepared-code/CODE.md.
+The retained root is tools/code-k244. It expands the original archive into an
+owned scratch tree, checks both version surfaces and the actual executable,
+and consumes full bytes, metadata and link topology through unchanged k234.
+Its request names the exact payload; copied receipts are not a payload substitute.
+
+k245 retains EVERY Done when condition above: complete host/build/toolchain,
+intended guest loader/shared-cache/dynamic resources, opaque commands, all
+remaining guest resources and runtime-sys inputs/rules, golden boot-cohort
+reconciliation, signing trust, deployment transformations, and actual two-stage
+consumer controls. Revalidate k244 and k242 and their unchanged predecessors.
+A prepared Code bundle closes no environment ancestor, proves no native
+feasibility and grants no guest or slot. k223 still owns startup-recipe wiring.

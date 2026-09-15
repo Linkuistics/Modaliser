@@ -1,0 +1,16 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/controls.mjs",
+    "--verify",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-k242"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "startedAtMs": 1789496068510,
+  "completedAtMs": 1789496212321,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "{\"revalidated\":true,\"cases\":[\"actual prepared bundle consumes with unchanged normalized prefix\",\"changed bundle resource refuses\",\"missing bundle resource refuses\",\"added bundle resource refuses\",\"bundle mode mutation refuses\",\"signature-tail mutation refuses\",\"executable-prefix mutation refuses\",\"late undeclared input refuses\",\"completion at original start refuses\",\"changed completion refuses\",\"restored receipt bytes cannot erase late publication\",\"ok 1 - native implicit ad hoc requirement remains an explicit identity\",\"ok 2 - control output inventory excludes only its own result manifest\",\"ok 3 - preparation canonicalizes a scratch output before writing\",\"ok 4 - preparation refuses an installed-app directory and its alias before writing\",\"ok 5 - missing completion refuses before any native command\",\"ok 6 - replacement completion refuses at external digest\"],\"replay\":\"/tmp/k242-controls-replay-EF2aRs\",\"completeEnvironment\":false,\"nativeAdmission\":false}\n",
+  "stderr": ""
+}
