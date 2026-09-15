@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: matching references and all bootstrap maps pass without native admission
+ok 1 - matching references and all bootstrap maps pass without native admission
+  ---
+  duration_ms: 37.318542
+  type: 'test'
+  ...
+# Subtest: missing rejected executable refuses consumption
+ok 2 - missing rejected executable refuses consumption
+  ---
+  duration_ms: 14.969959
+  type: 'test'
+  ...
+# Subtest: changed rejected executable refuses consumption
+ok 3 - changed rejected executable refuses consumption
+  ---
+  duration_ms: 17.121916
+  type: 'test'
+  ...
+# Subtest: missing repaired executable refuses consumption
+ok 4 - missing repaired executable refuses consumption
+  ---
+  duration_ms: 14.318125
+  type: 'test'
+  ...
+# Subtest: changed repaired executable refuses consumption
+ok 5 - changed repaired executable refuses consumption
+  ---
+  duration_ms: 15.257209
+  type: 'test'
+  ...
+# Subtest: missing instrumented executable refuses consumption
+ok 6 - missing instrumented executable refuses consumption
+  ---
+  duration_ms: 14.144125
+  type: 'test'
+  ...
+# Subtest: changed instrumented executable refuses consumption
+ok 7 - changed instrumented executable refuses consumption
+  ---
+  duration_ms: 15.5885
+  type: 'test'
+  ...
+# Subtest: late freeze refuses with the original start
+ok 8 - late freeze refuses with the original start
+  ---
+  duration_ms: 13.212167
+  type: 'test'
+  ...
+# Subtest: bootstrap differs in an original during map
+ok 9 - bootstrap differs in an original during map
+  ---
+  duration_ms: 2.941125
+  type: 'test'
+  ...
+# Subtest: copied receipt differs
+ok 10 - copied receipt differs
+  ---
+  duration_ms: 2.455708
+  type: 'test'
+  ...
+# Subtest: bootstrap replacement refuses even with matching bytes
+ok 11 - bootstrap replacement refuses even with matching bytes
+  ---
+  duration_ms: 2.691
+  type: 'test'
+  ...
+# Subtest: missing bootstrap entry refuses
+ok 12 - missing bootstrap entry refuses
+  ---
+  duration_ms: 2.709
+  type: 'test'
+  ...
+# Subtest: wrong reference digest refuses before freeze
+ok 13 - wrong reference digest refuses before freeze
+  ---
+  duration_ms: 2.702959
+  type: 'test'
+  ...
+# Subtest: changed bootstrap after publication refuses
+ok 14 - changed bootstrap after publication refuses
+  ---
+  duration_ms: 16.421834
+  type: 'test'
+  ...
+# Subtest: changed replacement source refuses consumption
+ok 15 - changed replacement source refuses consumption
+  ---
+  duration_ms: 17.52475
+  type: 'test'
+  ...
+# Subtest: valid smaller freeze cannot omit a required bootstrap dependency
+ok 16 - valid smaller freeze cannot omit a required bootstrap dependency
+  ---
+  duration_ms: 27.595417
+  type: 'test'
+  ...
+# Subtest: valid subject-only freeze cannot omit the implementation and Node
+ok 17 - valid subject-only freeze cannot omit the implementation and Node
+  ---
+  duration_ms: 24.9285
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 281.325708

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "nodeVersion": "v26.8.2",
+  "nodePath": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "anchor": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/reference-inventory-k226/references/completed.json",
+    "sha256": "34684d10e5a828b678dce42ab618a5c29e3eca3716981a86c900aadf4fa54b3f",
+    "publishedAtMs": 1789486695088
+  },
+  "startedAtMs": 1789486695089,
+  "prerequisite": {
+    "name": "predecessor",
+    "result": {
+      "revalidated": true,
+      "cases": 32,
+      "links": 1,
+      "nativeAdmission": false
+    }
+  },
+  "checks": {
+    "name": "tests",
+    "cases": [
+      "ok 1 - matching references and all bootstrap maps pass without native admission",
+      "ok 2 - missing rejected executable refuses consumption",
+      "ok 3 - changed rejected executable refuses consumption",
+      "ok 4 - missing repaired executable refuses consumption",
+      "ok 5 - changed repaired executable refuses consumption",
+      "ok 6 - missing instrumented executable refuses consumption",
+      "ok 7 - changed instrumented executable refuses consumption",
+      "ok 8 - late freeze refuses with the original start",
+      "ok 9 - bootstrap differs in an original during map",
+      "ok 10 - copied receipt differs",
+      "ok 11 - bootstrap replacement refuses even with matching bytes",
+      "ok 12 - missing bootstrap entry refuses",
+      "ok 13 - wrong reference digest refuses before freeze",
+      "ok 14 - changed bootstrap after publication refuses",
+      "ok 15 - changed replacement source refuses consumption",
+      "ok 16 - valid smaller freeze cannot omit a required bootstrap dependency",
+      "ok 17 - valid subject-only freeze cannot omit the implementation and Node"
+    ]
+  },
+  "outputs": {
+    "predecessor-launcher.json": "8fadac2e4a537f1afa8649dcc22e12911e33cfad24638869c2fc14fb02f9196d",
+    "predecessor.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "predecessor.stdout": "4e63782042e139bfbb0efa613d01b99fb72b28c80881ee3d0da1c0d07178df40",
+    "references/completed.json": "34684d10e5a828b678dce42ab618a5c29e3eca3716981a86c900aadf4fa54b3f",
+    "references/freeze/completed.json": "762b2cf5939da7d3dc128c0128688da3116db0a406b79689f0d75d370ff6c363",
+    "references/freeze/files/after.json": "7e32a307bb4d6503acc8a5e26af5a62e2391608dc595d3dcd3afe7624b3a3683",
+    "references/freeze/files/before.json": "7e32a307bb4d6503acc8a5e26af5a62e2391608dc595d3dcd3afe7624b3a3683",
+    "references/freeze/files/completed.json": "5cba073d319c0f693d7f2147057964b52aceb78c68655fa914103bba2f34e8cf",
+    "references/freeze/plan.json": "2bcb356ec6c3e31b584dc3aced70ee6abf3d6584ce301f5c0fe7772fbaa9faf1",
+    "references/freeze/topology.json": "2916981f2e6c112a6935785b0424e606fd6f849cf175a4fdb9076bda1b9937a7",
+    "references/plan.json": "1e7d3c53b72fced3ebd76716bcb408b096368c09c5f9a2b6a6e303a281b41799",
+    "spec.json": "90fe8e99128e3759f99f9a2c534327a0aa4f84f82fa37233b7cdcf13a4fc9ba7",
+    "tests-launcher.json": "40ea33a5cf3f1210d2aff54267aedc917ed1d26938e495c66e704b2f9f3a33b1",
+    "tests.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests.stdout": "234f9c62a59481abdb2d6e5fccf25fd1e4e83a2526f99aa9e894be779d969847",
+    "verification-after.json": "3c65a226354853c291115903565ffe53145d38c1b71444d6efe0f9aa22831c2a",
+    "verification-before.json": "3c65a226354853c291115903565ffe53145d38c1b71444d6efe0f9aa22831c2a"
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "guestSlotsReserved": 0
+}

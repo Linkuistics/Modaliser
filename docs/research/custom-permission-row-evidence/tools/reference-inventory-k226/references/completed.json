@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "specPath": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/reference-inventory-k226/spec.json",
+  "subjects": {
+    "binaries": {
+      "rejected": {
+        "path": "/tmp/modaliser-k169-candidate/Modaliser",
+        "sha256": "a813743c621a8485b1151e4e9836b117c019810a554100c5c40cf51b08adb615"
+      },
+      "repaired": {
+        "path": "/tmp/modaliser-k178-candidate/Modaliser",
+        "sha256": "02de70cc65c0b4c3bbd702b99cafd1030adb7de6f659c2eb62bdf3e8cc620754"
+      },
+      "instrumented": {
+        "path": "/tmp/modaliser-k201-candidate-9wkVU9/Modaliser",
+        "sha256": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba"
+      }
+    },
+    "bootstrap": [
+      {
+        "path": "Sources/Modaliser/LifecycleLibrary.swift",
+        "sha256": "bec2ab871b057ef33063b5b2323c92dedc31e20bb1812ebf5b116c7c4a3d46c0"
+      },
+      {
+        "path": "Sources/Modaliser/PermissionOnboardingWindow.swift",
+        "sha256": "0da6ad2615d8eca4cd6c6f7655c51d4449e1d38f5162d7e2be3725d9e9271582"
+      },
+      {
+        "path": "Sources/Modaliser/RequiredPermission.swift",
+        "sha256": "1519c63a533999510cb27dd61bd4394b1b61ce8ac5541de63d5a07716285b9b4"
+      },
+      {
+        "path": "Sources/Modaliser/ModaliserAppDelegate.swift",
+        "sha256": "10750c89937b50e73e9606b31744a68d17500b5d1b94226a206fbfe77ce9b5a1"
+      },
+      {
+        "path": "Sources/Modaliser/main.swift",
+        "sha256": "1e75cecef437b254e3b97d2536dd9972be9e943d165e392e3cf9f9de78913413"
+      },
+      {
+        "path": "Sources/Modaliser/Scheme/root.scm",
+        "sha256": "ce24ed0127545178bf2a5ea86b720ffea8a5f469d40d869ee0fa2793659ae5f7"
+      }
+    ],
+    "files": {
+      "/tmp/modaliser-k169-candidate/Modaliser": "a813743c621a8485b1151e4e9836b117c019810a554100c5c40cf51b08adb615",
+      "/tmp/modaliser-k178-candidate/Modaliser": "02de70cc65c0b4c3bbd702b99cafd1030adb7de6f659c2eb62bdf3e8cc620754",
+      "/tmp/modaliser-k201-candidate-9wkVU9/Modaliser": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/candidate-build.json": "4a7d2504c1a231f816b46cc8ab8d2e6994d8e05f541b77debf19a3b8880cadf2",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/instrument-result.json": "5401bf0ab9f969290863288ac20c4b84a6b2d98cc6c9cfb535e62f0d3053e25f",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/baseline/candidate-build.json": "a9c7be2bfa038f52741b854ebd438365f488cd5d8a6a863bfae7ed3f377dd671",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/before.json": "123a5dfe16f7e06dd95100625dd45549f3edcfcb3c92b5dfd73b9fa96d4c340d",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/during.json": "113a669b19d8532944e3736ec5f93ffffcedc5bca123014d54edeea576ce0288",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/replacement-map.json": "553f811eff50e74f3e93a287918bda179e1a4f276fec79eb5a263a432a4028d6",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/result.json": "c24d7d9102e4895e904d8aadf2b68ceb78cc8beca3970628301abbbb8b8b71d2",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/BindingObservation.swift": "786007f2f288e06af083f783ac166623ad6000b2a2b7d175640f0cafd807334a",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/FocusExperiment.swift": "99913c93d250bcb0e4073758a280e7f1d8dd8a9d946919f21cbd57ca88bf4dcc",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/HostAdmission.swift": "0b442271e43151bcf8c992b98f38bfb5ff7c7c7246949902206d7b314e3c61fe",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/ImageObservation.swift": "8b9837055605e9f942cb1307345b33e7b0a3417420977960f70e6b570152234d",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/ImagePreparation.swift": "d02e431a968b6bb21c81811d116c75ac203e1a1cc19781a000fbb733a2fde9cf",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/ImageWire.swift": "a9e2f1cfdeb50ddf2be6a98366cad006771dbb2c96916a6f2387b19a032ff8c6",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/InputProbe.swift": "e5f6f35c8fc85a6695a53c4165017320c9174802300ea4495cd6f773da5b0fe2",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardCapture.swift": "8fbef5338b5659b9005abd0316a4b6ed9eacd836ac39d1a4f3669ebb4ec9cc26",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardHandlerRegistry.swift": "05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardLibrary.swift": "79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardPermissionGate.swift": "d72e3d3312652ff3c1bc36442b612997ea4c7a915b0d31c4ed9ee563ff410fc4",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/LifetimeProbe.swift": "3f9467a08112432a325b8d62d0348d7985f8b794f779babc408eda9638c1aff5",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/NativePermissionProbe.swift": "34f1ef87fc0ec6d1f87c00d1fe75a6fcefcbeb6fa293a9d03a7364da433baaa2",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/PermissionAccessWorker.swift": "e81db72cf85152780a666a16c48a7d03230cfabde7fc2999dac5c9ae1a6b2733",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/PermissionLossRoute.swift": "453008c4fe24239f3b2fb2e6c537ca396bddfe24fcf628d4f21bb70cb3a08ac7",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/SourceWire.swift": "3e86236cd74115d70a95d2392d0ba4f9881a5abd6db548c310888222aeeba476",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/SwiftCarrier.swift": "3adc6b91755844d04d90ed7b8eb9673fbac3295f3a617cf50b83bf9dd7ee3664",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/references/rejected-candidate-build.json": "4a7d2504c1a231f816b46cc8ab8d2e6994d8e05f541b77debf19a3b8880cadf2",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/reference-inventory-k226/spec.json": "90fe8e99128e3759f99f9a2c534327a0aa4f84f82fa37233b7cdcf13a4fc9ba7",
+      "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/candidate-build.json": "a9c7be2bfa038f52741b854ebd438365f488cd5d8a6a863bfae7ed3f377dd671",
+      "/Users/antony/Development/Modaliser/Sources/Modaliser/LifecycleLibrary.swift": "bec2ab871b057ef33063b5b2323c92dedc31e20bb1812ebf5b116c7c4a3d46c0",
+      "/Users/antony/Development/Modaliser/Sources/Modaliser/main.swift": "1e75cecef437b254e3b97d2536dd9972be9e943d165e392e3cf9f9de78913413",
+      "/Users/antony/Development/Modaliser/Sources/Modaliser/ModaliserAppDelegate.swift": "10750c89937b50e73e9606b31744a68d17500b5d1b94226a206fbfe77ce9b5a1",
+      "/Users/antony/Development/Modaliser/Sources/Modaliser/PermissionOnboardingWindow.swift": "0da6ad2615d8eca4cd6c6f7655c51d4449e1d38f5162d7e2be3725d9e9271582",
+      "/Users/antony/Development/Modaliser/Sources/Modaliser/RequiredPermission.swift": "1519c63a533999510cb27dd61bd4394b1b61ce8ac5541de63d5a07716285b9b4",
+      "/Users/antony/Development/Modaliser/Sources/Modaliser/Scheme/root.scm": "ce24ed0127545178bf2a5ea86b720ffea8a5f469d40d869ee0fa2793659ae5f7"
+    }
+  },
+  "freeze": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/reference-inventory-k226/references/freeze/completed.json",
+    "sha256": "762b2cf5939da7d3dc128c0128688da3116db0a406b79689f0d75d370ff6c363",
+    "publishedAtMs": 1789486695030
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false
+}
