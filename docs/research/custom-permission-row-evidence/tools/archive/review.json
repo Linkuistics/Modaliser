@@ -1,0 +1,16 @@
+{
+  "scope": "Archive writer/reader and complete worker intervals; frozen oracles unchanged",
+  "findings": [
+    {
+      "finding": "Every delivery needs the lower bound from its own worker-result time; an earlier qualifying pair can otherwise mask a later malformed interval.",
+      "classification": "valid and actionable",
+      "resolution": "Join each delivery to its worker-result and require worker.time <= delivery.time <= return.time <= finish.time.",
+      "regression": "every later delivery must follow its own worker result despite an earlier qualified pair",
+      "red": "workerComplete was true for delivery/return times 1/2 preceding their observation",
+      "green": "workerComplete=false with causal return outside worker interval"
+    }
+  ],
+  "otherLimit": "Interrupted append prefix handling was already identified during implementation and was excluded from the review's new findings. Its executable regression is retained.",
+  "nativeAdmission": false,
+  "nativeQualification": false
+}

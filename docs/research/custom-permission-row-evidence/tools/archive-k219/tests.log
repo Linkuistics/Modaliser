@@ -1,0 +1,19 @@
+✔ exclusive phase writer round trips full snapshots and seals references only (4.67075ms)
+✔ errors preserve the prefix and cannot accept a later cleanup snapshot (1.383708ms)
+✔ each phase owns a separate archive and cannot substitute another seal (2.118041ms)
+✔ unlisted, missing and changed snapshots cannot be hidden by a successful seal (2.966209ms)
+✔ complete worker checks retain occupied, unmatched and export-skew tails after a good pair (0.739375ms)
+✔ both stream overlaps reject conflicts, gaps, missing prefix and backwards exports (1.123459ms)
+✔ interrupted append retains readable valid prefix and names incomplete files (1.003583ms)
+✔ every later delivery must follow its own worker result despite an earlier qualified pair (0.356542ms)
+✔ overlapping exports cross both 512-row rings without losing or changing rows (111.916333ms)
+✔ a complete nonqualifying experiment remains consistent without relaxing qualification (0.33625ms)
+✔ snapshot binds decoded bytes as well as compressed bytes (2.761375ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 172.582958

@@ -1,0 +1,38 @@
+{
+  "files": {
+    "ARCHIVES.md": "24278ed6872c0ab48bb46353848150a1b4adcd751a045d70c27391c788380e14",
+    "archive.mjs": "109bc4f9f1031f43c524e74e01004fb3d6c2e03cb595136fa8615be634fb1853",
+    "archive.test.mjs": "8c08854579f4cc682679e1bc2cb8d4f473105b1016affd854742748c18ac6128",
+    "controls.mjs": "f28ce9b2a183afd5f785e9bedb62ed1bd27c1623ea59fd1894b1a4fa18c127e7",
+    "fixture.json": "d73653057c58fd7cedbc3eec1ffaf0be469faa79c0935b372ea6ef2d722d67ed",
+    "oracles/causal-oracle.mjs": "bc411f8bc194e69a95f5b87fb5672fc2a934ed21d2f8f455c6c572c44fe0694c",
+    "oracles/witness-oracle.mjs": "3c421d585828ddf83cc1fdc8ece960e07e940ca7ad80e59c4c00a50606a692ab",
+    "provenance.json": "5c05de984896548fb5f0536d163bf143038427fcd82e3a4476152b09d1b1c66a",
+    "read.mjs": "0183fe9df9efe6fb8f536ca29bfd484a553da224ff2abab017abb9d837da859b",
+    "review.json": "7f56f4da117cf8f4794017e6d85e0589649c84a1af6505261444e0da09be97f2",
+    "snapshot.mjs": "afee213924cb6e98026f8b9307f6deb38bc3ad06621b6af5205412e26aaefe76",
+    "snapshot.test.mjs": "61073b174df2aea3254a7a0486c7a110b9dfbe85a9982f8f3a1011c3ed5ffbf1"
+  },
+  "modules": [
+    "node:assert/strict",
+    "node:child_process",
+    "node:crypto",
+    "node:fs",
+    "node:os",
+    "node:path",
+    "node:test",
+    "node:url",
+    "node:zlib"
+  ],
+  "node": "v26.8.2",
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "executableSHA256": "902b6a6984d5d825829ea9064ab73b734548df37bc0683990dca31c8dc2a9253",
+  "externalInputs": {
+    "docs/research/custom-permission-row-evidence/repaired/verify-instrument.mjs": "525830d55f18f65b37df71930e47f790f06ddd7035d7c85db5755219f9b6fbad",
+    "docs/research/custom-permission-row-evidence/instrument-result.json": "5401bf0ab9f969290863288ac20c4b84a6b2d98cc6c9cfb535e62f0d3053e25f",
+    "docs/research/custom-permission-entry-recorder/snapshot.mjs": "4dbc471ee7925ded4916f20a4d21edf5617cf0fc5533bf1cc0ef093ba812c572",
+    "docs/research/custom-permission-row-evidence/repaired/instrumented/witness-oracle.mjs": "3c421d585828ddf83cc1fdc8ece960e07e940ca7ad80e59c4c00a50606a692ab",
+    "docs/research/custom-permission-row-evidence/repaired/instrumented/causal-oracle.mjs": "bc411f8bc194e69a95f5b87fb5672fc2a934ed21d2f8f455c6c572c44fe0694c",
+    "docs/research/custom-permission-row-evidence/repaired/instrument-controls-k203/output-causal-check.json": "b3db1d3bcc452ef06943252a4dc8dea251a23fd9cc6dda07e9ea6eaa99f835c7"
+  }
+}

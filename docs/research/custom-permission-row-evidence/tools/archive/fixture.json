@@ -1,0 +1,327 @@
+{
+  "denialDelivery": {
+    "dropped": "0",
+    "events": [
+      {
+        "captureBefore": "0",
+        "captureIdentity": "1",
+        "cause": "native-access-probe",
+        "mainThread": false,
+        "observation": "1",
+        "origin": {
+          "sourceIdentity": "1",
+          "state": {
+            "bindingRunning": true,
+            "bindingWanted": true,
+            "disposed": false,
+            "generation": 1,
+            "generationTransition": false,
+            "peer": "peer",
+            "pendingPeer": null,
+            "permissionDenied": false,
+            "ready": true
+          }
+        },
+        "revision": "0",
+        "revisionAfterSource": "1",
+        "revisionBeforeSource": "1",
+        "seq": "1",
+        "sourceIdentity": "1",
+        "stage": "source-delivery",
+        "time": 1789477223.4397202,
+        "transitions": [
+          {
+            "after": {
+              "bindingRunning": true,
+              "bindingWanted": true,
+              "disposed": false,
+              "generation": 1,
+              "generationTransition": false,
+              "peer": "peer",
+              "pendingPeer": null,
+              "permissionDenied": true,
+              "ready": true
+            },
+            "before": {
+              "bindingRunning": true,
+              "bindingWanted": true,
+              "disposed": false,
+              "generation": 1,
+              "generationTransition": false,
+              "peer": "peer",
+              "pendingPeer": null,
+              "permissionDenied": false,
+              "ready": true
+            },
+            "step": "pending"
+          },
+          {
+            "after": {
+              "bindingRunning": true,
+              "bindingWanted": false,
+              "disposed": false,
+              "generation": 1,
+              "generationTransition": false,
+              "peer": "peer",
+              "pendingPeer": null,
+              "permissionDenied": true,
+              "ready": false
+            },
+            "before": {
+              "bindingRunning": true,
+              "bindingWanted": true,
+              "disposed": false,
+              "generation": 1,
+              "generationTransition": false,
+              "peer": "peer",
+              "pendingPeer": null,
+              "permissionDenied": true,
+              "ready": true
+            },
+            "step": "source"
+          }
+        ]
+      },
+      {
+        "mainThread": false,
+        "observation": "1",
+        "revision": "0",
+        "seq": "2",
+        "stage": "delivery-return",
+        "time": 1789477223.439724
+      }
+    ],
+    "lastSequence": "2"
+  },
+  "dropped": 0,
+  "events": [
+    {
+      "attribute": "AXRole",
+      "axError": -25211,
+      "callingPID": 16777,
+      "mainThread": false,
+      "observation": "1",
+      "readPerformed": true,
+      "revision": "0",
+      "role": null,
+      "roleTruncated": false,
+      "seq": 1,
+      "stage": "native-permission-observed",
+      "stringType": "7",
+      "targetPID": 42,
+      "time": 1789477223.43969,
+      "trustedAfter": true,
+      "trustedBefore": true,
+      "valueType": null,
+      "verdict": "denied"
+    },
+    {
+      "seq": 2,
+      "source": "native-access-probe",
+      "stage": "permission-cleanup-requested",
+      "time": 1789477223.4396992
+    },
+    {
+      "enabled": false,
+      "listening": false,
+      "seq": 3,
+      "stage": "permission-suspended",
+      "time": 1789477223.440382,
+      "trusted": true
+    },
+    {
+      "seq": 4,
+      "stage": "permission-cleaned",
+      "time": 1789477223.4403958
+    },
+    {
+      "attribute": "AXRole",
+      "axError": 0,
+      "callingPID": 16777,
+      "mainThread": false,
+      "observation": "2",
+      "readPerformed": true,
+      "revision": "1",
+      "role": "AXApplication",
+      "roleTruncated": false,
+      "seq": 5,
+      "stage": "native-permission-observed",
+      "stringType": "7",
+      "targetPID": 42,
+      "time": 1789477223.440476,
+      "trustedAfter": true,
+      "trustedBefore": true,
+      "valueType": "7",
+      "verdict": "usable"
+    },
+    {
+      "enabled": true,
+      "listening": false,
+      "seq": 6,
+      "stage": "permission-resumed",
+      "time": 1789477223.4417381,
+      "trusted": true
+    }
+  ],
+  "lastSequence": 6,
+  "permissionWitness": {
+    "dropped": "0",
+    "events": [
+      {
+        "mainThread": true,
+        "observation": "1",
+        "revision": "0",
+        "seq": "1",
+        "stage": "observation-start",
+        "time": 1789477223.439014
+      },
+      {
+        "attribute": "AXRole",
+        "axError": -25211,
+        "callingPID": 16777,
+        "mainThread": false,
+        "observation": "1",
+        "readPerformed": true,
+        "revision": "0",
+        "role": null,
+        "roleTruncated": false,
+        "seq": "2",
+        "stage": "native-verdict",
+        "stringType": "7",
+        "targetPID": 42,
+        "time": 1789477223.4396892,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valueType": null,
+        "verdict": "denied"
+      },
+      {
+        "mainThread": false,
+        "observation": "1",
+        "revision": "0",
+        "seq": "3",
+        "stage": "worker-result",
+        "stopped": false,
+        "time": 1789477223.439694,
+        "verdict": "denied"
+      },
+      {
+        "alreadySuspended": false,
+        "mainThread": false,
+        "revision": "1",
+        "seq": "4",
+        "stage": "loss",
+        "time": 1789477223.439697
+      },
+      {
+        "denialDelivered": true,
+        "mainThread": false,
+        "observation": "1",
+        "revision": "0",
+        "seq": "5",
+        "stage": "observation-finished",
+        "time": 1789477223.439725
+      },
+      {
+        "mainThread": false,
+        "revision": "1",
+        "seq": "6",
+        "stage": "tap-cleanup-taken",
+        "time": 1789477223.4403791
+      },
+      {
+        "mainThread": true,
+        "revision": "1",
+        "seq": "7",
+        "stage": "cleanup-finished",
+        "time": 1789477223.440394
+      },
+      {
+        "mainThread": true,
+        "observation": "2",
+        "revision": "1",
+        "seq": "8",
+        "stage": "observation-start",
+        "time": 1789477223.4404202
+      },
+      {
+        "attribute": "AXRole",
+        "axError": 0,
+        "callingPID": 16777,
+        "mainThread": false,
+        "observation": "2",
+        "readPerformed": true,
+        "revision": "1",
+        "role": "AXApplication",
+        "roleTruncated": false,
+        "seq": "9",
+        "stage": "native-verdict",
+        "stringType": "7",
+        "targetPID": 42,
+        "time": 1789477223.440475,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valueType": "7",
+        "verdict": "usable"
+      },
+      {
+        "mainThread": false,
+        "observation": "2",
+        "revision": "1",
+        "seq": "10",
+        "stage": "worker-result",
+        "stopped": false,
+        "time": 1789477223.440479,
+        "verdict": "usable"
+      },
+      {
+        "accepted": true,
+        "currentRevision": "1",
+        "mainThread": false,
+        "observation": "2",
+        "revision": "1",
+        "seq": "11",
+        "stage": "usable-admission",
+        "time": 1789477223.440481
+      },
+      {
+        "denialDelivered": false,
+        "mainThread": false,
+        "observation": "2",
+        "revision": "1",
+        "seq": "12",
+        "stage": "observation-finished",
+        "time": 1789477223.4404821
+      },
+      {
+        "cleaned": true,
+        "cleanupRequested": false,
+        "mainThread": false,
+        "observation": "2",
+        "revision": "1",
+        "seq": "13",
+        "stage": "resume-admitted",
+        "time": 1789477223.4417338
+      },
+      {
+        "cleaned": true,
+        "cleanupRequested": false,
+        "enabled": true,
+        "mainThread": false,
+        "observation": "2",
+        "revision": "1",
+        "seq": "14",
+        "stage": "tap-enabled",
+        "time": 1789477223.441736
+      },
+      {
+        "mainThread": true,
+        "pending": false,
+        "seq": "15",
+        "stage": "worker-stopped",
+        "time": 1789477223.443017
+      }
+    ],
+    "lastSequence": "15"
+  }
+}

@@ -1,0 +1,405 @@
+[
+  {
+    "name": "positive",
+    "directory": "positive/measurement",
+    "receipt": "positive/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 2,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": true,
+      "workerReason": null,
+      "strictWitness": {
+        "passed": true,
+        "result": {
+          "events": 15,
+          "observations": 2,
+          "disagreement": 1,
+          "recoveries": 1,
+          "pendingAtEnd": false,
+          "nativeQualification": false
+        }
+      },
+      "causalWitness": {
+        "passed": true,
+        "result": {
+          "strict": {
+            "events": 15,
+            "observations": 2,
+            "disagreement": 1,
+            "recoveries": 1,
+            "pendingAtEnd": false,
+            "nativeQualification": false
+          },
+          "qualifying": [
+            {
+              "observation": "1",
+              "revision": "0",
+              "sourceIdentity": "1"
+            }
+          ],
+          "rejected": [],
+          "nativeQualification": false
+        }
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "setup",
+    "directory": "setup/setup",
+    "receipt": "setup/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "setup",
+      "snapshots": 1,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": true,
+      "workerReason": null,
+      "strictWitness": {
+        "passed": true,
+        "result": {
+          "events": 15,
+          "observations": 2,
+          "disagreement": 1,
+          "recoveries": 1,
+          "pendingAtEnd": false,
+          "nativeQualification": false
+        }
+      },
+      "causalWitness": {
+        "passed": true,
+        "result": {
+          "strict": {
+            "events": 15,
+            "observations": 2,
+            "disagreement": 1,
+            "recoveries": 1,
+            "pendingAtEnd": false,
+            "nativeQualification": false
+          },
+          "qualifying": [
+            {
+              "observation": "1",
+              "revision": "0",
+              "sourceIdentity": "1"
+            }
+          ],
+          "rejected": [],
+          "nativeQualification": false
+        }
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "cleanup",
+    "directory": "cleanup/cleanup",
+    "receipt": "cleanup/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "cleanup",
+      "snapshots": 1,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": true,
+      "workerReason": null,
+      "strictWitness": {
+        "passed": true,
+        "result": {
+          "events": 15,
+          "observations": 2,
+          "disagreement": 1,
+          "recoveries": 1,
+          "pendingAtEnd": false,
+          "nativeQualification": false
+        }
+      },
+      "causalWitness": {
+        "passed": true,
+        "result": {
+          "strict": {
+            "events": 15,
+            "observations": 2,
+            "disagreement": 1,
+            "recoveries": 1,
+            "pendingAtEnd": false,
+            "nativeQualification": false
+          },
+          "qualifying": [
+            {
+              "observation": "1",
+              "revision": "0",
+              "sourceIdentity": "1"
+            }
+          ],
+          "rejected": [],
+          "nativeQualification": false
+        }
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "occupied",
+    "directory": "occupied/measurement",
+    "receipt": "occupied/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 2,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": false,
+      "workerReason": "incomplete worker interval: occupied observation\n\ntrue !== false\n",
+      "strictWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "causalWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "unmatched",
+    "directory": "unmatched/measurement",
+    "receipt": "unmatched/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 2,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": false,
+      "workerReason": "incomplete worker interval: missing matching raw finish",
+      "strictWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "causalWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "export-skew",
+    "directory": "export-skew/measurement",
+    "receipt": "export-skew/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 2,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": false,
+      "workerReason": "incomplete worker interval: missing matching raw finish",
+      "strictWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "causalWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "raw-conflict",
+    "directory": "raw-conflict/measurement",
+    "receipt": "raw-conflict/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 2,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": false,
+      "workerReason": "conflicting stream overlap\n+ actual - expected\n\n  {\n    mainThread: true,\n    observation: '1',\n    revision: '0',\n    seq: '1',\n    stage: 'observation-start',\n+   time: 1789477223.439014\n-   time: 1789477224.439014\n  }\n",
+      "strictWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "causalWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "causal-conflict",
+    "directory": "causal-conflict/measurement",
+    "receipt": "causal-conflict/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 2,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": false,
+      "workerReason": "conflicting stream overlap\n+ actual - expected\n... Skipped lines\n\n  {\n    captureBefore: '0',\n    captureIdentity: '1',\n    cause: 'native-access-probe',\n    mainThread: false,\n...\n    stage: 'source-delivery',\n+   time: 1789477223.4397202,\n-   time: 1789477224.4397202,\n    transitions: [\n      {\n        after: {\n          bindingRunning: true,\n          bindingWanted: true,\n",
+      "strictWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "causalWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "missing-return",
+    "directory": "missing-return/measurement",
+    "receipt": "missing-return/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 1,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": false,
+      "workerReason": "incomplete worker interval: missing actual causal return",
+      "strictWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "causalWitness": {
+        "passed": false,
+        "reason": "incomplete worker interval"
+      },
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "missing-file",
+    "directory": "missing-file/measurement",
+    "receipt": "missing-file/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "ENOENT: no such file or directory, lstat '/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/archive-k219/missing-file/measurement/snapshot-000001.json.gz'",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "corrupt-file",
+    "directory": "corrupt-file/measurement",
+    "receipt": "corrupt-file/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "snapshot length changed\n\n7 !== 1008\n",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "unreferenced-tail",
+    "directory": "unreferenced-tail/measurement",
+    "receipt": "unreferenced-tail/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "missing or unreferenced archive files; retain incomplete prefix\n+ actual - expected\n\n  [\n    'ref-000001.json',\n    'seal.json',\n    'snapshot-000001.json.gz',\n+   'snapshot-000002.json.gz',\n    'start.json'\n  ]\n",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "duplicate-reference",
+    "directory": "duplicate-reference/measurement",
+    "receipt": "duplicate-reference/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "duplicate or unordered archive reference\n+ actual - expected\n\n+ 'ref-000001.json'\n- 'ref-000002.json'\n            ^\n",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "decoded-length",
+    "directory": "decoded-length/measurement",
+    "receipt": "decoded-length/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "decoded length changed\n\n5032 !== 5033\n",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "decoded-digest",
+    "directory": "decoded-digest/measurement",
+    "receipt": "decoded-digest/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "decoded identity changed\n+ actual - expected\n\n+ '36afe6bf07eb7218bb240c015fa76275a6aed15c13f0d19c5ff1328c8f3f07f7'\n- '0000000000000000000000000000000000000000000000000000000000000000'\n",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "cross-phase",
+    "directory": "cross-phase/measurement",
+    "receipt": "cross-phase/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "snapshot crosses phases\n+ actual - expected\n\n+ 'cleanup'\n- 'measurement'\n",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "cap-extension",
+    "directory": "cap-extension/measurement",
+    "receipt": "cap-extension/seal-receipt.json",
+    "result": {
+      "archiveConsistent": false,
+      "reason": "snapshot exceeds phase cap",
+      "workerComplete": false,
+      "nativeQualification": false
+    }
+  },
+  {
+    "name": "complete-nonqualifying",
+    "directory": "complete-nonqualifying/measurement",
+    "receipt": "complete-nonqualifying/seal-receipt.json",
+    "result": {
+      "archiveConsistent": true,
+      "sealed": true,
+      "phase": "measurement",
+      "snapshots": 1,
+      "prefixError": null,
+      "incompleteFiles": [],
+      "workerComplete": true,
+      "workerReason": null,
+      "strictWitness": {
+        "passed": false,
+        "reason": "missing true-trust/apiDisabled witness"
+      },
+      "causalWitness": {
+        "passed": false,
+        "reason": "missing true-trust/apiDisabled witness"
+      },
+      "nativeQualification": false
+    }
+  }
+]
