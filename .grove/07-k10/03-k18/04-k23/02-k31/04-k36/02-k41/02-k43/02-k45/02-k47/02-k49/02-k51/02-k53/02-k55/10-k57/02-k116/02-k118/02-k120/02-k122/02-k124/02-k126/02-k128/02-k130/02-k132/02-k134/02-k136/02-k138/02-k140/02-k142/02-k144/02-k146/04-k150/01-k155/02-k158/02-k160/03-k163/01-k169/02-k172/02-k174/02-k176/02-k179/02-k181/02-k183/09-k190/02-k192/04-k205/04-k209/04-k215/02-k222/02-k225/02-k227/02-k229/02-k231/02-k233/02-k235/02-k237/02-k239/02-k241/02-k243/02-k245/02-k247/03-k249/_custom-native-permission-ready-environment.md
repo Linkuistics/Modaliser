@@ -1,4 +1,4 @@
-# custom-native-permission-ready-environment-k249
+# custom-native-permission-ready-environment-k249 — brief
 
 
 ## Goal
@@ -53,3 +53,38 @@ A completed semantic sequence may still report evidenceComplete:false; consume
 that field independently of completed/exit status. These inert controls establish
 no PNG/content/permission acceptance, environment closure, guest or admission.
 All original native/runtime and complete-consumer requirements remain.
+
+## Decisions (running log)
+
+- The actual k218 whole-launcher replay passed on 2026-09-16. The exact k246
+  replay is running. Tier 2 graph generation 2026-09-15T19:06:24Z returns no
+  preparation/helper functions; helper-capture freshness is not tracked. Direct
+  source reads provide evidence; no exhaustive graph claim is made.
+- Full resource resolution and both environment consumers exceed one focused
+  session. First prepare and consume the corrected helper, its complete-ancestry
+  controller/classifier, retained native SettingsAX and lifecycle monitor with
+  the recorder's local modules and original receipts. Preserve all original
+  full-environment conditions in the consuming successor.
+- Plan: failing tests for exact predecessor identity and safe deployment mapping;
+  exclusively prepare actual byte copies in owned scratch, with explicit modes;
+  freeze inputs and complete output using unchanged k234; exercise real changed,
+  missing, added, metadata and late-input refusals; retain immutable command and
+  before/after receipts. No native action, guest, slot or admission. k223 still
+  owns startup wiring, and guest Node/loader/system commands remain unresolved.
+
+## Prepared observer handoff
+
+k250 delivers the runnable prepared helper/observer resource and its actual
+consumer in tools/prepared-observers/OBSERVERS.md beneath
+docs/research/custom-permission-row-evidence. It binds the k218 corrected
+launcher, k213 controller/classifier, original SettingsAX and k220 monitor, and
+the recorder/readers' local archive/oracle modules. No source or native binary
+is rewritten; the original controls/receipts remain binding.
+
+k251 retains EVERY Done when condition here and in the inherited environment
+chain. This resource is an offline byte-copy/mode preparation, not guest Node,
+loader/system-command availability, guest metadata, trust or runtime-sys. The
+receipt scaffold is byte/structure/anchor checked; payload metadata is frozen
+without self-referential receipt metadata. k223 still owns startup wiring.
+No environment ancestor closes, no native infeasibility is inferred, and no
+setup/start/slot allowance was spent. k193/k197 still require complete evidence.

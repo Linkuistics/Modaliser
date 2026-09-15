@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "inputAnchor": {
+    "path": "/private/tmp/k250-observer-controls-fFVcIf/prepared/input-freeze/completed.json",
+    "sha256": "c1404c0c3ed5d8d6273e0cf451900eb9be6aae6f5584e668ce8c6738dadf48f7",
+    "publishedAtMs": 1789500480974
+  },
+  "startedAtMs": 1789500480975,
+  "preparedAnchor": {
+    "path": "/private/tmp/k250-observer-controls-fFVcIf/prepared/prepared-freeze/completed.json",
+    "sha256": "9f960ffd5675e32828612d61ce0da308eee8d3cdf67b3dc97d9d3843dcba5a4d",
+    "publishedAtMs": 1789500482175
+  },
+  "checkedAtMs": 1789500482177,
+  "identity": {
+    "helper-capture/helper.mjs": {
+      "sha256": "449266e443194d670f09c405e1ba25fab506644a1a90a569e502599451ae4f65",
+      "mode": 420
+    },
+    "composition/settings-helper.mjs": {
+      "sha256": "7ab848a516813caaf23fb6bbcca3879952211f12b8a49601dc4205c3fe207c31",
+      "mode": 420
+    },
+    "native-receipt.mjs": {
+      "sha256": "c44925db44d388f9854212a7aec18a42fb0c2885dc2231c298ea9cd5b330ab53",
+      "mode": 420
+    },
+    "lifecycle/record.mjs": {
+      "sha256": "c8e6dc1e4e906c21f7457e7218039d23bd7420af584921dc428d33a44f59fa62",
+      "mode": 420
+    },
+    "lifecycle/read.mjs": {
+      "sha256": "402a38e51beb92a40706b5a7d3b1732e14f35d9c270e33e549fb9b2ca4728e1a",
+      "mode": 420
+    },
+    "lifecycle/check.mjs": {
+      "sha256": "f94ec0d6f0ea5da5e16ceb15ec35a317b48fd95b2aa3526267f950e2e311706d",
+      "mode": 420
+    },
+    "archive/archive.mjs": {
+      "sha256": "109bc4f9f1031f43c524e74e01004fb3d6c2e03cb595136fa8615be634fb1853",
+      "mode": 420
+    },
+    "archive/snapshot.mjs": {
+      "sha256": "afee213924cb6e98026f8b9307f6deb38bc3ad06621b6af5205412e26aaefe76",
+      "mode": 420
+    },
+    "archive/read.mjs": {
+      "sha256": "0183fe9df9efe6fb8f536ca29bfd484a553da224ff2abab017abb9d837da859b",
+      "mode": 420
+    },
+    "archive/oracles/witness-oracle.mjs": {
+      "sha256": "3c421d585828ddf83cc1fdc8ece960e07e940ca7ad80e59c4c00a50606a692ab",
+      "mode": 420
+    },
+    "archive/oracles/causal-oracle.mjs": {
+      "sha256": "bc411f8bc194e69a95f5b87fb5672fc2a934ed21d2f8f455c6c572c44fe0694c",
+      "mode": 420
+    },
+    "bin/SettingsAX": {
+      "sha256": "1b7faa74d8acbecc4794163051cecee466c6afa8c22ad446c3803f8f48598be8",
+      "mode": 493
+    },
+    "bin/monitor": {
+      "sha256": "bc7bbf0b0e124e044b93ed4ca27b89ddf35b98d958161e3840443f0acfbfdb96",
+      "mode": 493
+    }
+  },
+  "outputs": {
+    "deployment.json": {
+      "kind": "file",
+      "sha256": "fd31bac2de87709e788ac3ddcd7b186fd79ceb97dfce3c6673dae911b53751fa"
+    },
+    "input-freeze": {
+      "kind": "directory"
+    },
+    "input-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "c1404c0c3ed5d8d6273e0cf451900eb9be6aae6f5584e668ce8c6738dadf48f7"
+    },
+    "input-freeze/freeze": {
+      "kind": "directory"
+    },
+    "input-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "dfa272dd56a5f16bf4655638c385ec571c71589eaaca5e24bed3eb7e41425d86"
+    },
+    "input-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "input-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "16822799118bcfa228241e0320ca9f854e261cde35060493061ff87d08a87a0c"
+    },
+    "input-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "16822799118bcfa228241e0320ca9f854e261cde35060493061ff87d08a87a0c"
+    },
+    "input-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "336ac93088481a600849fc59b18a9cefcfc8a4c6436a0d74ed11c7002774770c"
+    },
+    "input-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "24a56752ecb92a0835f8f1418e5e2d9fdbd9a9a5c69301799b38c2a4751a587c"
+    },
+    "input-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "deb975080b800aa5d7562d02d1d6f1ad224d34c90effc63e7f49b1e7ea67bbd6"
+    },
+    "input-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "ed710954872072b09d8b6ac861fe5b47770f6b8b84eaa2af0d4e1cacab2f4e3a"
+    },
+    "inputs.json": {
+      "kind": "file",
+      "sha256": "01e4894dffa139bd32b4e9de2c431a8e1392f9044abaa4205be1050aa977d927"
+    },
+    "prepared-freeze": {
+      "kind": "directory"
+    },
+    "prepared-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "9f960ffd5675e32828612d61ce0da308eee8d3cdf67b3dc97d9d3843dcba5a4d"
+    },
+    "prepared-freeze/freeze": {
+      "kind": "directory"
+    },
+    "prepared-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "b6ee38629fb8e3e15e1924e2adc5375bb68559d7e77d37c27663cc9f8be00c99"
+    },
+    "prepared-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "prepared-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "717de3cb51fb7cd4cef480d0e9622d7341b6dd37a96551d222cad69b95ecabe7"
+    },
+    "prepared-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "717de3cb51fb7cd4cef480d0e9622d7341b6dd37a96551d222cad69b95ecabe7"
+    },
+    "prepared-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "d5c70213d306eeee5fe470811fa88c73ca3d83c9fa5033be9062bd12af10838b"
+    },
+    "prepared-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "87a9fc1c968cbf3ed47223f6181046fd018cfb900e4fa950f6d70ce364553715"
+    },
+    "prepared-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "063eb90c726dd9cf0f22ad433181503705b0f8b3606ba1234292dc7753be0f0c"
+    },
+    "prepared-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "402093966f20392aca547944ed79d4cbfe28f22bfeb557c726f87d62bc9fea0e"
+    },
+    "prepared.json": {
+      "kind": "file",
+      "sha256": "c098e3fca3f4834a934c3161a491bb6be1825c4135a02c0da7769205625fa4e2"
+    },
+    "work": {
+      "kind": "directory"
+    },
+    "work/archive": {
+      "kind": "directory"
+    },
+    "work/archive/archive.mjs": {
+      "kind": "file",
+      "sha256": "109bc4f9f1031f43c524e74e01004fb3d6c2e03cb595136fa8615be634fb1853"
+    },
+    "work/archive/oracles": {
+      "kind": "directory"
+    },
+    "work/archive/oracles/causal-oracle.mjs": {
+      "kind": "file",
+      "sha256": "bc411f8bc194e69a95f5b87fb5672fc2a934ed21d2f8f455c6c572c44fe0694c"
+    },
+    "work/archive/oracles/witness-oracle.mjs": {
+      "kind": "file",
+      "sha256": "3c421d585828ddf83cc1fdc8ece960e07e940ca7ad80e59c4c00a50606a692ab"
+    },
+    "work/archive/read.mjs": {
+      "kind": "file",
+      "sha256": "0183fe9df9efe6fb8f536ca29bfd484a553da224ff2abab017abb9d837da859b"
+    },
+    "work/archive/snapshot.mjs": {
+      "kind": "file",
+      "sha256": "afee213924cb6e98026f8b9307f6deb38bc3ad06621b6af5205412e26aaefe76"
+    },
+    "work/bin": {
+      "kind": "directory"
+    },
+    "work/bin/SettingsAX": {
+      "kind": "file",
+      "sha256": "1b7faa74d8acbecc4794163051cecee466c6afa8c22ad446c3803f8f48598be8"
+    },
+    "work/bin/monitor": {
+      "kind": "file",
+      "sha256": "bc7bbf0b0e124e044b93ed4ca27b89ddf35b98d958161e3840443f0acfbfdb96"
+    },
+    "work/composition": {
+      "kind": "directory"
+    },
+    "work/composition/settings-helper.mjs": {
+      "kind": "file",
+      "sha256": "7ab848a516813caaf23fb6bbcca3879952211f12b8a49601dc4205c3fe207c31"
+    },
+    "work/helper-capture": {
+      "kind": "directory"
+    },
+    "work/helper-capture/helper.mjs": {
+      "kind": "file",
+      "sha256": "449266e443194d670f09c405e1ba25fab506644a1a90a569e502599451ae4f65"
+    },
+    "work/lifecycle": {
+      "kind": "directory"
+    },
+    "work/lifecycle/check.mjs": {
+      "kind": "file",
+      "sha256": "f94ec0d6f0ea5da5e16ceb15ec35a317b48fd95b2aa3526267f950e2e311706d"
+    },
+    "work/lifecycle/read.mjs": {
+      "kind": "file",
+      "sha256": "402a38e51beb92a40706b5a7d3b1732e14f35d9c270e33e549fb9b2ca4728e1a"
+    },
+    "work/lifecycle/record.mjs": {
+      "kind": "file",
+      "sha256": "c8e6dc1e4e906c21f7457e7218039d23bd7420af584921dc428d33a44f59fa62"
+    },
+    "work/native-receipt.mjs": {
+      "kind": "file",
+      "sha256": "c44925db44d388f9854212a7aec18a42fb0c2885dc2231c298ea9cd5b330ab53"
+    }
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "signatureTrustVerified": false,
+  "observersDeployed": false,
+  "guestSlotsReserved": 0
+}

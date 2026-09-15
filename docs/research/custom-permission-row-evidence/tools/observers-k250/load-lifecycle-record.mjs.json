@@ -1,0 +1,19 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/private/tmp/k250-observer-controls-fFVcIf/prepared/work/lifecycle/record.mjs",
+    "--help"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "LANG": "C"
+  },
+  "startedAtMs": 1789500486249,
+  "completedAtMs": 1789500486282,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "Archive lifecycle JSONL independently into new setup/measurement/cleanup directories.\nUsage: node record.mjs STREAM_OR_MINUS NEW_OUTPUT_ROOT PLAN.json\nPLAN is three {phase,startMs,capMs} objects, contiguous on monitor elapsed milliseconds.\nMinus reads stdin incrementally. Every event gets an exclusive gzip snapshot and digest receipt.\nOne writer; existing output refuses. Errors retain partial archives; never resume them.\nExit 0: stream ended and receipts sealed. Exit 1: incomplete/failure. Exit 2: usage.\nExample: node record.mjs /tmp/lifecycle.jsonl /tmp/new-lifecycle /tmp/plan.json\nSee LIFECYCLE.md. This does not launch a monitor or allocate a guest.\n",
+  "stderr": ""
+}

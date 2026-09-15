@@ -1,0 +1,863 @@
+{
+  "version": 1,
+  "predecessorResults": {
+    "capture": {
+      "verified": true,
+      "cases": [
+        {
+          "name": "remove-success",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": true,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "confirmation-success",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": true,
+          "status": 0,
+          "captures": 2,
+          "captureFailures": [],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "add-later-success",
+          "mode": "add",
+          "completed": true,
+          "evidenceComplete": true,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [],
+          "actions": [
+            "Add",
+            "file:///Applications",
+            "file:///Applications/Modaliser.app",
+            "Open",
+            "Modaliser_Toggle",
+            "Later"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "remove-failure",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "screen capture failed"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "confirmation-failure",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 2,
+          "captureFailures": [
+            "screen capture failed",
+            "screen capture failed"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "add-later-failure",
+          "mode": "add",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "screen capture failed"
+          ],
+          "actions": [
+            "Add",
+            "file:///Applications",
+            "file:///Applications/Modaliser.app",
+            "Open",
+            "Modaliser_Toggle",
+            "Later"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "remove-signal",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "screen capture failed"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "confirmation-signal",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 2,
+          "captureFailures": [
+            "screen capture failed",
+            "screen capture failed"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "add-later-signal",
+          "mode": "add",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "screen capture failed"
+          ],
+          "actions": [
+            "Add",
+            "file:///Applications",
+            "file:///Applications/Modaliser.app",
+            "Open",
+            "Modaliser_Toggle",
+            "Later"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "remove-missing",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "screen capture failed"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "confirmation-missing",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 2,
+          "captureFailures": [
+            "screen capture failed",
+            "screen capture failed"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "add-later-missing",
+          "mode": "add",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "screen capture failed"
+          ],
+          "actions": [
+            "Add",
+            "file:///Applications",
+            "file:///Applications/Modaliser.app",
+            "Open",
+            "Modaliser_Toggle",
+            "Later"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "remove-throw",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "inert spawn throw"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "confirmation-throw",
+          "mode": "remove",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 2,
+          "captureFailures": [
+            "inert spawn throw",
+            "inert spawn throw"
+          ],
+          "actions": [
+            "file:///Applications/Modaliser.app",
+            "Remove",
+            "Remove"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "add-later-throw",
+          "mode": "add",
+          "completed": true,
+          "evidenceComplete": false,
+          "status": 0,
+          "captures": 1,
+          "captureFailures": [
+            "inert spawn throw"
+          ],
+          "actions": [
+            "Add",
+            "file:///Applications",
+            "file:///Applications/Modaliser.app",
+            "Open",
+            "Modaliser_Toggle",
+            "Later"
+          ],
+          "nativeClassifications": [
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success",
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "inspect",
+          "mode": "inspect",
+          "completed": true,
+          "evidenceComplete": true,
+          "status": 0,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [],
+          "nativeClassifications": [],
+          "controller": "k213"
+        },
+        {
+          "name": "absent",
+          "mode": "absent",
+          "completed": true,
+          "evidenceComplete": true,
+          "status": 0,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [],
+          "nativeClassifications": [],
+          "controller": "k213"
+        },
+        {
+          "name": "off",
+          "mode": "off",
+          "completed": true,
+          "evidenceComplete": true,
+          "status": 0,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [
+            "Modaliser_Toggle"
+          ],
+          "nativeClassifications": [
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "on",
+          "mode": "on",
+          "completed": true,
+          "evidenceComplete": true,
+          "status": 0,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [
+            "Modaliser_Toggle"
+          ],
+          "nativeClassifications": [
+            "returned-success"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "prefix-refused",
+          "mode": "remove",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 1,
+          "captureFailures": [],
+          "actions": [
+            "file:///Applications/Modaliser.app"
+          ],
+          "nativeClassifications": [
+            "refused-before-entry"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "press-prefix-refused",
+          "mode": "off",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [
+            "Modaliser_Toggle"
+          ],
+          "nativeClassifications": [
+            "refused-before-entry"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "prefix-entered",
+          "mode": "remove",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 1,
+          "captureFailures": [],
+          "actions": [
+            "file:///Applications/Modaliser.app"
+          ],
+          "nativeClassifications": [
+            "entered-without-return"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "press-prefix-entered",
+          "mode": "off",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [
+            "Modaliser_Toggle"
+          ],
+          "nativeClassifications": [
+            "entered-without-return"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "prefix-error",
+          "mode": "remove",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 1,
+          "captureFailures": [],
+          "actions": [
+            "file:///Applications/Modaliser.app"
+          ],
+          "nativeClassifications": [
+            "returned-error"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "press-prefix-error",
+          "mode": "off",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [
+            "Modaliser_Toggle"
+          ],
+          "nativeClassifications": [
+            "returned-error"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "prefix-process-failed",
+          "mode": "remove",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 1,
+          "captureFailures": [],
+          "actions": [
+            "file:///Applications/Modaliser.app"
+          ],
+          "nativeClassifications": [
+            "returned-success-process-failed"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "press-prefix-process-failed",
+          "mode": "off",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [
+            "Modaliser_Toggle"
+          ],
+          "nativeClassifications": [
+            "returned-success-process-failed"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "prefix-malformed",
+          "mode": "remove",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 1,
+          "captureFailures": [],
+          "actions": [
+            "file:///Applications/Modaliser.app"
+          ],
+          "nativeClassifications": [
+            "indeterminate-prefix"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "press-prefix-malformed",
+          "mode": "off",
+          "completed": false,
+          "evidenceComplete": false,
+          "status": 1,
+          "captures": 0,
+          "captureFailures": [],
+          "actions": [
+            "Modaliser_Toggle"
+          ],
+          "nativeClassifications": [
+            "indeterminate-prefix"
+          ],
+          "controller": "k213"
+        },
+        {
+          "name": "original-success",
+          "scopeError": "operation is not defined",
+          "evidenceComplete": true
+        },
+        {
+          "name": "original-failure",
+          "scopeError": "operation is not defined",
+          "evidenceComplete": true
+        },
+        {
+          "name": "missing-flag-rejected",
+          "completed": true,
+          "evidenceComplete": true
+        },
+        {
+          "name": "missing-capture-remove-rejected",
+          "completed": true,
+          "captures": 0
+        },
+        {
+          "name": "missing-capture-add-rejected",
+          "completed": true,
+          "captures": 0
+        },
+        {
+          "name": "old-controller-rejected",
+          "completed": false,
+          "missingWindowAncestor": true
+        }
+      ],
+      "nativeAdmission": false,
+      "guestSlotsReserved": 0
+    },
+    "composition": {
+      "task": "custom-native-permission-helper-composition-k213",
+      "passed": true,
+      "positiveRequests": 35,
+      "rejectingControls": 94,
+      "historyGaps": 14,
+      "nativeAdmission": false,
+      "nativeQualification": false,
+      "guestSlotsReserved": 0,
+      "revalidated": true,
+      "output": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition-k213"
+    },
+    "lifecycle": {
+      "revalidated": true,
+      "cases": 10,
+      "nativeAdmission": false,
+      "nativeQualification": false
+    }
+  },
+  "checked": {
+    "request": {
+      "anchor": {
+        "path": "/private/tmp/k250-observer-controls-fFVcIf/prepared/completed.json",
+        "sha256": "20f0042a827af40795f37f5926f7a079716e068839ccab37902a75262867d824",
+        "publishedAtMs": 1789500482629
+      },
+      "originalStartupMs": 1789500482630
+    },
+    "identity": {
+      "helper-capture/helper.mjs": {
+        "sha256": "449266e443194d670f09c405e1ba25fab506644a1a90a569e502599451ae4f65",
+        "mode": 420
+      },
+      "composition/settings-helper.mjs": {
+        "sha256": "7ab848a516813caaf23fb6bbcca3879952211f12b8a49601dc4205c3fe207c31",
+        "mode": 420
+      },
+      "native-receipt.mjs": {
+        "sha256": "c44925db44d388f9854212a7aec18a42fb0c2885dc2231c298ea9cd5b330ab53",
+        "mode": 420
+      },
+      "lifecycle/record.mjs": {
+        "sha256": "c8e6dc1e4e906c21f7457e7218039d23bd7420af584921dc428d33a44f59fa62",
+        "mode": 420
+      },
+      "lifecycle/read.mjs": {
+        "sha256": "402a38e51beb92a40706b5a7d3b1732e14f35d9c270e33e549fb9b2ca4728e1a",
+        "mode": 420
+      },
+      "lifecycle/check.mjs": {
+        "sha256": "f94ec0d6f0ea5da5e16ceb15ec35a317b48fd95b2aa3526267f950e2e311706d",
+        "mode": 420
+      },
+      "archive/archive.mjs": {
+        "sha256": "109bc4f9f1031f43c524e74e01004fb3d6c2e03cb595136fa8615be634fb1853",
+        "mode": 420
+      },
+      "archive/snapshot.mjs": {
+        "sha256": "afee213924cb6e98026f8b9307f6deb38bc3ad06621b6af5205412e26aaefe76",
+        "mode": 420
+      },
+      "archive/read.mjs": {
+        "sha256": "0183fe9df9efe6fb8f536ca29bfd484a553da224ff2abab017abb9d837da859b",
+        "mode": 420
+      },
+      "archive/oracles/witness-oracle.mjs": {
+        "sha256": "3c421d585828ddf83cc1fdc8ece960e07e940ca7ad80e59c4c00a50606a692ab",
+        "mode": 420
+      },
+      "archive/oracles/causal-oracle.mjs": {
+        "sha256": "bc411f8bc194e69a95f5b87fb5672fc2a934ed21d2f8f455c6c572c44fe0694c",
+        "mode": 420
+      },
+      "bin/SettingsAX": {
+        "sha256": "1b7faa74d8acbecc4794163051cecee466c6afa8c22ad446c3803f8f48598be8",
+        "mode": 493
+      },
+      "bin/monitor": {
+        "sha256": "bc7bbf0b0e124e044b93ed4ca27b89ddf35b98d958161e3840443f0acfbfdb96",
+        "mode": 493
+      }
+    },
+    "cases": [
+      "complete prepared observers consume",
+      "substitution refuses: helper-capture/helper.mjs",
+      "substitution refuses: composition/settings-helper.mjs",
+      "substitution refuses: bin/SettingsAX",
+      "substitution refuses: bin/monitor",
+      "substitution refuses: archive/oracles/causal-oracle.mjs",
+      "missing resource refuses: native-receipt.mjs",
+      "missing resource refuses: bin/monitor",
+      "missing resource refuses: archive/oracles/witness-oracle.mjs",
+      "unenumerated observer refuses",
+      "changed executable mode refuses",
+      "changed observer xattr refuses",
+      "same-byte external link refuses",
+      "late undeclared observer root refuses",
+      "completion at original startup refuses",
+      "replaced external observer digest refuses",
+      "existing prepared subject refuses overwrite",
+      "prepared local modules load: helper-capture/helper.mjs",
+      "prepared local modules load: lifecycle/record.mjs",
+      "prepared local modules load: lifecycle/check.mjs"
+    ]
+  },
+  "outputs": {
+    "after.json": {
+      "kind": "file",
+      "sha256": "fbf980f4d01c973b297d3cda3ccf156f18916f332bbd2e1554ca1ea010815677"
+    },
+    "before.json": {
+      "kind": "file",
+      "sha256": "fbf980f4d01c973b297d3cda3ccf156f18916f332bbd2e1554ca1ea010815677"
+    },
+    "capture.json": {
+      "kind": "file",
+      "sha256": "1be6146ce041cb36d6bb45531676f47deadac828cc091a5f147f7a60ba2a6e9e"
+    },
+    "composition.json": {
+      "kind": "file",
+      "sha256": "6d868287b98cc57ffbf2c9f24dff1bc259afbff7bceb5e16f94b02fc2cb88ffc"
+    },
+    "lifecycle.json": {
+      "kind": "file",
+      "sha256": "eee5d925ecc7bd8331b28c95f61dd2f15c2d3ddd75f43d1d8aeb8b60ae059e07"
+    },
+    "load-helper-capture-helper.mjs.json": {
+      "kind": "file",
+      "sha256": "db8c8d4671c48b056375b431bda2f38e14a8c9c80a462b8c65ca7b98a59f1079"
+    },
+    "load-lifecycle-check.mjs.json": {
+      "kind": "file",
+      "sha256": "78a2c1d96d2e352a78b6351b5265fd563767a34fe913f0cce77ab8401eda7aac"
+    },
+    "load-lifecycle-record.mjs.json": {
+      "kind": "file",
+      "sha256": "7a27b1c59008e56be2bf666219a1dccb459e74dfad136858dc85ade30e6ada11"
+    },
+    "prepared-receipts": {
+      "kind": "directory"
+    },
+    "prepared-receipts/completed.json": {
+      "kind": "file",
+      "sha256": "20f0042a827af40795f37f5926f7a079716e068839ccab37902a75262867d824"
+    },
+    "prepared-receipts/deployment.json": {
+      "kind": "file",
+      "sha256": "fd31bac2de87709e788ac3ddcd7b186fd79ceb97dfce3c6673dae911b53751fa"
+    },
+    "prepared-receipts/input-freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "c1404c0c3ed5d8d6273e0cf451900eb9be6aae6f5584e668ce8c6738dadf48f7"
+    },
+    "prepared-receipts/input-freeze/freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "dfa272dd56a5f16bf4655638c385ec571c71589eaaca5e24bed3eb7e41425d86"
+    },
+    "prepared-receipts/input-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "prepared-receipts/input-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "16822799118bcfa228241e0320ca9f854e261cde35060493061ff87d08a87a0c"
+    },
+    "prepared-receipts/input-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "16822799118bcfa228241e0320ca9f854e261cde35060493061ff87d08a87a0c"
+    },
+    "prepared-receipts/input-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "336ac93088481a600849fc59b18a9cefcfc8a4c6436a0d74ed11c7002774770c"
+    },
+    "prepared-receipts/input-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "24a56752ecb92a0835f8f1418e5e2d9fdbd9a9a5c69301799b38c2a4751a587c"
+    },
+    "prepared-receipts/input-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "deb975080b800aa5d7562d02d1d6f1ad224d34c90effc63e7f49b1e7ea67bbd6"
+    },
+    "prepared-receipts/input-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "ed710954872072b09d8b6ac861fe5b47770f6b8b84eaa2af0d4e1cacab2f4e3a"
+    },
+    "prepared-receipts/inputs.json": {
+      "kind": "file",
+      "sha256": "01e4894dffa139bd32b4e9de2c431a8e1392f9044abaa4205be1050aa977d927"
+    },
+    "prepared-receipts/prepared-freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "9f960ffd5675e32828612d61ce0da308eee8d3cdf67b3dc97d9d3843dcba5a4d"
+    },
+    "prepared-receipts/prepared-freeze/freeze": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "b6ee38629fb8e3e15e1924e2adc5375bb68559d7e77d37c27663cc9f8be00c99"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "717de3cb51fb7cd4cef480d0e9622d7341b6dd37a96551d222cad69b95ecabe7"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "717de3cb51fb7cd4cef480d0e9622d7341b6dd37a96551d222cad69b95ecabe7"
+    },
+    "prepared-receipts/prepared-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "d5c70213d306eeee5fe470811fa88c73ca3d83c9fa5033be9062bd12af10838b"
+    },
+    "prepared-receipts/prepared-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "87a9fc1c968cbf3ed47223f6181046fd018cfb900e4fa950f6d70ce364553715"
+    },
+    "prepared-receipts/prepared-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "063eb90c726dd9cf0f22ad433181503705b0f8b3606ba1234292dc7753be0f0c"
+    },
+    "prepared-receipts/prepared-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "402093966f20392aca547944ed79d4cbfe28f22bfeb557c726f87d62bc9fea0e"
+    },
+    "prepared-receipts/prepared.json": {
+      "kind": "file",
+      "sha256": "c098e3fca3f4834a934c3161a491bb6be1825c4135a02c0da7769205625fa4e2"
+    },
+    "request.json": {
+      "kind": "file",
+      "sha256": "05ad0788fed41c1ff65336c497a43388999db0703e068d06c6300424f9b8b53d"
+    },
+    "xattr-add.json": {
+      "kind": "file",
+      "sha256": "c003c1397fd71778cfdcbe9ed48514a0865e1d35ea97a1fa7d9c7438b7f854e1"
+    },
+    "xattr-remove.json": {
+      "kind": "file",
+      "sha256": "9a76ad56c1a7b2632501d96046bb023566b0d90cea448b5b13e8eec478364a29"
+    }
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "signatureTrustVerified": false,
+  "observersDeployed": false,
+  "guestSlotsReserved": 0
+}

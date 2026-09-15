@@ -1,0 +1,20 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition/check.mjs",
+    "--verify",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition-k213"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "LANG": "C"
+  },
+  "startedAtMs": 1789500476589,
+  "completedAtMs": 1789500479491,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "{\"task\":\"custom-native-permission-helper-composition-k213\",\"passed\":true,\"positiveRequests\":35,\"rejectingControls\":94,\"historyGaps\":14,\"nativeAdmission\":false,\"nativeQualification\":false,\"guestSlotsReserved\":0,\"revalidated\":true,\"output\":\"/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition-k213\"}\n",
+  "stderr": ""
+}

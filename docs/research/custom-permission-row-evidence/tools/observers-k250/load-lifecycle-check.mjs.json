@@ -1,0 +1,19 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/private/tmp/k250-observer-controls-fFVcIf/prepared/work/lifecycle/check.mjs",
+    "--help"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "LANG": "C"
+  },
+  "startedAtMs": 1789500486282,
+  "completedAtMs": 1789500486314,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "Check composed lifecycle and raw/causal archives offline. Never admits a native run.\nUsage: node check.mjs INPUT.json\nINPUT: lifecycle [{directory,receipt}], worker {directory,receipt}, interval, controlProcess.\nAll paths resolve from the working directory. See LIFECYCLE.md for identity and archive contracts.\nExit 0: consistent complete evidence and setup control shapes. Exit 1: refused. Exit 2: usage.\nExample: node check.mjs /tmp/lifecycle-controls/positive/input.json\n",
+  "stderr": ""
+}
