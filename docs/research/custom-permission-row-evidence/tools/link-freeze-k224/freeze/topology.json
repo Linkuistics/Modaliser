@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "specPath": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze-k224/inputs.json",
+  "specCanonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze-k224/inputs.json",
+  "specSHA256": "12b471158fd25330a0ecc5805a757a52fcd97d84804a7bdf7236a4d2996b63ac",
+  "roots": [
+    {
+      "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze",
+      "resolved": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze"
+    },
+    {
+      "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze",
+      "resolved": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze"
+    },
+    {
+      "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221",
+      "resolved": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221"
+    },
+    {
+      "path": "/opt/homebrew/bin/node",
+      "resolved": "/opt/homebrew/Cellar/node/26.8.2/bin/node"
+    }
+  ],
+  "exclusions": [],
+  "entries": {
+    "/opt/homebrew/bin/node": {
+      "kind": "link",
+      "mode": 493,
+      "target": "../Cellar/node/26.8.2/bin/node",
+      "resolved": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+      "resolvedKind": "file",
+      "resolvedMode": 365
+    },
+    "/opt/homebrew/Cellar/node/26.8.2/bin/node": {
+      "kind": "file",
+      "mode": 365,
+      "bytes": 50288,
+      "sha256": "902b6a6984d5d825829ea9064ab73b734548df37bc0683990dca31c8dc2a9253"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze": {
+      "kind": "directory",
+      "mode": 493,
+      "children": [
+        "FREEZE.md",
+        "controls.mjs",
+        "freeze.mjs",
+        "freeze.test.mjs"
+      ]
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221": {
+      "kind": "directory",
+      "mode": 493,
+      "children": [
+        "composition-launcher.json",
+        "composition.stderr",
+        "composition.stdout",
+        "freeze",
+        "lifecycle-launcher.json",
+        "lifecycle.stderr",
+        "lifecycle.stdout",
+        "plan.json",
+        "result.json",
+        "tests-launcher.json",
+        "tests.stderr",
+        "tests.stdout",
+        "verification-after.json",
+        "verification-before.json"
+      ]
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/composition-launcher.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 373,
+      "sha256": "8209a548c43797ed8541d80517c96160f2bd017083b8b4730fe9189c4b0172f8"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/composition.stderr": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/composition.stdout": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 345,
+      "sha256": "29356e6a878c41af56ef4edec49bdd3b2aa2745ba115dcdcf49c3679ba3c12d0"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/freeze": {
+      "kind": "directory",
+      "mode": 493,
+      "children": [
+        "after.json",
+        "before.json",
+        "completed.json"
+      ]
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/freeze/after.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 326310,
+      "sha256": "97157e6a31ba5a6b93b52e4e63d5e0159b733d928bd992b8d3df24f8f8a4f645"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/freeze/before.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 326310,
+      "sha256": "97157e6a31ba5a6b93b52e4e63d5e0159b733d928bd992b8d3df24f8f8a4f645"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/freeze/completed.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 3033,
+      "sha256": "8f6e24e70ad05ac038125cf54a517f8ed11f8950229be908624c3c6dd91c2efa"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/lifecycle-launcher.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 372,
+      "sha256": "e2e0078590731ada844ef906ead14301e0f1e034708b1814a8aca8b2f26089bf"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/lifecycle.stderr": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/lifecycle.stdout": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 84,
+      "sha256": "d7f54ab5f07c802406342133933c15d81ac33a52cead56831e092c2dc2da5bc8"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/plan.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 956,
+      "sha256": "8ee54768098ae884c0233ba5cd6825ecb4457b4f7958347cee5b0c9a3a24abb2"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/result.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 3829,
+      "sha256": "31f86131fbd41e6610d51919e8f23d331cac92155f7be602ddf861fe2c985934"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/tests-launcher.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 288,
+      "sha256": "d152d2725da9ea691b5a112592064cef18df2ec75c027993049404b66f8bfa73"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/tests.stderr": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/tests.stdout": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 3127,
+      "sha256": "045094da2faafc8e0194e433a02db6256db78dc61dce0a2ea98f2b67804af542"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/verification-after.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 223,
+      "sha256": "a5cf29d7b48181d7f7e728f14f56a4737e1becec439ecd7aa3531f5f5449863e"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/verification-before.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 223,
+      "sha256": "a5cf29d7b48181d7f7e728f14f56a4737e1becec439ecd7aa3531f5f5449863e"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/controls.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 5774,
+      "sha256": "921eac0889f57e9a33ee939da6e4ebae66282ffa82e89caa73915f38c5654f50"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/FREEZE.md": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 5017,
+      "sha256": "a6b69261133f9ce716b1399a689f2651a5f285500347ddb180aa2545f44053e3"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 8713,
+      "sha256": "03330ed28874119222607637e4eb49d8e51193cc4fde7914a1665279199be3f0"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.test.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 4515,
+      "sha256": "359f2c0f4302f5ec0788ef5d10cf53b934449f9bf08374add8281ea8631bd088"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze": {
+      "kind": "directory",
+      "mode": 493,
+      "children": [
+        "LINK-FREEZE.md",
+        "controls.mjs",
+        "link-freeze.mjs",
+        "link-freeze.test.mjs"
+      ]
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze-k224/inputs.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 399,
+      "sha256": "12b471158fd25330a0ecc5805a757a52fcd97d84804a7bdf7236a4d2996b63ac"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/controls.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 6335,
+      "sha256": "d942aa5e6904797bb8450b28c3e081f096680d1814e3171d0f22397d6a5a604e"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/LINK-FREEZE.md": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 6174,
+      "sha256": "7acecc186810612ab32a3b53d60ed9aded7174703fc0212fbcbd0b5c276d35e4"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 11600,
+      "sha256": "d6d16c9ca9a42eacd0b16b23292a3c9a091e8df14167709438f4c23b714f16f4"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.test.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 10155,
+      "sha256": "83f155a277b73e6faad0c80ffa0d6b3fdd6cf2250fd798dd9da5f9471ff8830e"
+    }
+  }
+}

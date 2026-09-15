@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "nodeVersion": "v26.8.2",
+  "anchor": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze-k224/freeze/completed.json",
+    "sha256": "325549d8c734257fec5365b24145420fde093ec3531fbf75a43544b696f52610",
+    "publishedAtMs": 1789485930697
+  },
+  "startedAtMs": 1789485930698,
+  "linkedInput": "/opt/homebrew/bin/node",
+  "prerequisite": {
+    "name": "predecessor",
+    "result": {
+      "revalidated": true,
+      "cases": 18,
+      "nativeAdmission": false
+    }
+  },
+  "checks": {
+    "name": "tests",
+    "cases": [
+      "ok 1 - framework links and their targets pass the actual freeze consumer",
+      "ok 2 - changed resolved bytes refuse through the consumer",
+      "ok 3 - missing target refuses through consumption",
+      "ok 4 - new unenumerated file refuses through consumption",
+      "ok 5 - new empty directory refuses through consumption",
+      "ok 6 - removed link refuses through consumption",
+      "ok 7 - retargeted link to identical bytes refuses through consumption",
+      "ok 8 - link replaced by regular file refuses through consumption",
+      "ok 9 - changed directory mode refuses through consumption",
+      "ok 10 - changed target mode refuses through consumption",
+      "ok 11 - changed plan refuses through consumption",
+      "ok 12 - extra receipt entry refuses through consumption",
+      "ok 13 - changed topology receipt refuses through consumption",
+      "ok 14 - changed inner receipt refuses through consumption",
+      "ok 15 - external linked directory contents are included and cannot drift",
+      "ok 16 - intermediate links with dot-dot use filesystem resolution order",
+      "ok 17 - ancestor alias retargeting is detected even with identical trees",
+      "ok 18 - dangling link refuses creation",
+      "ok 19 - link cycle refuses creation",
+      "ok 20 - directory cycle refuses creation",
+      "ok 21 - output inside input refuses creation",
+      "ok 22 - output inside external link target refuses creation",
+      "ok 23 - occupied output refuses creation",
+      "ok 24 - input directory as exclusion refuses creation",
+      "ok 25 - root excluded refuses creation",
+      "ok 26 - overlapping roots refuses creation",
+      "ok 27 - explicit output subtree allows new output but not an alias into it",
+      "ok 28 - pre-existing link to an excluded empty directory refuses creation",
+      "ok 29 - publication and original-start evidence cannot be omitted or late",
+      "ok 30 - moved receipt cannot pass using the original anchor",
+      "ok 31 - external intermediate directory mode is pinned without unrelated sibling contents",
+      "ok 32 - unsupported socket input refuses without treating it as file bytes"
+    ]
+  },
+  "outputs": {
+    "freeze/completed.json": "325549d8c734257fec5365b24145420fde093ec3531fbf75a43544b696f52610",
+    "freeze/files/after.json": "f5c165d7237c36ccd4679a4a5d58111b2c98578b4e3e79779ea54fab032b3abb",
+    "freeze/files/before.json": "f5c165d7237c36ccd4679a4a5d58111b2c98578b4e3e79779ea54fab032b3abb",
+    "freeze/files/completed.json": "c1af7ea612e6af713b821810950185e7dbbfb501a60f2ced49e814e886ba5b84",
+    "freeze/plan.json": "61e9319c8e2411ac4a9b84fc34065ae94b6826981a32af0197be58c1fd3a31ea",
+    "freeze/topology.json": "eb68c1b89dfc2b71cd65dbf53d922f5f1f24e7ccae2717522efc11ec6089183f",
+    "inputs.json": "12b471158fd25330a0ecc5805a757a52fcd97d84804a7bdf7236a4d2996b63ac",
+    "predecessor-launcher.json": "ac4a8569c966c8d015da3624ccf7232fc27e4c8cab35f1fef155f5afe644e2b8",
+    "predecessor.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "predecessor.stdout": "95e0cc5a1ccb2ccfd7eea9dfa2a282dcc8f53c8f03f05f8c7bfa042b1daef244",
+    "tests-launcher.json": "4c37ac34aa8d45aa1c723cb4037929b7b1767aa6ab860ef8d68ab7eb32d87d70",
+    "tests.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests.stdout": "8606ce5af5f50414d3b7f4b517a1bd51cdea2a9d0ac03242b4c2ccc046ae375b",
+    "verification-after.json": "007c5f78597d46f449454b4199a8c25313de81ed9020239717b3a2002575c16e",
+    "verification-before.json": "007c5f78597d46f449454b4199a8c25313de81ed9020239717b3a2002575c16e"
+  },
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "guestSlotsReserved": 0
+}

@@ -1,0 +1,202 @@
+TAP version 13
+# Subtest: framework links and their targets pass the actual freeze consumer
+ok 1 - framework links and their targets pass the actual freeze consumer
+  ---
+  duration_ms: 14.939333
+  type: 'test'
+  ...
+# Subtest: changed resolved bytes refuse through the consumer
+ok 2 - changed resolved bytes refuse through the consumer
+  ---
+  duration_ms: 5.976875
+  type: 'test'
+  ...
+# Subtest: missing target refuses through consumption
+ok 3 - missing target refuses through consumption
+  ---
+  duration_ms: 4.108666
+  type: 'test'
+  ...
+# Subtest: new unenumerated file refuses through consumption
+ok 4 - new unenumerated file refuses through consumption
+  ---
+  duration_ms: 4.793917
+  type: 'test'
+  ...
+# Subtest: new empty directory refuses through consumption
+ok 5 - new empty directory refuses through consumption
+  ---
+  duration_ms: 4.57175
+  type: 'test'
+  ...
+# Subtest: removed link refuses through consumption
+ok 6 - removed link refuses through consumption
+  ---
+  duration_ms: 4.367042
+  type: 'test'
+  ...
+# Subtest: retargeted link to identical bytes refuses through consumption
+ok 7 - retargeted link to identical bytes refuses through consumption
+  ---
+  duration_ms: 4.229541
+  type: 'test'
+  ...
+# Subtest: link replaced by regular file refuses through consumption
+ok 8 - link replaced by regular file refuses through consumption
+  ---
+  duration_ms: 4.607292
+  type: 'test'
+  ...
+# Subtest: changed directory mode refuses through consumption
+ok 9 - changed directory mode refuses through consumption
+  ---
+  duration_ms: 4.483875
+  type: 'test'
+  ...
+# Subtest: changed target mode refuses through consumption
+ok 10 - changed target mode refuses through consumption
+  ---
+  duration_ms: 4.2965
+  type: 'test'
+  ...
+# Subtest: changed plan refuses through consumption
+ok 11 - changed plan refuses through consumption
+  ---
+  duration_ms: 3.851333
+  type: 'test'
+  ...
+# Subtest: extra receipt entry refuses through consumption
+ok 12 - extra receipt entry refuses through consumption
+  ---
+  duration_ms: 3.57975
+  type: 'test'
+  ...
+# Subtest: changed topology receipt refuses through consumption
+ok 13 - changed topology receipt refuses through consumption
+  ---
+  duration_ms: 3.628292
+  type: 'test'
+  ...
+# Subtest: changed inner receipt refuses through consumption
+ok 14 - changed inner receipt refuses through consumption
+  ---
+  duration_ms: 5.259666
+  type: 'test'
+  ...
+# Subtest: external linked directory contents are included and cannot drift
+ok 15 - external linked directory contents are included and cannot drift
+  ---
+  duration_ms: 7.268042
+  type: 'test'
+  ...
+# Subtest: intermediate links with dot-dot use filesystem resolution order
+ok 16 - intermediate links with dot-dot use filesystem resolution order
+  ---
+  duration_ms: 11.082583
+  type: 'test'
+  ...
+# Subtest: ancestor alias retargeting is detected even with identical trees
+ok 17 - ancestor alias retargeting is detected even with identical trees
+  ---
+  duration_ms: 5.756833
+  type: 'test'
+  ...
+# Subtest: dangling link refuses creation
+ok 18 - dangling link refuses creation
+  ---
+  duration_ms: 1.710917
+  type: 'test'
+  ...
+# Subtest: link cycle refuses creation
+ok 19 - link cycle refuses creation
+  ---
+  duration_ms: 1.754917
+  type: 'test'
+  ...
+# Subtest: directory cycle refuses creation
+ok 20 - directory cycle refuses creation
+  ---
+  duration_ms: 1.647167
+  type: 'test'
+  ...
+# Subtest: output inside input refuses creation
+ok 21 - output inside input refuses creation
+  ---
+  duration_ms: 1.372291
+  type: 'test'
+  ...
+# Subtest: output inside external link target refuses creation
+ok 22 - output inside external link target refuses creation
+  ---
+  duration_ms: 2.010708
+  type: 'test'
+  ...
+# Subtest: occupied output refuses creation
+ok 23 - occupied output refuses creation
+  ---
+  duration_ms: 1.164833
+  type: 'test'
+  ...
+# Subtest: input directory as exclusion refuses creation
+ok 24 - input directory as exclusion refuses creation
+  ---
+  duration_ms: 1.345
+  type: 'test'
+  ...
+# Subtest: root excluded refuses creation
+ok 25 - root excluded refuses creation
+  ---
+  duration_ms: 1.189833
+  type: 'test'
+  ...
+# Subtest: overlapping roots refuses creation
+ok 26 - overlapping roots refuses creation
+  ---
+  duration_ms: 1.267375
+  type: 'test'
+  ...
+# Subtest: explicit output subtree allows new output but not an alias into it
+ok 27 - explicit output subtree allows new output but not an alias into it
+  ---
+  duration_ms: 7.067125
+  type: 'test'
+  ...
+# Subtest: pre-existing link to an excluded empty directory refuses creation
+ok 28 - pre-existing link to an excluded empty directory refuses creation
+  ---
+  duration_ms: 1.844167
+  type: 'test'
+  ...
+# Subtest: publication and original-start evidence cannot be omitted or late
+ok 29 - publication and original-start evidence cannot be omitted or late
+  ---
+  duration_ms: 3.906833
+  type: 'test'
+  ...
+# Subtest: moved receipt cannot pass using the original anchor
+ok 30 - moved receipt cannot pass using the original anchor
+  ---
+  duration_ms: 3.568709
+  type: 'test'
+  ...
+# Subtest: external intermediate directory mode is pinned without unrelated sibling contents
+ok 31 - external intermediate directory mode is pinned without unrelated sibling contents
+  ---
+  duration_ms: 6.809125
+  type: 'test'
+  ...
+# Subtest: unsupported socket input refuses without treating it as file bytes
+ok 32 - unsupported socket input refuses without treating it as file bytes
+  ---
+  duration_ms: 3.496708
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 183.23
