@@ -1,0 +1,54 @@
+{
+  "start": "2026-09-15T13:04:29.272Z",
+  "end": "2026-09-15T13:04:30.274Z",
+  "command": "node docs/research/custom-permission-row-evidence/repaired/verify-instrument.mjs",
+  "resultPath": "docs/research/custom-permission-row-evidence/repaired/../instrument-result.json",
+  "resultSHA256": "5401bf0ab9f969290863288ac20c4b84a6b2d98cc6c9cfb535e62f0d3053e25f",
+  "subjects": "All paths in instrument-result.json files, plus that result and its candidate binary",
+  "beforeInventorySHA256": "f0bba178f0fded54e3aefef68c2bed0c9aa664a2253ddc27b93c16b9c331c5ea",
+  "afterInventorySHA256": "f0bba178f0fded54e3aefef68c2bed0c9aa664a2253ddc27b93c16b9c331c5ea",
+  "positive": {
+    "revalidated": true,
+    "controlPrograms": 12,
+    "binarySHA256": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba",
+    "nativeAdmission": false,
+    "nativeQualification": false
+  },
+  "negativeControls": [
+    {
+      "name": "native-admission",
+      "rejected": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "native-qualification",
+      "rejected": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "missing-inventory",
+      "rejected": "incomplete result inventory\n+ actual - expected\n... Skipped lines\n\n  [\n    '.build/checkouts/BitByteData/.gitignore',\n    '.build/checkouts/BitByteData/.jazzy.yaml',\n    '.build/checkouts/BitByteData/2-0-Plans.md',\n    '.build/checkouts/BitByteData/BenchmarksResults/base-2.0.1-swift-5.5.2.json',\n...\n    'docs/research/custom-permission-row-evidence/repaired/instrumented/causal-check.mjs',\n-   'docs/research/custom-permission-row-evidence/repaired/instrumented/causal-oracle.mjs',\n    'docs/research/custom-permission-row-evidence/repaired/instrumented/escape-check-receipt.json',\n    'docs/research/custom-permission-row-evidence/repaired/instrumented/escape-check.json',\n    'docs/research/custom-permission-row-evidence/repaired/instrumented/escape-check.mjs',\n    'docs/research/custom-permission-row-evidence/repaired/instrumented/format-receipt.json',\n    'docs/research/custom-permission-row-evidence/repaired/instrumented/gate-check.swift',\n"
+    },
+    {
+      "name": "wrong-input-digest",
+      "rejected": "changed or missing input/receipt: docs/research/custom-permission-row-evidence/repaired/instrumented/causal-oracle.mjs\n+ actual - expected\n\n+ 'bc411f8bc194e69a95f5b87fb5672fc2a934ed21d2f8f455c6c572c44fe0694c'\n- '0000000000000000000000000000000000000000000000000000000000000000'\n"
+    },
+    {
+      "name": "wrong-binary-digest",
+      "rejected": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '0000000000000000000000000000000000000000000000000000000000000000'\n- '79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba'\n"
+    },
+    {
+      "name": "wrong-receipt-roots",
+      "rejected": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ []\n- [\n-   'docs/research/custom-permission-row-evidence/repaired/instrument-controls-k203',\n-   'docs/research/custom-permission-row-evidence/repaired/instrument-build-k203'\n- ]\n"
+    }
+  ],
+  "predecessorInputsUnchangedExcept": [
+    "docs/research/custom-permission-row-evidence/repaired/INSTRUMENT.md",
+    "docs/research/custom-permission-row-evidence/repaired/verify-instrument.mjs",
+    "docs/research/custom-permission-row-evidence/repaired/instrument.mjs",
+    "docs/research/custom-permission-row-evidence/repaired/causal-mutation-check.mjs",
+    "docs/research/custom-permission-row-evidence/repaired/instrumented/causal-check.mjs",
+    "docs/research/custom-permission-row-evidence/repaired/instrumented/causal-oracle.mjs",
+    "docs/research/custom-permission-row-evidence/repaired/instrumented/generation-check.mjs"
+  ],
+  "nativeAdmission": false,
+  "nativeQualification": false
+}

@@ -138,9 +138,15 @@ final class Source: PermissionLossRecipient {
     library = LibrarySeam(gate)
     let capture = KeyboardCapture(gate) { library.permissionLost() }
     PermissionLossRoute.shared.installCapture(capture)
-    let probe = ProbeSeam(mode == "missing" ? 0 : mode == "self" ? getpid() : 42)
+    let probe = ProbeSeam(42)
     let source = Source()
     PermissionLossRoute.shared.install(source)
+    if mode == "pending-only" {
+      source.ready = false; source.bindingWanted = false; source.bindingRunning = false
+      source.boundPeer = nil; source.pendingPeer = "peer"
+    }
+    if mode == "disposed" { source.disposed = true }
+    if mode == "changed-peer" { Control.beforeNative = { source.boundPeer = "other" } }
     WORKER_ADAPTER
     let replacement = Source()
     if mode == "changed-source" { Control.beforeNative = { PermissionLossRoute.shared.install(replacement) } }
@@ -154,7 +160,7 @@ final class Source: PermissionLossRecipient {
       worker.request(); pump { !worker.pending }
       Control.trust = true
     }
-    if true {
+    do {
       Control.error = .apiDisabled
       worker.request(); pump { !worker.pending }
       precondition(gate.ticket() == nil)
@@ -165,31 +171,22 @@ final class Source: PermissionLossRecipient {
       worker.request(); pump { !worker.pending }
       tapCheck(capture)
       precondition(Control.tap && gate.ticket() != nil)
-    } else {
-      PermissionLossRoute.shared.observedLoss("controlled-loss")
-      tapCheck(capture)
-      pump { InputProbe.snapshot()["events"].map { ($0 as! [[String:Any]]).contains { $0["stage"] as? String == "permission-cleaned" } } == true }
-      Control.hold = mode == "stale" || mode == "stopped"
-      Control.error = mode == "unknown" ? .cannotComplete : .success
+    }
+    if mode == "stopped" || mode == "two-denials" {
+      Control.error = .apiDisabled
+      if mode == "stopped" { Control.hold = true }
+      else { source.ready = true; source.bindingWanted = true; source.permissionDenied = false }
       worker.request()
       if Control.hold {
         pump { Control.entered.wait(timeout: .now()) == .success }
-        if mode == "stale" { PermissionLossRoute.shared.observedLoss("newer-loss") }
-        else { worker.stop(); precondition(worker.pending) }
+        worker.stop(); precondition(worker.pending)
         Control.release.signal()
       }
       pump { !worker.pending }
-      tapCheck(capture)
-      precondition(gate.ticket() == nil && !Control.tap)
     }
     worker.stop()
     if mode == "causal-overflow" {
       for _ in 0..<600 { DenialDeliveryWitness.add("source-delivery", ["observation": NSNull(), "cause": "padding"]) }
-    }
-    if mode == "bounded" {
-      let ticket = gate.ticket()!
-      for _ in 0..<600 { PermissionWitness.add("padding") }
-      precondition(gate.permits(ticket), "diagnostic overflow affected authority")
     }
     let data = try! JSONSerialization.data(withJSONObject: InputProbe.snapshot(), options: [.sortedKeys])
     print(String(decoding: data, as: UTF8.self))
@@ -213,6 +210,16 @@ final class Source: PermissionLossRecipient {
   .replace('LOSS',method(read('KeyboardCapture.swift'),'    func permissionLost('))
   .replace('TAP',method(read('KeyboardCapture.swift'),'    private func checkPermission(').replaceAll('AXIsProcessTrusted()', 'tapTrust()'))
   .replace('CLEANUP',method(read('KeyboardLibrary.swift'),'    private func permissionLost('));
+function rejection(snapshots, expected) {
+  assert.equal(typeof expected, 'string', 'missing expected reason');
+  let failure;
+  assert.throws(() => verifyCausal(snapshots), error => {
+    failure = error.message;
+    assert.equal(failure.split('\n')[0], expected);
+    return true;
+  });
+  return failure;
+}
 const directory = mkdtempSync(join(tmpdir(), 'k201-causal-'));
 try {
   writeFileSync(join(directory, 'Check.swift'), swift);
@@ -223,7 +230,7 @@ try {
   assert.equal(build.status, 0, build.stderr);
   const results = [];
   let positive;
-  for (const mode of ['recovery', 'false-trust-prior-loss', 'unrelated-departure', 'stale-revision',
+  for (const mode of ['recovery', 'pending-only', 'stopped', 'two-denials', 'disposed', 'changed-peer', 'false-trust-prior-loss', 'unrelated-departure', 'stale-revision',
     'changed-source', 'generation-transition', 'changed-generation', 'intervening-stop', 'causal-overflow']) {
     const run = spawnSync(binary, [mode], { encoding: 'utf8', timeout: 15000 });
     assert.equal(run.status, 0, mode + ': ' + run.stderr);
@@ -231,18 +238,60 @@ try {
     // Every rejection still has a genuine *synthetic* disagreement and recovery.
     const strict = verifyWitness([snapshot.permissionWitness]);
     let result;
-    if (mode === 'recovery') {
+    if (['recovery', 'pending-only', 'stopped', 'two-denials'].includes(mode)) {
       result = verifyCausal([snapshot]);
-      positive = snapshot;
+      if (mode === 'recovery') positive = snapshot;
+      if (mode === 'pending-only') {
+        const pairs = snapshot.denialDelivery.events[0].transitions;
+        assert.equal(pairs[0].before.pendingPeer, 'peer');
+        assert.equal(pairs[0].after.pendingPeer, null);
+        assert(pairs.every(pair => !pair.before.ready && !pair.before.bindingWanted));
+      }
+      if (mode === 'stopped') {
+        const stopped = snapshot.permissionWitness.events.find(row => row.stage === 'worker-result' && row.stopped);
+        assert(stopped, 'actual stopped-worker branch must run');
+        assert(!snapshot.denialDelivery.events.some(row => row.observation === stopped.observation));
+        assert.deepEqual(result.qualifying.map(row => row.observation), ['1']);
+      }
     } else {
-      assert.throws(() => verifyCausal([snapshot]), undefined, mode);
-      try { verifyCausal([snapshot]); } catch (error) { result = { rejected: error.message }; }
+      const reasons = {
+        'false-trust-prior-loss': 'no coupled revocation: not a native disagreement; no mutation-local authority revocation',
+        'unrelated-departure': 'no coupled revocation: no mutation-local authority revocation',
+        'stale-revision': 'no coupled revocation: stale denial revision',
+        'changed-source': 'no coupled revocation: changed source recipient',
+        'generation-transition': 'no coupled revocation: generation transition unresolved',
+        'changed-generation': 'no coupled revocation: changed source generation',
+        'intervening-stop': 'no coupled revocation: no mutation-local authority revocation',
+        'causal-overflow': 'missing stream prefix or gap',
+        disposed: 'no coupled revocation: disposed source',
+        'changed-peer': 'no coupled revocation: changed saved peer',
+      };
+      result = { rejected: rejection([snapshot], reasons[mode]) };
     }
     results.push({ mode, strict, result, snapshot });
   }
   const mutations = [];
+  const complete = results.find(row => row.mode === 'two-denials').snapshot;
+  const lastDelivery = complete.denialDelivery.events.findLast(row => row.stage === 'source-delivery');
+  const tailObservation = lastDelivery.observation;
+  const finishIndex = complete.permissionWitness.events.findIndex(row => row.stage === 'observation-finished' && row.observation === tailObservation);
+  for (const stage of ['worker-result', 'source-delivery', 'delivery-return']) {
+    const tail = structuredClone(complete);
+    tail.permissionWitness.events = tail.permissionWitness.events.slice(0, finishIndex);
+    tail.permissionWitness.lastSequence = tail.permissionWitness.events.at(-1).seq;
+    const causalEnd = stage === 'worker-result' ? BigInt(lastDelivery.seq) - 1n
+      : stage === 'source-delivery' ? BigInt(lastDelivery.seq) : BigInt(lastDelivery.seq) + 1n;
+    tail.denialDelivery.events = tail.denialDelivery.events.filter(row => BigInt(row.seq) <= causalEnd);
+    tail.denialDelivery.lastSequence = String(causalEnd);
+    assert.equal(verifyWitness([tail.permissionWitness]).pendingAtEnd, true);
+    const failure = rejection([tail], 'incomplete worker interval: end snapshot must have no occupied observation');
+    mutations.push({ name: 'pending-tail-' + stage, failure, snapshots: [tail] });
+  }
   for (const [name, change] of [
     ['missing-return', value => { value.denialDelivery.events = value.denialDelivery.events.filter(row => row.stage !== 'delivery-return'); }],
+    ['delivery-main', value => { value.denialDelivery.events[0].mainThread = true; }],
+    ['return-main', value => { value.denialDelivery.events[1].mainThread = true; }],
+    ['clock-reversal', value => { value.denialDelivery.events[1].time = 0; }],
     ['wrong-cause', value => { value.denialDelivery.events[0].cause = 'keyboard-trust'; }],
     ['revision-overlap', value => { value.denialDelivery.events[0].revisionAfterSource = '999'; }],
     ['revision-saturation', value => { value.denialDelivery.events[0].revisionBeforeSource = String((1n << 64n) - 1n); }],
@@ -253,20 +302,29 @@ try {
     change(value);
     value.denialDelivery.events.forEach((row, index) => { row.seq = String(index + 1); });
     value.denialDelivery.lastSequence = String(value.denialDelivery.events.length);
-    let failure;
-    try { verifyCausal([value]); } catch (error) { failure = error.message; }
-    assert(failure, name);
-    mutations.push({ name, failure });
+    const reasons = {
+      'missing-return': 'missing or mismatched delivery return',
+      'delivery-main': 'no coupled revocation: delivery moved to main',
+      'return-main': 'no coupled revocation: return moved to main',
+      'clock-reversal': 'no coupled revocation: delivery not within occupied-worker interval',
+      'wrong-cause': 'no coupled revocation: unrelated cause',
+      'revision-overlap': 'no coupled revocation: overlapping loss revision',
+      'revision-saturation': 'no coupled revocation: unresolved capture revision',
+      'forged-observation': 'orphan or incomplete delivery',
+      'return-before-delivery': 'no coupled revocation: return precedes delivery',
+    };
+    const failure = rejection([value], reasons[name]);
+    mutations.push({ name, failure, snapshots: [value] });
   }
   const duplicate = structuredClone(positive);
   duplicate.denialDelivery.events[0].cause = 'conflict';
   assert.throws(() => verifyCausal([positive, duplicate]), /conflicting overlap/);
-  mutations.push({ name: 'conflicting-overlap', failure: 'conflicting overlap' });
+  mutations.push({ name: 'conflicting-overlap', failure: rejection([positive, duplicate], 'conflicting overlap'), snapshots: [positive, duplicate] });
   const missing = structuredClone(positive);
   missing.denialDelivery.events = missing.denialDelivery.events.slice(1);
   missing.denialDelivery.dropped = '1';
   assert.throws(() => verifyCausal([missing]), /missing stream prefix/);
-  mutations.push({ name: 'incomplete-overlap', failure: 'missing stream prefix' });
+  mutations.push({ name: 'incomplete-overlap', failure: rejection([missing], 'missing stream prefix or gap'), snapshots: [missing] });
   const prefix = structuredClone(positive);
   prefix.denialDelivery.events = prefix.denialDelivery.events.slice(0, 1);
   prefix.denialDelivery.lastSequence = '1';
@@ -275,7 +333,7 @@ try {
   disjoint.denialDelivery.events = disjoint.denialDelivery.events.slice(1);
   disjoint.denialDelivery.dropped = '1';
   assert.throws(() => verifyCausal([prefix, disjoint]), /incomplete overlap/);
-  mutations.push({ name: 'disjoint-exports', failure: 'incomplete overlap' });
+  mutations.push({ name: 'disjoint-exports', failure: rejection([prefix, disjoint], 'incomplete overlap'), snapshots: [prefix, disjoint] });
   const offset = structuredClone(positive);
   for (const [field, amount] of [['permissionWitness', 100n], ['denialDelivery', 200n]]) {
     for (const row of offset[field].events) row.seq = String(BigInt(row.seq) + amount);

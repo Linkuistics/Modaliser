@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "name": "loss-before-enable",
+      "accepted": false,
+      "failure": "AssertionError [ERR_ASSERTION]: tap enable lacks current resume admission",
+      "expectedReason": "tap enable lacks current resume admission"
+    },
+    {
+      "name": "missing-type-ids",
+      "accepted": false,
+      "failure": "AssertionError [ERR_ASSERTION]: native classification disagrees with raw result\n+ actual - expected\n\n+ 'usable'\n- 'unknown'\n",
+      "expectedReason": "native classification"
+    },
+    {
+      "name": "null-type-ids",
+      "accepted": false,
+      "failure": "AssertionError [ERR_ASSERTION]: native classification disagrees with raw result\n+ actual - expected\n\n+ 'usable'\n- 'unknown'\n",
+      "expectedReason": "native classification"
+    },
+    {
+      "name": "stop-before-admission",
+      "accepted": false,
+      "failure": "AssertionError [ERR_ASSERTION]: observation after stop",
+      "expectedReason": "stopped result mislabeled|observation after stop"
+    },
+    {
+      "name": "stop-before-usable-admission",
+      "accepted": false,
+      "failure": "AssertionError [ERR_ASSERTION]: usable admission lacks live usable result",
+      "expectedReason": "usable admission lacks live usable result"
+    }
+  ]
+}

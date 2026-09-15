@@ -49,6 +49,9 @@ export function verifyCausal(snapshots, { witnessAfterSequence = '0', deliveryAf
   const raw = merge(snapshots.map(snapshot => snapshot.permissionWitness), witnessAfterSequence);
   const causal = merge(snapshots.map(snapshot => snapshot.denialDelivery), deliveryAfterSequence);
   const strict = verifyWitness(snapshots.map(snapshot => snapshot.permissionWitness), { afterSequence: witnessAfterSequence });
+  // Qualification consumes a complete worker interval. An export during a
+  // delivery is incomplete even when an earlier denial/recovery pair passed.
+  assert(!strict.pendingAtEnd, 'incomplete worker interval: end snapshot must have no occupied observation');
   const deliveries = new Map(), returns = new Map();
   for (const row of causal) {
     assert(['source-delivery', 'delivery-return'].includes(row.stage), 'unknown causal stage');

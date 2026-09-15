@@ -5,7 +5,16 @@ Deliver the complete offline execution instrument and common startup recipe for
 the finite protocol. Demonstrate admission and evidence checking before any guest.
 
 ## Context
-Consume custom-native-permission-denial-delivery-k191 and its checked copy.
+Consume custom-native-permission-denial-delivery-k191 and its reviewed k203
+handoff: docs/research/custom-permission-row-evidence/instrument-result.json,
+repaired/INSTRUMENT.md, repaired/instrument-controls-k203/ and
+repaired/instrument-build-k203/. Run repaired/verify-instrument.mjs before using
+it. Enforce the documented complete-worker interval in the consuming checker:
+raw pendingAtEnd must be false AND every native delivery must join its finish
+and actual return. A raw idle export alone cannot resolve raw-first/causal-second
+snapshot skew. At the existing cap, retain and classify an occupied/unmatched
+tail as incomplete; do not trim it, extend the budget or append cleanup. Add a
+consuming rejection control even when an earlier denial/recovery qualified.
 Copy the retained history Settings helper/driver, immutable snapshot recorder and
 strict witness before adapting. The reviewed protocol and parent Row execution
 charter bind every semantic operation, budget and output.

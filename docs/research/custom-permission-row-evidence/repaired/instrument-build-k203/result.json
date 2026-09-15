@@ -1,0 +1,40 @@
+{
+  "action": "build",
+  "passed": true,
+  "result": {
+    "binary": "/tmp/modaliser-k201-candidate-9wkVU9/Modaliser",
+    "binarySHA256": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba",
+    "references": {
+      "repaired": "02de70cc65c0b4c3bbd702b99cafd1030adb7de6f659c2eb62bdf3e8cc620754",
+      "rejected": "a813743c621a8485b1151e4e9836b117c019810a554100c5c40cf51b08adb615"
+    },
+    "bootstrap": [
+      {
+        "path": "Sources/Modaliser/LifecycleLibrary.swift",
+        "sha256": "bec2ab871b057ef33063b5b2323c92dedc31e20bb1812ebf5b116c7c4a3d46c0"
+      },
+      {
+        "path": "Sources/Modaliser/PermissionOnboardingWindow.swift",
+        "sha256": "0da6ad2615d8eca4cd6c6f7655c51d4449e1d38f5162d7e2be3725d9e9271582"
+      },
+      {
+        "path": "Sources/Modaliser/RequiredPermission.swift",
+        "sha256": "1519c63a533999510cb27dd61bd4394b1b61ce8ac5541de63d5a07716285b9b4"
+      },
+      {
+        "path": "Sources/Modaliser/ModaliserAppDelegate.swift",
+        "sha256": "10750c89937b50e73e9606b31744a68d17500b5d1b94226a206fbfe77ce9b5a1"
+      },
+      {
+        "path": "Sources/Modaliser/main.swift",
+        "sha256": "1e75cecef437b254e3b97d2536dd9972be9e943d165e392e3cf9f9de78913413"
+      },
+      {
+        "path": "Sources/Modaliser/Scheme/root.scm",
+        "sha256": "ce24ed0127545178bf2a5ea86b720ffea8a5f469d40d869ee0fa2793659ae5f7"
+      }
+    ],
+    "nativeQualification": false
+  },
+  "nativeAdmission": false
+}

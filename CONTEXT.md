@@ -857,7 +857,7 @@ verdict, worker, revision, cleanup and tap records in the experimental candidate
 _Avoid_: treating a snapshot containing old rows as a fresh observation or an
 incomplete export as a continuous witness.
 
-**Denial-delivery record** — the proposed non-authoritative causal record joining
+**Denial-delivery record** — the non-authoritative causal record joining
 one permission observation to its own before/after source-authority transition
 and synchronous delivery return. _Avoid_: substituting nearby timestamps or an
 earlier loss for that causal join.

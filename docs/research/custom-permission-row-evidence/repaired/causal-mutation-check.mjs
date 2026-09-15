@@ -2,7 +2,9 @@
 import assert from 'node:assert/strict';
 import { cpSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { resolve } from 'node:path';
 const root = new URL('.', import.meta.url);
+const subject = process.argv[2] ? resolve(process.argv[2]) : new URL('instrumented', root);
 const temporary = mkdtempSync('/tmp/modaliser-k201-red-');
 const results = [];
 try {
@@ -11,7 +13,7 @@ try {
     ['lost-source-origin', 'origin: origin)', 'origin: [:])'],
   ]) {
     const directory = temporary + '/' + name;
-    cpSync(new URL('instrumented', root), directory, { recursive: true });
+    cpSync(subject, directory, { recursive: true });
     const path = directory + '/KeyboardCapture.swift';
     const original = readFileSync(path, 'utf8');
     assert.equal(original.split(before).length, 2, 'mutation must match exactly once');

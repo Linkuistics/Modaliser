@@ -1,0 +1,24 @@
+{
+  "scope": "exact methods/registry with inert OS and Scheme; no native delivery claim",
+  "hashes": {
+    "KeyboardCapture.swift": "8fbef5338b5659b9005abd0316a4b6ed9eacd836ac39d1a4f3669ebb4ec9cc26",
+    "KeyboardLibrary.swift": "79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87",
+    "KeyboardHandlerRegistry.swift": "05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797"
+  },
+  "results": [
+    {
+      "mutant": false,
+      "status": 0,
+      "signal": null,
+      "output": "late arm/buffer cleanup and armed Escape ticket schedules pass\n",
+      "error": ""
+    },
+    {
+      "mutant": true,
+      "status": 1,
+      "signal": null,
+      "output": "cleanup violations: [\"late-arm\", \"late-buffer\"]\n",
+      "error": ""
+    }
+  ]
+}

@@ -51,7 +51,7 @@ function controls(output) {
     for (const name of programs) {
       command(output, name, process.execPath, [resolve(copied, name + '.mjs')]);
     }
-    command(output, 'causal-mutations', process.execPath, [resolve(root, 'causal-mutation-check.mjs')]);
+    command(output, 'causal-mutations', process.execPath, [resolve(root, 'causal-mutation-check.mjs'), copied]);
     const after = inventory(copied);
     const allowed = new Set(['native-read-check.json', 'access-check.json', 'tap-cleanup-check.json', 'escape-check.json',
       'replay-check.json', 'trace-check.json', 'review-check.json', 'causal-check.json', 'generation-check.json', 'overhead-check.json']);

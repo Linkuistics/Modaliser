@@ -1,0 +1,17 @@
+Building for debugging...
+[Computing dependencies]
+[Provisioning 3 / 45]
+[1 / 6] macOS
+[2 / 6] Modaliser-product
+[19 / 23] Modaliser-product
+[20 / 23] Modaliser-product
+Build complete! (1.52 sec.)
+warning: 'zipfoundation': /Users/antony/Development/Modaliser/.build/checkouts/ZIPFoundation/Package@swift-5.9.swift:23:61: warning: 'v4' is deprecated: watchOS 9.0 is the oldest supported version [#DeprecatedDeclaration]
+21 |     name: "ZIPFoundation",
+22 |     platforms: [
+23 |         .macOS(.v10_13), .iOS(.v12), .tvOS(.v12), .watchOS(.v4), .visionOS(.v1)
+   |                                                             `- warning: 'v4' is deprecated: watchOS 9.0 is the oldest supported version [#DeprecatedDeclaration]
+24 |     ],
+25 |     products: [
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
