@@ -398,16 +398,20 @@ k177, k170, k156, k151 and k25 keep their original obligations. No qualified
 handoff or ancestor closure follows merely from completing these planned leaves.
 
 
-## Resource-metadata admission boundary (k232)
+## Resource-metadata admission boundary
 
-The k231 environment subtree now supplies a metadata consumer for declared
-filesystem roots, with actual archive evidence in
-`docs/research/custom-permission-row-evidence/tools/resource-metadata/METADATA.md`
-and `tools/metadata-k232/` beneath the same row-evidence root. The native reader
-refuses the current Clang executable's 47,514,278-byte com.apple.ResourceFork at
-its 16 MiB cap; compiler/header bytes remain separately frozen through k224.
-This is a concrete offline instrument limit, not full toolchain metadata closure
-or native behavioral infeasibility. k233 owns handling/reconciling the limit and
-all remaining full-environment work. k193 and k197 must consume its unresolved
-status as non-admission; a guest cannot supply missing closure. No native slot
-was reserved, and no permission criterion or original condition is withdrawn.
+The k233 subtree supplies a separate native-digest reader and consumer in
+`docs/research/custom-permission-row-evidence/tools/large-metadata/LARGE-METADATA.md`
+and adjacent `tools/large-metadata-k234`. It handles the actual compiler's complete
+47,514,278-byte resource fork, independently matching its digest. The frozen k232
+reader/receipt remain unchanged and retain their original 16 MiB refusal; the
+new reader permits values through 64 MiB and refuses larger ones.
+
+This resolves that concrete instrument size limit for declared filesystem roots,
+including the compiler/header scan. It establishes neither complete toolchain or
+environment enumeration nor expanded/deployed identity and signature trust.
+custom-native-permission-environment-completion-k235 retains every original k233/
+k222 condition, with k223 owning startup recipe work. k193 and k197 must continue
+to treat the incomplete environment as non-admission; a guest cannot supply
+missing closure. No native slot was reserved, no native behavior is declared
+infeasible and no permission criterion or original condition is withdrawn.

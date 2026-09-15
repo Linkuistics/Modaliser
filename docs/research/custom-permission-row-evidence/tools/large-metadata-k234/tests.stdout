@@ -1,0 +1,292 @@
+TAP version 13
+# Subtest: unchanged bytes and binary metadata consume without native admission
+ok 1 - unchanged bytes and binary metadata consume without native admission
+  ---
+  duration_ms: 213.203584
+  type: 'test'
+  ...
+# Subtest: consumer refuses xattr-only change with identical ordinary bytes
+ok 2 - consumer refuses xattr-only change with identical ordinary bytes
+  ---
+  duration_ms: 162.911459
+  type: 'test'
+  ...
+# Subtest: consumer refuses new empty xattr with identical ordinary bytes
+ok 3 - consumer refuses new empty xattr with identical ordinary bytes
+  ---
+  duration_ms: 163.890667
+  type: 'test'
+  ...
+# Subtest: consumer refuses removed xattr with identical ordinary bytes
+ok 4 - consumer refuses removed xattr with identical ordinary bytes
+  ---
+  duration_ms: 162.777292
+  type: 'test'
+  ...
+# Subtest: consumer refuses resource fork change with identical ordinary bytes
+ok 5 - consumer refuses resource fork change with identical ordinary bytes
+  ---
+  duration_ms: 159.851459
+  type: 'test'
+  ...
+# Subtest: consumer refuses ACL-only change with identical ordinary bytes
+ok 6 - consumer refuses ACL-only change with identical ordinary bytes
+  ---
+  duration_ms: 164.112042
+  type: 'test'
+  ...
+# Subtest: consumer refuses removed ACL with identical ordinary bytes
+ok 7 - consumer refuses removed ACL with identical ordinary bytes
+  ---
+  duration_ms: 175.98225
+  type: 'test'
+  ...
+# Subtest: consumer refuses file flags with identical ordinary bytes
+ok 8 - consumer refuses file flags with identical ordinary bytes
+  ---
+  duration_ms: 168.145792
+  type: 'test'
+  ...
+# Subtest: newline attribute names remain unambiguous
+ok 9 - newline attribute names remain unambiguous
+  ---
+  duration_ms: 161.146417
+  type: 'test'
+  ...
+# Subtest: consumer refuses changed file
+ok 10 - consumer refuses changed file
+  ---
+  duration_ms: 133.216792
+  type: 'test'
+  ...
+# Subtest: consumer refuses missing file
+ok 11 - consumer refuses missing file
+  ---
+  duration_ms: 129.263417
+  type: 'test'
+  ...
+# Subtest: consumer refuses file mode
+ok 12 - consumer refuses file mode
+  ---
+  duration_ms: 128.512333
+  type: 'test'
+  ...
+# Subtest: recursive directory metadata is included
+ok 13 - recursive directory metadata is included
+  ---
+  duration_ms: 166.707083
+  type: 'test'
+  ...
+# Subtest: added directory member refuses
+ok 14 - added directory member refuses
+  ---
+  duration_ms: 129.791042
+  type: 'test'
+  ...
+# Subtest: link metadata and final resolved target are separate
+ok 15 - link metadata and final resolved target are separate
+  ---
+  duration_ms: 166.612459
+  type: 'test'
+  ...
+# Subtest: link-own xattr refuses without changing resolved target
+ok 16 - link-own xattr refuses without changing resolved target
+  ---
+  duration_ms: 179.307416
+  type: 'test'
+  ...
+# Subtest: ancestor alias target metadata is covered but sibling contents are outside scope
+ok 17 - ancestor alias target metadata is covered but sibling contents are outside scope
+  ---
+  duration_ms: 258.381042
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated uid metadata
+ok 18 - consumer rejects fabricated uid metadata
+  ---
+  duration_ms: 166.172
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated gid metadata
+ok 19 - consumer rejects fabricated gid metadata
+  ---
+  duration_ms: 166.916375
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated flags metadata
+ok 20 - consumer rejects fabricated flags metadata
+  ---
+  duration_ms: 168.652291
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated acl metadata
+ok 21 - consumer rejects fabricated acl metadata
+  ---
+  duration_ms: 175.926
+  type: 'test'
+  ...
+# Subtest: consumer rejects fabricated xattrs metadata
+ok 22 - consumer rejects fabricated xattrs metadata
+  ---
+  duration_ms: 167.419542
+  type: 'test'
+  ...
+# Subtest: consumer rejects omitted metadata path under a fresh trusted outer anchor
+ok 23 - consumer rejects omitted metadata path under a fresh trusted outer anchor
+  ---
+  duration_ms: 163.24
+  type: 'test'
+  ...
+# Subtest: consumer rejects late publication and original startup substitution
+ok 24 - consumer rejects late publication and original startup substitution
+  ---
+  duration_ms: 132.413709
+  type: 'test'
+  ...
+# Subtest: consumer rejects changed outer receipt bytes
+ok 25 - consumer rejects changed outer receipt bytes
+  ---
+  duration_ms: 146.530583
+  type: 'test'
+  ...
+# Subtest: consumer rejects unexpected output members
+ok 26 - consumer rejects unexpected output members
+  ---
+  duration_ms: 156.856375
+  type: 'test'
+  ...
+# Subtest: creation preserves an existing output directory
+ok 27 - creation preserves an existing output directory
+  ---
+  duration_ms: 144.684917
+  type: 'test'
+  ...
+# Subtest: creation refuses nonempty exclusions
+ok 28 - creation refuses nonempty exclusions
+  ---
+  duration_ms: 145.388333
+  type: 'test'
+  ...
+# Subtest: consumer rejects self-consistent inner freeze omitting the reader root
+ok 29 - consumer rejects self-consistent inner freeze omitting the reader root
+  ---
+  duration_ms: 158.572292
+  type: 'test'
+  ...
+# Subtest: consumer rejects omitted declared alias even with matching target bytes
+ok 30 - consumer rejects omitted declared alias even with matching target bytes
+  ---
+  duration_ms: 161.310125
+  type: 'test'
+  ...
+# Subtest: native reader refuses missing input and invalid invocation
+ok 31 - native reader refuses missing input and invalid invocation
+  ---
+  duration_ms: 3.705541
+  type: 'test'
+  ...
+# Subtest: native reader refuses an oversized resource fork without truncation
+ok 32 - native reader refuses an oversized resource fork without truncation
+  ---
+  duration_ms: 12.7315
+  type: 'test'
+  ...
+# Subtest: large resource fork consumes full bytes at 17825792
+ok 33 - large resource fork consumes full bytes at 17825792
+  ---
+  duration_ms: 231.56775
+  type: 'test'
+  ...
+# Subtest: large resource fork consumes full bytes at 67108864
+ok 34 - large resource fork consumes full bytes at 67108864
+  ---
+  duration_ms: 363.817292
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol old protocol
+ok 35 - consumer refuses native digest protocol old protocol
+  ---
+  duration_ms: 193.519209
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol negative length
+ok 36 - consumer refuses native digest protocol negative length
+  ---
+  duration_ms: 165.380916
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol fractional length
+ok 37 - consumer refuses native digest protocol fractional length
+  ---
+  duration_ms: 166.496708
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol oversized length
+ok 38 - consumer refuses native digest protocol oversized length
+  ---
+  duration_ms: 169.039708
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol short digest
+ok 39 - consumer refuses native digest protocol short digest
+  ---
+  duration_ms: 164.611333
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol duplicate name
+ok 40 - consumer refuses native digest protocol duplicate name
+  ---
+  duration_ms: 167.153583
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol NUL name
+ok 41 - consumer refuses native digest protocol NUL name
+  ---
+  duration_ms: 166.464333
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol extra field
+ok 42 - consumer refuses native digest protocol extra field
+  ---
+  duration_ms: 157.515667
+  type: 'test'
+  ...
+# Subtest: consumer refuses native digest protocol aggregate limit
+ok 43 - consumer refuses native digest protocol aggregate limit
+  ---
+  duration_ms: 156.455625
+  type: 'test'
+  ...
+# Subtest: full consumer refuses resource fork beyond 64 MiB
+ok 44 - full consumer refuses resource fork beyond 64 MiB
+  ---
+  duration_ms: 50.100292
+  type: 'test'
+  ...
+# Subtest: native digest of empty attribute matches independent empty SHA-256
+ok 45 - native digest of empty attribute matches independent empty SHA-256
+  ---
+  duration_ms: 134.621584
+  type: 'test'
+  ...
+# Subtest: control inventory refuses omitted archive and scanned header roots
+ok 46 - control inventory refuses omitted archive and scanned header roots
+  ---
+  duration_ms: 12.103458
+  type: 'test'
+  ...
+# Subtest: anchored consumer refuses a replaced reader before executing it
+ok 47 - anchored consumer refuses a replaced reader before executing it
+  ---
+  duration_ms: 623.724417
+  type: 'test'
+  ...
+1..47
+# tests 47
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7859.783875

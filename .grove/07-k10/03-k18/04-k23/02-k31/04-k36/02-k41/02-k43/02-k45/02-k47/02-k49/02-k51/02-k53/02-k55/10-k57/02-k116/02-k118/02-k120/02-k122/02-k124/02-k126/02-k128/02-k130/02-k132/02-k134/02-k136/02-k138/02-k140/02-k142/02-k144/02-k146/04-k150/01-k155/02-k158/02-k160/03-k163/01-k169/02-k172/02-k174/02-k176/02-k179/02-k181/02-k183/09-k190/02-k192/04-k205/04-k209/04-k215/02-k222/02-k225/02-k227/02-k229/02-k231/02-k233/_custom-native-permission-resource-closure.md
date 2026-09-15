@@ -1,4 +1,4 @@
-# custom-native-permission-resource-closure-k233
+# custom-native-permission-resource-closure-k233 — brief
 
 ## Goal
 Consume k232 metadata freezing with k230/k228/k226/k224/k221 to finish every
@@ -37,3 +37,28 @@ metadata completeness. Handle or reconcile that specific offline instrument limi
 before claiming full environment closure. Preserve non-admission to k193/k197;
 it is not evidence that native permission behavior is infeasible, and a guest
 cannot compensate for it.
+
+## Decisions (running log)
+
+The declared compiler fork exceeds both the native value cap and, if simply
+hex-encoded, the existing consumer stdout cap. Preserve the frozen k232 tools.
+Deliver a separate native-digest metadata reader/consumer with a 64 MiB value
+limit and rejecting controls, including the actual compiler fork. Full environment
+enumeration remains larger than this focused session and follows as a second
+child retaining every original criterion; no native infeasibility is inferred.
+
+## Decomposition and large-metadata handoff
+
+k234 delivers the separate native-digest reader and consuming filesystem freeze in
+`docs/research/custom-permission-row-evidence/tools/large-metadata/LARGE-METADATA.md`.
+Its retained root is adjacent `tools/large-metadata-k234`. The actual compiler fork
+is included with its full length and independently matched SHA-256; k232 remains
+unchanged and replayable. Two bounded review findings about reader execution order
+and required archive/build roots are corrected and covered by rejecting controls.
+
+k235 retains EVERY original Done when condition above: complete environment
+enumeration, expanded/deployed resources, actual instrument bundle and signing
+trust, exact signing normalization, Code 1.137.0, golden revalidation and boot-cohort
+reconciliation, source/build/bootstrap/protocol inputs and full consuming controls.
+A declared-root metadata freeze and compiler scan do not close this node or any
+ancestor. k223 still owns startup admission; no guest or native slot is allocated.
