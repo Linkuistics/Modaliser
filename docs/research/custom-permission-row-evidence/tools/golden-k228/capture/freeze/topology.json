@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "specPath": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-k228/capture/plan.json",
+  "specCanonical": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-k228/capture/plan.json",
+  "specSHA256": "284b3334880fc741ac4a24e94f5c2216dc7767f24e02674c32434158505d0a9d",
+  "roots": [
+    {
+      "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory",
+      "resolved": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory"
+    },
+    {
+      "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze",
+      "resolved": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze"
+    },
+    {
+      "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze",
+      "resolved": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+      "resolved": "/opt/homebrew/Cellar/node/26.8.2/bin/node"
+    },
+    {
+      "path": "/opt/homebrew/bin/tart",
+      "resolved": "/opt/homebrew/Cellar/tart/2.32.1/bin/tart"
+    },
+    {
+      "path": "/usr/bin/hdiutil",
+      "resolved": "/usr/bin/hdiutil"
+    },
+    {
+      "path": "/usr/sbin/diskutil",
+      "resolved": "/usr/sbin/diskutil"
+    },
+    {
+      "path": "/usr/bin/plutil",
+      "resolved": "/usr/bin/plutil"
+    }
+  ],
+  "exclusions": [],
+  "entries": {
+    "/opt/homebrew/bin/tart": {
+      "kind": "link",
+      "mode": 493,
+      "target": "../Cellar/tart/2.32.1/bin/tart",
+      "resolved": "/opt/homebrew/Cellar/tart/2.32.1/bin/tart",
+      "resolvedKind": "file",
+      "resolvedMode": 365
+    },
+    "/opt/homebrew/Cellar/node/26.8.2/bin/node": {
+      "kind": "file",
+      "mode": 365,
+      "bytes": 50288,
+      "sha256": "902b6a6984d5d825829ea9064ab73b734548df37bc0683990dca31c8dc2a9253"
+    },
+    "/opt/homebrew/Cellar/tart/2.32.1/bin/tart": {
+      "kind": "file",
+      "mode": 365,
+      "bytes": 94,
+      "sha256": "44137d8dba251d4a4f9a113ecc8619d821ea7ea0f28217a88f57dde894d83d76"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze": {
+      "kind": "directory",
+      "mode": 493,
+      "children": [
+        "FREEZE.md",
+        "controls.mjs",
+        "freeze.mjs",
+        "freeze.test.mjs"
+      ]
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/controls.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 5774,
+      "sha256": "921eac0889f57e9a33ee939da6e4ebae66282ffa82e89caa73915f38c5654f50"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/FREEZE.md": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 5017,
+      "sha256": "a6b69261133f9ce716b1399a689f2651a5f285500347ddb180aa2545f44053e3"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 8713,
+      "sha256": "03330ed28874119222607637e4eb49d8e51193cc4fde7914a1665279199be3f0"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze/freeze.test.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 4515,
+      "sha256": "359f2c0f4302f5ec0788ef5d10cf53b934449f9bf08374add8281ea8631bd088"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory": {
+      "kind": "directory",
+      "mode": 493,
+      "children": [
+        "GOLDEN.md",
+        "capture.mjs",
+        "check.mjs",
+        "check.test.mjs"
+      ]
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory/capture.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 8224,
+      "sha256": "4c921276fb2c503acdcd0ff43fd19f396c45ffa86f8ba003b21df676f93c8873"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory/check.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 10989,
+      "sha256": "64170be196379be864f70682b59e853b180edb3e1c1ed9bb641ec4af1c76020a"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory/check.test.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 8679,
+      "sha256": "301d9f2875a1de422e0a226cb084de20ef957ccd1294362f4fa980a110c0415d"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory/GOLDEN.md": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 7820,
+      "sha256": "380a9afbd5053c6cd26dc9334958780a8e3f71e043d5c14dd380ba8c9ae9853c"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-k228/capture/plan.json": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 526,
+      "sha256": "284b3334880fc741ac4a24e94f5c2216dc7767f24e02674c32434158505d0a9d"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze": {
+      "kind": "directory",
+      "mode": 493,
+      "children": [
+        "LINK-FREEZE.md",
+        "controls.mjs",
+        "link-freeze.mjs",
+        "link-freeze.test.mjs"
+      ]
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/controls.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 6335,
+      "sha256": "d942aa5e6904797bb8450b28c3e081f096680d1814e3171d0f22397d6a5a604e"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/LINK-FREEZE.md": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 6174,
+      "sha256": "7acecc186810612ab32a3b53d60ed9aded7174703fc0212fbcbd0b5c276d35e4"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 11600,
+      "sha256": "d6d16c9ca9a42eacd0b16b23292a3c9a091e8df14167709438f4c23b714f16f4"
+    },
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/link-freeze/link-freeze.test.mjs": {
+      "kind": "file",
+      "mode": 420,
+      "bytes": 10155,
+      "sha256": "83f155a277b73e6faad0c80ffa0d6b3fdd6cf2250fd798dd9da5f9471ff8830e"
+    },
+    "/usr/bin/hdiutil": {
+      "kind": "file",
+      "mode": 493,
+      "bytes": 730864,
+      "sha256": "7b73b38f363c3fa1a338fb876d7bb7c9a6a8a9e5c1ba82fd74d8453a74c6795a"
+    },
+    "/usr/bin/plutil": {
+      "kind": "file",
+      "mode": 493,
+      "bytes": 661952,
+      "sha256": "3d4086a77e9bc2eb3eab7dc707ff844a8949b78c80daa2ffaa2e643e022c1c2f"
+    },
+    "/usr/sbin/diskutil": {
+      "kind": "file",
+      "mode": 493,
+      "bytes": 1937776,
+      "sha256": "624a8601b97ddfaa4b18dd2854c299e084cd45eb18fc152011c97615c3b9da1f"
+    }
+  }
+}

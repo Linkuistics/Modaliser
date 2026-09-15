@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "mode": "read-only-native",
+  "startedAtMs": 1789487737462,
+  "freeze": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-k228/capture/freeze/completed.json",
+    "sha256": "acc07ce3724bed851d36dccc008bf481f24adb0ba9de3bb613394468ecc17e8b",
+    "publishedAtMs": 1789487737461
+  },
+  "before": {
+    "root": "/Users/antony/.tart/vms/testanyware-golden-macos-tahoe",
+    "files": {
+      "config.json": {
+        "bytes": 587,
+        "sha256": "f3325f8492f6ef22e44b76aed038bb8cca93cae47a2bbdf8724f7ccdc0711153",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      },
+      "disk.img": {
+        "bytes": 50000000000,
+        "sha256": "288b12cc2962a9a88ea92718fa58ca3f4601fd4db63fc8858ef60f422e3beb33",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      },
+      "nvram.bin": {
+        "bytes": 33579164,
+        "sha256": "b9ac2390ed2e1f1b73712e57e9bcff44cc62d6562074bca01848f5b2a0ff5b6e",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      }
+    },
+    "arch": "arm64",
+    "display": {
+      "width": 1024,
+      "height": 768
+    }
+  },
+  "after": {
+    "root": "/Users/antony/.tart/vms/testanyware-golden-macos-tahoe",
+    "files": {
+      "config.json": {
+        "bytes": 587,
+        "sha256": "f3325f8492f6ef22e44b76aed038bb8cca93cae47a2bbdf8724f7ccdc0711153",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      },
+      "disk.img": {
+        "bytes": 50000000000,
+        "sha256": "288b12cc2962a9a88ea92718fa58ca3f4601fd4db63fc8858ef60f422e3beb33",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      },
+      "nvram.bin": {
+        "bytes": 33579164,
+        "sha256": "b9ac2390ed2e1f1b73712e57e9bcff44cc62d6562074bca01848f5b2a0ff5b6e",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      }
+    },
+    "arch": "arm64",
+    "display": {
+      "width": 1024,
+      "height": 768
+    }
+  },
+  "observation": {
+    "name": "testanyware-golden-macos-tahoe",
+    "mountRoot": "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct",
+    "commands": [
+      {
+        "tool": "tart",
+        "executable": "/opt/homebrew/bin/tart",
+        "args": [
+          "get",
+          "testanyware-golden-macos-tahoe",
+          "--format",
+          "json"
+        ],
+        "environment": {
+          "TART_HOME": "/Users/antony/.tart"
+        },
+        "startedAtMs": 1789487737898,
+        "endedAtMs": 1789487737930,
+        "status": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "{\n  \"State\" : \"stopped\",\n  \"OS\" : \"darwin\",\n  \"Size\" : \"28.570\",\n  \"Disk\" : 50,\n  \"Memory\" : 8192,\n  \"CPU\" : 4,\n  \"Display\" : \"1024x768\",\n  \"Running\" : false,\n  \"DiskFormat\" : \"raw\"\n}\n",
+        "stderr": ""
+      },
+      {
+        "tool": "hdiutil",
+        "executable": "/usr/bin/hdiutil",
+        "args": [
+          "attach",
+          "-readonly",
+          "-nobrowse",
+          "-noautoopen",
+          "-noautofsck",
+          "-mountroot",
+          "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct",
+          "-plist",
+          "/Users/antony/.tart/vms/testanyware-golden-macos-tahoe/disk.img"
+        ],
+        "environment": {},
+        "startedAtMs": 1789487759211,
+        "endedAtMs": 1789487760816,
+        "status": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>system-entities</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS_Recovery</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s3</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>52637672-7900-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>GUID_partition_scheme</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk9</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk8s1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/iSCPreboot</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk9s1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Recovery</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk10s4</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Update</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk8s4</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Recovery 2</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk9s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Update 2</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk8s3</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Hardware</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk10s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Preboot</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk8s2</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/xART</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS_ISC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s1</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>69646961-6700-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk8</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk10s1</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Macintosh HD</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk10s3</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Recovery 3</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk10</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>EF57347C-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk10s6</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/VM</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk10s5</string>\n\t\t\t<key>mount-point</key>\n\t\t\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Data</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<true/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t\t\t<key>volume-kind</key>\n\t\t\t<string>apfs</string>\n\t\t</dict>\n\t\t<dict>\n\t\t\t<key>content-hint</key>\n\t\t\t<string>Apple_APFS</string>\n\t\t\t<key>dev-entry</key>\n\t\t\t<string>/dev/disk7s2</string>\n\t\t\t<key>potentially-mountable</key>\n\t\t\t<false/>\n\t\t\t<key>unmapped-content-hint</key>\n\t\t\t<string>7C3457EF-0000-11AA-AA11-00306543ECAC</string>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n",
+        "stderr": ""
+      },
+      {
+        "tool": "diskutil",
+        "executable": "/usr/sbin/diskutil",
+        "args": [
+          "info",
+          "-plist",
+          "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Macintosh HD"
+        ],
+        "environment": {},
+        "startedAtMs": 1789487760822,
+        "endedAtMs": 1789487761099,
+        "status": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>APFSContainerFree</key>\n\t<integer>16543883264</integer>\n\t<key>APFSContainerReference</key>\n\t<string>disk10</string>\n\t<key>APFSContainerSize</key>\n\t<integer>44107001856</integer>\n\t<key>APFSPhysicalStores</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>APFSPhysicalStore</key>\n\t\t\t<string>disk7s2</string>\n\t\t</dict>\n\t</array>\n\t<key>APFSSnapshot</key>\n\t<false/>\n\t<key>APFSVolumeGroupID</key>\n\t<string>F4C066A9-8DF2-44AA-9B00-36E0117AFFB8</string>\n\t<key>Bootable</key>\n\t<true/>\n\t<key>BooterDeviceIdentifier</key>\n\t<string>disk10s2</string>\n\t<key>BusProtocol</key>\n\t<string>Disk Image</string>\n\t<key>CanBeMadeBootable</key>\n\t<false/>\n\t<key>CanBeMadeBootableRequiresDestroy</key>\n\t<false/>\n\t<key>CapacityInUse</key>\n\t<integer>12569915392</integer>\n\t<key>Content</key>\n\t<string>41504653-0000-11AA-AA11-00306543ECAC</string>\n\t<key>DeviceBlockSize</key>\n\t<integer>4096</integer>\n\t<key>DeviceIdentifier</key>\n\t<string>disk10s1</string>\n\t<key>DeviceNode</key>\n\t<string>/dev/disk10s1</string>\n\t<key>DeviceTreePath</key>\n\t<string>IODeviceTree:/</string>\n\t<key>DiskUUID</key>\n\t<string>71F6118B-C902-457B-93E5-A59D21027111</string>\n\t<key>Ejectable</key>\n\t<true/>\n\t<key>EjectableMediaAutomaticUnderSoftwareControl</key>\n\t<true/>\n\t<key>EjectableOnly</key>\n\t<true/>\n\t<key>Encryption</key>\n\t<false/>\n\t<key>EncryptionThisVolumeProper</key>\n\t<false/>\n\t<key>FileVault</key>\n\t<false/>\n\t<key>FilesystemName</key>\n\t<string>APFS</string>\n\t<key>FilesystemType</key>\n\t<string>apfs</string>\n\t<key>FilesystemUserVisibleName</key>\n\t<string>APFS</string>\n\t<key>FreeSpace</key>\n\t<integer>0</integer>\n\t<key>GlobalPermissionsEnabled</key>\n\t<false/>\n\t<key>IOKitSize</key>\n\t<integer>44107001856</integer>\n\t<key>IORegistryEntryName</key>\n\t<string>Macintosh HD</string>\n\t<key>Internal</key>\n\t<false/>\n\t<key>Locked</key>\n\t<false/>\n\t<key>MacOSSystemAPFSEFIDriverVersion</key>\n\t<integer>2811120014000001</integer>\n\t<key>MediaName</key>\n\t<string></string>\n\t<key>MediaType</key>\n\t<string>Generic</string>\n\t<key>MountPoint</key>\n\t<string>/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Macintosh HD</string>\n\t<key>OSInternalMedia</key>\n\t<false/>\n\t<key>ParentWholeDisk</key>\n\t<string>disk10</string>\n\t<key>PartitionMapPartition</key>\n\t<false/>\n\t<key>RAIDMaster</key>\n\t<false/>\n\t<key>RAIDSlice</key>\n\t<false/>\n\t<key>RecoveryDeviceIdentifier</key>\n\t<string>disk10s3</string>\n\t<key>Removable</key>\n\t<true/>\n\t<key>RemovableMedia</key>\n\t<true/>\n\t<key>RemovableMediaOrExternalDevice</key>\n\t<true/>\n\t<key>SMARTDeviceSpecificKeysMayVaryNotGuaranteed</key>\n\t<dict/>\n\t<key>SMARTStatus</key>\n\t<string>Not Supported</string>\n\t<key>Sealed</key>\n\t<string>Yes</string>\n\t<key>Size</key>\n\t<integer>44107001856</integer>\n\t<key>SupportsGlobalPermissionsDisable</key>\n\t<true/>\n\t<key>SystemImage</key>\n\t<false/>\n\t<key>TotalSize</key>\n\t<integer>44107001856</integer>\n\t<key>VolumeAllocationBlockSize</key>\n\t<integer>4096</integer>\n\t<key>VolumeName</key>\n\t<string>Macintosh HD</string>\n\t<key>VolumeSize</key>\n\t<integer>0</integer>\n\t<key>VolumeUUID</key>\n\t<string>71F6118B-C902-457B-93E5-A59D21027111</string>\n\t<key>WholeDisk</key>\n\t<false/>\n\t<key>Writable</key>\n\t<false/>\n\t<key>WritableMedia</key>\n\t<false/>\n\t<key>WritableVolume</key>\n\t<false/>\n</dict>\n</plist>\n",
+        "stderr": ""
+      },
+      {
+        "tool": "plutil",
+        "executable": "/usr/bin/plutil",
+        "args": [
+          "-convert",
+          "json",
+          "-o",
+          "-",
+          "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-readonly-2vSQct/Macintosh HD/System/Library/CoreServices/SystemVersion.plist"
+        ],
+        "environment": {},
+        "startedAtMs": 1789487761106,
+        "endedAtMs": 1789487761110,
+        "status": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"ProductBuildVersion\":\"25F71\",\"ProductVersion\":\"26.5\",\"BuildID\":\"0E6D2CC6-44C3-11F1-B4F9-2AFC3597F508\",\"ProductCopyright\":\"1983-2026 Apple Inc.\",\"ProductName\":\"macOS\",\"iOSSupportVersion\":\"26.5\",\"ProductUserVisibleVersion\":\"26.5\"}",
+        "stderr": ""
+      },
+      {
+        "tool": "hdiutil",
+        "executable": "/usr/bin/hdiutil",
+        "args": [
+          "detach",
+          "/dev/disk7"
+        ],
+        "environment": {},
+        "startedAtMs": 1789487761110,
+        "endedAtMs": 1789487761657,
+        "status": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "\"disk7\" ejected.\n",
+        "stderr": ""
+      },
+      {
+        "tool": "tart",
+        "executable": "/opt/homebrew/bin/tart",
+        "args": [
+          "get",
+          "testanyware-golden-macos-tahoe",
+          "--format",
+          "json"
+        ],
+        "environment": {
+          "TART_HOME": "/Users/antony/.tart"
+        },
+        "startedAtMs": 1789487783250,
+        "endedAtMs": 1789487783286,
+        "status": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "{\n  \"Display\" : \"1024x768\",\n  \"Memory\" : 8192,\n  \"OS\" : \"darwin\",\n  \"CPU\" : 4,\n  \"DiskFormat\" : \"raw\",\n  \"Disk\" : 50,\n  \"Running\" : false,\n  \"State\" : \"stopped\",\n  \"Size\" : \"28.570\"\n}\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "outputs": {
+    "after.json": "ac17770a9ea1fa1b692483e11731a7f692eeca57015da995576eec3c5bd7dacf",
+    "before.json": "ac17770a9ea1fa1b692483e11731a7f692eeca57015da995576eec3c5bd7dacf",
+    "command-0.json": "68b4198949f6064e7a543c7985caa10a82770fac4a7b17b2ee4a29bdaf1347c1",
+    "command-1.json": "548ecf02856fc188bfd2145ec65fed8d956d9a936b5e3b6fb7cf51aaf0713152",
+    "command-2.json": "1dad80e535e37cac832082d2662f46e47a1f3d69f64e4540c64aa8f0747b419a",
+    "command-3.json": "609cec01f0883c07d56d247d553b83ac58d94f6b8bcb61b876c0eb04c7d8d89f",
+    "command-4.json": "fefeeda3ebe2227cc5523ba944a13a07d07754d4932baf9ddf8b94aca04538b2",
+    "command-5.json": "e8e8969b7625d534b6a34fc2e14fc9cc64e742ae6560021bd4d09ec37a6db32f",
+    "freeze/completed.json": "acc07ce3724bed851d36dccc008bf481f24adb0ba9de3bb613394468ecc17e8b",
+    "freeze/files/after.json": "8a042027c9a2132d1a72e649f9faea5ea20852456147521643eb2cc32ad15b35",
+    "freeze/files/before.json": "8a042027c9a2132d1a72e649f9faea5ea20852456147521643eb2cc32ad15b35",
+    "freeze/files/completed.json": "5833e35dce75f21c9243a891d6db3e31e96867344cdde604fb76d7a00d428a20",
+    "freeze/plan.json": "0eaf30af316f9e8dc93af6113042695dc25bf150916ccdc2a59a52c66755ae7c",
+    "freeze/topology.json": "a8cf4df29b407e7467a33b4988524c1a676aa3c6c1de8c9c466c00e09f69c248",
+    "plan.json": "284b3334880fc741ac4a24e94f5c2216dc7767f24e02674c32434158505d0a9d",
+    "predecessor.json": "0baba56d2d6a34adf13a5bac548b1deda6228e8220a7e0c01e5f7f894c1b0465",
+    "tests.json": "a2fb8018c85be61e24d7ccd3665339f2bdf8d2b76386cb696b0cd8eca82076a3"
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false
+}

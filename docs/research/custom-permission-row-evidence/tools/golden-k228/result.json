@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "passed": true,
+  "result": {
+    "revalidated": true,
+    "cases": 28,
+    "consistent": true,
+    "mode": "read-only-native",
+    "osBuild": "25F71",
+    "osVersion": "26.5",
+    "volumeUUID": "71F6118B-C902-457B-93E5-A59D21027111",
+    "arch": "arm64",
+    "display": {
+      "width": 1024,
+      "height": 768
+    },
+    "completeEnvironment": false,
+    "nativeAdmission": false,
+    "nativeQualification": false,
+    "files": {
+      "config.json": {
+        "bytes": 587,
+        "sha256": "f3325f8492f6ef22e44b76aed038bb8cca93cae47a2bbdf8724f7ccdc0711153",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      },
+      "disk.img": {
+        "bytes": 50000000000,
+        "sha256": "288b12cc2962a9a88ea92718fa58ca3f4601fd4db63fc8858ef60f422e3beb33",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      },
+      "nvram.bin": {
+        "bytes": 33579164,
+        "sha256": "b9ac2390ed2e1f1b73712e57e9bcff44cc62d6562074bca01848f5b2a0ff5b6e",
+        "mode": 33188,
+        "uid": 501,
+        "gid": 20
+      }
+    }
+  },
+  "outputs": {
+    "anchor.json": "aa8ade53eaa1ee13ca5cfdb27d4000dcb7e1948f7f91ce97bc3678bc875c39b8",
+    "capture/after.json": "ac17770a9ea1fa1b692483e11731a7f692eeca57015da995576eec3c5bd7dacf",
+    "capture/before.json": "ac17770a9ea1fa1b692483e11731a7f692eeca57015da995576eec3c5bd7dacf",
+    "capture/command-0.json": "68b4198949f6064e7a543c7985caa10a82770fac4a7b17b2ee4a29bdaf1347c1",
+    "capture/command-1.json": "548ecf02856fc188bfd2145ec65fed8d956d9a936b5e3b6fb7cf51aaf0713152",
+    "capture/command-2.json": "1dad80e535e37cac832082d2662f46e47a1f3d69f64e4540c64aa8f0747b419a",
+    "capture/command-3.json": "609cec01f0883c07d56d247d553b83ac58d94f6b8bcb61b876c0eb04c7d8d89f",
+    "capture/command-4.json": "fefeeda3ebe2227cc5523ba944a13a07d07754d4932baf9ddf8b94aca04538b2",
+    "capture/command-5.json": "e8e8969b7625d534b6a34fc2e14fc9cc64e742ae6560021bd4d09ec37a6db32f",
+    "capture/completed.json": "5a8d647dcaf81a0ed6ff8c6df1ed40c9cbaae284216d1af73f4956f7691990e4",
+    "capture/freeze/completed.json": "acc07ce3724bed851d36dccc008bf481f24adb0ba9de3bb613394468ecc17e8b",
+    "capture/freeze/files/after.json": "8a042027c9a2132d1a72e649f9faea5ea20852456147521643eb2cc32ad15b35",
+    "capture/freeze/files/before.json": "8a042027c9a2132d1a72e649f9faea5ea20852456147521643eb2cc32ad15b35",
+    "capture/freeze/files/completed.json": "5833e35dce75f21c9243a891d6db3e31e96867344cdde604fb76d7a00d428a20",
+    "capture/freeze/plan.json": "0eaf30af316f9e8dc93af6113042695dc25bf150916ccdc2a59a52c66755ae7c",
+    "capture/freeze/topology.json": "a8cf4df29b407e7467a33b4988524c1a676aa3c6c1de8c9c466c00e09f69c248",
+    "capture/plan.json": "284b3334880fc741ac4a24e94f5c2216dc7767f24e02674c32434158505d0a9d",
+    "capture/predecessor.json": "0baba56d2d6a34adf13a5bac548b1deda6228e8220a7e0c01e5f7f894c1b0465",
+    "capture/tests.json": "a2fb8018c85be61e24d7ccd3665339f2bdf8d2b76386cb696b0cd8eca82076a3",
+    "development-refusal/before.json": "ac17770a9ea1fa1b692483e11731a7f692eeca57015da995576eec3c5bd7dacf",
+    "development-refusal/cleanup.json": "c9fd14f80c0e74a30595e601324322ca597e8028dcc1977be2a52a50a69e2bed",
+    "development-refusal/command-0.json": "d4d899bfb745ef18369290d2a10e9c4c76c3a9755ea53364d52db5c669477a6f",
+    "development-refusal/command-1.json": "1128d4ff5ba8a24cace99b19d72b6a1ec1601d4b20279b91fa7a55af4dbac2ca",
+    "development-refusal/command-2.json": "cb7822333a490d7c5f97409d2bb623e84fbe2bb129965289f23af4e21ab90f68",
+    "development-refusal/freeze/completed.json": "3d5ef9a191c74ca44aefe0da67e498e9ad2cf61a3a49e2636377cea5b6cac3ea",
+    "development-refusal/freeze/files/after.json": "3a9e43a5300bcdf5bc04deb2c3753b3a006b8d5ba094219202131e71528d5431",
+    "development-refusal/freeze/files/before.json": "3a9e43a5300bcdf5bc04deb2c3753b3a006b8d5ba094219202131e71528d5431",
+    "development-refusal/freeze/files/completed.json": "dc3534aba6c62a1a8e9f159d6b1ad4fadf1a0278b8d0b10186fe11b3aa875ac5",
+    "development-refusal/freeze/plan.json": "01b86a80280ab17959d419b8262ea76484b9386dd552a8778774f868f06a1a0f",
+    "development-refusal/freeze/topology.json": "6835d37edfed5d82747cae1faca5241e2ebc7c9c63d4cfce72d2f87195f34f7d",
+    "development-refusal/plan.json": "284b3334880fc741ac4a24e94f5c2216dc7767f24e02674c32434158505d0a9d",
+    "development-refusal/predecessor.json": "d0310ac533fa6bead96955c29a02741f49ce531efd55cb220d5f58018bf2f7b1",
+    "development-refusal/tests.json": "303d82fac9d2b84ab72e1e3e78766b745387d26f61b3a3c1bbce89944877e600",
+    "verification-launcher.json": "d84e623eeafb045924bd47ac03399c52cc24f9b5120dc9a9241e540aea0885db",
+    "verification-request.json": "344fc69747d090275a8c01c3bdda6f51fe0509e1b81094bf76c2147ecb6d9211",
+    "verification.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification.stdout": "4ab289dbaf736575dec17377b113bd70ef5d89ee427a12865cc427f7794038ca"
+  },
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "completeEnvironment": false,
+  "guestSlotsReserved": 0
+}
