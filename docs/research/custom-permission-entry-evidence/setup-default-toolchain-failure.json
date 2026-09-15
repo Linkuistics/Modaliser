@@ -1,0 +1,10 @@
+[
+  {
+    "name": "native-read-check.mjs",
+    "started": "2026-09-15T05:59:49.384Z",
+    "ended": "2026-09-15T05:59:49.671Z",
+    "status": 1,
+    "stdout": "",
+    "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: You have not agreed to the Xcode license agreements. Please run 'sudo xcodebuild -license' from within a Terminal window to review and agree to the Xcode and Apple SDKs license.\n\n\n69 !== 0\n\n    at file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-evidence/native-read-check.mjs:91:10\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: 69,\n  expected: 0,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.8.2\n"
+  }
+]

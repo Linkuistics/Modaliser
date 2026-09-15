@@ -1,0 +1,31 @@
+{
+  "scope": "k171 entry-stimulus reconstruction; one fresh-context in-session reviewer",
+  "findings": [
+    {
+      "issue": "Foreground departure/re-entry and F8 omitted from proposal shorthand",
+      "classification": "contract-misread",
+      "resolution": "These actions already occur in the copied departure helper; the experiment description and raw record name them explicitly."
+    },
+    {
+      "issue": "Held-read admission attempts omitted from proposal shorthand",
+      "classification": "contract-misread",
+      "resolution": "Both attempts already occur in the copied authority driver and are retained in entry.mjs."
+    },
+    {
+      "issue": "Arm source-return before acquisition/read release",
+      "classification": "contract-misread",
+      "resolution": "The copied driver does so; no native worker can escape a late-installed hold."
+    },
+    {
+      "issue": "First retained disagreement is about 164 seconds after publication off, not an immediate sample",
+      "classification": "valid-actionable",
+      "resolution": "The new bounded entry dwell samples both actual native paths for 180 seconds; no latency bound or OS-cause claim follows."
+    },
+    {
+      "issue": "Main-thread AXFocusedWindow diagnostics differ from off-main AXRole worker",
+      "classification": "valid-trade-off",
+      "resolution": "Retain and classify both streams separately; only actual worker true/true/apiDisabled can satisfy native qualification."
+    }
+  ],
+  "verification": "The unchanged eight deterministic checks pass. Native entry evidence, rather than another source reader, must answer the remaining OS question."
+}

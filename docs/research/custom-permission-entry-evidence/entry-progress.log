@@ -1,0 +1,48 @@
+final: ready
+final: read
+{"index":0,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":1,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":2,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":3,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":4,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":5,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":6,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":7,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":8,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":9,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":10,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":11,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":12,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":13,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":14,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":15,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":16,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":17,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":18,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":19,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":20,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":21,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":22,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":23,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":24,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":25,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":26,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":27,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":28,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":29,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":30,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":31,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":32,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+{"index":33,"diagnostic":[false,-25211,false],"ready":false,"bindingWanted":false,"nativeDisagreement":false}
+file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-evidence/entry.mjs:33
+  const save = () => writeFileSync(path, JSON.stringify(result, null, 2) + '\n');
+                                              ^
+
+RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at save (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-evidence/entry.mjs:33:47)
+    at take (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-evidence/entry.mjs:43:82)
+    at async entry (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-evidence/entry.mjs:63:23)
+    at async file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-evidence/entry.mjs:105:57
+
+Node.js v26.8.2

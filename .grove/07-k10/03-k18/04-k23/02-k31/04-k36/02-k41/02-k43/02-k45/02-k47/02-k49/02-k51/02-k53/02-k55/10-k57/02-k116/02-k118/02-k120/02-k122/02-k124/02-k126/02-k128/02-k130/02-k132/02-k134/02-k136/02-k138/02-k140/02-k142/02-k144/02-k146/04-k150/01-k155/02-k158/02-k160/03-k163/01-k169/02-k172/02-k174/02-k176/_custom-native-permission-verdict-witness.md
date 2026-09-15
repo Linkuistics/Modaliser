@@ -85,3 +85,4 @@ a panel declaration alone is not painted-image evidence.
   at revision 50 reaches tap enable, but all denied worker reads skip AX on
   false trust and both strict qualification checks fail. k181 retains every
   original condition above; the owned k179 guest is stopped. k176 remains live.
+- k181 now retains k182's failed entry reconstruction and verified recorder, documented in docs/research/custom-native-permission-entry-sequence.md. The 5,655-row frozen native prefix (6,120 retained rows including warmup) contains no disagreement; the mandatory oracle fails. k183 owns a finite matched rejected/repaired entry comparison and every original native criterion. The k181 guest is restored and stopped; k177 and k170 remain live.

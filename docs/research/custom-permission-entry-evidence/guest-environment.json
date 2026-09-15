@@ -1,0 +1,9 @@
+{
+  "command": "/usr/bin/sw_vers\n/usr/bin/uname -m\n/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' '/Applications/Visual Studio Code.app/Contents/Info.plist'",
+  "exit_code": -1,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "Process timed out after 5s",
+  "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\narm64\n1.137.0",
+  "timed_out": true
+}

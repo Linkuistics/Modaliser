@@ -1,0 +1,41 @@
+{
+  "evidenceConsistent": true,
+  "nativeQualification": false,
+  "strictFailure": "missing true-trust/apiDisabled witness",
+  "hostInputs": 2621,
+  "guestInputs": 3264,
+  "distinctRuntimeCopies": 95,
+  "processes": [
+    "1243 Tue Sep 15 06:03:54 2026     /Applications/Modaliser.app/Contents/MacOS/Modaliser",
+    "739 Tue Sep 15 05:51:01 2026     /Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one"
+  ],
+  "inheritedChecks": 8,
+  "prefix": {
+    "afterSequence": "1130",
+    "events": 6120,
+    "observations": 1047,
+    "disagreement": 0,
+    "recoveries": 3,
+    "pendingAtEnd": false,
+    "nativeQualification": false
+  },
+  "probes": 40,
+  "references": 882,
+  "nativeDistribution": {
+    "[true,true,0,true,\"usable\"]": 184,
+    "[false,false,null,null,\"denied\"]": 863
+  },
+  "diagnostics": 40,
+  "diagnosticDistribution": {
+    "[false,-25211,false]": 37,
+    "[true,0,true]": 3
+  },
+  "publicationSamples": 34,
+  "retainedSecondsAfterOff": 216.68496108055115,
+  "cleanup": {
+    "separateInterval": true,
+    "drained": true,
+    "guestStopped": true
+  },
+  "rejectingControls": 4
+}

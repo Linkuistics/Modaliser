@@ -1,0 +1,35 @@
+{
+  "format": "unchanged raw bytes, gzip compressed after measurement",
+  "items": [
+    {
+      "raw": "final-entry.json",
+      "bytes": 530113569,
+      "sha256": "c67cd0b3933c49a090fb6ab87a80fbbe92ed379865f09fda40ebd2e3e45d8b17",
+      "archive": "final-entry.json.gz",
+      "compressed": {
+        "bytes": 15534104,
+        "sha256": "a0490643d3836f600558987bbc5e38c8ddcb57eae89f0c12c89af35e8f8ba345"
+      }
+    },
+    {
+      "raw": "after-recorder-failure.json",
+      "bytes": 19788853,
+      "sha256": "01a481cd757481b183c77af71f8dc927a056a0b7262d4bcd690a3994fade9bd1",
+      "archive": "after-recorder-failure.json.gz",
+      "compressed": {
+        "bytes": 659180,
+        "sha256": "46ba3bee08981055c8eae2ec1e06d8821c6d99c8e489c2d069771cfcbd1004d6"
+      }
+    },
+    {
+      "raw": "cleanup-restoration.json",
+      "bytes": 86845928,
+      "sha256": "5a1a677b32975d07398ba63f51eab25f28c307fb30fc44337e4eb210806aeb47",
+      "archive": "cleanup-restoration.json.gz",
+      "compressed": {
+        "bytes": 2729341,
+        "sha256": "59d9c3882da189fe4f12b1f6cd9f4b8d59d7c1c72d9b7029e8e43e9be0df624c"
+      }
+    }
+  ]
+}

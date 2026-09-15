@@ -86,3 +86,4 @@ instrument child starts no guest; each native cohort owns and stops its own.
   its offline check. The owned guest is stopped; all 2,617 host and 3,264 guest
   inputs match. k181 now owns the concrete disagreement-entry investigation
   and every original native condition above. No ancestor closes.
+- k181 now retains k182's failed entry reconstruction and verified recorder, documented in docs/research/custom-native-permission-entry-sequence.md. The 5,655-row frozen native prefix (6,120 retained rows including warmup) contains no disagreement; the mandatory oracle fails. k183 owns a finite matched rejected/repaired entry comparison and every original native criterion. The k181 guest is restored and stopped; k177 and k170 remain live.
