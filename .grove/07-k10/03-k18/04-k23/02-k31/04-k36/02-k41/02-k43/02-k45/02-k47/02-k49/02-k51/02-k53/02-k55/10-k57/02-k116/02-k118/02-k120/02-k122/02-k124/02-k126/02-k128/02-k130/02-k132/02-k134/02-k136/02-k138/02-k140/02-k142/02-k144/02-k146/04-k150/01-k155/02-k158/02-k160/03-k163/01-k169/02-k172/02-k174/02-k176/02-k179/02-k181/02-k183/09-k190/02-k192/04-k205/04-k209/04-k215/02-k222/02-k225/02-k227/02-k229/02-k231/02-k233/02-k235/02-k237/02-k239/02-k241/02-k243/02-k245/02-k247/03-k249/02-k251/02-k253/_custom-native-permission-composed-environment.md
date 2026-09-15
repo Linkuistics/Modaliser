@@ -89,3 +89,31 @@ runtime.mjs is a fixture script, not runtime-sys evidence. No ancestor closes.
   match and both predecessor chains revalidated, with final original-resource
   identity checks. Its command/results are retained in the k256 diagnostic's
   composition-replay directory. This is prepared-resource consistency only.
+
+## Qualified runtime-sys handoff (k254 close)
+
+k257 completes the k254 host generation seam. Read
+docs/research/custom-permission-row-evidence/tools/runtime-sys-validation-k257/VALIDATION.md
+and its exact replay commands. The separate compiler-metadata reader and
+compiler-metadata-k257 receipt pass all 47 named controls and independent replay,
+including the actual Swift fork, with explicit 128 MiB/value and 256 MiB aggregate
+bounds. All original k234/k256 artifacts remain unchanged.
+
+Use runtime-sys-generation/ and runtime-sys-generation-k257-final, not the
+unqualified historical runtime-sys/ attempt or the first partial k257 output.
+Unchanged SysSync matches all three original source maps. Native generation,
+both metadata freezes, all 12 complete-tree/cache/restoration outcomes and five
+pre-native CLI refusals pass; a separate process replay matches the full result.
+The evidence harness fixes Foundation's existing-path /private/tmp normalization
+with POSIX canonicalization and native alias-refusal controls. Actual generated
+source, build and freeze identities are externally anchored; documentary copies
+retain ordinary bytes only and do not relocate live consuming subjects.
+
+The exact k252 replay passes all 17 outcomes and both predecessor chains with
+original times preserved. This closes k254 only. k255 retains EVERY Done when
+condition above: host generation and bounded reader evidence do not establish
+full historical build/runtime closure, guest metadata/deployment/generation,
+boot cohort, signature trust or either full environment gate. No guest/start/slot
+allowance was spent, no native infeasibility follows, and no permission criterion
+or live-state/no-crash-recovery scope changes. k223 still owns startup wiring;
+k193/k197 still require complete evidence and the original caps.

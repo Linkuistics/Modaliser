@@ -1,0 +1,113 @@
+{
+  "workingDirectory": "/Users/antony/Development/Modaliser",
+  "shell": "/bin/zsh",
+  "note": "Top-level exit statuses observed by the harness; native build/generation and predecessor journals retain their own exact start/end times. No top-level start time is inferred.",
+  "commands": [
+    {
+      "executable": "node",
+      "args": [
+        "docs/research/custom-permission-row-evidence/tools/compiler-metadata/controls.mjs",
+        "docs/research/custom-permission-row-evidence/tools/compiler-metadata-k257"
+      ],
+      "exit": 0,
+      "stdout": "reader-create.stdout"
+    },
+    {
+      "executable": "node",
+      "args": [
+        "docs/research/custom-permission-row-evidence/tools/compiler-metadata/controls.mjs",
+        "--verify",
+        "docs/research/custom-permission-row-evidence/tools/compiler-metadata-k257"
+      ],
+      "exit": 0,
+      "stdout": "reader-replay.stdout"
+    },
+    {
+      "executable": "node",
+      "args": [
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation/controls.mjs",
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation-k257"
+      ],
+      "exit": 1,
+      "stderr": "first-generation-refusal.json",
+      "excluded": true
+    },
+    {
+      "executable": "node",
+      "args": [
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation/controls.mjs",
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation-k257-final"
+      ],
+      "exit": 0,
+      "stdout": "generation-create.stdout"
+    },
+    {
+      "executable": "node",
+      "args": [
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation/controls.mjs",
+        "--verify",
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation-k257-final"
+      ],
+      "exit": 0,
+      "stdout": "generation-replay.stdout"
+    },
+    {
+      "executable": "node",
+      "args": [
+        "docs/research/custom-permission-row-evidence/tools/prepared-composition/controls.mjs",
+        "--verify",
+        "docs/research/custom-permission-row-evidence/tools/composed-k252"
+      ],
+      "exit": 0,
+      "stdout": "composition-replay.stdout"
+    },
+    {
+      "executable": "node",
+      "args": [
+        "--test",
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation/harness.test.mjs"
+      ],
+      "exit": 0,
+      "stdout": "harness-green.tap"
+    },
+    {
+      "executable": "shasum",
+      "args": [
+        "-a",
+        "256",
+        "-c",
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-limit-k256/SHA256SUMS"
+      ],
+      "exit": 0,
+      "stdout": "historical-manifest.stdout"
+    },
+    {
+      "executable": "node",
+      "args": [
+        "--test",
+        "--test-name-pattern=full bytes at 68978124",
+        "docs/research/custom-permission-row-evidence/tools/compiler-metadata/check.test.mjs"
+      ],
+      "environment": {
+        "METADATA_READER": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/metadata-reader",
+        "METADATA_CHECKER": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.mjs"
+      },
+      "exit": 1,
+      "expectedRefusal": true,
+      "stdout": "old-reader-regression.tap"
+    },
+    {
+      "executable": "node",
+      "args": [
+        "--test",
+        "docs/research/custom-permission-row-evidence/tools/runtime-sys-generation/harness.test.mjs"
+      ],
+      "environment": {
+        "HARNESS_EXECUTABLE": "/private/tmp/k257-runtime-sys-F0wYXR/runtime-sys"
+      },
+      "exit": 1,
+      "expectedRefusal": true,
+      "stdout": "harness-red.tap"
+    }
+  ]
+}

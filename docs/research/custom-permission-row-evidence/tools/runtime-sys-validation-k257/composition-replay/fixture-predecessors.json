@@ -1,0 +1,20 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-fixtures/controls.mjs",
+    "--verify",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/fixtures-k246"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "env": {
+    "PATH": "/usr/bin:/bin",
+    "LANG": "C"
+  },
+  "startedAtMs": 1789505520101,
+  "completedAtMs": 1789506005859,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "{\"revalidated\":true,\"cases\":[\"complete prepared fixtures consume\",\"changed profile refuses\",\"missing profile refuses\",\"unenumerated fixture refuses\",\"changed companion resource refuses\",\"changed profile mode refuses\",\"changed profile xattr refuses\",\"late undeclared fixture root refuses\",\"fixture completion at original start refuses\",\"replaced external fixture digest refuses\",\"ok 1 - retained profile and scripts map to their original guest paths\",\"ok 2 - missing, duplicate, failed and redirected uploads refuse\",\"ok 3 - changed acquisition generation refuses\",\"ok 4 - missing, failed and redirected companion archive uploads refuse\",\"ok 5 - guest paths map inside a scratch tree and traversal refuses\"],\"identity\":{\"uploads\":11,\"generated\":4,\"companion\":{\"name\":\"modaliser-companion\",\"publisher\":\"antony\",\"version\":\"1.3.0\"},\"updateMode\":null},\"replay\":\"/tmp/k246-fixture-replay-tdqWfS\",\"completeEnvironment\":false,\"nativeAdmission\":false,\"nativeQualification\":false,\"signatureTrustVerified\":false,\"fixturesDeployed\":false,\"guestSlotsReserved\":0}\n",
+  "stderr": ""
+}

@@ -1,0 +1,31 @@
+✖ large resource fork consumes full bytes at 68978124 (62.889959ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 104.2465
+
+✖ failing tests:
+
+test at docs/research/custom-permission-row-evidence/tools/compiler-metadata/check.test.mjs:158:3
+✖ large resource fork consumes full bytes at 68978124 (62.889959ms)
+  AssertionError [ERR_ASSERTION]: metadata reader failed: /private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/metadata-test-TLtRrZ/subject: xattr com.apple.ResourceFork reports 68978124 bytes
+  metadata exceeds 64 MiB: File too large
+  
+      at file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.mjs:36:5
+      at Array.map (<anonymous>)
+      at metadata (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.mjs:34:47)
+      at createMetadataFreeze (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/check.mjs:81:18)
+      at async fixture (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/compiler-metadata/check.test.mjs:34:16)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

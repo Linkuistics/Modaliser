@@ -1,0 +1,50 @@
+[
+  {
+    "name": "complete source-exact generation",
+    "outcome": "pass"
+  },
+  {
+    "name": "changed bytes despite matching cached fingerprint",
+    "outcome": "refused"
+  },
+  {
+    "name": "missing file",
+    "outcome": "refused"
+  },
+  {
+    "name": "added file",
+    "outcome": "refused"
+  },
+  {
+    "name": "added empty directory",
+    "outcome": "refused"
+  },
+  {
+    "name": "linked file",
+    "outcome": "refused"
+  },
+  {
+    "name": "changed README.md",
+    "outcome": "refused"
+  },
+  {
+    "name": "missing README.md",
+    "outcome": "refused"
+  },
+  {
+    "name": "changed .bundle-fingerprint",
+    "outcome": "refused"
+  },
+  {
+    "name": "missing .bundle-fingerprint",
+    "outcome": "refused"
+  },
+  {
+    "name": "extra sys root entry",
+    "outcome": "refused"
+  },
+  {
+    "name": "complete restored tree",
+    "outcome": "pass"
+  }
+]
