@@ -1,0 +1,14 @@
+{
+  "mutation": "disable installed identity equality check",
+  "sourceSHA256": "6673e9a286abd0ebdf66d4184af281194ab84fc62ecca33a5bd1723368ad74bd",
+  "mutantSHA256": "a4586ffe846d338c8e3bc64cd1956b150b7f1537d97a361b53ec664073d33720",
+  "command": [
+    "node",
+    "/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/k204-reject-control-9wrfthom/helper-controls.mjs"
+  ],
+  "status": 1,
+  "stdout": "",
+  "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Missing expected rejection.\n    at async file:///private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/k204-reject-control-9wrfthom/helper-controls.mjs:46:60\n    at async control (file:///private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/k204-reject-control-9wrfthom/helper-controls.mjs:32:36)\n    at async file:///private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/k204-reject-control-9wrfthom/helper-controls.mjs:46:4 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: undefined,\n  expected: /identity/,\n  operator: 'rejects',\n  diff: 'simple'\n}\n\nNode.js v26.8.2\n",
+  "expectedFailureObserved": true,
+  "nativeAdmission": false
+}

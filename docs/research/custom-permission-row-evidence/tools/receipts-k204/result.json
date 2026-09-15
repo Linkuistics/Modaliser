@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "passed": true,
+  "controls": [
+    {
+      "name": "complete row cycle",
+      "passed": true
+    },
+    {
+      "name": "checkbox off/on",
+      "passed": true
+    },
+    {
+      "name": "duplicate row",
+      "passed": true
+    },
+    {
+      "name": "wrong path",
+      "passed": true
+    },
+    {
+      "name": "missing selection exposure",
+      "passed": true
+    },
+    {
+      "name": "unknown row role",
+      "passed": true
+    },
+    {
+      "name": "missing press",
+      "passed": true
+    },
+    {
+      "name": "wrong parent",
+      "passed": true
+    },
+    {
+      "name": "incomplete enumeration",
+      "passed": true
+    },
+    {
+      "name": "focus departure",
+      "passed": true
+    },
+    {
+      "name": "wrong installed identity",
+      "passed": true
+    },
+    {
+      "name": "action failure",
+      "passed": true
+    },
+    {
+      "name": "unsettled selection does not retry",
+      "passed": true
+    },
+    {
+      "name": "read deadline blocks mutation",
+      "passed": true
+    },
+    {
+      "name": "checkbox postcondition bound",
+      "passed": true
+    },
+    {
+      "name": "disabled Remove is never pressed",
+      "passed": true
+    },
+    {
+      "name": "second Remove is refused after absence",
+      "passed": true
+    },
+    {
+      "name": "new row off is enabled exactly once",
+      "passed": true
+    },
+    {
+      "name": "wrong picker path never opens",
+      "passed": true
+    },
+    {
+      "name": "unexpected sheet aborts before mutation",
+      "passed": true
+    },
+    {
+      "name": "missing predeclared confirmation fails",
+      "passed": true
+    },
+    {
+      "name": "depth guard rejects absence",
+      "passed": true
+    },
+    {
+      "name": "node guard rejects absence",
+      "passed": true
+    },
+    {
+      "name": "pending operation excludes another",
+      "passed": true
+    },
+    {
+      "name": "declared removal confirmation executes once",
+      "passed": true
+    },
+    {
+      "name": "changed prompt title refuses confirmation",
+      "passed": true
+    },
+    {
+      "name": "declared Later executes once",
+      "passed": true
+    },
+    {
+      "name": "retained pane only establishes buttons",
+      "passed": true
+    }
+  ],
+  "inputs": {
+    "docs/research/custom-permission-row-evidence/tools/settings-helper.mjs": "6673e9a286abd0ebdf66d4184af281194ab84fc62ecca33a5bd1723368ad74bd",
+    "docs/research/custom-permission-row-evidence/tools/helper.mjs": "e913436ec4db41a72177b9f0cc76875b79697fa63c8f5a8e1d67a22a673c467c",
+    "docs/research/custom-permission-row-evidence/tools/SettingsAX.swift": "83648264e7772ff528c8b9c9e2a001271591f96531a8b9cb06fe9fabf49d5573",
+    "docs/research/custom-permission-row-evidence/tools/helper-controls.mjs": "2ac4053c03ceca35222fbbe1eebd39f1cbfd27bafd1570c7c4b5da80071d5619",
+    "docs/research/custom-permission-row-evidence/tools/check-helper.mjs": "f0d753b3092b2530ad6104e70fd3632ae0d9154b4ffe82d29a9313915624869b",
+    "docs/research/custom-permission-row-evidence/tools/HELPER.md": "944a368ce3011c3da0512c2119c446f3cc1e9ce02f531100ae1f5172dd2ca322",
+    "docs/research/custom-permission-row-evidence/tools/history/PermissionStimulus.swift": "9b6d7857479193c2ae63386585d31021938ea02f65ac77140128b5634afbed5f",
+    "docs/research/custom-permission-entry-history-evidence/procedure/PermissionStimulus.swift": "9b6d7857479193c2ae63386585d31021938ea02f65ac77140128b5634afbed5f",
+    "docs/research/custom-permission-entry-history-evidence/procedure/actions.jsonl": "738d4b87b82b1246e0522d64c62701095228db5798188f3792d42ca135307449",
+    "docs/specs/native-permission-row-entry.md": "b7f7666e73b19f572584ba2564fc24455adfe85a29a3ecf996e069b9b368525a"
+  },
+  "receipts": {
+    "controls.json": "50ccf2702d995904eedbfccb61a0906e0249f45fe2b1311b489100cc5e61aa7c",
+    "swift-version.json": "d5681b4b66ecea9b85bf3d23fd1f1718a76f71afbe85b9ccd72b126cab9e73d6",
+    "sdk.json": "4b6efa416ca0ec418f33edda004ffb247b3d99f9017ae1ca80e3d19bb9eef0da",
+    "build.json": "3ee230db5049923b0ee52571c9465b1062b07a373998d5ba44ed503745ef746b",
+    "native-clock.json": "f7a6b00bc46180a316e3bd0f4c7c6e6cbc3364e41c5afb71d4f3c35a3c628844",
+    "help.json": "4f6b156cff421b932f8d3e7e2b8e810ab3a30db99d27ca4ace9e51ecb2d43cf1",
+    "inputs-before.json": "975aeb6328e797c7f234d3dbc0a03dde6cc3b54f940d0da90001fffc6b6f7e05",
+    "inputs-after.json": "975aeb6328e797c7f234d3dbc0a03dde6cc3b54f940d0da90001fffc6b6f7e05"
+  },
+  "binarySHA256": "0c1bc5fbfb7183897a4d113107edda70c1902ccb5fa54329356d2352ef32b60d",
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "guestSlotsReserved": 0
+}

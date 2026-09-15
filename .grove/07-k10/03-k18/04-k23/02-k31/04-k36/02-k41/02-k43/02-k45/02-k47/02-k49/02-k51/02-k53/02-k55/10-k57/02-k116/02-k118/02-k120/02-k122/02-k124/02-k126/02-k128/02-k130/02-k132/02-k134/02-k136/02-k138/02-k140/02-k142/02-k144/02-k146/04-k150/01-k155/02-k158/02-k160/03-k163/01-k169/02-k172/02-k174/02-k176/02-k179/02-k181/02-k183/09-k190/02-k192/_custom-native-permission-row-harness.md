@@ -1,4 +1,4 @@
-# custom-native-permission-row-harness-k192
+# custom-native-permission-row-harness-k192 — brief
 
 ## Goal
 Deliver the complete offline execution instrument and common startup recipe for
@@ -107,3 +107,12 @@ no native feasibility. The second explicitly consumes that checked helper and
 retains every remaining item here. Do not split out a schema-only artifact or
 leave the helper without its harness consumer. Neither slice allocates a guest
 or changes the global allowance. Use Grove decomposition verbs if needed.
+
+## Decomposition
+
+The planned session boundary is now materialized. k204 delivers the executable
+Settings helper and offline controls; k206 reviews it before k205 consumes it.
+k205 retains the complete monitor/driver/recorder/readiness/checker/startup
+instrument and every remaining condition above. The helper evidence root is
+`docs/research/custom-permission-row-evidence/tools/helper-result.json`.
+No child grants native admission or changes the global slots or acceptance map.
