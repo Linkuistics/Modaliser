@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "repo": "/Users/antony/Development/Modaliser",
+  "builds": [
+    {
+      "name": "rejected",
+      "receipt": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/candidate-build.json",
+      "replacements": {
+        "Sources/Modaliser/K162BindingObservation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/BindingObservation.swift",
+        "Sources/Modaliser/K162FocusCallbackRoute.swift": "/Users/antony/Development/Modaliser/docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+        "Sources/Modaliser/K162FocusExperiment.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/FocusExperiment.swift",
+        "Sources/Modaliser/K162HostAdmission.swift": "/Users/antony/Development/Modaliser/docs/research/custom-native-host-evidence/HostAdmission.swift",
+        "Sources/Modaliser/K162ImageObservation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/ImageObservation.swift",
+        "Sources/Modaliser/K162ImagePreparation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/ImagePreparation.swift",
+        "Sources/Modaliser/K162ImageWire.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/ImageWire.swift",
+        "Sources/Modaliser/K162InputProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/InputProbe.swift",
+        "Sources/Modaliser/K162KeyboardPermissionGate.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/KeyboardPermissionGate.swift",
+        "Sources/Modaliser/K162LifetimeProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/LifetimeProbe.swift",
+        "Sources/Modaliser/K162SourceWire.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/SourceWire.swift",
+        "Sources/Modaliser/K162SwiftCarrier.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/SwiftCarrier.swift",
+        "Sources/Modaliser/K169PermissionLossRoute.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/PermissionLossRoute.swift",
+        "Sources/Modaliser/KeyboardCapture.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/KeyboardCapture.swift",
+        "Sources/Modaliser/KeyboardHandlerRegistry.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/KeyboardHandlerRegistry.swift",
+        "Sources/Modaliser/KeyboardLibrary.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/KeyboardLibrary.swift"
+      },
+      "engine": {
+        "path": "Sources/Modaliser/SchemeEngine.swift",
+        "marker": "        // Register primitive libraries",
+        "insertion": "        try context.libraries.register(libraryType: FocusEventExperimentLibrary.self)\n        try context.environment.import(FocusEventExperimentLibrary.name)\n"
+      }
+    },
+    {
+      "name": "repaired",
+      "receipt": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/candidate-build.json",
+      "replacements": {
+        "Sources/Modaliser/K162BindingObservation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/BindingObservation.swift",
+        "Sources/Modaliser/K162FocusCallbackRoute.swift": "/Users/antony/Development/Modaliser/docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+        "Sources/Modaliser/K162FocusExperiment.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/FocusExperiment.swift",
+        "Sources/Modaliser/K162HostAdmission.swift": "/Users/antony/Development/Modaliser/docs/research/custom-native-host-evidence/HostAdmission.swift",
+        "Sources/Modaliser/K162ImageObservation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/ImageObservation.swift",
+        "Sources/Modaliser/K162ImagePreparation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/ImagePreparation.swift",
+        "Sources/Modaliser/K162ImageWire.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/ImageWire.swift",
+        "Sources/Modaliser/K162InputProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/InputProbe.swift",
+        "Sources/Modaliser/K162KeyboardPermissionGate.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/KeyboardPermissionGate.swift",
+        "Sources/Modaliser/K162LifetimeProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/LifetimeProbe.swift",
+        "Sources/Modaliser/K162SourceWire.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/SourceWire.swift",
+        "Sources/Modaliser/K162SwiftCarrier.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/SwiftCarrier.swift",
+        "Sources/Modaliser/K169PermissionLossRoute.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/PermissionLossRoute.swift",
+        "Sources/Modaliser/K172NativePermissionProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/NativePermissionProbe.swift",
+        "Sources/Modaliser/K172PermissionAccessWorker.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/PermissionAccessWorker.swift",
+        "Sources/Modaliser/KeyboardCapture.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/KeyboardCapture.swift",
+        "Sources/Modaliser/KeyboardHandlerRegistry.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/KeyboardHandlerRegistry.swift",
+        "Sources/Modaliser/KeyboardLibrary.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/KeyboardLibrary.swift"
+      },
+      "engine": {
+        "path": "Sources/Modaliser/SchemeEngine.swift",
+        "marker": "        // Register primitive libraries",
+        "insertion": "        try context.libraries.register(libraryType: FocusEventExperimentLibrary.self)\n        try context.environment.import(FocusEventExperimentLibrary.name)\n"
+      }
+    },
+    {
+      "name": "instrumented",
+      "receipt": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/result.json",
+      "before": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/before.json",
+      "during": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/during.json",
+      "replacements": {
+        "Sources/Modaliser/K162BindingObservation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/BindingObservation.swift",
+        "Sources/Modaliser/K162FocusCallbackRoute.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/FocusCallbackRoute.swift",
+        "Sources/Modaliser/K162FocusExperiment.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/FocusExperiment.swift",
+        "Sources/Modaliser/K162HostAdmission.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/HostAdmission.swift",
+        "Sources/Modaliser/K162ImageObservation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/ImageObservation.swift",
+        "Sources/Modaliser/K162ImagePreparation.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/ImagePreparation.swift",
+        "Sources/Modaliser/K162ImageWire.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/ImageWire.swift",
+        "Sources/Modaliser/K162InputProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/InputProbe.swift",
+        "Sources/Modaliser/K162KeyboardPermissionGate.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardPermissionGate.swift",
+        "Sources/Modaliser/K162LifetimeProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/LifetimeProbe.swift",
+        "Sources/Modaliser/K162SourceWire.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/SourceWire.swift",
+        "Sources/Modaliser/K162SwiftCarrier.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/SwiftCarrier.swift",
+        "Sources/Modaliser/K169PermissionLossRoute.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/PermissionLossRoute.swift",
+        "Sources/Modaliser/K172NativePermissionProbe.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/NativePermissionProbe.swift",
+        "Sources/Modaliser/K172PermissionAccessWorker.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/PermissionAccessWorker.swift",
+        "Sources/Modaliser/KeyboardCapture.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardCapture.swift",
+        "Sources/Modaliser/KeyboardHandlerRegistry.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardHandlerRegistry.swift",
+        "Sources/Modaliser/KeyboardLibrary.swift": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrumented/KeyboardLibrary.swift"
+      },
+      "engine": {
+        "path": "Sources/Modaliser/SchemeEngine.swift",
+        "marker": "        // Register primitive libraries",
+        "insertion": "        try context.libraries.register(libraryType: FocusEventExperimentLibrary.self)\n        try context.environment.import(FocusEventExperimentLibrary.name)\n"
+      }
+    }
+  ],
+  "provenance": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/instrument-build-k203/replacement-map.json",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/build.mjs",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/build.mjs"
+  ]
+}

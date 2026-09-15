@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "predecessors": [
+    {
+      "revalidated": true,
+      "cases": 47,
+      "code": {
+        "version": "1.137.0",
+        "packageSHA256": "7d85148c5191dd40477400b8e111faaf6d5d532cc119233b8ca1249ffd80fefd"
+      },
+      "compilerFork": {
+        "bytes": 47514278,
+        "sha256": "f5692f26bba95c3f06798cad0a3a849885ea2b24f646404409eb74ad4cccb4c9"
+      },
+      "completeEnvironment": false,
+      "nativeAdmission": false,
+      "nativeQualification": false,
+      "signatureTrustVerified": false
+    },
+    {
+      "revalidated": true,
+      "cases": 28,
+      "consistent": true,
+      "mode": "read-only-native",
+      "osBuild": "25F71",
+      "osVersion": "26.5",
+      "volumeUUID": "71F6118B-C902-457B-93E5-A59D21027111",
+      "arch": "arm64",
+      "display": {
+        "width": 1024,
+        "height": 768
+      },
+      "completeEnvironment": false,
+      "nativeAdmission": false,
+      "nativeQualification": false,
+      "files": {
+        "config.json": {
+          "bytes": 587,
+          "sha256": "f3325f8492f6ef22e44b76aed038bb8cca93cae47a2bbdf8724f7ccdc0711153",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 20
+        },
+        "disk.img": {
+          "bytes": 50000000000,
+          "sha256": "288b12cc2962a9a88ea92718fa58ca3f4601fd4db63fc8858ef60f422e3beb33",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 20
+        },
+        "nvram.bin": {
+          "bytes": 33579164,
+          "sha256": "b9ac2390ed2e1f1b73712e57e9bcff44cc62d6562074bca01848f5b2a0ff5b6e",
+          "mode": 33188,
+          "uid": 501,
+          "gid": 20
+        }
+      }
+    }
+  ],
+  "cases": [
+    "changed replacement refuses before copying",
+    "exact reconstructed source is consumed without modifying original",
+    "original changed refuses on consumption",
+    "replacement missing refuses on consumption",
+    "additional source refuses on consumption",
+    "receipt changed refuses on consumption",
+    "copy changed refuses on consumption",
+    "extra copy refuses on consumption",
+    "extra output refuses on consumption",
+    "missing replacement mapping refuses",
+    "late publication refuses",
+    "changed external digest refuses",
+    "path traversal in receipt refuses",
+    "exact engine insertion is checked against during digest",
+    "duplicate engine marker refuses",
+    "self-consistent inner freeze cannot omit a required source alias",
+    "self-consistent freeze cannot omit implementation roots",
+    "provenance-only byte changes refuse",
+    "historically skipped source links bind their targets"
+  ],
+  "before": {
+    "consistent": true,
+    "builds": {
+      "instrumented": {
+        "entries": 2457,
+        "copied": 19
+      },
+      "rejected": {
+        "entries": 2455,
+        "copied": 17
+      },
+      "repaired": {
+        "entries": 2457,
+        "copied": 19
+      }
+    },
+    "completeEnvironment": false,
+    "nativeAdmission": false,
+    "nativeQualification": false,
+    "signatureTrustVerified": false
+  },
+  "after": {
+    "consistent": true,
+    "builds": {
+      "instrumented": {
+        "entries": 2457,
+        "copied": 19
+      },
+      "rejected": {
+        "entries": 2455,
+        "copied": 17
+      },
+      "repaired": {
+        "entries": 2457,
+        "copied": 19
+      }
+    },
+    "completeEnvironment": false,
+    "nativeAdmission": false,
+    "nativeQualification": false,
+    "signatureTrustVerified": false
+  },
+  "outputs": {
+    "predecessor-0.json": "1b3a26b37f42600d579cdf2391cbd772662f414998a6feaab204e338f4458a03",
+    "predecessor-1.json": "ece904055913b52f1610475c5ab1af1d74c9c5c2eb492ada9d020a15bbbbb4b1",
+    "request.json": "9ec68f646c0048b3f6b95562769dea2b3e9d7ea649a97880208f0a114898892b",
+    "sources/completed.json": "1c0dd2c6256e10b708d9728e259b99464fbb608fc3d62027879c931cc8e0fc01",
+    "sources/copies/instrumented/Sources/Modaliser/K162BindingObservation.swift": "786007f2f288e06af083f783ac166623ad6000b2a2b7d175640f0cafd807334a",
+    "sources/copies/instrumented/Sources/Modaliser/K162FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "sources/copies/instrumented/Sources/Modaliser/K162FocusExperiment.swift": "99913c93d250bcb0e4073758a280e7f1d8dd8a9d946919f21cbd57ca88bf4dcc",
+    "sources/copies/instrumented/Sources/Modaliser/K162HostAdmission.swift": "0b442271e43151bcf8c992b98f38bfb5ff7c7c7246949902206d7b314e3c61fe",
+    "sources/copies/instrumented/Sources/Modaliser/K162ImageObservation.swift": "8b9837055605e9f942cb1307345b33e7b0a3417420977960f70e6b570152234d",
+    "sources/copies/instrumented/Sources/Modaliser/K162ImagePreparation.swift": "d02e431a968b6bb21c81811d116c75ac203e1a1cc19781a000fbb733a2fde9cf",
+    "sources/copies/instrumented/Sources/Modaliser/K162ImageWire.swift": "a9e2f1cfdeb50ddf2be6a98366cad006771dbb2c96916a6f2387b19a032ff8c6",
+    "sources/copies/instrumented/Sources/Modaliser/K162InputProbe.swift": "e5f6f35c8fc85a6695a53c4165017320c9174802300ea4495cd6f773da5b0fe2",
+    "sources/copies/instrumented/Sources/Modaliser/K162KeyboardPermissionGate.swift": "d72e3d3312652ff3c1bc36442b612997ea4c7a915b0d31c4ed9ee563ff410fc4",
+    "sources/copies/instrumented/Sources/Modaliser/K162LifetimeProbe.swift": "3f9467a08112432a325b8d62d0348d7985f8b794f779babc408eda9638c1aff5",
+    "sources/copies/instrumented/Sources/Modaliser/K162SourceWire.swift": "3e86236cd74115d70a95d2392d0ba4f9881a5abd6db548c310888222aeeba476",
+    "sources/copies/instrumented/Sources/Modaliser/K162SwiftCarrier.swift": "3adc6b91755844d04d90ed7b8eb9673fbac3295f3a617cf50b83bf9dd7ee3664",
+    "sources/copies/instrumented/Sources/Modaliser/K169PermissionLossRoute.swift": "453008c4fe24239f3b2fb2e6c537ca396bddfe24fcf628d4f21bb70cb3a08ac7",
+    "sources/copies/instrumented/Sources/Modaliser/K172NativePermissionProbe.swift": "34f1ef87fc0ec6d1f87c00d1fe75a6fcefcbeb6fa293a9d03a7364da433baaa2",
+    "sources/copies/instrumented/Sources/Modaliser/K172PermissionAccessWorker.swift": "e81db72cf85152780a666a16c48a7d03230cfabde7fc2999dac5c9ae1a6b2733",
+    "sources/copies/instrumented/Sources/Modaliser/KeyboardCapture.swift": "8fbef5338b5659b9005abd0316a4b6ed9eacd836ac39d1a4f3669ebb4ec9cc26",
+    "sources/copies/instrumented/Sources/Modaliser/KeyboardHandlerRegistry.swift": "05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797",
+    "sources/copies/instrumented/Sources/Modaliser/KeyboardLibrary.swift": "79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87",
+    "sources/copies/instrumented/Sources/Modaliser/SchemeEngine.swift": "fc76c808058ed9afcbe9320f8b45877a9f75010ccbd4648c4b0a592b6f689dc4",
+    "sources/copies/rejected/Sources/Modaliser/K162BindingObservation.swift": "786007f2f288e06af083f783ac166623ad6000b2a2b7d175640f0cafd807334a",
+    "sources/copies/rejected/Sources/Modaliser/K162FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "sources/copies/rejected/Sources/Modaliser/K162FocusExperiment.swift": "124c50425744b2f1d521772169eef9f74de10ad6adbd7547915f6bca2a7a9a00",
+    "sources/copies/rejected/Sources/Modaliser/K162HostAdmission.swift": "0b442271e43151bcf8c992b98f38bfb5ff7c7c7246949902206d7b314e3c61fe",
+    "sources/copies/rejected/Sources/Modaliser/K162ImageObservation.swift": "8b9837055605e9f942cb1307345b33e7b0a3417420977960f70e6b570152234d",
+    "sources/copies/rejected/Sources/Modaliser/K162ImagePreparation.swift": "d02e431a968b6bb21c81811d116c75ac203e1a1cc19781a000fbb733a2fde9cf",
+    "sources/copies/rejected/Sources/Modaliser/K162ImageWire.swift": "a9e2f1cfdeb50ddf2be6a98366cad006771dbb2c96916a6f2387b19a032ff8c6",
+    "sources/copies/rejected/Sources/Modaliser/K162InputProbe.swift": "e25b17014f9768ffc595b3ecc3ba59e6ebc85f2e3cb5f3edab4ebfc4e52f608f",
+    "sources/copies/rejected/Sources/Modaliser/K162KeyboardPermissionGate.swift": "d3962a12924ceea9349d4575c5ec4189b27ba79803205bfd67f48985e3b9e11e",
+    "sources/copies/rejected/Sources/Modaliser/K162LifetimeProbe.swift": "3f9467a08112432a325b8d62d0348d7985f8b794f779babc408eda9638c1aff5",
+    "sources/copies/rejected/Sources/Modaliser/K162SourceWire.swift": "3e86236cd74115d70a95d2392d0ba4f9881a5abd6db548c310888222aeeba476",
+    "sources/copies/rejected/Sources/Modaliser/K162SwiftCarrier.swift": "3adc6b91755844d04d90ed7b8eb9673fbac3295f3a617cf50b83bf9dd7ee3664",
+    "sources/copies/rejected/Sources/Modaliser/K169PermissionLossRoute.swift": "b38cb50f50be08fccf275044b96e941ce14a3514c6df90f1229ff293395f957a",
+    "sources/copies/rejected/Sources/Modaliser/KeyboardCapture.swift": "5bd2af22cdfb5449db9df694c25d82bafda0f650e63e7383c02c2ea6eefc8431",
+    "sources/copies/rejected/Sources/Modaliser/KeyboardHandlerRegistry.swift": "42cb1fd7bb599cc4ede84b183ab0e04743c6209a67a8648eb4e5e1f728ec2e5c",
+    "sources/copies/rejected/Sources/Modaliser/KeyboardLibrary.swift": "36432549410cdefc3926ab1d0cd129a3c8cdb3a13112a9cc9805e79ec02a9da8",
+    "sources/copies/rejected/Sources/Modaliser/SchemeEngine.swift": "fc76c808058ed9afcbe9320f8b45877a9f75010ccbd4648c4b0a592b6f689dc4",
+    "sources/copies/repaired/Sources/Modaliser/K162BindingObservation.swift": "786007f2f288e06af083f783ac166623ad6000b2a2b7d175640f0cafd807334a",
+    "sources/copies/repaired/Sources/Modaliser/K162FocusCallbackRoute.swift": "aa097400403d2d1ec3f25ba77fbfb2fab801ed450def161d58d1829b1bdf6554",
+    "sources/copies/repaired/Sources/Modaliser/K162FocusExperiment.swift": "7479f1f92de1cf4d2c455491014777788676d520b149fc16cda97111c04ba93f",
+    "sources/copies/repaired/Sources/Modaliser/K162HostAdmission.swift": "0b442271e43151bcf8c992b98f38bfb5ff7c7c7246949902206d7b314e3c61fe",
+    "sources/copies/repaired/Sources/Modaliser/K162ImageObservation.swift": "8b9837055605e9f942cb1307345b33e7b0a3417420977960f70e6b570152234d",
+    "sources/copies/repaired/Sources/Modaliser/K162ImagePreparation.swift": "d02e431a968b6bb21c81811d116c75ac203e1a1cc19781a000fbb733a2fde9cf",
+    "sources/copies/repaired/Sources/Modaliser/K162ImageWire.swift": "a9e2f1cfdeb50ddf2be6a98366cad006771dbb2c96916a6f2387b19a032ff8c6",
+    "sources/copies/repaired/Sources/Modaliser/K162InputProbe.swift": "5fce807438a9e5799c86c79bd0c7b264505373a4d227064df94fd170a8d411a1",
+    "sources/copies/repaired/Sources/Modaliser/K162KeyboardPermissionGate.swift": "bddeea3b580531ec087e6113ad29bcb4c0dcd22c38c309cf633c1883f58fed40",
+    "sources/copies/repaired/Sources/Modaliser/K162LifetimeProbe.swift": "3f9467a08112432a325b8d62d0348d7985f8b794f779babc408eda9638c1aff5",
+    "sources/copies/repaired/Sources/Modaliser/K162SourceWire.swift": "3e86236cd74115d70a95d2392d0ba4f9881a5abd6db548c310888222aeeba476",
+    "sources/copies/repaired/Sources/Modaliser/K162SwiftCarrier.swift": "3adc6b91755844d04d90ed7b8eb9673fbac3295f3a617cf50b83bf9dd7ee3664",
+    "sources/copies/repaired/Sources/Modaliser/K169PermissionLossRoute.swift": "bd3b19400ab54c10057b5dc6163601f37c36d2cee793eda479f1a385b4149558",
+    "sources/copies/repaired/Sources/Modaliser/K172NativePermissionProbe.swift": "34f1ef87fc0ec6d1f87c00d1fe75a6fcefcbeb6fa293a9d03a7364da433baaa2",
+    "sources/copies/repaired/Sources/Modaliser/K172PermissionAccessWorker.swift": "7475890faaac758b38ce89137892d46209363861a253cb37940d1a34f71d3b85",
+    "sources/copies/repaired/Sources/Modaliser/KeyboardCapture.swift": "033a96dfe9a8f18754428c260dd0265da2eb9d5f5bd3e94e40c7560c02a98e62",
+    "sources/copies/repaired/Sources/Modaliser/KeyboardHandlerRegistry.swift": "05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797",
+    "sources/copies/repaired/Sources/Modaliser/KeyboardLibrary.swift": "79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87",
+    "sources/copies/repaired/Sources/Modaliser/SchemeEngine.swift": "fc76c808058ed9afcbe9320f8b45877a9f75010ccbd4648c4b0a592b6f689dc4",
+    "sources/freeze/completed.json": "8fa68e39b04108992b11093f5555a52bf6fcebd7d48a6f528bc8238a9c88fb27",
+    "sources/freeze/files/after.json": "71ca41bef5f7c46abeb41da788f73a8420c8b75af20243e2eb4fe7fac562bd4b",
+    "sources/freeze/files/before.json": "71ca41bef5f7c46abeb41da788f73a8420c8b75af20243e2eb4fe7fac562bd4b",
+    "sources/freeze/files/completed.json": "ea5bcf64643c8d04aeb814e2b5e5fd348745166d58eb80d3afd938137f78ef29",
+    "sources/freeze/plan.json": "25f39ef26ed28400c4c42d4d6960db30302d28261ea21eeb2fcce18750194d7e",
+    "sources/freeze/topology.json": "c930b4f7996bedf888da252d723e4ab15d999d1dab420aad4d8df38a1cec9c12",
+    "sources/plan.json": "0c35fd50cfb20ebd2bb3d82bc9e042bbb9b8fec099ee3e7c53e9e29a18c3ff77",
+    "spec.json": "6711cf76e1a45dd6bb54ff443490f300fc2278b4dc491b720ee92eac8e071633",
+    "tests.json": "400da37f506f6b78472a344c39e4dfd7cbb317ab5d3c0f0f8b48568a33ac91a0"
+  }
+}
