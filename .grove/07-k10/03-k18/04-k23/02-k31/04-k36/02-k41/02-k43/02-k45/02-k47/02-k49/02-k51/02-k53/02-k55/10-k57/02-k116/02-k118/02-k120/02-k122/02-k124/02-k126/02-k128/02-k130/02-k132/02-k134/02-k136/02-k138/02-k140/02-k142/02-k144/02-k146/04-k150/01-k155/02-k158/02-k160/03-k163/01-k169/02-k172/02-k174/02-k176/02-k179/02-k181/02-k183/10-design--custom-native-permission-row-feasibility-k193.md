@@ -10,10 +10,16 @@ Row execution charter and the complete reviewed protocol. Load using-testanyware
 before GUI operations and own/pin a fresh guest; no predecessor VM is reused.
 
 ## Done when
-1. Check instrument/setup admission before allocation. On a concrete upstream
-   limit, write a no-allocation feasibility result with exact references and
-   stop native work. Otherwise create the sole feasibility reservation before
-   preparation; failure or interruption consumes it across every successor.
+1. On every entry check the fixed feasibility reservation, including this same
+   leaf key after interruption. If present, apply the charter's re-entry rule:
+   allocate/resume nothing, preserve existing evidence and any sealed result,
+   record an immutable admission-refused successor, and stop only an attributable
+   owned guest using the identity successor or original ownership label/inventory.
+   Otherwise check instrument/setup admission; an upstream limit produces a
+   no-allocation result. Only if admitted create the sole reservation exclusively
+   before preparation, bind the pre-call ownership label and immediately retain
+   the returned guest identity in an immutable successor. Failure/interruption
+   spends the slot; reconcile available evidence and cleanup before retiring.
 2. Complete the unchanged common setup within 20 minutes and its launch caps.
    Validate the monitor with actual known departure/return and launch/exit controls
    during setup. Finish terminal handshake, fresh input, acquired origin/granted
@@ -30,7 +36,9 @@ before GUI operations and own/pin a fresh guest; no predecessor VM is reused.
    cancellation; completed launch/origin/terminal/archival controls. Run the full
    measured serialized schedule in all windows and prove sustainable cadence,
    per-command costs, UI start/end and <=5-second gaps, and complete overlapping
-   witness coverage. No tuning or editing during the attempt.
+   witness coverage. No tuning or editing during the attempt. A successful result
+   covers the rejected stream load only; it cannot establish cadence for the
+   instrumented repaired candidate's second stream or waive its window rules.
 5. Seal the prefix, restore row/grant, release gates and observe real return/drain
    within separate 120-second cleanup. Preserve unfinished calls, final process
    identities, restoration/stop failures and after-freezes; stop only this guest.

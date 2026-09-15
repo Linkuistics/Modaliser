@@ -16,7 +16,10 @@ custom-native-permission-row-arm-k196. Each owns at most its one primary slot.
 k196 owns pair checking and may cut exactly one conditional repaired leaf only
 after the frozen complete pair opens that gate. It lands here after the row arm,
 before outer outcome reconciliation k197. Neither setup repair nor decomposition
-replenishes any slot.
+replenishes any slot. Same-key re-entry applies the charter's fixed-slot refusal
+and attributable-guest cleanup rule; preserve sealed results and separate refusal
+successors. A missing guest identity or cleanup receipt is an explicit evidence
+gap, never permission for a replacement clone.
 
 ## Pointers
 Read the parent Row execution charter, reviewed protocol and k193's immutable

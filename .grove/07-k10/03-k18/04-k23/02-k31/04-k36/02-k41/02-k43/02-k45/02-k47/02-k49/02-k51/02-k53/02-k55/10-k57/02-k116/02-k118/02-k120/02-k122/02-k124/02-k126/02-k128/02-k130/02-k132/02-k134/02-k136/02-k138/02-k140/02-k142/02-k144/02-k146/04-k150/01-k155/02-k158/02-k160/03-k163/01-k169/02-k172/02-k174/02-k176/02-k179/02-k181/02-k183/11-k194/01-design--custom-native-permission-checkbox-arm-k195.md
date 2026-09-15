@@ -12,9 +12,14 @@ Evidence sections. Output belongs under custom-permission-row-evidence/checkbox.
 ## Done when
 1. Before preparation verify successful preflight, matching frozen protocol/
    recipe/helper, checked subject and no prior checkbox reservation. A closed
-   gate yields an immutable admission-refused result, no guest and no negative
-   native claim. Load using-testanyware before any admitted owned pinned clone.
-2. Reserve this slot when guest preparation starts. Complete the common setup,
+   gate yields an immutable admission-refused result, no new guest and no negative
+   native claim. On same-key re-entry with an existing reservation, preserve any
+   sealed result and write the refusal as a successor, allocate/resume nothing,
+   and perform the charter's attributable-guest cleanup from its identity receipt
+   or original ownership label/inventory. Load using-testanyware before guest work.
+2. Exclusively reserve this slot before preparation with its unique clone ownership
+   label; retain the returned guest ID immediately in an immutable successor.
+   Complete the common setup,
    <=3 Modaliser starts, one Code start and 20-minute bound. Record all automatic
    branches and match the actual preflight setup, not just final app state.
    Finish freezes and validate this arm's measurement readiness before start.

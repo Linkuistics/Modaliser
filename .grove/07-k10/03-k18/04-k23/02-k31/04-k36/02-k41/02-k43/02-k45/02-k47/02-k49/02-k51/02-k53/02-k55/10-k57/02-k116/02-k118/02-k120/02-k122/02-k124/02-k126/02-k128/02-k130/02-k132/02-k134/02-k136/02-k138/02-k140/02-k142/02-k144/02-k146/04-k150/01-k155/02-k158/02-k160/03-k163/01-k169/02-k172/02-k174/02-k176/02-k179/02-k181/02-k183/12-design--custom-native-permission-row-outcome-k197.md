@@ -17,6 +17,9 @@ docs/specs/vscode-native-editor-transaction.md remains acceptance authority.
    readiness/reservation/launch/process receipts, native/UI windows, both witness
    streams, after-freezes and restoration/stop outcomes. Every reserved slot has
    its complete valid prefix or an explicit evidence gap; unreserved is separate.
+   Reconcile identity and admission-refusal successors without overwriting a sealed
+   result. Report unresolved attributable-guest cleanup, missed-onboarding setup
+   failures and repaired-load cadence failures as their own limits.
 2. Publish docs/research/custom-native-permission-row-execution.md with the exact
    checker command/dependencies and retained roots. Report separately archive
    consistency, feasibility, matched comparison, per-arm/window reproduction,

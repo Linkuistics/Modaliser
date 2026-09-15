@@ -11,13 +11,21 @@ custom-permission-row-evidence/row for this arm and comparison-result.json for
 the pair. The parent charter preserves every budget and acceptance owner.
 
 ## Done when
-1. Check the same primary-admission prerequisites as k195 plus completion of its
-   preceding decision/cleanup. Checkbox behavioral failure alone does not
+1. On every entry check for this row slot's existing reservation, including a
+   restart under this same leaf key. Apply the charter's re-entry rule: allocate/
+   resume nothing, preserve any sealed result, record an immutable refusal
+   successor and stop only an attributable owned guest using its identity receipt
+   or original ownership label/inventory. Continue pair reconciliation from the
+   retained evidence, with gaps explicit. Otherwise check the same primary-
+   admission prerequisites as k195 plus its preceding decision/cleanup.
+   Checkbox behavioral failure alone does not
    suppress an otherwise admitted row observation, but an invalid shared
    instrument/setup or failed preflight forbids allocation. Record refusal if
    closed, without a guest or a measured-negative claim.
-2. If admitted, reserve the one row slot before a fresh owned pinned TestAnyware
-   preparation. Match common setup/inputs and the row operation's own successful
+2. If admitted, exclusively reserve the one row slot before a fresh owned pinned
+   TestAnyware preparation, recording the unique clone ownership label first and
+   returned guest ID immediately in an immutable successor. Match common setup/
+   inputs and the row operation's own successful
    preflight branch. Complete all launch/terminal/origin/identity/freezes and
    measurement readiness, within 20 minutes and three/one process-start caps.
 3. Run the same ready/repeated-loss and held-read preludes once. Within the
@@ -45,7 +53,13 @@ the pair. The parent charter preserves every budget and acceptance owner.
    manifest roots, selected operation, actual instrumented repaired identity and
    that operation's preflight prompt branch. Carry the parent's Conditional
    handoff below verbatim in substance, with concrete identities. Do not reserve
-   the guest while merely cutting the leaf. Final report k197 follows it.
+   the guest while merely cutting the leaf. Explicitly require the fixed-slot
+   re-entry/owned-cleanup rule and k192's checked six-file bootstrap match before
+   conditional reservation. Carry the rejected-load-only preflight cadence limit:
+   the repaired second stream must meet its own window coverage, and failure
+   spends the conditional slot without retry. On re-entry, resolve any existing
+   conditional child by handle before growing; never append a duplicate child.
+   Final report k197 follows it.
 
 ## Stop consequence
 No additional rejected arm, dwell extension or automatic equivalent experiment.

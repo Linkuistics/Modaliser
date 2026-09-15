@@ -206,13 +206,34 @@ No output path named here is an instruction to create an empty artifact now.
 | Lifecycle | Native activation/window/process events and 100 ms frontmost samples |
 | Cleanup | Separate 120 seconds, after sealed measurement |
 
-Reservation is an immutable receipt created when that slot's guest preparation
-starts, before further setup. Driver admission creates the separate consumed-
-measurement receipt after its phase readiness passes. A setup failure,
-interrupted preparation, partial cycle, timeout or incomplete dwell spends the
-reserved slot; no retry follows under a new name or child key. The recorder
-checks all fixed slot receipts across phases. These are experiment provenance,
-not a runtime recovery mechanism. No mutable phase/status file belongs in .grove/.
+Reservation is an immutable receipt at the fixed phase slot path, created
+exclusively before clone preparation. On EVERY entry, including a restart of the
+same live leaf under the same key, check all fixed slot receipts. An existing
+reservation closes that slot to further preparation and measurement: allocate
+nothing, never resume its driver, and preserve its valid prefix and any sealed
+result. Record an immutable admission-refused successor citing the reservation;
+never replace an earlier result with the refusal. Reconcile available evidence
+and cleanup, then retire the admission decision. An arm-local refusal alone does
+not close the other primary slot; existing shared-prerequisite rules still apply.
+
+The reservation records the slot, leaf handle, immutable input root and unique
+TestAnyware clone ownership label BEFORE the clone call. Immediately when that
+call returns an identity, write a second immutable receipt linking the reservation
+to the pinned guest ID. Never rewrite the first receipt. On interrupted entry,
+use that successor or inventory matched to the original ownership label to find
+and stop only the attributable owned guest, retaining stop receipts and evidence
+gaps. Uncertain ownership permits neither stopping another guest nor creating a
+replacement. Preserve the unresolved cleanup limit for k197. Cleanup remains
+bounded by the separate 120-second allowance; VM stop never supplies a return
+receipt.
+
+Driver admission creates the separate consumed-measurement receipt after its
+phase readiness passes. A setup failure, interrupted preparation, partial cycle,
+timeout or incomplete dwell spends the reserved slot; no retry follows under
+the same key, a new name or a child key. The recorder checks all fixed slot
+receipts and their immutable successors across phases. These are experiment
+provenance, not a runtime recovery mechanism. No mutable phase/status file
+belongs in .grove/.
 
 Setup and measurement use one fresh owned explicitly pinned TestAnyware guest
 per reserved slot. Read using-testanyware before operating it. No native GUI
@@ -224,9 +245,16 @@ and leaves entered AX/native/peer work owned until actual return; VM stop after
 
 ### Common startup recipe and every admitted launch branch
 
-k192 materializes and checks this sequence against the exact copied bootstrap,
-then freezes it before any guest. k193 binds its successful observed sequence;
-each primary and repaired setup must match that sequence and launch branch.
+k192 materializes and checks this sequence against both retained candidate-build
+receipts and the exact copied/instrumented bootstrap, then freezes it before any
+guest. The checked set under Sources/Modaliser is LifecycleLibrary.swift,
+PermissionOnboardingWindow.swift, RequiredPermission.swift,
+ModaliserAppDelegate.swift, main.swift and Scheme/root.scm. k191's replacement
+map must leave this set unchanged; k192 checks its digests against both retained
+before maps and the actual build inputs. A mismatch closes admission before
+allocation rather than being accepted as a comparable setup. k193 binds its
+successful observed sequence; each primary and repaired setup must match that
+sequence and launch branch.
 A new OS/golden/architecture cohort needs reconciliation before allocation.
 
 1. Identify the golden image by immutable identity, actual OS build/architecture
@@ -244,6 +272,12 @@ A new OS/golden/architecture cohort needs reconciliation before allocation.
    relaunch. The inherited ensurePermissionsFunction runs the pollable gate
    before Screen Recording; PermissionOnboardingWindow refreshStatuses invokes
    performRelaunch after all pollable grants. No simultaneous manual restart.
+   The delayed shell launch is best effort: retain the old PID's exit, launcher
+   completion and replacement start separately. After the monitor observes the
+   old process exit, allow 15 seconds for a new start within the 20-minute setup
+   limit. No new start in that interval fails the slot; no explicit repair launch
+   follows. Missing exit/launcher/monitor evidence cannot establish this branch
+   or readiness and fails setup within its existing bound.
 4. In the resulting process, grant Screen Recording if requested and accept its
    one Quit & Reopen during setup. Await the resulting exit and replacement.
    If it is already granted, do not toggle it. No discretionary final restart.
@@ -259,12 +293,23 @@ A new OS/golden/architecture cohort needs reconciliation before allocation.
    with the correct completed readiness receipt; a detached launch or ongoing
    freeze cannot establish readiness.
 
-| Initial missing grants | Admitted process-start sequence | Modaliser total |
+| Initial missing grants | Process-start sequence | Modaliser total / outcome |
 | --- | --- | --- |
 | Neither | Explicit start | 1 |
 | Accessibility only | Explicit start -> one onboarding relaunch | 2 |
 | Screen Recording only | Explicit start -> one OS Quit & Reopen | 2 |
 | Both | Explicit start -> onboarding relaunch -> OS Quit & Reopen | 3 |
+| Accessibility missing, with or without Screen Recording | Explicit start -> old PID exits -> no replacement start within 15 seconds | Slot failure; no repair launch |
+
+Code has one admitted main-process start. k192 must enumerate updater or other
+automatic restart paths for the retained Code archive/profile before allocation;
+the retained fixture settings pin restoration/trust but do not pin update.mode.
+Any second Code main-process start fails the slot, regardless of its initiator.
+Do not silently change the frozen profile or suppress a recorded automatic start
+in an individual guest. Missing completion or uncertain start accounting also
+fails setup. The missed-onboarding branch can consume the sole feasibility slot
+without answering the row question; that is an accepted experimental limit,
+reported by k197, not permission to retry.
 
 This is a source-grounded bounded recipe, not a native claim that the sequence
 will work. k192 must confirm the copied candidate/bootstrap preserves those
@@ -315,7 +360,17 @@ The new body's exact frozen identities must carry these obligations:
 
 - One fresh guest, the same frozen common setup and selected stimulus, the
   instrumented repaired candidate's checked identity, the same readiness
-  dependencies and global reservation/launch/setup caps.
+  dependencies and global reservation/launch/setup caps. On entry apply the
+  fixed-slot re-entry rule above, including refusal and attributable-guest
+  cleanup after interruption; never reserve the conditional slot twice.
+- Before conditional reservation, bind k192's checked bootstrap result proving
+  the instrumented repaired build retains the six-file bootstrap set and the
+  common startup recipe verified against both retained receipts. Missing or
+  mismatching evidence keeps the conditional slot unreserved.
+- Preflight cadence evidence covers the rejected candidate's observed load only;
+  it does not cover the repaired candidate's additional 512-row stream. The
+  repaired windows must independently meet every cadence/coverage rule. A cadence
+  failure consumes the conditional slot without a second attempt.
 - The full unchanged ready/repeated-loss and held-read preludes, then held
   publication/return through two 180-second windows; at most 1,200 active seconds.
   No new listing during either window or second treatment cycle.

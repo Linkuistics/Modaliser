@@ -37,9 +37,12 @@ candidate and prove its offline discrimination. Allocate no guest.
    mutations, final receipts and logging-overhead limits; synthetic success
    never sets native qualification.
 6. Build a separate full candidate with checked source/dependency/toolchain and
-   replacement maps, actual executable digest and all build receipts. Never label
-   instrumented bytes with the k178 reference hash. Leave production sources
-   restored and unchanged. Publish instrument-result.json with exact inputs,
+   replacement maps, actual executable digest and all build receipts. The six
+   bootstrap files named in the parent charter must remain unchanged from both
+   retained candidate-build before maps; include their checked digests in the
+   handoff consumed by k192. A mismatch is a pre-allocation instrumentation limit.
+   Never label instrumented bytes with the k178 reference hash. Leave production
+   sources restored and unchanged. Publish instrument-result.json with exact inputs,
    commands and either a verified handoff or the concrete instrumentation limit.
 
 ## Stop consequence

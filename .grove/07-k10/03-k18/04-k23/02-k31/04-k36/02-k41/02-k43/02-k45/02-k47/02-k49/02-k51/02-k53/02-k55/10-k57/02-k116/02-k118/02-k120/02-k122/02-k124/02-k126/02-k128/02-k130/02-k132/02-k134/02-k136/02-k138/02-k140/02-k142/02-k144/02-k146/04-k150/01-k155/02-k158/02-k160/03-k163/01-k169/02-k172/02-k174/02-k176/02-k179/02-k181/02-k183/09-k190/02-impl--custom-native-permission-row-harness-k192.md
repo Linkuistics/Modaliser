@@ -36,18 +36,33 @@ charter bind every semantic operation, budget and output.
    paths are excluded in advance. External completed-freeze receipts bind
    manifests without self-reference; final analysis never rewrites phase inputs.
 5. Materialize the parent startup branch table in setup-recipe.json. Verify it
-   against the copied candidate's lifecycle/bootstrap source and retained fixture
-   configuration. Identify golden/OS/Code resources before allocation; declare
-   allowed branches and every possible automatic start. Check original/reference
-   availability, copied build identities and signing normalization. Simulate
-   launch accounting and reject a fourth Modaliser or second Code start.
+   against BOTH retained candidate-build receipts, copied rejected inputs and
+   k191's actual instrumented repaired inputs. Check the charter's six bootstrap
+   files remain unchanged in the replacement map and record their digests; a
+   mismatch closes native admission. Inspect retained fixture configuration and
+   Code automatic restart paths, including update.mode being unpinned. Identify
+   golden/OS/Code resources before allocation and declare admitted/failing branches.
+   Include old PID exited/no replacement start within 15 seconds as slot failure,
+   with complete monitor/launcher evidence and no manual repair launch, identically
+   for every guest. Any second Code main-process start, including automatic
+   restart, fails. Check original/reference availability, build identities and
+   signing normalization. Simulate all declared launch branches, missing evidence,
+   missed relaunch and rejected manual fallback, a fourth Modaliser start and a
+   second Code start. Export the bootstrap/recipe check for conditional admission.
 6. Create distinct preflight and measurement readiness formats. Validate terminal
    artifact/ready handshake/fresh input, acquired origin/granted remote read,
    completed launcher/freeze receipts, exact deployed identity and controls before
    start-record creation. Measurement admission also binds successful frozen
    preflight and matching setup/helper/semantic operation. Driver entry cannot
    bypass these checks. Reservation at guest preparation and measurement
-   consumption at admission are separate immutable evidence receipts.
+   consumption at admission are separate immutable evidence receipts. Implement
+   the charter's fixed-slot re-entry gate before clone preparation, exclusive
+   reservation creation, pre-call ownership label and immutable returned-guest
+   successor. Preserve sealed results when refusing a repeat entry. Reject a
+   second reservation under the same leaf key as well as a renamed/decomposed
+   successor. Offline controls cover interruption before/after clone return,
+   missing identity successor, already-sealed results and inventory ownership
+   ambiguity; each refuses a replacement guest and preserves cleanup evidence.
 7. Freeze the complete protocol, tools, common source/prelude sequence, setup,
    manifests and selection rules before preflight. Implement the exact serialized
    one-second witness/UI and five-second diagnostic schedules and due/start/
@@ -70,3 +85,16 @@ A k191 instrumentation limit, unavailable exact subject, impossible capped recip
 or failing offline control produces a concrete non-admission result for k193 and
 k197. No native attempt may compensate for it. Protocol changes after the
 feasibility slot is reserved do not grant another preflight or primary admission.
+
+## Planned session boundary
+
+Assess session fit before implementation. If the complete instrument is too
+large, decompose at the Settings helper plus its offline semantic controls
+(the helper portion of item 1, item 2 and helper controls/build in item 9), followed by the
+consuming monitor/driver/recorder/readiness/checker instrument. The first slice
+includes executable helper behavior and rejecting controls grounded in the
+retained pane snapshot (history procedure actions.jsonl, line 384); it claims
+no native feasibility. The second explicitly consumes that checked helper and
+retains every remaining item here. Do not split out a schema-only artifact or
+leave the helper without its harness consumer. Neither slice allocates a guest
+or changes the global allowance. Use Grove decomposition verbs if needed.

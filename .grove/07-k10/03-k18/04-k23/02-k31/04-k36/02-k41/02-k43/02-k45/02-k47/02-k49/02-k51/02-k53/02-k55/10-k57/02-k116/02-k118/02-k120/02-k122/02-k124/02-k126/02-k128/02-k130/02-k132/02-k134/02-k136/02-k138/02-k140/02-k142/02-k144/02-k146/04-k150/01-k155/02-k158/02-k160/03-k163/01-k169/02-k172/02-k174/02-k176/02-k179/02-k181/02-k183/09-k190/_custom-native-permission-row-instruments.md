@@ -21,7 +21,9 @@ tested before scarce native slots are spent.
   native-read-to-source causal evidence path in a copied candidate.
 - custom-native-permission-row-harness-k192 consumes it in the complete offline
   execution/recording/admission instrument. Instrument and reader land together;
-  no schema-only or unconsumed helper leaf is cut.
+  no schema-only or unconsumed helper leaf is cut. Its planned session boundary
+  permits a checked Settings helper/control slice followed by the harness that
+  consumes it, if session fit requires decomposition before implementation.
 
 ## Pointers
 Read the parent brief's Row execution charter and setup recipe, and
