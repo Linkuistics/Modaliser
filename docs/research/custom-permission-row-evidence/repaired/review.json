@@ -1,0 +1,14 @@
+{
+  "scope": "One read-only fresh-context adversarial review of audit.mjs, audit-check.mjs, run-audit.mjs, README.md, copy-map.json and baseline control read/spawn boundaries",
+  "graph": {"project":"Users-antony-Development-Modaliser","generation":"2026-09-15T11:56:09Z","tier":2,"newFileFreshness":"not_tracked","fallback":"Direct source reads; no graph completeness claim"},
+  "findings": [{
+    "finding": "Toolchain success was checked before retaining its receipt, losing failed-prefix evidence.",
+    "classification": "valid and actionable",
+    "resolution": "Retain each toolchain command before checking its status.",
+    "control": "audit-runner-check.mjs injects failure at the runner's process boundary, requires the exact failed receipt and refuses a passing result.",
+    "red": "audit-runner-red.log"
+  }],
+  "otherFindings": "None beyond the author's already-in-progress original-directory enumeration and mandatory bootstrap-presence checks.",
+  "reviewLimit": "One bounded aimed reviewer; no second review. Mechanical receipt-order correction is covered by an executable red/green control.",
+  "nativeQualification": false
+}

@@ -1,0 +1,4367 @@
+{
+  "scope": "controlled OS/evaluator boundaries; no native qualification",
+  "results": [
+    {
+      "mode": "recovery",
+      "result": {
+        "events": 15,
+        "observations": 2,
+        "disagreement": 1,
+        "recoveries": 1,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      },
+      "snapshot": {
+        "dropped": 0,
+        "events": [
+          {
+            "attribute": "AXRole",
+            "axError": -25211,
+            "callingPID": 9938,
+            "mainThread": false,
+            "observation": "1",
+            "readPerformed": true,
+            "revision": "0",
+            "role": null,
+            "roleTruncated": false,
+            "seq": 1,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 42,
+            "time": 1789474353.6119828,
+            "trustedAfter": true,
+            "trustedBefore": true,
+            "valueType": null,
+            "verdict": "denied"
+          },
+          {
+            "seq": 2,
+            "source": "native-access-probe",
+            "stage": "permission-cleanup-requested",
+            "time": 1789474353.611991
+          },
+          {
+            "enabled": false,
+            "listening": false,
+            "seq": 3,
+            "stage": "permission-suspended",
+            "time": 1789474353.612245,
+            "trusted": true
+          },
+          {
+            "seq": 4,
+            "stage": "permission-cleaned",
+            "time": 1789474353.612261
+          },
+          {
+            "attribute": "AXRole",
+            "axError": 0,
+            "callingPID": 9938,
+            "mainThread": false,
+            "observation": "2",
+            "readPerformed": true,
+            "revision": "1",
+            "role": "AXApplication",
+            "roleTruncated": false,
+            "seq": 5,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 42,
+            "time": 1789474353.612327,
+            "trustedAfter": true,
+            "trustedBefore": true,
+            "valueType": "7",
+            "verdict": "usable"
+          },
+          {
+            "enabled": true,
+            "listening": false,
+            "seq": 6,
+            "stage": "permission-resumed",
+            "time": 1789474353.613589,
+            "trusted": true
+          }
+        ],
+        "lastSequence": 6,
+        "permissionWitness": {
+          "dropped": "0",
+          "events": [
+            {
+              "mainThread": true,
+              "observation": "1",
+              "revision": "0",
+              "seq": "1",
+              "stage": "observation-start",
+              "time": 1789474353.610892
+            },
+            {
+              "attribute": "AXRole",
+              "axError": -25211,
+              "callingPID": 9938,
+              "mainThread": false,
+              "observation": "1",
+              "readPerformed": true,
+              "revision": "0",
+              "role": null,
+              "roleTruncated": false,
+              "seq": "2",
+              "stage": "native-verdict",
+              "stringType": "7",
+              "targetPID": 42,
+              "time": 1789474353.6119819,
+              "trustedAfter": true,
+              "trustedBefore": true,
+              "valueType": null,
+              "verdict": "denied"
+            },
+            {
+              "mainThread": false,
+              "observation": "1",
+              "revision": "0",
+              "seq": "3",
+              "stage": "worker-result",
+              "stopped": false,
+              "time": 1789474353.611987,
+              "verdict": "denied"
+            },
+            {
+              "alreadySuspended": false,
+              "mainThread": false,
+              "revision": "1",
+              "seq": "4",
+              "stage": "loss",
+              "time": 1789474353.61199
+            },
+            {
+              "denialDelivered": true,
+              "mainThread": false,
+              "observation": "1",
+              "revision": "0",
+              "seq": "5",
+              "stage": "observation-finished",
+              "time": 1789474353.6119928
+            },
+            {
+              "mainThread": false,
+              "revision": "1",
+              "seq": "6",
+              "stage": "tap-cleanup-taken",
+              "time": 1789474353.612242
+            },
+            {
+              "mainThread": true,
+              "revision": "1",
+              "seq": "7",
+              "stage": "cleanup-finished",
+              "time": 1789474353.612257
+            },
+            {
+              "mainThread": true,
+              "observation": "2",
+              "revision": "1",
+              "seq": "8",
+              "stage": "observation-start",
+              "time": 1789474353.61228
+            },
+            {
+              "attribute": "AXRole",
+              "axError": 0,
+              "callingPID": 9938,
+              "mainThread": false,
+              "observation": "2",
+              "readPerformed": true,
+              "revision": "1",
+              "role": "AXApplication",
+              "roleTruncated": false,
+              "seq": "9",
+              "stage": "native-verdict",
+              "stringType": "7",
+              "targetPID": 42,
+              "time": 1789474353.6123261,
+              "trustedAfter": true,
+              "trustedBefore": true,
+              "valueType": "7",
+              "verdict": "usable"
+            },
+            {
+              "mainThread": false,
+              "observation": "2",
+              "revision": "1",
+              "seq": "10",
+              "stage": "worker-result",
+              "stopped": false,
+              "time": 1789474353.61233,
+              "verdict": "usable"
+            },
+            {
+              "accepted": true,
+              "currentRevision": "1",
+              "mainThread": false,
+              "observation": "2",
+              "revision": "1",
+              "seq": "11",
+              "stage": "usable-admission",
+              "time": 1789474353.6123362
+            },
+            {
+              "denialDelivered": false,
+              "mainThread": false,
+              "observation": "2",
+              "revision": "1",
+              "seq": "12",
+              "stage": "observation-finished",
+              "time": 1789474353.612338
+            },
+            {
+              "cleaned": true,
+              "cleanupRequested": false,
+              "mainThread": false,
+              "observation": "2",
+              "revision": "1",
+              "seq": "13",
+              "stage": "resume-admitted",
+              "time": 1789474353.613586
+            },
+            {
+              "cleaned": true,
+              "cleanupRequested": false,
+              "enabled": true,
+              "mainThread": false,
+              "observation": "2",
+              "revision": "1",
+              "seq": "14",
+              "stage": "tap-enabled",
+              "time": 1789474353.6135879
+            },
+            {
+              "mainThread": true,
+              "pending": false,
+              "seq": "15",
+              "stage": "worker-stopped",
+              "time": 1789474353.6148639
+            }
+          ],
+          "lastSequence": "15"
+        }
+      }
+    },
+    {
+      "mode": "stale",
+      "result": {
+        "events": 10,
+        "observations": 1,
+        "disagreement": 0,
+        "recoveries": 0,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      },
+      "snapshot": {
+        "dropped": 0,
+        "events": [
+          {
+            "seq": 1,
+            "source": "controlled-loss",
+            "stage": "permission-cleanup-requested",
+            "time": 1789474353.6212149
+          },
+          {
+            "enabled": false,
+            "listening": false,
+            "seq": 2,
+            "stage": "permission-suspended",
+            "time": 1789474353.6212459,
+            "trusted": true
+          },
+          {
+            "seq": 3,
+            "stage": "permission-cleaned",
+            "time": 1789474353.621276
+          },
+          {
+            "attribute": "AXRole",
+            "axError": 0,
+            "callingPID": 9939,
+            "mainThread": false,
+            "observation": "1",
+            "readPerformed": true,
+            "revision": "1",
+            "role": "AXApplication",
+            "roleTruncated": false,
+            "seq": 4,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 42,
+            "time": 1789474353.6231241,
+            "trustedAfter": true,
+            "trustedBefore": true,
+            "valueType": "7",
+            "verdict": "usable"
+          }
+        ],
+        "lastSequence": 4,
+        "permissionWitness": {
+          "dropped": "0",
+          "events": [
+            {
+              "alreadySuspended": false,
+              "mainThread": true,
+              "revision": "1",
+              "seq": "1",
+              "stage": "loss",
+              "time": 1789474353.621208
+            },
+            {
+              "mainThread": false,
+              "revision": "1",
+              "seq": "2",
+              "stage": "tap-cleanup-taken",
+              "time": 1789474353.621243
+            },
+            {
+              "mainThread": true,
+              "revision": "1",
+              "seq": "3",
+              "stage": "cleanup-finished",
+              "time": 1789474353.621274
+            },
+            {
+              "mainThread": true,
+              "observation": "1",
+              "revision": "1",
+              "seq": "4",
+              "stage": "observation-start",
+              "time": 1789474353.62129
+            },
+            {
+              "alreadySuspended": true,
+              "mainThread": true,
+              "revision": "2",
+              "seq": "5",
+              "stage": "loss",
+              "time": 1789474353.622415
+            },
+            {
+              "attribute": "AXRole",
+              "axError": 0,
+              "callingPID": 9939,
+              "mainThread": false,
+              "observation": "1",
+              "readPerformed": true,
+              "revision": "1",
+              "role": "AXApplication",
+              "roleTruncated": false,
+              "seq": "6",
+              "stage": "native-verdict",
+              "stringType": "7",
+              "targetPID": 42,
+              "time": 1789474353.623121,
+              "trustedAfter": true,
+              "trustedBefore": true,
+              "valueType": "7",
+              "verdict": "usable"
+            },
+            {
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "7",
+              "stage": "worker-result",
+              "stopped": false,
+              "time": 1789474353.623131,
+              "verdict": "usable"
+            },
+            {
+              "accepted": false,
+              "currentRevision": "2",
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "8",
+              "stage": "usable-admission",
+              "time": 1789474353.623138
+            },
+            {
+              "denialDelivered": false,
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "9",
+              "stage": "observation-finished",
+              "time": 1789474353.6231399
+            },
+            {
+              "mainThread": true,
+              "pending": false,
+              "seq": "10",
+              "stage": "worker-stopped",
+              "time": 1789474353.6237102
+            }
+          ],
+          "lastSequence": "10"
+        }
+      }
+    },
+    {
+      "mode": "stopped",
+      "result": {
+        "events": 9,
+        "observations": 1,
+        "disagreement": 0,
+        "recoveries": 0,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      },
+      "snapshot": {
+        "dropped": 0,
+        "events": [
+          {
+            "seq": 1,
+            "source": "controlled-loss",
+            "stage": "permission-cleanup-requested",
+            "time": 1789474353.628564
+          },
+          {
+            "enabled": false,
+            "listening": false,
+            "seq": 2,
+            "stage": "permission-suspended",
+            "time": 1789474353.628602,
+            "trusted": true
+          },
+          {
+            "seq": 3,
+            "stage": "permission-cleaned",
+            "time": 1789474353.628631
+          },
+          {
+            "attribute": "AXRole",
+            "axError": 0,
+            "callingPID": 9940,
+            "mainThread": false,
+            "observation": "1",
+            "readPerformed": true,
+            "revision": "1",
+            "role": "AXApplication",
+            "roleTruncated": false,
+            "seq": 4,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 42,
+            "time": 1789474353.6303868,
+            "trustedAfter": true,
+            "trustedBefore": true,
+            "valueType": "7",
+            "verdict": "usable"
+          }
+        ],
+        "lastSequence": 4,
+        "permissionWitness": {
+          "dropped": "0",
+          "events": [
+            {
+              "alreadySuspended": false,
+              "mainThread": true,
+              "revision": "1",
+              "seq": "1",
+              "stage": "loss",
+              "time": 1789474353.6285582
+            },
+            {
+              "mainThread": false,
+              "revision": "1",
+              "seq": "2",
+              "stage": "tap-cleanup-taken",
+              "time": 1789474353.628597
+            },
+            {
+              "mainThread": true,
+              "revision": "1",
+              "seq": "3",
+              "stage": "cleanup-finished",
+              "time": 1789474353.6286302
+            },
+            {
+              "mainThread": true,
+              "observation": "1",
+              "revision": "1",
+              "seq": "4",
+              "stage": "observation-start",
+              "time": 1789474353.628644
+            },
+            {
+              "mainThread": true,
+              "pending": true,
+              "seq": "5",
+              "stage": "worker-stopped",
+              "time": 1789474353.629951
+            },
+            {
+              "attribute": "AXRole",
+              "axError": 0,
+              "callingPID": 9940,
+              "mainThread": false,
+              "observation": "1",
+              "readPerformed": true,
+              "revision": "1",
+              "role": "AXApplication",
+              "roleTruncated": false,
+              "seq": "6",
+              "stage": "native-verdict",
+              "stringType": "7",
+              "targetPID": 42,
+              "time": 1789474353.630385,
+              "trustedAfter": true,
+              "trustedBefore": true,
+              "valueType": "7",
+              "verdict": "usable"
+            },
+            {
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "7",
+              "stage": "worker-result",
+              "stopped": true,
+              "time": 1789474353.6303911,
+              "verdict": "usable"
+            },
+            {
+              "denialDelivered": false,
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "8",
+              "stage": "observation-finished",
+              "time": 1789474353.630392
+            },
+            {
+              "mainThread": true,
+              "pending": false,
+              "seq": "9",
+              "stage": "worker-stopped",
+              "time": 1789474353.632543
+            }
+          ],
+          "lastSequence": "9"
+        }
+      }
+    },
+    {
+      "mode": "unknown",
+      "result": {
+        "events": 8,
+        "observations": 1,
+        "disagreement": 0,
+        "recoveries": 0,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      },
+      "snapshot": {
+        "dropped": 0,
+        "events": [
+          {
+            "seq": 1,
+            "source": "controlled-loss",
+            "stage": "permission-cleanup-requested",
+            "time": 1789474353.63734
+          },
+          {
+            "enabled": false,
+            "listening": false,
+            "seq": 2,
+            "stage": "permission-suspended",
+            "time": 1789474353.637373,
+            "trusted": true
+          },
+          {
+            "seq": 3,
+            "stage": "permission-cleaned",
+            "time": 1789474353.637397
+          },
+          {
+            "attribute": "AXRole",
+            "axError": -25204,
+            "callingPID": 9941,
+            "mainThread": false,
+            "observation": "1",
+            "readPerformed": true,
+            "revision": "1",
+            "role": null,
+            "roleTruncated": false,
+            "seq": 4,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 42,
+            "time": 1789474353.6378431,
+            "trustedAfter": true,
+            "trustedBefore": true,
+            "valueType": null,
+            "verdict": "unknown"
+          }
+        ],
+        "lastSequence": 4,
+        "permissionWitness": {
+          "dropped": "0",
+          "events": [
+            {
+              "alreadySuspended": false,
+              "mainThread": true,
+              "revision": "1",
+              "seq": "1",
+              "stage": "loss",
+              "time": 1789474353.6373339
+            },
+            {
+              "mainThread": false,
+              "revision": "1",
+              "seq": "2",
+              "stage": "tap-cleanup-taken",
+              "time": 1789474353.6373692
+            },
+            {
+              "mainThread": true,
+              "revision": "1",
+              "seq": "3",
+              "stage": "cleanup-finished",
+              "time": 1789474353.637395
+            },
+            {
+              "mainThread": true,
+              "observation": "1",
+              "revision": "1",
+              "seq": "4",
+              "stage": "observation-start",
+              "time": 1789474353.637411
+            },
+            {
+              "attribute": "AXRole",
+              "axError": -25204,
+              "callingPID": 9941,
+              "mainThread": false,
+              "observation": "1",
+              "readPerformed": true,
+              "revision": "1",
+              "role": null,
+              "roleTruncated": false,
+              "seq": "5",
+              "stage": "native-verdict",
+              "stringType": "7",
+              "targetPID": 42,
+              "time": 1789474353.6378422,
+              "trustedAfter": true,
+              "trustedBefore": true,
+              "valueType": null,
+              "verdict": "unknown"
+            },
+            {
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "6",
+              "stage": "worker-result",
+              "stopped": false,
+              "time": 1789474353.637848,
+              "verdict": "unknown"
+            },
+            {
+              "denialDelivered": false,
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "7",
+              "stage": "observation-finished",
+              "time": 1789474353.63785
+            },
+            {
+              "mainThread": true,
+              "pending": false,
+              "seq": "8",
+              "stage": "worker-stopped",
+              "time": 1789474353.639965
+            }
+          ],
+          "lastSequence": "8"
+        }
+      }
+    },
+    {
+      "mode": "missing",
+      "result": {
+        "events": 8,
+        "observations": 1,
+        "disagreement": 0,
+        "recoveries": 0,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      },
+      "snapshot": {
+        "dropped": 0,
+        "events": [
+          {
+            "seq": 1,
+            "source": "controlled-loss",
+            "stage": "permission-cleanup-requested",
+            "time": 1789474353.644752
+          },
+          {
+            "enabled": false,
+            "listening": false,
+            "seq": 2,
+            "stage": "permission-suspended",
+            "time": 1789474353.644785,
+            "trusted": true
+          },
+          {
+            "seq": 3,
+            "stage": "permission-cleaned",
+            "time": 1789474353.6448112
+          },
+          {
+            "attribute": null,
+            "axError": null,
+            "callingPID": 9942,
+            "mainThread": false,
+            "observation": "1",
+            "readPerformed": false,
+            "revision": "1",
+            "role": null,
+            "roleTruncated": false,
+            "seq": 4,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 0,
+            "time": 1789474353.6452498,
+            "trustedAfter": null,
+            "trustedBefore": true,
+            "valueType": null,
+            "verdict": "unknown"
+          }
+        ],
+        "lastSequence": 4,
+        "permissionWitness": {
+          "dropped": "0",
+          "events": [
+            {
+              "alreadySuspended": false,
+              "mainThread": true,
+              "revision": "1",
+              "seq": "1",
+              "stage": "loss",
+              "time": 1789474353.6447458
+            },
+            {
+              "mainThread": false,
+              "revision": "1",
+              "seq": "2",
+              "stage": "tap-cleanup-taken",
+              "time": 1789474353.644781
+            },
+            {
+              "mainThread": true,
+              "revision": "1",
+              "seq": "3",
+              "stage": "cleanup-finished",
+              "time": 1789474353.644809
+            },
+            {
+              "mainThread": true,
+              "observation": "1",
+              "revision": "1",
+              "seq": "4",
+              "stage": "observation-start",
+              "time": 1789474353.644824
+            },
+            {
+              "attribute": null,
+              "axError": null,
+              "callingPID": 9942,
+              "mainThread": false,
+              "observation": "1",
+              "readPerformed": false,
+              "revision": "1",
+              "role": null,
+              "roleTruncated": false,
+              "seq": "5",
+              "stage": "native-verdict",
+              "stringType": "7",
+              "targetPID": 0,
+              "time": 1789474353.645248,
+              "trustedAfter": null,
+              "trustedBefore": true,
+              "valueType": null,
+              "verdict": "unknown"
+            },
+            {
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "6",
+              "stage": "worker-result",
+              "stopped": false,
+              "time": 1789474353.6452541,
+              "verdict": "unknown"
+            },
+            {
+              "denialDelivered": false,
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "7",
+              "stage": "observation-finished",
+              "time": 1789474353.645257
+            },
+            {
+              "mainThread": true,
+              "pending": false,
+              "seq": "8",
+              "stage": "worker-stopped",
+              "time": 1789474353.647163
+            }
+          ],
+          "lastSequence": "8"
+        }
+      }
+    },
+    {
+      "mode": "self",
+      "result": {
+        "events": 8,
+        "observations": 1,
+        "disagreement": 0,
+        "recoveries": 0,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      },
+      "snapshot": {
+        "dropped": 0,
+        "events": [
+          {
+            "seq": 1,
+            "source": "controlled-loss",
+            "stage": "permission-cleanup-requested",
+            "time": 1789474353.651671
+          },
+          {
+            "enabled": false,
+            "listening": false,
+            "seq": 2,
+            "stage": "permission-suspended",
+            "time": 1789474353.6517081,
+            "trusted": true
+          },
+          {
+            "seq": 3,
+            "stage": "permission-cleaned",
+            "time": 1789474353.651731
+          },
+          {
+            "attribute": null,
+            "axError": null,
+            "callingPID": 9943,
+            "mainThread": false,
+            "observation": "1",
+            "readPerformed": false,
+            "revision": "1",
+            "role": null,
+            "roleTruncated": false,
+            "seq": 4,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 9943,
+            "time": 1789474353.6521869,
+            "trustedAfter": null,
+            "trustedBefore": true,
+            "valueType": null,
+            "verdict": "unknown"
+          }
+        ],
+        "lastSequence": 4,
+        "permissionWitness": {
+          "dropped": "0",
+          "events": [
+            {
+              "alreadySuspended": false,
+              "mainThread": true,
+              "revision": "1",
+              "seq": "1",
+              "stage": "loss",
+              "time": 1789474353.651665
+            },
+            {
+              "mainThread": false,
+              "revision": "1",
+              "seq": "2",
+              "stage": "tap-cleanup-taken",
+              "time": 1789474353.6517038
+            },
+            {
+              "mainThread": true,
+              "revision": "1",
+              "seq": "3",
+              "stage": "cleanup-finished",
+              "time": 1789474353.651729
+            },
+            {
+              "mainThread": true,
+              "observation": "1",
+              "revision": "1",
+              "seq": "4",
+              "stage": "observation-start",
+              "time": 1789474353.6517448
+            },
+            {
+              "attribute": null,
+              "axError": null,
+              "callingPID": 9943,
+              "mainThread": false,
+              "observation": "1",
+              "readPerformed": false,
+              "revision": "1",
+              "role": null,
+              "roleTruncated": false,
+              "seq": "5",
+              "stage": "native-verdict",
+              "stringType": "7",
+              "targetPID": 9943,
+              "time": 1789474353.652185,
+              "trustedAfter": null,
+              "trustedBefore": true,
+              "valueType": null,
+              "verdict": "unknown"
+            },
+            {
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "6",
+              "stage": "worker-result",
+              "stopped": false,
+              "time": 1789474353.652192,
+              "verdict": "unknown"
+            },
+            {
+              "denialDelivered": false,
+              "mainThread": false,
+              "observation": "1",
+              "revision": "1",
+              "seq": "7",
+              "stage": "observation-finished",
+              "time": 1789474353.652195
+            },
+            {
+              "mainThread": true,
+              "pending": false,
+              "seq": "8",
+              "stage": "worker-stopped",
+              "time": 1789474353.6543322
+            }
+          ],
+          "lastSequence": "8"
+        }
+      }
+    },
+    {
+      "mode": "bounded",
+      "result": {
+        "bounded": true,
+        "authorityUnaffected": true
+      },
+      "snapshot": {
+        "dropped": 0,
+        "events": [
+          {
+            "attribute": "AXRole",
+            "axError": -25211,
+            "callingPID": 9944,
+            "mainThread": false,
+            "observation": "1",
+            "readPerformed": true,
+            "revision": "0",
+            "role": null,
+            "roleTruncated": false,
+            "seq": 1,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 42,
+            "time": 1789474353.6596122,
+            "trustedAfter": true,
+            "trustedBefore": true,
+            "valueType": null,
+            "verdict": "denied"
+          },
+          {
+            "seq": 2,
+            "source": "native-access-probe",
+            "stage": "permission-cleanup-requested",
+            "time": 1789474353.65962
+          },
+          {
+            "enabled": false,
+            "listening": false,
+            "seq": 3,
+            "stage": "permission-suspended",
+            "time": 1789474353.660486,
+            "trusted": true
+          },
+          {
+            "seq": 4,
+            "stage": "permission-cleaned",
+            "time": 1789474353.660503
+          },
+          {
+            "attribute": "AXRole",
+            "axError": 0,
+            "callingPID": 9944,
+            "mainThread": false,
+            "observation": "2",
+            "readPerformed": true,
+            "revision": "1",
+            "role": "AXApplication",
+            "roleTruncated": false,
+            "seq": 5,
+            "stage": "native-permission-observed",
+            "stringType": "7",
+            "targetPID": 42,
+            "time": 1789474353.660565,
+            "trustedAfter": true,
+            "trustedBefore": true,
+            "valueType": "7",
+            "verdict": "usable"
+          },
+          {
+            "enabled": true,
+            "listening": false,
+            "seq": 6,
+            "stage": "permission-resumed",
+            "time": 1789474353.661827,
+            "trusted": true
+          }
+        ],
+        "lastSequence": 6,
+        "permissionWitness": {
+          "dropped": "103",
+          "events": [
+            {
+              "mainThread": true,
+              "seq": "104",
+              "stage": "padding",
+              "time": 1789474353.66321
+            },
+            {
+              "mainThread": true,
+              "seq": "105",
+              "stage": "padding",
+              "time": 1789474353.6632109
+            },
+            {
+              "mainThread": true,
+              "seq": "106",
+              "stage": "padding",
+              "time": 1789474353.6632118
+            },
+            {
+              "mainThread": true,
+              "seq": "107",
+              "stage": "padding",
+              "time": 1789474353.663213
+            },
+            {
+              "mainThread": true,
+              "seq": "108",
+              "stage": "padding",
+              "time": 1789474353.6632152
+            },
+            {
+              "mainThread": true,
+              "seq": "109",
+              "stage": "padding",
+              "time": 1789474353.663216
+            },
+            {
+              "mainThread": true,
+              "seq": "110",
+              "stage": "padding",
+              "time": 1789474353.663217
+            },
+            {
+              "mainThread": true,
+              "seq": "111",
+              "stage": "padding",
+              "time": 1789474353.663218
+            },
+            {
+              "mainThread": true,
+              "seq": "112",
+              "stage": "padding",
+              "time": 1789474353.663219
+            },
+            {
+              "mainThread": true,
+              "seq": "113",
+              "stage": "padding",
+              "time": 1789474353.66322
+            },
+            {
+              "mainThread": true,
+              "seq": "114",
+              "stage": "padding",
+              "time": 1789474353.663221
+            },
+            {
+              "mainThread": true,
+              "seq": "115",
+              "stage": "padding",
+              "time": 1789474353.6632218
+            },
+            {
+              "mainThread": true,
+              "seq": "116",
+              "stage": "padding",
+              "time": 1789474353.663223
+            },
+            {
+              "mainThread": true,
+              "seq": "117",
+              "stage": "padding",
+              "time": 1789474353.663224
+            },
+            {
+              "mainThread": true,
+              "seq": "118",
+              "stage": "padding",
+              "time": 1789474353.6632252
+            },
+            {
+              "mainThread": true,
+              "seq": "119",
+              "stage": "padding",
+              "time": 1789474353.6632261
+            },
+            {
+              "mainThread": true,
+              "seq": "120",
+              "stage": "padding",
+              "time": 1789474353.663227
+            },
+            {
+              "mainThread": true,
+              "seq": "121",
+              "stage": "padding",
+              "time": 1789474353.663228
+            },
+            {
+              "mainThread": true,
+              "seq": "122",
+              "stage": "padding",
+              "time": 1789474353.663229
+            },
+            {
+              "mainThread": true,
+              "seq": "123",
+              "stage": "padding",
+              "time": 1789474353.66323
+            },
+            {
+              "mainThread": true,
+              "seq": "124",
+              "stage": "padding",
+              "time": 1789474353.663231
+            },
+            {
+              "mainThread": true,
+              "seq": "125",
+              "stage": "padding",
+              "time": 1789474353.6632318
+            },
+            {
+              "mainThread": true,
+              "seq": "126",
+              "stage": "padding",
+              "time": 1789474353.663233
+            },
+            {
+              "mainThread": true,
+              "seq": "127",
+              "stage": "padding",
+              "time": 1789474353.663234
+            },
+            {
+              "mainThread": true,
+              "seq": "128",
+              "stage": "padding",
+              "time": 1789474353.663235
+            },
+            {
+              "mainThread": true,
+              "seq": "129",
+              "stage": "padding",
+              "time": 1789474353.6632361
+            },
+            {
+              "mainThread": true,
+              "seq": "130",
+              "stage": "padding",
+              "time": 1789474353.663237
+            },
+            {
+              "mainThread": true,
+              "seq": "131",
+              "stage": "padding",
+              "time": 1789474353.663238
+            },
+            {
+              "mainThread": true,
+              "seq": "132",
+              "stage": "padding",
+              "time": 1789474353.663239
+            },
+            {
+              "mainThread": true,
+              "seq": "133",
+              "stage": "padding",
+              "time": 1789474353.66324
+            },
+            {
+              "mainThread": true,
+              "seq": "134",
+              "stage": "padding",
+              "time": 1789474353.663241
+            },
+            {
+              "mainThread": true,
+              "seq": "135",
+              "stage": "padding",
+              "time": 1789474353.6632419
+            },
+            {
+              "mainThread": true,
+              "seq": "136",
+              "stage": "padding",
+              "time": 1789474353.663243
+            },
+            {
+              "mainThread": true,
+              "seq": "137",
+              "stage": "padding",
+              "time": 1789474353.663244
+            },
+            {
+              "mainThread": true,
+              "seq": "138",
+              "stage": "padding",
+              "time": 1789474353.663245
+            },
+            {
+              "mainThread": true,
+              "seq": "139",
+              "stage": "padding",
+              "time": 1789474353.6632462
+            },
+            {
+              "mainThread": true,
+              "seq": "140",
+              "stage": "padding",
+              "time": 1789474353.663247
+            },
+            {
+              "mainThread": true,
+              "seq": "141",
+              "stage": "padding",
+              "time": 1789474353.663248
+            },
+            {
+              "mainThread": true,
+              "seq": "142",
+              "stage": "padding",
+              "time": 1789474353.663249
+            },
+            {
+              "mainThread": true,
+              "seq": "143",
+              "stage": "padding",
+              "time": 1789474353.663251
+            },
+            {
+              "mainThread": true,
+              "seq": "144",
+              "stage": "padding",
+              "time": 1789474353.6632519
+            },
+            {
+              "mainThread": true,
+              "seq": "145",
+              "stage": "padding",
+              "time": 1789474353.6632528
+            },
+            {
+              "mainThread": true,
+              "seq": "146",
+              "stage": "padding",
+              "time": 1789474353.6632528
+            },
+            {
+              "mainThread": true,
+              "seq": "147",
+              "stage": "padding",
+              "time": 1789474353.663254
+            },
+            {
+              "mainThread": true,
+              "seq": "148",
+              "stage": "padding",
+              "time": 1789474353.663255
+            },
+            {
+              "mainThread": true,
+              "seq": "149",
+              "stage": "padding",
+              "time": 1789474353.6632562
+            },
+            {
+              "mainThread": true,
+              "seq": "150",
+              "stage": "padding",
+              "time": 1789474353.6632571
+            },
+            {
+              "mainThread": true,
+              "seq": "151",
+              "stage": "padding",
+              "time": 1789474353.663258
+            },
+            {
+              "mainThread": true,
+              "seq": "152",
+              "stage": "padding",
+              "time": 1789474353.663259
+            },
+            {
+              "mainThread": true,
+              "seq": "153",
+              "stage": "padding",
+              "time": 1789474353.66326
+            },
+            {
+              "mainThread": true,
+              "seq": "154",
+              "stage": "padding",
+              "time": 1789474353.663261
+            },
+            {
+              "mainThread": true,
+              "seq": "155",
+              "stage": "padding",
+              "time": 1789474353.663262
+            },
+            {
+              "mainThread": true,
+              "seq": "156",
+              "stage": "padding",
+              "time": 1789474353.6632628
+            },
+            {
+              "mainThread": true,
+              "seq": "157",
+              "stage": "padding",
+              "time": 1789474353.663264
+            },
+            {
+              "mainThread": true,
+              "seq": "158",
+              "stage": "padding",
+              "time": 1789474353.663266
+            },
+            {
+              "mainThread": true,
+              "seq": "159",
+              "stage": "padding",
+              "time": 1789474353.6632671
+            },
+            {
+              "mainThread": true,
+              "seq": "160",
+              "stage": "padding",
+              "time": 1789474353.663268
+            },
+            {
+              "mainThread": true,
+              "seq": "161",
+              "stage": "padding",
+              "time": 1789474353.663269
+            },
+            {
+              "mainThread": true,
+              "seq": "162",
+              "stage": "padding",
+              "time": 1789474353.66327
+            },
+            {
+              "mainThread": true,
+              "seq": "163",
+              "stage": "padding",
+              "time": 1789474353.66327
+            },
+            {
+              "mainThread": true,
+              "seq": "164",
+              "stage": "padding",
+              "time": 1789474353.663271
+            },
+            {
+              "mainThread": true,
+              "seq": "165",
+              "stage": "padding",
+              "time": 1789474353.663272
+            },
+            {
+              "mainThread": true,
+              "seq": "166",
+              "stage": "padding",
+              "time": 1789474353.6632729
+            },
+            {
+              "mainThread": true,
+              "seq": "167",
+              "stage": "padding",
+              "time": 1789474353.663274
+            },
+            {
+              "mainThread": true,
+              "seq": "168",
+              "stage": "padding",
+              "time": 1789474353.663275
+            },
+            {
+              "mainThread": true,
+              "seq": "169",
+              "stage": "padding",
+              "time": 1789474353.663276
+            },
+            {
+              "mainThread": true,
+              "seq": "170",
+              "stage": "padding",
+              "time": 1789474353.6632771
+            },
+            {
+              "mainThread": true,
+              "seq": "171",
+              "stage": "padding",
+              "time": 1789474353.663278
+            },
+            {
+              "mainThread": true,
+              "seq": "172",
+              "stage": "padding",
+              "time": 1789474353.66328
+            },
+            {
+              "mainThread": true,
+              "seq": "173",
+              "stage": "padding",
+              "time": 1789474353.663281
+            },
+            {
+              "mainThread": true,
+              "seq": "174",
+              "stage": "padding",
+              "time": 1789474353.663282
+            },
+            {
+              "mainThread": true,
+              "seq": "175",
+              "stage": "padding",
+              "time": 1789474353.6632829
+            },
+            {
+              "mainThread": true,
+              "seq": "176",
+              "stage": "padding",
+              "time": 1789474353.6632838
+            },
+            {
+              "mainThread": true,
+              "seq": "177",
+              "stage": "padding",
+              "time": 1789474353.663285
+            },
+            {
+              "mainThread": true,
+              "seq": "178",
+              "stage": "padding",
+              "time": 1789474353.663286
+            },
+            {
+              "mainThread": true,
+              "seq": "179",
+              "stage": "padding",
+              "time": 1789474353.6632872
+            },
+            {
+              "mainThread": true,
+              "seq": "180",
+              "stage": "padding",
+              "time": 1789474353.663288
+            },
+            {
+              "mainThread": true,
+              "seq": "181",
+              "stage": "padding",
+              "time": 1789474353.663289
+            },
+            {
+              "mainThread": true,
+              "seq": "182",
+              "stage": "padding",
+              "time": 1789474353.66329
+            },
+            {
+              "mainThread": true,
+              "seq": "183",
+              "stage": "padding",
+              "time": 1789474353.663291
+            },
+            {
+              "mainThread": true,
+              "seq": "184",
+              "stage": "padding",
+              "time": 1789474353.663292
+            },
+            {
+              "mainThread": true,
+              "seq": "185",
+              "stage": "padding",
+              "time": 1789474353.663293
+            },
+            {
+              "mainThread": true,
+              "seq": "186",
+              "stage": "padding",
+              "time": 1789474353.6632938
+            },
+            {
+              "mainThread": true,
+              "seq": "187",
+              "stage": "padding",
+              "time": 1789474353.663295
+            },
+            {
+              "mainThread": true,
+              "seq": "188",
+              "stage": "padding",
+              "time": 1789474353.663295
+            },
+            {
+              "mainThread": true,
+              "seq": "189",
+              "stage": "padding",
+              "time": 1789474353.663296
+            },
+            {
+              "mainThread": true,
+              "seq": "190",
+              "stage": "padding",
+              "time": 1789474353.6632972
+            },
+            {
+              "mainThread": true,
+              "seq": "191",
+              "stage": "padding",
+              "time": 1789474353.6632981
+            },
+            {
+              "mainThread": true,
+              "seq": "192",
+              "stage": "padding",
+              "time": 1789474353.663299
+            },
+            {
+              "mainThread": true,
+              "seq": "193",
+              "stage": "padding",
+              "time": 1789474353.6633
+            },
+            {
+              "mainThread": true,
+              "seq": "194",
+              "stage": "padding",
+              "time": 1789474353.663301
+            },
+            {
+              "mainThread": true,
+              "seq": "195",
+              "stage": "padding",
+              "time": 1789474353.663302
+            },
+            {
+              "mainThread": true,
+              "seq": "196",
+              "stage": "padding",
+              "time": 1789474353.663303
+            },
+            {
+              "mainThread": true,
+              "seq": "197",
+              "stage": "padding",
+              "time": 1789474353.6633039
+            },
+            {
+              "mainThread": true,
+              "seq": "198",
+              "stage": "padding",
+              "time": 1789474353.663305
+            },
+            {
+              "mainThread": true,
+              "seq": "199",
+              "stage": "padding",
+              "time": 1789474353.663306
+            },
+            {
+              "mainThread": true,
+              "seq": "200",
+              "stage": "padding",
+              "time": 1789474353.663307
+            },
+            {
+              "mainThread": true,
+              "seq": "201",
+              "stage": "padding",
+              "time": 1789474353.6633081
+            },
+            {
+              "mainThread": true,
+              "seq": "202",
+              "stage": "padding",
+              "time": 1789474353.663309
+            },
+            {
+              "mainThread": true,
+              "seq": "203",
+              "stage": "padding",
+              "time": 1789474353.66331
+            },
+            {
+              "mainThread": true,
+              "seq": "204",
+              "stage": "padding",
+              "time": 1789474353.663312
+            },
+            {
+              "mainThread": true,
+              "seq": "205",
+              "stage": "padding",
+              "time": 1789474353.663313
+            },
+            {
+              "mainThread": true,
+              "seq": "206",
+              "stage": "padding",
+              "time": 1789474353.6633139
+            },
+            {
+              "mainThread": true,
+              "seq": "207",
+              "stage": "padding",
+              "time": 1789474353.663315
+            },
+            {
+              "mainThread": true,
+              "seq": "208",
+              "stage": "padding",
+              "time": 1789474353.663316
+            },
+            {
+              "mainThread": true,
+              "seq": "209",
+              "stage": "padding",
+              "time": 1789474353.663317
+            },
+            {
+              "mainThread": true,
+              "seq": "210",
+              "stage": "padding",
+              "time": 1789474353.6633182
+            },
+            {
+              "mainThread": true,
+              "seq": "211",
+              "stage": "padding",
+              "time": 1789474353.663319
+            },
+            {
+              "mainThread": true,
+              "seq": "212",
+              "stage": "padding",
+              "time": 1789474353.66332
+            },
+            {
+              "mainThread": true,
+              "seq": "213",
+              "stage": "padding",
+              "time": 1789474353.663321
+            },
+            {
+              "mainThread": true,
+              "seq": "214",
+              "stage": "padding",
+              "time": 1789474353.663322
+            },
+            {
+              "mainThread": true,
+              "seq": "215",
+              "stage": "padding",
+              "time": 1789474353.663322
+            },
+            {
+              "mainThread": true,
+              "seq": "216",
+              "stage": "padding",
+              "time": 1789474353.663323
+            },
+            {
+              "mainThread": true,
+              "seq": "217",
+              "stage": "padding",
+              "time": 1789474353.6633239
+            },
+            {
+              "mainThread": true,
+              "seq": "218",
+              "stage": "padding",
+              "time": 1789474353.6633248
+            },
+            {
+              "mainThread": true,
+              "seq": "219",
+              "stage": "padding",
+              "time": 1789474353.663326
+            },
+            {
+              "mainThread": true,
+              "seq": "220",
+              "stage": "padding",
+              "time": 1789474353.663327
+            },
+            {
+              "mainThread": true,
+              "seq": "221",
+              "stage": "padding",
+              "time": 1789474353.6633282
+            },
+            {
+              "mainThread": true,
+              "seq": "222",
+              "stage": "padding",
+              "time": 1789474353.6633291
+            },
+            {
+              "mainThread": true,
+              "seq": "223",
+              "stage": "padding",
+              "time": 1789474353.66333
+            },
+            {
+              "mainThread": true,
+              "seq": "224",
+              "stage": "padding",
+              "time": 1789474353.663331
+            },
+            {
+              "mainThread": true,
+              "seq": "225",
+              "stage": "padding",
+              "time": 1789474353.663332
+            },
+            {
+              "mainThread": true,
+              "seq": "226",
+              "stage": "padding",
+              "time": 1789474353.663333
+            },
+            {
+              "mainThread": true,
+              "seq": "227",
+              "stage": "padding",
+              "time": 1789474353.663334
+            },
+            {
+              "mainThread": true,
+              "seq": "228",
+              "stage": "padding",
+              "time": 1789474353.6633348
+            },
+            {
+              "mainThread": true,
+              "seq": "229",
+              "stage": "padding",
+              "time": 1789474353.663336
+            },
+            {
+              "mainThread": true,
+              "seq": "230",
+              "stage": "padding",
+              "time": 1789474353.663337
+            },
+            {
+              "mainThread": true,
+              "seq": "231",
+              "stage": "padding",
+              "time": 1789474353.663338
+            },
+            {
+              "mainThread": true,
+              "seq": "232",
+              "stage": "padding",
+              "time": 1789474353.663338
+            },
+            {
+              "mainThread": true,
+              "seq": "233",
+              "stage": "padding",
+              "time": 1789474353.6633391
+            },
+            {
+              "mainThread": true,
+              "seq": "234",
+              "stage": "padding",
+              "time": 1789474353.66334
+            },
+            {
+              "mainThread": true,
+              "seq": "235",
+              "stage": "padding",
+              "time": 1789474353.663341
+            },
+            {
+              "mainThread": true,
+              "seq": "236",
+              "stage": "padding",
+              "time": 1789474353.663343
+            },
+            {
+              "mainThread": true,
+              "seq": "237",
+              "stage": "padding",
+              "time": 1789474353.663344
+            },
+            {
+              "mainThread": true,
+              "seq": "238",
+              "stage": "padding",
+              "time": 1789474353.6633449
+            },
+            {
+              "mainThread": true,
+              "seq": "239",
+              "stage": "padding",
+              "time": 1789474353.663346
+            },
+            {
+              "mainThread": true,
+              "seq": "240",
+              "stage": "padding",
+              "time": 1789474353.663347
+            },
+            {
+              "mainThread": true,
+              "seq": "241",
+              "stage": "padding",
+              "time": 1789474353.663348
+            },
+            {
+              "mainThread": true,
+              "seq": "242",
+              "stage": "padding",
+              "time": 1789474353.6633492
+            },
+            {
+              "mainThread": true,
+              "seq": "243",
+              "stage": "padding",
+              "time": 1789474353.66335
+            },
+            {
+              "mainThread": true,
+              "seq": "244",
+              "stage": "padding",
+              "time": 1789474353.663351
+            },
+            {
+              "mainThread": true,
+              "seq": "245",
+              "stage": "padding",
+              "time": 1789474353.663352
+            },
+            {
+              "mainThread": true,
+              "seq": "246",
+              "stage": "padding",
+              "time": 1789474353.663353
+            },
+            {
+              "mainThread": true,
+              "seq": "247",
+              "stage": "padding",
+              "time": 1789474353.663354
+            },
+            {
+              "mainThread": true,
+              "seq": "248",
+              "stage": "padding",
+              "time": 1789474353.6633549
+            },
+            {
+              "mainThread": true,
+              "seq": "249",
+              "stage": "padding",
+              "time": 1789474353.6633558
+            },
+            {
+              "mainThread": true,
+              "seq": "250",
+              "stage": "padding",
+              "time": 1789474353.663357
+            },
+            {
+              "mainThread": true,
+              "seq": "251",
+              "stage": "padding",
+              "time": 1789474353.663358
+            },
+            {
+              "mainThread": true,
+              "seq": "252",
+              "stage": "padding",
+              "time": 1789474353.663358
+            },
+            {
+              "mainThread": true,
+              "seq": "253",
+              "stage": "padding",
+              "time": 1789474353.6633592
+            },
+            {
+              "mainThread": true,
+              "seq": "254",
+              "stage": "padding",
+              "time": 1789474353.66336
+            },
+            {
+              "mainThread": true,
+              "seq": "255",
+              "stage": "padding",
+              "time": 1789474353.663361
+            },
+            {
+              "mainThread": true,
+              "seq": "256",
+              "stage": "padding",
+              "time": 1789474353.663362
+            },
+            {
+              "mainThread": true,
+              "seq": "257",
+              "stage": "padding",
+              "time": 1789474353.663363
+            },
+            {
+              "mainThread": true,
+              "seq": "258",
+              "stage": "padding",
+              "time": 1789474353.663364
+            },
+            {
+              "mainThread": true,
+              "seq": "259",
+              "stage": "padding",
+              "time": 1789474353.663365
+            },
+            {
+              "mainThread": true,
+              "seq": "260",
+              "stage": "padding",
+              "time": 1789474353.6633658
+            },
+            {
+              "mainThread": true,
+              "seq": "261",
+              "stage": "padding",
+              "time": 1789474353.663367
+            },
+            {
+              "mainThread": true,
+              "seq": "262",
+              "stage": "padding",
+              "time": 1789474353.663368
+            },
+            {
+              "mainThread": true,
+              "seq": "263",
+              "stage": "padding",
+              "time": 1789474353.6633692
+            },
+            {
+              "mainThread": true,
+              "seq": "264",
+              "stage": "padding",
+              "time": 1789474353.6633701
+            },
+            {
+              "mainThread": true,
+              "seq": "265",
+              "stage": "padding",
+              "time": 1789474353.663371
+            },
+            {
+              "mainThread": true,
+              "seq": "266",
+              "stage": "padding",
+              "time": 1789474353.663372
+            },
+            {
+              "mainThread": true,
+              "seq": "267",
+              "stage": "padding",
+              "time": 1789474353.663373
+            },
+            {
+              "mainThread": true,
+              "seq": "268",
+              "stage": "padding",
+              "time": 1789474353.663375
+            },
+            {
+              "mainThread": true,
+              "seq": "269",
+              "stage": "padding",
+              "time": 1789474353.6633759
+            },
+            {
+              "mainThread": true,
+              "seq": "270",
+              "stage": "padding",
+              "time": 1789474353.663377
+            },
+            {
+              "mainThread": true,
+              "seq": "271",
+              "stage": "padding",
+              "time": 1789474353.663378
+            },
+            {
+              "mainThread": true,
+              "seq": "272",
+              "stage": "padding",
+              "time": 1789474353.663379
+            },
+            {
+              "mainThread": true,
+              "seq": "273",
+              "stage": "padding",
+              "time": 1789474353.6633801
+            },
+            {
+              "mainThread": true,
+              "seq": "274",
+              "stage": "padding",
+              "time": 1789474353.663381
+            },
+            {
+              "mainThread": true,
+              "seq": "275",
+              "stage": "padding",
+              "time": 1789474353.663382
+            },
+            {
+              "mainThread": true,
+              "seq": "276",
+              "stage": "padding",
+              "time": 1789474353.663383
+            },
+            {
+              "mainThread": true,
+              "seq": "277",
+              "stage": "padding",
+              "time": 1789474353.663384
+            },
+            {
+              "mainThread": true,
+              "seq": "278",
+              "stage": "padding",
+              "time": 1789474353.663385
+            },
+            {
+              "mainThread": true,
+              "seq": "279",
+              "stage": "padding",
+              "time": 1789474353.6633859
+            },
+            {
+              "mainThread": true,
+              "seq": "280",
+              "stage": "padding",
+              "time": 1789474353.6633868
+            },
+            {
+              "mainThread": true,
+              "seq": "281",
+              "stage": "padding",
+              "time": 1789474353.663388
+            },
+            {
+              "mainThread": true,
+              "seq": "282",
+              "stage": "padding",
+              "time": 1789474353.663388
+            },
+            {
+              "mainThread": true,
+              "seq": "283",
+              "stage": "padding",
+              "time": 1789474353.663389
+            },
+            {
+              "mainThread": true,
+              "seq": "284",
+              "stage": "padding",
+              "time": 1789474353.6633902
+            },
+            {
+              "mainThread": true,
+              "seq": "285",
+              "stage": "padding",
+              "time": 1789474353.663391
+            },
+            {
+              "mainThread": true,
+              "seq": "286",
+              "stage": "padding",
+              "time": 1789474353.663393
+            },
+            {
+              "mainThread": true,
+              "seq": "287",
+              "stage": "padding",
+              "time": 1789474353.663394
+            },
+            {
+              "mainThread": true,
+              "seq": "288",
+              "stage": "padding",
+              "time": 1789474353.663395
+            },
+            {
+              "mainThread": true,
+              "seq": "289",
+              "stage": "padding",
+              "time": 1789474353.663395
+            },
+            {
+              "mainThread": true,
+              "seq": "290",
+              "stage": "padding",
+              "time": 1789474353.663396
+            },
+            {
+              "mainThread": true,
+              "seq": "291",
+              "stage": "padding",
+              "time": 1789474353.6633968
+            },
+            {
+              "mainThread": true,
+              "seq": "292",
+              "stage": "padding",
+              "time": 1789474353.663398
+            },
+            {
+              "mainThread": true,
+              "seq": "293",
+              "stage": "padding",
+              "time": 1789474353.663399
+            },
+            {
+              "mainThread": true,
+              "seq": "294",
+              "stage": "padding",
+              "time": 1789474353.6634002
+            },
+            {
+              "mainThread": true,
+              "seq": "295",
+              "stage": "padding",
+              "time": 1789474353.6634011
+            },
+            {
+              "mainThread": true,
+              "seq": "296",
+              "stage": "padding",
+              "time": 1789474353.663402
+            },
+            {
+              "mainThread": true,
+              "seq": "297",
+              "stage": "padding",
+              "time": 1789474353.663403
+            },
+            {
+              "mainThread": true,
+              "seq": "298",
+              "stage": "padding",
+              "time": 1789474353.663404
+            },
+            {
+              "mainThread": true,
+              "seq": "299",
+              "stage": "padding",
+              "time": 1789474353.663405
+            },
+            {
+              "mainThread": true,
+              "seq": "300",
+              "stage": "padding",
+              "time": 1789474353.6634068
+            },
+            {
+              "mainThread": true,
+              "seq": "301",
+              "stage": "padding",
+              "time": 1789474353.663408
+            },
+            {
+              "mainThread": true,
+              "seq": "302",
+              "stage": "padding",
+              "time": 1789474353.663409
+            },
+            {
+              "mainThread": true,
+              "seq": "303",
+              "stage": "padding",
+              "time": 1789474353.66341
+            },
+            {
+              "mainThread": true,
+              "seq": "304",
+              "stage": "padding",
+              "time": 1789474353.6634111
+            },
+            {
+              "mainThread": true,
+              "seq": "305",
+              "stage": "padding",
+              "time": 1789474353.663412
+            },
+            {
+              "mainThread": true,
+              "seq": "306",
+              "stage": "padding",
+              "time": 1789474353.663413
+            },
+            {
+              "mainThread": true,
+              "seq": "307",
+              "stage": "padding",
+              "time": 1789474353.663414
+            },
+            {
+              "mainThread": true,
+              "seq": "308",
+              "stage": "padding",
+              "time": 1789474353.663415
+            },
+            {
+              "mainThread": true,
+              "seq": "309",
+              "stage": "padding",
+              "time": 1789474353.663415
+            },
+            {
+              "mainThread": true,
+              "seq": "310",
+              "stage": "padding",
+              "time": 1789474353.663416
+            },
+            {
+              "mainThread": true,
+              "seq": "311",
+              "stage": "padding",
+              "time": 1789474353.6634169
+            },
+            {
+              "mainThread": true,
+              "seq": "312",
+              "stage": "padding",
+              "time": 1789474353.663418
+            },
+            {
+              "mainThread": true,
+              "seq": "313",
+              "stage": "padding",
+              "time": 1789474353.663419
+            },
+            {
+              "mainThread": true,
+              "seq": "314",
+              "stage": "padding",
+              "time": 1789474353.66342
+            },
+            {
+              "mainThread": true,
+              "seq": "315",
+              "stage": "padding",
+              "time": 1789474353.6634212
+            },
+            {
+              "mainThread": true,
+              "seq": "316",
+              "stage": "padding",
+              "time": 1789474353.663422
+            },
+            {
+              "mainThread": true,
+              "seq": "317",
+              "stage": "padding",
+              "time": 1789474353.663423
+            },
+            {
+              "mainThread": true,
+              "seq": "318",
+              "stage": "padding",
+              "time": 1789474353.663424
+            },
+            {
+              "mainThread": true,
+              "seq": "319",
+              "stage": "padding",
+              "time": 1789474353.663425
+            },
+            {
+              "mainThread": true,
+              "seq": "320",
+              "stage": "padding",
+              "time": 1789474353.663426
+            },
+            {
+              "mainThread": true,
+              "seq": "321",
+              "stage": "padding",
+              "time": 1789474353.6634269
+            },
+            {
+              "mainThread": true,
+              "seq": "322",
+              "stage": "padding",
+              "time": 1789474353.6634278
+            },
+            {
+              "mainThread": true,
+              "seq": "323",
+              "stage": "padding",
+              "time": 1789474353.663429
+            },
+            {
+              "mainThread": true,
+              "seq": "324",
+              "stage": "padding",
+              "time": 1789474353.66343
+            },
+            {
+              "mainThread": true,
+              "seq": "325",
+              "stage": "padding",
+              "time": 1789474353.6634312
+            },
+            {
+              "mainThread": true,
+              "seq": "326",
+              "stage": "padding",
+              "time": 1789474353.6634321
+            },
+            {
+              "mainThread": true,
+              "seq": "327",
+              "stage": "padding",
+              "time": 1789474353.663433
+            },
+            {
+              "mainThread": true,
+              "seq": "328",
+              "stage": "padding",
+              "time": 1789474353.663434
+            },
+            {
+              "mainThread": true,
+              "seq": "329",
+              "stage": "padding",
+              "time": 1789474353.663435
+            },
+            {
+              "mainThread": true,
+              "seq": "330",
+              "stage": "padding",
+              "time": 1789474353.663436
+            },
+            {
+              "mainThread": true,
+              "seq": "331",
+              "stage": "padding",
+              "time": 1789474353.663437
+            },
+            {
+              "mainThread": true,
+              "seq": "332",
+              "stage": "padding",
+              "time": 1789474353.663439
+            },
+            {
+              "mainThread": true,
+              "seq": "333",
+              "stage": "padding",
+              "time": 1789474353.66344
+            },
+            {
+              "mainThread": true,
+              "seq": "334",
+              "stage": "padding",
+              "time": 1789474353.663441
+            },
+            {
+              "mainThread": true,
+              "seq": "335",
+              "stage": "padding",
+              "time": 1789474353.6634421
+            },
+            {
+              "mainThread": true,
+              "seq": "336",
+              "stage": "padding",
+              "time": 1789474353.663443
+            },
+            {
+              "mainThread": true,
+              "seq": "337",
+              "stage": "padding",
+              "time": 1789474353.663444
+            },
+            {
+              "mainThread": true,
+              "seq": "338",
+              "stage": "padding",
+              "time": 1789474353.663445
+            },
+            {
+              "mainThread": true,
+              "seq": "339",
+              "stage": "padding",
+              "time": 1789474353.663446
+            },
+            {
+              "mainThread": true,
+              "seq": "340",
+              "stage": "padding",
+              "time": 1789474353.663447
+            },
+            {
+              "mainThread": true,
+              "seq": "341",
+              "stage": "padding",
+              "time": 1789474353.6634479
+            },
+            {
+              "mainThread": true,
+              "seq": "342",
+              "stage": "padding",
+              "time": 1789474353.66345
+            },
+            {
+              "mainThread": true,
+              "seq": "343",
+              "stage": "padding",
+              "time": 1789474353.663451
+            },
+            {
+              "mainThread": true,
+              "seq": "344",
+              "stage": "padding",
+              "time": 1789474353.6634521
+            },
+            {
+              "mainThread": true,
+              "seq": "345",
+              "stage": "padding",
+              "time": 1789474353.663453
+            },
+            {
+              "mainThread": true,
+              "seq": "346",
+              "stage": "padding",
+              "time": 1789474353.663454
+            },
+            {
+              "mainThread": true,
+              "seq": "347",
+              "stage": "padding",
+              "time": 1789474353.663456
+            },
+            {
+              "mainThread": true,
+              "seq": "348",
+              "stage": "padding",
+              "time": 1789474353.663457
+            },
+            {
+              "mainThread": true,
+              "seq": "349",
+              "stage": "padding",
+              "time": 1789474353.6634579
+            },
+            {
+              "mainThread": true,
+              "seq": "350",
+              "stage": "padding",
+              "time": 1789474353.6634588
+            },
+            {
+              "mainThread": true,
+              "seq": "351",
+              "stage": "padding",
+              "time": 1789474353.663461
+            },
+            {
+              "mainThread": true,
+              "seq": "352",
+              "stage": "padding",
+              "time": 1789474353.6634622
+            },
+            {
+              "mainThread": true,
+              "seq": "353",
+              "stage": "padding",
+              "time": 1789474353.663463
+            },
+            {
+              "mainThread": true,
+              "seq": "354",
+              "stage": "padding",
+              "time": 1789474353.663464
+            },
+            {
+              "mainThread": true,
+              "seq": "355",
+              "stage": "padding",
+              "time": 1789474353.663465
+            },
+            {
+              "mainThread": true,
+              "seq": "356",
+              "stage": "padding",
+              "time": 1789474353.663467
+            },
+            {
+              "mainThread": true,
+              "seq": "357",
+              "stage": "padding",
+              "time": 1789474353.663468
+            },
+            {
+              "mainThread": true,
+              "seq": "358",
+              "stage": "padding",
+              "time": 1789474353.6634688
+            },
+            {
+              "mainThread": true,
+              "seq": "359",
+              "stage": "padding",
+              "time": 1789474353.66347
+            },
+            {
+              "mainThread": true,
+              "seq": "360",
+              "stage": "padding",
+              "time": 1789474353.663471
+            },
+            {
+              "mainThread": true,
+              "seq": "361",
+              "stage": "padding",
+              "time": 1789474353.6634722
+            },
+            {
+              "mainThread": true,
+              "seq": "362",
+              "stage": "padding",
+              "time": 1789474353.6634731
+            },
+            {
+              "mainThread": true,
+              "seq": "363",
+              "stage": "padding",
+              "time": 1789474353.663474
+            },
+            {
+              "mainThread": true,
+              "seq": "364",
+              "stage": "padding",
+              "time": 1789474353.663476
+            },
+            {
+              "mainThread": true,
+              "seq": "365",
+              "stage": "padding",
+              "time": 1789474353.663477
+            },
+            {
+              "mainThread": true,
+              "seq": "366",
+              "stage": "padding",
+              "time": 1789474353.663478
+            },
+            {
+              "mainThread": true,
+              "seq": "367",
+              "stage": "padding",
+              "time": 1789474353.6634789
+            },
+            {
+              "mainThread": true,
+              "seq": "368",
+              "stage": "padding",
+              "time": 1789474353.66348
+            },
+            {
+              "mainThread": true,
+              "seq": "369",
+              "stage": "padding",
+              "time": 1789474353.663481
+            },
+            {
+              "mainThread": true,
+              "seq": "370",
+              "stage": "padding",
+              "time": 1789474353.663482
+            },
+            {
+              "mainThread": true,
+              "seq": "371",
+              "stage": "padding",
+              "time": 1789474353.6634831
+            },
+            {
+              "mainThread": true,
+              "seq": "372",
+              "stage": "padding",
+              "time": 1789474353.663484
+            },
+            {
+              "mainThread": true,
+              "seq": "373",
+              "stage": "padding",
+              "time": 1789474353.663485
+            },
+            {
+              "mainThread": true,
+              "seq": "374",
+              "stage": "padding",
+              "time": 1789474353.663486
+            },
+            {
+              "mainThread": true,
+              "seq": "375",
+              "stage": "padding",
+              "time": 1789474353.663487
+            },
+            {
+              "mainThread": true,
+              "seq": "376",
+              "stage": "padding",
+              "time": 1789474353.663488
+            },
+            {
+              "mainThread": true,
+              "seq": "377",
+              "stage": "padding",
+              "time": 1789474353.6634889
+            },
+            {
+              "mainThread": true,
+              "seq": "378",
+              "stage": "padding",
+              "time": 1789474353.66349
+            },
+            {
+              "mainThread": true,
+              "seq": "379",
+              "stage": "padding",
+              "time": 1789474353.663491
+            },
+            {
+              "mainThread": true,
+              "seq": "380",
+              "stage": "padding",
+              "time": 1789474353.663492
+            },
+            {
+              "mainThread": true,
+              "seq": "381",
+              "stage": "padding",
+              "time": 1789474353.6634932
+            },
+            {
+              "mainThread": true,
+              "seq": "382",
+              "stage": "padding",
+              "time": 1789474353.663494
+            },
+            {
+              "mainThread": true,
+              "seq": "383",
+              "stage": "padding",
+              "time": 1789474353.663495
+            },
+            {
+              "mainThread": true,
+              "seq": "384",
+              "stage": "padding",
+              "time": 1789474353.663496
+            },
+            {
+              "mainThread": true,
+              "seq": "385",
+              "stage": "padding",
+              "time": 1789474353.663496
+            },
+            {
+              "mainThread": true,
+              "seq": "386",
+              "stage": "padding",
+              "time": 1789474353.663497
+            },
+            {
+              "mainThread": true,
+              "seq": "387",
+              "stage": "padding",
+              "time": 1789474353.663498
+            },
+            {
+              "mainThread": true,
+              "seq": "388",
+              "stage": "padding",
+              "time": 1789474353.6634989
+            },
+            {
+              "mainThread": true,
+              "seq": "389",
+              "stage": "padding",
+              "time": 1789474353.6634998
+            },
+            {
+              "mainThread": true,
+              "seq": "390",
+              "stage": "padding",
+              "time": 1789474353.663501
+            },
+            {
+              "mainThread": true,
+              "seq": "391",
+              "stage": "padding",
+              "time": 1789474353.663502
+            },
+            {
+              "mainThread": true,
+              "seq": "392",
+              "stage": "padding",
+              "time": 1789474353.6635032
+            },
+            {
+              "mainThread": true,
+              "seq": "393",
+              "stage": "padding",
+              "time": 1789474353.6635041
+            },
+            {
+              "mainThread": true,
+              "seq": "394",
+              "stage": "padding",
+              "time": 1789474353.663505
+            },
+            {
+              "mainThread": true,
+              "seq": "395",
+              "stage": "padding",
+              "time": 1789474353.663506
+            },
+            {
+              "mainThread": true,
+              "seq": "396",
+              "stage": "padding",
+              "time": 1789474353.663508
+            },
+            {
+              "mainThread": true,
+              "seq": "397",
+              "stage": "padding",
+              "time": 1789474353.663509
+            },
+            {
+              "mainThread": true,
+              "seq": "398",
+              "stage": "padding",
+              "time": 1789474353.6635098
+            },
+            {
+              "mainThread": true,
+              "seq": "399",
+              "stage": "padding",
+              "time": 1789474353.663511
+            },
+            {
+              "mainThread": true,
+              "seq": "400",
+              "stage": "padding",
+              "time": 1789474353.663512
+            },
+            {
+              "mainThread": true,
+              "seq": "401",
+              "stage": "padding",
+              "time": 1789474353.663513
+            },
+            {
+              "mainThread": true,
+              "seq": "402",
+              "stage": "padding",
+              "time": 1789474353.6635141
+            },
+            {
+              "mainThread": true,
+              "seq": "403",
+              "stage": "padding",
+              "time": 1789474353.663515
+            },
+            {
+              "mainThread": true,
+              "seq": "404",
+              "stage": "padding",
+              "time": 1789474353.663516
+            },
+            {
+              "mainThread": true,
+              "seq": "405",
+              "stage": "padding",
+              "time": 1789474353.663517
+            },
+            {
+              "mainThread": true,
+              "seq": "406",
+              "stage": "padding",
+              "time": 1789474353.663518
+            },
+            {
+              "mainThread": true,
+              "seq": "407",
+              "stage": "padding",
+              "time": 1789474353.663519
+            },
+            {
+              "mainThread": true,
+              "seq": "408",
+              "stage": "padding",
+              "time": 1789474353.6635199
+            },
+            {
+              "mainThread": true,
+              "seq": "409",
+              "stage": "padding",
+              "time": 1789474353.663521
+            },
+            {
+              "mainThread": true,
+              "seq": "410",
+              "stage": "padding",
+              "time": 1789474353.663522
+            },
+            {
+              "mainThread": true,
+              "seq": "411",
+              "stage": "padding",
+              "time": 1789474353.663523
+            },
+            {
+              "mainThread": true,
+              "seq": "412",
+              "stage": "padding",
+              "time": 1789474353.6635242
+            },
+            {
+              "mainThread": true,
+              "seq": "413",
+              "stage": "padding",
+              "time": 1789474353.663525
+            },
+            {
+              "mainThread": true,
+              "seq": "414",
+              "stage": "padding",
+              "time": 1789474353.663526
+            },
+            {
+              "mainThread": true,
+              "seq": "415",
+              "stage": "padding",
+              "time": 1789474353.663527
+            },
+            {
+              "mainThread": true,
+              "seq": "416",
+              "stage": "padding",
+              "time": 1789474353.663528
+            },
+            {
+              "mainThread": true,
+              "seq": "417",
+              "stage": "padding",
+              "time": 1789474353.663528
+            },
+            {
+              "mainThread": true,
+              "seq": "418",
+              "stage": "padding",
+              "time": 1789474353.6635299
+            },
+            {
+              "mainThread": true,
+              "seq": "419",
+              "stage": "padding",
+              "time": 1789474353.6635299
+            },
+            {
+              "mainThread": true,
+              "seq": "420",
+              "stage": "padding",
+              "time": 1789474353.6635308
+            },
+            {
+              "mainThread": true,
+              "seq": "421",
+              "stage": "padding",
+              "time": 1789474353.663532
+            },
+            {
+              "mainThread": true,
+              "seq": "422",
+              "stage": "padding",
+              "time": 1789474353.663533
+            },
+            {
+              "mainThread": true,
+              "seq": "423",
+              "stage": "padding",
+              "time": 1789474353.6635342
+            },
+            {
+              "mainThread": true,
+              "seq": "424",
+              "stage": "padding",
+              "time": 1789474353.663535
+            },
+            {
+              "mainThread": true,
+              "seq": "425",
+              "stage": "padding",
+              "time": 1789474353.663536
+            },
+            {
+              "mainThread": true,
+              "seq": "426",
+              "stage": "padding",
+              "time": 1789474353.663537
+            },
+            {
+              "mainThread": true,
+              "seq": "427",
+              "stage": "padding",
+              "time": 1789474353.663538
+            },
+            {
+              "mainThread": true,
+              "seq": "428",
+              "stage": "padding",
+              "time": 1789474353.66354
+            },
+            {
+              "mainThread": true,
+              "seq": "429",
+              "stage": "padding",
+              "time": 1789474353.6635408
+            },
+            {
+              "mainThread": true,
+              "seq": "430",
+              "stage": "padding",
+              "time": 1789474353.663542
+            },
+            {
+              "mainThread": true,
+              "seq": "431",
+              "stage": "padding",
+              "time": 1789474353.663543
+            },
+            {
+              "mainThread": true,
+              "seq": "432",
+              "stage": "padding",
+              "time": 1789474353.6635442
+            },
+            {
+              "mainThread": true,
+              "seq": "433",
+              "stage": "padding",
+              "time": 1789474353.6635451
+            },
+            {
+              "mainThread": true,
+              "seq": "434",
+              "stage": "padding",
+              "time": 1789474353.663546
+            },
+            {
+              "mainThread": true,
+              "seq": "435",
+              "stage": "padding",
+              "time": 1789474353.663547
+            },
+            {
+              "mainThread": true,
+              "seq": "436",
+              "stage": "padding",
+              "time": 1789474353.663548
+            },
+            {
+              "mainThread": true,
+              "seq": "437",
+              "stage": "padding",
+              "time": 1789474353.663549
+            },
+            {
+              "mainThread": true,
+              "seq": "438",
+              "stage": "padding",
+              "time": 1789474353.66355
+            },
+            {
+              "mainThread": true,
+              "seq": "439",
+              "stage": "padding",
+              "time": 1789474353.6635509
+            },
+            {
+              "mainThread": true,
+              "seq": "440",
+              "stage": "padding",
+              "time": 1789474353.663552
+            },
+            {
+              "mainThread": true,
+              "seq": "441",
+              "stage": "padding",
+              "time": 1789474353.663553
+            },
+            {
+              "mainThread": true,
+              "seq": "442",
+              "stage": "padding",
+              "time": 1789474353.663554
+            },
+            {
+              "mainThread": true,
+              "seq": "443",
+              "stage": "padding",
+              "time": 1789474353.663554
+            },
+            {
+              "mainThread": true,
+              "seq": "444",
+              "stage": "padding",
+              "time": 1789474353.6635551
+            },
+            {
+              "mainThread": true,
+              "seq": "445",
+              "stage": "padding",
+              "time": 1789474353.663556
+            },
+            {
+              "mainThread": true,
+              "seq": "446",
+              "stage": "padding",
+              "time": 1789474353.663557
+            },
+            {
+              "mainThread": true,
+              "seq": "447",
+              "stage": "padding",
+              "time": 1789474353.663558
+            },
+            {
+              "mainThread": true,
+              "seq": "448",
+              "stage": "padding",
+              "time": 1789474353.663559
+            },
+            {
+              "mainThread": true,
+              "seq": "449",
+              "stage": "padding",
+              "time": 1789474353.66356
+            },
+            {
+              "mainThread": true,
+              "seq": "450",
+              "stage": "padding",
+              "time": 1789474353.6635609
+            },
+            {
+              "mainThread": true,
+              "seq": "451",
+              "stage": "padding",
+              "time": 1789474353.663562
+            },
+            {
+              "mainThread": true,
+              "seq": "452",
+              "stage": "padding",
+              "time": 1789474353.663563
+            },
+            {
+              "mainThread": true,
+              "seq": "453",
+              "stage": "padding",
+              "time": 1789474353.663564
+            },
+            {
+              "mainThread": true,
+              "seq": "454",
+              "stage": "padding",
+              "time": 1789474353.6635652
+            },
+            {
+              "mainThread": true,
+              "seq": "455",
+              "stage": "padding",
+              "time": 1789474353.663566
+            },
+            {
+              "mainThread": true,
+              "seq": "456",
+              "stage": "padding",
+              "time": 1789474353.663567
+            },
+            {
+              "mainThread": true,
+              "seq": "457",
+              "stage": "padding",
+              "time": 1789474353.663568
+            },
+            {
+              "mainThread": true,
+              "seq": "458",
+              "stage": "padding",
+              "time": 1789474353.663569
+            },
+            {
+              "mainThread": true,
+              "seq": "459",
+              "stage": "padding",
+              "time": 1789474353.66357
+            },
+            {
+              "mainThread": true,
+              "seq": "460",
+              "stage": "padding",
+              "time": 1789474353.6635718
+            },
+            {
+              "mainThread": true,
+              "seq": "461",
+              "stage": "padding",
+              "time": 1789474353.663573
+            },
+            {
+              "mainThread": true,
+              "seq": "462",
+              "stage": "padding",
+              "time": 1789474353.663574
+            },
+            {
+              "mainThread": true,
+              "seq": "463",
+              "stage": "padding",
+              "time": 1789474353.6635752
+            },
+            {
+              "mainThread": true,
+              "seq": "464",
+              "stage": "padding",
+              "time": 1789474353.6635761
+            },
+            {
+              "mainThread": true,
+              "seq": "465",
+              "stage": "padding",
+              "time": 1789474353.663577
+            },
+            {
+              "mainThread": true,
+              "seq": "466",
+              "stage": "padding",
+              "time": 1789474353.663578
+            },
+            {
+              "mainThread": true,
+              "seq": "467",
+              "stage": "padding",
+              "time": 1789474353.663579
+            },
+            {
+              "mainThread": true,
+              "seq": "468",
+              "stage": "padding",
+              "time": 1789474353.66358
+            },
+            {
+              "mainThread": true,
+              "seq": "469",
+              "stage": "padding",
+              "time": 1789474353.663581
+            },
+            {
+              "mainThread": true,
+              "seq": "470",
+              "stage": "padding",
+              "time": 1789474353.6635818
+            },
+            {
+              "mainThread": true,
+              "seq": "471",
+              "stage": "padding",
+              "time": 1789474353.6635818
+            },
+            {
+              "mainThread": true,
+              "seq": "472",
+              "stage": "padding",
+              "time": 1789474353.663583
+            },
+            {
+              "mainThread": true,
+              "seq": "473",
+              "stage": "padding",
+              "time": 1789474353.663584
+            },
+            {
+              "mainThread": true,
+              "seq": "474",
+              "stage": "padding",
+              "time": 1789474353.663585
+            },
+            {
+              "mainThread": true,
+              "seq": "475",
+              "stage": "padding",
+              "time": 1789474353.6635861
+            },
+            {
+              "mainThread": true,
+              "seq": "476",
+              "stage": "padding",
+              "time": 1789474353.663587
+            },
+            {
+              "mainThread": true,
+              "seq": "477",
+              "stage": "padding",
+              "time": 1789474353.663588
+            },
+            {
+              "mainThread": true,
+              "seq": "478",
+              "stage": "padding",
+              "time": 1789474353.663589
+            },
+            {
+              "mainThread": true,
+              "seq": "479",
+              "stage": "padding",
+              "time": 1789474353.66359
+            },
+            {
+              "mainThread": true,
+              "seq": "480",
+              "stage": "padding",
+              "time": 1789474353.663591
+            },
+            {
+              "mainThread": true,
+              "seq": "481",
+              "stage": "padding",
+              "time": 1789474353.6635919
+            },
+            {
+              "mainThread": true,
+              "seq": "482",
+              "stage": "padding",
+              "time": 1789474353.663593
+            },
+            {
+              "mainThread": true,
+              "seq": "483",
+              "stage": "padding",
+              "time": 1789474353.663594
+            },
+            {
+              "mainThread": true,
+              "seq": "484",
+              "stage": "padding",
+              "time": 1789474353.663595
+            },
+            {
+              "mainThread": true,
+              "seq": "485",
+              "stage": "padding",
+              "time": 1789474353.6635962
+            },
+            {
+              "mainThread": true,
+              "seq": "486",
+              "stage": "padding",
+              "time": 1789474353.663597
+            },
+            {
+              "mainThread": true,
+              "seq": "487",
+              "stage": "padding",
+              "time": 1789474353.663598
+            },
+            {
+              "mainThread": true,
+              "seq": "488",
+              "stage": "padding",
+              "time": 1789474353.663599
+            },
+            {
+              "mainThread": true,
+              "seq": "489",
+              "stage": "padding",
+              "time": 1789474353.6636
+            },
+            {
+              "mainThread": true,
+              "seq": "490",
+              "stage": "padding",
+              "time": 1789474353.663601
+            },
+            {
+              "mainThread": true,
+              "seq": "491",
+              "stage": "padding",
+              "time": 1789474353.6636019
+            },
+            {
+              "mainThread": true,
+              "seq": "492",
+              "stage": "padding",
+              "time": 1789474353.663604
+            },
+            {
+              "mainThread": true,
+              "seq": "493",
+              "stage": "padding",
+              "time": 1789474353.663605
+            },
+            {
+              "mainThread": true,
+              "seq": "494",
+              "stage": "padding",
+              "time": 1789474353.6636062
+            },
+            {
+              "mainThread": true,
+              "seq": "495",
+              "stage": "padding",
+              "time": 1789474353.6636071
+            },
+            {
+              "mainThread": true,
+              "seq": "496",
+              "stage": "padding",
+              "time": 1789474353.663608
+            },
+            {
+              "mainThread": true,
+              "seq": "497",
+              "stage": "padding",
+              "time": 1789474353.663609
+            },
+            {
+              "mainThread": true,
+              "seq": "498",
+              "stage": "padding",
+              "time": 1789474353.66361
+            },
+            {
+              "mainThread": true,
+              "seq": "499",
+              "stage": "padding",
+              "time": 1789474353.663611
+            },
+            {
+              "mainThread": true,
+              "seq": "500",
+              "stage": "padding",
+              "time": 1789474353.663612
+            },
+            {
+              "mainThread": true,
+              "seq": "501",
+              "stage": "padding",
+              "time": 1789474353.6636128
+            },
+            {
+              "mainThread": true,
+              "seq": "502",
+              "stage": "padding",
+              "time": 1789474353.663614
+            },
+            {
+              "mainThread": true,
+              "seq": "503",
+              "stage": "padding",
+              "time": 1789474353.663615
+            },
+            {
+              "mainThread": true,
+              "seq": "504",
+              "stage": "padding",
+              "time": 1789474353.663616
+            },
+            {
+              "mainThread": true,
+              "seq": "505",
+              "stage": "padding",
+              "time": 1789474353.6636171
+            },
+            {
+              "mainThread": true,
+              "seq": "506",
+              "stage": "padding",
+              "time": 1789474353.663618
+            },
+            {
+              "mainThread": true,
+              "seq": "507",
+              "stage": "padding",
+              "time": 1789474353.663619
+            },
+            {
+              "mainThread": true,
+              "seq": "508",
+              "stage": "padding",
+              "time": 1789474353.66362
+            },
+            {
+              "mainThread": true,
+              "seq": "509",
+              "stage": "padding",
+              "time": 1789474353.663621
+            },
+            {
+              "mainThread": true,
+              "seq": "510",
+              "stage": "padding",
+              "time": 1789474353.663622
+            },
+            {
+              "mainThread": true,
+              "seq": "511",
+              "stage": "padding",
+              "time": 1789474353.663622
+            },
+            {
+              "mainThread": true,
+              "seq": "512",
+              "stage": "padding",
+              "time": 1789474353.6636229
+            },
+            {
+              "mainThread": true,
+              "seq": "513",
+              "stage": "padding",
+              "time": 1789474353.663624
+            },
+            {
+              "mainThread": true,
+              "seq": "514",
+              "stage": "padding",
+              "time": 1789474353.663632
+            },
+            {
+              "mainThread": true,
+              "seq": "515",
+              "stage": "padding",
+              "time": 1789474353.663635
+            },
+            {
+              "mainThread": true,
+              "seq": "516",
+              "stage": "padding",
+              "time": 1789474353.663636
+            },
+            {
+              "mainThread": true,
+              "seq": "517",
+              "stage": "padding",
+              "time": 1789474353.663638
+            },
+            {
+              "mainThread": true,
+              "seq": "518",
+              "stage": "padding",
+              "time": 1789474353.663639
+            },
+            {
+              "mainThread": true,
+              "seq": "519",
+              "stage": "padding",
+              "time": 1789474353.663641
+            },
+            {
+              "mainThread": true,
+              "seq": "520",
+              "stage": "padding",
+              "time": 1789474353.663642
+            },
+            {
+              "mainThread": true,
+              "seq": "521",
+              "stage": "padding",
+              "time": 1789474353.6636438
+            },
+            {
+              "mainThread": true,
+              "seq": "522",
+              "stage": "padding",
+              "time": 1789474353.663645
+            },
+            {
+              "mainThread": true,
+              "seq": "523",
+              "stage": "padding",
+              "time": 1789474353.6636481
+            },
+            {
+              "mainThread": true,
+              "seq": "524",
+              "stage": "padding",
+              "time": 1789474353.663649
+            },
+            {
+              "mainThread": true,
+              "seq": "525",
+              "stage": "padding",
+              "time": 1789474353.663651
+            },
+            {
+              "mainThread": true,
+              "seq": "526",
+              "stage": "padding",
+              "time": 1789474353.663653
+            },
+            {
+              "mainThread": true,
+              "seq": "527",
+              "stage": "padding",
+              "time": 1789474353.663655
+            },
+            {
+              "mainThread": true,
+              "seq": "528",
+              "stage": "padding",
+              "time": 1789474353.663656
+            },
+            {
+              "mainThread": true,
+              "seq": "529",
+              "stage": "padding",
+              "time": 1789474353.6636581
+            },
+            {
+              "mainThread": true,
+              "seq": "530",
+              "stage": "padding",
+              "time": 1789474353.663659
+            },
+            {
+              "mainThread": true,
+              "seq": "531",
+              "stage": "padding",
+              "time": 1789474353.663661
+            },
+            {
+              "mainThread": true,
+              "seq": "532",
+              "stage": "padding",
+              "time": 1789474353.663662
+            },
+            {
+              "mainThread": true,
+              "seq": "533",
+              "stage": "padding",
+              "time": 1789474353.663663
+            },
+            {
+              "mainThread": true,
+              "seq": "534",
+              "stage": "padding",
+              "time": 1789474353.663665
+            },
+            {
+              "mainThread": true,
+              "seq": "535",
+              "stage": "padding",
+              "time": 1789474353.663666
+            },
+            {
+              "mainThread": true,
+              "seq": "536",
+              "stage": "padding",
+              "time": 1789474353.6636682
+            },
+            {
+              "mainThread": true,
+              "seq": "537",
+              "stage": "padding",
+              "time": 1789474353.663669
+            },
+            {
+              "mainThread": true,
+              "seq": "538",
+              "stage": "padding",
+              "time": 1789474353.663671
+            },
+            {
+              "mainThread": true,
+              "seq": "539",
+              "stage": "padding",
+              "time": 1789474353.663672
+            },
+            {
+              "mainThread": true,
+              "seq": "540",
+              "stage": "padding",
+              "time": 1789474353.663673
+            },
+            {
+              "mainThread": true,
+              "seq": "541",
+              "stage": "padding",
+              "time": 1789474353.6636748
+            },
+            {
+              "mainThread": true,
+              "seq": "542",
+              "stage": "padding",
+              "time": 1789474353.663676
+            },
+            {
+              "mainThread": true,
+              "seq": "543",
+              "stage": "padding",
+              "time": 1789474353.6636782
+            },
+            {
+              "mainThread": true,
+              "seq": "544",
+              "stage": "padding",
+              "time": 1789474353.6636791
+            },
+            {
+              "mainThread": true,
+              "seq": "545",
+              "stage": "padding",
+              "time": 1789474353.663681
+            },
+            {
+              "mainThread": true,
+              "seq": "546",
+              "stage": "padding",
+              "time": 1789474353.663682
+            },
+            {
+              "mainThread": true,
+              "seq": "547",
+              "stage": "padding",
+              "time": 1789474353.663683
+            },
+            {
+              "mainThread": true,
+              "seq": "548",
+              "stage": "padding",
+              "time": 1789474353.6636848
+            },
+            {
+              "mainThread": true,
+              "seq": "549",
+              "stage": "padding",
+              "time": 1789474353.663686
+            },
+            {
+              "mainThread": true,
+              "seq": "550",
+              "stage": "padding",
+              "time": 1789474353.663688
+            },
+            {
+              "mainThread": true,
+              "seq": "551",
+              "stage": "padding",
+              "time": 1789474353.6636891
+            },
+            {
+              "mainThread": true,
+              "seq": "552",
+              "stage": "padding",
+              "time": 1789474353.66369
+            },
+            {
+              "mainThread": true,
+              "seq": "553",
+              "stage": "padding",
+              "time": 1789474353.663692
+            },
+            {
+              "mainThread": true,
+              "seq": "554",
+              "stage": "padding",
+              "time": 1789474353.663693
+            },
+            {
+              "mainThread": true,
+              "seq": "555",
+              "stage": "padding",
+              "time": 1789474353.6636949
+            },
+            {
+              "mainThread": true,
+              "seq": "556",
+              "stage": "padding",
+              "time": 1789474353.663696
+            },
+            {
+              "mainThread": true,
+              "seq": "557",
+              "stage": "padding",
+              "time": 1789474353.663698
+            },
+            {
+              "mainThread": true,
+              "seq": "558",
+              "stage": "padding",
+              "time": 1789474353.6636992
+            },
+            {
+              "mainThread": true,
+              "seq": "559",
+              "stage": "padding",
+              "time": 1789474353.663701
+            },
+            {
+              "mainThread": true,
+              "seq": "560",
+              "stage": "padding",
+              "time": 1789474353.663702
+            },
+            {
+              "mainThread": true,
+              "seq": "561",
+              "stage": "padding",
+              "time": 1789474353.663703
+            },
+            {
+              "mainThread": true,
+              "seq": "562",
+              "stage": "padding",
+              "time": 1789474353.6637049
+            },
+            {
+              "mainThread": true,
+              "seq": "563",
+              "stage": "padding",
+              "time": 1789474353.6637058
+            },
+            {
+              "mainThread": true,
+              "seq": "564",
+              "stage": "padding",
+              "time": 1789474353.663708
+            },
+            {
+              "mainThread": true,
+              "seq": "565",
+              "stage": "padding",
+              "time": 1789474353.6637092
+            },
+            {
+              "mainThread": true,
+              "seq": "566",
+              "stage": "padding",
+              "time": 1789474353.663711
+            },
+            {
+              "mainThread": true,
+              "seq": "567",
+              "stage": "padding",
+              "time": 1789474353.663712
+            },
+            {
+              "mainThread": true,
+              "seq": "568",
+              "stage": "padding",
+              "time": 1789474353.663713
+            },
+            {
+              "mainThread": true,
+              "seq": "569",
+              "stage": "padding",
+              "time": 1789474353.663715
+            },
+            {
+              "mainThread": true,
+              "seq": "570",
+              "stage": "padding",
+              "time": 1789474353.6637158
+            },
+            {
+              "mainThread": true,
+              "seq": "571",
+              "stage": "padding",
+              "time": 1789474353.663717
+            },
+            {
+              "mainThread": true,
+              "seq": "572",
+              "stage": "padding",
+              "time": 1789474353.6637192
+            },
+            {
+              "mainThread": true,
+              "seq": "573",
+              "stage": "padding",
+              "time": 1789474353.6637201
+            },
+            {
+              "mainThread": true,
+              "seq": "574",
+              "stage": "padding",
+              "time": 1789474353.663722
+            },
+            {
+              "mainThread": true,
+              "seq": "575",
+              "stage": "padding",
+              "time": 1789474353.663723
+            },
+            {
+              "mainThread": true,
+              "seq": "576",
+              "stage": "padding",
+              "time": 1789474353.663725
+            },
+            {
+              "mainThread": true,
+              "seq": "577",
+              "stage": "padding",
+              "time": 1789474353.6637259
+            },
+            {
+              "mainThread": true,
+              "seq": "578",
+              "stage": "padding",
+              "time": 1789474353.663727
+            },
+            {
+              "mainThread": true,
+              "seq": "579",
+              "stage": "padding",
+              "time": 1789474353.663729
+            },
+            {
+              "mainThread": true,
+              "seq": "580",
+              "stage": "padding",
+              "time": 1789474353.6637301
+            },
+            {
+              "mainThread": true,
+              "seq": "581",
+              "stage": "padding",
+              "time": 1789474353.663731
+            },
+            {
+              "mainThread": true,
+              "seq": "582",
+              "stage": "padding",
+              "time": 1789474353.663733
+            },
+            {
+              "mainThread": true,
+              "seq": "583",
+              "stage": "padding",
+              "time": 1789474353.663734
+            },
+            {
+              "mainThread": true,
+              "seq": "584",
+              "stage": "padding",
+              "time": 1789474353.6637359
+            },
+            {
+              "mainThread": true,
+              "seq": "585",
+              "stage": "padding",
+              "time": 1789474353.663737
+            },
+            {
+              "mainThread": true,
+              "seq": "586",
+              "stage": "padding",
+              "time": 1789474353.663738
+            },
+            {
+              "mainThread": true,
+              "seq": "587",
+              "stage": "padding",
+              "time": 1789474353.6637402
+            },
+            {
+              "mainThread": true,
+              "seq": "588",
+              "stage": "padding",
+              "time": 1789474353.663741
+            },
+            {
+              "mainThread": true,
+              "seq": "589",
+              "stage": "padding",
+              "time": 1789474353.663743
+            },
+            {
+              "mainThread": true,
+              "seq": "590",
+              "stage": "padding",
+              "time": 1789474353.663744
+            },
+            {
+              "mainThread": true,
+              "seq": "591",
+              "stage": "padding",
+              "time": 1789474353.6637459
+            },
+            {
+              "mainThread": true,
+              "seq": "592",
+              "stage": "padding",
+              "time": 1789474353.6637468
+            },
+            {
+              "mainThread": true,
+              "seq": "593",
+              "stage": "padding",
+              "time": 1789474353.663748
+            },
+            {
+              "mainThread": true,
+              "seq": "594",
+              "stage": "padding",
+              "time": 1789474353.6637502
+            },
+            {
+              "mainThread": true,
+              "seq": "595",
+              "stage": "padding",
+              "time": 1789474353.6637511
+            },
+            {
+              "mainThread": true,
+              "seq": "596",
+              "stage": "padding",
+              "time": 1789474353.663752
+            },
+            {
+              "mainThread": true,
+              "seq": "597",
+              "stage": "padding",
+              "time": 1789474353.663754
+            },
+            {
+              "mainThread": true,
+              "seq": "598",
+              "stage": "padding",
+              "time": 1789474353.663755
+            },
+            {
+              "mainThread": true,
+              "seq": "599",
+              "stage": "padding",
+              "time": 1789474353.6637568
+            },
+            {
+              "mainThread": true,
+              "seq": "600",
+              "stage": "padding",
+              "time": 1789474353.663758
+            },
+            {
+              "mainThread": true,
+              "seq": "601",
+              "stage": "padding",
+              "time": 1789474353.66376
+            },
+            {
+              "mainThread": true,
+              "seq": "602",
+              "stage": "padding",
+              "time": 1789474353.6637611
+            },
+            {
+              "mainThread": true,
+              "seq": "603",
+              "stage": "padding",
+              "time": 1789474353.663762
+            },
+            {
+              "mainThread": true,
+              "seq": "604",
+              "stage": "padding",
+              "time": 1789474353.663764
+            },
+            {
+              "mainThread": true,
+              "seq": "605",
+              "stage": "padding",
+              "time": 1789474353.663765
+            },
+            {
+              "mainThread": true,
+              "seq": "606",
+              "stage": "padding",
+              "time": 1789474353.6637669
+            },
+            {
+              "mainThread": true,
+              "seq": "607",
+              "stage": "padding",
+              "time": 1789474353.663768
+            },
+            {
+              "mainThread": true,
+              "seq": "608",
+              "stage": "padding",
+              "time": 1789474353.663769
+            },
+            {
+              "mainThread": true,
+              "seq": "609",
+              "stage": "padding",
+              "time": 1789474353.6637712
+            },
+            {
+              "mainThread": true,
+              "seq": "610",
+              "stage": "padding",
+              "time": 1789474353.663772
+            },
+            {
+              "mainThread": true,
+              "seq": "611",
+              "stage": "padding",
+              "time": 1789474353.663774
+            },
+            {
+              "mainThread": true,
+              "seq": "612",
+              "stage": "padding",
+              "time": 1789474353.663775
+            },
+            {
+              "mainThread": true,
+              "seq": "613",
+              "stage": "padding",
+              "time": 1789474353.663776
+            },
+            {
+              "mainThread": true,
+              "seq": "614",
+              "stage": "padding",
+              "time": 1789474353.6637778
+            },
+            {
+              "mainThread": true,
+              "seq": "615",
+              "stage": "padding",
+              "time": 1789474353.663779
+            }
+          ],
+          "lastSequence": "615"
+        }
+      }
+    }
+  ],
+  "mergedSnapshots": {
+    "prefix": {
+      "events": [
+        {
+          "mainThread": true,
+          "observation": "1",
+          "revision": "0",
+          "seq": "1",
+          "stage": "observation-start",
+          "time": 1789474353.610892
+        },
+        {
+          "attribute": "AXRole",
+          "axError": -25211,
+          "callingPID": 9938,
+          "mainThread": false,
+          "observation": "1",
+          "readPerformed": true,
+          "revision": "0",
+          "role": null,
+          "roleTruncated": false,
+          "seq": "2",
+          "stage": "native-verdict",
+          "stringType": "7",
+          "targetPID": 42,
+          "time": 1789474353.6119819,
+          "trustedAfter": true,
+          "trustedBefore": true,
+          "valueType": null,
+          "verdict": "denied"
+        },
+        {
+          "mainThread": false,
+          "observation": "1",
+          "revision": "0",
+          "seq": "3",
+          "stage": "worker-result",
+          "stopped": false,
+          "time": 1789474353.611987,
+          "verdict": "denied"
+        },
+        {
+          "alreadySuspended": false,
+          "mainThread": false,
+          "revision": "1",
+          "seq": "4",
+          "stage": "loss",
+          "time": 1789474353.61199
+        },
+        {
+          "denialDelivered": true,
+          "mainThread": false,
+          "observation": "1",
+          "revision": "0",
+          "seq": "5",
+          "stage": "observation-finished",
+          "time": 1789474353.6119928
+        },
+        {
+          "mainThread": false,
+          "revision": "1",
+          "seq": "6",
+          "stage": "tap-cleanup-taken",
+          "time": 1789474353.612242
+        },
+        {
+          "mainThread": true,
+          "revision": "1",
+          "seq": "7",
+          "stage": "cleanup-finished",
+          "time": 1789474353.612257
+        },
+        {
+          "mainThread": true,
+          "observation": "2",
+          "revision": "1",
+          "seq": "8",
+          "stage": "observation-start",
+          "time": 1789474353.61228
+        }
+      ],
+      "lastSequence": "8",
+      "dropped": "0"
+    },
+    "suffix": {
+      "events": [
+        {
+          "mainThread": true,
+          "revision": "1",
+          "seq": "7",
+          "stage": "cleanup-finished",
+          "time": 1789474353.612257
+        },
+        {
+          "mainThread": true,
+          "observation": "2",
+          "revision": "1",
+          "seq": "8",
+          "stage": "observation-start",
+          "time": 1789474353.61228
+        },
+        {
+          "attribute": "AXRole",
+          "axError": 0,
+          "callingPID": 9938,
+          "mainThread": false,
+          "observation": "2",
+          "readPerformed": true,
+          "revision": "1",
+          "role": "AXApplication",
+          "roleTruncated": false,
+          "seq": "9",
+          "stage": "native-verdict",
+          "stringType": "7",
+          "targetPID": 42,
+          "time": 1789474353.6123261,
+          "trustedAfter": true,
+          "trustedBefore": true,
+          "valueType": "7",
+          "verdict": "usable"
+        },
+        {
+          "mainThread": false,
+          "observation": "2",
+          "revision": "1",
+          "seq": "10",
+          "stage": "worker-result",
+          "stopped": false,
+          "time": 1789474353.61233,
+          "verdict": "usable"
+        },
+        {
+          "accepted": true,
+          "currentRevision": "1",
+          "mainThread": false,
+          "observation": "2",
+          "revision": "1",
+          "seq": "11",
+          "stage": "usable-admission",
+          "time": 1789474353.6123362
+        },
+        {
+          "denialDelivered": false,
+          "mainThread": false,
+          "observation": "2",
+          "revision": "1",
+          "seq": "12",
+          "stage": "observation-finished",
+          "time": 1789474353.612338
+        },
+        {
+          "cleaned": true,
+          "cleanupRequested": false,
+          "mainThread": false,
+          "observation": "2",
+          "revision": "1",
+          "seq": "13",
+          "stage": "resume-admitted",
+          "time": 1789474353.613586
+        },
+        {
+          "cleaned": true,
+          "cleanupRequested": false,
+          "enabled": true,
+          "mainThread": false,
+          "observation": "2",
+          "revision": "1",
+          "seq": "14",
+          "stage": "tap-enabled",
+          "time": 1789474353.6135879
+        },
+        {
+          "mainThread": true,
+          "pending": false,
+          "seq": "15",
+          "stage": "worker-stopped",
+          "time": 1789474353.6148639
+        }
+      ],
+      "lastSequence": "15",
+      "dropped": "6"
+    },
+    "result": {
+      "events": 15,
+      "observations": 2,
+      "disagreement": 1,
+      "recoveries": 1,
+      "pendingAtEnd": false,
+      "nativeQualification": false
+    }
+  },
+  "mutations": [
+    {
+      "name": "missing-native",
+      "rejectedFor": "worker result lacks native return"
+    },
+    {
+      "name": "wrong-role",
+      "rejectedFor": "native classification"
+    },
+    {
+      "name": "wrong-type",
+      "rejectedFor": "native classification"
+    },
+    {
+      "name": "wrong-revision",
+      "rejectedFor": "worker revision mismatch"
+    },
+    {
+      "name": "stopped-result",
+      "rejectedFor": "stopped result mislabeled"
+    },
+    {
+      "name": "missing-cleanup",
+      "rejectedFor": "resume before canonical cleanup"
+    },
+    {
+      "name": "missing-resume",
+      "rejectedFor": "tap enable lacks current resume admission"
+    },
+    {
+      "name": "unaccepted-recovery",
+      "rejectedFor": "resume lacks accepted observation"
+    },
+    {
+      "name": "mismatched-recovery",
+      "rejectedFor": "tap enable lacks current resume admission"
+    },
+    {
+      "name": "disabled-tap",
+      "rejectedFor": "tap did not enable"
+    },
+    {
+      "name": "no-disagreement",
+      "rejectedFor": "missing true-trust"
+    },
+    {
+      "name": "no-denial-delivery",
+      "rejectedFor": "denial delivery missing"
+    },
+    {
+      "name": "conflicting-snapshot",
+      "rejectedFor": "conflicting witness record"
+    }
+  ]
+}

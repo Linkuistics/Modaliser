@@ -1,4 +1,4 @@
-# custom-native-permission-denial-delivery-k191
+# custom-native-permission-denial-delivery-k191 — brief
 
 ## Goal
 Materialize the protocol's causal denial-delivery evidence in a separate repaired
@@ -50,3 +50,21 @@ If the causal join cannot be supplied without changing authority or lock
 ordering, record the precise limit and keep native admission closed. Do not
 weaken the join or redesign authority here. k192 consumes that result and k197
 owns final reconciliation; no experiment slot is spent on a build/control failure.
+
+## Decisions (running log)
+
+- The retained candidate spans native read, worker, gate, loss route, source arbitration and eight executable control programs. Separate the independently useful copied-subject/provenance audit from causal instrumentation and its full build. The first child establishes exact retained bytes, dependency/replacement and six-file bootstrap checks with rejecting controls and reruns the copied inert controls. The second child owns the complete new causal path, reader, rejecting schedules, unchanged strict witness, logging limits and full candidate build. No schema-only increment, authority redesign, native allocation or admission is earned by the audit. All original Done when remain at this node.
+
+## Audited baseline handoff
+
+custom-native-permission-subject-audit-k200 preserves the complete baseline and
+checks its copy/replacement/build/bootstrap provenance with executable rejecting
+controls and all eight inherited inert programs. See
+docs/research/custom-permission-row-evidence/repaired/README.md and
+audit-result.json beside it. Both reference binaries match and the six bootstrap
+files agree across both retained before maps. The strict witness remains unchanged.
+
+custom-native-permission-causal-instrument-k201 owns the complete causal stream,
+consuming checker, new candidate build and final instrument-result.json. It must
+leave baseline/ and the k200 receipts immutable. The audit is no native admission
+or instrument completion; every original Done when above remains binding.

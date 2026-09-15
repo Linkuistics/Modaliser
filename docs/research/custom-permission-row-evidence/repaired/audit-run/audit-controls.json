@@ -1,0 +1,14 @@
+{
+  "command": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/repaired/audit-check.mjs"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "started": "2026-09-15T12:12:17.650Z",
+  "finished": "2026-09-15T12:12:17.779Z",
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "{\n  \"scope\": \"synthetic file provenance only\",\n  \"outcomes\": [\n    {\n      \"name\": \"complete-subject\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"changed-copy\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"changed-origin\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"missing-copy\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"extra-copy\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"extra-origin\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"duplicate-copy\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"bootstrap-source-drift\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"dependency-drift\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"extra-build-source\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"binary-mismatch\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"missing-temporary-binary\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"rejected-bootstrap-mismatch\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"compiled-replacement-mismatch\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"unmapped-replacement\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"unexpected-compiled-input\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"bootstrap-replacement\",\n      \"passed\": true\n    },\n    {\n      \"name\": \"missing-bootstrap-everywhere\",\n      \"passed\": true\n    }\n  ],\n  \"nativeQualification\": false\n}\n",
+  "stderr": ""
+}

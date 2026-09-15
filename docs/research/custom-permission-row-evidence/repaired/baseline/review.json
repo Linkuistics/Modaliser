@@ -1,0 +1,37 @@
+{
+  "task": "custom-native-permission-verdict-instrument-k178",
+  "reviewer": "/root/verdict_instrument_review",
+  "scope": "One fresh-context, read-only adversarial review of the five instrumented Swift files, witness oracle and controlled checks. No native cohort.",
+  "authorityConclusion": "No changed authority predicate or occupied-worker lifetime regression identified in the reviewed Swift changes; deterministic counter-controls remain required.",
+  "findings": [
+    {
+      "claim": "A newer loss between resume admission and tap enable could still count as witnessed recovery.",
+      "classification": "actionable evidence-checker defect",
+      "red": "review-red.json: loss-before-enable accepted",
+      "resolution": "Clear the pending resume on every loss and require the enabled row to retain the current loss revision.",
+      "green": "review-check.json: loss-before-enable rejected at the tap-enable boundary",
+      "limit": "The inherited OS-call interleaving itself is not changed. Such an interval cannot count as recovery evidence."
+    },
+    {
+      "claim": "Two absent or null CF type IDs compared equal and could support a forged usable verdict.",
+      "classification": "actionable evidence-checker defect",
+      "red": "review-red.json: missing-type-ids and null-type-ids accepted",
+      "resolution": "Require both type IDs to be present positive decimal strings before checking equality.",
+      "green": "review-check.json: both malformed records rejected as inconsistent native classifications"
+    },
+    {
+      "claim": "A usable admission after worker stop could be accepted when its earlier worker-result said stopped=false.",
+      "classification": "actionable evidence-checker defect",
+      "red": "review-red.json: stop-before-usable-admission accepted",
+      "resolution": "Check the current worker-stop state at usable admission as well as at worker return.",
+      "green": "review-check.json: stop-before-usable-admission rejected",
+      "limit": "The separate stop-before-admission mutation was already rejected at the next observation and was not an additional defect."
+    }
+  ],
+  "limits": [
+    "observation-start reserves a request before its queue executes. There is no correlated native-enter record, so an unfinished request does not distinguish queued work from an entered AX call.",
+    "Native return and recovery evidence can be correlated after return; controlled OS boundaries cannot qualify AXRole on macOS.",
+    "Only one capture/worker lifetime and a complete retained event interval are supported by this oracle."
+  ],
+  "disposition": "All three actionable findings have reproducing controls and fixes; no native qualification or production adoption."
+}

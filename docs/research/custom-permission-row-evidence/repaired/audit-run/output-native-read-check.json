@@ -1,0 +1,230 @@
+{
+  "scope": "controlled native boundaries only",
+  "cases": [
+    {
+      "calls": 1,
+      "case": "usable",
+      "events": [
+        {
+          "attribute": "AXRole",
+          "axError": 0,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": true,
+          "revision": "0",
+          "role": "AXApplication",
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 42,
+          "trustedAfter": true,
+          "trustedBefore": true,
+          "valueType": "7",
+          "verdict": "usable"
+        }
+      ],
+      "verdict": "usable"
+    },
+    {
+      "calls": 1,
+      "case": "api-disabled",
+      "events": [
+        {
+          "attribute": "AXRole",
+          "axError": -25211,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": true,
+          "revision": "0",
+          "role": null,
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 42,
+          "trustedAfter": true,
+          "trustedBefore": true,
+          "valueType": null,
+          "verdict": "denied"
+        }
+      ],
+      "verdict": "denied"
+    },
+    {
+      "calls": 0,
+      "case": "false-before",
+      "events": [
+        {
+          "attribute": null,
+          "axError": null,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": false,
+          "revision": "0",
+          "role": null,
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 42,
+          "trustedAfter": null,
+          "trustedBefore": false,
+          "valueType": null,
+          "verdict": "denied"
+        }
+      ],
+      "verdict": "denied"
+    },
+    {
+      "calls": 1,
+      "case": "false-after",
+      "events": [
+        {
+          "attribute": "AXRole",
+          "axError": 0,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": true,
+          "revision": "0",
+          "role": "AXApplication",
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 42,
+          "trustedAfter": false,
+          "trustedBefore": true,
+          "valueType": "7",
+          "verdict": "denied"
+        }
+      ],
+      "verdict": "denied"
+    },
+    {
+      "calls": 1,
+      "case": "wrong-role",
+      "events": [
+        {
+          "attribute": "AXRole",
+          "axError": 0,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": true,
+          "revision": "0",
+          "role": "AXWindow",
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 42,
+          "trustedAfter": true,
+          "trustedBefore": true,
+          "valueType": "7",
+          "verdict": "unknown"
+        }
+      ],
+      "verdict": "unknown"
+    },
+    {
+      "calls": 1,
+      "case": "nil-role",
+      "events": [
+        {
+          "attribute": "AXRole",
+          "axError": 0,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": true,
+          "revision": "0",
+          "role": null,
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 42,
+          "trustedAfter": true,
+          "trustedBefore": true,
+          "valueType": null,
+          "verdict": "unknown"
+        }
+      ],
+      "verdict": "unknown"
+    },
+    {
+      "calls": 1,
+      "case": "unknown-error",
+      "events": [
+        {
+          "attribute": "AXRole",
+          "axError": -25204,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": true,
+          "revision": "0",
+          "role": null,
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 42,
+          "trustedAfter": true,
+          "trustedBefore": true,
+          "valueType": null,
+          "verdict": "unknown"
+        }
+      ],
+      "verdict": "unknown"
+    },
+    {
+      "calls": 0,
+      "case": "self",
+      "events": [
+        {
+          "attribute": null,
+          "axError": null,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": false,
+          "revision": "0",
+          "role": null,
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 9586,
+          "trustedAfter": null,
+          "trustedBefore": true,
+          "valueType": null,
+          "verdict": "unknown"
+        }
+      ],
+      "verdict": "unknown"
+    },
+    {
+      "calls": 0,
+      "case": "missing",
+      "events": [
+        {
+          "attribute": null,
+          "axError": null,
+          "callingPID": 9586,
+          "mainThread": false,
+          "observation": "0",
+          "readPerformed": false,
+          "revision": "0",
+          "role": null,
+          "roleTruncated": false,
+          "stage": "native-permission-observed",
+          "stringType": "7",
+          "targetPID": 0,
+          "trustedAfter": null,
+          "trustedBefore": true,
+          "valueType": null,
+          "verdict": "unknown"
+        }
+      ],
+      "verdict": "unknown"
+    }
+  ]
+}

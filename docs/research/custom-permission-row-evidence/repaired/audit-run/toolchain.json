@@ -1,0 +1,70 @@
+[
+  {
+    "command": "swift",
+    "args": [
+      "--version"
+    ],
+    "cwd": "/Users/antony/Development/Modaliser",
+    "started": "2026-09-15T12:12:17.095Z",
+    "finished": "2026-09-15T12:12:17.612Z",
+    "status": 0,
+    "signal": null,
+    "error": null,
+    "stdout": "Apple Swift version 6.3.2 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0\n",
+    "stderr": "swift-driver version: 1.148.6 "
+  },
+  {
+    "command": "node",
+    "args": [
+      "--version"
+    ],
+    "cwd": "/Users/antony/Development/Modaliser",
+    "started": "2026-09-15T12:12:17.613Z",
+    "finished": "2026-09-15T12:12:17.629Z",
+    "status": 0,
+    "signal": null,
+    "error": null,
+    "stdout": "v26.8.2\n",
+    "stderr": ""
+  },
+  {
+    "command": "xcrun",
+    "args": [
+      "--show-sdk-path"
+    ],
+    "cwd": "/Users/antony/Development/Modaliser",
+    "started": "2026-09-15T12:12:17.629Z",
+    "finished": "2026-09-15T12:12:17.638Z",
+    "status": 0,
+    "signal": null,
+    "error": null,
+    "stdout": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk\n",
+    "stderr": ""
+  },
+  {
+    "command": "sw_vers",
+    "args": [],
+    "cwd": "/Users/antony/Development/Modaliser",
+    "started": "2026-09-15T12:12:17.638Z",
+    "finished": "2026-09-15T12:12:17.648Z",
+    "status": 0,
+    "signal": null,
+    "error": null,
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83\n",
+    "stderr": ""
+  },
+  {
+    "command": "uname",
+    "args": [
+      "-m"
+    ],
+    "cwd": "/Users/antony/Development/Modaliser",
+    "started": "2026-09-15T12:12:17.648Z",
+    "finished": "2026-09-15T12:12:17.650Z",
+    "status": 0,
+    "signal": null,
+    "error": null,
+    "stdout": "arm64\n",
+    "stderr": ""
+  }
+]
