@@ -1,0 +1,44 @@
+{
+  "developerDirectory": "/Library/Developer/CommandLineTools",
+  "results": [
+    {
+      "command": [
+        "sw_vers"
+      ],
+      "status": 0,
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "xcrun",
+        "--find",
+        "swiftc"
+      ],
+      "status": 0,
+      "stdout": "/Library/Developer/CommandLineTools/usr/bin/swiftc\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "swift",
+        "--version"
+      ],
+      "status": 0,
+      "stdout": "Apple Swift version 6.3.2 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0\n",
+      "stderr": "swift-driver version: 1.148.6 "
+    },
+    {
+      "command": [
+        "xcrun",
+        "swift-format",
+        "--version"
+      ],
+      "status": 0,
+      "stdout": "6.3.0\n",
+      "stderr": ""
+    }
+  ],
+  "language": "Repository SwiftPM tools version 5.9; inherited GCD blocking-worker seam retained for this experiment",
+  "formatting": ".swift-format applies to new worker/probe and changed gate/check Swift files"
+}

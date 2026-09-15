@@ -371,15 +371,25 @@ also checks the original event's keyboard ticket at its final admission boundary
 Already admitted synchronous effects cannot be canceled atomically with the OS.
 
 These ownership and ordering schedules pass deterministic checks, including
-broken counter-controls, and the temporary candidate compiles. The trial remote
-AXRole probe, actual capture suspension/recovery and authority/input/image retry
-remain unqualified. Unknown AX errors and self/missing targets cannot qualify
-capture recovery. k173 delivers this coordination slice; k174 retains every
-original k172/k169 native acceptance condition, including common-mode notice
-expiry and complete same-process input and painted-image retry. k172/k169 remain
-live. k170 owns the subsequent independent selected/native/parked return cases
-and full retention reconciliation. No production adoption follows from these
-deterministic checks or the build.
+broken counter-controls, and the temporary candidate compiles. The
+[k175 runtime cohort](../research/custom-native-permission-runtime-cohort.md)
+also passes its measured false-trust input, four source-authority cases,
+common-mode notice expiry and a final painted-image retry in unchanged
+Modaliser/Code processes. Full qualification still fails: the new guest never
+exercised true-trust/apiDisabled, and the worker's false-trust branch skips
+AXRole. Its role value and observation revision are not exposed by the runtime
+record. The trial native observation/recovery mechanism remains unqualified for
+the demonstrated disagreement; unknown errors and self/missing targets cannot
+qualify recovery. The final painted retry also does not establish reliable
+first-attempt painting; earlier blank/invalid attempts remain recorded.
+
+k174 retains every original k172/k169 acceptance condition. k176 owns the native
+verdict witness; k177 owns exact callback receipt binding, all-row authority,
+queued work during menu tracking, complete runtime checks of the four k171
+corrections and the final same-process acceptance rollup. k172/k169 remain live.
+k170 owns the subsequent independent selected/native/parked return cases and
+full retention reconciliation. These bounded results do not authorize production
+adoption.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold
@@ -733,9 +743,11 @@ stale-input cancellation, no automatic restart, a fresh painted-image keyboard
 retry after restoration, no-origin notice departure/expiry and actual-return
 ownership. An accepted transition loss does not complete those other checks.
 The retained input acceptance experiment passes those input, notice, retry and
-normal-return checks for its measured permission observations. The true-trust /
-disabled-AX disagreement must also be handled and qualified. Permission-first
-source cancellation and independently held-return qualification remain required
+normal-return checks for its measured permission observations. The later k175
+cohort additionally observes permission-first source cancellation, held source
+return and common-mode expiry with false trust, while its strict native-witness
+assertion fails. The true-trust/disabled-AX disagreement, complete source-authority
+coverage and independently held selected-operation returns remain required
 before adoption.
 
 Preserve Integrated Browser's passing page-reading controls, notebook row

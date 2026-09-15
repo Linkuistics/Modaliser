@@ -1,0 +1,19 @@
+{
+  "setup": [
+    "The initially uploaded /tmp/k160-permission-stimulus was an older incompatible helper. Its argument failure and hash mismatch were detected before measurement; the retained k169 helper was uploaded and made executable.",
+    "The newly signed Modaliser Accessibility row was removed and re-added during setup. Screen Recording setup used Quit & Reopen before the unchanged-process interval. The measured Modaliser PID is 956, not the earlier setup processes.",
+    "One semantic Open Settings press returned HTTP 400. Visible guest controls were used afterward. No host GUI was touched.",
+    "The first setup F6 screenshot had no visible panel; the later setup retry showed the editor panel. A screen ocr invocation was rejected as an unknown subcommand; it supplied no observation."
+  ],
+  "measuredImageAttempts": [
+    {"name": "final-image", "result": "Invalid final acceptance attempt", "overlay": "No visible panel in the retained overlay screenshot", "beforeScroll": 812, "afterScroll": 1253, "failure": "discriminating scroll starts at top"},
+    {"name": "final-image-retry", "result": "Invalid initial scroll fixture", "overlay": "Painted panel visible", "beforeScroll": 1253, "afterScroll": 1694, "failure": "discriminating scroll starts at top"},
+    {"name": "final-painted-image", "result": "Accepted bounded image retry", "overlay": "Painted panel visible and separately inspected", "beforeScroll": 0, "afterScroll": 441}
+  ],
+  "fixtureActions": [
+    "Home did not reset the focused image's scroll position. The rejected cmd+up key spelling posted no key. The supported up --modifiers cmd input reset scroll to zero, confirmed by a fresh passive runtime capture before the final retry.",
+    "All three attempts used fresh F8/terminal-marker/Down, F6 listing, h selection and Space. No image-body click, extra grant, app restart, or runtime source change repaired the measured interval. The blank first panel remains a limitation, not evidence of reliable first-open painting."
+  ],
+  "qualification": "Every measured denied sample had false trust. The worker's false-trust branch skips AXRole. Thus this cohort does not qualify AXRole as a discriminator for true-trust/apiDisabled; its mandatory native-witness assertion fails. Role value and gate revision are also absent from the candidate's runtime diagnostic records.",
+  "analysis": "custom-native-permission-runtime-check.mjs was authored after the interval, outside the frozen input directory. It reports bounded observations and retains the frozen oracle's required failure; it is not a replacement passing full-qualification oracle. Exact large JSON bytes are losslessly archived, with ignored working copies restored for the original readers."
+}

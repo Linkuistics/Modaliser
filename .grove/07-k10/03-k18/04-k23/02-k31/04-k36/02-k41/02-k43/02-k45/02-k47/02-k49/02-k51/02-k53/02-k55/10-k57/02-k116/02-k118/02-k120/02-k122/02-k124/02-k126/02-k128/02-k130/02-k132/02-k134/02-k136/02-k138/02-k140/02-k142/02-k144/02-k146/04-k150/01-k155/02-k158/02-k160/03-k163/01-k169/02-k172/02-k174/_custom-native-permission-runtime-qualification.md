@@ -1,4 +1,4 @@
-# custom-native-permission-runtime-qualification-k174
+# custom-native-permission-runtime-qualification-k174 — brief
 
 ## Goal
 
@@ -61,3 +61,31 @@ coordinates. k173 stops its clone; no guest is handed forward.
 The two in-session findings have executable counter-controls. Neither those
 checks nor compilation settles native AX observation, capture delivery,
 common-mode behavior or final image retry. Those are this leaf's work.
+
+## Decisions (running log)
+
+- The native cohort and one instrument review exposed a distinct observation
+  gap: every actual denial in k175 had false trust, so the native worker skipped
+  AXRole and the required true-trust witness failed. Role/revision recovery
+  evidence and several authority challenges also remain missing. The work is
+  larger than one focused session; retain the original Done when unchanged.
+- Decompose into k175's bounded runtime evidence, k176's native verdict witness,
+  then k177's complete source-authority/correction acceptance and ancestor rollup.
+  These are concrete missing seams, not permission to repeat a passing cohort
+  until it is mistaken for the absent condition. Only k175 is completed here.
+- See docs/research/custom-native-permission-runtime-cohort.md. The measured
+  native source is unchanged from k173. The final image retry passes in unchanged
+  Modaliser/Code processes; earlier blank/invalid trials stay recorded. All host
+  and guest input identities match and the owned guest is stopped. Full native
+  qualification remains false; k174, k172 and k169 remain live through k176/k177.
+
+- Adopt the mandated design and existing runtime seams. Tier 2 graph verification
+  is available for Users-antony-Development-Modaliser at full generation
+  2026-09-15T02:48:49Z. Checked current contracts have matching metadata; graph
+  discovery is narrowed to exact source files because the broad research scope
+  also indexes dependency-manifest keys. Preserve all predecessor evidence.
+- Own and explicitly pin a fresh TestAnyware guest `custom-permission-k174`.
+  Establish setup permissions before any unchanged-process interval. The
+  candidate's remote AXRole probe remains an experiment to qualify, and the
+  old false-trust oracle and fixed menu coordinates require correction before
+  freezing a runtime instrument. No requirements re-interview or host GUI action.

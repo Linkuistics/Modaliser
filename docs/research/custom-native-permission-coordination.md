@@ -6,8 +6,13 @@
 ordering checks. Its native permission behavior remains unqualified.** This is
 the independently checked design slice `custom-native-permission-coordination-k173`.
 The original k172 task was decomposed after its single review exposed two
-additional concurrency defects. k174 retains all original k172/k169 runtime
-acceptance; neither parent is complete.
+additional concurrency defects. The later
+[k175 runtime cohort](custom-native-permission-runtime-cohort.md) measures this
+candidate under false-trust denial, including source ownership, ordinary input,
+menu notice expiry and a final painted image retry. Its required true-trust /
+apiDisabled witness is absent, so full native qualification still fails. k174
+retains all original k172/k169 runtime acceptance through k176/k177; neither
+parent is complete.
 
 The [k171 observation](custom-native-permission-observations.md) remains the
 native counterexample: fresh trust reads can both be true while actual AX access
@@ -184,6 +189,11 @@ into other source copies and a missing Procedure callback edge were resolved
 against exact source; no graph completeness claim is made.
 
 ## Remaining native acceptance
+
+The subsequent k175 result is bounded by false-trust observations and instrument
+gaps; see its report above for current evidence and exclusions. k176 must supply
+the native verdict witness, and k177 must close the remaining authority/runtime
+conditions and original rollup. The obligations below remain k174's charter.
 
 k174 must qualify or revise the trial probe on a fresh owned guest, preserving
 the inherited actual-denial failing ready control before accepting repair. Its

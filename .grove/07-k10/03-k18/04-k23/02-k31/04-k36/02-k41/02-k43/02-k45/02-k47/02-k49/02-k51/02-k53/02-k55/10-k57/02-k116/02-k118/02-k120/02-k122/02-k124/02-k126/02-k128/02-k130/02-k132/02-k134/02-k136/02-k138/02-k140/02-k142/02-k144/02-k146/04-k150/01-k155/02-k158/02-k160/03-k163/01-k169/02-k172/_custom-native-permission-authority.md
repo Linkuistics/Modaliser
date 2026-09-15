@@ -44,3 +44,18 @@ k172/k169 runtime authority, actual-denial, held-return, common-mode, settled
 input and painted-image retry acceptance. AXRole remains a trial observation.
 Neither k172 nor k169 closes; k170's independent drain/full-rollup work and all
 production/product-limit owners remain live.
+
+## Runtime evidence and remaining seams
+
+custom-native-permission-runtime-cohort-k175 now records a frozen false-trust
+cohort on the unchanged k173 candidate: settled input and empty transition gaps,
+four bounded source-authority cases, common-mode notice expiry and final painted
+image retry in Modaliser PID 956 / Code PID 736 with unchanged start identities.
+All 2,612 host and 3,264 guest inputs match, and the owned guest is stopped.
+See docs/research/custom-native-permission-runtime-cohort.md.
+
+The strict true-trust/apiDisabled witness fails because that condition was not
+observed. Role/revision recovery evidence and authority/correction coverage gaps
+remain. k174 has decomposed: k176 owns the native verdict witness, then k177
+completes every original requirement and the justified k174/k172/k169 rollup.
+No parent closes on the bounded k175 result. k170 and all outer owners remain.

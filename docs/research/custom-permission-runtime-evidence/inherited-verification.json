@@ -1,0 +1,18 @@
+{
+  "scope": "Reverification of the retained k171 actual-runtime control; no new guest baseline is claimed.",
+  "inheritedInputs": 2600,
+  "baseline": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/baseline-check.mjs",
+    "sha256": "71d38c6f220282a3508bc134307d2afe7a90cc9f157643a1e150f847bd486293",
+    "status": 1,
+    "stdout": "",
+    "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: actual permission denial must revoke source readiness\n\ntrue !== false\n\n    at file:///Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/baseline-check.mjs:10:8\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: true,\n  expected: false,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v26.8.2\n"
+  },
+  "observation": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/observation-check.mjs",
+    "sha256": "75c6417a17d0682d9d8607b272339e4323ba10fb1d55e9ae02187d9ba8d0f7b4",
+    "status": 0,
+    "stdout": "{\"pid\":1476,\"codePID\":763,\"observations\":[{\"sample\":\"final-observation-denied-before\",\"pid\":1476,\"trusted\":true,\"axError\":-25211,\"ready\":false,\"bindingWanted\":true,\"started\":1789437016.645653,\"ended\":1789437016.645998},{\"sample\":\"final-observation-denied-after\",\"pid\":1476,\"trusted\":true,\"axError\":-25211,\"ready\":false,\"bindingWanted\":true,\"started\":1789437020.89854,\"ended\":1789437020.898828},{\"sample\":\"final-observation-stale-ready\",\"pid\":1476,\"trusted\":true,\"axError\":-25211,\"ready\":true,\"bindingWanted\":true,\"started\":1789437021.900217,\"ended\":1789437021.900522},{\"sample\":\"final-observation-restored-before\",\"pid\":1476,\"trusted\":true,\"axError\":0,\"ready\":true,\"bindingWanted\":true,\"started\":1789437023.645962,\"ended\":1789437023.647721},{\"sample\":\"final-observation-restored-after\",\"pid\":1476,\"trusted\":true,\"axError\":0,\"ready\":true,\"bindingWanted\":true,\"started\":1789437027.896741,\"ended\":1789437027.897069}],\"deniedTerminalBytes\":\"\",\"deniedTapCallbacks\":8,\"restoredTerminalBytes\":\"q\\u001b[Bx\\u001b[A\",\"stalePublications\":1,\"cancellation\":\"actual application departure after restoration; no permission-first cancellation claim\",\"rejectedMutations\":[\"stale trust sample\",\"AX read did not fail\",\"publication not held\",\"publication did not grant\",\"missing native key\",\"restored input missing\"]}\n",
+    "stderr": ""
+  }
+}

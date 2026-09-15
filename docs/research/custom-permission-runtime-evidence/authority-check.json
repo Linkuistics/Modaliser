@@ -1,0 +1,22 @@
+{
+  "pid": 956,
+  "codePID": 736,
+  "cases": [
+    "ready",
+    "read",
+    "publication",
+    "tracking"
+  ],
+  "sameProcess": true,
+  "rejectedMutations": [
+    "stale ready",
+    "denial without AX failure",
+    "pending survives repeated loss",
+    "premature subscriptions",
+    "fabricated OS return",
+    "read after cancel",
+    "stale publication",
+    "default-mode notice"
+  ],
+  "scope": "Existing four-case checker; all-token and queued-work-in-tracking coverage remain open."
+}

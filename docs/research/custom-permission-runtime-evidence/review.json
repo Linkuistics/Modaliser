@@ -1,0 +1,23 @@
+{
+  "scope": "One fresh-context adversarial review of the proposed off-tap observation/capture coordination; no runtime acceptance review",
+  "allowance": "One reviewer used. No second reviewer was requested.",
+  "findings": [
+    {
+      "id": "cleanup-before-callback-return",
+      "finding": "Immediate cleanup on the observing worker can finish before an already executing tap callback creates its old arm or optimistic buffer.",
+      "disposition": "Loss synchronously invalidates the keyboard gate and requests cleanup. Only the tap servicing thread consumes that request, after its preceding callback returns. Canonical Scheme cleanup must acknowledge completion before recovery.",
+      "evidence": "tap-cleanup-check.json",
+      "counterControl": "Moving cleanup back onto the observation path fails both late-arm and late-buffer schedules.",
+      "limit": "The executable schedules use exact tap/hotkey methods and the complete registry, with inert OS and Scheme seams. Native timing is not qualified."
+    },
+    {
+      "id": "armed-escape-post",
+      "finding": "The armed double-tap branch unlocks and posts synthetic Escape without carrying the event's original permission generation to the final native posting boundary.",
+      "disposition": "Capture passes its original permission ticket through dispatch. The default Escape poster checks that ticket immediately before each post.",
+      "evidence": ["tap-cleanup-check.json", "escape-check.json"],
+      "counterControl": "Removing the final post check fails loss-after-unlock, restored-old-ticket, construction and between-posts schedules.",
+      "limit": "An already admitted synchronous post is not canceled. The checks do not claim atomicity with the operating system."
+    }
+  ],
+  "runtimeDisposition": "AXRole, native denial/recovery, settled input, common-mode notice expiry and painted image retry remain unqualified and assigned to k174. No production adoption."
+}

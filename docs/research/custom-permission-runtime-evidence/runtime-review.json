@@ -1,0 +1,16 @@
+{
+  "reviewer": "/root/runtime_oracle_review",
+  "scope": "Read-only authority/cohort drivers and offline evidence checks; one in-session review for k174.",
+  "findings": [
+    {"id": 1, "finding": "Replay in gaps between input phases passes", "disposition": "actionable", "response": "Added exact zero-input terminal/DOM checks across both transition gaps."},
+    {"id": 2, "finding": "Recovery is not linked to a current usable native verdict", "disposition": "actionable", "response": "Require a preceding fresh successful remote probe, but role value and observation revision remain unrecorded by the unchanged k173 candidate; do not claim this gap closed."},
+    {"id": 3, "finding": "Exact queued publication execution is not required", "disposition": "actionable", "response": "Unresolved. Examine authoritative release semantics and bind execution to the held callback before qualification."},
+    {"id": 4, "finding": "Temporary subscription removal/reinstallation can pass", "disposition": "actionable", "response": "Require every watch-stopped event to follow actual worker return."},
+    {"id": 5, "finding": "Code process may change across authority cases", "disposition": "actionable", "response": "Use one Code PID across the authority cohort, together with frozen process start identities."},
+    {"id": 6, "finding": "Permission diagnostic rows falsely count as keyboard traffic", "disposition": "actionable", "response": "Keep full sequence completeness, then filter rows with keyCode for traffic assertions."},
+    {"id": 7, "finding": "Shared helper cannot express stale-true denial; cohort need not exercise it", "disposition": "actionable", "response": "Separate expected trust/native/source values. Require a true/true/apiDisabled worker observation in the cohort. No consumers call the shared helper in this directory."},
+    {"id": 8, "finding": "Only one listed token is challenged after loss", "disposition": "actionable", "response": "Unresolved qualification coverage; challenge every saved/refused row."},
+    {"id": 9, "finding": "Idle menu tracking does not challenge nested-loop source acquisition", "disposition": "actionable", "response": "Unresolved qualification coverage; add queued acquisition/command evidence without moving its servicing into common modes."}
+  ],
+  "limitations": "Items 1–7 were reproduced by the reviewer with in-memory synthetic evidence. Root changes have not been accepted as runtime qualification. Final painted image retry was outside the review scope. The separate review.json is inherited k173 evidence."
+}
