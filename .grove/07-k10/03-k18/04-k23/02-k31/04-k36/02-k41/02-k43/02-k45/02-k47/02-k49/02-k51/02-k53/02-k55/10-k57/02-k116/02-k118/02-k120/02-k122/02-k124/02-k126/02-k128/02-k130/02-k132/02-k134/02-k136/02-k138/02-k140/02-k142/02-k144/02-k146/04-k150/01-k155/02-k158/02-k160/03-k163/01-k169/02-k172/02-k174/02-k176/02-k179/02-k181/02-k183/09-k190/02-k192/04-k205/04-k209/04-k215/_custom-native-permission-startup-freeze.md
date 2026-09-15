@@ -4,6 +4,18 @@
 Deliver the executable transitive-freeze and startup-recipe checker from k192
 items 4/5, consuming preceding helper and recorder artifacts.
 
+## Environment evidence ordering
+
+Read docs/research/custom-native-permission-environment-boundaries.md. The original
+k183 charter and protocol distinguish complete prepared source/build/control and
+resource evidence before allocation from actual deployed/booted guest checks
+before driver admission. Implement both consuming stages offline; produce guest
+observations only during the already bounded setup after preparation admission.
+No guest may discover missing pre-allocation resource closure. Preserve every
+identity, metadata, signature, boot-cohort and full-dependency criterion, the
+original slot/start caps and all refusal behavior. This clarifies phase wording
+in descendants; it neither closes environment work nor grants native admission.
+
 ## Done when
 Freeze exact enumerable host/build/dependency/toolchain and guest bundle/Code/
 companion/fixture/profile/helper/monitor/runtime-sys inputs with predeclared output
