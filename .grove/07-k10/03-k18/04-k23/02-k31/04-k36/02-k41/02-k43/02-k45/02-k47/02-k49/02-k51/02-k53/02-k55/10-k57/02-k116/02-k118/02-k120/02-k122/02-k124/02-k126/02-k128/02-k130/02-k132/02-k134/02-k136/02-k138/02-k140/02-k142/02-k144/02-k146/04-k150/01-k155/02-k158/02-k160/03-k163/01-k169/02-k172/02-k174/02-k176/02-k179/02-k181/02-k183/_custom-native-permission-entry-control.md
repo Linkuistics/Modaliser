@@ -116,9 +116,16 @@ and rebuild a new subject if necessary without replacing predecessor receipts.
 - custom-native-permission-entry-history-k185 owns the completed bounded history
   discriminator, its inconclusive comparison and retained evidence.
 - custom-native-permission-row-entry-k186 owns the approved next experiment
-  design and carries ALL unresolved original Done when above into its protocol.
-  The current node and original ancestors retain the unresolved qualification;
-  no final candidate passes to k177 yet.
+  design in docs/specs/native-permission-row-entry.md and carries ALL unresolved
+  original Done when above into that protocol. Background row replacement is
+  unproved; no new guest or native measurement is delivered by the design.
+- custom-native-permission-row-entry-k187 owns a fresh review of that protocol,
+  before custom-native-permission-row-execution-k188 plans its materialization
+  and finite execution. Any review integration precedes that planning leaf.
+  The experiment's one feasibility, two primary and at most one conditional
+  repaired guest allowance is global across successors; failures consume slots.
+  The current node and original ancestors retain unresolved qualification;
+  no final candidate passes to k177 yet, and the k185 budget remains exhausted.
 
 ## Approved history comparison
 
