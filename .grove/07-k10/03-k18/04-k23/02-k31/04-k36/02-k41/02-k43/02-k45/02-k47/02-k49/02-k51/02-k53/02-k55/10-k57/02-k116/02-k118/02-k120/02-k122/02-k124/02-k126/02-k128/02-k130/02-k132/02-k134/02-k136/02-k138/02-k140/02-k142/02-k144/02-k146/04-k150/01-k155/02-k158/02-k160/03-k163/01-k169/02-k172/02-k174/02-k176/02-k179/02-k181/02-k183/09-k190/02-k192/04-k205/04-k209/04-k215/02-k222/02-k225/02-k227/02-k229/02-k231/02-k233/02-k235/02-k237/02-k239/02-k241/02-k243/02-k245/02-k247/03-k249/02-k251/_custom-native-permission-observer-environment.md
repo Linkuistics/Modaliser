@@ -1,4 +1,4 @@
-# custom-native-permission-observer-environment-k251
+# custom-native-permission-observer-environment-k251 — brief
 
 ## Goal
 Deliver the complete preparation/readiness environment consumer using k250's
@@ -40,3 +40,37 @@ separately from completed and exit status. update.mode is absent from the static
 profile, not disabled. runtime.mjs is a fixture script, not runtime-sys evidence.
 Predecessor false flags establish no native infeasibility. Preserve all original
 conditions; no environment ancestor is closed by a prepared resource.
+
+## Decisions (running log)
+
+- The exact k250 observer replay passes all 20 named cases, including unchanged
+  k218/k213/k220 replays. Its unit control passes. The exact k246 replay is
+  running. Tier 2 generation 2026-09-15T19:25:35Z reports matching metadata and
+  no recorded gaps for the four prepared-resource consumers; graph discovery
+  returns no symbols, so their actual source is the evidence.
+- Compose the four existing prepared resources through their real consumers,
+  preserving each original external anchor and consuming time. Freeze the
+  composition's own request and implementation, check every resource on both
+  sides, and retain a completed external composition anchor. Do not copy or
+  mutate original payloads or treat resource consistency as environment closure.
+- Full guest runtime/boot-cohort resolution and both environment stages exceed
+  one focused session. Decompose at the executable prepared-resource composition;
+  the successor retains EVERY original condition. Exercise real owned observer
+  mutations through the composed consumer and strict membership/time refusals.
+  The existing approved environment contract supplies the design; no new
+  application behavior, guest, slot or native admission is introduced.
+
+## Prepared composition handoff
+
+k252 delivers the executable composition in tools/prepared-composition/COMPOSITION.md
+and retained tools/composed-k252, beneath docs/research/custom-permission-row-evidence.
+All 17 actual composition controls pass, with exact k250 and k246 replays and
+their unchanged predecessors. Both original and independent observer compositions
+pass again after mutation restoration; the retained input/output/anchor checks pass.
+
+k253 retains EVERY Done when condition above. The composition joins four actual
+prepared resources and preserves their original anchors/times; it is neither full
+source/build/runtime closure nor guest readiness evidence. It does not resolve
+guest Node/loader/system commands, boot cohort, trust, runtime-sys or deployment.
+No ancestor closes and no setup/start/slot allowance is spent. k223 retains startup
+wiring; k193/k197 still require the complete evidence boundary.
