@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "pairs": [
+    {
+      "name": "rejected-retained-deployment",
+      "compiled": {
+        "path": "/tmp/modaliser-k169-candidate/Modaliser",
+        "sha256": "a813743c621a8485b1151e4e9836b117c019810a554100c5c40cf51b08adb615"
+      },
+      "deployed": {
+        "path": "/tmp/k169-deployed-Modaliser",
+        "sha256": "b1c5838a28e98205d9f0be905316a50b5c6636395b91c6b323f965c6ebe65e15"
+      }
+    },
+    {
+      "name": "repaired-retained-deployment",
+      "compiled": {
+        "path": "/tmp/modaliser-k178-candidate/Modaliser",
+        "sha256": "02de70cc65c0b4c3bbd702b99cafd1030adb7de6f659c2eb62bdf3e8cc620754"
+      },
+      "deployed": {
+        "path": "/tmp/k181-deployed-Modaliser",
+        "sha256": "4b2eef79d648793a17d414a25e53f6a4e5bcc654acb14cc07ebfcf51f6a9afd8"
+      }
+    },
+    {
+      "name": "instrument-self-check-not-deployed",
+      "compiled": {
+        "path": "/tmp/modaliser-k201-candidate-9wkVU9/Modaliser",
+        "sha256": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba"
+      },
+      "deployed": {
+        "path": "/tmp/modaliser-k201-candidate-9wkVU9/Modaliser",
+        "sha256": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba"
+      }
+    }
+  ]
+}

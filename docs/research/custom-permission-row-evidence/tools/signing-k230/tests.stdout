@@ -1,0 +1,286 @@
+TAP version 13
+# Subtest: only the trailing signature and its two size fields may differ
+ok 1 - only the trailing signature and its two size fields may differ
+  ---
+  duration_ms: 1.376583
+  type: 'test'
+  ...
+# Subtest: every prefix byte outside the two fields is compared
+ok 2 - every prefix byte outside the two fields is compared
+  ---
+  duration_ms: 7.639084
+  type: 'test'
+  ...
+# Subtest: short header refuses even when identical
+ok 3 - short header refuses even when identical
+  ---
+  duration_ms: 0.09825
+  type: 'test'
+  ...
+# Subtest: fat executable refuses even when identical
+ok 4 - fat executable refuses even when identical
+  ---
+  duration_ms: 0.077875
+  type: 'test'
+  ...
+# Subtest: wrong architecture refuses even when identical
+ok 5 - wrong architecture refuses even when identical
+  ---
+  duration_ms: 0.080041
+  type: 'test'
+  ...
+# Subtest: non executable refuses even when identical
+ok 6 - non executable refuses even when identical
+  ---
+  duration_ms: 0.059959
+  type: 'test'
+  ...
+# Subtest: load table extends past EOF refuses even when identical
+ok 7 - load table extends past EOF refuses even when identical
+  ---
+  duration_ms: 0.052917
+  type: 'test'
+  ...
+# Subtest: load table count mismatch refuses even when identical
+ok 8 - load table count mismatch refuses even when identical
+  ---
+  duration_ms: 0.054167
+  type: 'test'
+  ...
+# Subtest: zero command size refuses even when identical
+ok 9 - zero command size refuses even when identical
+  ---
+  duration_ms: 0.057208
+  type: 'test'
+  ...
+# Subtest: unaligned command size refuses even when identical
+ok 10 - unaligned command size refuses even when identical
+  ---
+  duration_ms: 0.094375
+  type: 'test'
+  ...
+# Subtest: short segment command refuses even when identical
+ok 11 - short segment command refuses even when identical
+  ---
+  duration_ms: 0.0605
+  type: 'test'
+  ...
+# Subtest: section count exceeds segment command refuses even when identical
+ok 12 - section count exceeds segment command refuses even when identical
+  ---
+  duration_ms: 0.04725
+  type: 'test'
+  ...
+# Subtest: missing signature refuses even when identical
+ok 13 - missing signature refuses even when identical
+  ---
+  duration_ms: 0.052
+  type: 'test'
+  ...
+# Subtest: signature command has extra bytes refuses even when identical
+ok 14 - signature command has extra bytes refuses even when identical
+  ---
+  duration_ms: 0.045666
+  type: 'test'
+  ...
+# Subtest: duplicate linkedit refuses even when identical
+ok 15 - duplicate linkedit refuses even when identical
+  ---
+  duration_ms: 0.058584
+  type: 'test'
+  ...
+# Subtest: missing linkedit refuses even when identical
+ok 16 - missing linkedit refuses even when identical
+  ---
+  duration_ms: 0.05275
+  type: 'test'
+  ...
+# Subtest: embedded zero in linkedit name refuses even when identical
+ok 17 - embedded zero in linkedit name refuses even when identical
+  ---
+  duration_ms: 0.041667
+  type: 'test'
+  ...
+# Subtest: signature not a tail refuses even when identical
+ok 18 - signature not a tail refuses even when identical
+  ---
+  duration_ms: 0.052166
+  type: 'test'
+  ...
+# Subtest: empty signature refuses even when identical
+ok 19 - empty signature refuses even when identical
+  ---
+  duration_ms: 0.039333
+  type: 'test'
+  ...
+# Subtest: linkedit does not reach EOF refuses even when identical
+ok 20 - linkedit does not reach EOF refuses even when identical
+  ---
+  duration_ms: 0.038083
+  type: 'test'
+  ...
+# Subtest: linkedit offset loses integer precision refuses even when identical
+ok 21 - linkedit offset loses integer precision refuses even when identical
+  ---
+  duration_ms: 0.034709
+  type: 'test'
+  ...
+# Subtest: signature overlaps load table refuses even when identical
+ok 22 - signature overlaps load table refuses even when identical
+  ---
+  duration_ms: 0.035042
+  type: 'test'
+  ...
+# Subtest: linkedit begins after signature refuses even when identical
+ok 23 - linkedit begins after signature refuses even when identical
+  ---
+  duration_ms: 0.040875
+  type: 'test'
+  ...
+# Subtest: ordinary segment overlaps signature refuses even when identical
+ok 24 - ordinary segment overlaps signature refuses even when identical
+  ---
+  duration_ms: 0.050125
+  type: 'test'
+  ...
+# Subtest: duplicate signature refuses even when identical
+ok 25 - duplicate signature refuses even when identical
+  ---
+  duration_ms: 0.041084
+  type: 'test'
+  ...
+# Subtest: frozen binary pair consumes with native admission and signature trust closed
+ok 26 - frozen binary pair consumes with native admission and signature trust closed
+  ---
+  duration_ms: 381.979458
+  type: 'test'
+  ...
+# Subtest: missing compiled refuses through the consumer
+ok 27 - missing compiled refuses through the consumer
+  ---
+  duration_ms: 203.713958
+  type: 'test'
+  ...
+# Subtest: changed compiled refuses through the consumer
+ok 28 - changed compiled refuses through the consumer
+  ---
+  duration_ms: 150.141417
+  type: 'test'
+  ...
+# Subtest: missing deployed refuses through the consumer
+ok 29 - missing deployed refuses through the consumer
+  ---
+  duration_ms: 267.999083
+  type: 'test'
+  ...
+# Subtest: changed deployed refuses through the consumer
+ok 30 - changed deployed refuses through the consumer
+  ---
+  duration_ms: 342.909333
+  type: 'test'
+  ...
+# Subtest: even a permitted signature tail change after freeze refuses
+ok 31 - even a permitted signature tail change after freeze refuses
+  ---
+  duration_ms: 333.127875
+  type: 'test'
+  ...
+# Subtest: wrong claimed raw identity refuses before comparison
+ok 32 - wrong claimed raw identity refuses before comparison
+  ---
+  duration_ms: 64.230458
+  type: 'test'
+  ...
+# Subtest: prefix drift refuses even with the changed raw hash declared
+ok 33 - prefix drift refuses even with the changed raw hash declared
+  ---
+  duration_ms: 94.6865
+  type: 'test'
+  ...
+# Subtest: empty comparison list refuses
+ok 34 - empty comparison list refuses
+  ---
+  duration_ms: 137.476083
+  type: 'test'
+  ...
+# Subtest: duplicate pair names refuse
+ok 35 - duplicate pair names refuse
+  ---
+  duration_ms: 104.409833
+  type: 'test'
+  ...
+# Subtest: late freeze refuses using the original startup time
+ok 36 - late freeze refuses using the original startup time
+  ---
+  duration_ms: 325.171083
+  type: 'test'
+  ...
+# Subtest: new semantic pair after publication refuses
+ok 37 - new semantic pair after publication refuses
+  ---
+  duration_ms: 339.067584
+  type: 'test'
+  ...
+# Subtest: receipt storage within a tool/input directory refuses
+ok 38 - receipt storage within a tool/input directory refuses
+  ---
+  duration_ms: 49.47575
+  type: 'test'
+  ...
+# Subtest: published receipt cannot be overwritten
+ok 39 - published receipt cannot be overwritten
+  ---
+  duration_ms: 135.287208
+  type: 'test'
+  ...
+# Subtest: changed completed receipt refuses its external anchor
+ok 40 - changed completed receipt refuses its external anchor
+  ---
+  duration_ms: 176.733666
+  type: 'test'
+  ...
+# Subtest: unexpected receipt file refuses
+ok 41 - unexpected receipt file refuses
+  ---
+  duration_ms: 248.034958
+  type: 'test'
+  ...
+# Subtest: link target substitution refuses
+ok 42 - link target substitution refuses
+  ---
+  duration_ms: 451.411416
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit binary
+ok 43 - self-consistent smaller freeze cannot omit binary
+  ---
+  duration_ms: 547.652792
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit spec
+ok 44 - self-consistent smaller freeze cannot omit spec
+  ---
+  duration_ms: 603.480833
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit implementation
+ok 45 - self-consistent smaller freeze cannot omit implementation
+  ---
+  duration_ms: 324.260166
+  type: 'test'
+  ...
+# Subtest: resolved bytes alone cannot substitute the declared input alias
+ok 46 - resolved bytes alone cannot substitute the declared input alias
+  ---
+  duration_ms: 313.487916
+  type: 'test'
+  ...
+1..46
+# tests 46
+# suites 0
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5638.109875
