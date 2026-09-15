@@ -1,0 +1,124 @@
+{
+  "arm": "history",
+  "started": "2026-09-15T08:40:54.741Z",
+  "transitions": [
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus inspect accessibility",
+        "exit_code": -1,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461655.2526021}\n{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461655.2537189,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461655.2526021}\n[Process timed out after 5s]",
+        "stdout": "{\"after\":1,\"before\":1,\"ended\":1789461655.2538099,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461655.2537189,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461655.2526021}",
+        "timed_out": true
+      },
+      "error": "Error: {\n  \"command\": \"/tmp/k160-permission-stimulus inspect accessibility\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"{\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-enter\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461655.2526021}\\n{\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461655.2537189,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-return\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461655.2526021}\\n[Process timed out after 5s]\",\n  \"stdout\": \"{\\\"after\\\":1,\\\"before\\\":1,\\\"ended\\\":1789461655.2538099,\\\"frontAfter\\\":\\\"com.microsoft.VSCode\\\",\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461655.2537189,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"pidAfter\\\":722,\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461655.2526021}\",\n  \"timed_out\": true\n}\n"
+    },
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus inspect accessibility",
+        "exit_code": -1,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461655.2526021}\n{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461655.2537189,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461655.2526021}\n[Process timed out after 5s]",
+        "stdout": "{\"after\":1,\"before\":1,\"ended\":1789461655.2538099,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461655.2537189,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461655.2526021}",
+        "timed_out": true
+      }
+    },
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus inspect accessibility",
+        "exit_code": -1,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":361,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461661.7193332}\n{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461661.7204661,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":361,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461661.7193332}\n[Process timed out after 5s]",
+        "stdout": "{\"after\":1,\"before\":1,\"ended\":1789461661.72053,\"frontAfter\":\"com.apple.finder\",\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461661.7204661,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":361,\"pidBefore\":361,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461661.7193332}",
+        "timed_out": true
+      },
+      "error": "Error: {\n  \"command\": \"/tmp/k160-permission-stimulus inspect accessibility\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"{\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.apple.finder\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-enter\\\",\\\"pidBefore\\\":361,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461661.7193332}\\n{\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.apple.finder\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461661.7204661,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-return\\\",\\\"pidBefore\\\":361,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461661.7193332}\\n[Process timed out after 5s]\",\n  \"stdout\": \"{\\\"after\\\":1,\\\"before\\\":1,\\\"ended\\\":1789461661.72053,\\\"frontAfter\\\":\\\"com.apple.finder\\\",\\\"frontBefore\\\":\\\"com.apple.finder\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461661.7204661,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"pidAfter\\\":361,\\\"pidBefore\\\":361,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461661.7193332}\",\n  \"timed_out\": true\n}\n"
+    },
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus inspect accessibility",
+        "exit_code": -1,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":361,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461661.7193332}\n{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461661.7204661,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":361,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461661.7193332}\n[Process timed out after 5s]",
+        "stdout": "{\"after\":1,\"before\":1,\"ended\":1789461661.72053,\"frontAfter\":\"com.apple.finder\",\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789461661.7204661,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":361,\"pidBefore\":361,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461661.7193332}",
+        "timed_out": true
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "name": "before",
+      "file": "cleanup-before.json.gz",
+      "sha256": "2053e72ebcd170a5568e1ad8b8fd6c9170eac3e84f67f0374d7b9afe6c1b2d24",
+      "bytes": 5563
+    },
+    {
+      "name": "restored",
+      "file": "cleanup-restored.json.gz",
+      "sha256": "9b8f8504d75335bd291423b0ff8860c97651b40f369d2dea5d26a60be13bc707",
+      "bytes": 5732
+    },
+    {
+      "name": "drained",
+      "file": "cleanup-drained.json.gz",
+      "sha256": "625b3fa29ac2173dfb341be8cfe97347d10b878787b832fc52b1b08dbc12ad41",
+      "bytes": 6072
+    }
+  ],
+  "initial": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789461655.25381,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789461655.2537189,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 722,
+    "pidBefore": 722,
+    "settingsPID": 833,
+    "staleNodes": 0,
+    "started": 1789461655.252602,
+    "launcherTimedOut": true,
+    "launcherExit": -1
+  },
+  "drained": true,
+  "final": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789461661.72053,
+    "frontAfter": "com.apple.finder",
+    "frontBefore": "com.apple.finder",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789461661.7204661,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 361,
+    "pidBefore": 361,
+    "settingsPID": 833,
+    "staleNodes": 0,
+    "started": 1789461661.7193332,
+    "launcherTimedOut": true,
+    "launcherExit": -1
+  },
+  "ended": "2026-09-15T08:41:06.635Z"
+}

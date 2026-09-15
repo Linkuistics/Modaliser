@@ -1,0 +1,28 @@
+{
+  "arm": "history",
+  "ended": null,
+  "failure": {
+    "at": "2026-09-15T08:40:09.783Z",
+    "message": "AssertionError [ERR_ASSERTION]: acquisition reaches publication",
+    "stack": "AssertionError [ERR_ASSERTION]: acquisition reaches publication\n    at until (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/entry.mjs:42:24)\n    at async file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/entry.mjs:88:5"
+  },
+  "failedPredicates": [
+    {
+      "reason": "acquisition reaches publication",
+      "at": "2026-09-15T08:40:09.782Z",
+      "required": true
+    }
+  ],
+  "snapshotCount": 33,
+  "diagnostics": {
+    "total": 7,
+    "disagreements": [],
+    "values": [
+      "[true,0,true]",
+      "[false,-25211,false]",
+      "[false,0,false]"
+    ]
+  },
+  "publicationDwell": null,
+  "nativeQualification": false
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "One fresh-context adversarial comparison-design review before measurement",
+  "findings": [{
+    "severity": "P1",
+    "finding": "Unspecified required setup relaunches and conditional Accessibility removal/re-addition can leave unmatched procedure history. Recording a difference alone cannot establish the same-procedure discriminator.",
+    "classification": "valid-and-actionable",
+    "resolution": "Specify initial grant/manual relaunch/Screen Recording Quit & Reopen and unconditional final Accessibility removal/re-addition, off/on, Screen Recording off/on with Quit & Reopen, then one manual relaunch in both arms. Any extra repair, missing step or changed ordering makes comparison inconclusive. No second review is claimed."
+  }],
+  "limit": "The review checks the experimental discriminator, not native behavior or the final measurement evidence."
+}

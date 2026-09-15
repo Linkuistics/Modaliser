@@ -1,0 +1,14 @@
+{
+  "recorder": "node docs/research/custom-permission-entry-recorder/check.mjs",
+  "recorderOutput": {
+    "exactSnapshots": 55,
+    "largestCompressedSnapshot": 607162,
+    "manifestBytes": 7042,
+    "rejectingControls": 4
+  },
+  "driver": "node docs/research/custom-permission-entry-history-evidence/driver-check.mjs",
+  "driverOutput": "Satisfied/error/timeout wait observations retained; fast/slow/crossing samples stop without a late start.",
+  "postRun": "node docs/research/custom-permission-entry-history-evidence/check.mjs --current-inputs",
+  "postRunResult": "check-result.json",
+  "nativeQualification": false
+}

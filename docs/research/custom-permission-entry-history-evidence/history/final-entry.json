@@ -1,0 +1,618 @@
+{
+  "arm": "history",
+  "started": "2026-09-15T08:39:22.635Z",
+  "startedMonotonicMilliseconds": 30.716958,
+  "cases": [
+    {
+      "kind": "ready",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+      "token": 2,
+      "started": "2026-09-15T08:39:24.465Z",
+      "snapshots": [
+        {
+          "name": "start",
+          "file": "ready-start.json.gz",
+          "sha256": "712fb71109ca1ce845d375f127ad51bfc8fdde7d2d5d5b0967fa2464881a8e84",
+          "bytes": 1380,
+          "capturedAt": "2026-09-15T08:39:24.510Z",
+          "sampleStartMilliseconds": 1830.781208,
+          "sampleMilliseconds": 45.062999999999874
+        },
+        {
+          "name": "acquired",
+          "file": "ready-acquired.json.gz",
+          "sha256": "16b41a441c9d218ccd7b7878e26d6d3b3ce516606e0cd27fb315a8fa39d6ffc4",
+          "bytes": 1859,
+          "capturedAt": "2026-09-15T08:39:25.402Z",
+          "sampleStartMilliseconds": 2604.411583,
+          "sampleMilliseconds": 163.22758399999975
+        },
+        {
+          "name": "denied",
+          "file": "ready-denied.json.gz",
+          "sha256": "bd898b13808e571c134cf99e8bacaeabec54d59830e82897326efba06b1c9f5f",
+          "bytes": 2406,
+          "capturedAt": "2026-09-15T08:39:30.962Z",
+          "sampleStartMilliseconds": 7860.152625,
+          "sampleMilliseconds": 467.69074999999975
+        },
+        {
+          "name": "restored",
+          "file": "ready-restored.json.gz",
+          "sha256": "4492971329f2feaf24d0715c062cb44ad7fec76985e0ddf1fc018543b6047e28",
+          "bytes": 2669,
+          "capturedAt": "2026-09-15T08:39:36.895Z",
+          "sampleStartMilliseconds": 13874.425667,
+          "sampleMilliseconds": 385.9109580000004
+        },
+        {
+          "name": "pending-retry",
+          "file": "ready-pending-retry.json.gz",
+          "sha256": "5fd8a30b0c9fe3c6ffe29817a7bdc6f061c4ced970990b7bb7e52ee9504b4c49",
+          "bytes": 2753,
+          "capturedAt": "2026-09-15T08:39:37.219Z",
+          "sampleStartMilliseconds": 14421.089166999998,
+          "sampleMilliseconds": 163.95729100000062
+        },
+        {
+          "name": "denied-again",
+          "file": "ready-denied-again.json.gz",
+          "sha256": "29a698799df4c78ac5cbe4cd5aa8ca316c6b0c6c2c82136537d96de89aaef4fc",
+          "bytes": 3008,
+          "capturedAt": "2026-09-15T08:39:38.513Z",
+          "sampleStartMilliseconds": 15372.477916999998,
+          "sampleMilliseconds": 506.24420800000007
+        },
+        {
+          "name": "restored-again",
+          "file": "ready-restored-again.json.gz",
+          "sha256": "82795fdbcf5b4a653aee918c392cc9b799dd7e8720c677dcd59915ef845b38fb",
+          "bytes": 3195,
+          "capturedAt": "2026-09-15T08:39:39.667Z",
+          "sampleStartMilliseconds": 16667.313083,
+          "sampleMilliseconds": 365.2252919999992
+        },
+        {
+          "name": "old-row-attempt",
+          "file": "ready-old-row-attempt.json.gz",
+          "sha256": "5cd3353db1abc76f5e708c897631758c3b72155e597f777a1d97150182ffb954",
+          "bytes": 3323,
+          "capturedAt": "2026-09-15T08:39:39.759Z",
+          "sampleStartMilliseconds": 17078.113292,
+          "sampleMilliseconds": 46.23749999999927
+        },
+        {
+          "name": "returned",
+          "file": "ready-returned.json.gz",
+          "sha256": "2ea1eb379f4631936671b4115eb2b79c785aa704aeac1ba5dbb218b11ff1112e",
+          "bytes": 3499,
+          "capturedAt": "2026-09-15T08:39:40.208Z",
+          "sampleStartMilliseconds": 17408.899792,
+          "sampleMilliseconds": 164.52287499999875
+        },
+        {
+          "name": "drained",
+          "file": "ready-drained.json.gz",
+          "sha256": "922bdb62083041f0f2f892413dd2d87fb22db4ff992cad5ee7454b9630990c45",
+          "bytes": 3534,
+          "capturedAt": "2026-09-15T08:39:40.384Z",
+          "sampleStartMilliseconds": 17590.867667,
+          "sampleMilliseconds": 158.97200000000157
+        }
+      ],
+      "transitions": [
+        {
+          "mode": "off",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus off accessibility",
+              "exit_code": -1,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n{\"action\":0,\"actionReturned\":1789461565.6756229,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n{\"action\":0,\"actionReturned\":1789461565.6756229,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n{\"action\":0,\"actionReturned\":1789461565.6756229,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461565.6828461,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n[Process timed out after 5s]",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461565.6756229,\"after\":0,\"before\":1,\"ended\":1789461565.683006,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461565.6828461,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}",
+              "timed_out": true
+            },
+            "error": "Error: {\n  \"command\": \"/tmp/k160-permission-stimulus off accessibility\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"{\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"off\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"action-enter\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461565.6720991}\\n{\\\"action\\\":0,\\\"actionReturned\\\":1789461565.6756229,\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"off\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"action-return\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461565.6720991}\\n{\\\"action\\\":0,\\\"actionReturned\\\":1789461565.6756229,\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"off\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-enter\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461565.6720991}\\n{\\\"action\\\":0,\\\"actionReturned\\\":1789461565.6756229,\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"off\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461565.6828461,\\\"value\\\":0}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-return\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461565.6720991}\\n[Process timed out after 5s]\",\n  \"stdout\": \"{\\\"action\\\":0,\\\"actionReturned\\\":1789461565.6756229,\\\"after\\\":0,\\\"before\\\":1,\\\"ended\\\":1789461565.683006,\\\"frontAfter\\\":\\\"com.microsoft.VSCode\\\",\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"off\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461565.6828461,\\\"value\\\":0}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"pidAfter\\\":722,\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461565.6720991}\",\n  \"timed_out\": true\n}\n"
+          }
+        },
+        {
+          "mode": "off",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus off accessibility",
+              "exit_code": -1,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n{\"action\":0,\"actionReturned\":1789461565.6756229,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n{\"action\":0,\"actionReturned\":1789461565.6756229,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n{\"action\":0,\"actionReturned\":1789461565.6756229,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461565.6828461,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}\n[Process timed out after 5s]",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461565.6756229,\"after\":0,\"before\":1,\"ended\":1789461565.683006,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461565.6828461,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461565.6720991}",
+              "timed_out": true
+            }
+          }
+        },
+        {
+          "mode": "off",
+          "value": {
+            "action": 0,
+            "actionReturned": 1789461565.675623,
+            "after": 0,
+            "before": 1,
+            "ended": 1789461565.683006,
+            "frontAfter": "com.microsoft.VSCode",
+            "frontBefore": "com.microsoft.VSCode",
+            "helperTrusted": true,
+            "mode": "off",
+            "nodes": 154,
+            "observations": [
+              {
+                "time": 1789461565.682846,
+                "value": 0
+              }
+            ],
+            "pane": "Accessibility",
+            "permission": "accessibility",
+            "pidAfter": 722,
+            "pidBefore": 722,
+            "settingsPID": 833,
+            "staleNodes": 0,
+            "started": 1789461565.672099,
+            "launcherTimedOut": true,
+            "launcherExit": -1
+          }
+        },
+        {
+          "mode": "on",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus on accessibility",
+              "exit_code": -1,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n{\"action\":0,\"actionReturned\":1789461571.1932402,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n{\"action\":0,\"actionReturned\":1789461571.1932402,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n{\"action\":0,\"actionReturned\":1789461571.1932402,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461571.199863,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n[Process timed out after 5s]",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461571.1932402,\"after\":1,\"before\":0,\"ended\":1789461571.1999941,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461571.199863,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}",
+              "timed_out": true
+            },
+            "error": "Error: {\n  \"command\": \"/tmp/k160-permission-stimulus on accessibility\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"{\\\"before\\\":0,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"on\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"action-enter\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461571.1890712}\\n{\\\"action\\\":0,\\\"actionReturned\\\":1789461571.1932402,\\\"before\\\":0,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"on\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"action-return\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461571.1890712}\\n{\\\"action\\\":0,\\\"actionReturned\\\":1789461571.1932402,\\\"before\\\":0,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"on\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-enter\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461571.1890712}\\n{\\\"action\\\":0,\\\"actionReturned\\\":1789461571.1932402,\\\"before\\\":0,\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"on\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461571.199863,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-return\\\",\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461571.1890712}\\n[Process timed out after 5s]\",\n  \"stdout\": \"{\\\"action\\\":0,\\\"actionReturned\\\":1789461571.1932402,\\\"after\\\":1,\\\"before\\\":0,\\\"ended\\\":1789461571.1999941,\\\"frontAfter\\\":\\\"com.microsoft.VSCode\\\",\\\"frontBefore\\\":\\\"com.microsoft.VSCode\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"on\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789461571.199863,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"pidAfter\\\":722,\\\"pidBefore\\\":722,\\\"settingsPID\\\":833,\\\"staleNodes\\\":0,\\\"started\\\":1789461571.1890712}\",\n  \"timed_out\": true\n}\n"
+          }
+        },
+        {
+          "mode": "on",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus on accessibility",
+              "exit_code": -1,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n{\"action\":0,\"actionReturned\":1789461571.1932402,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n{\"action\":0,\"actionReturned\":1789461571.1932402,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n{\"action\":0,\"actionReturned\":1789461571.1932402,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461571.199863,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}\n[Process timed out after 5s]",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461571.1932402,\"after\":1,\"before\":0,\"ended\":1789461571.1999941,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461571.199863,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461571.1890712}",
+              "timed_out": true
+            }
+          }
+        },
+        {
+          "mode": "on",
+          "value": {
+            "action": 0,
+            "actionReturned": 1789461571.1932402,
+            "after": 1,
+            "before": 0,
+            "ended": 1789461571.199994,
+            "frontAfter": "com.microsoft.VSCode",
+            "frontBefore": "com.microsoft.VSCode",
+            "helperTrusted": true,
+            "mode": "on",
+            "nodes": 154,
+            "observations": [
+              {
+                "time": 1789461571.199863,
+                "value": 1
+              }
+            ],
+            "pane": "Accessibility",
+            "permission": "accessibility",
+            "pidAfter": 722,
+            "pidBefore": 722,
+            "settingsPID": 833,
+            "staleNodes": 0,
+            "started": 1789461571.1890712,
+            "launcherTimedOut": true,
+            "launcherExit": -1
+          }
+        },
+        {
+          "mode": "off",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus off accessibility",
+              "exit_code": 0,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461577.4525909}\n{\"action\":0,\"actionReturned\":1789461577.4556179,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461577.4525909}\n{\"action\":0,\"actionReturned\":1789461577.4556179,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461577.4525909}\n{\"action\":0,\"actionReturned\":1789461577.4556179,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461577.4600201,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461577.4525909}",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461577.4556179,\"after\":0,\"before\":1,\"ended\":1789461577.4600959,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461577.4600201,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461577.4525909}",
+              "timed_out": false
+            }
+          }
+        },
+        {
+          "mode": "off",
+          "value": {
+            "action": 0,
+            "actionReturned": 1789461577.455618,
+            "after": 0,
+            "before": 1,
+            "ended": 1789461577.460096,
+            "frontAfter": "com.microsoft.VSCode",
+            "frontBefore": "com.microsoft.VSCode",
+            "helperTrusted": true,
+            "mode": "off",
+            "nodes": 154,
+            "observations": [
+              {
+                "time": 1789461577.46002,
+                "value": 0
+              }
+            ],
+            "pane": "Accessibility",
+            "permission": "accessibility",
+            "pidAfter": 722,
+            "pidBefore": 722,
+            "settingsPID": 833,
+            "staleNodes": 0,
+            "started": 1789461577.452591,
+            "launcherTimedOut": false,
+            "launcherExit": 0
+          }
+        },
+        {
+          "mode": "on",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus on accessibility",
+              "exit_code": 0,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461578.7565341}\n{\"action\":0,\"actionReturned\":1789461578.759021,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461578.7565341}\n{\"action\":0,\"actionReturned\":1789461578.759021,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461578.7565341}\n{\"action\":0,\"actionReturned\":1789461578.759021,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461578.762887,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461578.7565341}",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461578.759021,\"after\":1,\"before\":0,\"ended\":1789461578.7630739,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461578.762887,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461578.7565341}",
+              "timed_out": false
+            }
+          }
+        },
+        {
+          "mode": "on",
+          "value": {
+            "action": 0,
+            "actionReturned": 1789461578.759021,
+            "after": 1,
+            "before": 0,
+            "ended": 1789461578.763074,
+            "frontAfter": "com.microsoft.VSCode",
+            "frontBefore": "com.microsoft.VSCode",
+            "helperTrusted": true,
+            "mode": "on",
+            "nodes": 154,
+            "observations": [
+              {
+                "time": 1789461578.762887,
+                "value": 1
+              }
+            ],
+            "pane": "Accessibility",
+            "permission": "accessibility",
+            "pidAfter": 722,
+            "pidBefore": 722,
+            "settingsPID": 833,
+            "staleNodes": 0,
+            "started": 1789461578.756534,
+            "launcherTimedOut": false,
+            "launcherExit": 0
+          }
+        }
+      ],
+      "ended": "2026-09-15T08:39:40.385Z"
+    },
+    {
+      "kind": "read",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+      "token": 2,
+      "started": "2026-09-15T08:39:42.091Z",
+      "snapshots": [
+        {
+          "name": "start",
+          "file": "read-start.json.gz",
+          "sha256": "bd873b8cbd5a255913816d44b59dd44d43d38df8f50e03635b18b36f9e07cfa8",
+          "bytes": 3608,
+          "capturedAt": "2026-09-15T08:39:42.248Z",
+          "sampleStartMilliseconds": 19456.36575,
+          "sampleMilliseconds": 156.93691699999908
+        },
+        {
+          "name": "acquired",
+          "file": "read-acquired.json.gz",
+          "sha256": "e0d54f92fd9c707b544d9be8af0c71382ac9d81c14b8784901d77334a9aff570",
+          "bytes": 4018,
+          "capturedAt": "2026-09-15T08:39:43.163Z",
+          "sampleStartMilliseconds": 20372.644542,
+          "sampleMilliseconds": 155.72212500000023
+        },
+        {
+          "name": "early-row",
+          "file": "read-early-row.json.gz",
+          "sha256": "8444c6a498b89810f62379b44a19743ab412665cfaf2e5a1a4983b941e1c6a30",
+          "bytes": 4156,
+          "capturedAt": "2026-09-15T08:39:43.484Z",
+          "sampleStartMilliseconds": 20694.307167,
+          "sampleMilliseconds": 154.76954100000148
+        },
+        {
+          "name": "denied",
+          "file": "read-denied.json.gz",
+          "sha256": "7eb531d683b1d0c19736012dc4c05bd153afd45f197854fe81340c5201f55f05",
+          "bytes": 4455,
+          "capturedAt": "2026-09-15T08:39:44.548Z",
+          "sampleStartMilliseconds": 21368.231916999997,
+          "sampleMilliseconds": 544.8542910000033
+        },
+        {
+          "name": "restored",
+          "file": "read-restored.json.gz",
+          "sha256": "6e44461bfa6bbd0cc7e3caacf72ab5e366c4b23870b4c5b734ae173a2b714c2c",
+          "bytes": 4639,
+          "capturedAt": "2026-09-15T08:39:45.905Z",
+          "sampleStartMilliseconds": 22765.975082999998,
+          "sampleMilliseconds": 504.15462500000285
+        },
+        {
+          "name": "old-row-attempt",
+          "file": "read-old-row-attempt.json.gz",
+          "sha256": "c6f1b784b2f4b284592bcfa421c6abf6a4f85662a8cee20369cb08a4f995ae20",
+          "bytes": 4739,
+          "capturedAt": "2026-09-15T08:39:46.223Z",
+          "sampleStartMilliseconds": 23426.613917,
+          "sampleMilliseconds": 162.27666600000157
+        },
+        {
+          "name": "read-released",
+          "file": "read-read-released.json.gz",
+          "sha256": "718eec2d9e028170531673ddb77f25e92676a4490874c73dfd7384646f66eed5",
+          "bytes": 4910,
+          "capturedAt": "2026-09-15T08:39:46.561Z",
+          "sampleStartMilliseconds": 23763.067542,
+          "sampleMilliseconds": 163.42120799999975
+        },
+        {
+          "name": "returned",
+          "file": "read-returned.json.gz",
+          "sha256": "7cc11b4478b69e47e3b8cb75164f4955be58d8306888c572a7ff9d4da41b72dd",
+          "bytes": 5068,
+          "capturedAt": "2026-09-15T08:39:46.906Z",
+          "sampleStartMilliseconds": 24108.104708,
+          "sampleMilliseconds": 163.6653750000005
+        },
+        {
+          "name": "drained",
+          "file": "read-drained.json.gz",
+          "sha256": "c7bbb4d1fd492c19013e7703f2d80b7072f9ebc39d7a5ba0e90d0fd825db33a7",
+          "bytes": 5136,
+          "capturedAt": "2026-09-15T08:39:52.315Z",
+          "sampleStartMilliseconds": 29515.943375,
+          "sampleMilliseconds": 164.85454200000095
+        }
+      ],
+      "transitions": [
+        {
+          "mode": "off",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus off accessibility",
+              "exit_code": 0,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461583.9084749}\n{\"action\":0,\"actionReturned\":1789461583.912343,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461583.9084749}\n{\"action\":0,\"actionReturned\":1789461583.912343,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461583.9084749}\n{\"action\":0,\"actionReturned\":1789461583.912343,\"before\":1,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461583.929462,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461583.9084749}",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461583.912343,\"after\":0,\"before\":1,\"ended\":1789461583.9295778,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"off\",\"nodes\":154,\"observations\":[{\"time\":1789461583.929462,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461583.9084749}",
+              "timed_out": false
+            }
+          }
+        },
+        {
+          "mode": "off",
+          "value": {
+            "action": 0,
+            "actionReturned": 1789461583.912343,
+            "after": 0,
+            "before": 1,
+            "ended": 1789461583.9295778,
+            "frontAfter": "com.microsoft.VSCode",
+            "frontBefore": "com.microsoft.VSCode",
+            "helperTrusted": true,
+            "mode": "off",
+            "nodes": 154,
+            "observations": [
+              {
+                "time": 1789461583.929462,
+                "value": 0
+              }
+            ],
+            "pane": "Accessibility",
+            "permission": "accessibility",
+            "pidAfter": 722,
+            "pidBefore": 722,
+            "settingsPID": 833,
+            "staleNodes": 0,
+            "started": 1789461583.908475,
+            "launcherTimedOut": false,
+            "launcherExit": 0
+          }
+        },
+        {
+          "mode": "on",
+          "response": {
+            "response": {
+              "command": "/tmp/k160-permission-stimulus on accessibility",
+              "exit_code": 0,
+              "ok": true,
+              "schema_version": "1.0",
+              "stderr": "{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461584.8908401}\n{\"action\":0,\"actionReturned\":1789461584.899538,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461584.8908401}\n{\"action\":0,\"actionReturned\":1789461584.899538,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461584.8908401}\n{\"action\":0,\"actionReturned\":1789461584.899538,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461584.9032431,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461584.8908401}",
+              "stdout": "{\"action\":0,\"actionReturned\":1789461584.899538,\"after\":1,\"before\":0,\"ended\":1789461584.903409,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789461584.9032431,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":722,\"pidBefore\":722,\"settingsPID\":833,\"staleNodes\":0,\"started\":1789461584.8908401}",
+              "timed_out": false
+            }
+          }
+        },
+        {
+          "mode": "on",
+          "value": {
+            "action": 0,
+            "actionReturned": 1789461584.899538,
+            "after": 1,
+            "before": 0,
+            "ended": 1789461584.903409,
+            "frontAfter": "com.microsoft.VSCode",
+            "frontBefore": "com.microsoft.VSCode",
+            "helperTrusted": true,
+            "mode": "on",
+            "nodes": 154,
+            "observations": [
+              {
+                "time": 1789461584.903243,
+                "value": 1
+              }
+            ],
+            "pane": "Accessibility",
+            "permission": "accessibility",
+            "pidAfter": 722,
+            "pidBefore": 722,
+            "settingsPID": 833,
+            "staleNodes": 0,
+            "started": 1789461584.89084,
+            "launcherTimedOut": false,
+            "launcherExit": 0
+          }
+        }
+      ],
+      "ended": "2026-09-15T08:39:52.317Z"
+    },
+    {
+      "kind": "publication",
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+      "token": 2,
+      "started": "2026-09-15T08:39:53.978Z",
+      "snapshots": [
+        {
+          "name": "start",
+          "file": "publication-start.json.gz",
+          "sha256": "a8069ef828c23c02a0e82a39fae6c7af0311167e9057db25344f7534333f091e",
+          "bytes": 5217,
+          "capturedAt": "2026-09-15T08:39:54.150Z",
+          "sampleStartMilliseconds": 31343.2065,
+          "sampleMilliseconds": 171.948042
+        }
+      ],
+      "transitions": []
+    }
+  ],
+  "failures": [
+    {
+      "reason": "acquisition reaches publication",
+      "at": "2026-09-15T08:40:09.782Z",
+      "required": true
+    }
+  ],
+  "waits": [
+    {
+      "reason": "departure drains old source",
+      "outcome": "satisfied",
+      "file": "wait-0.json.gz",
+      "sha256": "53a07f8b147a5d1e7facfcbd12b3c9abb081e2705a2f7c31bc871a0316d148c8",
+      "bytes": 1343
+    },
+    {
+      "reason": "acquisition reaches ready",
+      "outcome": "satisfied",
+      "file": "wait-1.json.gz",
+      "sha256": "1fe32828fac9d4f9f427f266a9939dd842d8ae313c3149e5d818712416325226",
+      "bytes": 1635
+    },
+    {
+      "reason": "denial revokes in ready",
+      "outcome": "satisfied",
+      "file": "wait-2.json.gz",
+      "sha256": "df428d8c07da46cf61c2bcc45e43c3ed130808cacd3aa467e25305552af76bcb",
+      "bytes": 2122
+    },
+    {
+      "reason": "real source worker returns",
+      "outcome": "satisfied",
+      "file": "wait-3.json.gz",
+      "sha256": "37cc724481cae76caaad772ae322b485b216db68bc1659880638fe09833d328d",
+      "bytes": 3461
+    },
+    {
+      "reason": "subscriptions drain after actual return",
+      "outcome": "satisfied",
+      "file": "wait-4.json.gz",
+      "sha256": "dbe05f086b1a890a6408b7d770dd2435b20b8ada11a4db340a782bead0e4df42",
+      "bytes": 3510
+    },
+    {
+      "reason": "departure drains old source",
+      "outcome": "satisfied",
+      "file": "wait-5.json.gz",
+      "sha256": "9f0ccf4cdd601fd54145b4e315d752d4eead693efde4656d30d443154943edad",
+      "bytes": 3582
+    },
+    {
+      "reason": "acquisition reaches read",
+      "outcome": "satisfied",
+      "file": "wait-6.json.gz",
+      "sha256": "5adcd4274ac2154a4ddbc2c1aa46415de64d5d1eec9da522b385bf522ce14e75",
+      "bytes": 3833
+    },
+    {
+      "reason": "denial revokes in read",
+      "outcome": "satisfied",
+      "file": "wait-7.json.gz",
+      "sha256": "888710ad4afa961b8b2c0da758475472ac57046d750e49f5ede4650300010f18",
+      "bytes": 4216
+    },
+    {
+      "reason": "wrapper reaches source-return",
+      "outcome": "satisfied",
+      "file": "wait-8.json.gz",
+      "sha256": "3289aeb081d6a6fe2554917d663e74ca7daf733fc143bde9e5671f39d460313a",
+      "bytes": 4878
+    },
+    {
+      "reason": "real source worker returns",
+      "outcome": "satisfied",
+      "file": "wait-9.json.gz",
+      "sha256": "fb6fbd7fcd4fcf4e40305c88c3291a9d3ab79e4724d27d6ae00ca8de0d7c9dd4",
+      "bytes": 5038
+    },
+    {
+      "reason": "subscriptions drain after actual return",
+      "outcome": "satisfied",
+      "file": "wait-10.json.gz",
+      "sha256": "8a33998e4d2341785760800aa2c2791902e05d15b7276e06d506476a0daa4935",
+      "bytes": 5113
+    },
+    {
+      "reason": "departure drains old source",
+      "outcome": "satisfied",
+      "file": "wait-11.json.gz",
+      "sha256": "ad75dcef5ff16a968b83554daed92b95e20c3e78868d6f04a47cea778086b2f9",
+      "bytes": 5188
+    },
+    {
+      "reason": "acquisition reaches publication",
+      "outcome": "timeout",
+      "file": "wait-12.json.gz",
+      "sha256": "b5f9f61a3b6ad0d43e00a441af9e2025a9b83f5c4ed6d7cbe295c48a15d696c5",
+      "bytes": 5424
+    }
+  ],
+  "failure": {
+    "at": "2026-09-15T08:40:09.783Z",
+    "message": "AssertionError [ERR_ASSERTION]: acquisition reaches publication",
+    "stack": "AssertionError [ERR_ASSERTION]: acquisition reaches publication\n    at until (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/entry.mjs:42:24)\n    at async file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/entry.mjs:88:5"
+  },
+  "elapsedMilliseconds": 47146.587208000004
+}

@@ -1,0 +1,9 @@
+{
+  "command": "sw_vers; uname -m; /usr/libexec/PlistBuddy -c \"Print CFBundleShortVersionString\" \"/Applications/Visual Studio Code.app/Contents/Info.plist\"",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "",
+  "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\narm64\n1.137.0",
+  "timed_out": false
+}

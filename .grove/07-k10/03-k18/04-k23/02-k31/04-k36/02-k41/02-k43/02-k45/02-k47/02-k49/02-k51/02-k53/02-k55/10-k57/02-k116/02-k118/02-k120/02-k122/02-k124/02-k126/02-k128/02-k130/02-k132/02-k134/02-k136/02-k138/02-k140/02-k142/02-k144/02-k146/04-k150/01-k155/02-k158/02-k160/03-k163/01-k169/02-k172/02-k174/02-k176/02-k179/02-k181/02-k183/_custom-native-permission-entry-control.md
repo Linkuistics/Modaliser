@@ -98,14 +98,27 @@ and rebuild a new subject if necessary without replacing predecessor receipts.
   arm, with every original acceptance condition retained. Decompose at the
   completed comparison boundary so the approved history work starts with fresh
   context. No further confirmation of this choice is needed.
+- k185 consumed both final rejected arms without the qualifying disagreement.
+  Procedure completed; history timed out before its publication dwell. Setup
+  differences and a late procedure freeze make the comparison inconclusive.
+  Both guests are stopped and the conditional repaired arm was not run.
+- The human then chose: "Keep criterion; design the row-removal experiment
+  (Recommended)." Retain every native acceptance condition and cut
+  custom-native-permission-row-entry-k186 to design row removal/re-addition
+  during unchanged processes against a checkbox-only control. The protocol must
+  settle feasibility, focus preservation, evidence and a finite budget before
+  any new measurement. This does not extend the exhausted k185 experiment.
 
 ## Decomposition
 
 - custom-native-permission-entry-comparison-k184 owns the completed clean
   comparison, verified evidence and experimental observation contract.
-- custom-native-permission-entry-history-k185 owns the approved prior-candidate
-  history discriminator and ALL unresolved original Done when above. The current
-  node and original ancestors remain live; no final candidate passes to k177 yet.
+- custom-native-permission-entry-history-k185 owns the completed bounded history
+  discriminator, its inconclusive comparison and retained evidence.
+- custom-native-permission-row-entry-k186 owns the approved next experiment
+  design and carries ALL unresolved original Done when above into its protocol.
+  The current node and original ancestors retain the unresolved qualification;
+  no final candidate passes to k177 yet.
 
 ## Approved history comparison
 

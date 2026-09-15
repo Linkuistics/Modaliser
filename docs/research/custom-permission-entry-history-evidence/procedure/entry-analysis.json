@@ -1,0 +1,50 @@
+{
+  "arm": "procedure",
+  "ended": "2026-09-15T08:38:21.370Z",
+  "failure": null,
+  "failedPredicates": [],
+  "snapshotCount": 70,
+  "diagnostics": {
+    "total": 43,
+    "disagreements": [],
+    "values": [
+      "[true,0,true]",
+      "[false,-25211,false]"
+    ]
+  },
+  "publicationDwell": {
+    "started": "2026-09-15T08:35:21.363Z",
+    "startMilliseconds": 36202.020667,
+    "off": {
+      "action": 0,
+      "actionReturned": 1789461321.29912,
+      "after": 0,
+      "before": 1,
+      "ended": 1789461321.302116,
+      "frontAfter": "com.microsoft.VSCode",
+      "frontBefore": "com.microsoft.VSCode",
+      "helperTrusted": true,
+      "mode": "off",
+      "nodes": 154,
+      "observations": [
+        {
+          "time": 1789461321.30201,
+          "value": 0
+        }
+      ],
+      "pane": "Accessibility",
+      "permission": "accessibility",
+      "pidAfter": 748,
+      "pidBefore": 748,
+      "settingsPID": 880,
+      "staleNodes": 0,
+      "started": 1789461321.2974849,
+      "launcherTimedOut": false,
+      "launcherExit": 0
+    },
+    "stopMilliseconds": 180000,
+    "ended": "2026-09-15T08:38:21.369Z",
+    "actualMilliseconds": 180001.008208
+  },
+  "nativeQualification": false
+}

@@ -1,0 +1,1958 @@
+{
+  "sample": "preliminary-restored-before",
+  "publication": "preliminary-restored-before-904c447c-c24a-4df6-b048-ea172d5e61cc",
+  "captureStarted": "2026-09-15T08:33:04.751Z",
+  "arm": "candidate",
+  "runtime": {
+    "sample": "preliminary-restored-before-904c447c-c24a-4df6-b048-ea172d5e61cc",
+    "mode": "listen",
+    "results": [
+      {
+        "target": {
+          "id": "DFBB4CDFA39122FBF94261CF54CCCC67",
+          "type": "page",
+          "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+          "title": "alpha.txt — k141-one"
+        },
+        "entries": [
+          {
+            "context": {
+              "id": 1,
+              "origin": "vscode-file://vscode-app",
+              "name": "",
+              "uniqueId": "-7109201327290562545.-1868114398521636470",
+              "auxData": {
+                "isDefault": true,
+                "type": "default",
+                "frameId": "DFBB4CDFA39122FBF94261CF54CCCC67"
+              }
+            },
+            "result": {
+              "result": {
+                "type": "object",
+                "value": {
+                  "document": true,
+                  "time": 1789461184886,
+                  "url": "vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+                  "ready": "complete",
+                  "focused": true,
+                  "active": {
+                    "elementId": 1,
+                    "tag": "TEXTAREA",
+                    "id": "",
+                    "classes": "xterm-helper-textarea",
+                    "role": null,
+                    "tabIndex": 0
+                  },
+                  "body": {
+                    "elementId": 2,
+                    "tag": "BODY",
+                    "id": "",
+                    "classes": "agent-status-enabled unified-agents-bar",
+                    "role": null,
+                    "tabIndex": -1
+                  },
+                  "scroll": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1440,
+                    "height": 900,
+                    "fullHeight": 900,
+                    "fullWidth": 1440
+                  },
+                  "image": {
+                    "complete": true,
+                    "width": 0,
+                    "height": 0,
+                    "zoom": "",
+                    "rect": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 0,
+                      "height": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    }
+                  },
+                  "frames": [],
+                  "events": [
+                    {
+                      "time": 1789461174095,
+                      "type": "keydown",
+                      "key": "q",
+                      "code": "KeyQ",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461174223,
+                      "type": "keyup",
+                      "key": "q",
+                      "code": "KeyQ",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461174931,
+                      "type": "keydown",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461175059,
+                      "type": "keyup",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461175769,
+                      "type": "keydown",
+                      "key": "x",
+                      "code": "KeyX",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461175896,
+                      "type": "keyup",
+                      "key": "x",
+                      "code": "KeyX",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461176605,
+                      "type": "keydown",
+                      "key": "ArrowUp",
+                      "code": "ArrowUp",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461176735,
+                      "type": "keyup",
+                      "key": "ArrowUp",
+                      "code": "ArrowUp",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461179749,
+                      "type": "keydown",
+                      "key": "q",
+                      "code": "KeyQ",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461179877,
+                      "type": "keyup",
+                      "key": "q",
+                      "code": "KeyQ",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461180586,
+                      "type": "keydown",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461180714,
+                      "type": "keyup",
+                      "key": "ArrowDown",
+                      "code": "ArrowDown",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461181423,
+                      "type": "keydown",
+                      "key": "x",
+                      "code": "KeyX",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461181556,
+                      "type": "keyup",
+                      "key": "x",
+                      "code": "KeyX",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461182262,
+                      "type": "keydown",
+                      "key": "ArrowUp",
+                      "code": "ArrowUp",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    },
+                    {
+                      "time": 1789461182390,
+                      "type": "keyup",
+                      "key": "ArrowUp",
+                      "code": "ArrowUp",
+                      "trusted": true,
+                      "target": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "focused": true,
+                      "active": {
+                        "elementId": 1,
+                        "tag": "TEXTAREA",
+                        "id": "",
+                        "classes": "xterm-helper-textarea",
+                        "role": null,
+                        "tabIndex": 0
+                      },
+                      "defaultPrevented": false,
+                      "ctrl": false,
+                      "meta": false,
+                      "alt": false,
+                      "shift": false,
+                      "defaultPreventedAfterDispatch": false
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "terminal": "{\"time\":1789461174095,\"hex\":\"71\",\"text\":\"q\"}\n{\"time\":1789461174931,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789461175769,\"hex\":\"78\",\"text\":\"x\"}\n{\"time\":1789461176605,\"hex\":\"1b5b41\",\"text\":\"\\u001b[A\"}\n{\"time\":1789461179750,\"hex\":\"71\",\"text\":\"q\"}\n{\"time\":1789461180587,\"hex\":\"1b5b42\",\"text\":\"\\u001b[B\"}\n{\"time\":1789461181423,\"hex\":\"78\",\"text\":\"x\"}\n{\"time\":1789461182262,\"hex\":\"1b5b41\",\"text\":\"\\u001b[A\"}\n",
+  "tabs": {
+    "time": 1789461172374,
+    "version": "1.137.0",
+    "focused": true,
+    "workspace": "k141-one",
+    "groups": [
+      {
+        "column": 1,
+        "active": true,
+        "ref": 1,
+        "tabs": [
+          {
+            "index": 0,
+            "label": "focus.svg",
+            "active": false,
+            "viewType": "imagePreview.previewEditor",
+            "uri": "file:///tmp/k141-one/focus.svg",
+            "kinds": [
+              "TabInputCustom"
+            ]
+          },
+          {
+            "index": 1,
+            "label": "alpha.txt",
+            "active": true,
+            "viewType": null,
+            "uri": "file:///tmp/k141-one/alpha.txt",
+            "kinds": [
+              "TabInputText"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nativeCommands": "{\"phase\":\"layout-before\",\"request\":{\"id\":\"203b57d8-7f30-4574-9b86-96659597078a\",\"action\":\"image\",\"delay\":0,\"column\":1},\"time\":1789461023817,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[]}]}\n{\"phase\":\"layout-return\",\"request\":{\"id\":\"203b57d8-7f30-4574-9b86-96659597078a\",\"action\":\"image\",\"delay\":0,\"column\":1},\"time\":1789461023873,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]}]}]}\n{\"phase\":\"layout-before\",\"request\":{\"id\":\"fb96116a-509d-47fb-a3a7-00251e34f482\",\"action\":\"text\",\"delay\":0,\"column\":1},\"time\":1789461061023,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":true,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]}]}]}\n{\"phase\":\"layout-return\",\"request\":{\"id\":\"fb96116a-509d-47fb-a3a7-00251e34f482\",\"action\":\"text\",\"delay\":0,\"column\":1},\"time\":1789461061097,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789461061357,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789461061430,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"before\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789461172372,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n{\"phase\":\"settled\",\"id\":\"workbench.action.terminal.focus\",\"time\":1789461172374,\"version\":\"1.137.0\",\"focused\":true,\"workspace\":\"k141-one\",\"groups\":[{\"column\":1,\"active\":true,\"ref\":1,\"tabs\":[{\"index\":0,\"label\":\"focus.svg\",\"active\":false,\"viewType\":\"imagePreview.previewEditor\",\"uri\":\"file:///tmp/k141-one/focus.svg\",\"kinds\":[\"TabInputCustom\"]},{\"index\":1,\"label\":\"alpha.txt\",\"active\":true,\"viewType\":null,\"uri\":\"file:///tmp/k141-one/alpha.txt\",\"kinds\":[\"TabInputText\"]}]}]}\n",
+  "parts": {
+    "id": 1,
+    "result": {
+      "protocol": 1,
+      "capabilities": [
+        "focus-visualjj"
+      ],
+      "focused": true,
+      "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+      "workspace": "/tmp/k141-one",
+      "terminals": [
+        {
+          "token": 1,
+          "name": "Code",
+          "cwd": "/tmp/k141-one",
+          "active": true
+        }
+      ],
+      "editors": [
+        {
+          "token": 2,
+          "label": "focus.svg",
+          "path": "/tmp/k141-one/focus.svg",
+          "active": false,
+          "dirty": false,
+          "group": 1
+        },
+        {
+          "token": 3,
+          "label": "alpha.txt",
+          "path": "/tmp/k141-one/alpha.txt",
+          "active": true,
+          "dirty": false,
+          "group": 1
+        }
+      ]
+    },
+    "publication": "/tmp/k154-response-e2c35b0b-fec1-4926-8f1f-cbc215617727.json"
+  },
+  "host": {
+    "applicationNoticeDeadline": 0,
+    "axWatching": true,
+    "bindingRunning": true,
+    "boundPeer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+    "command": "79e15e8f-c376-4cab-963e-edc910f89150",
+    "disposed": false,
+    "dropped": 0,
+    "error": null,
+    "events": [
+      {
+        "name": "boot",
+        "pid": 1126,
+        "seq": 1,
+        "time": 1789461134.529844,
+        "trusted": true
+      },
+      {
+        "name": "prepare-request",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+        "seq": 2,
+        "time": 1789461171.431747
+      },
+      {
+        "id": "d8f13b6a-57ff-4353-ad8b-6789ea46f19a",
+        "name": "command-return",
+        "seq": 3,
+        "time": 1789461171.43175
+      },
+      {
+        "name": "automatic-bind",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+        "seq": 4,
+        "time": 1789461171.481065
+      },
+      {
+        "name": "permission-observed",
+        "seq": 5,
+        "stage": "acquisition",
+        "time": 1789461171.481605,
+        "trusted": true
+      },
+      {
+        "generation": 1,
+        "name": "watch-installed",
+        "pid": 722,
+        "registered": 0,
+        "seq": 6,
+        "time": 1789461171.484885
+      },
+      {
+        "attempts": 2,
+        "largestTree": 455,
+        "marker": "antony.modaliser-companion.source-598b7dc7-2aa1-4389-88be-a7107f01a24a",
+        "name": "binding-observed",
+        "passes": [
+          {
+            "attempt": 1,
+            "ended": 0.062321833333328414,
+            "matches": 0,
+            "nodes": 452,
+            "reads": 904,
+            "started": 0.0011885416666927995
+          },
+          {
+            "attempt": 2,
+            "ended": 0.12929570833335902,
+            "matches": 1,
+            "nodes": 455,
+            "reads": 910,
+            "started": 0.08610987500003375
+          }
+        ],
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+        "pid": 722,
+        "pollInterval": 0.02,
+        "reads": 1819,
+        "seconds": 0.14161854166667354,
+        "seq": 7,
+        "time": 1789461171.6265512
+      },
+      {
+        "generation": 1,
+        "name": "binding-ready",
+        "peer": "/Users/admin/.config/modaliser/vscode/vs-mu2et94t-lt-4oqcx.sock",
+        "pid": 722,
+        "seq": 8,
+        "time": 1789461171.6265779
+      },
+      {
+        "axError": 0,
+        "ended": 1789461173.231439,
+        "frontPID": 722,
+        "id": "c9a4857d-fba0-4ce6-b965-5299729e9075",
+        "listeningAfter": true,
+        "listeningBefore": true,
+        "name": "permission-sample",
+        "process": 1126,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 9,
+        "started": 1789461173.23111,
+        "targetPID": 722,
+        "time": 1789461173.2314448,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      {
+        "id": "c9a4857d-fba0-4ce6-b965-5299729e9075",
+        "name": "command-return",
+        "seq": 10,
+        "time": 1789461173.2314491
+      },
+      {
+        "id": "07789c9d-b0d8-4ce4-b1b7-8ecf4492797a",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.3697991,
+              "type": 10
+            },
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 2,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.369841,
+              "type": 10
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.4989119,
+              "type": 11
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.498942,
+              "type": 11
+            }
+          ],
+          "lastSequence": 4
+        },
+        "seq": 11,
+        "time": 1789461173.3814921
+      },
+      {
+        "id": "07789c9d-b0d8-4ce4-b1b7-8ecf4492797a",
+        "name": "command-return",
+        "seq": 12,
+        "time": 1789461173.381494
+      },
+      {
+        "axError": 0,
+        "ended": 1789461177.48519,
+        "frontPID": 722,
+        "id": "0254b6b3-20b3-42ed-8919-18729a5f0301",
+        "listeningAfter": true,
+        "listeningBefore": true,
+        "name": "permission-sample",
+        "process": 1126,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 13,
+        "started": 1789461177.484858,
+        "targetPID": 722,
+        "time": 1789461177.485196,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      {
+        "id": "0254b6b3-20b3-42ed-8919-18729a5f0301",
+        "name": "command-return",
+        "seq": 14,
+        "time": 1789461177.4852
+      },
+      {
+        "id": "de894d5b-2ff3-47ed-93c8-47ce5ff3d05b",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.3697991,
+              "type": 10
+            },
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 2,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.369841,
+              "type": 10
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.4989119,
+              "type": 11
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.498942,
+              "type": 11
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.093941,
+              "type": 10
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 6,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.093977,
+              "type": 10
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.222698,
+              "type": 11
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.222721,
+              "type": 11
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.929867,
+              "type": 10
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.929902,
+              "type": 10
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.058607,
+              "type": 11
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.058636,
+              "type": 11
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 13,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.767771,
+              "type": 10
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 14,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.767805,
+              "type": 10
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 15,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.895196,
+              "type": 11
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 16,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.89522,
+              "type": 11
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 17,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.604167,
+              "type": 10
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 18,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.604199,
+              "type": 10
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 19,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.732887,
+              "type": 11
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 20,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.732912,
+              "type": 11
+            }
+          ],
+          "lastSequence": 20
+        },
+        "seq": 15,
+        "time": 1789461177.5811129
+      },
+      {
+        "id": "de894d5b-2ff3-47ed-93c8-47ce5ff3d05b",
+        "name": "command-return",
+        "seq": 16,
+        "time": 1789461177.581115
+      },
+      {
+        "axError": -25211,
+        "ended": 1789461178.982689,
+        "frontPID": 722,
+        "id": "ad9b5624-2837-450e-ba1e-eb719b87a6ac",
+        "listeningAfter": true,
+        "listeningBefore": true,
+        "name": "permission-sample",
+        "process": 1126,
+        "ready": true,
+        "sameSourceWindow": false,
+        "seq": 17,
+        "started": 1789461178.980948,
+        "targetPID": 722,
+        "time": 1789461178.982697,
+        "trustedAfter": false,
+        "trustedBefore": false,
+        "valuePresent": false
+      },
+      {
+        "id": "ad9b5624-2837-450e-ba1e-eb719b87a6ac",
+        "name": "command-return",
+        "seq": 18,
+        "time": 1789461178.982702
+      },
+      {
+        "id": "f87abd58-bbc4-479c-936f-90f91829d62a",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.3697991,
+              "type": 10
+            },
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 2,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.369841,
+              "type": 10
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.4989119,
+              "type": 11
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.498942,
+              "type": 11
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.093941,
+              "type": 10
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 6,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.093977,
+              "type": 10
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.222698,
+              "type": 11
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.222721,
+              "type": 11
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.929867,
+              "type": 10
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.929902,
+              "type": 10
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.058607,
+              "type": 11
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.058636,
+              "type": 11
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 13,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.767771,
+              "type": 10
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 14,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.767805,
+              "type": 10
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 15,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.895196,
+              "type": 11
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 16,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.89522,
+              "type": 11
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 17,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.604167,
+              "type": 10
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 18,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.604199,
+              "type": 10
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 19,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.732887,
+              "type": 11
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 20,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.732912,
+              "type": 11
+            },
+            {
+              "enabled": false,
+              "listening": true,
+              "seq": 21,
+              "stage": "permission-suspended",
+              "time": 1789461178.502277,
+              "trusted": false
+            },
+            {
+              "seq": 22,
+              "stage": "permission-cleaned",
+              "time": 1789461178.502338
+            },
+            {
+              "eventTime": 0,
+              "flags": 10486016,
+              "keyCode": 0,
+              "seq": 23,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461178.502348,
+              "type": 4294967295
+            },
+            {
+              "eventTime": 0,
+              "flags": 10486016,
+              "keyCode": 0,
+              "seq": 24,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789461178.502359,
+              "type": 4294967295
+            }
+          ],
+          "lastSequence": 24
+        },
+        "seq": 19,
+        "time": 1789461179.032172
+      },
+      {
+        "id": "f87abd58-bbc4-479c-936f-90f91829d62a",
+        "name": "command-return",
+        "seq": 20,
+        "time": 1789461179.032174
+      },
+      {
+        "axError": -25211,
+        "ended": 1789461183.131773,
+        "frontPID": 722,
+        "id": "a90319c4-567c-4d8b-bd49-0a244be4491f",
+        "listeningAfter": true,
+        "listeningBefore": true,
+        "name": "permission-sample",
+        "process": 1126,
+        "ready": true,
+        "sameSourceWindow": false,
+        "seq": 21,
+        "started": 1789461183.131501,
+        "targetPID": 722,
+        "time": 1789461183.131781,
+        "trustedAfter": false,
+        "trustedBefore": false,
+        "valuePresent": false
+      },
+      {
+        "id": "a90319c4-567c-4d8b-bd49-0a244be4491f",
+        "name": "command-return",
+        "seq": 22,
+        "time": 1789461183.131784
+      },
+      {
+        "id": "3beb4d73-380f-47ba-9300-3a9b59b32518",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.3697991,
+              "type": 10
+            },
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 2,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.369841,
+              "type": 10
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.4989119,
+              "type": 11
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.498942,
+              "type": 11
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.093941,
+              "type": 10
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 6,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.093977,
+              "type": 10
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.222698,
+              "type": 11
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.222721,
+              "type": 11
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.929867,
+              "type": 10
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.929902,
+              "type": 10
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.058607,
+              "type": 11
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.058636,
+              "type": 11
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 13,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.767771,
+              "type": 10
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 14,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.767805,
+              "type": 10
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 15,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.895196,
+              "type": 11
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 16,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.89522,
+              "type": 11
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 17,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.604167,
+              "type": 10
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 18,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.604199,
+              "type": 10
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 19,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.732887,
+              "type": 11
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 20,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.732912,
+              "type": 11
+            },
+            {
+              "enabled": false,
+              "listening": true,
+              "seq": 21,
+              "stage": "permission-suspended",
+              "time": 1789461178.502277,
+              "trusted": false
+            },
+            {
+              "seq": 22,
+              "stage": "permission-cleaned",
+              "time": 1789461178.502338
+            },
+            {
+              "eventTime": 0,
+              "flags": 10486016,
+              "keyCode": 0,
+              "seq": 23,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461178.502348,
+              "type": 4294967295
+            },
+            {
+              "eventTime": 0,
+              "flags": 10486016,
+              "keyCode": 0,
+              "seq": 24,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789461178.502359,
+              "type": 4294967295
+            }
+          ],
+          "lastSequence": 24
+        },
+        "seq": 23,
+        "time": 1789461183.2816029
+      },
+      {
+        "id": "3beb4d73-380f-47ba-9300-3a9b59b32518",
+        "name": "command-return",
+        "seq": 24,
+        "time": 1789461183.281605
+      },
+      {
+        "axError": 0,
+        "ended": 1789461184.583109,
+        "frontPID": 722,
+        "id": "e9428fcb-3b1b-4303-96a2-4400ba731277",
+        "listeningAfter": true,
+        "listeningBefore": true,
+        "name": "permission-sample",
+        "process": 1126,
+        "ready": true,
+        "sameSourceWindow": true,
+        "seq": 25,
+        "started": 1789461184.581441,
+        "targetPID": 722,
+        "time": 1789461184.583122,
+        "trustedAfter": true,
+        "trustedBefore": true,
+        "valuePresent": true
+      },
+      {
+        "id": "e9428fcb-3b1b-4303-96a2-4400ba731277",
+        "name": "command-return",
+        "seq": 26,
+        "time": 1789461184.583125
+      },
+      {
+        "id": "79e15e8f-c376-4cab-963e-edc910f89150",
+        "name": "keyboard-sample",
+        "probe": {
+          "dropped": 0,
+          "events": [
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 1,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.3697991,
+              "type": 10
+            },
+            {
+              "eventTime": 352768595125,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 2,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.369841,
+              "type": 10
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 3,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461172.4989119,
+              "type": 11
+            },
+            {
+              "eventTime": 352897727208,
+              "flags": 8388864,
+              "keyCode": 100,
+              "seq": 4,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461172.498942,
+              "type": 11
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 5,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.093941,
+              "type": 10
+            },
+            {
+              "eventTime": 354492769666,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 6,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.093977,
+              "type": 10
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 7,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.222698,
+              "type": 11
+            },
+            {
+              "eventTime": 354621516916,
+              "flags": 256,
+              "keyCode": 12,
+              "seq": 8,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.222721,
+              "type": 11
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 9,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461174.929867,
+              "type": 10
+            },
+            {
+              "eventTime": 355328683208,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 10,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461174.929902,
+              "type": 10
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 11,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.058607,
+              "type": 11
+            },
+            {
+              "eventTime": 355457430958,
+              "flags": 10486016,
+              "keyCode": 125,
+              "seq": 12,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.058636,
+              "type": 11
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 13,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.767771,
+              "type": 10
+            },
+            {
+              "eventTime": 356166596666,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 14,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.767805,
+              "type": 10
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 15,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461175.895196,
+              "type": 11
+            },
+            {
+              "eventTime": 356294021125,
+              "flags": 256,
+              "keyCode": 7,
+              "seq": 16,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461175.89522,
+              "type": 11
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 17,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.604167,
+              "type": 10
+            },
+            {
+              "eventTime": 357002987500,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 18,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.604199,
+              "type": 10
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 19,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461176.732887,
+              "type": 11
+            },
+            {
+              "eventTime": 357131720708,
+              "flags": 10486016,
+              "keyCode": 126,
+              "seq": 20,
+              "stage": "dispatch-pass",
+              "tag": 0,
+              "time": 1789461176.732912,
+              "type": 11
+            },
+            {
+              "enabled": false,
+              "listening": true,
+              "seq": 21,
+              "stage": "permission-suspended",
+              "time": 1789461178.502277,
+              "trusted": false
+            },
+            {
+              "seq": 22,
+              "stage": "permission-cleaned",
+              "time": 1789461178.502338
+            },
+            {
+              "eventTime": 0,
+              "flags": 10486016,
+              "keyCode": 0,
+              "seq": 23,
+              "stage": "tap-entry",
+              "tag": 0,
+              "time": 1789461178.502348,
+              "type": 4294967295
+            },
+            {
+              "eventTime": 0,
+              "flags": 10486016,
+              "keyCode": 0,
+              "seq": 24,
+              "stage": "permission-pass",
+              "tag": 0,
+              "time": 1789461178.502359,
+              "type": 4294967295
+            },
+            {
+              "enabled": true,
+              "listening": true,
+              "seq": 25,
+              "stage": "permission-resumed",
+              "time": 1789461184.287734,
+              "trusted": true
+            }
+          ],
+          "lastSequence": 25
+        },
+        "seq": 27,
+        "time": 1789461184.7314491
+      },
+      {
+        "id": "79e15e8f-c376-4cab-963e-edc910f89150",
+        "name": "command-return",
+        "seq": 28,
+        "time": 1789461184.731452
+      }
+    ],
+    "feedback": null,
+    "feedbackScope": "window",
+    "focus": {
+      "pid": 722,
+      "read": 0,
+      "trusted": true
+    },
+    "generation": 1,
+    "lastSequence": 28,
+    "lifetime": {
+      "armed": [],
+      "counters": {
+        "source-enable": 1,
+        "source-read": 1819
+      },
+      "events": [
+        {
+          "counters": {},
+          "name": "owner-installed",
+          "sequence": 1,
+          "stage": "owner",
+          "time": 314.92760541666667
+        }
+      ],
+      "held": [],
+      "sequence": 1
+    },
+    "originWanted": true,
+    "permissionObservation": {
+      "stage": "acquisition",
+      "time": 1789461171.48159,
+      "trusted": true
+    },
+    "ready": true,
+    "renderedFeedback": null,
+    "retained": 0,
+    "watching": true
+  },
+  "peer": {
+    "sequence": 0,
+    "events": [],
+    "image": null,
+    "transportEvents": [],
+    "sourceDeparture": {
+      "armed": false,
+      "held": false,
+      "events": [
+        {
+          "name": "source-departure-close",
+          "time": 1789461091787
+        }
+      ]
+    },
+    "commandHeld": false,
+    "hookHeld": false,
+    "activationHeld": false,
+    "layoutHeld": false,
+    "publication": "/tmp/k154-response-5b73b1dd-e7e5-4de2-b32c-95717f247dc3.json"
+  },
+  "capturedAt": "2026-09-15T08:33:05.362Z"
+}

@@ -388,9 +388,16 @@ also fails to reproduce the disagreement in either the original rejected or
 the repaired candidate on fresh guests. Its complete worker witness contains
 successful reads and false-before skipped reads; the unchanged strict native
 oracle still refuses qualification. The selected trial contract and every
-original acceptance condition remain in force. The approved experiment varies
-prior candidate history against a common setup procedure to investigate the
-missing native entry; acceptance scope is unchanged.
+original acceptance condition remain in force. The
+[prior-candidate history experiment](../research/custom-native-permission-entry-history.md)
+also records no required disagreement. Its procedure arm completes; its history
+arm times out before the publication dwell. Setup differences and a late
+procedure freeze further prevent a clean history comparison. Both final arms
+are consumed and the conditional repaired gate remains closed. The human retained
+the native criterion and chose a design for row removal/re-addition during
+unchanged processes against a checkbox-only control. That design must settle
+feasibility and a bounded protocol before measurement; the k185 budget and every
+acceptance condition remain unchanged.
 The trial native observation/recovery mechanism remains unqualified for
 the demonstrated disagreement; unknown errors and self/missing targets cannot
 qualify recovery. The final painted retry also does not establish reliable

@@ -1,0 +1,201 @@
+{
+  "evidenceConsistent": true,
+  "nativeQualification": false,
+  "comparison": "inconclusive",
+  "currentHostInputsChecked": true,
+  "checkerSHA256": "989f95893631ffb19314c5ca45765b436fedb910d222352c76b905c944bf76d1",
+  "arms": {
+    "procedure": {
+      "intervals": {
+        "preliminary": {
+          "hostInputs": 2827,
+          "guestInputs": 3264,
+          "processes": [
+            {
+              "pid": 748,
+              "started": "Tue Sep 15 08:14:34 2026",
+              "command": "/Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one"
+            },
+            {
+              "pid": 1146,
+              "started": "Tue Sep 15 08:26:44 2026",
+              "command": "/Applications/Modaliser.app/Contents/MacOS/Modaliser"
+            }
+          ]
+        },
+        "measurement": {
+          "hostInputs": 2925,
+          "guestInputs": 3264,
+          "processes": [
+            {
+              "pid": 748,
+              "started": "Tue Sep 15 08:14:34 2026",
+              "command": "/Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one"
+            },
+            {
+              "pid": 1323,
+              "started": "Tue Sep 15 08:33:44 2026",
+              "command": "/Applications/Modaliser.app/Contents/MacOS/Modaliser"
+            }
+          ]
+        }
+      },
+      "preliminary": {
+        "granted": {
+          "terminalBytes": [
+            "71",
+            "1b5b42",
+            "78",
+            "1b5b41"
+          ],
+          "trustedKeyPairs": 4,
+          "native": [
+            true,
+            0,
+            true
+          ]
+        },
+        "denied": {
+          "terminalBytes": [
+            "71",
+            "1b5b42",
+            "78",
+            "1b5b41"
+          ],
+          "trustedKeyPairs": 4,
+          "native": [
+            false,
+            -25211,
+            false
+          ]
+        },
+        "restored": {
+          "terminalBytes": [
+            "71",
+            "1b5b42",
+            "78",
+            "1b5b41"
+          ],
+          "trustedKeyPairs": 4,
+          "native": [
+            true,
+            0,
+            true
+          ]
+        }
+      },
+      "entry": {
+        "snapshots": 70,
+        "cleanupSnapshots": 3,
+        "diagnostics": 43,
+        "measuredDiagnostics": 42,
+        "disagreements": 0,
+        "failure": null,
+        "dwellMilliseconds": 180001.008208,
+        "freezeCompletedBeforeDriverStart": false,
+        "elapsedMilliseconds": 216203.666792,
+        "stopped": true
+      }
+    },
+    "history": {
+      "intervals": {
+        "preliminary": {
+          "hostInputs": 2633,
+          "guestInputs": 3264,
+          "processes": [
+            {
+              "pid": 722,
+              "started": "Tue Sep 15 08:27:56 2026",
+              "command": "/Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one"
+            },
+            {
+              "pid": 1126,
+              "started": "Tue Sep 15 08:32:13 2026",
+              "command": "/Applications/Modaliser.app/Contents/MacOS/Modaliser"
+            }
+          ]
+        },
+        "measurement": {
+          "hostInputs": 2731,
+          "guestInputs": 3264,
+          "processes": [
+            {
+              "pid": 722,
+              "started": "Tue Sep 15 08:27:56 2026",
+              "command": "/Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one"
+            },
+            {
+              "pid": 1295,
+              "started": "Tue Sep 15 08:38:22 2026",
+              "command": "/Applications/Modaliser.app/Contents/MacOS/Modaliser"
+            }
+          ]
+        }
+      },
+      "preliminary": {
+        "granted": {
+          "terminalBytes": [
+            "71",
+            "1b5b42",
+            "78",
+            "1b5b41"
+          ],
+          "trustedKeyPairs": 4,
+          "native": [
+            true,
+            0,
+            true
+          ]
+        },
+        "denied": {
+          "terminalBytes": [
+            "71",
+            "1b5b42",
+            "78",
+            "1b5b41"
+          ],
+          "trustedKeyPairs": 4,
+          "native": [
+            false,
+            -25211,
+            false
+          ]
+        },
+        "restored": {
+          "terminalBytes": [
+            "71",
+            "1b5b42",
+            "78",
+            "1b5b41"
+          ],
+          "trustedKeyPairs": 4,
+          "native": [
+            true,
+            0,
+            true
+          ]
+        }
+      },
+      "entry": {
+        "snapshots": 33,
+        "cleanupSnapshots": 3,
+        "diagnostics": 7,
+        "measuredDiagnostics": 6,
+        "disagreements": 0,
+        "failure": {
+          "at": "2026-09-15T08:40:09.783Z",
+          "message": "AssertionError [ERR_ASSERTION]: acquisition reaches publication",
+          "stack": "AssertionError [ERR_ASSERTION]: acquisition reaches publication\n    at until (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/entry.mjs:42:24)\n    at async file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/entry.mjs:88:5"
+        },
+        "dwellMilliseconds": null,
+        "freezeCompletedBeforeDriverStart": true,
+        "elapsedMilliseconds": 47146.587208000004,
+        "stopped": true
+      }
+    }
+  },
+  "guestDifferences": [
+    "/Users/admin/.config/modaliser/sys/.bundle-fingerprint"
+  ],
+  "conditionalRepairedAuthorized": false
+}

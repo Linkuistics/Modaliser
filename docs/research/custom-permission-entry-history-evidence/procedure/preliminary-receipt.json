@@ -1,0 +1,8 @@
+{
+  "arm": "procedure",
+  "started": "2026-09-15T08:26:57.770Z",
+  "failure": {
+    "message": "Error: {\n  \"code\": \"DOWNLOAD_FAILED\",\n  \"details\": {\n    \"wire_details\": \"no such file: /tmp/k141-terminal-events.jsonl\",\n    \"wire_error\": \"download_failed\"\n  },\n  \"message\": \"Download failed on the target VM: no such file: /tmp/k141-terminal-events.jsonl\",\n  \"ok\": false,\n  \"schema_version\": \"1.0\"\n}\n",
+    "stack": "Error: {\n  \"code\": \"DOWNLOAD_FAILED\",\n  \"details\": {\n    \"wire_details\": \"no such file: /tmp/k141-terminal-events.jsonl\",\n    \"wire_error\": \"download_failed\"\n  },\n  \"message\": \"Download failed on the target VM: no such file: /tmp/k141-terminal-events.jsonl\",\n  \"ok\": false,\n  \"schema_version\": \"1.0\"\n}\n\n    at run (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/drive.mjs:15:34)\n    at read (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/guest.mjs:10:5)\n    at capture (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/capture.mjs:20:80)\n    at async phase (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/cohort.mjs:49:20)\n    at async cohort (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/procedure/cohort.mjs:73:3)\n    at async file:///Users/antony/Development/Modaliser/docs/research/custom-permission-entry-history-evidence/preliminary.mjs:20:3"
+  }
+}
