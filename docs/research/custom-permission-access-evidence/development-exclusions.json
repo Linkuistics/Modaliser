@@ -1,0 +1,10 @@
+{
+  "scope": "Development and guest setup observations, outside any runtime acceptance interval",
+  "items": [
+    "The inherited gate failed access-gate-red.swift before gate implementation; its assertion failure is retained in access-gate-red.json.",
+    "The first stale-positive mutation removed only the acceptance check. It still failed to grant because resume independently compared the original observation revision. That mutation passed the behavioral test and caused the mutation driver to fail; the final stale-positive-grant control removes acceptance validation and falsely labels the old result with the current revision. The final behavioral oracle rejects it.",
+    "The full candidate built once before formatting and again after formatting. The retained candidate-build.json/log describe the final formatted sources.",
+    "An agent screenshot command used the wrong noun and failed before any screenshot; the correct screen capture command and screenshots are retained in actions.jsonl and setup artifacts.",
+    "Guest Accessibility setup remained incomplete despite Settings on and one setup relaunch. No inherited runtime baseline, repaired runtime measurement or candidate deployment began in this clone."
+  ]
+}

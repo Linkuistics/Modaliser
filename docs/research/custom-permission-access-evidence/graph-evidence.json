@@ -1,0 +1,337 @@
+{
+  "tier": "Tier 2 verification",
+  "project": "Users-antony-Development-Modaliser",
+  "startupGeneration": "2026-09-15T02:00:51Z",
+  "searches": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "total: 7\nresults: 7  (rows: name label lines in out; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.docs.research.custom-permission-access-evidence.FocusExperiment.FocusEventExperiment (docs/research/custom-permission-access-evidence/FocusExperiment.swift):\n  permissionLost Method 294-314 0 15\nUsers-antony-Development-Modaliser.docs.research.custom-permission-access-evidence.KeyboardCapture.KeyboardCapture (docs/research/custom-permission-access-evidence/KeyboardCapture.swift):\n  checkPermission Method 172-190 2 10\n  permissionLost Method 166-168 2 4\nUsers-antony-Development-Modaliser.docs.research.custom-permission-access-evidence.KeyboardLibrary.KeyboardLibrary (docs/research/custom-permission-access-evidence/KeyboardLibrary.swift):\n  fireHotkeyHandler Method 210-239 1 12\n  permissionLost Method 117-140 1 11\n  startCaptureFunction Method 84-115 1 15\n  stopCaptureFunction Method 143-149 1 4\nhas_more: false\n"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ],
+  "traces": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "function: Users-antony-Development-Modaliser.docs.research.custom-permission-access-evidence.KeyboardLibrary.KeyboardLibrary.stopCaptureFunction\ndirection: both\ncallees_total: 2\ncallees: 2  (rows: name hop strategy confidence; qn = group prefix + \".\" + name)\nUsers-antony-Development-Modaliser.Sources.Modaliser.KeyboardHandlerRegistry.KeyboardHandlerRegistry:\n  stopTrackingFrontmostApp 1 heuristic 0.85\nUsers-antony-Development-Modaliser.docs.research.custom-permission-access-evidence.KeyboardCapture.KeyboardCapture:\n  stop 1 heuristic 0.07\ncallers_total: 0\ncallers: 0  (rows: name hop strategy confidence; qn = group prefix + \".\" + name)\n"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"name\":\"startCaptureFunction\",\"qualified_name\":\"Users-antony-Development-Modaliser.docs.research.custom-permission-access-evidence.KeyboardLibrary.KeyboardLibrary.startCaptureFunction\",\"label\":\"Method\",\"file_path\":\"/Users/antony/Development/Modaliser/docs/research/custom-permission-access-evidence/KeyboardLibrary.swift\",\"start_line\":84,\"end_line\":115,\"source\":\"    private func startCaptureFunction() throws -> Expr {\\n        guard keyboardCapture == nil else { return .void }\\n\\n        let registry = self.handlerRegistry\\n        let gate = self.permissionGate\\n        let capture = KeyboardCapture(permissionGate: permissionGate, onPermissionLost: { [weak self] in\\n            self?.permissionLost()\\n        }) { event in\\n            // Both keyDown and keyUp go to dispatch — the registry decides\\n            // what to do based on isKeyDown. The buffer needs key-up too so\\n            // we can drain or re-inject without leaving keys \\\"stuck down\\\"\\n            // in the focused app.\\n            guard let ticket = gate.ticket() else { return .passThrough }\\n            let result = registry.dispatch(\\n                keyCode: event.keyCode,\\n                modifiers: event.modifiers,\\n                isKeyDown: event.isKeyDown,\\n                permitted: { gate.permits(ticket) }\\n            )\\n            return result == .suppress ? .suppress : .passThrough\\n        }\\n        try capture.start()\\n        // Mirror the frontmost app into a cache the tap thread can read —\\n        // dispatch's arm path must not touch NSWorkspace off the main thread.\\n        registry.startTrackingFrontmostApp()\\n        keyboardCapture = capture\\n        // Also store globally to prevent GC from collecting the library\\n        KeyboardLibrary.sharedCapture = capture\\n        KeyboardLibrary.sharedRegistry = registry\\n        NSLog(\\\"KeyboardLibrary: capture started\\\")\\n        return .void\\n    }\\n\",\"callers\":0,\"callees\":7}"
+          }
+        ],
+        "structuredContent": {
+          "name": "startCaptureFunction",
+          "qualified_name": "Users-antony-Development-Modaliser.docs.research.custom-permission-access-evidence.KeyboardLibrary.KeyboardLibrary.startCaptureFunction",
+          "label": "Method",
+          "file_path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-access-evidence/KeyboardLibrary.swift",
+          "start_line": 84,
+          "end_line": 115,
+          "source": "    private func startCaptureFunction() throws -> Expr {\n        guard keyboardCapture == nil else { return .void }\n\n        let registry = self.handlerRegistry\n        let gate = self.permissionGate\n        let capture = KeyboardCapture(permissionGate: permissionGate, onPermissionLost: { [weak self] in\n            self?.permissionLost()\n        }) { event in\n            // Both keyDown and keyUp go to dispatch — the registry decides\n            // what to do based on isKeyDown. The buffer needs key-up too so\n            // we can drain or re-inject without leaving keys \"stuck down\"\n            // in the focused app.\n            guard let ticket = gate.ticket() else { return .passThrough }\n            let result = registry.dispatch(\n                keyCode: event.keyCode,\n                modifiers: event.modifiers,\n                isKeyDown: event.isKeyDown,\n                permitted: { gate.permits(ticket) }\n            )\n            return result == .suppress ? .suppress : .passThrough\n        }\n        try capture.start()\n        // Mirror the frontmost app into a cache the tap thread can read —\n        // dispatch's arm path must not touch NSWorkspace off the main thread.\n        registry.startTrackingFrontmostApp()\n        keyboardCapture = capture\n        // Also store globally to prevent GC from collecting the library\n        KeyboardLibrary.sharedCapture = capture\n        KeyboardLibrary.sharedRegistry = registry\n        NSLog(\"KeyboardLibrary: capture started\")\n        return .void\n    }\n",
+          "callers": 0,
+          "callees": 7
+        },
+        "isError": false
+      }
+    }
+  ],
+  "coverage": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"project\":\"Users-antony-Development-Modaliser\",\"signal\":\"best_effort\",\"indexed_at\":\"2026-09-15T02:24:48Z\",\"metadata\":{\"generation\":\"2026-09-15T02:24:48Z\",\"index_mode\":\"full\",\"recorded_at\":\"2026-09-15T02:25:03Z\",\"recording_status\":\"complete\",\"ignored_files_stored\":1334,\"ignored_files_total\":1334,\"hash_records_complete\":true,\"coverage_version\":3,\"generation_matches\":true},\"paths\":[{\"requested_path\":\"docs/research/custom-permission-access-evidence/KeyboardCapture.swift\",\"path\":\"docs/research/custom-permission-access-evidence/KeyboardCapture.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/KeyboardLibrary.swift\",\"path\":\"docs/research/custom-permission-access-evidence/KeyboardLibrary.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/KeyboardHandlerRegistry.swift\",\"path\":\"docs/research/custom-permission-access-evidence/KeyboardHandlerRegistry.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/KeyboardPermissionGate.swift\",\"path\":\"docs/research/custom-permission-access-evidence/KeyboardPermissionGate.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_changed\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/PermissionAccessWorker.swift\",\"path\":\"docs/research/custom-permission-access-evidence/PermissionAccessWorker.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_changed\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/NativePermissionProbe.swift\",\"path\":\"docs/research/custom-permission-access-evidence/NativePermissionProbe.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_changed\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/PermissionLossRoute.swift\",\"path\":\"docs/research/custom-permission-access-evidence/PermissionLossRoute.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_changed\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/FocusExperiment.swift\",\"path\":\"docs/research/custom-permission-access-evidence/FocusExperiment.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/BindingObservation.swift\",\"path\":\"docs/research/custom-permission-access-evidence/BindingObservation.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/InputProbe.swift\",\"path\":\"docs/research/custom-permission-access-evidence/InputProbe.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/LifetimeProbe.swift\",\"path\":\"docs/research/custom-permission-access-evidence/LifetimeProbe.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/SourceWire.swift\",\"path\":\"docs/research/custom-permission-access-evidence/SourceWire.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/SwiftCarrier.swift\",\"path\":\"docs/research/custom-permission-access-evidence/SwiftCarrier.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/ImageObservation.swift\",\"path\":\"docs/research/custom-permission-access-evidence/ImageObservation.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/ImagePreparation.swift\",\"path\":\"docs/research/custom-permission-access-evidence/ImagePreparation.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/ImageWire.swift\",\"path\":\"docs/research/custom-permission-access-evidence/ImageWire.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/build.mjs\",\"path\":\"docs/research/custom-permission-access-evidence/build.mjs\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/access-check.mjs\",\"path\":\"docs/research/custom-permission-access-evidence/access-check.mjs\",\"status\":\"no_recorded_issue\",\"freshness\":\"not_tracked\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/access-worker-check.swift\",\"path\":\"docs/research/custom-permission-access-evidence/access-worker-check.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"not_tracked\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/gate-check.swift\",\"path\":\"docs/research/custom-permission-access-evidence/gate-check.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_changed\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/tap-cleanup-check.mjs\",\"path\":\"docs/research/custom-permission-access-evidence/tap-cleanup-check.mjs\",\"status\":\"no_recorded_issue\",\"freshness\":\"not_tracked\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/escape-check.mjs\",\"path\":\"docs/research/custom-permission-access-evidence/escape-check.mjs\",\"status\":\"no_recorded_issue\",\"freshness\":\"not_tracked\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/replay-check.mjs\",\"path\":\"docs/research/custom-permission-access-evidence/replay-check.mjs\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_changed\",\"recommended_action\":\"read_source_and_reindex\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-permission-access-evidence/arbitration-check.mjs\",\"path\":\"docs/research/custom-permission-access-evidence/arbitration-check.mjs\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-native-host-evidence/HostAdmission.swift\",\"path\":\"docs/research/custom-native-host-evidence/HostAdmission.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift\",\"path\":\"docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"Package.swift\",\"path\":\"Package.swift\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]}],\"scopes\":[],\"caveat\":\"Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable.\"}"
+      }
+    ],
+    "structuredContent": {
+      "project": "Users-antony-Development-Modaliser",
+      "signal": "best_effort",
+      "indexed_at": "2026-09-15T02:24:48Z",
+      "metadata": {
+        "generation": "2026-09-15T02:24:48Z",
+        "index_mode": "full",
+        "recorded_at": "2026-09-15T02:25:03Z",
+        "recording_status": "complete",
+        "ignored_files_stored": 1334,
+        "ignored_files_total": 1334,
+        "hash_records_complete": true,
+        "coverage_version": 3,
+        "generation_matches": true
+      },
+      "paths": [
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/KeyboardCapture.swift",
+          "path": "docs/research/custom-permission-access-evidence/KeyboardCapture.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/KeyboardLibrary.swift",
+          "path": "docs/research/custom-permission-access-evidence/KeyboardLibrary.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/KeyboardHandlerRegistry.swift",
+          "path": "docs/research/custom-permission-access-evidence/KeyboardHandlerRegistry.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/KeyboardPermissionGate.swift",
+          "path": "docs/research/custom-permission-access-evidence/KeyboardPermissionGate.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_changed",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/PermissionAccessWorker.swift",
+          "path": "docs/research/custom-permission-access-evidence/PermissionAccessWorker.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_changed",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/NativePermissionProbe.swift",
+          "path": "docs/research/custom-permission-access-evidence/NativePermissionProbe.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_changed",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/PermissionLossRoute.swift",
+          "path": "docs/research/custom-permission-access-evidence/PermissionLossRoute.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_changed",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/FocusExperiment.swift",
+          "path": "docs/research/custom-permission-access-evidence/FocusExperiment.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/BindingObservation.swift",
+          "path": "docs/research/custom-permission-access-evidence/BindingObservation.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/InputProbe.swift",
+          "path": "docs/research/custom-permission-access-evidence/InputProbe.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/LifetimeProbe.swift",
+          "path": "docs/research/custom-permission-access-evidence/LifetimeProbe.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/SourceWire.swift",
+          "path": "docs/research/custom-permission-access-evidence/SourceWire.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/SwiftCarrier.swift",
+          "path": "docs/research/custom-permission-access-evidence/SwiftCarrier.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/ImageObservation.swift",
+          "path": "docs/research/custom-permission-access-evidence/ImageObservation.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/ImagePreparation.swift",
+          "path": "docs/research/custom-permission-access-evidence/ImagePreparation.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/ImageWire.swift",
+          "path": "docs/research/custom-permission-access-evidence/ImageWire.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/build.mjs",
+          "path": "docs/research/custom-permission-access-evidence/build.mjs",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/access-check.mjs",
+          "path": "docs/research/custom-permission-access-evidence/access-check.mjs",
+          "status": "no_recorded_issue",
+          "freshness": "not_tracked",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/access-worker-check.swift",
+          "path": "docs/research/custom-permission-access-evidence/access-worker-check.swift",
+          "status": "no_recorded_issue",
+          "freshness": "not_tracked",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/gate-check.swift",
+          "path": "docs/research/custom-permission-access-evidence/gate-check.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_changed",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/tap-cleanup-check.mjs",
+          "path": "docs/research/custom-permission-access-evidence/tap-cleanup-check.mjs",
+          "status": "no_recorded_issue",
+          "freshness": "not_tracked",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/escape-check.mjs",
+          "path": "docs/research/custom-permission-access-evidence/escape-check.mjs",
+          "status": "no_recorded_issue",
+          "freshness": "not_tracked",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/replay-check.mjs",
+          "path": "docs/research/custom-permission-access-evidence/replay-check.mjs",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_changed",
+          "recommended_action": "read_source_and_reindex",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-permission-access-evidence/arbitration-check.mjs",
+          "path": "docs/research/custom-permission-access-evidence/arbitration-check.mjs",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-native-host-evidence/HostAdmission.swift",
+          "path": "docs/research/custom-native-host-evidence/HostAdmission.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+          "path": "docs/research/custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        },
+        {
+          "requested_path": "Package.swift",
+          "path": "Package.swift",
+          "status": "no_recorded_issue",
+          "freshness": "metadata_match",
+          "recommended_action": "use_graph_with_best_effort_caveat",
+          "coverage": []
+        }
+      ],
+      "scopes": [],
+      "caveat": "Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable."
+    },
+    "isError": false
+  },
+  "limitations": [
+    "Graph trace to stopCaptureFunction omitted the LispKit Procedure callback; exact source shows registration and capture replacement. No no-callers/dead-code claim.",
+    "Some heuristic edges point to older research/shipping copies. Exact current source resolves material targets.",
+    "Changed gate/worker/probe/route/check source and new scripts were read directly after coverage reported metadata_changed or not_tracked; compiler and behavioral checks use current bytes.",
+    "Binary fixture/font files excluded from indexing are not graph evidence. The inherited runtime sys/profile is unverified in the setup guest.",
+    "Coverage is best effort and does not prove completeness.",
+    "coordination-verify.mjs was untracked in this generation and read directly in full before execution."
+  ],
+  "verificationCoverage": {
+  "project": "Users-antony-Development-Modaliser",
+  "signal": "best_effort",
+  "indexed_at": "2026-09-15T02:24:48Z",
+  "metadata": {
+    "generation": "2026-09-15T02:24:48Z",
+    "index_mode": "full",
+    "recorded_at": "2026-09-15T02:25:03Z",
+    "recording_status": "complete",
+    "ignored_files_stored": 1334,
+    "ignored_files_total": 1334,
+    "hash_records_complete": true,
+    "coverage_version": 3,
+    "generation_matches": true
+  },
+  "paths": [
+    {
+      "requested_path": "docs/research/custom-permission-access-evidence/coordination-verify.mjs",
+      "path": "docs/research/custom-permission-access-evidence/coordination-verify.mjs",
+      "status": "no_recorded_issue",
+      "freshness": "not_tracked",
+      "recommended_action": "read_source_and_reindex",
+      "coverage": []
+    }
+  ],
+  "scopes": [],
+  "caveat": "Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable."
+}
+}

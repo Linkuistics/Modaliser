@@ -356,9 +356,30 @@ observation and recovery mechanism, including disagreement between these APIs,
 outside Scheme and without blocking the tap callback or admission lock on AX.
 Retain every entered native call through its real return. Restoration still
 requires fresh explicit source acquisition and selection; it grants no old row
-or held readiness closure authority. k172 owns this mechanism and the original
-k169 authority/input/retry acceptance; k170 owns the subsequent independent
-selected/native/parked return cases and full retention reconciliation.
+or held readiness closure authority.
+
+The [coordination candidate](../research/custom-native-permission-coordination.md)
+uses one serial off-tap native observation worker. An entered read retains its
+occupied slot through actual return and delivery; stop rejects further work and
+late success without forgetting the read. Every loss fences older observation
+results, even during suspension. A current native usable-access result permits
+capture only after the tap has serviced its cleanup request and canonical modal
+cleanup has acknowledged completion. The tap must consume that request after
+its preceding callback returns: cleanup on the observing worker can finish
+before that callback creates an old arm or buffer. Each synthetic Escape post
+also checks the original event's keyboard ticket at its final admission boundary.
+Already admitted synchronous effects cannot be canceled atomically with the OS.
+
+These ownership and ordering schedules pass deterministic checks, including
+broken counter-controls, and the temporary candidate compiles. The trial remote
+AXRole probe, actual capture suspension/recovery and authority/input/image retry
+remain unqualified. Unknown AX errors and self/missing targets cannot qualify
+capture recovery. k173 delivers this coordination slice; k174 retains every
+original k172/k169 native acceptance condition, including common-mode notice
+expiry and complete same-process input and painted-image retry. k172/k169 remain
+live. k170 owns the subsequent independent selected/native/parked return cases
+and full retention reconciliation. No production adoption follows from these
+deterministic checks or the build.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold

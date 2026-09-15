@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "runtimeQualified": false,
+  "binaryDeployed": false,
+  "inputCount": 2612,
+  "originalBuildInputs": 2442,
+  "binarySHA256": "ae4ab3006b5f4b87a8fb498b4a0d56f96309da9998d03e4e15df9165486b39c3",
+  "commands": [
+    {
+      "command": [
+        "node",
+        "docs/research/custom-permission-access-evidence/access-check.mjs"
+      ],
+      "status": 0,
+      "stdout": "{\"scope\":\"deterministic candidate source; no native permission qualification\",\"hashes\":{\"KeyboardPermissionGate.swift\":\"b12eb8d1e50893a8a436f80c948c2a7f299c1281a866707e8def73124ac02d21\",\"PermissionAccessWorker.swift\":\"1d56bd6519bf4b57e7f2f67cab331e1299b19c51777e9985f858aa216832fc18\",\"gate-check.swift\":\"7d61ebda4b904ac4df06682f50f921bcc28efe722dbdac8d392d119a32c62dd8\",\"access-worker-check.swift\":\"da338e478f0a9be253587e6d54dda282efba651261827861d2628a4a7e33477e\",\"access-check.mjs\":\"2ad9c21f0da6526c03103a31a325cc3c56cb530e026cdda2125676fc53b3e570\"},\"results\":[{\"name\":\"gate\",\"status\":0,\"signal\":null,\"output\":\"permission generation: stale work, native success, tap/canonical cleanup and repeated loss pass\\n\",\"failure\":\"\"},{\"name\":\"worker\",\"status\":0,\"signal\":null,\"output\":\"serial access worker: exclusion, real-return lifetime, stop, unknown, reentrant denial and stale success pass\\n\",\"failure\":\"\"},{\"name\":\"trust-only\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:10: Precondition failed: completed cleanup plus trust alone is insufficient\"},{\"name\":\"stale-positive-grant\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:85: Precondition failed: stale positive revived capture\"},{\"name\":\"stop-forgets-call\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:105: Precondition failed\"},{\"name\":\"stopped-success\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:110: Precondition failed: stopped worker granted recovery\"},{\"name\":\"unknown-success\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:128: Precondition failed\"}]}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "docs/research/custom-permission-access-evidence/tap-cleanup-check.mjs"
+      ],
+      "status": 0,
+      "stdout": "{\"scope\":\"exact methods/registry with inert OS and Scheme; no native delivery claim\",\"hashes\":{\"KeyboardCapture.swift\":\"00b380397777cbbeb5be58a46b21cad4ba5087a51ed31a7f20e4ae5654adb12f\",\"KeyboardLibrary.swift\":\"79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87\",\"KeyboardHandlerRegistry.swift\":\"05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797\"},\"results\":[{\"mutant\":false,\"status\":0,\"signal\":null,\"output\":\"late arm/buffer cleanup and armed Escape ticket schedules pass\\n\",\"error\":\"\"},{\"mutant\":true,\"status\":1,\"signal\":null,\"output\":\"cleanup violations: [\\\"late-arm\\\", \\\"late-buffer\\\"]\\n\",\"error\":\"\"}]}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "docs/research/custom-permission-access-evidence/escape-check.mjs"
+      ],
+      "status": 0,
+      "stdout": "{\"sourceSHA256\":\"05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797\",\"results\":[{\"mutant\":false,\"status\":0,\"output\":\"five Escape admission schedules pass\\n\",\"error\":\"\"},{\"mutant\":true,\"status\":1,\"output\":\"Escape violations: [\\\"after-unlock\\\", \\\"restored-old\\\", \\\"construction\\\", \\\"between-posts\\\"]\\n\",\"error\":\"\"}]}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "docs/research/custom-permission-access-evidence/replay-check.mjs"
+      ],
+      "status": 0,
+      "stdout": "{\"sourceSHA256\":\"79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87\",\"corrected\":true,\"results\":[{\"mutant\":false,\"status\":0,\"stdout\":\"six detached-buffer/native-admission schedules pass\\n\",\"stderr\":\"\"},{\"mutant\":true,\"status\":1,\"stdout\":\"replay violations: [\\\"detached-denied\\\", \\\"detached-restored\\\", \\\"construction-restored\\\", \\\"between-posts\\\"]\\n\",\"stderr\":\"\"}]}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "docs/research/custom-permission-access-evidence/arbitration-check.mjs"
+      ],
+      "status": 0,
+      "stdout": "[{\"name\":\"candidate\",\"status\":0,\"signal\":null,\"output\":\"exact arbitration methods: cleanup loss, repeated loss, explicit retry passed\\n\",\"failure\":\"\"},{\"name\":\"extracted-intent\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/extracted-intent.swift:70: Precondition failed: extracted intent survived loss\"},{\"name\":\"repeated-loss\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/repeated-loss.swift:77: Precondition failed: repeated loss preserved pending intent\"}]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "xcrun",
+        "swift-format",
+        "lint",
+        "--strict",
+        "--configuration",
+        "docs/research/custom-permission-access-evidence/.swift-format",
+        "docs/research/custom-permission-access-evidence/PermissionAccessWorker.swift",
+        "docs/research/custom-permission-access-evidence/NativePermissionProbe.swift",
+        "docs/research/custom-permission-access-evidence/KeyboardPermissionGate.swift",
+        "docs/research/custom-permission-access-evidence/access-worker-check.swift",
+        "docs/research/custom-permission-access-evidence/gate-check.swift"
+      ],
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "receiptHashes": {
+    "access-check.json": "abc2f539f99aefb9d01ab976a7d27f588504814b9d5a7cd6549e087bd0d90389",
+    "tap-cleanup-check.json": "9bbfadcd620d9999a57b0a1efcbe3e84bd4f9e3747ed4e767b0771f8c0bf05ce",
+    "escape-check.json": "914117511b2a091ddcba24bd728857e5d4ec77b8e413b7a9669ca984fba91287",
+    "replay-check.json": "3ff69329c3270e70fa0968cc645e862063db87e3577467ad94dcb64dcc60307b",
+    "arbitration-check.json": "b2640d724a366785954343b8103f249ab030ecedbcf8a9c68c565ba5c9ebe4e7",
+    "candidate-build.log": "0f753b92d23064fa7a93da642e146c5cc46858116c55e8c888089bf49360b0ec"
+  },
+  "limits": "Deterministic sources/seams only; inherited runtime copies unverified in setup clone; k174 owns native acceptance."
+}

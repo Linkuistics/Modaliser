@@ -1,0 +1,12 @@
+{
+  "scope": "excluded setup only",
+  "receipt": {
+    "command": "sw_vers\nps -axo pid,lstart,comm | /usr/bin/egrep \"(/Modaliser|/MacOS/Code)$\"\nshasum -a 256 /Applications/Modaliser.app/Contents/MacOS/Modaliser /tmp/k160-permission-stimulus",
+    "exit_code": 0,
+    "ok": true,
+    "schema_version": "1.0",
+    "stderr": "",
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\n  700 Tue Sep 15 02:12:03 2026     /Applications/Visual Studio Code.app/Contents/MacOS/Code\n  917 Tue Sep 15 02:22:55 2026     /Applications/Modaliser.app/Contents/MacOS/Modaliser\n19d3f14af90e03a5bacd99caa1c266e31fd496118e5b7ed98c8c0cda764fe6a1  /Applications/Modaliser.app/Contents/MacOS/Modaliser\n057e3f1ad841bd8131c86d81a887f81d1ec0328d352f735ef1cc46add279805d  /tmp/k160-permission-stimulus",
+    "timed_out": false
+  }
+}

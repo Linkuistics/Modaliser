@@ -24,3 +24,17 @@ Existing seams and accepted input-transition limitation apply; no requirements r
 - The corrected temporary candidate builds with Command Line Tools selected explicitly. Guest setup for the new ad hoc executable is still in progress; setup permission changes/relaunches are excluded from the final live interval.
 
 - The queued-publication preflight exposed true trust with actual apiDisabled, leaving bindingWanted live. The earlier suspected process change was a setup journal observation; preflight itself used PID 1476. Its lack of revocation is an observation defect, not a demonstrated deadlock. A live stack showed the default timer still running. k171 now freezes this counterexample; k172 retains all of this brief’s original acceptance requirements.
+
+## Coordination result and remaining acceptance
+
+custom-native-permission-coordination-k173 delivers the separately compiled
+candidate and deterministic counter-controls for serial native observation,
+stale success, tap-ordered cleanup, old buffers and each synthetic Escape post.
+The single review's two findings are addressed at those executable seams. See
+docs/research/custom-native-permission-coordination.md. The fresh owned guest
+was stopped after excluded setup; no repaired runtime measurement began.
+custom-native-permission-runtime-qualification-k174 retains ALL original
+k172/k169 runtime authority, actual-denial, held-return, common-mode, settled
+input and painted-image retry acceptance. AXRole remains a trial observation.
+Neither k172 nor k169 closes; k170's independent drain/full-rollup work and all
+production/product-limit owners remain live.

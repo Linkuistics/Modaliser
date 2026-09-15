@@ -43,3 +43,17 @@ permission or install action; no automatic restart remedy or recovery subsystem.
 - Source authority and the independently held selected/native/parked matrix require separate runtime cohorts. Decompose at that seam: first qualify permission authority through real source acquisition, readiness and queued publication; the following design retains the image/prepared/focus-return and parked/disposal matrix plus every original rollup obligation. No narrower result closes this node or earns production planning.
 - Own and explicitly pin TestAnyware guest custom-permission-retention-k163. Its initial display request fell back to 1024x768 because the host-selected Swift toolchain could not compile the helper; resolve setup before measuring and retain the exclusion. All GUI and permission actions remain inside owned guests.
 - The authority work exposed an additional native-observation defect and decomposed at that seam. custom-native-permission-observations-k171 retains a frozen true-trust/apiDisabled counterexample, a bad queued-readiness grant, denied input loss and same-process restored input. The candidate is rejected; docs/research/custom-native-permission-observations.md and the current spec carry the durable result. custom-native-permission-authority-k172 preserves every original k169 acceptance requirement and must resolve capture/authority observation together; custom-native-permission-drain-k170 retains every remaining independent return and full-rollup obligation.
+
+## Coordination result and remaining acceptance
+
+custom-native-permission-coordination-k173 delivers the separately compiled
+candidate and deterministic counter-controls for serial native observation,
+stale success, tap-ordered cleanup, old buffers and each synthetic Escape post.
+The single review's two findings are addressed at those executable seams. See
+docs/research/custom-native-permission-coordination.md. The fresh owned guest
+was stopped after excluded setup; no repaired runtime measurement began.
+custom-native-permission-runtime-qualification-k174 retains ALL original
+k172/k169 runtime authority, actual-denial, held-return, common-mode, settled
+input and painted-image retry acceptance. AXRole remains a trial observation.
+Neither k172 nor k169 closes; k170's independent drain/full-rollup work and all
+production/product-limit owners remain live.
