@@ -1,0 +1,24 @@
+{
+  "observedAt": "2026-09-15T00:37:04.973Z",
+  "vm": "custom-permission-acceptance-k168",
+  "display": {
+    "width": 1920,
+    "height": 1080
+  },
+  "os": {
+    "response": {
+      "command": "sw_vers",
+      "exit_code": -1,
+      "ok": true,
+      "schema_version": "1.0",
+      "stderr": "Process timed out after 30s",
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71",
+      "timed_out": true
+    },
+    "interpretation": "Complete three version fields retained; launcher timeout does not establish process exit."
+  },
+  "architecture": "arm64\n",
+  "appPID": 958,
+  "codeVersion": "1.137.0",
+  "setupClones": "Two owned setup clones were stopped before measurement (wrong display size); the current third clone uses the same reserved id, configured through Command Line Tools."
+}

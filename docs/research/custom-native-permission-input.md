@@ -10,11 +10,12 @@ the first key can be lost when that key is what makes the callback observe
 denial. Forwarding that current event through the callback proxy also fails.
 
 This is the deliverable of `custom-native-permission-suspension-k164`, the first
-child of `custom-native-permission-input-k162`. The parent retains every original
-requirement. `custom-native-permission-transition-k165` must resolve the first
-key boundary before `custom-native-permission-retention-k163` qualifies source
-authority and held native work. Nothing here ships a capture change or grants
-adoption of the image handoff.
+child of `custom-native-permission-input-k162`. The later
+[input acceptance report](custom-native-permission-input-acceptance.md) reconciles
+the complete parent contract under the human-accepted live-transition limitation
+and closes k162/k165. `custom-native-permission-retention-k163` still qualifies
+source authority and held native work. Nothing here ships a capture change or
+grants adoption of the image handoff.
 
 ## Exact subjects and scope
 
@@ -177,9 +178,10 @@ The inherited source can still report ready after the fresh denial sample.
 The ordinary-input cohort preserves that counterexample rather than changing
 source authority to make the input test pass. k163 still owes actual loss during
 acquisition, ready/selected and independently held native work; retained work
-and subscriptions must survive until actual return. k165 first owes a supported
-transition behavior without ordinary-key loss, duplicate delivery or stale
-effects. The no-restart and live-state contracts remain unchanged.
+and subscriptions must survive until actual return. The later transition ADR
+and input acceptance explicitly permit live-transition loss while preserving
+settled input, no duplication and no stale replay. The no-restart and live-state
+contracts remain unchanged.
 
 ## Verification and exclusions
 

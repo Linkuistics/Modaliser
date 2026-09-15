@@ -1,0 +1,121 @@
+{
+  "name": "pilot-third-stale",
+  "started": "2026-09-15T00:29:31.032Z",
+  "input": [
+    {
+      "key": "f6",
+      "started": "2026-09-15T00:29:32.935Z",
+      "down": {
+        "key": "f6",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "f6",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:29:33.773Z"
+    },
+    {
+      "key": "q",
+      "started": "2026-09-15T00:29:39.317Z",
+      "down": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:29:40.155Z"
+    },
+    {
+      "key": "down",
+      "started": "2026-09-15T00:29:40.156Z",
+      "down": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:29:40.995Z"
+    },
+    {
+      "key": "h",
+      "started": "2026-09-15T00:29:48.331Z",
+      "down": {
+        "key": "h",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "h",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:29:49.168Z"
+    }
+  ],
+  "off": {
+    "action": 0,
+    "actionReturned": 1789432177.167836,
+    "after": 0,
+    "before": 1,
+    "ended": 1789432177.170057,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432177.170006,
+        "value": 0
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 0,
+    "started": 1789432177.166559,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789432181.766615,
+    "after": 1,
+    "before": 0,
+    "ended": 1789432181.781575,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432181.781376,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 1,
+    "started": 1789432181.765332,
+    "launcherTimedOut": true,
+    "launcherExit": -1
+  },
+  "ended": "2026-09-15T00:29:49.818Z"
+}

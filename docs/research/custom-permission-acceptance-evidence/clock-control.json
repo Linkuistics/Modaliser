@@ -1,0 +1,63 @@
+{
+  "baseline": "docs/research/custom-permission-listen-evidence/ax-only-final-a-edge.json",
+  "proof": {
+    "label": "ax-only-final-a",
+    "process": 1832,
+    "targetPID": 828,
+    "input": "\u001b[Bx\u001b[A",
+    "callbackFirst": true,
+    "completeInput": false,
+    "lossAfterSwitchReturnSeconds": 0.06650590896606445,
+    "terminalFirstAfterLossSeconds": 0.48484015464782715,
+    "permission": "accessibility",
+    "listening": true,
+    "trusted": false,
+    "independentListenConsent": 0,
+    "independentListenState": "absent",
+    "tapStages": [
+      "tap-entry",
+      "permission-suspended",
+      "permission-pass",
+      "permission-cleaned",
+      "tap-entry",
+      "permission-pass"
+    ],
+    "sourceStillReady": true
+  },
+  "rejected": [
+    "missing listen observations",
+    "stale restoration",
+    "missing consent linkage",
+    "other permission changed",
+    "reused consent publication",
+    "different terminal identity",
+    "different same-class target",
+    "different active element",
+    "missing input",
+    "uncompleted key",
+    "stale focus",
+    "reused after snapshot",
+    "contradictory trust journal",
+    "lost native interval",
+    "missing terminal input",
+    "synthetic target input",
+    "target input before denial",
+    "false callback-first order",
+    "missing native key identity",
+    "callback after completed capture",
+    "loss after terminal input"
+  ],
+  "clockControls": [
+    "guest clock minus twelve hours",
+    "guest clock plus twelve hours"
+  ],
+  "receiptDerivation": "Only missing host-side off/on receipt brackets are read from the exact predecessor actions.jsonl invocation matched by its native started field. Original observations remain unchanged.",
+  "offHost": {
+    "started": "2026-09-14T19:32:49.645Z",
+    "ended": "2026-09-14T19:32:49.790Z"
+  },
+  "onHost": {
+    "started": "2026-09-14T19:32:52.795Z",
+    "ended": "2026-09-14T19:32:57.819Z"
+  }
+}

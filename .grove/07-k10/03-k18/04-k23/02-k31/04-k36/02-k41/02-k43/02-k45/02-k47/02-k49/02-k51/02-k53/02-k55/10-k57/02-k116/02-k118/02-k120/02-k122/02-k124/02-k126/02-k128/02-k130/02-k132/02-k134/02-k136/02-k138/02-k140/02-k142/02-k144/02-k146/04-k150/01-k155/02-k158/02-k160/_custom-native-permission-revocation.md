@@ -67,8 +67,8 @@ k162 decomposed into custom-native-permission-suspension-k164 and
 custom-native-permission-transition-k165. The suspension candidate restores
 ordinary input after denial is observed and capture is disabled, but the first
 key can already be lost. The callback-proxy forwarding control also fails that
-case. Consume docs/research/custom-native-permission-input.md and complete k165
-before using the candidate for k163's independent source/retained-work lifecycle
+case. Consume docs/research/custom-native-permission-input.md and the completed
+k168 qualification below before k163's independent source/retained-work lifecycle
 qualification. The inherited ready flag during denial remains a known defect.
 
 The human accepted the bounded permission-transition limitation established by
@@ -79,6 +79,36 @@ lost-key bound, polling deadline or automatic restart remedy is adopted. The
 durable decision is docs/adr/live-permission-changes-may-lose-input.md, with
 evidence in docs/research/custom-native-permission-listen-consent.md. Settled
 granted/denied/restored input, no duplication or stale replay, notice lifetime and
-fresh painted-image retry remain k168's acceptance work. k163 must still repair
+fresh painted-image retry are now qualified by k168. k163 must still repair
 source authority and qualify every held-work/actual-return obligation above;
 the accepted input limitation does not waive any of them.
+
+## Qualified candidate for k163
+
+custom-native-permission-input-acceptance-k168 is complete and closes both
+custom-native-permission-input-k162 and custom-native-permission-transition-k165.
+Consume docs/research/custom-native-permission-input-acceptance.md and
+docs/research/custom-permission-acceptance-evidence/subject.json. The candidate
+uses the original active session tap with observed-loss suspension and generation
+fences; no independent Input Monitoring consent was requested. Its compiled
+executable is e1da78ba7b2cf4175d92a2325ec4231682a619ced3fc5dead36cc14b6706d664.
+Complete replacement/build manifests, runtime sys, 2,600 frozen host inputs,
+3,264 guest identities and stopped-guest receipts are retained. Recheck with
+node docs/research/custom-permission-acceptance-oracle/verify.mjs.
+
+Granted, settled-denied and restored ordinary input, stale-list cleanup, notice
+expiry/departure, fresh painted image keyboard retry and matched normal returns
+pass. The final timing case observes denial on q-up after q-down has passed;
+q is lost and later keys arrive once. The original checker assumed q-down
+denial; the separate hashed offline oracle preserves either exact callback phase
+without changing frozen runtime/driver inputs. An earlier suspension control is
+not used for that timing claim. All three attempts and every exclusion remain.
+
+The inherited source-ready flag still survives denial. k163 must revoke source
+authority outside Scheme admission and independently qualify acquisition, image
+reads/prepared targets/focus return, parked ownership, subscriptions and explicit
+cleanup until actual outstanding work returns. Preserve the successful input and
+normal-return controls while composing those changes. No-origin notice tests use
+the existing prepare/admit fixture with capture suspended; automatic notice
+routing from capture loss remains unqualified. No original k160/k158/k155
+condition is removed. Start a new owned pinned guest for k163.

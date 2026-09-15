@@ -1,0 +1,96 @@
+{
+  "name": "pilot-fourth-tracking",
+  "started": "2026-09-15T00:32:14.865Z",
+  "fixtureSeam": "prepare/admit while keyboard capture is suspended",
+  "off": {
+    "action": 0,
+    "actionReturned": 1789432338.2780771,
+    "after": 0,
+    "before": 1,
+    "ended": 1789432338.2803411,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432338.280292,
+        "value": 0
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 1,
+    "started": 1789432338.2768059,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "input": [
+    {
+      "key": "q",
+      "started": "2026-09-15T00:32:21.508Z",
+      "down": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:32:22.348Z"
+    },
+    {
+      "key": "down",
+      "started": "2026-09-15T00:32:22.348Z",
+      "down": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:32:23.185Z"
+    }
+  ],
+  "expiry": {
+    "mode": "NSEventTrackingRunLoopMode",
+    "seconds": 8.001477003097534
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789432357.39309,
+    "after": 1,
+    "before": 0,
+    "ended": 1789432357.394583,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432357.394501,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 0,
+    "started": 1789432357.391739,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "ended": "2026-09-15T00:32:39.205Z"
+}

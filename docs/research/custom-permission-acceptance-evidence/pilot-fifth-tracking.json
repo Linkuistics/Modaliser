@@ -1,0 +1,96 @@
+{
+  "name": "pilot-fifth-tracking",
+  "started": "2026-09-15T00:33:49.528Z",
+  "fixtureSeam": "prepare/admit while keyboard capture is suspended",
+  "off": {
+    "action": 0,
+    "actionReturned": 1789432433.0046082,
+    "after": 0,
+    "before": 1,
+    "ended": 1789432433.006925,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432433.006847,
+        "value": 0
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 0,
+    "started": 1789432433.003067,
+    "launcherTimedOut": true,
+    "launcherExit": -1
+  },
+  "input": [
+    {
+      "key": "q",
+      "started": "2026-09-15T00:34:01.061Z",
+      "down": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:34:01.899Z"
+    },
+    {
+      "key": "down",
+      "started": "2026-09-15T00:34:01.899Z",
+      "down": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:34:02.739Z"
+    }
+  ],
+  "expiry": {
+    "mode": "NSEventTrackingRunLoopMode",
+    "seconds": 8.006858110427856
+  },
+  "on": {
+    "action": 0,
+    "actionReturned": 1789432456.932609,
+    "after": 1,
+    "before": 0,
+    "ended": 1789432456.934459,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432456.934379,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 0,
+    "started": 1789432456.93117,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "ended": "2026-09-15T00:34:18.763Z"
+}

@@ -107,8 +107,12 @@ therefore does not qualify this active filter as the transition remedy. The
 accepted [permission-transition limitation](../adr/live-permission-changes-may-lose-input.md)
 permits input loss during live permission changes, with observed-loss suspension,
 stale-input cancellation and explicit retry, and adds no permission requirement.
-Final input acceptance under that boundary, authority repair and revocation
-during outstanding work remain unqualified. Outstanding layout cases,
+A [final input acceptance experiment](../research/custom-native-permission-input-acceptance.md)
+qualifies settled granted/denied/restored input, stale-input cancellation, fresh
+painted-image retry, notice lifetime and matched normal returns under that
+boundary. Its transition control loses q after q-down passes and q-up observes
+denial; the earlier-suspension control remains a separate timing case. Authority
+repair and revocation during outstanding work remain unqualified. Outstanding layout cases,
 product limits and complete final acceptance also remain prerequisites for
 adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -268,8 +272,9 @@ for entered native work. Printable and arrow keys reach the original terminal
 with the suspension candidate's tap disabled. Its preservation controls use the
 existing prepare/admit fixture seam to show this notice while shortcuts are
 unavailable; they do not qualify an automatic feedback route from capture loss.
-The accepted transition limitation below applies; settled ordinary input and
-the complete retry behavior still require final acceptance.
+The accepted transition limitation below applies. The final input acceptance
+experiment preserves settled ordinary input and explicit painted-image retry;
+an automatic feedback route from capture loss remains unqualified.
 
 Observe permission outside Scheme admission, revoke future authority when loss
 is observed, and preserve actual-return ownership for existing work. Restoring
@@ -318,6 +323,10 @@ duplicate delivery nor stale buffered keys or selections taking effect later is
 permitted during the transition. No bound on lost keys or permission-observation
 latency is established. The [decision record](../adr/live-permission-changes-may-lose-input.md)
 states the trade-off and the evidence needed to reopen the stronger guarantee.
+The final input acceptance experiment satisfies this bounded input contract in
+the same app and editor processes, including denial first observed on a key-up
+callback. It preserves exact down/up identities rather than assuming that a
+successful Settings return immediately changes every calling-process trust read.
 The source-ready flag during denial and held-return obligations remain
 independent work; capture suspension does not repair or waive them.
 
@@ -672,6 +681,9 @@ transition input is lost; an early-suspension pass is not that timing case. Chec
 stale-input cancellation, no automatic restart, a fresh painted-image keyboard
 retry after restoration, no-origin notice departure/expiry and actual-return
 ownership. An accepted transition loss does not complete those other checks.
+The retained input acceptance experiment passes those input, notice, retry and
+normal-return checks. Permission-first source cancellation and independently
+held-return qualification remain required before adoption.
 
 Preserve Integrated Browser's passing page-reading controls, notebook row
 selection and the separately withdrawn notebook cell-focus remedy. Provider

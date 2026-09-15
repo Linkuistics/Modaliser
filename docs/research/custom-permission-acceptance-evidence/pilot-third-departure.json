@@ -1,0 +1,92 @@
+{
+  "name": "pilot-third-departure",
+  "started": "2026-09-15T00:30:18.556Z",
+  "fixtureSeam": "prepare/admit while keyboard capture is suspended",
+  "off": {
+    "action": 0,
+    "actionReturned": 1789432221.845362,
+    "after": 0,
+    "before": 1,
+    "ended": 1789432221.857429,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "off",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432221.857335,
+        "value": 0
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 1,
+    "started": 1789432221.84358,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "input": [
+    {
+      "key": "q",
+      "started": "2026-09-15T00:30:24.760Z",
+      "down": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "q",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:30:25.654Z"
+    },
+    {
+      "key": "down",
+      "started": "2026-09-15T00:30:25.655Z",
+      "down": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "up": {
+        "key": "down",
+        "ok": true,
+        "schema_version": "1.0"
+      },
+      "ended": "2026-09-15T00:30:26.571Z"
+    }
+  ],
+  "on": {
+    "action": 0,
+    "actionReturned": 1789432229.2933888,
+    "after": 1,
+    "before": 0,
+    "ended": 1789432229.295219,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789432229.2950978,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 712,
+    "pidBefore": 712,
+    "settingsPID": 804,
+    "staleNodes": 0,
+    "started": 1789432229.29163,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "ended": "2026-09-15T00:30:30.969Z"
+}

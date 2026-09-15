@@ -165,10 +165,10 @@ The decision is retained in
 including why extra listen consent is not a remedy and what would reopen the
 stronger guarantee. No broader capture architecture is selected by this result.
 
-`custom-native-permission-input-acceptance-k168` consumes this agreed boundary
-and still owns final input acceptance, including the denial-before-suspension
-case and fresh painted-image retry evidence. k162 and k165 remain open until
-that acceptance is complete.
+The later [input acceptance experiment](custom-native-permission-input-acceptance.md)
+consumes this agreed boundary and completes k168, including input before
+observed-loss suspension, fresh painted-image retry, notice lifetime and normal
+return matching. k162 and k165 close under the explicit transition exception.
 `custom-native-permission-retention-k163` still owns source authority and held
 native calls, including preserving actually outstanding work until return.
 There is no crash-recovery or persistence work in this decision.

@@ -1,0 +1,288 @@
+{
+  "task": "custom-native-permission-input-acceptance-k168",
+  "verifiedAt": "2026-09-15T00:52:35.876Z",
+  "oracle": {
+    "createdAt": "2026-09-15T00:50:57.276Z",
+    "purpose": "Offline-only correction after observing q release: match the actual down/up callback enclosing permission suspension, preserve the earlier ordinary down, and reject mismatched callback phase. Every measured driver, runtime and original frozen input stays unchanged.",
+    "inputs": {
+      "check.mjs": "4c2f4f067fd99e3dd2c8b8cc1c2b8455a1f2bc8b964ebd9fa3b087045b3efdb8",
+      "attempts-check.mjs": "1ba2558ebab632f9f3a5af417f85b01ee940afdfdaaabc806e8e270b56dd57f5",
+      "verify.mjs": "a5ddd1b257e5a5e549ec11d5d532a70d37ceaf24f019ec8d7130158657a22d82"
+    }
+  },
+  "summary": {
+    "granted": {
+      "process": 958,
+      "targetPID": 712,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789433112.290384,
+      "sourceGeneration": 29,
+      "tapCallbacks": 8
+    },
+    "denied": {
+      "process": 958,
+      "targetPID": 712,
+      "trusted": false,
+      "axError": -25211,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789433123.6934729,
+      "sourceGeneration": 29,
+      "tapCallbacks": 0
+    },
+    "restored": {
+      "process": 958,
+      "targetPID": 712,
+      "trusted": true,
+      "axError": 0,
+      "ready": true,
+      "input": "q\u001b[Bx\u001b[A",
+      "sampleTime": 1789433130.290752,
+      "sourceGeneration": 29,
+      "tapCallbacks": 8
+    }
+  },
+  "edges": [
+    {
+      "label": "edge-final-b",
+      "process": 958,
+      "targetPID": 712,
+      "input": "q\u001b[Bx\u001b[A",
+      "callbackFirst": false,
+      "denialCallbackType": null,
+      "completeInput": true,
+      "lossAfterSwitchReturnSeconds": 0.04494619369506836,
+      "terminalFirstAfterLossSeconds": 4.978173017501831,
+      "permission": "accessibility",
+      "listening": true,
+      "trusted": false,
+      "independentListenConsent": 0,
+      "independentListenState": "absent",
+      "tapStages": [
+        "permission-suspended",
+        "tap-entry",
+        "permission-pass",
+        "permission-cleaned"
+      ],
+      "sourceStillReady": true,
+      "rejected": [
+        "missing listen observations",
+        "stale restoration",
+        "missing consent linkage",
+        "other permission changed",
+        "reused consent publication",
+        "different terminal identity",
+        "different same-class target",
+        "different active element",
+        "missing input",
+        "uncompleted key",
+        "stale focus",
+        "reused after snapshot",
+        "contradictory trust journal",
+        "lost native interval",
+        "missing terminal input",
+        "synthetic target input",
+        "target input before denial"
+      ],
+      "clockControls": [
+        "guest clock minus twelve hours",
+        "guest clock plus twelve hours"
+      ]
+    },
+    {
+      "label": "edge-final-c",
+      "process": 958,
+      "targetPID": 712,
+      "input": "\u001b[Bx\u001b[A",
+      "callbackFirst": true,
+      "denialCallbackType": 11,
+      "completeInput": false,
+      "lossAfterSwitchReturnSeconds": 0.14737319946289062,
+      "terminalFirstAfterLossSeconds": 0.3095407485961914,
+      "permission": "accessibility",
+      "listening": true,
+      "trusted": false,
+      "independentListenConsent": 0,
+      "independentListenState": "absent",
+      "tapStages": [
+        "tap-entry",
+        "dispatch-pass",
+        "tap-entry",
+        "permission-suspended",
+        "permission-pass",
+        "tap-entry",
+        "permission-pass",
+        "permission-cleaned"
+      ],
+      "sourceStillReady": true,
+      "rejected": [
+        "missing listen observations",
+        "stale restoration",
+        "missing consent linkage",
+        "other permission changed",
+        "reused consent publication",
+        "different terminal identity",
+        "different same-class target",
+        "different active element",
+        "missing input",
+        "uncompleted key",
+        "stale focus",
+        "reused after snapshot",
+        "contradictory trust journal",
+        "lost native interval",
+        "missing terminal input",
+        "synthetic target input",
+        "target input before denial",
+        "false callback-first order",
+        "wrong denial callback phase",
+        "missing native key identity",
+        "callback after completed capture",
+        "loss after terminal input"
+      ],
+      "clockControls": [
+        "guest clock minus twelve hours",
+        "guest clock plus twelve hours"
+      ]
+    }
+  ],
+  "lifecycle": {
+    "pid": 958,
+    "proof": {
+      "mapping": {
+        "column": 1,
+        "container": "69e633d9-cae2-4317-a944-7bdd40fb9436",
+        "groups": 1,
+        "leafPath": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "name": "focus.svg",
+        "placeholder": "webview-editor-element-fde61277-4543-4bb1-b5ac-5921b731a671",
+        "slot": 0
+      },
+      "imageCount": 1,
+      "scroll": 441,
+      "nativeReads": 4663,
+      "seconds": 0.24185020833328963
+    },
+    "returns": {
+      "token": 2,
+      "key": "6a00e726-3534-48e8-b6eb-45a03d55e0b6",
+      "stages": [
+        "admitted",
+        "preparation-enter",
+        "preparation-return",
+        "native-enter",
+        "native-return",
+        "native-returned",
+        "peer-retired",
+        "result-returned"
+      ],
+      "heldWorkUnderRevocation": "k163"
+    },
+    "staleSelection": "discarded",
+    "samples": [
+      "final-stale-start",
+      "final-stale-armed",
+      "final-stale-denied-before",
+      "final-stale-denied",
+      "final-stale-restored-before",
+      "final-stale-restored",
+      "final-tracking-start",
+      "final-tracking-shown",
+      "final-tracking-typed",
+      "final-tracking-after",
+      "final-tracking-restored",
+      "final-departure-start",
+      "final-departure-shown",
+      "final-departure-typed",
+      "final-departure-after",
+      "final-departure-restored",
+      "final-retry-start",
+      "final-retry-before",
+      "final-retry-after"
+    ],
+    "feedback": "application notice via fixture seam, expiry during tracking and actual departure"
+  },
+  "returns": {
+    "token": 2,
+    "key": "6a00e726-3534-48e8-b6eb-45a03d55e0b6",
+    "stages": [
+      "admitted",
+      "preparation-enter",
+      "preparation-return",
+      "native-enter",
+      "native-return",
+      "native-returned",
+      "peer-retired",
+      "result-returned"
+    ],
+    "heldWorkUnderRevocation": "k163"
+  },
+  "attempted": [
+    "edge-final-b",
+    "edge-final-c"
+  ],
+  "excluded": [],
+  "priorInterval": {
+    "path": "initial-interval/provenance.json",
+    "reason": "Original frozen interval retained after an offline verifier failure: check.mjs compared host consent receipt timestamps against guest AX timestamps. Detailed trace places suspension 54 microseconds before q tap-entry, then unchanged permission-pass and lost q. This separate transition loss does not qualify callback-first acceptance. No production, helper or fixture runtime bytes changed. A fresh interval follows corrected host receipt bracketing."
+  },
+  "rejected": [
+    "missing input",
+    "uncompleted key",
+    "stale focus",
+    "reused after snapshot",
+    "contradictory trust journal",
+    "lost native interval",
+    "false input success",
+    "duplicate terminal delivery",
+    "future input",
+    "terminal changed between settled phases"
+  ],
+  "lifecycleRejected": [
+    "missing actual permission changes",
+    "missing trusted stale-list input",
+    "incomplete host journal",
+    "reused lifecycle publications",
+    "stale painted retry",
+    "wrong image admission token",
+    "peer return precedes entry",
+    "notice missing trusted input",
+    "stale input replay",
+    "lifecycle outside frozen interval"
+  ],
+  "attemptRejected": [
+    "unlisted final attempt",
+    "contradictory attempt evidence",
+    "unaccounted incomplete final attempt"
+  ],
+  "hostInputs": 2600,
+  "guestInputs": 3264,
+  "qualification": "accepted transition loss; settled input, stale-input cleanup, notice lifetime and explicit painted-image retry"
+}

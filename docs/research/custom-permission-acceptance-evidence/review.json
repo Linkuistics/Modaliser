@@ -1,0 +1,67 @@
+{
+  "reviewer": "input_oracle_review",
+  "kind": "one fresh-context read-only adversarial review before measurement freeze",
+  "baseline": "k164 observations in a temporary offline fixture; no k168 final evidence existed",
+  "findings": [
+    {
+      "id": 1,
+      "severity": "P1",
+      "finding": "Lifecycle checker accepted missing switch receipts, erased journals, reused publications and stale overlay OCR.",
+      "reproduced": true,
+      "resolution": "Require exact named nonce captures, valid ordered times, complete journal prefixes, actual switch/readback and suspension/cleanup/resume observations, trusted key pairs, and per-attempt painted-overlay receipts.",
+      "controls": [
+        "missing actual permission changes",
+        "missing trusted stale-list input",
+        "incomplete host journal",
+        "reused lifecycle publications",
+        "stale painted retry",
+        "stale input replay",
+        "lifecycle outside frozen interval"
+      ]
+    },
+    {
+      "id": 2,
+      "severity": "P1",
+      "finding": "Settled checker accepted input dated after the completed after snapshot.",
+      "reproduced": true,
+      "resolution": "Bound terminal and trusted DOM input by both guest snapshots, with order and exact key pairs.",
+      "controls": [
+        "future input"
+      ]
+    },
+    {
+      "id": 3,
+      "severity": "P2",
+      "finding": "Return checker accepted a mismatched mapping admission token or peer return before entry.",
+      "reproduced": true,
+      "resolution": "Match admission, mapping, native return and peer invocation identity with complete ordered host/peer prefixes and transport return/release.",
+      "controls": [
+        "wrong image admission token",
+        "peer return precedes entry"
+      ]
+    },
+    {
+      "id": 4,
+      "severity": "P2",
+      "finding": "Uninterrupted settled cohort accepted a different terminal between phases.",
+      "reproduced": true,
+      "resolution": "Require one terminal token and element across this cohort; intentional lifecycle focus transfers remain separate.",
+      "controls": [
+        "terminal changed between settled phases"
+      ]
+    },
+    {
+      "id": 5,
+      "severity": "P1",
+      "finding": "Final verifier did not enumerate undeclared attempts or bind separate edge results to attempted evidence.",
+      "reproduced": "source inspection",
+      "resolution": "Enumerate every final or in-freeze attempt, require declared attempt prefix, match original evidence, bind explicit partial exclusions by hash, stop after callback-first.",
+      "controls": [
+        "unlisted final attempt",
+        "contradictory attempt evidence",
+        "unaccounted incomplete final attempt"
+      ]
+    }
+  ],
+  "verification": "oracle-check.mjs and attempts-check.mjs exercise these corruptions against the final passing observations; verification.json records results. No second reviewer."
+}

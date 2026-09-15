@@ -1,0 +1,42 @@
+{
+  "final": [],
+  "pilots": [
+    {
+      "label": "setup-display-default",
+      "reason": "First owned setup clone used 1024×768; stopped before any measurement."
+    },
+    {
+      "label": "setup-display-xcode",
+      "reason": "Second owned setup clone could not compile the display helper because selected Xcode needs license acceptance; stopped before any measurement. The third clone used DEVELOPER_DIR=/Library/Developer/CommandLineTools and observed 1920×1080."
+    },
+    {
+      "label": "excluded-xcode-license",
+      "reason": "Initial candidate build failed with the Xcode license diagnostic; preserved excluded-xcode-license.log. The successful build used Command Line Tools without changing host license state."
+    },
+    {
+      "label": "pilot-acceptance",
+      "reason": "Granted input recorded; off helper refused an invalid AXIdentifier element before any action-enter. Partial cohort retained."
+    },
+    {
+      "label": "pilot-second",
+      "reason": "Granted and denied input recorded; on helper refused an invalid AXIdentifier element before any action-enter. Restore was performed and recorded separately before measurement after the bounded discovery fix."
+    },
+    {
+      "label": "pilot-third",
+      "reason": "Settled cohort passed. Lifecycle retry rejected because image zoom selection had centered the document at y=960; stale-list and notice observations retained, no completed lifecycle acceptance."
+    },
+    {
+      "label": "pilot-fourth",
+      "reason": "Settled cohort passed. Lifecycle retry rejected because initial wheel adjustment left image at y=581; retained as incomplete lifecycle acceptance."
+    },
+    {
+      "label": "pilot-fifth",
+      "reason": "Complete lifecycle pilot passed, including nine rejected corruptions. It precedes the final source freeze and is not a final observation."
+    },
+    {
+      "label": "setup-version-query",
+      "reason": "sw_vers emitted its complete three version fields but its launcher timed out. guest-environment.json retains the output and explicit lack of process-exit evidence."
+    }
+  ],
+  "otherSetup": "actions.jsonl retains setup permissions, fixture input, short clicks, missing executable/attribute responses and complete-result launcher timeouts. None is silently promoted into a final arm."
+}

@@ -1,0 +1,691 @@
+{
+  "ok": true,
+  "schema_version": "1.0",
+  "windows": [
+    {
+      "appName": "Code",
+      "elements": [
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "close button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 250,
+          "positionY": 99,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress",
+            "AXZoomWindow",
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "description": "this button also has an action to zoom the window",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 296,
+          "positionY": 99,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "minimize button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 273,
+          "positionY": 99,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        }
+      ],
+      "focused": false,
+      "positionX": 240,
+      "positionY": 90,
+      "sizeHeight": 900,
+      "sizeWidth": 1440,
+      "title": "focus.svg — k141-one",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Finder",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 3,
+          "children": [
+            {
+              "actions": [
+                "AXScrollLeftByPage",
+                "AXScrollRightByPage",
+                "AXScrollUpByPage",
+                "AXScrollDownByPage"
+              ],
+              "childCount": 2,
+              "children": [
+                {
+                  "actions": [
+                    "AXShowMenu"
+                  ],
+                  "childCount": 24,
+                  "description": "outline",
+                  "enabled": true,
+                  "focused": false,
+                  "id": "_NS:8",
+                  "label": "sidebar",
+                  "platformRole": "AXOutline",
+                  "positionX": 507,
+                  "positionY": 215,
+                  "role": "tree",
+                  "sizeHeight": 748,
+                  "sizeWidth": 162
+                }
+              ],
+              "description": "scroll area",
+              "enabled": false,
+              "focused": false,
+              "id": "_NS:61",
+              "platformRole": "AXScrollArea",
+              "positionX": 508,
+              "positionY": 216,
+              "role": "scroll-area",
+              "sizeHeight": 376,
+              "sizeWidth": 177
+            },
+            {
+              "actions": [],
+              "childCount": 3,
+              "children": [
+                {
+                  "actions": [
+                    "AXScrollLeftByPage",
+                    "AXScrollRightByPage",
+                    "AXScrollUpByPage",
+                    "AXScrollDownByPage"
+                  ],
+                  "childCount": 1,
+                  "description": "scroll area",
+                  "enabled": false,
+                  "focused": false,
+                  "id": "_NS:23",
+                  "platformRole": "AXScrollArea",
+                  "positionX": 685,
+                  "positionY": 216,
+                  "role": "scroll-area",
+                  "sizeHeight": 384,
+                  "sizeWidth": 735
+                }
+              ],
+              "description": "split group",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXSplitGroup",
+              "positionX": 500,
+              "positionY": 164,
+              "role": "splitter",
+              "sizeHeight": 436,
+              "sizeWidth": 920
+            }
+          ],
+          "description": "split group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXSplitGroup",
+          "positionX": 500,
+          "positionY": 164,
+          "role": "splitter",
+          "sizeHeight": 436,
+          "sizeWidth": 920
+        },
+        {
+          "actions": [
+            "AXShowMenu"
+          ],
+          "childCount": 7,
+          "children": [
+            {
+              "actions": [
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "description": "See folders you viewed previously",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 689,
+              "positionY": 164,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 81
+            },
+            {
+              "actions": [
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "description": "Show items as icons, in a list, in columns, or in a gallery",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 1011,
+              "positionY": 164,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 156
+            },
+            {
+              "actions": [
+                "AXShowMenu",
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Change the item grouping (hold down Option to change the sort)",
+              "enabled": true,
+              "focused": false,
+              "label": "Group",
+              "platformRole": "AXMenuButton",
+              "positionX": 1175,
+              "positionY": 164,
+              "role": "menu-item",
+              "sizeHeight": 52,
+              "sizeWidth": 58
+            },
+            {
+              "actions": [
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Share the selected items",
+              "enabled": false,
+              "focused": false,
+              "label": "Share",
+              "platformRole": "AXButton",
+              "positionX": 1241,
+              "positionY": 164,
+              "role": "button",
+              "sizeHeight": 52,
+              "sizeWidth": 41
+            },
+            {
+              "actions": [
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Edit Tags",
+              "enabled": false,
+              "focused": false,
+              "label": "Edit Tags",
+              "platformRole": "AXButton",
+              "positionX": 1282,
+              "positionY": 164,
+              "role": "button",
+              "sizeHeight": 52,
+              "sizeWidth": 40
+            },
+            {
+              "actions": [
+                "AXShowMenu",
+                "AXPress",
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Move next\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 0,
+              "description": "Perform tasks with the selected items",
+              "enabled": true,
+              "focused": false,
+              "label": "Action",
+              "platformRole": "AXMenuButton",
+              "positionX": 1322,
+              "positionY": 164,
+              "role": "menu-item",
+              "sizeHeight": 52,
+              "sizeWidth": 41
+            },
+            {
+              "actions": [
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "children": [
+                {
+                  "actions": [
+                    "AXPress"
+                  ],
+                  "childCount": 0,
+                  "description": "button",
+                  "enabled": true,
+                  "focused": false,
+                  "label": "Search",
+                  "platformRole": "AXButton",
+                  "positionX": 1374,
+                  "positionY": 171,
+                  "role": "button",
+                  "sizeHeight": 38,
+                  "sizeWidth": 39
+                }
+              ],
+              "description": "group",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 1371,
+              "positionY": 164,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 45
+            }
+          ],
+          "description": "toolbar",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXToolbar",
+          "positionX": 500,
+          "positionY": 164,
+          "role": "toolbar",
+          "sizeHeight": 52,
+          "sizeWidth": 920
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "close button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 518,
+          "positionY": 182,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress",
+            "AXZoomWindow",
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "description": "this button also has an action to zoom the window",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 564,
+          "positionY": 182,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "minimize button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 541,
+          "positionY": 182,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "text",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXStaticText",
+          "positionX": 770,
+          "positionY": 164,
+          "role": "text",
+          "sizeHeight": 52,
+          "sizeWidth": 241,
+          "value": "Recents"
+        }
+      ],
+      "focused": false,
+      "positionX": 500,
+      "positionY": 164,
+      "sizeHeight": 436,
+      "sizeWidth": 920,
+      "title": "Recents",
+      "windowType": "standard"
+    },
+    {
+      "appName": "System Settings",
+      "elements": [
+        {
+          "actions": [
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "Name:Move previous\nTarget:0x0\nSelector:(null)",
+                "Name:Remove from toolbar\nTarget:0x0\nSelector:(null)"
+              ],
+              "childCount": 1,
+              "description": "group",
+              "enabled": false,
+              "focused": false,
+              "platformRole": "AXGroup",
+              "positionX": 824,
+              "positionY": 132,
+              "role": "group",
+              "sizeHeight": 52,
+              "sizeWidth": 81
+            }
+          ],
+          "description": "toolbar",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXToolbar",
+          "positionX": 597,
+          "positionY": 132,
+          "role": "toolbar",
+          "sizeHeight": 52,
+          "sizeWidth": 723
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "close button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 615,
+          "positionY": 150,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress",
+            "AXShowMenu"
+          ],
+          "childCount": 1,
+          "description": "zoom button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 661,
+          "positionY": 150,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "minimize button",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXButton",
+          "positionX": 638,
+          "positionY": 150,
+          "role": "button",
+          "sizeHeight": 16,
+          "sizeWidth": 16
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "text",
+          "enabled": true,
+          "focused": false,
+          "platformRole": "AXStaticText",
+          "positionX": 905,
+          "positionY": 132,
+          "role": "text",
+          "sizeHeight": 52,
+          "sizeWidth": 403,
+          "value": "Accessibility"
+        }
+      ],
+      "focused": false,
+      "positionX": 597,
+      "positionY": 132,
+      "sizeHeight": 625,
+      "sizeWidth": 723,
+      "title": "Accessibility",
+      "windowType": "standard"
+    },
+    {
+      "appName": "universalAccessAuthWarn",
+      "elements": [
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "button",
+          "enabled": true,
+          "focused": true,
+          "id": "_NS:67",
+          "label": "Open System Settings",
+          "platformRole": "AXButton",
+          "positionX": 943,
+          "positionY": 364,
+          "role": "button",
+          "sizeHeight": 26,
+          "sizeWidth": 161
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "button",
+          "enabled": true,
+          "focused": false,
+          "id": "_NS:60",
+          "label": "Deny",
+          "platformRole": "AXButton",
+          "positionX": 1114,
+          "positionY": 364,
+          "role": "button",
+          "sizeHeight": 26,
+          "sizeWidth": 57
+        },
+        {
+          "actions": [
+            "AXPress"
+          ],
+          "childCount": 0,
+          "description": "button",
+          "enabled": true,
+          "focused": false,
+          "id": "_NS:55",
+          "label": "Help",
+          "platformRole": "AXButton",
+          "positionX": 748,
+          "positionY": 364,
+          "role": "button",
+          "sizeHeight": 26,
+          "sizeWidth": 26
+        }
+      ],
+      "focused": false,
+      "positionX": 729,
+      "positionY": 228,
+      "sizeHeight": 181,
+      "sizeWidth": 461,
+      "title": "Screen Recording",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Notification Center",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXShowMenu"
+              ],
+              "childCount": 2,
+              "description": "widget",
+              "enabled": true,
+              "focused": false,
+              "id": "widget-local:com.apple.Photos:com.apple.Photos.PhotosReliveWidget:com.apple.Photos.PhotosReliveWidget",
+              "label": "Photos",
+              "platformRole": "AXGroup",
+              "positionX": 16,
+              "positionY": 226,
+              "role": "group",
+              "sizeHeight": 164,
+              "sizeWidth": 344
+            }
+          ],
+          "description": "group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXGroup",
+          "positionX": 8,
+          "positionY": 218,
+          "role": "group",
+          "sizeHeight": 180,
+          "sizeWidth": 360
+        }
+      ],
+      "focused": false,
+      "positionX": 8,
+      "positionY": 218,
+      "sizeHeight": 180,
+      "sizeWidth": 360,
+      "title": "Featured",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Notification Center",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXShowMenu"
+              ],
+              "childCount": 1,
+              "description": "widget",
+              "enabled": true,
+              "focused": false,
+              "id": "widget-local:com.apple.weather:com.apple.weather.widget:com.apple.weather",
+              "label": "Weather",
+              "platformRole": "AXGroup",
+              "positionX": 196,
+              "positionY": 46,
+              "role": "group",
+              "sizeHeight": 164,
+              "sizeWidth": 164
+            }
+          ],
+          "description": "group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXGroup",
+          "positionX": 188,
+          "positionY": 38,
+          "role": "group",
+          "sizeHeight": 180,
+          "sizeWidth": 180
+        }
+      ],
+      "focused": false,
+      "positionX": 188,
+      "positionY": 38,
+      "sizeHeight": 180,
+      "sizeWidth": 180,
+      "title": "Forecast",
+      "windowType": "standard"
+    },
+    {
+      "appName": "Notification Center",
+      "elements": [
+        {
+          "actions": [],
+          "childCount": 1,
+          "children": [
+            {
+              "actions": [
+                "AXShowMenu"
+              ],
+              "childCount": 1,
+              "description": "widget",
+              "enabled": true,
+              "focused": false,
+              "id": "widget-local:com.apple.iCal:com.apple.iCal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarMonthWidget",
+              "label": "Calendar",
+              "platformRole": "AXGroup",
+              "positionX": 16,
+              "positionY": 46,
+              "role": "group",
+              "sizeHeight": 164,
+              "sizeWidth": 164
+            }
+          ],
+          "description": "group",
+          "enabled": false,
+          "focused": false,
+          "platformRole": "AXGroup",
+          "positionX": 8,
+          "positionY": 38,
+          "role": "group",
+          "sizeHeight": 180,
+          "sizeWidth": 180
+        }
+      ],
+      "focused": false,
+      "positionX": 8,
+      "positionY": 38,
+      "sizeHeight": 180,
+      "sizeWidth": 180,
+      "title": "Month",
+      "windowType": "standard"
+    }
+  ]
+}

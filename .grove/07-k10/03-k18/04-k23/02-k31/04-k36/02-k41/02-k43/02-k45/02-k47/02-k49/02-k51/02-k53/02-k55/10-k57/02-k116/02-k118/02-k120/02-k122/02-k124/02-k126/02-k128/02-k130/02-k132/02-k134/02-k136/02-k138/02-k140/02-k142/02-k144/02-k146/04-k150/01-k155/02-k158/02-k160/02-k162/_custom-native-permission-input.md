@@ -56,8 +56,12 @@ acceptance, not permission for duplication or stale replay, a polling deadline,
 or a bound on lost keys. See docs/adr/live-permission-changes-may-lose-input.md
 and docs/research/custom-native-permission-listen-consent.md.
 
-custom-native-permission-input-acceptance-k168 still owes settled granted/denied/
-restored input, the denial-before-suspension control under this boundary, fresh
-painted-image retry, notice lifetime and retained-return preservation. k162
-remains live and must close before custom-native-permission-retention-k163.
-Source authority and held native work remain that later leaf's work.
+custom-native-permission-input-acceptance-k168 now satisfies settled granted/denied/
+restored input, input before observed-loss suspension under this boundary, fresh
+painted-image retry, notice lifetime and matched normal actual-return preservation.
+The full condition-by-condition reconciliation is in
+docs/research/custom-native-permission-input-acceptance.md. All exact inputs and
+attempts are retained, the canonical offline oracle passes, and the owned guest
+is stopped. This closes custom-native-permission-input-k162 and
+custom-native-permission-transition-k165. Source authority and held native work
+remain custom-native-permission-retention-k163's work.

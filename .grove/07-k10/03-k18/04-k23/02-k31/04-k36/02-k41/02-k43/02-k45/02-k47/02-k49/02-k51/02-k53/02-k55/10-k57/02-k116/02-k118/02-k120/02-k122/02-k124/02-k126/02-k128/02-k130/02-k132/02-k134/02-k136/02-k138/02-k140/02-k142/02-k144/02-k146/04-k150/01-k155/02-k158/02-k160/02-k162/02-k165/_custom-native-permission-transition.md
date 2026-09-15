@@ -116,7 +116,23 @@ discards stale modal input and cancels future authority. Restoration requires a
 fresh explicit retry. No extra permission, lost-key bound, polling deadline or
 automatic restart remedy is adopted. Only loss-free transition acceptance is
 relaxed; settled input, no duplication or stale replay, fresh painted-image retry,
-notice lifetime and actual-return ownership remain required. k168 must qualify
-those conditions before k165 or k162 closes. k163 continues to own the known
+notice lifetime and actual-return ownership remain required. k168 has now qualified
+those conditions; its explicit reconciliation below closes k165 and k162. k163 continues to own the known
 source-authority defect and held native work; capture suspension alone does not
 resolve them. The k167 evidence is frozen and its owned VM is stopped.
+
+## Complete input acceptance
+
+custom-native-permission-input-acceptance-k168 satisfies the complete input
+contract under the human-accepted exception. The durable result and reconciliation of every condition are in docs/research/custom-native-permission-input-acceptance.md.
+Settled input, stale cleanup, fresh painted image keyboard retry, notice lifetime
+and matched normal returns pass on frozen inputs; the critical transition
+observes denial inside q-up after q-down already passed, with q lost. Early
+suspension remains a separate control. All three attempted timing cases are
+retained, the canonical offline oracle preserves event phase and independent
+clock domains, and the owned guest is stopped.
+
+This closes custom-native-permission-transition-k165 and supports the complete
+custom-native-permission-input-k162 close. It adopts no extra permission, lost-key
+bound, polling deadline, automatic restart remedy or production capture change.
+Promote the candidate to k160 for k163's source-authority and held-work charter.

@@ -1,0 +1,575 @@
+[0/1] Planning build
+Building for debugging...
+[0/9] Write sources
+[1/9] Compiling fp_extend.cpp
+[2/9] Compiling fp_trunc.cpp
+[3/9] Write swift-version--1AB21518FC5DEDBE.txt
+[4/139] Compiling _AtomicsShims.c
+[5/139] Compiling half.c
+[7/162] Compiling Atomics UnsafeAtomic.swift
+[8/162] Compiling Atomics DoubleWord.swift
+[9/162] Compiling Atomics UnsafeAtomicLazyReference.swift
+[10/162] Compiling Atomics PointerConformances.swift
+[11/162] Compiling Atomics Primitives.native.swift
+[12/162] Compiling Atomics AtomicReference.swift
+[13/162] Compiling Atomics IntegerOperations.swift
+[14/162] Compiling Atomics AtomicBool.swift
+[15/162] Compiling Atomics IntegerConformances.swift
+[16/162] Compiling Atomics AtomicValue.swift
+[17/163] Compiling Atomics Unmanaged extensions.swift
+[18/163] Compiling Atomics ManagedAtomic.swift
+[19/163] Compiling Atomics ManagedAtomicLazyReference.swift
+[20/163] Compiling Atomics AtomicOptionalWrappable.swift
+[21/163] Compiling Atomics OptionalRawRepresentable.swift
+[22/163] Compiling Atomics RawRepresentable.swift
+[23/163] Compiling Atomics AtomicMemoryOrderings.swift
+[24/163] Compiling Atomics AtomicStorage.swift
+[25/163] Compiling Atomics AtomicInteger.swift
+[26/163] Emitting module Atomics
+[27/163] Emitting module BitByteData
+[28/163] Emitting module NumberKit
+[29/163] Emitting module ZIPFoundation
+[30/164] Compiling BitByteData ByteReader.swift
+[31/164] Compiling NumberKit FloatingPointNumber.swift
+[32/164] Compiling BitByteData BitWriter.swift
+[33/164] Compiling ZIPFoundation URL+ZIP.swift
+[34/164] Compiling BitByteData Extensions.swift
+[35/164] Compiling Half Half+Coding.swift
+[36/164] Compiling Half Functions.swift
+[37/164] Compiling Half Half.swift
+[38/164] Emitting module Half
+[39/164] Compiling NumberKit IntegerNumber.swift
+[42/164] Compiling ZIPFoundation resource_bundle_accessor.swift
+[43/164] Compiling ZIPFoundation FileManager+ZIPDeprecated.swift
+[44/164] Compiling BitByteData BitReader.swift
+[45/164] Compiling BitByteData BigEndianByteReader.swift
+[46/164] Compiling BitByteData MsbBitWriter.swift
+[47/164] Compiling BitByteData SignedNumberRepresentation.swift
+[48/164] Compiling BitByteData resource_bundle_accessor.swift
+[49/164] Compiling SQLiteExpress SQLiteType.swift
+[50/164] Compiling ZIPFoundation Data+Serialization.swift
+[51/164] Compiling ZIPFoundation Data+CompressionDeprecated.swift
+[52/164] Compiling BitByteData LittleEndianByteReader.swift
+[53/170] Compiling ZIPFoundation Date+ZIP.swift
+[54/171] Compiling BitByteData LsbBitWriter.swift
+[55/172] Compiling BitByteData LsbBitReader.swift
+[58/172] Compiling NumberKit Integer.swift
+[59/172] Compiling NumberKit Complex.swift
+[60/172] Compiling ZIPFoundation Entry+Serialization.swift
+[61/172] Compiling ZIPFoundation Entry+ZIP64.swift
+[62/172] Compiling BitByteData MsbBitReader.swift
+[65/172] Compiling ZIPFoundation Entry.swift
+[66/172] Compiling DynamicJSON JSONPathEnvironment.swift
+[67/172] Compiling DynamicJSON JSONPathEvaluator.swift
+[68/172] Compiling ZIPFoundation FileManager+ZIP.swift
+[69/172] Compiling DynamicJSON JSONPathParser.swift
+[70/172] Compiling DynamicJSON JSONPointer.swift
+[71/172] Compiling SQLiteExpress SQLiteError.swift
+[72/172] Compiling SQLiteExpress SQLiteDatabase.swift
+[73/172] Emitting module SQLiteExpress
+[74/172] Compiling SQLiteExpress SQLiteStatement.swift
+[75/172] Compiling NumberKit NumberUtil.swift
+[76/172] Compiling NumberKit Rational.swift
+[77/172] Compiling DynamicJSON JSONReference.swift
+[78/172] Compiling DynamicJSON JSONSchema.swift
+[79/269] Compiling SWCompression LZMARangeDecoder.swift
+[80/269] Compiling SWCompression LZMA2.swift
+[81/270] Compiling CBORCoding Containers.swift
+[82/270] Compiling DynamicJSON LocatedJSON.swift
+[83/270] Compiling DynamicJSON Indirect.swift
+[84/270] Compiling DynamicJSON JSONExtensions.swift
+[85/270] Emitting module SwiftKeychain
+[86/270] Compiling SwiftKeychain Keychain.swift
+[87/270] Compiling DynamicJSON NSNumber.swift
+[88/286] Compiling SWCompression CompressionMethod+7z.swift
+[89/286] Compiling SWCompression MsbBitReader+7z.swift
+[90/286] Compiling DynamicJSON JSONType.swift
+[91/286] Emitting module KeychainAccess
+[92/286] Compiling KeychainAccess Keychain.swift
+[93/286] Compiling SWCompression 7zContainer.swift
+[94/286] Compiling SWCompression 7zEntry.swift
+[95/286] Compiling SWCompression 7zSubstreamInfo.swift
+[96/286] Compiling SWCompression 7zCoder+Equatable.swift
+[97/286] Emitting module DynamicJSON
+[98/286] Compiling Base OAuth2Securable.swift
+[99/286] Compiling Base extensions.swift
+[100/286] Compiling SWCompression 7zCoder.swift
+[101/286] Compiling SWCompression 7zCoderInfo.swift
+[102/286] Compiling SWCompression 7zEntryInfo.swift
+[103/286] Compiling SWCompression 7zError.swift
+[104/286] Compiling Base OAuth2Response.swift
+[105/286] Compiling SWCompression 7zHeader.swift
+[106/286] Compiling SWCompression 7zPackInfo.swift
+[107/286] Compiling SWCompression LZMA2Decoder.swift
+[108/286] Compiling SWCompression LZMA2Error.swift
+[109/286] Compiling SWCompression 7zFileInfo.swift
+[110/286] Compiling SWCompression 7zFolder.swift
+[111/286] Compiling Base OAuth2RequestPerformer.swift
+[112/286] Compiling Base OAuth2Logger.swift
+[113/286] Compiling Base OAuth2KeychainAccount.swift
+[114/286] Compiling Base OAuth2Error.swift
+[115/286] Compiling Base OAuth2ClientConfig.swift
+[116/286] Compiling Base OAuth2Requestable.swift
+[117/286] Compiling Base OAuth2CustomAuthorizerUI.swift
+[118/286] Compiling Base OAuth2DebugURLSessionDelegate.swift
+[119/286] Compiling SWCompression 7zProperty.swift
+[120/286] Compiling SWCompression 7zStreamInfo.swift
+[121/286] Compiling SWCompression LZMALenDecoder.swift
+[122/286] Compiling SWCompression LZMAProperties.swift
+[129/292] Emitting module Base
+[130/292] Compiling Base OAuth2AuthRequest.swift
+[131/292] Compiling Base OAuth2AuthorizerUI.swift
+[132/292] Compiling Base OAuth2AuthConfig.swift
+[133/292] Compiling Base OAuth2Base.swift
+[134/292] Compiling NumberKit BigInt.swift
+[135/299] Compiling SWCompression Deflate+Compress.swift
+[136/299] Compiling SWCompression Deflate+Constants.swift
+[137/299] Compiling SWCompression Deflate+Lengths.swift
+[138/299] Compiling SWCompression Deflate.swift
+[139/299] Compiling SWCompression DeflateError.swift
+[140/299] Compiling SWCompression FileSystemType+Gzip.swift
+[141/299] Emitting module SWCompression
+[142/299] Compiling SWCompression EncodingTree.swift
+[143/299] Compiling SWCompression CompressionAlgorithm.swift
+[144/299] Compiling SWCompression CompressionMethod.swift
+[145/299] Compiling SWCompression Container.swift
+[146/299] Compiling SWCompression ContainerEntry.swift
+[147/299] Compiling SWCompression ContainerEntryInfo.swift
+[148/299] Compiling SWCompression ContainerEntryType.swift
+[149/299] Compiling SWCompression BurrowsWheeler.swift
+[150/299] Compiling SWCompression SuffixArray.swift
+[151/299] Compiling SWCompression Archive.swift
+[152/299] Compiling SWCompression CheckSums.swift
+[153/299] Compiling SWCompression Code.swift
+[154/299] Compiling SWCompression CodeLength.swift
+[155/299] Compiling SWCompression DecodingTree.swift
+[156/299] Compiling SWCompression TarWriter.swift
+[157/299] Compiling SWCompression ByteReader+XZ.swift
+[158/299] Compiling SWCompression Sha256.swift
+[159/299] Compiling SWCompression XZArchive.swift
+[160/299] Compiling SWCompression XZBlock.swift
+[161/299] Compiling SWCompression XZError.swift
+[162/303] Compiling SWCompression TarEntryInfo.swift
+[163/303] Compiling SWCompression TarError.swift
+[164/303] Compiling SWCompression TarExtendedHeader.swift
+[165/303] Compiling SWCompression TarHeader.swift
+[166/303] Compiling SWCompression TarParser.swift
+[167/303] Compiling SWCompression TarReader.swift
+[168/303] Compiling SWCompression DosAttributes.swift
+[169/303] Compiling SWCompression Permissions.swift
+[170/303] Compiling SWCompression DataError.swift
+[171/303] Compiling SWCompression DecompressionAlgorithm.swift
+[172/303] Compiling SWCompression DeltaFilter.swift
+[173/303] Compiling SWCompression Extensions.swift
+[174/303] Compiling SWCompression FileSystemType.swift
+[175/303] Compiling SWCompression ContainerEntryType+Tar.swift
+[176/303] Compiling SWCompression Data+Tar.swift
+[177/303] Compiling SWCompression LittleEndianByteReader+Tar.swift
+[178/303] Compiling SWCompression TarContainer.swift
+[179/303] Compiling SWCompression TarCreateError.swift
+[180/303] Compiling SWCompression TarEntry.swift
+[181/303] Compiling SWCompression XZStreamHeader.swift
+[182/303] Compiling SWCompression BuiltinExtraFields.swift
+[183/303] Compiling SWCompression CompressionMethod+Zip.swift
+[184/303] Compiling SWCompression FileSystemType+Zip.swift
+[185/303] Compiling SWCompression LittleEndianByteReader+Zip.swift
+[186/303] Compiling SWCompression ZipCentralDirectoryEntry.swift
+[187/303] Compiling SWCompression ZipContainer.swift
+[188/303] Compiling SWCompression ZipEndOfCentralDirectory.swift
+[189/303] Compiling SWCompression ZipEntry.swift
+[190/303] Compiling SWCompression ZipEntryInfo.swift
+[191/303] Compiling SWCompression ZipEntryInfoHelper.swift
+[192/303] Compiling SWCompression ZipError.swift
+[193/303] Compiling iOS OAuth2WebViewController+iOS.swift
+[194/303] Compiling SWCompression XxHash32.swift
+[195/303] Compiling SWCompression LZMA.swift
+[196/303] Compiling SWCompression LZMABitTreeDecoder.swift
+[197/303] Compiling SWCompression LZMAConstants.swift
+[198/303] Compiling SWCompression LZMADecoder.swift
+[199/303] Compiling SWCompression LZMAError.swift
+[207/303] Compiling tvOS OAuth2Authorizer+tvOS.swift
+[208/303] Compiling tvOS OAuth2CustomAuthorizer+tvOS.swift
+[209/303] Emitting module tvOS
+[210/303] Emitting module iOS
+[211/303] Compiling iOS OAuth2Authorizer+iOS.swift
+[212/303] Compiling iOS OAuth2CustomAuthorizer+iOS.swift
+[213/303] Compiling SWCompression ZipExtraField.swift
+[214/303] Compiling SWCompression ZipLocalHeader.swift
+[215/303] Compiling SWCompression ZlibArchive.swift
+[216/303] Compiling SWCompression ZlibError.swift
+[217/303] Compiling SWCompression ZlibHeader.swift
+[218/303] Compiling SWCompression resource_bundle_accessor.swift
+[226/303] Compiling SWCompression GzipArchive.swift
+[227/303] Compiling SWCompression GzipError.swift
+[228/303] Compiling SWCompression GzipHeader+ExtraField.swift
+[229/303] Compiling SWCompression GzipHeader.swift
+[230/303] Compiling SWCompression LZ4+Compress.swift
+[231/303] Compiling SWCompression LZ4.swift
+[234/303] Compiling SWCompression BZip2+BlockSize.swift
+[235/303] Compiling SWCompression BZip2+Compress.swift
+[236/303] Compiling SWCompression BZip2+Lengths.swift
+[237/303] Compiling SWCompression BZip2.swift
+[238/303] Compiling SWCompression BZip2Error.swift
+[239/303] Compiling CBORCoding CBORParser.swift
+[240/303] Compiling CBORCoding CBOR+Equatable.swift
+[241/303] Compiling CBORCoding CBORDecoder.swift
+[242/303] Emitting module CBORCoding
+[243/303] Compiling CBORCoding CBOR+Codable.swift
+[244/303] Compiling CBORCoding CBOR.swift
+[245/303] Compiling CBORCoding CBOREncoder.swift
+[246/303] Compiling NanoHTTP NanoHTTPServer.swift
+[247/304] Compiling NanoHTTP NanoProcess.swift
+[248/304] Compiling NanoHTTP NanoHTTPParser.swift
+[249/304] Compiling NanoHTTP NanoHTTPRequest.swift
+[250/304] Compiling NanoHTTP NanoHTTPConnection.swift
+[251/304] Compiling NanoHTTP NanoHTTPSegmentRouter.swift
+[252/304] Compiling NanoHTTP String+File.swift
+[253/304] Compiling NanoHTTP NanoHTTPResponseBodyWriter.swift
+[254/304] Compiling NanoHTTP NanoWebSockets.swift
+[255/304] Emitting module NanoHTTP
+[258/304] Compiling NanoHTTP NetworkInterface.swift
+[259/304] Compiling NanoHTTP NanoHTTPServerIO.swift
+[260/304] Compiling NanoHTTP NanoHTTPResponse.swift
+[261/304] Compiling NanoHTTP NanoHTTPRouter.swift
+[262/304] Compiling NanoHTTP String+Extensions.swift
+[263/304] Compiling NanoHTTP NanoSocket.swift
+[284/306] Compiling MarkdownKit Text.swift
+[285/306] Compiling MarkdownKit TextFragment.swift
+[296/306] Emitting module MarkdownKit
+[297/306] Emitting module macOS
+[298/306] Compiling macOS OAuth2CustomAuthorizer+macOS.swift
+[299/306] Compiling macOS OAuth2Authorizer+macOS.swift
+[303/322] Compiling macOS OAuth2WebViewController+macOS.swift
+[304/337] Compiling Flows OAuth2ClientCredentialsReddit.swift
+[305/337] Compiling Flows OAuth2PasswordGrant.swift
+[306/337] Compiling Flows OAuth2ImplicitGrant.swift
+[307/337] Compiling Flows OAuth2CodeGrantLinkedIn.swift
+[308/337] Compiling Flows OAuth2DynReg.swift
+[309/337] Compiling Flows OAuth2CodeGrantAzure.swift
+[310/337] Compiling Flows OAuth2ImplicitGrantWithQueryParams.swift
+[311/337] Compiling Flows OAuth2CodeGrantBasicAuth.swift
+[312/337] Compiling Flows OAuth2DeviceGrant.swift
+[313/337] Compiling Flows OAuth2CodeGrantNoTokenType.swift
+[314/337] Compiling Flows OAuth2CodeGrantFacebook.swift
+[315/337] Compiling Flows OAuth2CodeGrant.swift
+[316/337] Compiling Flows OAuth2ClientCredentials.swift
+[317/337] Emitting module Flows
+[318/337] Compiling Flows OAuth2.swift
+[319/341] Compiling DataLoader OAuth2DataRequest.swift
+[320/341] Emitting module DataLoader
+[321/341] Compiling DataLoader OAuth2DataLoaderSessionTaskDelegate.swift
+[322/341] Compiling DataLoader OAuth2DataLoader.swift
+[323/343] Emitting module OAuth2
+[324/343] Compiling OAuth2 OAuth2Module.swift
+[325/343] Compiling CLFormat Parameters.swift
+[326/343] Compiling CLFormat NumberFormat.swift
+[327/343] Compiling CLFormat Directive.swift
+[328/343] Compiling CLFormat CLFormat.swift
+[329/343] Compiling CLFormat StandardDirectiveSpecifier.swift
+[330/343] Compiling CLFormat Optional.swift
+[331/343] Compiling CLFormat Modifiers.swift
+[332/343] Compiling CLFormat CLFormatError.swift
+[333/343] Compiling CLFormat Number.swift
+[334/343] Compiling CLFormat CLControlParser.swift
+[335/343] Compiling CLFormat CLControlError.swift
+[336/343] Compiling CLFormat Arguments.swift
+[337/343] Compiling CLFormat CLFormatConfig.swift
+[338/343] Compiling CLFormat Currency.swift
+[339/343] Emitting module CLFormat
+[340/343] Compiling CLFormat CLControl.swift
+[341/479] Compiling LispKit CustomExpr.swift
+[342/479] Compiling LispKit Environment.swift
+[343/479] Compiling LispKit Equality.swift
+[344/479] Compiling LispKit Expr.swift
+[345/479] Compiling LispKit Exprs.swift
+[346/479] Compiling LispKit Hash.swift
+[347/479] Compiling LispKit HashTable.swift
+[348/479] Compiling LispKit NativeObject.swift
+[349/479] Compiling LispKit Port.swift
+[350/479] Compiling LispKit Bitset.swift
+[351/479] Compiling LispKit Boxes.swift
+[352/479] Compiling LispKit Compression.swift
+[353/479] Compiling LispKit Data.swift
+[354/479] Compiling LispKit Global.swift
+[355/479] Compiling LispKit Locks.swift
+[356/479] Compiling LispKit ManagedObject.swift
+[357/479] Compiling LispKit ManagedObjectPool.swift
+[358/479] Compiling LispKit MethodProfiler.swift
+[359/488] Compiling LispKit SourceManager.swift
+[360/488] Compiling LispKit SymbolTable.swift
+[361/488] Compiling LispKit SyntaxRules.swift
+[362/488] Compiling LispKit EvalCondition.swift
+[363/488] Compiling LispKit EvalMutex.swift
+[364/488] Compiling LispKit EvalThread.swift
+[365/488] Compiling LispKit ThreadManager.swift
+[366/488] Compiling LispKit VirtualMachine.swift
+[367/488] Compiling LispKit VirtualMachineState.swift
+[368/488] Compiling LispKit EnumLibrary.swift
+[369/488] Compiling LispKit FormatLibrary.swift
+[370/488] Compiling LispKit GrowableVectorLibrary.swift
+[371/488] Compiling LispKit HTTPLibrary.swift
+[372/488] Compiling LispKit HTTPOAuthLibrary.swift
+[373/488] Compiling LispKit HTTPServerLibrary.swift
+[374/488] Compiling LispKit HashTableLibrary.swift
+[375/488] Compiling LispKit ImageLibrary.swift
+[376/488] Compiling LispKit InternalLibrary.swift
+[377/488] Compiling LispKit SystemCallLibrary.swift
+[378/488] Compiling LispKit SystemLibrary.swift
+[379/488] Compiling LispKit TarArchiveLibrary.swift
+[380/488] Compiling LispKit ThreadFutureLibrary.swift
+[381/488] Compiling LispKit ThreadLibrary.swift
+[382/488] Compiling LispKit TypeLibrary.swift
+[383/488] Compiling LispKit URLLibrary.swift
+[384/488] Compiling LispKit VectorLibrary.swift
+[385/488] Compiling LispKit VisionLibrary.swift
+[386/488] Compiling LispKit ZipArchiveLibrary.swift
+[387/488] Compiling LispKit Code.swift
+[388/488] Compiling LispKit Context.swift
+[389/488] Compiling LispKit ContextDelegate.swift
+[390/488] Compiling LispKit Evaluator.swift
+[391/488] Compiling LispKit FeatureRequirement.swift
+[392/488] Compiling LispKit Features.swift
+[393/488] Compiling LispKit FileHandler.swift
+[394/488] Compiling LispKit Formatter.swift
+[395/488] Compiling LispKit GarbageCollector.swift
+[396/488] Compiling LispKit Heap.swift
+[397/488] Compiling LispKit ImportSet.swift
+[398/488] Compiling LispKit Instruction.swift
+[399/488] Compiling LispKit Library.swift
+[400/488] Compiling LispKit LibraryManager.swift
+[401/488] Compiling LispKit LispKitContext.swift
+[402/488] Compiling LispKit NativeLibrary.swift
+[403/488] Compiling LispKit Registers.swift
+[404/488] Compiling LispKit Drawing.swift
+[405/488] Compiling LispKit DrawingDocument.swift
+[406/488] Compiling LispKit Shape.swift
+[407/488] Compiling LispKit Transformation.swift
+[408/488] Compiling LispKit BinaryInput.swift
+[409/488] Compiling LispKit BinaryInputSource.swift
+[410/488] Compiling LispKit BinaryOutput.swift
+[411/488] Compiling LispKit TextInput.swift
+[412/488] Compiling LispKit TextInputSource.swift
+[413/488] Compiling LispKit MultiMap.swift
+[414/488] Compiling LispKit OAuth2DeviceGrantLK.swift
+[415/488] Compiling LispKit ObjectPool.swift
+[416/488] Compiling LispKit Owners.swift
+[417/488] Compiling LispKit Reference.swift
+[418/488] Compiling LispKit ScanBuffer.swift
+[419/488] Compiling LispKit String.swift
+[420/488] Compiling LispKit StringBuilder.swift
+[421/488] Compiling LispKit Sysctl.swift
+[422/488] Compiling LispKit Timer.swift
+[423/488] Compiling LispKit TimezoneLookup.swift
+[424/488] Compiling LispKit TrackedObject.swift
+[425/488] Compiling LispKit BindingGroup.swift
+[426/488] Compiling LispKit CaptureGroup.swift
+[427/488] Compiling LispKit Checkpointer.swift
+[428/488] Compiling LispKit Compiler.swift
+[429/488] Compiling LispKit Env.swift
+[430/488] Compiling LispKit EvalError.swift
+[431/488] Compiling LispKit CoreLibrary.swift
+[432/488] Compiling LispKit CryptoLibrary.swift
+[433/488] Compiling LispKit DateTimeLibrary.swift
+[434/488] Compiling LispKit DebugLibrary.swift
+[435/488] Compiling LispKit DrawBarcodeLibrary.swift
+[436/488] Compiling LispKit DrawMapLibrary.swift
+[437/488] Compiling LispKit DrawWebLibrary.swift
+[438/488] Compiling LispKit DrawingLibrary.swift
+[439/488] Compiling LispKit DynamicControlLibrary.swift
+[440/488] Compiling LispKit PasteboardLibrary.swift
+[441/488] Compiling LispKit PortLibrary.swift
+[442/488] Compiling LispKit RecordLibrary.swift
+[443/488] Compiling LispKit RegexpLibrary.swift
+[444/488] Compiling LispKit SQLiteLibrary.swift
+[445/488] Compiling LispKit SerializeLibrary.swift
+[446/488] Compiling LispKit SharedQueueLibrary.swift
+[447/488] Compiling LispKit StringLibrary.swift
+[448/488] Compiling LispKit StyledTextLibrary.swift
+[449/488] Emitting module LispKit
+[450/488] Compiling LispKit Procedure.swift
+[451/488] Compiling LispKit Promise.swift
+[452/488] Compiling LispKit Serialization.swift
+[453/488] Compiling LispKit SpecialForm.swift
+[454/488] Compiling LispKit Symbol.swift
+[455/488] Compiling LispKit Tuple.swift
+[456/488] Compiling LispKit Type.swift
+[457/488] Compiling LispKit Barcode.swift
+[458/488] Compiling LispKit Color.swift
+[459/488] Compiling LispKit LexicalError.swift
+[460/488] Compiling LispKit Parser.swift
+[461/488] Compiling LispKit RuntimeError.swift
+[462/488] Compiling LispKit Scanner.swift
+[463/488] Compiling LispKit SourcePosition.swift
+[464/488] Compiling LispKit SyntaxError.swift
+[465/488] Compiling LispKit Cell.swift
+[466/488] Compiling LispKit CharSet.swift
+[467/488] Compiling LispKit Collection.swift
+[468/488] Compiling LispKit TextOutput.swift
+[469/488] Compiling LispKit TextOutputTarget.swift
+[470/488] Compiling LispKit BaseLibrary.swift
+[471/488] Compiling LispKit BitsetLibrary.swift
+[472/488] Compiling LispKit BoxLibrary.swift
+[473/488] Compiling LispKit BytevectorLibrary.swift
+[474/488] Compiling LispKit CharLibrary.swift
+[475/488] Compiling LispKit CharSetLibrary.swift
+[476/488] Compiling LispKit ControlFlowLibrary.swift
+[477/488] Compiling LispKit JSONLibrary.swift
+[478/488] Compiling LispKit JSONSchemaLibrary.swift
+[479/488] Compiling LispKit KeychainLibrary.swift
+[480/488] Compiling LispKit LibraryRegistry.swift
+[481/488] Compiling LispKit ListLibrary.swift
+[482/488] Compiling LispKit LocationLibrary.swift
+[483/488] Compiling LispKit MarkdownLibrary.swift
+[484/488] Compiling LispKit MathLibrary.swift
+[485/488] Compiling LispKit PDFLibrary.swift
+[486/539] Compiling Modaliser LibraryPathLibrary.swift
+[487/539] Compiling Modaliser LifecycleLibrary.swift
+[488/539] Compiling Modaliser LogLibrary.swift
+[489/542] Compiling Modaliser KeyboardHandlerRegistry.swift
+[490/542] Compiling Modaliser KeyboardLibrary.swift
+[491/542] Compiling Modaliser KeystrokeEmitter.swift
+[492/542] Compiling Modaliser WindowCache.swift
+[493/542] Compiling Modaliser WindowEnumerator.swift
+[494/542] Compiling Modaliser WindowLibrary.swift
+[495/542] Compiling Modaliser K162ImageWire.swift
+[496/542] Compiling Modaliser K162InputProbe.swift
+[497/542] Compiling Modaliser K162KeyboardPermissionGate.swift
+[498/542] Compiling Modaliser UnixSocketLibrary.swift
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil
+[499/542] Compiling Modaliser WebViewLibrary.swift
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil
+[500/542] Compiling Modaliser WebViewManager.swift
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil
+[501/542] Compiling Modaliser SchemeEngine.swift
+[502/542] Compiling Modaliser ShellLibrary.swift
+[503/542] Compiling Modaliser SysSync.swift
+[504/542] Compiling Modaliser HttpLibrary.swift
+[505/542] Compiling Modaliser InputLibrary.swift
+[506/542] Compiling Modaliser K162BindingObservation.swift
+[507/542] Compiling Modaliser K162FocusCallbackRoute.swift
+[508/542] Compiling Modaliser PermissionOnboardingWindow.swift
+[509/542] Compiling Modaliser RequiredPermission.swift
+[510/542] Compiling Modaliser SchemeAlistLookup.swift
+[511/542] Compiling Modaliser WindowManipulator.swift
+[512/542] Compiling Modaliser main.swift
+[513/542] Compiling Modaliser resource_bundle_accessor.swift
+[514/542] Compiling Modaliser CapturedKeyEvent.swift
+[515/542] Compiling Modaliser ChipPlacement.swift
+[516/542] Compiling Modaliser ChooserSearchEngine.swift
+[517/542] Compiling Modaliser ConfigurationLoader.swift
+[518/542] Emitting module Modaliser
+[519/542] Compiling Modaliser K162FocusExperiment.swift
+[520/542] Compiling Modaliser K162HostAdmission.swift
+[521/542] Compiling Modaliser K162ImageObservation.swift
+[522/542] Compiling Modaliser K162ImagePreparation.swift
+[523/542] Compiling Modaliser K162LifetimeProbe.swift
+[524/542] Compiling Modaliser K162SourceWire.swift
+[525/542] Compiling Modaliser K162SwiftCarrier.swift
+[526/542] Compiling Modaliser KeyCode.swift
+[527/542] Compiling Modaliser KeyboardCapture.swift
+[528/542] Compiling Modaliser KeyboardCaptureError.swift
+[529/542] Compiling Modaliser CursorLibrary.swift
+[530/542] Compiling Modaliser FuzzyMatchLibrary.swift
+[531/542] Compiling Modaliser FuzzyMatcher.swift
+[532/542] Compiling Modaliser HintsLibrary.swift
+[533/542] Compiling Modaliser AccessibilityLibrary.swift
+[534/542] Compiling Modaliser AppLibrary.swift
+[535/542] Compiling Modaliser AppScanner.swift
+[536/542] Compiling Modaliser AssetSchemeHandler.swift
+[537/542] Compiling Modaliser MediaKeyEmitter.swift
+[538/542] Compiling Modaliser ModaliserAppDelegate.swift
+[539/542] Compiling Modaliser PasteboardLibrary.swift
+[539/542] Write Objects.LinkFileList
+[540/542] Linking Modaliser
+[541/542] Applying Modaliser
+Build complete! (70.87s)

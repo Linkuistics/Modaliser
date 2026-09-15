@@ -1,0 +1,41 @@
+{
+  "task": "custom-native-permission-input-acceptance-k168",
+  "vm": "custom-permission-acceptance-k168",
+  "tap": "sessionEventTap / headInsertEventTap / defaultTap",
+  "build": "candidate-build.json",
+  "replacements": {
+    "Sources/Modaliser/KeyboardCapture.swift": "KeyboardCapture.swift",
+    "Sources/Modaliser/KeyboardLibrary.swift": "KeyboardLibrary.swift",
+    "Sources/Modaliser/KeyboardHandlerRegistry.swift": "KeyboardHandlerRegistry.swift",
+    "Sources/Modaliser/K162InputProbe.swift": "InputProbe.swift",
+    "Sources/Modaliser/K162KeyboardPermissionGate.swift": "KeyboardPermissionGate.swift",
+    "Sources/Modaliser/K162FocusExperiment.swift": "FocusExperiment.swift",
+    "Sources/Modaliser/K162BindingObservation.swift": "BindingObservation.swift",
+    "Sources/Modaliser/K162SourceWire.swift": "SourceWire.swift",
+    "Sources/Modaliser/K162SwiftCarrier.swift": "SwiftCarrier.swift",
+    "Sources/Modaliser/K162ImageObservation.swift": "ImageObservation.swift",
+    "Sources/Modaliser/K162ImageWire.swift": "ImageWire.swift",
+    "Sources/Modaliser/K162ImagePreparation.swift": "ImagePreparation.swift",
+    "Sources/Modaliser/K162LifetimeProbe.swift": "LifetimeProbe.swift",
+    "Sources/Modaliser/K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+    "Sources/Modaliser/K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift"
+  },
+  "permission": "accessibility",
+  "groups": {
+    "ax-only": {
+      "listen": 0,
+      "listenState": "absent",
+      "arms": [
+        "edge-final-a",
+        "edge-final-b",
+        "edge-final-c"
+      ]
+    }
+  },
+  "selection": "One settled cohort and one complete stale-input/notice/painted-retry cohort; at most three immediate-transition attempts, stopping after callback-first denial is observed. Preserve all partial attempts.",
+  "independentListen": "No independent Input Monitoring consent requested. Read-only absence record retained.",
+  "setup": "All permission dialogs and the one setup relaunch precede measurement. Baseline: Accessibility and existing Screen Recording granted, independent Input Monitoring entry absent. Image zoom 100% and scroll zero are observed before the freeze. No app or Code relaunch inside the frozen interval.",
+  "outcome": "Qualify the accepted live-transition input-loss boundary; settled input remains loss-free and duplicate-free. Source authority and held native work remain k163.",
+  "consentDiagnostic": "Use app-specific read-only TCC rows plus calling-app AX reads to bind the original absent listen entry. The private diagnostic is never a product API.",
+  "helper": "A bounded Settings tree search skips only invalidUIElement descendants, then requires one exact Modaliser_Toggle checkbox and validates its current value. It never retries a permission action. Entered/returned action and read prefixes are retained."
+}
