@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: actual command consumer joins snapshot OS to attached golden, without selecting a boot snapshot
+ok 1 - actual command consumer joins snapshot OS to attached golden, without selecting a boot snapshot
+  ---
+  duration_ms: 15.461542
+  type: 'test'
+  ...
+# Subtest: observation refuses host OS substitution
+ok 2 - observation refuses host OS substitution
+  ---
+  duration_ms: 13.856042
+  type: 'test'
+  ...
+# Subtest: observation refuses other image
+ok 3 - observation refuses other image
+  ---
+  duration_ms: 0.435167
+  type: 'test'
+  ...
+# Subtest: observation refuses unrelated attached volume
+ok 4 - observation refuses unrelated attached volume
+  ---
+  duration_ms: 7.007166
+  type: 'test'
+  ...
+# Subtest: observation refuses host physical store
+ok 5 - observation refuses host physical store
+  ---
+  duration_ms: 6.061291
+  type: 'test'
+  ...
+# Subtest: observation refuses unrelated group
+ok 6 - observation refuses unrelated group
+  ---
+  duration_ms: 14.561958
+  type: 'test'
+  ...
+# Subtest: observation refuses wrong System role
+ok 7 - observation refuses wrong System role
+  ---
+  duration_ms: 10.861208
+  type: 'test'
+  ...
+# Subtest: observation refuses unrelated System UUID
+ok 8 - observation refuses unrelated System UUID
+  ---
+  duration_ms: 7.755541
+  type: 'test'
+  ...
+# Subtest: observation refuses omitted snapshots
+ok 9 - observation refuses omitted snapshots
+  ---
+  duration_ms: 9.786584
+  type: 'test'
+  ...
+# Subtest: observation refuses unhandled second snapshot
+ok 10 - observation refuses unhandled second snapshot
+  ---
+  duration_ms: 8.926833
+  type: 'test'
+  ...
+# Subtest: observation refuses different snapshot mounted
+ok 11 - observation refuses different snapshot mounted
+  ---
+  duration_ms: 8.829417
+  type: 'test'
+  ...
+# Subtest: observation refuses base volume used as snapshot
+ok 12 - observation refuses base volume used as snapshot
+  ---
+  duration_ms: 8.985708
+  type: 'test'
+  ...
+# Subtest: observation refuses writable snapshot mount
+ok 13 - observation refuses writable snapshot mount
+  ---
+  duration_ms: 8.834042
+  type: 'test'
+  ...
+# Subtest: observation refuses duplicate snapshot mount evidence
+ok 14 - observation refuses duplicate snapshot mount evidence
+  ---
+  duration_ms: 8.974291
+  type: 'test'
+  ...
+# Subtest: observation refuses writable backing image
+ok 15 - observation refuses writable backing image
+  ---
+  duration_ms: 4.525541
+  type: 'test'
+  ...
+# Subtest: observation refuses different snapshot build
+ok 16 - observation refuses different snapshot build
+  ---
+  duration_ms: 9.139792
+  type: 'test'
+  ...
+# Subtest: observation refuses missing OS identity
+ok 17 - observation refuses missing OS identity
+  ---
+  duration_ms: 8.829458
+  type: 'test'
+  ...
+# Subtest: observation refuses failed snapshot unmount
+ok 18 - observation refuses failed snapshot unmount
+  ---
+  duration_ms: 0.09925
+  type: 'test'
+  ...
+# Subtest: observation refuses unrelated disk cleanup
+ok 19 - observation refuses unrelated disk cleanup
+  ---
+  duration_ms: 8.700792
+  type: 'test'
+  ...
+# Subtest: observation refuses unfinished launcher
+ok 20 - observation refuses unfinished launcher
+  ---
+  duration_ms: 0.084292
+  type: 'test'
+  ...
+# Subtest: observation refuses launcher error despite zero status
+ok 21 - observation refuses launcher error despite zero status
+  ---
+  duration_ms: 0.151916
+  type: 'test'
+  ...
+# Subtest: observation refuses reversed command time
+ok 22 - observation refuses reversed command time
+  ---
+  duration_ms: 0.050125
+  type: 'test'
+  ...
+# Subtest: observation refuses missing final stopped check
+ok 23 - observation refuses missing final stopped check
+  ---
+  duration_ms: 0.053125
+  type: 'test'
+  ...
+# Subtest: observation refuses running golden
+ok 24 - observation refuses running golden
+  ---
+  duration_ms: 0.0665
+  type: 'test'
+  ...
+# Subtest: observation refuses borrowed golden name
+ok 25 - observation refuses borrowed golden name
+  ---
+  duration_ms: 0.066709
+  type: 'test'
+  ...
+# Subtest: completed consumer binds the original golden and snapshot observation
+ok 26 - completed consumer binds the original golden and snapshot observation
+  ---
+  duration_ms: 196.894709
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses changed golden bytes
+ok 27 - completed consumer refuses changed golden bytes
+  ---
+  duration_ms: 77.248208
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses missing golden bytes
+ok 28 - completed consumer refuses missing golden bytes
+  ---
+  duration_ms: 88.71275
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses unenumerated golden file
+ok 29 - completed consumer refuses unenumerated golden file
+  ---
+  duration_ms: 69.243708
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses changed completed receipt
+ok 30 - completed consumer refuses changed completed receipt
+  ---
+  duration_ms: 38.137291
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses added output file
+ok 31 - completed consumer refuses added output file
+  ---
+  duration_ms: 48.521792
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses added empty output directory
+ok 32 - completed consumer refuses added empty output directory
+  ---
+  duration_ms: 49.635708
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses late completion
+ok 33 - completed consumer refuses late completion
+  ---
+  duration_ms: 38.9255
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses noninteger consuming time
+ok 34 - completed consumer refuses noninteger consuming time
+  ---
+  duration_ms: 38.984375
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses unknown request field
+ok 35 - completed consumer refuses unknown request field
+  ---
+  duration_ms: 37.990208
+  type: 'test'
+  ...
+# Subtest: completed consumer refuses renewed original golden request
+ok 36 - completed consumer refuses renewed original golden request
+  ---
+  duration_ms: 40.957333
+  type: 'test'
+  ...
+# Subtest: self-consistent omitted tool root refuses
+ok 37 - self-consistent omitted tool root refuses
+  ---
+  duration_ms: 35.852375
+  type: 'test'
+  ...
+# Subtest: self-consistent retained evidence refuses missing raw command
+ok 38 - self-consistent retained evidence refuses missing raw command
+  ---
+  duration_ms: 49.611042
+  type: 'test'
+  ...
+# Subtest: self-consistent retained evidence refuses contradictory raw command
+ok 39 - self-consistent retained evidence refuses contradictory raw command
+  ---
+  duration_ms: 48.370167
+  type: 'test'
+  ...
+# Subtest: self-consistent retained evidence refuses missing raw before inventory
+ok 40 - self-consistent retained evidence refuses missing raw before inventory
+  ---
+  duration_ms: 48.184042
+  type: 'test'
+  ...
+# Subtest: self-consistent retained evidence refuses contradictory raw after inventory
+ok 41 - self-consistent retained evidence refuses contradictory raw after inventory
+  ---
+  duration_ms: 49.123542
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1166.872458

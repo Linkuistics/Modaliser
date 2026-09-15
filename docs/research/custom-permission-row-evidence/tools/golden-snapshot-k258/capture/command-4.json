@@ -1,0 +1,18 @@
+{
+  "tool": "diskutil",
+  "executable": "/usr/sbin/diskutil",
+  "args": [
+    "apfs",
+    "listSnapshots",
+    "-plist",
+    "/dev/disk10s1"
+  ],
+  "environment": {},
+  "startedAtMs": 1789508255331,
+  "endedAtMs": 1789508255354,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>Snapshots</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>LimitingContainerShrink</key>\n\t\t\t<false/>\n\t\t\t<key>Purgeable</key>\n\t\t\t<false/>\n\t\t\t<key>RevertTo</key>\n\t\t\t<false/>\n\t\t\t<key>RootTo</key>\n\t\t\t<false/>\n\t\t\t<key>SnapshotName</key>\n\t\t\t<string>com.apple.os.update-DEDECEC55622993FB7EF1CB6A97E976433E7F84ECCE5514C9C380AF59534732D</string>\n\t\t\t<key>SnapshotUUID</key>\n\t\t\t<string>9D9EAE53-A76C-431A-8A16-FC862603E7A9</string>\n\t\t\t<key>SnapshotXID</key>\n\t\t\t<integer>378</integer>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n",
+  "stderr": ""
+}

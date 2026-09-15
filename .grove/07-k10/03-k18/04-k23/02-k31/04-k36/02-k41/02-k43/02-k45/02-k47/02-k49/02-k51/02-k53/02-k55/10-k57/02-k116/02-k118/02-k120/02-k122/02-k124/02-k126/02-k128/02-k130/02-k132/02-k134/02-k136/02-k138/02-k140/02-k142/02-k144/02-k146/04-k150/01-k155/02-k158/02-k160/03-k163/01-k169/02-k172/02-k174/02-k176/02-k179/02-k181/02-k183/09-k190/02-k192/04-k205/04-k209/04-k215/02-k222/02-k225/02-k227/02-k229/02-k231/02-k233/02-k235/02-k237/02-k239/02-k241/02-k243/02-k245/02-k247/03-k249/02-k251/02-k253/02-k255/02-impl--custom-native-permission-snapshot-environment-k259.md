@@ -1,4 +1,4 @@
-# custom-native-permission-generated-environment-k255
+# custom-native-permission-snapshot-environment-k259
 
 ## Goal
 Deliver both complete environment consumers, consuming the actual k252 composed
@@ -40,3 +40,14 @@ SysSync's cache fingerprint does not hash contents: successful sync can leave a
 corrupt copy unchanged. Use the complete tree consumer as well as generation
 success. update.mode remains absent; runtime.mjs is a fixture, not runtime-sys.
 No environment ancestor closes and no permission criterion is weakened.
+
+
+## Snapshot handoff
+Consume tools/golden-snapshot/SNAPSHOT.md and its exact original request under
+docs/research/custom-permission-row-evidence. k258 binds actual System snapshot
+OS evidence but intentionally does not claim selected boot policy, runtime/loader
+closure or guest readiness. Resolve the remaining boot-selection evidence; do
+not substitute a sole snapshot or matching base/snapshot build for it. Retain
+EVERY k255/k253 condition above. Revalidate exact k252 and qualified k257 commands,
+not the historical failed k254 attempt. k223 still owns startup wiring; k193/k197
+retain every criterion and cap. No environment ancestor closes from k258.

@@ -1,0 +1,111 @@
+✔ actual command consumer joins snapshot OS to attached golden, without selecting a boot snapshot (11.067709ms)
+✔ observation refuses host OS substitution (10.049833ms)
+✔ observation refuses other image (0.190667ms)
+✔ observation refuses unrelated attached volume (4.687083ms)
+✔ observation refuses host physical store (4.505125ms)
+✔ observation refuses unrelated group (6.784292ms)
+✔ observation refuses wrong System role (6.242417ms)
+✔ observation refuses unrelated System UUID (6.877458ms)
+✔ observation refuses omitted snapshots (8.774209ms)
+✔ observation refuses unhandled second snapshot (8.552667ms)
+✔ observation refuses different snapshot mounted (8.538542ms)
+✔ observation refuses base volume used as snapshot (8.660542ms)
+✔ observation refuses writable snapshot mount (8.429125ms)
+✔ observation refuses duplicate snapshot mount evidence (8.962083ms)
+✔ observation refuses writable backing image (4.174583ms)
+✔ observation refuses different snapshot build (8.457209ms)
+✔ observation refuses missing OS identity (8.348791ms)
+✔ observation refuses failed snapshot unmount (0.081167ms)
+✔ observation refuses unrelated disk cleanup (8.403334ms)
+✔ observation refuses unfinished launcher (0.085083ms)
+✔ observation refuses launcher error despite zero status (0.057167ms)
+✔ observation refuses reversed command time (0.151791ms)
+✔ observation refuses missing final stopped check (0.054125ms)
+✔ observation refuses running golden (0.07ms)
+✔ observation refuses borrowed golden name (0.071291ms)
+✔ completed consumer binds the original golden and snapshot observation (113.879084ms)
+✔ completed consumer refuses changed golden bytes (62.200958ms)
+✔ completed consumer refuses missing golden bytes (60.998875ms)
+✔ completed consumer refuses unenumerated golden file (57.856458ms)
+✔ completed consumer refuses changed completed receipt (37.570709ms)
+✔ completed consumer refuses added output file (49.98125ms)
+✔ completed consumer refuses added empty output directory (48.456958ms)
+✔ completed consumer refuses late completion (34.370166ms)
+✔ completed consumer refuses noninteger consuming time (35.786375ms)
+✔ completed consumer refuses unknown request field (38.321708ms)
+✔ completed consumer refuses renewed original golden request (39.49575ms)
+✔ self-consistent omitted tool root refuses (33.578042ms)
+✖ self-consistent retained evidence refuses missing raw command (84.239167ms)
+✖ self-consistent retained evidence refuses contradictory raw command (88.015083ms)
+✖ self-consistent retained evidence refuses missing raw before inventory (83.895834ms)
+✖ self-consistent retained evidence refuses contradictory raw after inventory (84.501542ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 37
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1130.471291
+
+✖ failing tests:
+
+test at docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:95:4
+✖ self-consistent retained evidence refuses missing raw command (84.239167ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:96:46)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'rejects',
+    diff: 'simple'
+  }
+
+test at docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:95:4
+✖ self-consistent retained evidence refuses contradictory raw command (88.015083ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:96:46)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'rejects',
+    diff: 'simple'
+  }
+
+test at docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:95:4
+✖ self-consistent retained evidence refuses missing raw before inventory (83.895834ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:96:46)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'rejects',
+    diff: 'simple'
+  }
+
+test at docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:95:4
+✖ self-consistent retained evidence refuses contradictory raw after inventory (84.501542ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-snapshot/receipt.test.mjs:96:46)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'rejects',
+    diff: 'simple'
+  }

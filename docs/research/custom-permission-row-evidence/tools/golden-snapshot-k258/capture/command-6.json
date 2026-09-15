@@ -1,0 +1,20 @@
+{
+  "tool": "mount_apfs",
+  "executable": "/sbin/mount_apfs",
+  "args": [
+    "-o",
+    "rdonly,nobrowse",
+    "-s",
+    "com.apple.os.update-DEDECEC55622993FB7EF1CB6A97E976433E7F84ECCE5514C9C380AF59534732D",
+    "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-snapshot-StF7BT/Macintosh HD",
+    "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-snapshot-StF7BT/snapshot"
+  ],
+  "environment": {},
+  "startedAtMs": 1789508255359,
+  "endedAtMs": 1789508255362,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "",
+  "stderr": ""
+}

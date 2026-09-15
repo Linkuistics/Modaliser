@@ -1,0 +1,19 @@
+{
+  "tool": "plutil",
+  "executable": "/usr/bin/plutil",
+  "args": [
+    "-convert",
+    "json",
+    "-o",
+    "-",
+    "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/golden-snapshot-StF7BT/Macintosh HD/System/Library/CoreServices/SystemVersion.plist"
+  ],
+  "environment": {},
+  "startedAtMs": 1789508255356,
+  "endedAtMs": 1789508255359,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "{\"ProductBuildVersion\":\"25F71\",\"ProductVersion\":\"26.5\",\"BuildID\":\"0E6D2CC6-44C3-11F1-B4F9-2AFC3597F508\",\"ProductCopyright\":\"1983-2026 Apple Inc.\",\"ProductName\":\"macOS\",\"iOSSupportVersion\":\"26.5\",\"ProductUserVisibleVersion\":\"26.5\"}",
+  "stderr": ""
+}
