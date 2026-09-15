@@ -1,0 +1,10 @@
+{
+  "command": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "docs/research/custom-permission-row-evidence/tools/native-receipt-controls.mjs"
+  ],
+  "status": 0,
+  "signal": null,
+  "stdout": "{\"passed\":true,\"cases\":[\"refused-before-entry\",\"entered-without-return\",\"returned-error\",\"returned-success\",\"returned-success-process-failed\",\"malformed-prefix\",\"orphan-return\"],\"nativeAdmission\":false,\"nativeQualification\":false}\n",
+  "stderr": ""
+}

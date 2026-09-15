@@ -98,6 +98,11 @@ func run(_ request: [String: Any]) throws -> [String: Any] {
         record[field] = value
       }
     }
+    if record["role"] as? String == "AXCheckBox", let value = record["value"] as? NSNumber,
+      CFGetTypeID(value) == CFBooleanGetTypeID()
+    {
+      record["value"] = value.intValue
+    }
     if let url = try attr(element, "AXURL") as? URL {
       record["url"] = url.absoluteString.trimmingCharacters(in: CharacterSet(charactersIn: "/"))
     }
@@ -151,7 +156,7 @@ func run(_ request: [String: Any]) throws -> [String: Any] {
     let after = actual[field] as? NSObject
     try require(before == after, "stale semantic target: \(field)")
   }
-  try require(actual["enabled"] as? Bool == true, "disabled target")
+  if operation == "press" { try require(actual["enabled"] as? Bool == true, "disabled target") }
   if let expected = request["identity"] as? [String: String] {
     let observed = try bundleIdentity()
     for field in ["path", "bundleID", "requirement", "sha256"] {
@@ -216,25 +221,31 @@ func run(_ request: [String: Any]) throws -> [String: Any] {
         $0.key.hasPrefix(sheet + ".")
           && $0.value["url"] as? String == "file:///Applications/Modaliser.app"
           && $0.value["selected"] as? Bool == true
+          && ["AXRow", "AXColumn"].contains($0.value["role"] as? String ?? "")
       }.count == 1, "picker identity changed before Open")
   }
   try require(ProcessInfo.processInfo.systemUptime < deadline, "semantic mutation deadline")
-  try emit(
-    [
-      "phase": "native-enter", "operation": operation ?? "", "target": actual,
-      "time": ProcessInfo.processInfo.systemUptime,
-    ], to: .standardError)
   let error: AXError
   switch operation {
   case "press":
     try require(
       (actual["actions"] as? [String])?.contains("AXPress") == true, "AXPress not exposed")
+    try emit(
+      [
+        "phase": "native-enter", "operation": operation ?? "", "target": actual,
+        "time": ProcessInfo.processInfo.systemUptime,
+      ], to: .standardError)
     error = AXUIElementPerformAction(element, kAXPressAction as CFString)
   case "select":
     try require(
       actual["selectable"] as? Bool == true && actual["selected"] is NSNumber,
       "selection not exposed")
     // https://developer.apple.com/documentation/applicationservices/kaxselectedattribute
+    try emit(
+      [
+        "phase": "native-enter", "operation": operation ?? "", "target": actual,
+        "time": ProcessInfo.processInfo.systemUptime,
+      ], to: .standardError)
     error = AXUIElementSetAttributeValue(element, kAXSelectedAttribute as CFString, kCFBooleanTrue)
   default: throw Failure.refused("expected identity, snapshot, press or select")
   }

@@ -1,0 +1,5 @@
+--- settings-helper.mjs
++++ mutant-settings-helper.mjs
+@@ -51,1 +51,1 @@
+-  for(const k of ['path','bundleID','requirement','sha256']) if(actual[k]!==expected[k]) throw Error(`installed identity mismatch: ${k}`);
++  for(const k of ['path','bundleID','requirement','sha256']) if(false) throw Error(`installed identity mismatch: ${k}`);
