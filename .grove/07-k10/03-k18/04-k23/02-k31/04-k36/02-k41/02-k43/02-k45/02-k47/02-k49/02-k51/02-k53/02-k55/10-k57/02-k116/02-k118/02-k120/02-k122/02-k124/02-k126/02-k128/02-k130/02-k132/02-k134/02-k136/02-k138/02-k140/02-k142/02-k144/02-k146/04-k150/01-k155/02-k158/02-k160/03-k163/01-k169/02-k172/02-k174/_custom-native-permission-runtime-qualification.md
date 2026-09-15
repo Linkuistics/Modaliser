@@ -95,3 +95,9 @@ common-mode behavior or final image retry. Those are this leaf's work.
   candidate's remote AXRole probe remains an experiment to qualify, and the
   old false-trust oracle and fixed menu coordinates require correction before
   freezing a runtime instrument. No requirements re-interview or host GUI action.
+- k180 adds the bounded raw-read/current-revision/cleanup/tap-enable witness in
+  docs/research/custom-native-permission-verdict-runtime.md. Its actual denial
+  still has false trust, so native qualification remains false. k181 now owns
+  the missing repaired-candidate disagreement entry and all k179/k176 native
+  conditions. k177's full authority/correction rollup remains live. The k179
+  guest is stopped and all predecessors remain immutable.

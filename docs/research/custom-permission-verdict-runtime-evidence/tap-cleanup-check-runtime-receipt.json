@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "docs/research/custom-permission-verdict-runtime-evidence/tap-cleanup-check.mjs"
+  ],
+  "started": "2026-09-15T05:18:28.722Z",
+  "ended": "2026-09-15T05:18:30.840Z",
+  "status": 0,
+  "stdout": "{\"scope\":\"exact methods/registry with inert OS and Scheme; no native delivery claim\",\"hashes\":{\"KeyboardCapture.swift\":\"033a96dfe9a8f18754428c260dd0265da2eb9d5f5bd3e94e40c7560c02a98e62\",\"KeyboardLibrary.swift\":\"79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87\",\"KeyboardHandlerRegistry.swift\":\"05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797\"},\"results\":[{\"mutant\":false,\"status\":0,\"signal\":null,\"output\":\"late arm/buffer cleanup and armed Escape ticket schedules pass\\n\",\"error\":\"\"},{\"mutant\":true,\"status\":1,\"signal\":null,\"output\":\"cleanup violations: [\\\"late-arm\\\", \\\"late-buffer\\\"]\\n\",\"error\":\"\"}]}\n",
+  "stderr": ""
+}

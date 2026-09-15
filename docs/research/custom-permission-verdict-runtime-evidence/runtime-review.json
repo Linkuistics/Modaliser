@@ -1,0 +1,14 @@
+{
+  "scope": [
+    "witness-check.mjs",
+    "witness-oracle.mjs",
+    "cohort-check.mjs",
+    "evidence-check.mjs",
+    "final-cohort.json and its six joined keyboard/state samples",
+    "final-retry and painted-retry samples",
+    "exact native candidate and frozen hashes"
+  ],
+  "findings": [],
+  "conclusion": "No substantive defect found in the witness wrapper or saved cohort joins. Both strict checkers correctly reject native qualification: all 24 denied worker observations skipped AX after false trust. Observation 1717 at revision 50 supports bounded recovery after that denial only.",
+  "limit": "Read-only source/evidence review. Final host/guest inventory certification is performed separately by the result verifier."
+}

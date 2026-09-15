@@ -1,0 +1,45 @@
+{
+  "scope": "Host compiler and headless checks only; no guest",
+  "developerDir": "/Library/Developer/CommandLineTools",
+  "commands": [
+    {
+      "command": "swift",
+      "args": [
+        "--version"
+      ],
+      "status": 0,
+      "output": "swift-driver version: 1.148.6 Apple Swift version 6.3.2 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0\n"
+    },
+    {
+      "command": "node",
+      "args": [
+        "--version"
+      ],
+      "status": 0,
+      "output": "v26.8.2\n"
+    },
+    {
+      "command": "xcrun",
+      "args": [
+        "swift-format",
+        "--version"
+      ],
+      "status": 0,
+      "output": "6.3.0\n"
+    },
+    {
+      "command": "sw_vers",
+      "args": [],
+      "status": 0,
+      "output": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83\n"
+    },
+    {
+      "command": "uname",
+      "args": [
+        "-m"
+      ],
+      "status": 0,
+      "output": "arm64\n"
+    }
+  ]
+}

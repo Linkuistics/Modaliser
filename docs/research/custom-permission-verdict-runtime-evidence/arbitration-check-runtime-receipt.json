@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "docs/research/custom-permission-verdict-runtime-evidence/arbitration-check.mjs"
+  ],
+  "started": "2026-09-15T05:18:33.654Z",
+  "ended": "2026-09-15T05:18:35.364Z",
+  "status": 0,
+  "stdout": "[{\"name\":\"candidate\",\"status\":0,\"signal\":null,\"output\":\"exact arbitration methods: cleanup loss, repeated loss, explicit retry passed\\n\",\"failure\":\"\"},{\"name\":\"extracted-intent\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/extracted-intent.swift:70: Precondition failed: extracted intent survived loss\"},{\"name\":\"repeated-loss\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/repeated-loss.swift:77: Precondition failed: repeated loss preserved pending intent\"}]\n",
+  "stderr": ""
+}

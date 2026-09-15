@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "docs/research/custom-permission-verdict-runtime-evidence/escape-check.mjs"
+  ],
+  "started": "2026-09-15T05:18:30.840Z",
+  "ended": "2026-09-15T05:18:32.237Z",
+  "status": 0,
+  "stdout": "{\"sourceSHA256\":\"05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797\",\"results\":[{\"mutant\":false,\"status\":0,\"output\":\"five Escape admission schedules pass\\n\",\"error\":\"\"},{\"mutant\":true,\"status\":1,\"output\":\"Escape violations: [\\\"after-unlock\\\", \\\"restored-old\\\", \\\"construction\\\", \\\"between-posts\\\"]\\n\",\"error\":\"\"}]}\n",
+  "stderr": ""
+}

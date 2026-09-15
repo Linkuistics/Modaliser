@@ -1,0 +1,45 @@
+{
+  "evidenceConsistent": true,
+  "nativeQualification": false,
+  "hostInputs": 2617,
+  "predecessorInputs": 82,
+  "guestInputs": 3264,
+  "runtimeCopies": 95,
+  "inheritedCommands": 9,
+  "runtimeControlReceipts": 8,
+  "resultArchives": 15,
+  "processes": [
+    "784 Tue Sep 15 05:08:34 2026     /Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one",
+    "916 Tue Sep 15 05:13:13 2026     /Applications/Modaliser.app/Contents/MacOS/Modaliser"
+  ],
+  "witness": {
+    "first": "7846",
+    "last": "8710",
+    "rows": 865,
+    "observations": 167,
+    "deniedSkippedReads": 24,
+    "trueTrustApiDisabled": 0,
+    "recoveryObservation": "1717",
+    "recoveryRevision": "50",
+    "tapEnableSequence": "8615"
+  },
+  "expectedQualificationFailures": [
+    "cohort: missing actual true/true/apiDisabled",
+    "witness: missing true-trust/apiDisabled witness"
+  ],
+  "image": {
+    "from": 0,
+    "to": 441,
+    "zoom": "1",
+    "container": "685f8371-12d0-441d-981e-94a8e83033b6",
+    "visuallyReviewed": "painted-retry-overlay.png"
+  },
+  "rejectedEvidenceControls": [
+    "gap",
+    "self target",
+    "wrong enable revision",
+    "untrusted Space",
+    "retained nonzero image baseline"
+  ],
+  "guestStopped": true
+}

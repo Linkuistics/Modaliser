@@ -79,3 +79,9 @@ a panel declaration alone is not painted-image evidence.
 - k179 must copy the checked subject before changes, retain complete witness
   intervals and fulfill every original native condition above. k176 remains
   live; no k174/k172/k169 or outer acceptance condition is discharged here.
+- k179 now decomposes into k180's bounded native recovery evidence and k181's
+  actual disagreement-entry qualification. See
+  docs/research/custom-native-permission-verdict-runtime.md: observation 1717
+  at revision 50 reaches tap enable, but all denied worker reads skip AX on
+  false trust and both strict qualification checks fail. k181 retains every
+  original condition above; the owned k179 guest is stopped. k176 remains live.

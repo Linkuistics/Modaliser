@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "docs/research/custom-permission-verdict-runtime-evidence/replay-check.mjs"
+  ],
+  "started": "2026-09-15T05:18:32.238Z",
+  "ended": "2026-09-15T05:18:33.654Z",
+  "status": 0,
+  "stdout": "{\"sourceSHA256\":\"79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87\",\"corrected\":true,\"results\":[{\"mutant\":false,\"status\":0,\"stdout\":\"six detached-buffer/native-admission schedules pass\\n\",\"stderr\":\"\"},{\"mutant\":true,\"status\":1,\"stdout\":\"replay violations: [\\\"detached-denied\\\", \\\"detached-restored\\\", \\\"construction-restored\\\", \\\"between-posts\\\"]\\n\",\"stderr\":\"\"}]}\n",
+  "stderr": ""
+}

@@ -1,0 +1,12 @@
+{
+  "receipt": {
+    "command": "sw_vers\nuname -m",
+    "exit_code": -1,
+    "ok": true,
+    "schema_version": "1.0",
+    "stderr": "Process timed out after 5s",
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\narm64",
+    "timed_out": true
+  },
+  "limit": "Complete version/architecture output; launcher process exit was not observed."
+}
