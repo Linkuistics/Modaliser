@@ -1,0 +1,16 @@
+{
+  "executable": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "--test",
+    "--test-reporter=tap",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/prepared-instrument/check.test.mjs"
+  ],
+  "cwd": "/Users/antony/Development/Modaliser",
+  "startedAtMs": 1789495044950,
+  "completedAtMs": 1789495045041,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "TAP version 13\n# Subtest: native implicit ad hoc requirement remains an explicit identity\nok 1 - native implicit ad hoc requirement remains an explicit identity\n  ---\n  duration_ms: 0.91725\n  type: 'test'\n  ...\n# Subtest: control output inventory excludes only its own result manifest\nok 2 - control output inventory excludes only its own result manifest\n  ---\n  duration_ms: 1.1775\n  type: 'test'\n  ...\n# Subtest: preparation canonicalizes a scratch output before writing\nok 3 - preparation canonicalizes a scratch output before writing\n  ---\n  duration_ms: 0.147959\n  type: 'test'\n  ...\n# Subtest: preparation refuses an installed-app directory and its alias before writing\nok 4 - preparation refuses an installed-app directory and its alias before writing\n  ---\n  duration_ms: 0.657375\n  type: 'test'\n  ...\n# Subtest: missing completion refuses before any native command\nok 5 - missing completion refuses before any native command\n  ---\n  duration_ms: 0.489125\n  type: 'test'\n  ...\n# Subtest: replacement completion refuses at external digest\nok 6 - replacement completion refuses at external digest\n  ---\n  duration_ms: 0.682166\n  type: 'test'\n  ...\n1..6\n# tests 6\n# suites 0\n# pass 6\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 54.045708\n",
+  "stderr": ""
+}

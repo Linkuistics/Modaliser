@@ -1,0 +1,120 @@
+{
+  "consistent": true,
+  "identity": {
+    "bundleIdentifier": "dev.antony.Modaliser",
+    "designatedRequirement": "# designated => cdhash H\"5201f0dd505d6b439dc56b59de6083b78fc60645\"",
+    "comparison": {
+      "compiled": {
+        "sha256": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba",
+        "bytes": 23567520,
+        "signature": {
+          "commandOffset": 7832,
+          "offset": 23502848,
+          "size": 64672
+        },
+        "linkedit": {
+          "commandOffset": 3520,
+          "offset": 13484032,
+          "size": 10083488
+        },
+        "normalizedSHA256": "3e23ddaf959c14f10b104327a99e9ab15519b3724fdfa35daedabaea29c34ca9"
+      },
+      "deployed": {
+        "sha256": "7b6553a1d87c102e3542753874540dab3f15f7f098b333d7d2632db43940ef04",
+        "bytes": 23567040,
+        "signature": {
+          "commandOffset": 7832,
+          "offset": 23502848,
+          "size": 64192
+        },
+        "linkedit": {
+          "commandOffset": 3520,
+          "offset": 13484032,
+          "size": 10083008
+        },
+        "normalizedSHA256": "3e23ddaf959c14f10b104327a99e9ab15519b3724fdfa35daedabaea29c34ca9"
+      },
+      "matchingPrefixBytes": 23502848
+    },
+    "localSignatureIntegrityVerified": true,
+    "completeEnvironment": false,
+    "nativeAdmission": false,
+    "nativeQualification": false,
+    "signatureTrustVerified": false,
+    "instrumentDeployed": false,
+    "guestSlotsReserved": 0
+  },
+  "commands": [
+    {
+      "executable": "/usr/bin/codesign",
+      "args": [
+        "--verify",
+        "--deep",
+        "--strict",
+        "--verbose=2",
+        "/private/tmp/k242-prepared-controls-pYEjtC/retained/work/Modaliser.app"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-pYEjtC/retained",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789495038173,
+      "completedAtMs": 1789495038220,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": "/private/tmp/k242-prepared-controls-pYEjtC/retained/work/Modaliser.app: valid on disk\n/private/tmp/k242-prepared-controls-pYEjtC/retained/work/Modaliser.app: satisfies its Designated Requirement\n"
+    },
+    {
+      "executable": "/usr/bin/codesign",
+      "args": [
+        "--display",
+        "--verbose=4",
+        "-r-",
+        "/private/tmp/k242-prepared-controls-pYEjtC/retained/work/Modaliser.app"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-pYEjtC/retained",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789495038220,
+      "completedAtMs": 1789495038228,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "# designated => cdhash H\"5201f0dd505d6b439dc56b59de6083b78fc60645\"\n",
+      "stderr": "Executable=/private/tmp/k242-prepared-controls-pYEjtC/retained/work/Modaliser.app/Contents/MacOS/Modaliser\nIdentifier=dev.antony.Modaliser\nFormat=app bundle with Mach-O thin (arm64)\nCodeDirectory v=20400 size=46125 flags=0x2(adhoc) hashes=1435+3 location=embedded\nVersionPlatform=1\nVersionMin=917504\nVersionSDK=917504\nHash type=sha256 size=32\nCandidateCDHash sha256=5201f0dd505d6b439dc56b59de6083b78fc60645\nCandidateCDHashFull sha256=5201f0dd505d6b439dc56b59de6083b78fc606450d6423cc78dfb9cec032acb4\nHash choices=sha256\nCMSDigest=5201f0dd505d6b439dc56b59de6083b78fc606450d6423cc78dfb9cec032acb4\nCMSDigestType=2\nExecutable Segment base=0\nExecutable Segment limit=12992512\nExecutable Segment flags=0x1\nPage size=16384\nCDHash=5201f0dd505d6b439dc56b59de6083b78fc60645\nSignature=adhoc\nInfo.plist entries=12\nTeamIdentifier=not set\nSealed Resources version=2 rules=13 files=325\n"
+    },
+    {
+      "executable": "/usr/bin/plutil",
+      "args": [
+        "-convert",
+        "json",
+        "-o",
+        "-",
+        "/private/tmp/k242-prepared-controls-pYEjtC/retained/work/Modaliser.app/Contents/Info.plist"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-pYEjtC/retained",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789495038228,
+      "completedAtMs": 1789495038234,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "{\"CFBundleName\":\"Modaliser\",\"CFBundleIdentifier\":\"dev.antony.Modaliser\",\"NSAccessibilityUsageDescription\":\"Modaliser needs Accessibility access to capture global keyboard shortcuts.\",\"CFBundleVersion\":\"4.0.0\",\"CFBundleExecutable\":\"Modaliser\",\"CFBundleDisplayName\":\"Modaliser\",\"CFBundlePackageType\":\"APPL\",\"LSUIElement\":true,\"CFBundleIconFile\":\"AppIcon\",\"NSScreenCaptureUsageDescription\":\"Modaliser needs Screen Recording access to read window titles for the window switcher.\",\"LSMinimumSystemVersion\":\"14.0\",\"CFBundleShortVersionString\":\"4.0.0\"}",
+      "stderr": ""
+    }
+  ],
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "signatureTrustVerified": false,
+  "instrumentDeployed": false,
+  "guestSlotsReserved": 0
+}

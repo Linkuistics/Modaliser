@@ -1,0 +1,294 @@
+{
+  "reason": "designated requirement required",
+  "commands": [
+    {
+      "executable": "/usr/bin/sw_vers",
+      "args": [],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731467,
+      "completedAtMs": 1789494731477,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83\n",
+      "stderr": ""
+    },
+    {
+      "executable": "/usr/bin/ditto",
+      "args": [
+        "-x",
+        "-k",
+        "/tmp/k15-modaliser-final.zip",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731477,
+      "completedAtMs": 1789494731721,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/usr/bin/tar",
+      "args": [
+        "-xzf",
+        "/tmp/modaliser-k141-current.tgz",
+        "-C",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/current"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731721,
+      "completedAtMs": 1789494731841,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/bin/cp",
+      "args": [
+        "-R",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/current/Modaliser_Modaliser.bundle",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/current/LispKitLibraries",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app/Contents/Resources"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731858,
+      "completedAtMs": 1789494731925,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/bin/cp",
+      "args": [
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/current/Info.plist",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app/Contents/Info.plist"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731925,
+      "completedAtMs": 1789494731928,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/usr/bin/tar",
+      "args": [
+        "-xzf",
+        "/tmp/modaliser-k159-companion.tgz",
+        "-C",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app/Contents/Resources/ModaliserCompanion"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731928,
+      "completedAtMs": 1789494731951,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/bin/cp",
+      "args": [
+        "/tmp/modaliser-k201-candidate-9wkVU9/Modaliser",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app/Contents/MacOS/Modaliser"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731951,
+      "completedAtMs": 1789494731960,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/bin/chmod",
+      "args": [
+        "+x",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app/Contents/MacOS/Modaliser"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731960,
+      "completedAtMs": 1789494731963,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/bin/chmod",
+      "args": [
+        "-R",
+        "u+w",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731963,
+      "completedAtMs": 1789494731971,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/usr/bin/codesign",
+      "args": [
+        "--force",
+        "--deep",
+        "--sign",
+        "-",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494731971,
+      "completedAtMs": 1789494732075,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app: replacing existing signature\n"
+    },
+    {
+      "executable": "/usr/bin/xattr",
+      "args": [
+        "-cr",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494732075,
+      "completedAtMs": 1789494732090,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "executable": "/usr/bin/codesign",
+      "args": [
+        "--verify",
+        "--deep",
+        "--strict",
+        "--verbose=2",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494732090,
+      "completedAtMs": 1789494732127,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "",
+      "stderr": "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app: valid on disk\n/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app: satisfies its Designated Requirement\n"
+    },
+    {
+      "executable": "/usr/bin/codesign",
+      "args": [
+        "--display",
+        "--verbose=4",
+        "-r-",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494732127,
+      "completedAtMs": 1789494732135,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "# designated => cdhash H\"5201f0dd505d6b439dc56b59de6083b78fc60645\"\n",
+      "stderr": "Executable=/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app/Contents/MacOS/Modaliser\nIdentifier=dev.antony.Modaliser\nFormat=app bundle with Mach-O thin (arm64)\nCodeDirectory v=20400 size=46125 flags=0x2(adhoc) hashes=1435+3 location=embedded\nVersionPlatform=1\nVersionMin=917504\nVersionSDK=917504\nHash type=sha256 size=32\nCandidateCDHash sha256=5201f0dd505d6b439dc56b59de6083b78fc60645\nCandidateCDHashFull sha256=5201f0dd505d6b439dc56b59de6083b78fc606450d6423cc78dfb9cec032acb4\nHash choices=sha256\nCMSDigest=5201f0dd505d6b439dc56b59de6083b78fc606450d6423cc78dfb9cec032acb4\nCMSDigestType=2\nExecutable Segment base=0\nExecutable Segment limit=12992512\nExecutable Segment flags=0x1\nPage size=16384\nCDHash=5201f0dd505d6b439dc56b59de6083b78fc60645\nSignature=adhoc\nInfo.plist entries=12\nTeamIdentifier=not set\nSealed Resources version=2 rules=13 files=325\n"
+    },
+    {
+      "executable": "/usr/bin/plutil",
+      "args": [
+        "-convert",
+        "json",
+        "-o",
+        "-",
+        "/private/tmp/k242-prepared-controls-g9CuXj/candidate/work/Modaliser.app/Contents/Info.plist"
+      ],
+      "cwd": "/private/tmp/k242-prepared-controls-g9CuXj/candidate",
+      "env": {
+        "PATH": "/usr/bin:/bin",
+        "LANG": "C"
+      },
+      "startedAtMs": 1789494732135,
+      "completedAtMs": 1789494732141,
+      "status": 0,
+      "signal": null,
+      "error": null,
+      "stdout": "{\"CFBundleName\":\"Modaliser\",\"CFBundleIdentifier\":\"dev.antony.Modaliser\",\"NSAccessibilityUsageDescription\":\"Modaliser needs Accessibility access to capture global keyboard shortcuts.\",\"CFBundleVersion\":\"4.0.0\",\"CFBundleExecutable\":\"Modaliser\",\"CFBundleDisplayName\":\"Modaliser\",\"CFBundlePackageType\":\"APPL\",\"LSUIElement\":true,\"CFBundleIconFile\":\"AppIcon\",\"NSScreenCaptureUsageDescription\":\"Modaliser needs Screen Recording access to read window titles for the window switcher.\",\"LSMinimumSystemVersion\":\"14.0\",\"CFBundleShortVersionString\":\"4.0.0\"}",
+      "stderr": ""
+    }
+  ],
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "signatureTrustVerified": false,
+  "instrumentDeployed": false,
+  "guestSlotsReserved": 0
+}

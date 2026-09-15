@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "predecessor": {
+    "revalidated": true,
+    "cases": 41,
+    "nativeAdmission": false,
+    "completeEnvironment": false,
+    "signatureTrustVerified": false,
+    "instrumentDeployed": false,
+    "summary": {
+      "rejected-retained-deployment-compiled": {
+        "commands": 71,
+        "unresolvedDependencies": 52,
+        "dependencyNames": [
+          "/usr/lib/dyld",
+          "/usr/lib/libc++.1.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+          "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+          "/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/AuthenticationServices",
+          "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork",
+          "/System/Library/Frameworks/Combine.framework/Versions/A/Combine",
+          "/System/Library/Frameworks/Contacts.framework/Versions/A/Contacts",
+          "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+          "/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage",
+          "/System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation",
+          "/System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit",
+          "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "/System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication",
+          "/System/Library/Frameworks/MapKit.framework/Versions/A/MapKit",
+          "/System/Library/Frameworks/PDFKit.framework/Versions/A/PDFKit",
+          "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+          "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+          "/System/Library/Frameworks/Vision.framework/Versions/A/Vision",
+          "/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit",
+          "/usr/lib/libcompression.dylib",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libsqlite3.dylib",
+          "/usr/lib/libz.1.dylib",
+          "/usr/lib/swift/libswiftAVFoundation.dylib",
+          "/usr/lib/swift/libswiftAccelerate.dylib",
+          "/usr/lib/swift/libswiftCompression.dylib",
+          "/usr/lib/swift/libswiftCore.dylib",
+          "/usr/lib/swift/libswiftCoreAudio.dylib",
+          "/usr/lib/swift/libswiftCoreFoundation.dylib",
+          "/usr/lib/swift/libswiftCoreImage.dylib",
+          "/usr/lib/swift/libswiftCoreLocation.dylib",
+          "/usr/lib/swift/libswiftCoreMIDI.dylib",
+          "/usr/lib/swift/libswiftCoreMedia.dylib",
+          "/usr/lib/swift/libswiftDarwin.dylib",
+          "/usr/lib/swift/libswiftDispatch.dylib",
+          "/usr/lib/swift/libswiftIOKit.dylib",
+          "/usr/lib/swift/libswiftMapKit.dylib",
+          "/usr/lib/swift/libswiftMetal.dylib",
+          "/usr/lib/swift/libswiftOSLog.dylib",
+          "/usr/lib/swift/libswiftObjectiveC.dylib",
+          "/usr/lib/swift/libswiftQuartzCore.dylib",
+          "/usr/lib/swift/libswiftSpatial.dylib",
+          "/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib",
+          "/usr/lib/swift/libswiftXPC.dylib",
+          "/usr/lib/swift/libswiftos.dylib",
+          "/usr/lib/swift/libswiftsimd.dylib",
+          "/usr/lib/swift/libswiftCoreGraphics.dylib",
+          "/usr/lib/swift/libswiftVision.dylib",
+          "/usr/lib/swift/libswiftWebKit.dylib"
+        ],
+        "runPaths": [
+          "/usr/lib/swift",
+          "@loader_path",
+          "/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx"
+        ],
+        "loaderEnvironment": []
+      },
+      "rejected-retained-deployment-deployed": {
+        "commands": 71,
+        "unresolvedDependencies": 52,
+        "dependencyNames": [
+          "/usr/lib/dyld",
+          "/usr/lib/libc++.1.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+          "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+          "/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/AuthenticationServices",
+          "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork",
+          "/System/Library/Frameworks/Combine.framework/Versions/A/Combine",
+          "/System/Library/Frameworks/Contacts.framework/Versions/A/Contacts",
+          "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+          "/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage",
+          "/System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation",
+          "/System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit",
+          "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "/System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication",
+          "/System/Library/Frameworks/MapKit.framework/Versions/A/MapKit",
+          "/System/Library/Frameworks/PDFKit.framework/Versions/A/PDFKit",
+          "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+          "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+          "/System/Library/Frameworks/Vision.framework/Versions/A/Vision",
+          "/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit",
+          "/usr/lib/libcompression.dylib",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libsqlite3.dylib",
+          "/usr/lib/libz.1.dylib",
+          "/usr/lib/swift/libswiftAVFoundation.dylib",
+          "/usr/lib/swift/libswiftAccelerate.dylib",
+          "/usr/lib/swift/libswiftCompression.dylib",
+          "/usr/lib/swift/libswiftCore.dylib",
+          "/usr/lib/swift/libswiftCoreAudio.dylib",
+          "/usr/lib/swift/libswiftCoreFoundation.dylib",
+          "/usr/lib/swift/libswiftCoreImage.dylib",
+          "/usr/lib/swift/libswiftCoreLocation.dylib",
+          "/usr/lib/swift/libswiftCoreMIDI.dylib",
+          "/usr/lib/swift/libswiftCoreMedia.dylib",
+          "/usr/lib/swift/libswiftDarwin.dylib",
+          "/usr/lib/swift/libswiftDispatch.dylib",
+          "/usr/lib/swift/libswiftIOKit.dylib",
+          "/usr/lib/swift/libswiftMapKit.dylib",
+          "/usr/lib/swift/libswiftMetal.dylib",
+          "/usr/lib/swift/libswiftOSLog.dylib",
+          "/usr/lib/swift/libswiftObjectiveC.dylib",
+          "/usr/lib/swift/libswiftQuartzCore.dylib",
+          "/usr/lib/swift/libswiftSpatial.dylib",
+          "/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib",
+          "/usr/lib/swift/libswiftXPC.dylib",
+          "/usr/lib/swift/libswiftos.dylib",
+          "/usr/lib/swift/libswiftsimd.dylib",
+          "/usr/lib/swift/libswiftCoreGraphics.dylib",
+          "/usr/lib/swift/libswiftVision.dylib",
+          "/usr/lib/swift/libswiftWebKit.dylib"
+        ],
+        "runPaths": [
+          "/usr/lib/swift",
+          "@loader_path",
+          "/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx"
+        ],
+        "loaderEnvironment": []
+      },
+      "repaired-retained-deployment-compiled": {
+        "commands": 71,
+        "unresolvedDependencies": 52,
+        "dependencyNames": [
+          "/usr/lib/dyld",
+          "/usr/lib/libc++.1.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+          "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+          "/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/AuthenticationServices",
+          "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork",
+          "/System/Library/Frameworks/Combine.framework/Versions/A/Combine",
+          "/System/Library/Frameworks/Contacts.framework/Versions/A/Contacts",
+          "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+          "/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage",
+          "/System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation",
+          "/System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit",
+          "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "/System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication",
+          "/System/Library/Frameworks/MapKit.framework/Versions/A/MapKit",
+          "/System/Library/Frameworks/PDFKit.framework/Versions/A/PDFKit",
+          "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+          "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+          "/System/Library/Frameworks/Vision.framework/Versions/A/Vision",
+          "/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit",
+          "/usr/lib/libcompression.dylib",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libsqlite3.dylib",
+          "/usr/lib/libz.1.dylib",
+          "/usr/lib/swift/libswiftAVFoundation.dylib",
+          "/usr/lib/swift/libswiftAccelerate.dylib",
+          "/usr/lib/swift/libswiftCompression.dylib",
+          "/usr/lib/swift/libswiftCore.dylib",
+          "/usr/lib/swift/libswiftCoreAudio.dylib",
+          "/usr/lib/swift/libswiftCoreFoundation.dylib",
+          "/usr/lib/swift/libswiftCoreImage.dylib",
+          "/usr/lib/swift/libswiftCoreLocation.dylib",
+          "/usr/lib/swift/libswiftCoreMIDI.dylib",
+          "/usr/lib/swift/libswiftCoreMedia.dylib",
+          "/usr/lib/swift/libswiftDarwin.dylib",
+          "/usr/lib/swift/libswiftDispatch.dylib",
+          "/usr/lib/swift/libswiftIOKit.dylib",
+          "/usr/lib/swift/libswiftMapKit.dylib",
+          "/usr/lib/swift/libswiftMetal.dylib",
+          "/usr/lib/swift/libswiftOSLog.dylib",
+          "/usr/lib/swift/libswiftObjectiveC.dylib",
+          "/usr/lib/swift/libswiftQuartzCore.dylib",
+          "/usr/lib/swift/libswiftSpatial.dylib",
+          "/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib",
+          "/usr/lib/swift/libswiftXPC.dylib",
+          "/usr/lib/swift/libswiftos.dylib",
+          "/usr/lib/swift/libswiftsimd.dylib",
+          "/usr/lib/swift/libswiftCoreGraphics.dylib",
+          "/usr/lib/swift/libswiftVision.dylib",
+          "/usr/lib/swift/libswiftWebKit.dylib"
+        ],
+        "runPaths": [
+          "/usr/lib/swift",
+          "@loader_path",
+          "/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx"
+        ],
+        "loaderEnvironment": []
+      },
+      "repaired-retained-deployment-deployed": {
+        "commands": 71,
+        "unresolvedDependencies": 52,
+        "dependencyNames": [
+          "/usr/lib/dyld",
+          "/usr/lib/libc++.1.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+          "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+          "/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/AuthenticationServices",
+          "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork",
+          "/System/Library/Frameworks/Combine.framework/Versions/A/Combine",
+          "/System/Library/Frameworks/Contacts.framework/Versions/A/Contacts",
+          "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+          "/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage",
+          "/System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation",
+          "/System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit",
+          "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "/System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication",
+          "/System/Library/Frameworks/MapKit.framework/Versions/A/MapKit",
+          "/System/Library/Frameworks/PDFKit.framework/Versions/A/PDFKit",
+          "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+          "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+          "/System/Library/Frameworks/Vision.framework/Versions/A/Vision",
+          "/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit",
+          "/usr/lib/libcompression.dylib",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libsqlite3.dylib",
+          "/usr/lib/libz.1.dylib",
+          "/usr/lib/swift/libswiftAVFoundation.dylib",
+          "/usr/lib/swift/libswiftAccelerate.dylib",
+          "/usr/lib/swift/libswiftCompression.dylib",
+          "/usr/lib/swift/libswiftCore.dylib",
+          "/usr/lib/swift/libswiftCoreAudio.dylib",
+          "/usr/lib/swift/libswiftCoreFoundation.dylib",
+          "/usr/lib/swift/libswiftCoreImage.dylib",
+          "/usr/lib/swift/libswiftCoreLocation.dylib",
+          "/usr/lib/swift/libswiftCoreMIDI.dylib",
+          "/usr/lib/swift/libswiftCoreMedia.dylib",
+          "/usr/lib/swift/libswiftDarwin.dylib",
+          "/usr/lib/swift/libswiftDispatch.dylib",
+          "/usr/lib/swift/libswiftIOKit.dylib",
+          "/usr/lib/swift/libswiftMapKit.dylib",
+          "/usr/lib/swift/libswiftMetal.dylib",
+          "/usr/lib/swift/libswiftOSLog.dylib",
+          "/usr/lib/swift/libswiftObjectiveC.dylib",
+          "/usr/lib/swift/libswiftQuartzCore.dylib",
+          "/usr/lib/swift/libswiftSpatial.dylib",
+          "/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib",
+          "/usr/lib/swift/libswiftXPC.dylib",
+          "/usr/lib/swift/libswiftos.dylib",
+          "/usr/lib/swift/libswiftsimd.dylib",
+          "/usr/lib/swift/libswiftCoreGraphics.dylib",
+          "/usr/lib/swift/libswiftVision.dylib",
+          "/usr/lib/swift/libswiftWebKit.dylib"
+        ],
+        "runPaths": [
+          "/usr/lib/swift",
+          "@loader_path",
+          "/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx"
+        ],
+        "loaderEnvironment": []
+      },
+      "instrument-self-check-not-deployed-compiled": {
+        "commands": 69,
+        "unresolvedDependencies": 49,
+        "dependencyNames": [
+          "/usr/lib/dyld",
+          "/usr/lib/libc++.1.dylib",
+          "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+          "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+          "/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/AuthenticationServices",
+          "/System/Library/Frameworks/Combine.framework/Versions/A/Combine",
+          "/System/Library/Frameworks/Contacts.framework/Versions/A/Contacts",
+          "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+          "/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage",
+          "/System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation",
+          "/System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit",
+          "/System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication",
+          "/System/Library/Frameworks/MapKit.framework/Versions/A/MapKit",
+          "/System/Library/Frameworks/PDFKit.framework/Versions/A/PDFKit",
+          "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+          "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+          "/System/Library/Frameworks/Vision.framework/Versions/A/Vision",
+          "/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit",
+          "/usr/lib/libcompression.dylib",
+          "/usr/lib/libsqlite3.dylib",
+          "/usr/lib/libz.1.dylib",
+          "/usr/lib/swift/libswiftAVFoundation.dylib",
+          "/usr/lib/swift/libswiftAccelerate.dylib",
+          "/usr/lib/swift/libswiftCompression.dylib",
+          "/usr/lib/swift/libswiftCore.dylib",
+          "/usr/lib/swift/libswiftCoreAudio.dylib",
+          "/usr/lib/swift/libswiftCoreFoundation.dylib",
+          "/usr/lib/swift/libswiftCoreImage.dylib",
+          "/usr/lib/swift/libswiftCoreLocation.dylib",
+          "/usr/lib/swift/libswiftCoreMIDI.dylib",
+          "/usr/lib/swift/libswiftDarwin.dylib",
+          "/usr/lib/swift/libswiftDispatch.dylib",
+          "/usr/lib/swift/libswiftIOKit.dylib",
+          "/usr/lib/swift/libswiftMetal.dylib",
+          "/usr/lib/swift/libswiftOSLog.dylib",
+          "/usr/lib/swift/libswiftObjectiveC.dylib",
+          "/usr/lib/swift/libswiftQuartzCore.dylib",
+          "/usr/lib/swift/libswiftSpatial.dylib",
+          "/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib",
+          "/usr/lib/swift/libswiftXPC.dylib",
+          "/usr/lib/swift/libswiftos.dylib",
+          "/usr/lib/swift/libswiftsimd.dylib",
+          "/usr/lib/swift/libswiftCoreGraphics.dylib",
+          "/usr/lib/swift/libswiftVision.dylib",
+          "/usr/lib/swift/libswiftWebKit.dylib"
+        ],
+        "runPaths": [
+          "/usr/lib/swift",
+          "@loader_path",
+          "/Users/antony/Development/Modaliser/.build/out/Products/Debug/PackageFrameworks",
+          "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx"
+        ],
+        "loaderEnvironment": []
+      }
+    }
+  },
+  "checked": {
+    "cases": [
+      "actual prepared bundle consumes with unchanged normalized prefix",
+      "changed bundle resource refuses",
+      "missing bundle resource refuses",
+      "added bundle resource refuses",
+      "bundle mode mutation refuses",
+      "signature-tail mutation refuses",
+      "executable-prefix mutation refuses",
+      "late undeclared input refuses",
+      "completion at original start refuses",
+      "changed completion refuses",
+      "restored receipt bytes cannot erase late publication",
+      "ok 1 - native implicit ad hoc requirement remains an explicit identity",
+      "ok 2 - control output inventory excludes only its own result manifest",
+      "ok 3 - preparation canonicalizes a scratch output before writing",
+      "ok 4 - preparation refuses an installed-app directory and its alias before writing",
+      "ok 5 - missing completion refuses before any native command",
+      "ok 6 - replacement completion refuses at external digest"
+    ],
+    "request": {
+      "anchor": {
+        "path": "/private/tmp/k242-prepared-controls-pYEjtC/retained/completed.json",
+        "sha256": "8671fe637cc7089fedb104d5a9c5abaf5f6b6c9db482ffc937807f470c7ed194",
+        "publishedAtMs": 1789495031104
+      },
+      "originalStartupMs": 1789495031105
+    },
+    "identity": {
+      "bundleIdentifier": "dev.antony.Modaliser",
+      "designatedRequirement": "# designated => cdhash H\"5201f0dd505d6b439dc56b59de6083b78fc60645\"",
+      "comparison": {
+        "compiled": {
+          "sha256": "79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba",
+          "bytes": 23567520,
+          "signature": {
+            "commandOffset": 7832,
+            "offset": 23502848,
+            "size": 64672
+          },
+          "linkedit": {
+            "commandOffset": 3520,
+            "offset": 13484032,
+            "size": 10083488
+          },
+          "normalizedSHA256": "3e23ddaf959c14f10b104327a99e9ab15519b3724fdfa35daedabaea29c34ca9"
+        },
+        "deployed": {
+          "sha256": "7b6553a1d87c102e3542753874540dab3f15f7f098b333d7d2632db43940ef04",
+          "bytes": 23567040,
+          "signature": {
+            "commandOffset": 7832,
+            "offset": 23502848,
+            "size": 64192
+          },
+          "linkedit": {
+            "commandOffset": 3520,
+            "offset": 13484032,
+            "size": 10083008
+          },
+          "normalizedSHA256": "3e23ddaf959c14f10b104327a99e9ab15519b3724fdfa35daedabaea29c34ca9"
+        },
+        "matchingPrefixBytes": 23502848
+      },
+      "localSignatureIntegrityVerified": true,
+      "completeEnvironment": false,
+      "nativeAdmission": false,
+      "nativeQualification": false,
+      "signatureTrustVerified": false,
+      "instrumentDeployed": false,
+      "guestSlotsReserved": 0
+    }
+  },
+  "outputs": {
+    "after.json": {
+      "kind": "file",
+      "sha256": "517d7f6f3c83b20c7ce59d6f087419e76e6982eaa62d9b31fa6225db4c3dba5b"
+    },
+    "before.json": {
+      "kind": "file",
+      "sha256": "84201210958c113e90d4874022e46d15252a60629f34ccea40cddcc33497571d"
+    },
+    "mutation-completion.json": {
+      "kind": "file",
+      "sha256": "e313f523105d3084974f992a224c959c061d6ad87582689aa842ee80761b8385"
+    },
+    "mutation-request.json": {
+      "kind": "file",
+      "sha256": "56898e6c74d0359877fb65cb2cab320ca5e93e44c3db38d01c3c2dba8ca6b95a"
+    },
+    "predecessor.json": {
+      "kind": "file",
+      "sha256": "a9a042fc4cba2fc1b8e63db2a2449fb2b5d5dcd1254641c26716dd5d0323de29"
+    },
+    "request.json": {
+      "kind": "file",
+      "sha256": "56898e6c74d0359877fb65cb2cab320ca5e93e44c3db38d01c3c2dba8ca6b95a"
+    },
+    "retained-receipts": {
+      "kind": "directory"
+    },
+    "retained-receipts/commands.json": {
+      "kind": "file",
+      "sha256": "670b87c62022aa6c6246d8dd1eaf44fffc5893d0c0fc0c9fc55d940c29798ce3"
+    },
+    "retained-receipts/completed.json": {
+      "kind": "file",
+      "sha256": "8671fe637cc7089fedb104d5a9c5abaf5f6b6c9db482ffc937807f470c7ed194"
+    },
+    "retained-receipts/input-freeze": {
+      "kind": "directory"
+    },
+    "retained-receipts/input-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "215583d8adcde09db55fe3e455240a93663c8704d502f94599c0aaa125a08a4c"
+    },
+    "retained-receipts/input-freeze/freeze": {
+      "kind": "directory"
+    },
+    "retained-receipts/input-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "b9adf8b81481bf5c70311c9baf5fb0c8d3d60b4bb29a80831b146269b2df483c"
+    },
+    "retained-receipts/input-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "retained-receipts/input-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "e8798e4208171552443d7d81349614655bc6e9188f53020cfd7f027804585db3"
+    },
+    "retained-receipts/input-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "e8798e4208171552443d7d81349614655bc6e9188f53020cfd7f027804585db3"
+    },
+    "retained-receipts/input-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "9089ed9d7961a3b416ad76f9f6d255bb426a349325ace5254238c108c4676450"
+    },
+    "retained-receipts/input-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "469a1d7901c1c51f1f34cddd8396b45dc647b954858776e98df3fc9521e05d0a"
+    },
+    "retained-receipts/input-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "87441d3bc61f79ab975f007f89099e99e45a081e030f79cf51e7225d9852d88e"
+    },
+    "retained-receipts/input-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "582372183a70f8dd5dffbeeee2ab20b54c3f6b9a4ae307eee063d5bb5f8ccd8c"
+    },
+    "retained-receipts/inputs.json": {
+      "kind": "file",
+      "sha256": "f64ee81b05ca0b2164af2430489ffe9c1b2868209ed38d05b6470a89e327cecb"
+    },
+    "retained-receipts/prepared-freeze": {
+      "kind": "directory"
+    },
+    "retained-receipts/prepared-freeze/completed.json": {
+      "kind": "file",
+      "sha256": "509493049cef181cc43b9e7c0cc5f203d01b2b079ea7373cba54f842c8f77fbb"
+    },
+    "retained-receipts/prepared-freeze/freeze": {
+      "kind": "directory"
+    },
+    "retained-receipts/prepared-freeze/freeze/completed.json": {
+      "kind": "file",
+      "sha256": "389654e6c178a3edb60ce552dac10f65a3ca1fa876aae7f28a7ca937e4341b96"
+    },
+    "retained-receipts/prepared-freeze/freeze/files": {
+      "kind": "directory"
+    },
+    "retained-receipts/prepared-freeze/freeze/files/after.json": {
+      "kind": "file",
+      "sha256": "b105caff9598e7f9139c5c22c7d6369da16a93a747d10c45aed21d5bb606ead0"
+    },
+    "retained-receipts/prepared-freeze/freeze/files/before.json": {
+      "kind": "file",
+      "sha256": "b105caff9598e7f9139c5c22c7d6369da16a93a747d10c45aed21d5bb606ead0"
+    },
+    "retained-receipts/prepared-freeze/freeze/files/completed.json": {
+      "kind": "file",
+      "sha256": "42c061673558785ef5ab8ecc62c9896c223be0855aeac80f3d2b24ad51d44a96"
+    },
+    "retained-receipts/prepared-freeze/freeze/plan.json": {
+      "kind": "file",
+      "sha256": "5aed3bfb74f658438947e4fc040fc3e9ae69d52dc82e2ffb4acad03b5625cece"
+    },
+    "retained-receipts/prepared-freeze/freeze/topology.json": {
+      "kind": "file",
+      "sha256": "8a2e4b3e6fab3121a0ac2d3e54433bb9ddd41297c7e5cb27beb42d6eb726aae2"
+    },
+    "retained-receipts/prepared-freeze/plan.json": {
+      "kind": "file",
+      "sha256": "cd1596733ddcdd9de9524c589aff012506d34bf032660c034e5023d94e84e813"
+    },
+    "retained-receipts/prepared.json": {
+      "kind": "file",
+      "sha256": "92f2bcdbf79ee92d861e6a78fbe844def6f0dfeb0f7de20b1e47501d852fe092"
+    },
+    "retained-request.json": {
+      "kind": "file",
+      "sha256": "4a7ce334a9ffee8ef792fc2bb6963be35a5419af3c72826f5e089b8548401b93"
+    },
+    "unit-tests.json": {
+      "kind": "file",
+      "sha256": "957fce4e0280a247dd093694fff29b86ffc87806e7d1aefc1978beda133bad0f"
+    }
+  },
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "guestSlotsReserved": 0
+}
