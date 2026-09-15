@@ -1,0 +1,26 @@
+{
+  "task": "custom-native-permission-entry-control-k183",
+  "arms": [
+    "rejected",
+    "repaired"
+  ],
+  "golden": "testanyware-golden-macos-tahoe",
+  "display": "1920x1080",
+  "candidateBytes": "Retained k171 rejected and k178 repaired binaries, checked against original build receipts; no native behavior edits.",
+  "sharedSetup": "Same archived Code 1.137.0, Modaliser resources, companion, fixture/profile, permission helper, paced acquisition mode and background Settings stimulus. Complete signing, Accessibility and Screen Recording setup and any setup relaunches before each frozen interval. No independent Input Monitoring grant.",
+  "sequence": [
+    "Before each case: actual Finder departure, source drain, activate Code, physical F8 terminal focus.",
+    "Ready case: hold source-return, acquire ready; off/on; new preparation behind old return; off/on again; old-row admission attempt; release and drain.",
+    "Read case: hold source-read and source-return, acquire to source-read; admission attempt; off/on; admission attempt; release source-read, observe source-return, release and drain.",
+    "Publication case: hold source-publication and source-return, acquire to queued publication; off; finite diagnostic dwell; preserve held state for analysis."
+  ],
+  "deniedDwellMilliseconds": 180000,
+  "sampling": "Sample immediately after final off, then approximately every 5000 ms measured from the previous sample start. Start no sample at or after the 180000 ms wall-clock deadline. Complete an already-started sample and retain its elapsed time; this is not a native-call timeout. Record host monotonic and guest native timestamps and sampling overhead.",
+  "stateWaitMilliseconds": 15000,
+  "armStopMilliseconds": 600000,
+  "recording": "One immutable compressed file per full snapshot, unique digest/length reference in aggregate only. Driver publishes the aggregate after every observation. Sampling uses native-verdict, not the predecessor progress typo. Retain all failure receipts.",
+  "comparisonLimit": "Main-thread same-process AXFocusedWindow diagnostics compare arms. Only repaired off-main remote AXRole raw returns can satisfy repaired qualification. Different setup histories and conditional authority failures are reported; no cache or timing cause is inferred.",
+  "acceptance": "Unchanged strict witness plus all original k181/k179/k176 native criteria. If neither arm reproduces, report the environmental/sequence reproducibility limit and retain experimental status; no equivalent follow-up run or waiver.",
+  "cleanup": "After analysis restore the actual guest toggle, release held publication/read/return gates and observe departure drain. Record cleanup separately, preserve process identities and complete input hashes, then stop only the owned guest.",
+  "baseline": "At each acquired state, export the existing keyboard diagnostic before Settings off. This records a quiescent witness boundary without adding an AX read to the rejected arm."
+}

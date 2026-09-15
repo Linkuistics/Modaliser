@@ -1,0 +1,66 @@
+[
+  {
+    "name": "native-read-check.mjs",
+    "started": "2026-09-15T06:45:12.608Z",
+    "ended": "2026-09-15T06:45:13.939Z",
+    "status": 0,
+    "stdout": "Nine exact native-classification and raw-observation cases pass.\n",
+    "stderr": ""
+  },
+  {
+    "name": "access-check.mjs",
+    "started": "2026-09-15T06:45:13.940Z",
+    "ended": "2026-09-15T06:45:20.269Z",
+    "status": 0,
+    "stdout": "{\"scope\":\"deterministic candidate source; no native permission qualification\",\"hashes\":{\"KeyboardPermissionGate.swift\":\"bddeea3b580531ec087e6113ad29bcb4c0dcd22c38c309cf633c1883f58fed40\",\"PermissionAccessWorker.swift\":\"7475890faaac758b38ce89137892d46209363861a253cb37940d1a34f71d3b85\",\"gate-check.swift\":\"7d61ebda4b904ac4df06682f50f921bcc28efe722dbdac8d392d119a32c62dd8\",\"access-worker-check.swift\":\"da338e478f0a9be253587e6d54dda282efba651261827861d2628a4a7e33477e\",\"access-check.mjs\":\"2ad9c21f0da6526c03103a31a325cc3c56cb530e026cdda2125676fc53b3e570\"},\"results\":[{\"name\":\"gate\",\"status\":0,\"signal\":null,\"output\":\"permission generation: stale work, native success, tap/canonical cleanup and repeated loss pass\\n\",\"failure\":\"\"},{\"name\":\"worker\",\"status\":0,\"signal\":null,\"output\":\"serial access worker: exclusion, real-return lifetime, stop, unknown, reentrant denial and stale success pass\\n\",\"failure\":\"\"},{\"name\":\"trust-only\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:10: Precondition failed: completed cleanup plus trust alone is insufficient\"},{\"name\":\"stale-positive-grant\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:85: Precondition failed: stale positive revived capture\"},{\"name\":\"stop-forgets-call\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:105: Precondition failed\"},{\"name\":\"stopped-success\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:110: Precondition failed: stopped worker granted recovery\"},{\"name\":\"unknown-success\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/Check.swift:128: Precondition failed\"}]}\n",
+    "stderr": ""
+  },
+  {
+    "name": "tap-cleanup-check.mjs",
+    "started": "2026-09-15T06:45:20.269Z",
+    "ended": "2026-09-15T06:45:22.387Z",
+    "status": 0,
+    "stdout": "{\"scope\":\"exact methods/registry with inert OS and Scheme; no native delivery claim\",\"hashes\":{\"KeyboardCapture.swift\":\"033a96dfe9a8f18754428c260dd0265da2eb9d5f5bd3e94e40c7560c02a98e62\",\"KeyboardLibrary.swift\":\"79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87\",\"KeyboardHandlerRegistry.swift\":\"05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797\"},\"results\":[{\"mutant\":false,\"status\":0,\"signal\":null,\"output\":\"late arm/buffer cleanup and armed Escape ticket schedules pass\\n\",\"error\":\"\"},{\"mutant\":true,\"status\":1,\"signal\":null,\"output\":\"cleanup violations: [\\\"late-arm\\\", \\\"late-buffer\\\"]\\n\",\"error\":\"\"}]}\n",
+    "stderr": ""
+  },
+  {
+    "name": "escape-check.mjs",
+    "started": "2026-09-15T06:45:22.387Z",
+    "ended": "2026-09-15T06:45:23.863Z",
+    "status": 0,
+    "stdout": "{\"sourceSHA256\":\"05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797\",\"results\":[{\"mutant\":false,\"status\":0,\"output\":\"five Escape admission schedules pass\\n\",\"error\":\"\"},{\"mutant\":true,\"status\":1,\"output\":\"Escape violations: [\\\"after-unlock\\\", \\\"restored-old\\\", \\\"construction\\\", \\\"between-posts\\\"]\\n\",\"error\":\"\"}]}\n",
+    "stderr": ""
+  },
+  {
+    "name": "replay-check.mjs",
+    "started": "2026-09-15T06:45:23.863Z",
+    "ended": "2026-09-15T06:45:25.430Z",
+    "status": 0,
+    "stdout": "{\"sourceSHA256\":\"79eb8b93753fa7e9010d1a09d06347e0200e86cb552b2668e55b2b8875babe87\",\"corrected\":true,\"results\":[{\"mutant\":false,\"status\":0,\"stdout\":\"six detached-buffer/native-admission schedules pass\\n\",\"stderr\":\"\"},{\"mutant\":true,\"status\":1,\"stdout\":\"replay violations: [\\\"detached-denied\\\", \\\"detached-restored\\\", \\\"construction-restored\\\", \\\"between-posts\\\"]\\n\",\"stderr\":\"\"}]}\n",
+    "stderr": ""
+  },
+  {
+    "name": "arbitration-check.mjs",
+    "started": "2026-09-15T06:45:25.430Z",
+    "ended": "2026-09-15T06:45:27.186Z",
+    "status": 0,
+    "stdout": "[{\"name\":\"candidate\",\"status\":0,\"signal\":null,\"output\":\"exact arbitration methods: cleanup loss, repeated loss, explicit retry passed\\n\",\"failure\":\"\"},{\"name\":\"extracted-intent\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/extracted-intent.swift:70: Precondition failed: extracted intent survived loss\"},{\"name\":\"repeated-loss\",\"status\":null,\"signal\":\"SIGTRAP\",\"output\":\"\",\"failure\":\"main/repeated-loss.swift:77: Precondition failed: repeated loss preserved pending intent\"}]\n",
+    "stderr": ""
+  },
+  {
+    "name": "trace-check.mjs",
+    "started": "2026-09-15T06:45:27.186Z",
+    "ended": "2026-09-15T06:45:28.420Z",
+    "status": 0,
+    "stdout": "7 exact-method schedules and 13 corrupted-evidence controls pass.\n",
+    "stderr": ""
+  },
+  {
+    "name": "review-controls.mjs",
+    "started": "2026-09-15T06:45:28.420Z",
+    "ended": "2026-09-15T06:45:28.448Z",
+    "status": 0,
+    "stdout": "Five review counterexamples rejected for their intended reasons.\n",
+    "stderr": ""
+  }
+]

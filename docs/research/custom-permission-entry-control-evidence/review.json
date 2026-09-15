@@ -1,0 +1,12 @@
+{
+  "scope": "One fresh-context adversarial read of comparison.json and entry.mjs against the original authority stimulus and snapshot recorder, before either measurement.",
+  "findings": [
+    {"finding": "until discarded decisive successful/error/timeout snapshots", "classification": "valid and actionable", "resolution": "Archive each decisive wait state with a unique digest reference before returning or throwing; driver-check exercises all three outcomes."},
+    {"finding": "A crossing sample could start another sample after the deadline", "classification": "valid and actionable", "resolution": "sampleUntil checks actual current time before every sample; driver-check covers fast, slow and over-duration samples."},
+    {"finding": "Reported sample overhead omitted permission and keyboard commands", "classification": "valid and actionable", "resolution": "Capture monotonic start before both commands; retain relative sample/dwell anchors and whole sample duration including recording."},
+    {"finding": "Console disagreement predicate searches the retained historical ring", "classification": "valid and actionable", "resolution": "Name it retainedWindowDisagreement. It is a cumulative diagnostic and never qualification; offline analysis must deduplicate exact raw rows."},
+    {"finding": "Continuing after failed revocation cannot establish the original pending retry", "classification": "visible trade-off", "resolution": "Keep each unmet predicate as a disqualifying failure and distinguish nominal action sequence from actual state match."},
+    {"finding": "Possible drain abort before the publication case", "classification": "noise", "resolution": "Reviewer withdrew this hypothesis after inspecting the native bind loop; no demonstrated defect."}
+  ],
+  "reviewAllowance": "Spent once for k183. The corrections have executable controls or change evidence labels only; no second reviewer."
+}

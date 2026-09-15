@@ -1,0 +1,63 @@
+{
+  "evidenceConsistent": true,
+  "nativeQualification": false,
+  "currentHostInputsChecked": true,
+  "checkerSHA256": "b80380177a8a9a5a4621a75cdd6c590f845ff339b5d95d50f9736611065bfb5d",
+  "arms": {
+    "rejected": {
+      "snapshots": 70,
+      "cleanupSnapshots": 3,
+      "diagnostics": 42,
+      "diagnosticDisagreements": 0,
+      "dwellMilliseconds": 180001.096916,
+      "dwellSamples": 36,
+      "maximumSampleMilliseconds": 1001.9098330000124,
+      "lastSampleStartAfterOffMilliseconds": 175012.32941600002,
+      "hostInputs": 2633,
+      "guestInputs": 3264,
+      "processes": [
+        "  760 Tue Sep 15 06:44:30 2026     /Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one",
+        "  925 Tue Sep 15 06:47:10 2026     /Applications/Modaliser.app/Contents/MacOS/Modaliser"
+      ],
+      "stopped": true
+    },
+    "repaired": {
+      "snapshots": 70,
+      "cleanupSnapshots": 3,
+      "diagnostics": 42,
+      "diagnosticDisagreements": 0,
+      "dwellMilliseconds": 180000.674084,
+      "dwellSamples": 36,
+      "maximumSampleMilliseconds": 2472.687707999983,
+      "lastSampleStartAfterOffMilliseconds": 175048.819917,
+      "hostInputs": 2632,
+      "guestInputs": 3264,
+      "processes": [
+        "  724 Tue Sep 15 06:52:07 2026     /Applications/Visual Studio Code.app/Contents/MacOS/Code --user-data-dir /tmp/k141-profile --extensions-dir /tmp/k141-extensions --disable-workspace-trust --skip-welcome --remote-debugging-port=9222 /tmp/k141-one",
+        "  953 Tue Sep 15 06:55:31 2026     /Applications/Modaliser.app/Contents/MacOS/Modaliser"
+      ],
+      "stopped": true,
+      "strictWitness": "missing true-trust/apiDisabled witness",
+      "structuralWitness": {
+        "events": 4810,
+        "observations": 812,
+        "disagreement": 0,
+        "recoveries": 3,
+        "pendingAtEnd": false,
+        "nativeQualification": false
+      },
+      "native": {
+        "afterSequence": "14615",
+        "retainedRows": 5322,
+        "observations": 812,
+        "actualSuccessfulReads": 84,
+        "falseBeforeSkippedReads": 728,
+        "disagreements": 0
+      }
+    }
+  },
+  "guestDifferences": [
+    "/Applications/Modaliser.app/Contents/MacOS/Modaliser",
+    "/Users/admin/.config/modaliser/sys/.bundle-fingerprint"
+  ]
+}

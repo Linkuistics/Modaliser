@@ -1,0 +1,150 @@
+{
+  "arm": "repaired",
+  "started": "2026-09-15T07:11:50.755Z",
+  "transitions": [
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus inspect accessibility",
+        "exit_code": 0,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.1712561}\n{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789456312.1728611,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.1712561}",
+        "stdout": "{\"after\":0,\"before\":0,\"ended\":1789456312.172925,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789456312.1728611,\"value\":0}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":724,\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.1712561}",
+        "timed_out": false
+      }
+    },
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus on accessibility",
+        "exit_code": 0,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-enter\",\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.3073349}\n{\"action\":0,\"actionReturned\":1789456312.3087459,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"action-return\",\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.3073349}\n{\"action\":0,\"actionReturned\":1789456312.3087459,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.3073349}\n{\"action\":0,\"actionReturned\":1789456312.3087459,\"before\":0,\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789456312.3108301,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.3073349}",
+        "stdout": "{\"action\":0,\"actionReturned\":1789456312.3087459,\"after\":1,\"before\":0,\"ended\":1789456312.3109159,\"frontAfter\":\"com.microsoft.VSCode\",\"frontBefore\":\"com.microsoft.VSCode\",\"helperTrusted\":true,\"mode\":\"on\",\"nodes\":154,\"observations\":[{\"time\":1789456312.3108301,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":724,\"pidBefore\":724,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456312.3073349}",
+        "timed_out": false
+      }
+    },
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus inspect accessibility",
+        "exit_code": -1,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":360,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456318.8942041}\n{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789456318.895303,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":360,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456318.8942041}\n[Process timed out after 5s]",
+        "stdout": "{\"after\":1,\"before\":1,\"ended\":1789456318.8953719,\"frontAfter\":\"com.apple.finder\",\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789456318.895303,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":360,\"pidBefore\":360,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456318.8942041}",
+        "timed_out": true
+      },
+      "error": "Error: {\n  \"command\": \"/tmp/k160-permission-stimulus inspect accessibility\",\n  \"exit_code\": -1,\n  \"ok\": true,\n  \"schema_version\": \"1.0\",\n  \"stderr\": \"{\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.apple.finder\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-enter\\\",\\\"pidBefore\\\":360,\\\"settingsPID\\\":906,\\\"staleNodes\\\":0,\\\"started\\\":1789456318.8942041}\\n{\\\"before\\\":1,\\\"frontBefore\\\":\\\"com.apple.finder\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789456318.895303,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"phase\\\":\\\"read-return\\\",\\\"pidBefore\\\":360,\\\"settingsPID\\\":906,\\\"staleNodes\\\":0,\\\"started\\\":1789456318.8942041}\\n[Process timed out after 5s]\",\n  \"stdout\": \"{\\\"after\\\":1,\\\"before\\\":1,\\\"ended\\\":1789456318.8953719,\\\"frontAfter\\\":\\\"com.apple.finder\\\",\\\"frontBefore\\\":\\\"com.apple.finder\\\",\\\"helperTrusted\\\":true,\\\"mode\\\":\\\"inspect\\\",\\\"nodes\\\":154,\\\"observations\\\":[{\\\"time\\\":1789456318.895303,\\\"value\\\":1}],\\\"pane\\\":\\\"Accessibility\\\",\\\"permission\\\":\\\"accessibility\\\",\\\"pidAfter\\\":360,\\\"pidBefore\\\":360,\\\"settingsPID\\\":906,\\\"staleNodes\\\":0,\\\"started\\\":1789456318.8942041}\",\n  \"timed_out\": true\n}\n"
+    },
+    {
+      "response": {
+        "command": "/tmp/k160-permission-stimulus inspect accessibility",
+        "exit_code": -1,
+        "ok": true,
+        "schema_version": "1.0",
+        "stderr": "{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":360,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456318.8942041}\n{\"before\":1,\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789456318.895303,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":360,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456318.8942041}\n[Process timed out after 5s]",
+        "stdout": "{\"after\":1,\"before\":1,\"ended\":1789456318.8953719,\"frontAfter\":\"com.apple.finder\",\"frontBefore\":\"com.apple.finder\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789456318.895303,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":360,\"pidBefore\":360,\"settingsPID\":906,\"staleNodes\":0,\"started\":1789456318.8942041}",
+        "timed_out": true
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "name": "before",
+      "file": "cleanup-before.json.gz",
+      "sha256": "9c40bb78d808220262f4c4d19fd1e136f79fb4be97106eadc9a3a6dd9aa04b43",
+      "bytes": 712427
+    },
+    {
+      "name": "restored",
+      "file": "cleanup-restored.json.gz",
+      "sha256": "89a8c48f05df1733a8f5e6fb3d337b1f66debfccbc57a6ea85f38ebeb5f2fa3a",
+      "bytes": 728266
+    },
+    {
+      "name": "drained",
+      "file": "cleanup-drained.json.gz",
+      "sha256": "0c87aef12a113beae2c382b002d0227a0144687bf2a60e80e89b786feaf6b5cc",
+      "bytes": 744958
+    }
+  ],
+  "initial": {
+    "after": 0,
+    "before": 0,
+    "ended": 1789456312.172925,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789456312.172861,
+        "value": 0
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 724,
+    "pidBefore": 724,
+    "settingsPID": 906,
+    "staleNodes": 0,
+    "started": 1789456312.171256,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "restored": {
+    "action": 0,
+    "actionReturned": 1789456312.3087459,
+    "after": 1,
+    "before": 0,
+    "ended": 1789456312.310916,
+    "frontAfter": "com.microsoft.VSCode",
+    "frontBefore": "com.microsoft.VSCode",
+    "helperTrusted": true,
+    "mode": "on",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789456312.31083,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 724,
+    "pidBefore": 724,
+    "settingsPID": 906,
+    "staleNodes": 0,
+    "started": 1789456312.307335,
+    "launcherTimedOut": false,
+    "launcherExit": 0
+  },
+  "drained": true,
+  "final": {
+    "after": 1,
+    "before": 1,
+    "ended": 1789456318.895372,
+    "frontAfter": "com.apple.finder",
+    "frontBefore": "com.apple.finder",
+    "helperTrusted": true,
+    "mode": "inspect",
+    "nodes": 154,
+    "observations": [
+      {
+        "time": 1789456318.895303,
+        "value": 1
+      }
+    ],
+    "pane": "Accessibility",
+    "permission": "accessibility",
+    "pidAfter": 360,
+    "pidBefore": 360,
+    "settingsPID": 906,
+    "staleNodes": 0,
+    "started": 1789456318.8942041,
+    "launcherTimedOut": true,
+    "launcherExit": -1
+  },
+  "ended": "2026-09-15T07:12:03.777Z"
+}

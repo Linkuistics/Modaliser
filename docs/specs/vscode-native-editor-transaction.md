@@ -383,6 +383,14 @@ now binds raw read fields to worker/gate admission, canonical cleanup and actual
 tap-enable readback in a separate compiled candidate. Exact-method controlled
 checks and rejecting evidence controls qualify that instrument only; k179 retains
 the actual native true-trust/apiDisabled and same-process acceptance conditions.
+The [matched entry comparison](../research/custom-native-permission-entry-control.md)
+also fails to reproduce the disagreement in either the original rejected or
+the repaired candidate on fresh guests. Its complete worker witness contains
+successful reads and false-before skipped reads; the unchanged strict native
+oracle still refuses qualification. The selected trial contract and every
+original acceptance condition remain in force. The approved experiment varies
+prior candidate history against a common setup procedure to investigate the
+missing native entry; acceptance scope is unchanged.
 The trial native observation/recovery mechanism remains unqualified for
 the demonstrated disagreement; unknown errors and self/missing targets cannot
 qualify recovery. The final painted retry also does not establish reliable

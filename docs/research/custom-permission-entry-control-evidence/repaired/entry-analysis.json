@@ -1,0 +1,850 @@
+{
+  "arm": "repaired",
+  "ended": "2026-09-15T07:11:20.042Z",
+  "failure": null,
+  "failedPredicates": [],
+  "snapshotCount": 70,
+  "diagnostics": {
+    "total": 42,
+    "disagreements": [],
+    "values": [
+      "[false,-25211,false]",
+      "[true,0,true]"
+    ]
+  },
+  "publicationDwell": {
+    "started": "2026-09-15T07:08:20.037Z",
+    "startMilliseconds": 31366.295791,
+    "off": {
+      "action": 0,
+      "actionReturned": 1789456095.143515,
+      "after": 0,
+      "before": 1,
+      "ended": 1789456095.145945,
+      "frontAfter": "com.microsoft.VSCode",
+      "frontBefore": "com.microsoft.VSCode",
+      "helperTrusted": true,
+      "mode": "off",
+      "nodes": 154,
+      "observations": [
+        {
+          "time": 1789456095.145859,
+          "value": 0
+        }
+      ],
+      "pane": "Accessibility",
+      "permission": "accessibility",
+      "pidAfter": 724,
+      "pidBefore": 724,
+      "settingsPID": 906,
+      "staleNodes": 0,
+      "started": 1789456095.142139,
+      "launcherTimedOut": true,
+      "launcherExit": -1
+    },
+    "stopMilliseconds": 180000,
+    "ended": "2026-09-15T07:11:20.041Z",
+    "actualMilliseconds": 180000.674084
+  },
+  "sourceStates": [
+    {
+      "name": "start",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "acquired",
+      "ready": true,
+      "bindingWanted": true,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": []
+    },
+    {
+      "name": "denied",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "restored",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "pending-retry",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-again",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "restored-again",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "old-row-attempt",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "returned",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": true,
+      "axWatching": true,
+      "held": []
+    },
+    {
+      "name": "drained",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "start",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "acquired",
+      "ready": false,
+      "bindingWanted": true,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-read"
+      ]
+    },
+    {
+      "name": "early-row",
+      "ready": false,
+      "bindingWanted": true,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-read"
+      ]
+    },
+    {
+      "name": "denied",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-read"
+      ]
+    },
+    {
+      "name": "restored",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-read"
+      ]
+    },
+    {
+      "name": "old-row-attempt",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-read"
+      ]
+    },
+    {
+      "name": "read-released",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "returned",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": true,
+      "axWatching": true,
+      "held": []
+    },
+    {
+      "name": "drained",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "start",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "acquired",
+      "ready": false,
+      "bindingWanted": true,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication"
+      ]
+    },
+    {
+      "name": "denied-0",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-1",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-2",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-3",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-4",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-5",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-6",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-7",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-8",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-9",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-10",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-11",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-12",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-13",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-14",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-15",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-16",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-17",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-18",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-19",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-20",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-21",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-22",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-23",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-24",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-25",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-26",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-27",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-28",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-29",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-30",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-31",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-32",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-33",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-34",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "denied-35",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication",
+        "source-return"
+      ]
+    },
+    {
+      "name": "departure drains old source",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "acquisition reaches ready",
+      "ready": true,
+      "bindingWanted": true,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": []
+    },
+    {
+      "name": "denial revokes in ready",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "real source worker returns",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": true,
+      "axWatching": true,
+      "held": []
+    },
+    {
+      "name": "subscriptions drain after actual return",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "departure drains old source",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "acquisition reaches read",
+      "ready": false,
+      "bindingWanted": true,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-read"
+      ]
+    },
+    {
+      "name": "denial revokes in read",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-read"
+      ]
+    },
+    {
+      "name": "wrapper reaches source-return",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-return"
+      ]
+    },
+    {
+      "name": "real source worker returns",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": true,
+      "axWatching": true,
+      "held": []
+    },
+    {
+      "name": "subscriptions drain after actual return",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "departure drains old source",
+      "ready": false,
+      "bindingWanted": false,
+      "bindingRunning": false,
+      "watching": false,
+      "axWatching": false,
+      "held": []
+    },
+    {
+      "name": "acquisition reaches publication",
+      "ready": false,
+      "bindingWanted": true,
+      "bindingRunning": true,
+      "watching": true,
+      "axWatching": true,
+      "held": [
+        "source-publication"
+      ]
+    }
+  ],
+  "nativeQualification": false,
+  "strictWitness": {
+    "passed": false,
+    "error": "AssertionError [ERR_ASSERTION]: missing true-trust/apiDisabled witness"
+  },
+  "structuralWitness": {
+    "events": 4810,
+    "observations": 812,
+    "disagreement": 0,
+    "recoveries": 3,
+    "pendingAtEnd": false,
+    "nativeQualification": false
+  },
+  "native": {
+    "afterSequence": "14615",
+    "retainedRows": 5322,
+    "verdicts": 812,
+    "disagreements": [],
+    "performed": 84,
+    "skipped": 728,
+    "classifications": [
+      "[true,0,true,\"usable\"]",
+      "[false,null,null,\"denied\"]"
+    ]
+  }
+}
