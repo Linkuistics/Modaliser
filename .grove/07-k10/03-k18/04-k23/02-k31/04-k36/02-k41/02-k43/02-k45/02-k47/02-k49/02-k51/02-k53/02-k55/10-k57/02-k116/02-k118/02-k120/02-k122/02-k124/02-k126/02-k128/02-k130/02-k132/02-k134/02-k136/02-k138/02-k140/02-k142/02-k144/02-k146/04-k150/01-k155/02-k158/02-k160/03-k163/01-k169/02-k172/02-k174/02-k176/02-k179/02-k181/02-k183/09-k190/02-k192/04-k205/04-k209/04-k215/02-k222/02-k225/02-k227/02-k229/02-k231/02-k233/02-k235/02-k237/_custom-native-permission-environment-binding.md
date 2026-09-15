@@ -1,4 +1,4 @@
-# custom-native-permission-environment-binding-k237
+# custom-native-permission-environment-binding-k237 — brief
 
 ## Goal
 Consume k236 source reconstruction with k234/k232/k230/k228/k226/k224/k221
@@ -33,3 +33,35 @@ The document's original-condition table identifies the exact remaining boundarie
 Also read large-metadata/LARGE-METADATA.md, resource-metadata/METADATA.md,
 signing-identity/SIGNING.md and golden-inventory/GOLDEN.md. No criterion is waived
 by these independently runnable increments.
+
+## Decisions (running log)
+
+Full environment binding exceeds one focused session. Deliver a static Mach-O
+load-command inventory and consuming freeze for the actual retained binaries,
+with named unresolved dependencies and rejecting controls, before the complete
+environment consumer. Static declarations do not prove loader resolution, shared
+cache identity, dynamic reads or deployment. Every original condition remains in
+the successor; no guest may compensate for missing evidence.
+
+Plan: test malformed/truncated dependency commands and consuming mutations first;
+parse every command with explicit classification; freeze exact inputs through
+unchanged k224/k221; revalidate k236 and predecessors; retain original actual
+receipts and per-case replay; review this bounded claim before retirement.
+
+## Decomposition and load-command handoff
+
+k238 supplies the static load-command parser and frozen consuming interface in
+`docs/research/custom-permission-row-evidence/tools/load-inventory/LOADS.md`; its
+retained root is adjacent `tools/loads-k238`. All five actual binaries consume,
+with original compiled/deployed pairs recording 71 commands and 52 parsed loads
+and the k203 instrument recording 69 commands and 49 parsed loads. The instrument
+has different Xcode/local PackageFrameworks run paths. No install name is resolved
+or probed; this does not establish a missing system runtime, exact shared-cache
+identity or deployment. Opaque commands remain explicit.
+
+k239 retains EVERY original Done when condition above, including complete
+host/build/linker/runtime/dynamic closure, expanded/deployed resources and actual
+instrument bundle/signature trust, exact two-size-field normalization, Code
+1.137.0, metadata and golden boot-cohort reconciliation. Revalidate k238 and all
+predecessors before relying on them. k223 still owns startup recipe work; no
+guest or slot was allocated and no ancestor environment node closes.

@@ -1,0 +1,256 @@
+TAP version 13
+# Subtest: records strong, weak, reexport, lazy and upward loads in original order
+ok 1 - records strong, weak, reexport, lazy and upward loads in original order
+  ---
+  duration_ms: 1.210083
+  type: 'test'
+  ...
+# Subtest: keeps loader, run paths, environment, identity and opaque commands distinct
+ok 2 - keeps loader, run paths, environment, identity and opaque commands distinct
+  ---
+  duration_ms: 0.621125
+  type: 'test'
+  ...
+# Subtest: refuses short header
+ok 3 - refuses short header
+  ---
+  duration_ms: 0.413791
+  type: 'test'
+  ...
+# Subtest: refuses fat or non-Mach-O input
+ok 4 - refuses fat or non-Mach-O input
+  ---
+  duration_ms: 0.201541
+  type: 'test'
+  ...
+# Subtest: refuses wrong CPU
+ok 5 - refuses wrong CPU
+  ---
+  duration_ms: 0.084
+  type: 'test'
+  ...
+# Subtest: refuses unsupported file type
+ok 6 - refuses unsupported file type
+  ---
+  duration_ms: 0.061875
+  type: 'test'
+  ...
+# Subtest: refuses truncated table
+ok 7 - refuses truncated table
+  ---
+  duration_ms: 0.078875
+  type: 'test'
+  ...
+# Subtest: refuses command count mismatch
+ok 8 - refuses command count mismatch
+  ---
+  duration_ms: 0.088583
+  type: 'test'
+  ...
+# Subtest: refuses unaligned command
+ok 9 - refuses unaligned command
+  ---
+  duration_ms: 0.064791
+  type: 'test'
+  ...
+# Subtest: refuses zero command size
+ok 10 - refuses zero command size
+  ---
+  duration_ms: 0.081
+  type: 'test'
+  ...
+# Subtest: refuses string overlaps fields
+ok 11 - refuses string overlaps fields
+  ---
+  duration_ms: 0.067708
+  type: 'test'
+  ...
+# Subtest: refuses string outside command
+ok 12 - refuses string outside command
+  ---
+  duration_ms: 0.058583
+  type: 'test'
+  ...
+# Subtest: refuses unterminated string
+ok 13 - refuses unterminated string
+  ---
+  duration_ms: 0.052958
+  type: 'test'
+  ...
+# Subtest: refuses empty dependency
+ok 14 - refuses empty dependency
+  ---
+  duration_ms: 0.047875
+  type: 'test'
+  ...
+# Subtest: refuses invalid UTF-8
+ok 15 - refuses invalid UTF-8
+  ---
+  duration_ms: 0.038583
+  type: 'test'
+  ...
+# Subtest: preserves duplicate load declarations and packed library versions
+ok 16 - preserves duplicate load declarations and packed library versions
+  ---
+  duration_ms: 0.069292
+  type: 'test'
+  ...
+# Subtest: actual consuming interface retains unresolved loads and closed admission
+ok 17 - actual consuming interface retains unresolved loads and closed admission
+  ---
+  duration_ms: 366.975125
+  type: 'test'
+  ...
+# Subtest: missing binary refuses through consumer
+ok 18 - missing binary refuses through consumer
+  ---
+  duration_ms: 286.522583
+  type: 'test'
+  ...
+# Subtest: changed binary refuses through consumer
+ok 19 - changed binary refuses through consumer
+  ---
+  duration_ms: 327.75125
+  type: 'test'
+  ...
+# Subtest: missing provenance refuses through consumer
+ok 20 - missing provenance refuses through consumer
+  ---
+  duration_ms: 356.24675
+  type: 'test'
+  ...
+# Subtest: changed provenance refuses through consumer
+ok 21 - changed provenance refuses through consumer
+  ---
+  duration_ms: 270.416041
+  type: 'test'
+  ...
+# Subtest: missing path refuses through consumer
+ok 22 - missing path refuses through consumer
+  ---
+  duration_ms: 111.035333
+  type: 'test'
+  ...
+# Subtest: changed path refuses through consumer
+ok 23 - changed path refuses through consumer
+  ---
+  duration_ms: 137.300292
+  type: 'test'
+  ...
+# Subtest: wrong raw binary digest refuses creation
+ok 24 - wrong raw binary digest refuses creation
+  ---
+  duration_ms: 14.837584
+  type: 'test'
+  ...
+# Subtest: late freeze refuses the original interval
+ok 25 - late freeze refuses the original interval
+  ---
+  duration_ms: 55.480042
+  type: 'test'
+  ...
+# Subtest: new binary declaration after publication refuses
+ok 26 - new binary declaration after publication refuses
+  ---
+  duration_ms: 67.818167
+  type: 'test'
+  ...
+# Subtest: modified load command refuses
+ok 27 - modified load command refuses
+  ---
+  duration_ms: 60.554292
+  type: 'test'
+  ...
+# Subtest: refuses empty binaries
+ok 28 - refuses empty binaries
+  ---
+  duration_ms: 24.528959
+  type: 'test'
+  ...
+# Subtest: refuses duplicate names
+ok 29 - refuses duplicate names
+  ---
+  duration_ms: 4.979917
+  type: 'test'
+  ...
+# Subtest: refuses unknown spec field
+ok 30 - refuses unknown spec field
+  ---
+  duration_ms: 9.904458
+  type: 'test'
+  ...
+# Subtest: refuses relative provenance
+ok 31 - refuses relative provenance
+  ---
+  duration_ms: 1.185209
+  type: 'test'
+  ...
+# Subtest: completed output is exclusive
+ok 32 - completed output is exclusive
+  ---
+  duration_ms: 35.784042
+  type: 'test'
+  ...
+# Subtest: changed external receipt refuses
+ok 33 - changed external receipt refuses
+  ---
+  duration_ms: 31.366458
+  type: 'test'
+  ...
+# Subtest: extra receipt member refuses
+ok 34 - extra receipt member refuses
+  ---
+  duration_ms: 70.153
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit binary
+ok 35 - self-consistent smaller freeze cannot omit binary
+  ---
+  duration_ms: 68.397
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit provenance
+ok 36 - self-consistent smaller freeze cannot omit provenance
+  ---
+  duration_ms: 20.394
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit spec
+ok 37 - self-consistent smaller freeze cannot omit spec
+  ---
+  duration_ms: 38.624833
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit implementation
+ok 38 - self-consistent smaller freeze cannot omit implementation
+  ---
+  duration_ms: 20.78325
+  type: 'test'
+  ...
+# Subtest: self-consistent smaller freeze cannot omit alias
+ok 39 - self-consistent smaller freeze cannot omit alias
+  ---
+  duration_ms: 22.886292
+  type: 'test'
+  ...
+# Subtest: same-byte alias target replacement refuses
+ok 40 - same-byte alias target replacement refuses
+  ---
+  duration_ms: 12.121375
+  type: 'test'
+  ...
+# Subtest: FIFO input refuses before attempting a blocking read
+ok 41 - FIFO input refuses before attempting a blocking read
+  ---
+  duration_ms: 36.030042
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2497.185416
