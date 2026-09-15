@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "receipt": {
+    "path": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/freeze-k221/freeze/completed.json",
+    "sha256": "8f6e24e70ad05ac038125cf54a517f8ed11f8950229be908624c3c6dd91c2efa",
+    "publishedAtMs": 1789485077155
+  },
+  "startedAtMs": 1789485077157,
+  "checks": [
+    {
+      "name": "tests",
+      "cases": [
+        "ok 1 - freeze writer and verifier are executable",
+        "ok 2 - real inputs verify before and after excluded output creation",
+        "ok 3 - refuses changed input after freeze",
+        "ok 4 - refuses missing input after freeze",
+        "ok 5 - refuses added input after freeze",
+        "ok 6 - refuses empty directory added input after freeze",
+        "ok 7 - refuses mode changed input after freeze",
+        "ok 8 - refuses symlink substituted input after freeze",
+        "ok 9 - refuses plan changed input after freeze",
+        "ok 10 - refuses receipt without trusted digest or before startup completion",
+        "ok 11 - completion anchor is published after receipt exists and must precede startup",
+        "ok 12 - refuses changed manifest and missing external completion",
+        "ok 13 - refuses self-referential output when creating freeze",
+        "ok 14 - refuses overlapping roots when creating freeze",
+        "ok 15 - refuses root exclusion when creating freeze",
+        "ok 16 - refuses existing excluded input when creating freeze",
+        "ok 17 - refuses symlink input when creating freeze",
+        "ok 18 - refuses dangling symlink exclusion when creating freeze"
+      ]
+    },
+    {
+      "name": "lifecycle",
+      "result": {
+        "revalidated": true,
+        "cases": 10,
+        "nativeAdmission": false,
+        "nativeQualification": false
+      }
+    },
+    {
+      "name": "composition",
+      "result": {
+        "task": "custom-native-permission-helper-composition-k213",
+        "passed": true,
+        "positiveRequests": 35,
+        "rejectingControls": 94,
+        "historyGaps": 14,
+        "nativeAdmission": false,
+        "nativeQualification": false,
+        "guestSlotsReserved": 0,
+        "revalidated": true,
+        "output": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/composition-k213"
+      }
+    }
+  ],
+  "outputs": {
+    "composition-launcher.json": "8209a548c43797ed8541d80517c96160f2bd017083b8b4730fe9189c4b0172f8",
+    "composition.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "composition.stdout": "29356e6a878c41af56ef4edec49bdd3b2aa2745ba115dcdcf49c3679ba3c12d0",
+    "freeze/after.json": "97157e6a31ba5a6b93b52e4e63d5e0159b733d928bd992b8d3df24f8f8a4f645",
+    "freeze/before.json": "97157e6a31ba5a6b93b52e4e63d5e0159b733d928bd992b8d3df24f8f8a4f645",
+    "freeze/completed.json": "8f6e24e70ad05ac038125cf54a517f8ed11f8950229be908624c3c6dd91c2efa",
+    "lifecycle-launcher.json": "e2e0078590731ada844ef906ead14301e0f1e034708b1814a8aca8b2f26089bf",
+    "lifecycle.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lifecycle.stdout": "d7f54ab5f07c802406342133933c15d81ac33a52cead56831e092c2dc2da5bc8",
+    "plan.json": "8ee54768098ae884c0233ba5cd6825ecb4457b4f7958347cee5b0c9a3a24abb2",
+    "tests-launcher.json": "d152d2725da9ea691b5a112592064cef18df2ec75c027993049404b66f8bfa73",
+    "tests.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests.stdout": "045094da2faafc8e0194e433a02db6256db78dc61dce0a2ea98f2b67804af542",
+    "verification-after.json": "a5cf29d7b48181d7f7e728f14f56a4737e1becec439ecd7aa3531f5f5449863e",
+    "verification-before.json": "a5cf29d7b48181d7f7e728f14f56a4737e1becec439ecd7aa3531f5f5449863e"
+  },
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "guestSlotsReserved": 0
+}

@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: freeze writer and verifier are executable
+ok 1 - freeze writer and verifier are executable
+  ---
+  duration_ms: 0.638084
+  type: 'test'
+  ...
+# Subtest: real inputs verify before and after excluded output creation
+ok 2 - real inputs verify before and after excluded output creation
+  ---
+  duration_ms: 5.344709
+  type: 'test'
+  ...
+# Subtest: refuses changed input after freeze
+ok 3 - refuses changed input after freeze
+  ---
+  duration_ms: 2.907167
+  type: 'test'
+  ...
+# Subtest: refuses missing input after freeze
+ok 4 - refuses missing input after freeze
+  ---
+  duration_ms: 1.897709
+  type: 'test'
+  ...
+# Subtest: refuses added input after freeze
+ok 5 - refuses added input after freeze
+  ---
+  duration_ms: 2.025458
+  type: 'test'
+  ...
+# Subtest: refuses empty directory added input after freeze
+ok 6 - refuses empty directory added input after freeze
+  ---
+  duration_ms: 2.3945
+  type: 'test'
+  ...
+# Subtest: refuses mode changed input after freeze
+ok 7 - refuses mode changed input after freeze
+  ---
+  duration_ms: 1.943
+  type: 'test'
+  ...
+# Subtest: refuses symlink substituted input after freeze
+ok 8 - refuses symlink substituted input after freeze
+  ---
+  duration_ms: 2.026959
+  type: 'test'
+  ...
+# Subtest: refuses plan changed input after freeze
+ok 9 - refuses plan changed input after freeze
+  ---
+  duration_ms: 1.867833
+  type: 'test'
+  ...
+# Subtest: refuses receipt without trusted digest or before startup completion
+ok 10 - refuses receipt without trusted digest or before startup completion
+  ---
+  duration_ms: 1.888291
+  type: 'test'
+  ...
+# Subtest: completion anchor is published after receipt exists and must precede startup
+ok 11 - completion anchor is published after receipt exists and must precede startup
+  ---
+  duration_ms: 1.567333
+  type: 'test'
+  ...
+# Subtest: refuses changed manifest and missing external completion
+ok 12 - refuses changed manifest and missing external completion
+  ---
+  duration_ms: 1.644417
+  type: 'test'
+  ...
+# Subtest: refuses self-referential output when creating freeze
+ok 13 - refuses self-referential output when creating freeze
+  ---
+  duration_ms: 0.781167
+  type: 'test'
+  ...
+# Subtest: refuses overlapping roots when creating freeze
+ok 14 - refuses overlapping roots when creating freeze
+  ---
+  duration_ms: 0.740875
+  type: 'test'
+  ...
+# Subtest: refuses root exclusion when creating freeze
+ok 15 - refuses root exclusion when creating freeze
+  ---
+  duration_ms: 0.658875
+  type: 'test'
+  ...
+# Subtest: refuses existing excluded input when creating freeze
+ok 16 - refuses existing excluded input when creating freeze
+  ---
+  duration_ms: 0.677375
+  type: 'test'
+  ...
+# Subtest: refuses symlink input when creating freeze
+ok 17 - refuses symlink input when creating freeze
+  ---
+  duration_ms: 0.869958
+  type: 'test'
+  ...
+# Subtest: refuses dangling symlink exclusion when creating freeze
+ok 18 - refuses dangling symlink exclusion when creating freeze
+  ---
+  duration_ms: 0.742583
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 73.267708
