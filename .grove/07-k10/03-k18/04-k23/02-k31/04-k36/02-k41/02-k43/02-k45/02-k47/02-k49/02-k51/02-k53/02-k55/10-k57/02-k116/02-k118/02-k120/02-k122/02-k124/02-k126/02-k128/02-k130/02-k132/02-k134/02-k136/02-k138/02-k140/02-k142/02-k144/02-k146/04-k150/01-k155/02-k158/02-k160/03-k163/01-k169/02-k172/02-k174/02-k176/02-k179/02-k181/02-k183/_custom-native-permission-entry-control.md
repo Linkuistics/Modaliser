@@ -415,3 +415,13 @@ k222 condition, with k223 owning startup recipe work. k193 and k197 must continu
 to treat the incomplete environment as non-admission; a guest cannot supply
 missing closure. No native slot was reserved, no native behavior is declared
 infeasible and no permission criterion or original condition is withdrawn.
+
+- k256 records a concrete input-freeze refusal before generation: unchanged k234
+  rejects the Swift compiler's 68,978,124-byte resource fork at its 64 MiB value
+  cap. The exact source harness compiled, but no generated sys tree, complete
+  input/final freeze, native cache control or CLI mutation suite completed.
+  tools/runtime-sys-limit-k256/LIMIT.md retains the attempt and a replayable
+  diagnostic with actual smaller-fork positive and four oracle rejection controls.
+  k257 owns a separate bounded reader and all remaining k254 work; k255 owns the
+  full environment. This instrument limit is not native infeasibility and grants
+  no guest reservation/admission. All original k193/k197 criteria and caps remain.

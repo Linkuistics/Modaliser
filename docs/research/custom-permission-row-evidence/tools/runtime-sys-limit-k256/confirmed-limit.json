@@ -1,0 +1,80 @@
+{
+  "confirmedInstrumentLimit": true,
+  "cap": 67108864,
+  "resourceBefore": {
+    "bytes": 68978124,
+    "sha256": "22e388fd64a70b1750993d66954d350fd5cff0e6c47b3604fe13af1e705f4a11"
+  },
+  "resourceAfter": {
+    "bytes": 68978124,
+    "sha256": "22e388fd64a70b1750993d66954d350fd5cff0e6c47b3604fe13af1e705f4a11"
+  },
+  "before": {
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/runtime-sys/verify-limit.mjs": "40b83ffd80e8ff0896635c8a2ebe681582c22a924f6b993f9de7b08d7a2c82b0",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/build.json": "1d43818ea2293ed0bb0b82bb967d5d1ba95a450aafaf4dfa4b1ab2823b22c470",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/metadata-reader": "9856d00dab1feab94c7c3e756e71994cdc0b40038f8baf8dbe8b13eddeaac0e5",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/read.c": "6941b7a03d8f9c4fbebe802476b468903a253658284503c7ab11f08f5186eb0d",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend": "cf81104bf554eef05e28a8bb5285c763f1323b4511b944d755d8bdd6cb8db717",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang": "1590ac950a3d627817d09ade5cb60b2115f17a72182a3141e010b4bcc482a0c9"
+  },
+  "after": {
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/runtime-sys/verify-limit.mjs": "40b83ffd80e8ff0896635c8a2ebe681582c22a924f6b993f9de7b08d7a2c82b0",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/build.json": "1d43818ea2293ed0bb0b82bb967d5d1ba95a450aafaf4dfa4b1ab2823b22c470",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/metadata-reader": "9856d00dab1feab94c7c3e756e71994cdc0b40038f8baf8dbe8b13eddeaac0e5",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata/read.c": "6941b7a03d8f9c4fbebe802476b468903a253658284503c7ab11f08f5186eb0d",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend": "cf81104bf554eef05e28a8bb5285c763f1323b4511b944d755d8bdd6cb8db717",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang": "1590ac950a3d627817d09ade5cb60b2115f17a72182a3141e010b4bcc482a0c9"
+  },
+  "denied": {
+    "executable": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/metadata-reader",
+    "args": [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend"
+    ],
+    "startedAtMs": 1789504114393,
+    "completedAtMs": 1789504114397,
+    "status": 1,
+    "signal": null,
+    "error": null,
+    "stdout": "{\"version\":2,\"mode\":33261,\"uid\":0,\"gid\":0,\"flags\":32,\"acl\":\"\",\"xattrs\":[",
+    "stderr": "xattr com.apple.ResourceFork reports 68978124 bytes\nmetadata exceeds 64 MiB: File too large\n"
+  },
+  "allowed": {
+    "executable": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/large-metadata-k234/metadata-reader",
+    "args": [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang"
+    ],
+    "startedAtMs": 1789504114416,
+    "completedAtMs": 1789504114443,
+    "status": 0,
+    "signal": null,
+    "error": null,
+    "stdout": "{\"version\":2,\"mode\":33261,\"uid\":0,\"gid\":0,\"flags\":32,\"acl\":\"\",\"xattrs\":[{\"nameHex\":\"636f6d2e6170706c652e5265736f75726365466f726b\",\"bytes\":47514278,\"sha256\":\"f5692f26bba95c3f06798cad0a3a849885ea2b24f646404409eb74ad4cccb4c9\"},{\"nameHex\":\"636f6d2e6170706c652e6465636d706673\",\"bytes\":16,\"sha256\":\"52514112d72cfbf29d39347b0debc57dbcc77c0ef0e8f2f4176a5ce5e0a9ddf8\"}]}\n",
+    "stderr": ""
+  },
+  "smallerFork": {
+    "bytes": 47514278,
+    "sha256": "f5692f26bba95c3f06798cad0a3a849885ea2b24f646404409eb74ad4cccb4c9"
+  },
+  "mutationControls": [
+    {
+      "name": "success is not cap refusal",
+      "outcome": "rejected"
+    },
+    {
+      "name": "missing path is not cap refusal",
+      "outcome": "rejected"
+    },
+    {
+      "name": "different size is not this resource",
+      "outcome": "rejected"
+    },
+    {
+      "name": "signal is not completed refusal",
+      "outcome": "rejected"
+    }
+  ],
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "nativeQualification": false,
+  "guestSlotsReserved": 0
+}
