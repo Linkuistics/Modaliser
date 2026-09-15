@@ -22,6 +22,17 @@ const inventory = () => {
   return Object.fromEntries([...paths].sort().map(path => [path, hash(path)]));
 };
 
+function requireInventory(expected, actual, context) {
+  const paths = {
+    missing: Object.keys(expected).filter(path => !Object.hasOwn(actual, path)).sort(),
+    added: Object.keys(actual).filter(path => !Object.hasOwn(expected, path)).sort(),
+    changed: Object.keys(expected).filter(path => Object.hasOwn(actual, path) && expected[path] !== actual[path]).sort(),
+  };
+  if (Object.values(paths).some(items => items.length)) {
+    throw Object.assign(new Error(`input inventory mismatch: ${context}`), { paths });
+  }
+}
+
 function between(source, start, end) {
   assert.equal(source.split(start).length, 2, `extraction start must be unique: ${start}`);
   const from = source.indexOf(start);
@@ -101,7 +112,10 @@ Usage: node ${root}/check-native-guards.mjs <new-receipt-directory>
 Example: node ${root}/check-native-guards.mjs /tmp/native-guards-new
 Exit 0: all exact outcomes verified (never native admission); 1: failure.
 Outputs are exclusive; preserve failed receipts and choose a new output directory.
-Verification checks all hashes and replays the retained fixture and mutant executables.`);
+Verification checks all hashes and replays the retained fixture and mutant executables.
+Requires the original host's exact .build/checkouts, workspace-state.json and
+three retained /tmp candidate binaries; see NATIVE-GUARDS.md for paths.
+Inventory mismatches report missing/added/changed paths; missing files name the read path.`);
     return;
   }
   const verify = process.argv[2] === '--verify';
@@ -117,9 +131,9 @@ Verification checks all hashes and replays the retained fixture and mutant execu
   const extracted = scaffold(source);
   if (verify) {
     const result = json(join(output, 'result.json'));
-    assert.deepEqual(result.inputs, before);
-    assert.deepEqual(result.inputs, json(join(output, 'inputs-after.json')));
-    assert.deepEqual(result.inputs, json(join(output, 'inputs-before.json')));
+    requireInventory(result.inputs, before, 'retained result versus current inputs');
+    requireInventory(result.inputs, json(join(output, 'inputs-after.json')), 'retained after-freeze');
+    requireInventory(result.inputs, json(join(output, 'inputs-before.json')), 'retained before-freeze');
     assert.equal(result.passed, true);
     assert.equal(result.nativeAdmission, false);
     assert.equal(result.nativeQualification, false);
@@ -140,7 +154,7 @@ Verification checks all hashes and replays the retained fixture and mutant execu
         assert.equal(readFileSync(join(output, name + '.swift'), 'utf8'), extracted.replace(mutation[1], mutation[2]));
       }
     }
-    assert.deepEqual(inventory(), before);
+    requireInventory(before, inventory(), 'inputs changed during verification');
     console.log(JSON.stringify({ revalidated: true, cases: cases.length, mutations: mutations.length, nativeAdmission: false }));
     return;
   }
@@ -170,9 +184,9 @@ Verification checks all hashes and replays the retained fixture and mutant execu
   }
   const after = inventory();
   write(join(output, 'inputs-after.json'), after);
-  assert.deepEqual(after, before, 'inputs changed during measurement');
+  requireInventory(before, after, 'inputs changed during measurement');
   const receipts = Object.fromEntries(readdirSync(output).sort().map(path => [path, hash(join(output, path))]));
-  write(join(output, 'result.json'), { schema: 1, task: 'custom-native-permission-helper-guards-k208', passed: true,
+  write(join(output, 'result.json'), { schema: 1, task: 'custom-native-permission-helper-guards-k211', passed: true,
     inputs: before, receipts, cases: cases.length, mutations: mutations.length,
     nativeAdmission: false, nativeQualification: false, guestSlotsReserved: 0 });
   console.log(JSON.stringify({ passed: true, cases: cases.length, mutations: mutations.length, nativeAdmission: false, output }));
@@ -180,6 +194,7 @@ Verification checks all hashes and replays the retained fixture and mutant execu
 try { main(); }
 catch (error) {
   console.error(JSON.stringify({ code: 'NATIVE_GUARD_CHECK_FAILED', error: error.message,
+    paths: error.paths,
     action: 'Inspect retained receipts; do not admit a guest. See --help.', nativeAdmission: false }));
   process.exitCode = 1;
 }

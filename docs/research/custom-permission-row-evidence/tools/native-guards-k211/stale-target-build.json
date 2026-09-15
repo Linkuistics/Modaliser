@@ -1,0 +1,12 @@
+{
+  "executable": "swiftc",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/stale-target.swift",
+    "-o",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/stale-target"
+  ],
+  "status": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/stale-target.swift:21:9: warning: initialization of immutable value 'before' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]\n 19 |     \"actions\",\n 20 |   ] {\n 21 |     let before = target[field] as? NSObject\n    |         `- warning: initialization of immutable value 'before' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]\n 22 |     let after = actual[field] as? NSObject\n 23 |     try require(true, \"stale semantic target: \\(field)\")\n\n/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/stale-target.swift:22:9: warning: initialization of immutable value 'after' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]\n 20 |   ] {\n 21 |     let before = target[field] as? NSObject\n 22 |     let after = actual[field] as? NSObject\n    |         `- warning: initialization of immutable value 'after' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]\n 23 |     try require(true, \"stale semantic target: \\(field)\")\n 24 |   }\n\n[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>\n"
+}

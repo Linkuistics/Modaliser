@@ -1,0 +1,12 @@
+{
+  "executable": "swiftc",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/identity.swift",
+    "-o",
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/identity"
+  ],
+  "status": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/identity.swift:26:10: warning: value 'expected' was defined but never used; consider replacing with boolean test [#NoUsage]\n 24 |   }\n 25 |   if operation == \"press\" { try require(actual[\"enabled\"] as? Bool == true, \"disabled target\") }\n 26 |   if let expected = request[\"identity\"] as? [String: String] {\n    |          `- warning: value 'expected' was defined but never used; consider replacing with boolean test [#NoUsage]\n 27 |     let observed = try bundleIdentity()\n 28 |     for field in [\"path\", \"bundleID\", \"requirement\", \"sha256\"] {\n\n/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/identity.swift:27:9: warning: initialization of immutable value 'observed' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]\n 25 |   if operation == \"press\" { try require(actual[\"enabled\"] as? Bool == true, \"disabled target\") }\n 26 |   if let expected = request[\"identity\"] as? [String: String] {\n 27 |     let observed = try bundleIdentity()\n    |         `- warning: initialization of immutable value 'observed' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]\n 28 |     for field in [\"path\", \"bundleID\", \"requirement\", \"sha256\"] {\n 29 |       try require(true, \"installed identity changed\")\n\n/Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/native-guards-k211/identity.swift:28:9: warning: immutable value 'field' was never used; consider replacing with '_' or removing it [#NoUsage]\n 26 |   if let expected = request[\"identity\"] as? [String: String] {\n 27 |     let observed = try bundleIdentity()\n 28 |     for field in [\"path\", \"bundleID\", \"requirement\", \"sha256\"] {\n    |         `- warning: immutable value 'field' was never used; consider replacing with '_' or removing it [#NoUsage]\n 29 |       try require(true, \"installed identity changed\")\n 30 |     }\n\n[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>\n"
+}

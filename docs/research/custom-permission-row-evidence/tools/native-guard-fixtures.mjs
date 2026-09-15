@@ -43,6 +43,11 @@ export function fixtures() {
   }
   test('Remove selected installed row', base);
   test('Add absent row', add);
+  test('Remove accepts truncated supplied chain', base, r => { r.target.parents = r.target.parents.slice(0, 1); });
+  test('Add accepts empty supplied chain', add, r => { r.target.parents = []; });
+  test('Add accepts absent ancestor role on both sides', add, r => {
+    delete r.records['0.0'].role; delete r.target.parents[1].role;
+  });
   test('Open exact selected picker row', picker);
   test('Select disabled row with exposed selection', select);
   test('Remove declared confirmation sheet', () => {
@@ -68,8 +73,13 @@ export function fixtures() {
   test('Remove no group', base, r => { r.target.parents = []; }, 'missing permission group');
   test('Remove no selected row', base, r => { r.records['0.0.0.0'].selected = false; }, 'changed row selection');
   test('Remove multiple selected rows', base, r => {
+    // Nesting keeps either selected.first choice associated with the one checkbox
+    // so the remove-selection mutant fails deterministically. It is synthetic.
     r.records['0.0.0.0.0.0'] = r.records['0.0.0.0.0'];
     r.records['0.0.0.0.0'] = { ...r.records['0.0.0.0'] };
+  }, 'changed row selection');
+  test('Remove multiple selected sibling rows', base, r => {
+    r.records['0.0.0.2'] = { ...r.records['0.0.0.0'] };
   }, 'changed row selection');
   test('Remove wrong selected URL', base, r => { r.records['0.0.0.0'].url = 'file:///Applications/Other.app'; }, 'selected row identity changed');
   test('Remove checkbox outside selected row', base, r => { r.records['0.0.0.2'] = r.records['0.0.0.0.0']; delete r.records['0.0.0.0.0']; }, 'selected checkbox association changed');
