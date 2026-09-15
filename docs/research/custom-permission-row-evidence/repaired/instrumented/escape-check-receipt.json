@@ -1,0 +1,11 @@
+{
+  "name": "escape-check",
+  "command": "/opt/homebrew/Cellar/node/26.8.2/bin/node",
+  "args": [
+    "/Users/antony/Development/Modaliser/docs/research/custom-permission-verdict-evidence/escape-check.mjs"
+  ],
+  "status": 0,
+  "signal": null,
+  "stdout": "{\"sourceSHA256\":\"05f6ab3f7512d506efbb28f2f96329e60658dbe99b4c3c78165ddfde09606797\",\"results\":[{\"mutant\":false,\"status\":0,\"output\":\"five Escape admission schedules pass\\n\",\"error\":\"\"},{\"mutant\":true,\"status\":1,\"output\":\"Escape violations: [\\\"after-unlock\\\", \\\"restored-old\\\", \\\"construction\\\", \\\"between-posts\\\"]\\n\",\"error\":\"\"}]}\n",
+  "stderr": ""
+}

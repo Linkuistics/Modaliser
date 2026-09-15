@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "name": "loss-before-enable",
+      "accepted": true,
+      "expectedReason": "tap enable lacks current resume admission"
+    },
+    {
+      "name": "missing-type-ids",
+      "accepted": true,
+      "expectedReason": "native classification"
+    },
+    {
+      "name": "null-type-ids",
+      "accepted": true,
+      "expectedReason": "native classification"
+    },
+    {
+      "name": "stop-before-admission",
+      "accepted": false,
+      "failure": "AssertionError [ERR_ASSERTION]: observation after stop",
+      "expectedReason": "stopped result mislabeled|observation after stop"
+    },
+    {
+      "name": "stop-before-usable-admission",
+      "accepted": true,
+      "expectedReason": "usable admission lacks live usable result"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "task": "custom-native-permission-verdict-instrument-k178",
+  "passed": true,
+  "nativeQualification": false,
+  "guest": null,
+  "inputCount": 2515,
+  "inheritedInputs": 26,
+  "binarySHA256": "02de70cc65c0b4c3bbd702b99cafd1030adb7de6f659c2eb62bdf3e8cc620754",
+  "commands": [
+    "native-read-check",
+    "access-check",
+    "tap-cleanup-check",
+    "escape-check",
+    "replay-check",
+    "arbitration-check",
+    "trace-check",
+    "review-controls",
+    "format"
+  ],
+  "receipts": {
+    "docs/research/custom-permission-verdict-evidence/access-check-receipt.json": "5840a42f5b748c84f58522eb74a585ebe7550ff7af2b3594c8a31bd590b28b60",
+    "docs/research/custom-permission-verdict-evidence/access-check.json": "b8a5e667a822980c1393a26ae4aca777fcf22e8a1aa46f29d1f63c73519a2077",
+    "docs/research/custom-permission-verdict-evidence/arbitration-check-receipt.json": "5feabcfe0f4ad6bba54fcaee2897be4970083e58c0707b52285bbc88fb40866d",
+    "docs/research/custom-permission-verdict-evidence/escape-check-receipt.json": "673a71a845a0035d50078dd1efdd4da7b227dbe7041a711db300aa87ce6842be",
+    "docs/research/custom-permission-verdict-evidence/escape-check.json": "914117511b2a091ddcba24bd728857e5d4ec77b8e413b7a9669ca984fba91287",
+    "docs/research/custom-permission-verdict-evidence/format-receipt.json": "ff36a6306e01e24266c29f294940e32b90e414820d2b2029a72a4c6f995c5281",
+    "docs/research/custom-permission-verdict-evidence/inputs-after.json": "e80f7144517924d238dbac5538951bdfee5cf81a1da1e4392bfc5713d7f533a5",
+    "docs/research/custom-permission-verdict-evidence/inputs-before.json": "e80f7144517924d238dbac5538951bdfee5cf81a1da1e4392bfc5713d7f533a5",
+    "docs/research/custom-permission-verdict-evidence/native-read-check-receipt.json": "24e15935448a299fcb1ec2ac0ea1352059534bd4ed56231f16c22bda7c938402",
+    "docs/research/custom-permission-verdict-evidence/native-read-check.json": "9a6da7e120638f9918dc06704e90ec718bd833d5dcb2771cf29ac18e797bd9ea",
+    "docs/research/custom-permission-verdict-evidence/replay-check-receipt.json": "17bc5b615b15177dc1d9a595583f830c210f4e241d4bc4edd8dc00061ec14f77",
+    "docs/research/custom-permission-verdict-evidence/replay-check.json": "3ff69329c3270e70fa0968cc645e862063db87e3577467ad94dcb64dcc60307b",
+    "docs/research/custom-permission-verdict-evidence/review-check.json": "a118a1d4c38f9e435dc27fc768218c0e5a2e00ffc2cc2a25f5f65e18165cae1f",
+    "docs/research/custom-permission-verdict-evidence/review-controls-receipt.json": "c164baf2ded5e56fab34b0df15dee20f1d6bcae9f5e58eb41a5718f86da7fec7",
+    "docs/research/custom-permission-verdict-evidence/tap-cleanup-check-receipt.json": "986ac3791d43365b805a94cffbeb0c6c2cfe567cd78c4bda508891b4fe7042e1",
+    "docs/research/custom-permission-verdict-evidence/tap-cleanup-check.json": "0c11b1fd095ad5193117868d5b879b1d607b16ea629ea2958797d80a5b0766b8",
+    "docs/research/custom-permission-verdict-evidence/trace-check-receipt.json": "de450d029612e8d059a3369c334f19ee834f76693c389c6d23c3e6139018a864",
+    "docs/research/custom-permission-verdict-evidence/trace-check.json": "07393e02eb145f1c2b694ec83a378a15e3a1164bb0f3373c05c246ce8edd65b0"
+  },
+  "scope": "Exact candidate and controlled native/evaluator boundaries; full experiment build verified. No native cohort."
+}

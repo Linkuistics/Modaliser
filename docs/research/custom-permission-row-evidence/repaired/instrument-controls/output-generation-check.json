@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "writer": 0,
+      "mutant": false,
+      "status": 0,
+      "signal": null,
+      "failure": ""
+    },
+    {
+      "writer": 0,
+      "mutant": true,
+      "status": null,
+      "signal": "SIGTRAP",
+      "failure": "check/Check.swift:6: Precondition failed: clean mirror before actual write"
+    },
+    {
+      "writer": 1,
+      "mutant": false,
+      "status": 0,
+      "signal": null,
+      "failure": ""
+    },
+    {
+      "writer": 1,
+      "mutant": true,
+      "status": null,
+      "signal": "SIGTRAP",
+      "failure": "check/Check.swift:6: Precondition failed: clean mirror before actual write"
+    }
+  ]
+}

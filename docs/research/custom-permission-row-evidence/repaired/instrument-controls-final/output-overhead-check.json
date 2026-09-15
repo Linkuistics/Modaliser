@@ -1,0 +1,9 @@
+{
+  "appends": 10000,
+  "appendSeconds": 0.011828291666461155,
+  "authorityUnaffected": true,
+  "capacityRows": 512,
+  "snapshotAndJSONSeconds": 0.004074541662703268,
+  "snapshotBytes": 652611,
+  "limits": "Single thread and one retained peer/row shape only. Includes ring append and snapshot serialization; excludes native load, contention and owner-state dictionary capture. No cadence guarantee."
+}

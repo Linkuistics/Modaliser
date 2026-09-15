@@ -1,0 +1,119 @@
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 866]
+[Planning deferred tasks]
+[24 / 397] tvOS
+[206 / 397]
+[221 / 411]
+[227 / 417]
+[234 / 446]
+[244 / 446] _AtomicsShims
+[254 / 475]
+[268 / 580]
+[272 / 586]
+[284 / 628] Atomics
+[286 / 628] Atomics
+[299 / 628]
+[308 / 628] Atomics
+[319 / 628]
+[326 / 628]
+[330 / 628]
+[332 / 628]
+[349 / 628] SwiftKeychain
+[368 / 628] SQLiteExpress
+[384 / 628] ZIPFoundation
+[403 / 628] Half
+[421 / 628]
+[424 / 628] DynamicJSON
+[440 / 628] NumberKit
+[445 / 628] SQLiteExpress-product
+[454 / 628] NumberKit
+[461 / 628] NumberKit
+[469 / 628] MarkdownKit
+[473 / 628] NanoHTTP
+[478 / 628] MarkdownKit
+[486 / 628] DynamicJSON
+[492 / 628] DynamicJSON
+[494 / 628] DynamicJSON
+[502 / 628] MarkdownKit
+[517 / 628] SWCompression
+[525 / 628] Half
+[531 / 632] BitByteData
+[535 / 632] CBORCoding
+[551 / 674] SWCompression
+[554 / 674] SWCompression
+[572 / 690] CBORCoding
+[575 / 690] SWCompression
+[584 / 690] SWCompression
+[598 / 690] CBORCoding
+[605 / 690] CLFormat
+[612 / 690] Base
+[622 / 693]
+[644 / 700] Base
+[650 / 700] SWCompression
+[650 / 700] macOS
+[655 / 709]
+[659 / 709] macOS
+[666 / 710] macOS
+[666 / 710] Flows
+[681 / 725] Flows
+[688 / 726] Flows
+[692 / 726] DataLoader
+[706 / 731] DataLoader
+[708 / 731] OAuth2
+[719 / 734] LispKit
+[730 / 770]
+[735 / 770]
+[738 / 770]
+[754 / 770] LispKit
+[755 / 770] LispKit
+[764 / 771] LispKit
+[775 / 788] Modaliser-product
+[778 / 788] Modaliser-product
+[780 / 788] Modaliser-product
+[782 / 788] LispKit
+[782 / 788] Modaliser-product
+[783 / 788] LispKit
+[785 / 788] LispKit
+[786 / 788] Modaliser-product
+Build complete! (15.90 sec.)
+warning: 'zipfoundation': /Users/antony/Development/Modaliser/.build/checkouts/ZIPFoundation/Package@swift-5.9.swift:23:61: warning: 'v4' is deprecated: watchOS 9.0 is the oldest supported version [#DeprecatedDeclaration]
+21 |     name: "ZIPFoundation",
+22 |     platforms: [
+23 |         .macOS(.v10_13), .iOS(.v12), .tvOS(.v12), .watchOS(.v4), .visionOS(.v1)
+   |                                                             `- warning: 'v4' is deprecated: watchOS 9.0 is the oldest supported version [#DeprecatedDeclaration]
+24 |     ],
+25 |     products: [
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:255:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+253 |             let selector: Selector?
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:256:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+254 |             switch chars {
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:257:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+255 |             case "v": selector = Selector(("paste:"))
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+258 |             case "a": selector = Selector(("selectAll:"))
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+
+/Users/antony/Development/Modaliser/Sources/Modaliser/WebViewManager.swift:258:34: warning: use '#selector' instead of explicitly constructing a 'Selector'
+256 |             case "c": selector = Selector(("copy:"))
+257 |             case "x": selector = Selector(("cut:"))
+258 |             case "a": selector = Selector(("selectAll:"))
+    |                                  `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+259 |             case "z": selector = shift ? Selector(("redo:")) : Selector(("undo:"))
+260 |             default:  selector = nil

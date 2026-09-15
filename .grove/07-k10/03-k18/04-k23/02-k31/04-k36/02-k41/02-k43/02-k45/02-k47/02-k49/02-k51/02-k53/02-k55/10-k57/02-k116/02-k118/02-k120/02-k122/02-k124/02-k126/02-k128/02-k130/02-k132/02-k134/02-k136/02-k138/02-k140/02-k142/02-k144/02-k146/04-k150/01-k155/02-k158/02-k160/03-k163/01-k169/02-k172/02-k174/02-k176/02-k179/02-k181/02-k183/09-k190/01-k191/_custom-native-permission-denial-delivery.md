@@ -68,3 +68,31 @@ custom-native-permission-causal-instrument-k201 owns the complete causal stream,
 consuming checker, new candidate build and final instrument-result.json. It must
 leave baseline/ and the k200 receipts immutable. The audit is no native admission
 or instrument completion; every original Done when above remains binding.
+
+## Causal implementation handoff and reconciliation
+
+k201 supplies the complete copied path and reader, twelve passing control
+programs, a separately built candidate, and
+`docs/research/custom-permission-row-evidence/instrument-result.json`.
+Read `repaired/INSTRUMENT.md` for entrypoints, conservative qualification rules,
+final receipt roots and limitations. Original reference/baseline receipts remain
+immutable; the new executable hash is
+79797c0cfbca39a99c3385b37f7608e5e308d3178ebd2afd4471effaae2862ba.
+No native slot was reserved and no native admission/qualification is claimed.
+
+Original obligations are reconciled as follows:
+
+| Original Done when | Produced evidence |
+| --- | --- |
+| 1. Complete separate copy and provenance | k200's immutable baseline/audit plus k201's instrument-copy-map.json and separate instrumented/ subject. |
+| 2. Observation/revision/cause, source transition, return and bounded stream | Exact capture initializer, worker and route carry captured source origin and native identity; mutation-local source pairs and actual worker return populate the separate 512-row denialDelivery export. Original permissionWitness schema/oracle stays unchanged. |
+| 3. Existing owner locks and unchanged authority | Main-only generation writers publish diagnostic transition/mirror state under the existing state lock; revision brackets are sampled outside source locks. Local state captures append only after owner locks release. Qualification rejects ambiguous overlaps; it does not grant authority. The actual implementation receives the fresh review below. |
+| 4. Positive and rejecting causal schedules | Nine actual-source schedules, nine evidence mutations, exact generation-writer red controls and broken actual capture-adapter propagation controls. Prior false-trust cancellation and intervening stop cannot supply coupled revocation. |
+| 5. Inherited controls, strict oracle and overhead | All eight inherited programs rerun, strict raw oracle invoked on coherent traces, and twelve total final programs pass. Single-thread ring timing and its native/contention limits are retained. |
+| 6. Full build, replacement/dependency/bootstrap maps and final result | instrument-build-final records successful full build, checked actual during-input map, six unchanged bootstrap hashes against both references, new executable digest and exact production restoration. instrument-result.json and verify-instrument.mjs bind current inputs and receipts; five malformed handoff variants reject. |
+
+custom-native-permission-causal-instrument-k202 reviews the completed artifact
+and checker together. k191 remains live for that review/reconciliation; it has
+not closed merely because the producer's controls and build pass. k192 consumes
+the final reviewed handoff and retains the complete offline harness and startup
+checks. The original native criteria and k197 reconciliation remain unchanged.
