@@ -1,0 +1,36 @@
+{
+  "reviewer": "/root/permission_authority_review",
+  "scope": "PermissionLossRoute, FocusExperiment, KeyboardCapture, BindingObservation, LifetimeProbe vs k168; source inspection only; one bounded review",
+  "findings": [
+    {
+      "id": "R1",
+      "finding": "Pending intent extracted before cleanup could survive a loss.",
+      "decision": "accepted",
+      "resolution": "Keep pending intent shared through native cleanup, then transfer under admissionLock.",
+      "validation": "arbitration-check: cleanup-time loss; deliberately broken extraction rejected."
+    },
+    {
+      "id": "R2",
+      "finding": "A second loss while the first worker drains could preserve a fresh pending listing.",
+      "decision": "accepted",
+      "resolution": "Clear pendingPeer on every observed loss even when permissionDenied is latched; avoid resetting notice expiry for redundant observation.",
+      "validation": "Exact-method deterministic check passes and deliberately broken repeated-loss control fails. Preliminary VM trace only; full runtime qualification remains k172."
+    },
+    {
+      "id": "R3",
+      "finding": "False initial-focus trust observation was recorded but ignored.",
+      "decision": "accepted",
+      "resolution": "Store one initialTrusted observation and call permissionLost before any following launch on false.",
+      "validation": "Exact source inspection and compiled candidate; this timing window is not separately forced through an OS trust shim."
+    },
+    {
+      "id": "R4",
+      "finding": "Notice timer could be absent during tracking because only default tick consumed loss.",
+      "decision": "accepted",
+      "resolution": "Retain weak common-mode timer throughout origin lease; common turn consumes loss intent and starts bounded cleanup.",
+      "validation": "Source correction builds. No tracking runtime claim; the preliminary run stopped on the earlier trust/API disagreement."
+    }
+  ],
+  "implementationAdoption": false,
+  "remaining": "The trust/API disagreement prevents runtime qualification. k172 consumes these four accepted source corrections as an unqualified candidate, resolves actual observations/capture coordination, and fulfills the original k169 charter. k170 owns the subsequent full retention rollup."
+}

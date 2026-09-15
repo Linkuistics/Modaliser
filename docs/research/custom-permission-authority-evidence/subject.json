@@ -1,0 +1,30 @@
+{
+  "task": "custom-native-permission-observations-k171",
+  "vm": "custom-permission-authority-k169",
+  "tap": "sessionEventTap / headInsertEventTap / defaultTap",
+  "build": "candidate-build.json",
+  "replacements": {
+    "Sources/Modaliser/KeyboardCapture.swift": "KeyboardCapture.swift",
+    "Sources/Modaliser/KeyboardLibrary.swift": "KeyboardLibrary.swift",
+    "Sources/Modaliser/KeyboardHandlerRegistry.swift": "KeyboardHandlerRegistry.swift",
+    "Sources/Modaliser/K162InputProbe.swift": "InputProbe.swift",
+    "Sources/Modaliser/K162KeyboardPermissionGate.swift": "KeyboardPermissionGate.swift",
+    "Sources/Modaliser/K162FocusExperiment.swift": "FocusExperiment.swift",
+    "Sources/Modaliser/K162BindingObservation.swift": "BindingObservation.swift",
+    "Sources/Modaliser/K162SourceWire.swift": "SourceWire.swift",
+    "Sources/Modaliser/K162SwiftCarrier.swift": "SwiftCarrier.swift",
+    "Sources/Modaliser/K162ImageObservation.swift": "ImageObservation.swift",
+    "Sources/Modaliser/K162ImageWire.swift": "ImageWire.swift",
+    "Sources/Modaliser/K162ImagePreparation.swift": "ImagePreparation.swift",
+    "Sources/Modaliser/K162LifetimeProbe.swift": "LifetimeProbe.swift",
+    "Sources/Modaliser/K162HostAdmission.swift": "../custom-native-host-evidence/HostAdmission.swift",
+    "Sources/Modaliser/K162FocusCallbackRoute.swift": "../custom-focus-lifetime-evidence/FocusCallbackRoute.swift",
+    "Sources/Modaliser/K169PermissionLossRoute.swift": "PermissionLossRoute.swift"
+  },
+  "permission": "accessibility",
+  "independentListen": "No independent Input Monitoring consent requested by this session; listening preflight is not an independent-grant witness.",
+  "setup": "The owned guest used multiple setup relaunches and actual removal/re-addition of the Accessibility row for a new ad hoc signature, plus Screen Recording Quit & Reopen. Those precede the frozen diagnostic. Final measurement keeps the same Modaliser/Code processes and carries the preflight denied source with its queued publication held.",
+  "outcome": "Rejected candidate: trust may remain true while actual calling-process AX reads return apiDisabled, allowing queued readiness to publish. Full authority qualification remains k172, then selected/native/parked retention remains k170.",
+  "helper": "A bounded Settings tree search skips only invalidUIElement descendants, then requires one exact Modaliser_Toggle checkbox and validates its current value. It never retries a permission action. Entered/returned action and read prefixes are retained.",
+  "candidateParent": "custom-native-permission-authority-k169"
+}

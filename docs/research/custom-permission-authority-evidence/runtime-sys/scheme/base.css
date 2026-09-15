@@ -1,0 +1,1039 @@
+/* base.css — Default Modaliser stylesheet
+ *
+ * Provides styling for the cheat-sheet overlay (panel grid + embedded
+ * live lists), the chooser, and the on-screen chips. Users can override
+ * any variable or rule in ~/.config/modaliser/theme.css.
+ */
+
+/* ─── Bundled Web Fonts ────────────────────────────────────── */
+
+/* IBM Plex Sans (labels/body) + IBM Plex Mono (keys/paths/footer) are
+ * bundled locally under fonts/ — the WebView needs NO network. They load
+ * through the modaliser-asset URL-scheme handler (AssetSchemeHandler.swift),
+ * which serves files from *scheme-directory* — passed as the webview-create
+ * 'asset-root option (see overlay.scm / chooser.scm). A file:// base URL
+ * can't be used: WKWebView denies the content process read access to file
+ * subresources. Only the latin subset is vendored — symbol glyphs (escape,
+ * backspace, return, arrow and modifier-key sigils) aren't in IBM Plex, so
+ * they fall through to the next family in the --font-mono stack (SF Mono),
+ * exactly as before. Weights 400/600/700 match every weight base.css
+ * requests today. */
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("modaliser-asset:///fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("modaliser-asset:///fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("modaliser-asset:///fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("modaliser-asset:///fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("modaliser-asset:///fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("modaliser-asset:///fonts/ibm-plex-mono-latin-700-normal.woff2") format("woff2");
+}
+
+/* ─── Theme Variables ──────────────────────────────────────── */
+
+/* The cheat-sheet token vocabulary (spec §7). The look is the new default:
+ * white panels on a tinted body, banded panel headers, soft keycaps, an
+ * indigo accent with amber group-opens, a separated footer strip, and an
+ * inset live-list. Every token is overridable from ~/.config/modaliser/
+ * theme.css — that slot is concatenated LAST in overlay.scm so user
+ * declarations win the cascade. */
+:root {
+  /* ─ Surfaces ─ */
+  --overlay-bg: #ffffff;            /* outer card */
+  --overlay-body-bg: #f6f7fa;       /* tinted grid behind the panels */
+  --overlay-border: #e2e4ea;
+  --overlay-radius: 10px;
+  /* The card is edge-to-edge; the band, body and footer strips own their
+   * padding so each can span corner-to-corner. Kept as a token for configs
+   * that still reference it. */
+  --overlay-padding: 0;
+  --overlay-width: 320px;
+  --overlay-shadow: 0 12px 32px rgba(17, 20, 36, 0.16),
+                    0 2px 6px rgba(17, 20, 36, 0.08);
+
+  /* ─ Type ─ Sans for labels/body, mono for keys/paths/footer (spec §7).
+   * The mono stack keeps "SF Mono", monospace fallbacks so symbol glyphs
+   * absent from IBM Plex Mono still render. */
+  --font-family: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", monospace;
+  --font-size: 14px;
+  --line-height: 1.55;
+
+  /* ─ Accents ─ */
+  --accent: #4f46e5;                /* keys-in-lists, focus, selection */
+  --color-group: #c2700f;           /* group-opens (› rows), amber */
+  --live: #23c161;                  /* live-list "live" dot */
+
+  /* ─ Panels ─ */
+  --panel-bg: #ffffff;
+  --panel-border: #e7e9ee;
+  --panel-radius: 8px;
+  --panel-head-bg: #eef0fb;         /* banded header */
+  --panel-head-fg: #3b3fb6;
+  --panel-shadow: 0 1px 2px rgba(17, 20, 36, 0.05);
+  /* Dim level for non-live regions of a display root (embed-rendering-k14):
+   * inactive embedded sections, and everything but the active section while
+   * one is visited. Dimming is the display's statement of liveness — active
+   * rows ≡ live keys (ADR-0011). */
+  --embed-dim: 0.45;
+
+  /* ─ Keycaps ─ soft neutral for static command keys; the accent variant
+   * (live-list / chooser numeric keys) re-maps these three on a scoped
+   * selector so the single .entry-key box rule paints both. */
+  --keycap-bg: #f4f5f7;
+  --keycap-border: #e3e5ea;
+  --keycap-fg: #4b5563;
+  --keycap-accent-bg: rgba(79, 70, 229, 0.09);
+  --keycap-accent-border: rgba(79, 70, 229, 0.22);
+
+  /* ─ Embedded live list ─ */
+  /* (The list renders frameless — no tint/border inset — so the old
+   *  --list-bg / --list-border tokens were retired in bare-panel-list-k34.) */
+  --list-focus-bg: rgba(79, 70, 229, 0.07);   /* selection-cursor row tint */
+  --list-focus-bar: var(--accent);
+
+  /* ─ Footer strip ─ */
+  --footer-bg: #f5f6f8;
+  --footer-border: #e3e5ea;
+
+  /* ─ Text ─ */
+  --color-label: #374151;           /* body labels */
+  --color-arrow: #b6bcc7;           /* key→label connector, muted */
+  --color-header: #6b7280;          /* breadcrumb / footer / caption, muted */
+  --color-separator: var(--panel-border);
+
+  /* ─ Live-list alias ─ --color-key is the accent colour for the numeric keys
+   * in the live-list blocks (window-list / iterm-panes / iterm-tabs /
+   * window-diagram), until they converge on the .list-* vocabulary. (The
+   * which-key block renderer that also used these legacy aliases — and
+   * --color-category with it — was removed in the flag-day deletion.) */
+  --color-key: var(--accent);
+}
+
+/* ─── Base Reset ───────────────────────────────────────────── */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  color: var(--color-label);
+  background: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Overlay Container ────────────────────────────────────── */
+
+.overlay {
+  background: var(--overlay-bg);
+  border: 1px solid var(--overlay-border);
+  border-radius: var(--overlay-radius);
+  /* The card holds three edge-to-edge strips (band / body / footer); each
+   * owns its padding so the band tint and footer tint reach the card edge.
+   * overflow: hidden clips those strips to the rounded corners. */
+  overflow: hidden;
+  /* width grows to fit the widest of breadcrumb / entry list; the JS
+   * resize observer reports the natural width back to the native panel
+   * so it can match. min-width keeps the standard look for narrow trees. */
+  min-width: var(--overlay-width);
+  width: max-content;
+  box-shadow: var(--overlay-shadow);
+  color: var(--color-label);
+}
+
+/* Persistent mode indicator. Added when the current navigation point is
+ * inside a Walk — a collection whose members cycle (see render-overlay-body
+ * and overlay.js). The accent picks up the host header color if the user set
+ * one — the mode then visually inherits its instance identity — falling back
+ * to a darker neutral. Users can override via custom CSS in their config. */
+.overlay.walk {
+  border-width: 2px;
+  border-color: var(--color-host-bg, rgba(80, 80, 80, 1));
+}
+
+/* ─── Header / Breadcrumb ──────────────────────────────────── */
+
+/* The app/context band at the card's top edge (e.g. "iTerm2 » F17 local").
+ * A full-width strip separated from the body by a bottom rule. When the
+ * user sets a host colour the band tints to it (instance identity); else
+ * it stays transparent over the white card with muted breadcrumb text. */
+.overlay-header,
+.chooser-header {
+  background: var(--color-host-bg, transparent);
+  color: var(--color-host-fg, var(--color-header));
+  font-size: calc(var(--font-size) - 1px);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 7px 12px;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+/* Overlay panel auto-resizes to fit the breadcrumb (see .overlay above);
+ * keeping the breadcrumb on a single line is what makes that work — without
+ * nowrap the breadcrumb would wrap inside the existing width and the panel
+ * would never grow. The chooser is fixed-width by design, so it doesn't
+ * get nowrap; long chooser breadcrumbs wrap inside its 500px frame. */
+.overlay-header {
+  white-space: nowrap;
+}
+
+.overlay-header .breadcrumb,
+.chooser-header .breadcrumb {
+  display: inline;
+}
+
+.overlay-header .breadcrumb-sep,
+.chooser-header .breadcrumb-sep {
+  margin: 0 4px;
+  color: var(--color-host-sep, var(--color-host-fg, var(--color-arrow)));
+}
+
+/* ─── Entry List ───────────────────────────────────────────── */
+
+/* The entry list is a CSS-intrinsic grid: auto-fit tracks of at least
+ * --overlay-entry-min-width, capped by --overlay-entries-max-width so the grid
+ * wraps inside the width:max-content .overlay rather than stretching to one row
+ * (the same pattern .panel-grid uses). The column count falls out of the
+ * available width — there is no Scheme-side count and no aspect-ratio knob.
+ * Entries flow row-major (left-to-right, then wrap); with keys sorted
+ * alphabetically the rhythm across rows stays predictable.
+ *
+ * Each entry is itself a 3-column mini-grid (key / arrow / label) — the
+ * .overlay-entry rule below lays that out. */
+.overlay-entries {
+  list-style: none;
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(var(--overlay-entry-min-width, 200px), 1fr));
+  gap: 2px 28px;
+  align-items: start;
+  max-width: var(--overlay-entries-max-width, 620px);
+  /* The card is edge-to-edge, so the list owns its padding under the band
+   * above and the footer below. */
+  padding: 10px 12px;
+}
+
+.overlay-entry {
+  display: grid;
+  /* The key column sizes to the keycap box (a soft keycap carries its own
+   * width and padding, so the old --entry-key-ch ch-pin would clip it).
+   * Each keycap is self-contained, so per-row sizing reads cleanly. */
+  grid-template-columns: max-content max-content 1fr;
+  column-gap: 6px;
+  align-items: center;
+}
+
+/* ─── Key Badge ────────────────────────────────────────────── */
+
+/* The keycap — THE shared key vocabulary across panels, embedded lists,
+ * the legacy renderers and (chooser-restyle-k7) the chooser. A soft mono
+ * pill; modifier sigils (⌃⌥⇧) nested in the cell ride inside the cap, so a
+ * modified binding like ⌃I reads as one keycap. Glyphs absent from IBM Plex
+ * Mono fall back to SF Mono via the --font-mono stack. The accent variant
+ * (live-list / chooser numeric keys) re-maps --keycap-* on a scoped
+ * selector below, so this single box rule paints both. */
+.entry-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.7em;
+  padding: 1px 6px;
+  background: var(--keycap-bg);
+  border: 1px solid var(--keycap-border);
+  border-radius: 5px;
+  color: var(--keycap-fg);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: calc(var(--font-size) - 1px);
+  line-height: 1.4;
+  white-space: nowrap;          /* keycaps are always single-line */
+}
+
+/* Accent keycap — numeric keys inside live lists (and the chooser, k7).
+ * Re-maps the three keycap vars so the .entry-key box rule above paints the
+ * accent variant with no bg/border/fg duplication. */
+.panel-list .entry-key,
+.list-row .entry-key,
+.block-window-list .wl-row .entry-key,
+.block-iterm-panes .ip-row .entry-key {
+  --keycap-bg: var(--keycap-accent-bg);
+  --keycap-border: var(--keycap-accent-border);
+  --keycap-fg: var(--accent);
+}
+
+/* ─── Arrow ────────────────────────────────────────────────── */
+
+.entry-arrow {
+  color: var(--color-arrow);
+}
+
+/* ─── Label ────────────────────────────────────────────────── */
+
+/* Labels never wrap (spec §7 hard requirement): a long title truncates
+ * with an ellipsis rather than reflowing the row. min-width: 0 lets the
+ * label shrink inside its 1fr grid cell so the ellipsis engages. */
+.entry-label {
+  color: var(--color-label);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.entry-label.group-label {
+  color: var(--color-group);
+}
+
+/* Next-edge marker. Painted on (key …) leaves declared with 'next — the
+ * cell both fires its action and transitions the modal (into a cyclic or
+ * cross-registered mode), so users can chain hjkl moves without
+ * re-pressing the leader. The accent picks up the host header colour so
+ * the marker reads as "mode persistence" rather than "this is the answer
+ * to a different question". */
+.entry-next-marker {
+  color: var(--color-host-bg, var(--color-group));
+  /* Same treatment as .sigil — the marker glyph IS a sigil in the same
+   * sense (key glyph, not body text). inline-block + line-height: 1 +
+   * vertical-align: middle so the size bump doesn't stretch the entry
+   * row. Regular weight (matching .sigil) — bold made it look crowded
+   * next to the entry label. margin-right (not -left): marker leads
+   * the label so markers align in a column across rows. */
+  display: inline-block;
+  font-size: calc(var(--font-size) + 4px);
+  line-height: 1;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+  margin-right: 6px;
+}
+
+/* ─── Panel Grid (layout DSL renderer) ─────────────────────── */
+/*
+ * The cheat-sheet body: white panel cards on a tinted grid. The tint is
+ * scoped to the panel-grid body so it sits behind the cards and shows
+ * through the gaps (white panels pop); the legacy blocks / default-list
+ * bodies stay on the white card. The card is edge-to-edge (.overlay has no
+ * padding), so the body strip owns its own padding under the band above.
+ *
+ * Column count: --panel-grid-cols, set inline by overlay.js. By default the JS
+ * aspect-balances it (balancePanelGridColumns) — measuring the laid-out grid
+ * and picking the count whose shape is closest to a target ratio — and an
+ * authored `cols` pins an explicit count. The auto-fit fallback below applies
+ * only when --panel-grid-cols is unset (pre-JS first paint / no-JS edge case):
+ * panels flow into as many --panel-min-width tracks as fit, capped by
+ * --panel-grid-max-width so the grid wraps inside the width:max-content .overlay
+ * rather than stretching to one row.
+ *
+ * Packing: masonry by default (display: grid-lanes, Safari 26.4+) — each panel
+ * drops into the shortest lane, so a short panel tucks up under a shorter
+ * neighbour instead of being stranded by a tall panel's row track. An authored
+ * `layout:"grid"` (payload → data-layout="grid", set by overlay.js) opts back
+ * into the aligned CSS grid with grid-auto-flow: dense, where narrow tiles
+ * backfill the gaps a wide/full panel leaves but row tracks share a height. */
+.overlay-custom-body {
+  padding: 10px 12px;
+}
+.overlay-custom-body[data-renderer="panel-grid"] {
+  padding: 10px;
+  background: var(--overlay-body-bg);
+}
+
+.panel-grid {
+  display: grid-lanes;
+  grid-template-columns:
+    repeat(var(--panel-grid-cols, auto-fit),
+           minmax(var(--panel-min-width, 184px), 1fr));
+  gap: var(--panel-gap, 10px);
+  align-items: start;
+  max-width: var(--panel-grid-max-width, 760px);
+}
+
+/* Opt-in deterministic placement: (screen … 'layout 'grid …). Restores the
+ * aligned grid — panels share row-track heights — instead of masonry lanes. */
+.panel-grid[data-layout="grid"] {
+  display: grid;
+  grid-auto-flow: dense;
+}
+
+/* span → column span. `wide` is 2 tracks; `full` spans the whole row
+ * regardless of track count. A narrow grid (1–2 tracks) clamps these via the
+ * grid itself — a span of 2 in a 1-track grid still occupies the single
+ * track. */
+.panel-span-narrow { grid-column: span 1; }
+.panel-span-wide   { grid-column: span 2; }
+.panel-span-full   { grid-column: 1 / -1; }
+
+.panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--panel-shadow);
+  overflow: hidden;
+  /* Panels are grid items; they never split across tracks. */
+  break-inside: avoid;
+}
+
+/* Bare diagram host (diagram-bare-panel-k22) — a panel embedding a
+ * window-diagram drops ALL card chrome AND its list inset so the diagram floats
+ * directly on the body tint (--overlay-body-bg). The diagram's filled cells
+ * stay white while empty cells reveal the tint, so the window-size proportions
+ * read; and with no white card edge the start-aligned grid no longer looks
+ * misaligned. Auto-applied via the payload `bare` flag (keyed on the block
+ * type — see panel-bare? in overlay.scm); other panels keep their white cards.
+ * Still a .panel grid item, so span / masonry placement is unchanged. The
+ * descendant rules beat .panel-head / .panel-list on specificity; .panel--bare
+ * follows .panel here so the same-specificity card override wins on source order. */
+.panel--bare {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  /* A bare panel has no card edge, so the .panel base rule's overflow:hidden +
+   * border-radius serve no purpose here — and they actively HARM: the diagram
+   * grid reaches flush to the panel's left/right edges (the block has zero
+   * horizontal padding so it stays start-aligned with the body grid), so the
+   * rounded clip mask nibbles the bottom-left diagram cell's border. Drop both
+   * so the diagram draws un-clipped (window-diagram-polish-k31). */
+  overflow: visible;
+  border-radius: 0;
+}
+/* Flatten the banded header to a plain eyebrow label, flush with the grid. */
+.panel--bare .panel-head {
+  background: transparent;
+  border-bottom: none;
+  padding-left: 0;
+}
+/* The .panel-list base rule is already frameless (bare-panel-list-k34); the bare
+ * path only additionally zeros the padding so the diagram start-aligns flush with
+ * the body grid (its block has zero horizontal padding). */
+.panel--bare .panel-list {
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Embedded sections (embed-rendering-k14; ADR-0011) ─────── */
+/*
+ * An 'embed-marked edge's target rendered as a section card of its parent's
+ * display root. The root persists as the Visit moves within it; only the
+ * active-section marker restyles — data-active-section on the
+ * .overlay-custom-body (set by overlay.js) drives every state:
+ *   • absent (Visit at the anchor): section cards dim — their keys are not
+ *     live; the anchor's own rows read full-strength.
+ *   • present (Visit on a section): everything BUT the active section dims
+ *     (anchor panels, loose rows, sibling sections); the active section
+ *     reads full-strength and its header keycap — the fired key — takes the
+ *     accent. Dimming states liveness: active rows ≡ live keys.
+ * The opacity transition is what makes the restyle read as a restyle
+ * (a soft dim shift), not a redraw. */
+.panel, .panel-loose {
+  transition: opacity 140ms ease;
+}
+.overlay-custom-body:not([data-active-section]) .embed-section {
+  opacity: var(--embed-dim);
+}
+.overlay-custom-body[data-active-section] .panel:not(.embed-section--active),
+.overlay-custom-body[data-active-section] .panel-loose {
+  opacity: var(--embed-dim);
+}
+/* The fired key highlights: the active section's header keycap flips to the
+ * accent keycap treatment (the same vocabulary as live-list digit keys). */
+.embed-section--active {
+  border-color: var(--keycap-accent-border);
+}
+.embed-section--active .embed-section-key {
+  background: var(--keycap-accent-bg);
+  border-color: var(--keycap-accent-border);
+  color: var(--accent);
+}
+/* The header keycap sits inline before the label inside the banded head. */
+.embed-section-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ─── Loose region (bare-loose-rows-k23) ───────────────────── */
+/*
+ * A screen's loose top-level rows, folded top-level opens, and loose bare
+ * blocks (diagram / live list) render header-less directly on the body tint,
+ * ABOVE the panel grid — visual parity with a plain group / the Settings
+ * overlay (no card, no header). renderLoose (overlay.js) draws it: rows reuse
+ * the .wk-row keycap/arrow/label vocabulary, and loose blocks reuse the
+ * .panel-list section (so the cursor highlight + accent keycaps still apply)
+ * with the inset card stripped here so they float on the tint like .panel--bare.
+ * Empty loose region → the JS draws no .panel-loose at all. */
+.panel-loose {
+  /* Loose-row columnization tokens (loose-row-columns-k33). Read by
+   * layoutLooseColumns (overlay.js) off this element and inherited by the
+   * .panel-loose-rows runs for their column-gap; the JS fallbacks match these
+   * so a theme can retune the loose-row track width / gutter in one place. */
+  --loose-row-min-width: 168px;
+  --loose-row-col-gap: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  /* Separator before the panel grid below. On a loose-only screen (no grid)
+   * the trailing margin is absorbed by the body padding — harmless. */
+  margin-bottom: 10px;
+  /* No horizontal padding: the loose region fills the same body content box as
+   * the panel grid, so a columnized run's left/right edges line up with the
+   * card grid's (loose-row-columns-k33). */
+  padding: 0;
+}
+
+/* A run of consecutive loose key-rows, columnized to fill the width the panel
+ * grid / loose blocks established (loose-row-columns-k33). The column count and
+ * the run's pixel width are set inline by layoutLooseColumns once the overlay
+ * width settles; this single-column fallback holds for the pre-JS first paint.
+ * minmax(0, …) lets a track shrink below its content so long labels ellipsize
+ * rather than push the run past W. */
+.panel-loose-rows {
+  display: grid;
+  grid-template-columns: repeat(var(--loose-row-cols, 1), minmax(0, 1fr));
+  column-gap: var(--loose-row-col-gap, 16px);
+  row-gap: 2px;
+  align-items: start;
+}
+
+/* Loose rows — the same keycap / arrow / label mini-grid the panel rows use.
+ * In a tight multi-column run a label can exceed its share of W; the global
+ * .entry-label rule already ellipsizes (min-width:0 + overflow:hidden), so the
+ * 1fr label track shrinks rather than widening the run past W. */
+.panel-loose .wk-row {
+  display: grid;
+  grid-template-columns: max-content max-content 1fr;
+  column-gap: 7px;
+  align-items: center;
+  padding: 1px 0;
+}
+
+/* Loose bare blocks — the .panel-list base rule is already frameless
+ * (bare-panel-list-k34); the loose path only additionally zeros the padding so
+ * the diagram's transparent cells and the live list sit flush on the body tint,
+ * mirroring .panel--bare .panel-list. The list rows keep their own padding,
+ * caption, accent keycaps, and cursor highlight. */
+.panel-loose .panel-list {
+  margin: 0;
+  padding: 0;
+}
+
+/* Banded header — a tinted strip with indigo, tracked, eyebrow-cased label
+ * (a section marker, scoped to the panel's own width — what reconciles
+ * "banded header" with "tiles into columns", spec §7). Never wraps. */
+.panel-head {
+  padding: 5px 10px;
+  background: var(--panel-head-bg);
+  color: var(--panel-head-fg);
+  font-weight: 600;
+  font-size: calc(var(--font-size) - 3px);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--panel-border);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.panel-rows {
+  padding: 6px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Per-row mini-grid: keycap / arrow / label. The .wk-row markup (with
+ * .entry-key/.entry-arrow/.entry-label) is emitted by renderPanelRow in
+ * overlay.js — the .wk-row class name is a vestige of the removed which-key
+ * block, kept because this rule targets it. The global keycap / arrow / label
+ * rules above paint the cells; these are the soft (neutral) keycaps — static
+ * command keys, distinct from the accent keys in the embedded list below. */
+.panel-rows .wk-row {
+  display: grid;
+  grid-template-columns: max-content max-content 1fr;
+  column-gap: 7px;
+  align-items: center;
+}
+
+/* ─── Embedded live list — shared list-row vocabulary ──────── */
+/*
+ * The section that hosts a panel's dynamic list (window-list / iterm-panes /
+ * iterm-tabs). It renders FRAMELESS — no tint / border / rounded inset — so the
+ * list rows sit directly in the panel card (bare-panel-list-k34): the card
+ * already frames the content, so the old inset was a redundant box-in-box. This
+ * is the single source the .panel--bare / .panel-loose paths now reduce to (they
+ * only zero the padding so the block start-aligns with the body grid / floats on
+ * the body tint). Side padding matches .panel-rows (10px) so the list rows align
+ * with the panel's key rows above them.
+ *
+ * The .list-* classes below are the canonical row vocabulary; chooser-restyle-k7
+ * adopts the same names so embedded lists and the standalone chooser read as one
+ * family. Today's block renderers emit .wl-row / .ip-row with .entry-key /
+ * .entry-label, so those are skinned alongside the .list-* names until the
+ * chooser converges on them. The caption / live-dot / detail / focused-row
+ * classes are defined here as the vocabulary the list-cursor (k6) and chooser
+ * (k7) attach to. */
+.panel-list {
+  padding: 6px 10px;
+}
+
+/* Each live-list block's own CSS carries a standalone separator (a top margin,
+ * top padding, and rule) so it sits apart from the rows above it in a FLAT
+ * overlay. Inside a panel the panel section owns the spacing, so neutralise that
+ * margin + rule for every embedded list type — iterm-tabs INCLUDED (it was
+ * previously omitted, which left the Tabs list shoved 14px lower than the Panes /
+ * Windows lists: the vertical inconsistency this leaf fixes). Compound (0,2,0)
+ * so it always wins over the block CSS regardless of load order. (padding-top is
+ * left to the .panel-list rule above / the .panel-rows + rule below.) */
+.panel-list.block-window-list,
+.panel-list.block-iterm-panes,
+.panel-list.block-iterm-tabs {
+  margin-top: 0;
+  border-top: none;
+}
+
+/* Anchor the list with ONE uniform gap under whatever precedes it, so the
+ * spacing reads identically across panels (bare-panel-list-k34). With only a
+ * header above, the .panel-list's own 6px top padding is the gap. When key-rows
+ * precede the list they already pad 6px below their last row (.panel-rows), so
+ * drop the list's top padding here — the visible gap is then 6px in both cases. */
+.panel-rows + .panel-list {
+  padding-top: 0;
+}
+
+/* Caption — "Panes" / "Windows" eyebrow with a green "live" dot. */
+.list-caption {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-size: calc(var(--font-size) - 3px);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-header);
+}
+.list-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--live);
+  box-shadow: 0 0 0 2px rgba(35, 193, 97, 0.18);
+}
+
+/* One list row — the canonical row shared by the chooser (its first adopter,
+ * chooser-restyle-k7) and, as the live-list blocks converge, embedded
+ * pane/window lists. A flex row of three optional parts: an accent keycap, a
+ * flexible main column (a title that never wraps, plus an optional stacked
+ * subtext), and a right-aligned mono detail. A live row uses keycap + title +
+ * detail; the chooser uses keycap-less rows (title + an optional path subtext).
+ * Flex (not grid) so absent parts simply collapse — a keycap-less chooser row
+ * needs no empty placeholder cell. */
+.list-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 12px;
+  border-radius: 4px;
+  cursor: default;
+}
+/* The flexible middle column. Stacks an optional subtext beneath the title;
+ * min-width: 0 lets the title's ellipsis engage inside the flex row (a flex
+ * item won't shrink below its content width otherwise). */
+.list-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.list-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-label);
+}
+/* Second line under the title — the chooser's file path (or its highlighted
+ * match text). Muted + smaller, still single-line with an ellipsis. */
+.list-subtext {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: calc(var(--font-size) - 3px);
+  color: var(--color-header);
+  margin-top: 1px;
+}
+/* Right-aligned mono tag (live-list detail column, e.g. "focused ⌥2").
+ * margin-left: auto pushes it to the row's right edge in the flex layout. */
+.list-detail {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: calc(var(--font-size) - 3px);
+  color: var(--color-header);
+  white-space: nowrap;
+}
+
+/* The selection-cursor row (k6 adds .is-focused). Accent left bar + tint —
+ * the same marking the chooser's selected row uses, so the cursor reads
+ * identically across embedded lists and the chooser. */
+.list-row.is-focused,
+.panel-list .wl-row.is-focused,
+.panel-list .ip-row.is-focused,
+.panel-list .it-row.is-focused {
+  background: var(--list-focus-bg);
+  box-shadow: inset 2px 0 0 var(--list-focus-bar);
+}
+
+/* ─── Footer ───────────────────────────────────────────────── */
+
+/* The separated footer strip at the card's bottom edge: its own tinted
+ * background and a top rule set it apart from the body above (spec §7). A
+ * full-width strip (the card is edge-to-edge), so it owns its padding. */
+.overlay-footer {
+  color: var(--color-header);
+  /* Footer hints are mono (spec §7: keys/paths/footer). Sigil glyphs
+   * inside fall back through --font-mono to SF Mono, as before. */
+  font-family: var(--font-mono);
+  font-size: calc(var(--font-size) - 2px);
+  /* Explicit line-height so the larger sigil glyphs sit inside it
+   * rather than stretching the row. 1.5 × 12px = 18px line box,
+   * which comfortably contains the 16px sigil inline-block. */
+  line-height: 1.5;
+  padding: 6px 12px;
+  background: var(--footer-bg);
+  border-top: 1px solid var(--footer-border);
+  /* Right-align hints across all overlay depths — the cancel/back
+   * sigils anchor the right edge nearest where the user's eye lands
+   * after pressing a key. Same alignment is used by the chooser
+   * (via flex justify-content). */
+  text-align: right;
+}
+
+/* A single footer command hint (sigil + label) — the unit of the shared
+ * footer-hint mechanism used by both the overlay and chooser footers
+ * (footer-hint-span / footer-hints-html in ui/overlay.scm, mirrored by
+ * footerHintSpan in ui/chooser.js). A live hint is visually neutral: it
+ * reads exactly as the surrounding footer text. nowrap keeps the sigil and
+ * its label on one line so a hint never breaks mid-unit. */
+.footer-hint {
+  white-space: nowrap;
+}
+
+/* A hint whose command can't act in the current context — e.g. ⏎ choose /
+ * ↑↓ select with zero chooser results, or the cursor-nav hints over an empty
+ * live list. Greyed in place, never hidden, so the user still sees the key
+ * exists (footer-applicability-k21). Opacity dims the label and its enlarged
+ * .sigil glyph uniformly. */
+.footer-hint--disabled {
+  opacity: 0.4;
+}
+
+/* Footer-hint sigils (escape, backspace, return, arrows). Bumped above
+ * the surrounding footer body so the glyphs read clearly at a glance:
+ * footer text sits at (--font-size - 2px) = 12px; sigils sit at
+ * (--font-size + 2px) = 16px, +33% larger. Regular weight — the size
+ * difference alone carries the emphasis (bold made the glyphs look
+ * crowded against the surrounding text).
+ *
+ * inline-block + line-height: 1 + vertical-align: middle keeps the
+ * larger glyph from stretching the parent's line box and centers each
+ * sigil optically against the surrounding text. Same rule serves both
+ * overlay and chooser footers. */
+.sigil {
+  display: inline-block;
+  font-size: calc(var(--font-size) + 2px);
+  line-height: 1;
+  vertical-align: middle;
+}
+
+/* The U+232B backspace glyph carries noticeably less ink than the
+ * other sigils in Menlo / SF Mono — even at the shared .sigil size it
+ * reads smaller. Bump just this one further (size) and nudge it up
+ * (offset) so it lands in the same visual weight class as its
+ * siblings instead of dragging the row's baseline down. */
+.sigil-back {
+  font-size: calc(var(--font-size) + 7px);
+  /* No vertical offset — the bigger glyph already sits on the row's
+   * baseline naturally, and the previous -1px nudge floated it above
+   * the surrounding text. */
+}
+
+/* The return glyph (U+23CE) reads slightly small in Menlo / SF Mono
+ * even at the base .sigil size — give it +2px on top of the base
+ * .sigil bump (so +4px total) to bring it into the same visual weight
+ * class as its siblings. */
+.sigil-return {
+  font-size: calc(var(--font-size) + 4px);
+}
+
+/* Per-glyph vertical nudge. In Menlo/SF Mono the escape and arrow
+ * glyphs sit slightly low relative to their cap-height / x-height
+ * neighbours; shift them up 1px so they read as visually centred
+ * against the footer text. */
+.sigil-escape,
+.sigil-arrows {
+  transform: translateY(-1px);
+}
+
+/* Modifier-key sigils (⌃ ⌥ ⇧) shown in the overlay key column for
+ * bindings declared on a modified key, e.g. Ctrl+I rendered ⌃I.
+ * They carry as much meaning as the key letter itself, so they are
+ * sized slightly *above* the body font — like the footer .sigil
+ * glyphs — not shrunk. Tune the size and the vertical nudge here or
+ * in ~/.config/modaliser/overlay.css to taste. */
+.sigil-mod {
+  display: inline-block;
+  font-size: calc(var(--font-size) + 1px);
+  line-height: 1;
+  vertical-align: middle;
+  transform: translateY(-1px);
+}
+
+/* ═══════════════════════════════════════════════════════════ */
+/* Chooser                                                     */
+/* ═══════════════════════════════════════════════════════════ */
+
+/* Chooser tokens point at the shared accent so the fuzzy-finder reads in
+ * the same indigo/white family as the overlay. The chooser is restyled
+ * (chooser-restyle-k7) to share the header band, the .list-row vocabulary, and
+ * a separated footer; its selected-row marking now comes from the shared
+ * .list-row.is-focused rule (accent inset bar + --list-focus-* tint), so no
+ * chooser-specific selection tokens remain. */
+:root {
+  --chooser-width: 500px;
+  --chooser-max-height: 400px;
+  --chooser-input-bg: #ffffff;
+  --chooser-input-border: #d8dbe2;
+  --chooser-input-focus-border: var(--accent);
+  --chooser-match-color: var(--accent);
+  --chooser-match-weight: 700;
+  --chooser-action-bg: var(--footer-bg);
+}
+
+/* ─── Chooser Container ──────────────────────────────────── */
+
+.chooser {
+  background: var(--overlay-bg);
+  border: 1px solid var(--overlay-border);
+  border-radius: var(--overlay-radius);
+  width: var(--chooser-width);
+  box-shadow: var(--overlay-shadow);
+  overflow: hidden;
+}
+
+/* ─── Search Input ────────────────────────────────────────── */
+
+.chooser-search {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-separator);
+}
+
+.chooser-input {
+  width: 100%;
+  padding: 6px 8px;
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  border: 1px solid var(--chooser-input-border);
+  border-radius: 4px;
+  background: var(--chooser-input-bg);
+  color: var(--color-label);
+  outline: none;
+}
+
+.chooser-input:focus {
+  border-color: var(--chooser-input-focus-border);
+}
+
+/* ─── Result List ─────────────────────────────────────────── */
+
+.chooser-results {
+  list-style: none;
+  max-height: 280px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Result rows reuse the shared .list-row vocabulary (see "shared list-row
+ * vocabulary" above) so the chooser and the embedded pane/window lists read as
+ * one family: same row chrome, same .list-title / .list-subtext typography, and
+ * the same .list-row.is-focused selection marking (accent inset bar + tint).
+ * Only the fuzzy-match highlight and the directory-name weight are
+ * chooser-specific. */
+.list-title .match,
+.list-subtext .match {
+  color: var(--chooser-match-color);
+  font-weight: var(--chooser-match-weight);
+}
+
+/* Directory results render their name in semibold (the path sits in the
+ * .list-subtext line beneath). */
+.list-title.chooser-dir {
+  font-weight: 600;
+}
+
+/* ─── Result Count ────────────────────────────────────────── */
+
+.chooser-footer {
+  color: var(--color-header);
+  font-family: var(--font-mono);
+  font-size: calc(var(--font-size) - 2px);
+  /* Match the overlay footer's explicit line-height so the 16px sigil
+   * inline-blocks don't stretch the row. */
+  line-height: 1.5;
+  padding: 6px 12px;
+  /* A separated strip matching the overlay footer (spec §7): its own tinted
+   * background and a top rule set it apart from the result list above. */
+  background: var(--footer-bg);
+  border-top: 1px solid var(--footer-border);
+  /* Two flex children — count on the left, hints on the right —
+   * separated by all remaining whitespace via justify-content:
+   * space-between. Aligns the navigation hints flush with the chooser's
+   * right edge, nearest the input cursor / arrow keys. */
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+/* ─── Action Panel ────────────────────────────────────────── */
+
+.chooser-actions {
+  background: var(--chooser-action-bg);
+  border-top: 1px solid var(--color-separator);
+  padding: 8px 12px;
+}
+
+.chooser-actions-title {
+  color: var(--color-header);
+  font-size: calc(var(--font-size) - 2px);
+  margin-bottom: 4px;
+}
+
+.chooser-action-list {
+  list-style: none;
+}
+
+.chooser-action-item {
+  padding: 2px 0;
+  display: flex;
+  align-items: baseline;
+}
+
+.chooser-action-item.selected {
+  background: var(--list-focus-bg);
+}
+
+.chooser-action-key {
+  color: var(--color-key);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  min-width: 4em;
+  flex-shrink: 0;
+  font-size: calc(var(--font-size) - 2px);
+}
+
+.chooser-action-label {
+  color: var(--color-label);
+}
+
+.chooser-action-desc {
+  color: var(--color-header);
+  margin-left: 8px;
+  font-size: calc(var(--font-size) - 2px);
+}
+
+/* ═══════════════════════════════════════════════════════════ */
+/* Chip                                                        */
+/* ═══════════════════════════════════════════════════════════ */
+
+/* Window-list / AX-hint chips. The chip painter is native (NSPanel +
+ * NSView + NSTextField — see HintsLibrary.swift), but the *style* lives
+ * in CSS so users theme chips with the same vocabulary as everything
+ * else. A hidden 1×1 probe WebView resolves these rules via
+ * getComputedStyle at boot and posts the values back to Scheme; the
+ * native painter then reads them out of the (modaliser theming) cache.
+ *
+ * The var() fallbacks mean chips inherit the host-header theme when
+ * --color-host-bg / --color-host-fg are declared in the user's
+ * theme.css. Without those, chips fall back to white-on-dodgerblue. */
+
+.chip {
+  color: var(--color-host-fg, white);
+  background: var(--color-host-bg, dodgerblue);
+  font-size: 56px;
+  padding: 16px;
+  border: 1px solid black;
+  border-radius: 8px;
+}
+
+/* Occluded variant — painted on chips whose target window is hidden
+ * behind another. Distinct slate-blue rather than inheriting the host
+ * theme: occluded windows should read as "covered" regardless of which
+ * colour the user picked for --color-host-bg. */
+.chip.faded {
+  background: #6f8baa;
+}
+
+/* Display-chip variant — round, top-right chips painted one per display in
+ * the Windows menu (sibling of the square, top-left window chips). The painter
+ * makes them round (corner-radius = size/2, computed in display-chip-for), so
+ * this rule only carries the distinct colour: teal, to read apart from the
+ * dodgerblue window chips. The 'display variant of (current-chip-theme)
+ * resolves these values through the boot-time probe. */
+.chip.display {
+  background: #2ca58d;
+}
+
+/* Narrowing-dim variant — a two-key jump label's leader key press dims every
+ * chip that doesn't share it (docs/specs/herdr-jump-navigation.md
+ * "Narrowing"). Distinct from .chip.faded (window-occlusion — a solid
+ * slate-blue) and from opacity (footer-hint--disabled's mechanism, unusable
+ * here since chips are native NSPanels, not DOM nodes): a translucent black
+ * background lets the desktop show through, reading as "switched off"
+ * rather than just recoloured. The SAME resolved value doubles as the
+ * surviving chips' consumed-first-char text colour (dark-on-dodgerblue —
+ * legible, clearly receded next to the bright pending second char) — one
+ * CSS-resolved "this part is inactive" colour, two renderings of it. The
+ * 'dim variant of (current-chip-theme) resolves this through the boot-time
+ * probe; CSS alpha round-trips end to end (probe _hex emits #rrggbbaa,
+ * HintsLibrary.parseHexColor accepts it), so background-only is enough —
+ * text stays legible, mirroring .chip.faded's shape. */
+.chip.dim {
+  background: rgba(0, 0, 0, 0.55);
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "trust disagreement removed",
+    "journalAndSampleConsistency": "passes",
+    "expectedDiagnosticCheck": "rejected",
+    "failure": "The expression evaluated to a falsy value:\n\n  assert(p.trustedBefore && p.trustedAfter)\n"
+  },
+  {
+    "name": "AX access succeeds",
+    "journalAndSampleConsistency": "passes",
+    "expectedDiagnosticCheck": "rejected",
+    "failure": "Expected values to be strictly equal:\n\n0 !== -25211\n"
+  },
+  {
+    "name": "native key callback missing",
+    "journalAndSampleConsistency": "passes",
+    "expectedDiagnosticCheck": "rejected",
+    "failure": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    [\n      12,\n-     10\n-   ],\n-   [\n-     12,\n      11\n    ],\n    [\n      125,\n      10\n"
+  },
+  {
+    "name": "subscriptions released before source return",
+    "journalAndSampleConsistency": "passes",
+    "expectedDiagnosticCheck": "rejected",
+    "failure": "The expression evaluated to a falsy value:\n\n  assert(!departed.ready && departed.bindingRunning && departed.watching && departed.axWatching)\n"
+  },
+  {
+    "name": "restored input missing",
+    "journalAndSampleConsistency": "passes",
+    "expectedDiagnosticCheck": "rejected",
+    "failure": "exact terminal input\n+ actual - expected\n\n+ ''\n- 'q\\x1B[Bx\\x1B[A'\n"
+  }
+]

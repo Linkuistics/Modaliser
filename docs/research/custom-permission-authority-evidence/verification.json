@@ -1,0 +1,30 @@
+{
+  "hostInputs": 2600,
+  "guestInputs": 3264,
+  "runtimeSys": 93,
+  "sourceInputs": 2442,
+  "processes": [
+    1476,
+    763
+  ],
+  "measurement": {
+    "before": "2026-09-15T01:50:16.601Z",
+    "started": "2026-09-15T01:50:16.673Z",
+    "ended": "2026-09-15T01:50:29.461Z",
+    "after": "2026-09-15T01:51:10.739Z"
+  },
+  "liveActions": 157,
+  "baseline": "expected authority failure reproduced",
+  "diagnosticOracle": "passes; six corrupted observations rejected",
+  "arbitration": "candidate passes; two broken schedules rejected",
+  "artifactLinks": "all resolve",
+  "productionInputs": "restored",
+  "additionalCoherentControls": [
+    "trust disagreement removed",
+    "AX access succeeds",
+    "native key callback missing",
+    "subscriptions released before source return",
+    "restored input missing"
+  ],
+  "ownedVM": "stopped; absent from subsequent VM list"
+}

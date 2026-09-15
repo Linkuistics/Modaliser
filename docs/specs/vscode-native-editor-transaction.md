@@ -111,8 +111,13 @@ A [final input acceptance experiment](../research/custom-native-permission-input
 qualifies settled granted/denied/restored input, stale-input cancellation, fresh
 painted-image retry, notice lifetime and matched normal returns under that
 boundary. Its transition control loses q after q-down passes and q-up observes
-denial; the earlier-suspension control remains a separate timing case. Authority
-repair and revocation during outstanding work remain unqualified. Outstanding layout cases,
+denial; the earlier-suspension control remains a separate timing case. A later
+[permission-observation diagnostic](../research/custom-native-permission-observations.md)
+exposes true calling-process trust alongside `apiDisabled` from actual AX reads.
+The attempted authority repair leaves queued acquisition live in that state.
+Positive trust alone therefore does not qualify usable access or capture recovery;
+the earlier input acceptance applies to its measured trust-false denied cohort.
+Authority repair and revocation during outstanding work remain unqualified. Outstanding layout cases,
 product limits and complete final acceptance also remain prerequisites for
 adoption. State lives in memory under
 [Editor actions use live state](../adr/editor-actions-use-live-state.md).
@@ -324,11 +329,36 @@ permitted during the transition. No bound on lost keys or permission-observation
 latency is established. The [decision record](../adr/live-permission-changes-may-lose-input.md)
 states the trade-off and the evidence needed to reopen the stronger guarantee.
 The final input acceptance experiment satisfies this bounded input contract in
-the same app and editor processes, including denial first observed on a key-up
+its measured trust-false denied cohort, in the same app and editor processes,
+including denial first observed on a key-up
 callback. It preserves exact down/up identities rather than assuming that a
 successful Settings return immediately changes every calling-process trust read.
 The source-ready flag during denial and held-return obligations remain
 independent work; capture suspension does not repair or waive them.
+
+Keep trust status and actual AX access as distinct observations. The subsequent
+permission-observation diagnostic records `AXIsProcessTrusted() == true` before
+and after native reads that return `apiDisabled`. Its queued readiness callback
+still grants authority because no product observation revoked the pending
+acquisition. This candidate is rejected. The diagnostic read records the failure;
+it does not itself implement cancellation or establish a permission-observation
+deadline, and the experiment does not identify the OS mechanism behind the
+disagreement.
+
+A product native observation returning `apiDisabled` must revoke source,
+pending-preparation and future admission authority at the existing synchronous
+memory arbitration, before any later publication or admission can succeed.
+Repeated loss must also discard a listing queued while earlier work drains.
+Coordinate that verdict with capture suspension and stale-input cleanup. A later
+positive trust sample alone cannot erase an observed native-access failure or
+establish the usable-access condition for capture recovery. Qualify the actual
+observation and recovery mechanism, including disagreement between these APIs,
+outside Scheme and without blocking the tap callback or admission lock on AX.
+Retain every entered native call through its real return. Restoration still
+requires fresh explicit source acquisition and selection; it grants no old row
+or held readiness closure authority. k172 owns this mechanism and the original
+k169 authority/input/retry acceptance; k170 owns the subsequent independent
+selected/native/parked return cases and full retention reconciliation.
 
 Keep feedback as one latest in-memory value and render it on a later main-loop
 turn outside Scheme admission. Use fixed native text for this status: a cold
@@ -682,8 +712,10 @@ stale-input cancellation, no automatic restart, a fresh painted-image keyboard
 retry after restoration, no-origin notice departure/expiry and actual-return
 ownership. An accepted transition loss does not complete those other checks.
 The retained input acceptance experiment passes those input, notice, retry and
-normal-return checks. Permission-first source cancellation and independently
-held-return qualification remain required before adoption.
+normal-return checks for its measured permission observations. The true-trust /
+disabled-AX disagreement must also be handled and qualified. Permission-first
+source cancellation and independently held-return qualification remain required
+before adoption.
 
 Preserve Integrated Browser's passing page-reading controls, notebook row
 selection and the separately withdrawn notebook cell-focus remedy. Provider

@@ -1,0 +1,9 @@
+{
+  "command": "pgrep -fl Modaliser\ncodesign -d -r- /Applications/Modaliser.app\n/usr/libexec/PlistBuddy -c \"Print :CFBundleIdentifier\" /Applications/Modaliser.app/Contents/Info.plist",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "Executable=/Applications/Modaliser.app/Contents/MacOS/Modaliser",
+  "stdout": "1411 /Applications/Modaliser.app/Contents/MacOS/Modaliser\n# designated => cdhash H\"9d8988227a0d353785f6eeecc562fac2f5e5b69b\"\ndev.antony.Modaliser",
+  "timed_out": false
+}

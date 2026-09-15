@@ -1,0 +1,19 @@
+preflight: ready
+preflight: read
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: observed denial revokes before held work returns
+    at until (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/authority.mjs:19:10)
+    at async authority (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/authority.mjs:71:5)
+    at async file:///Users/antony/Development/Modaliser/docs/research/custom-permission-authority-evidence/authority.mjs:102:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: undefined,
+  operator: 'fail',
+  diff: 'simple'
+}
+
+Node.js v26.8.2

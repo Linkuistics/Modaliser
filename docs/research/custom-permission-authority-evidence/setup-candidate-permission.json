@@ -1,0 +1,9 @@
+{
+  "command": "/tmp/k160-permission-stimulus inspect accessibility",
+  "exit_code": 0,
+  "ok": true,
+  "schema_version": "1.0",
+  "stderr": "{\"before\":1,\"frontBefore\":\"dev.antony.Modaliser\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-enter\",\"pidBefore\":1285,\"settingsPID\":896,\"staleNodes\":0,\"started\":1789435633.069114}\n{\"before\":1,\"frontBefore\":\"dev.antony.Modaliser\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789435633.0704222,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"phase\":\"read-return\",\"pidBefore\":1285,\"settingsPID\":896,\"staleNodes\":0,\"started\":1789435633.069114}",
+  "stdout": "{\"after\":1,\"before\":1,\"ended\":1789435633.0704942,\"frontAfter\":\"dev.antony.Modaliser\",\"frontBefore\":\"dev.antony.Modaliser\",\"helperTrusted\":true,\"mode\":\"inspect\",\"nodes\":154,\"observations\":[{\"time\":1789435633.0704222,\"value\":1}],\"pane\":\"Accessibility\",\"permission\":\"accessibility\",\"pidAfter\":1285,\"pidBefore\":1285,\"settingsPID\":896,\"staleNodes\":0,\"started\":1789435633.069114}",
+  "timed_out": false
+}
