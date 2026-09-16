@@ -1,0 +1,19 @@
+{
+  "executable": "/opt/homebrew/bin/tart",
+  "argv": [
+    "get",
+    "testanyware-golden-macos-tahoe",
+    "--format",
+    "json"
+  ],
+  "environment": {
+    "TART_HOME": "/Users/antony/.tart"
+  },
+  "startedAtMs": 1789534053521,
+  "endedAtMs": 1789534053545,
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "{\n  \"Running\" : false,\n  \"Size\" : \"28.570\",\n  \"CPU\" : 4,\n  \"Disk\" : 50,\n  \"State\" : \"stopped\",\n  \"DiskFormat\" : \"raw\",\n  \"Display\" : \"1024x768\",\n  \"Memory\" : 8192,\n  \"OS\" : \"darwin\"\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,18 @@
+{
+  "observationCompleted": true,
+  "commandCount": 16,
+  "mountRoot": "/private/var/folders/z1/nw_wk3gj3hqchs4_73xrf2dw0000gn/T/boot-policy-k260-LlOYU5",
+  "detached": true,
+  "bootSelectionVerified": false,
+  "guestBootVerified": false,
+  "completeEnvironment": false,
+  "nativeAdmission": false,
+  "guestSlots": 0,
+  "exclusions": [
+    "transitive tool/runtime dependencies",
+    "filesystem metadata beyond golden inventory",
+    "VM boot policy and snapshot-root state not emitted by queried commands",
+    "actual guest evidence"
+  ],
+  "completedAtMs": 1789534102251
+}

@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: command refused: /usr/sbin/bless
+    at record (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/boot-policy-observation/probe.mjs:43:3)
+    at command (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/boot-policy-observation/probe.mjs:46:37)
+    at file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/boot-policy-observation/probe.mjs:77:7
+    at withOwnedAttachment (file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/golden-inventory/check.mjs:70:33)
+    at file:///Users/antony/Development/Modaliser/docs/research/custom-permission-row-evidence/tools/boot-policy-observation/probe.mjs:60:3
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.8.2

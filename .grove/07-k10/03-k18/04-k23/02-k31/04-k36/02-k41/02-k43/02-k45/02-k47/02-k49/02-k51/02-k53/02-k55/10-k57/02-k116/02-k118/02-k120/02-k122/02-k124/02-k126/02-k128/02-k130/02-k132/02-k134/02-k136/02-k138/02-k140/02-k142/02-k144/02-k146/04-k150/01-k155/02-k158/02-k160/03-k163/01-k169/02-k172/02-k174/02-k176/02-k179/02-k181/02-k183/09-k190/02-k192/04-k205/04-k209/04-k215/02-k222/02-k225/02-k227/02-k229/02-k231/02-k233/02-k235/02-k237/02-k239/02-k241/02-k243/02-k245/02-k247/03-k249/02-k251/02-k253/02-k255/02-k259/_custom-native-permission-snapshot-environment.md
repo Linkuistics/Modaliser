@@ -1,4 +1,4 @@
-# custom-native-permission-snapshot-environment-k259
+# custom-native-permission-snapshot-environment-k259 — brief
 
 ## Goal
 Deliver both complete environment consumers, consuming the actual k252 composed
@@ -51,3 +51,31 @@ not substitute a sole snapshot or matching base/snapshot build for it. Retain
 EVERY k255/k253 condition above. Revalidate exact k252 and qualified k257 commands,
 not the historical failed k254 attempt. k223 still owns startup wiring; k193/k197
 retain every criterion and cap. No environment ancestor closes from k258.
+
+## Decisions (running log)
+
+- Adopt Tier 2 graph evidence, generation 2026-09-15T21:42:57Z. The snapshot
+  collector is indexed with matching metadata; the changed validation document
+  was read directly. Exact original k252, qualified k257 and k258 replays retain
+  their original anchors and consuming times.
+- The installed bless identifies itself as bless-331.100.3; Apple publishes that
+  exact source tag. Its plist output does not perform the snapshot-root lookup.
+  Resolve the native observation path before designing a boot-policy consumer;
+  neither a sole snapshot nor matching SystemVersion settles selection.
+- Both complete environment consumers and resource closure exceed this focused
+  session. Decompose at the boot-policy observation seam: first retain an exact
+  read-only native command observation and version-matched source explanation;
+  the successor retains every original condition, including resolving selected
+  boot policy, complete resource closure and both full consumers. The observation
+  cannot close an environment ancestor, declare native infeasibility or spend a
+  guest/setup/start/slot allowance.
+
+## Boot-policy observation handoff
+
+k260 retains actual read-only System and same-container Preboot bless output in
+docs/research/custom-permission-row-evidence/tools/boot-policy-k260/OBSERVATION.md.
+The exact installed Apple source explains why both zero blessed paths leave the
+snapshot-root getter unqueried. k261 must investigate the direct snapshot-root
+getter and VM volume/boot-policy relation; do not infer no snapshot, select the
+sole one, or substitute host identity. The full original contract above remains
+unchanged. This observation closes no environment ancestor or native criterion.
