@@ -667,6 +667,27 @@ struct ConfigDslTests {
 
     // MARK: - leader spec keyword args (modifiers, arm-when-frontmost)
 
+    @Test func f2GlobalAndF1LocalLeadersRegisterAlongsideF18AndF17() throws {
+        let engine = try loadAllModules()
+        try engine.evaluate("""
+            (modaliser:start! (configuration
+              (leaders (leader 'global F18) (leader 'local F17)
+                       (leader 'global F2) (leader 'local F1))
+              (screen 'global (key "s" "Safari" (lambda () #t)))
+              (screen 'com.apple.Safari (key "t" "Tabs" (lambda () #t)))))
+            """)
+        let kbLib = try #require(try engine.context.libraries.lookup(KeyboardLibrary.self))
+        #expect(kbLib.handlerRegistry.hotkeyHandlers[
+            HotkeyKey(keyCode: 120, modifiers: [])] != nil)
+        #expect(kbLib.handlerRegistry.hotkeyHandlers[
+            HotkeyKey(keyCode: 122, modifiers: [])] != nil)
+        #expect(kbLib.handlerRegistry.hotkeyHandlers[
+            HotkeyKey(keyCode: 79, modifiers: [])] != nil)
+        #expect(kbLib.handlerRegistry.hotkeyHandlers[
+            HotkeyKey(keyCode: 64, modifiers: [])] != nil)
+        #expect(kbLib.handlerRegistry.hotkeyHandlers.count == 4)
+    }
+
     @Test func leaderWithModifiersRegistersUnderModifierKey() throws {
         let engine = try loadAllModules()
         try engine.evaluate("""
