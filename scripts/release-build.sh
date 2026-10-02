@@ -55,7 +55,9 @@ stamp_bundle_version() {
 build_app_bundle() {
   local version="$1"
   echo "release-build: building $APP_NAME.app" >&2
-  bash "$REPO_ROOT/scripts/build-app.sh" >&2
+  # This function runs inside command substitution, where errexit is suppressed.
+  # A failed app build must stop before an old or partial bundle is packaged.
+  bash "$REPO_ROOT/scripts/build-app.sh" >&2 || die "build-app.sh failed"
   local built="$REPO_ROOT/.build/release/$APP_NAME.app"
   [[ -d "$built" ]] || die "build-app.sh did not produce $built"
   stamp_bundle_version "$built" "$version"

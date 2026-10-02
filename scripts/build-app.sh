@@ -21,7 +21,9 @@ if ! command -v npm >/dev/null 2>&1; then
 fi
 
 echo "Building ${APP_NAME}..."
-swift build -c release
+# Packaging and runtime lookup expect SwiftPM's flat resource bundle layout.
+# Swift 6.4 defaults to swiftbuild, which nests resources under Contents/Resources.
+swift build --build-system native -c release
 
 echo "Creating ${APP_NAME}.app..."
 # Wipe first: the bundle must be a pure function of the source tree. `cp -R`
