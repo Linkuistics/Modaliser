@@ -31,6 +31,21 @@ struct KeyboardLibraryTests {
 
     // MARK: - Key code constants
 
+    @Test(arguments: [
+        ("F1", 122), ("F2", 120), ("F3", 99), ("F4", 118),
+        ("F5", 96), ("F6", 97), ("F7", 98), ("F8", 100),
+        ("F9", 101), ("F10", 109), ("F11", 103), ("F12", 111),
+        ("F13", 105), ("F14", 107), ("F15", 113), ("F16", 106),
+        ("F17", 64), ("F18", 79), ("F19", 80), ("F20", 90),
+    ])
+    func functionKeysRegisterAtTheirMacOSKeycodes(name: String, keyCode: Int) throws {
+        let engine = try SchemeEngine()
+        try engine.evaluate("(register-hotkey! \(name) (lambda () #t))")
+        let kbLib = try #require(try engine.context.libraries.lookup(KeyboardLibrary.self))
+        #expect(kbLib.handlerRegistry.hotkeyHandlers[
+            HotkeyKey(keyCode: UInt16(keyCode), modifiers: [])] != nil)
+    }
+
     @Test func keyCodeConstantsExist() throws {
         let engine = try SchemeEngine()
         #expect(try engine.evaluate("F17") == .fixnum(Int64(KeyCode.f17)))

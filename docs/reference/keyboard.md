@@ -10,6 +10,19 @@
 | Delete | Step back one level |
 | Any letter/digit | Execute command or descend into group |
 
+`(modaliser keyboard)` exports `F1` through `F20` for use as leader
+keycodes. To add F2 for global activation and F1 for app-local activation
+alongside F18/F17, include all four in your configuration's existing
+`leaders` setting:
+
+```scheme
+(leaders
+  (leader 'global F18)
+  (leader 'local  F17)
+  (leader 'global F2)
+  (leader 'local  F1))
+```
+
 A command leaf's `'next` keyword declares its post-action transition — `'next 'self` re-arms the containing collection (a **Walk**) instead of exiting, so e.g. hjkl pane navigation can chain without re-pressing the leader; `'next TARGET` crosses into a different registered Walk. A leaf with no `'next` is **Terminal** and exits normally. The overlay paints a `↻` marker on any key carrying `'next`.
 
 ## Chooser
