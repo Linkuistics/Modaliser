@@ -682,11 +682,10 @@ read has the existing bounded budget; no Scheme wait covers stat or close.
 
 **State ids are namespaced `vscode-editor-target/…` and
 `vscode-terminal-target/…`**, followed by the token, which is unique across live
-rows by construction. Three namespaces were already taken —
-`vscode-project-target/`, `paneru-strip-target/` and `herdr-jump-target/`,
-enumerated out of the library tree rather than recalled, which is how the third
-was found. Enumerate them again before adding a fifth; a collision here is
-silently last-wins (decision 6).
+rows by construction. The prefixes distinguish these states from
+`vscode-project-target/` and `herdr-jump-target/`. Check existing prefixes
+before adding another. When two states have the same id, the engine
+silently keeps the last one (decision 7).
 
 **Two panels means two `parts` round-trips per come-to-rest, and that is the
 accepted shape — bounded rather than memoised.** Each provider calls `'enumerate`
@@ -704,16 +703,13 @@ come-to-rest says otherwise, or a third panel lands on this screen; the `parts`
 reply already carries both listings, so the memo can be added later without a
 protocol change.
 
-### 6. The row renderers are judgement calls, not foregone ones
+### 6. Project names and window parts use different row layouts
 
-The **Editor listing**'s content is a filename plus a long path — two columns
-with very different lengths — where the **Project listing**'s is one long name
-in the full width. That is closer to the **Strip listing**'s multi-column grid
-than to `blocks/project-list`. The **Terminal listing**'s is a short name plus a
-cwd, which is the same shape again. Decide by looking at them, and apply the
-rule k4 recorded: **share machinery, duplicate presentation** — duplicated
-machinery drifts silently, duplicated presentation drifts visibly. Whichever way
-each goes, the lowering stays shared.
+The **Project listing** gives a long project name the full width after
+the jump label and arrow. The **Editor listing** pairs a filename with
+a path. The **Terminal listing** pairs a terminal name with a working
+directory. These two panels share a renderer with a separate column
+for the path. All three use the same jump logic.
 
 If a path is shown at all, it should be shown **shortened relative to the
 window's Workspace**, since every row in a one-window listing shares that prefix
@@ -960,11 +956,9 @@ And it is **not the come-to-rest**, which is a composed screen's number and
 still owed.
 
 
-That does not reopen `'next 'self`, which is independent of all of the above.
-The ban is not about the size of one gather; it is that keyboard capture filters
-no auto-repeat, so a held key queues gathers faster than they drain. Compose the
-ops on this screen **without** `'next 'self`, exactly as the paneru reference
-composition does.
+Compose the operations on this screen **without** `'next 'self`.
+Keyboard capture passes through auto-repeat, so holding down a key
+can queue requests faster than the provider can process them.
 
 **One thing the ban does not reach, and it is worth knowing rather than
 solving: a held *leader*.** Auto-repeat on the key that opens the screen re-enters
@@ -1642,5 +1636,5 @@ side because the check does.
 - ADR-0020 — the socket transport this reuses, and why a socket is an
   integration boundary rather than a workaround.
 - ADR-0021 — no library authors a key, a label or an alphabet.
-- `docs/specs/paneru-window-management.md` — the **Strip listing**, the first
-  labelled listing, and the shape these follow.
+- [Jump lists](../reference/libraries.md#modaliser-jump-list) — how the
+  panels share a provider and detect collisions.

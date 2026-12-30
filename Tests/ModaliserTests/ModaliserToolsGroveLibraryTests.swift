@@ -48,8 +48,7 @@ struct ModaliserToolsGroveLibraryTests {
     /// An engine with the library imported and a recording runner
     /// installed.
     ///
-    /// Ordering is deliberate, exactly as in the paneru suite: the
-    /// import comes first so `(modaliser terminal)` derives
+    /// Import first so `(modaliser terminal)` derives
     /// `modaliser-tool-path` with **no** runner installed and degrades
     /// to the ADR-0017 floor. Installing the runner first would feed
     /// the login-shell derivation this canned value and bake it into

@@ -94,10 +94,7 @@
           ;; interpolated into a shell word below.
           (only (modaliser dialogs) sq-escape)
           (only (modaliser shell) run-shell)
-          ;; Narrowly, for the PATH preamble. Every CLI-driven module in
-          ;; the tree reaches into the terminal façade for this one
-          ;; string; relocating it to a neutral home is a separate
-          ;; concern (see `(modaliser wms paneru)`, which says the same).
+          ;; Use the same PATH preamble as the terminal backends.
           (only (modaliser terminal) tool-path-prefix))
   (begin
 

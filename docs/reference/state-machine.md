@@ -520,11 +520,12 @@ So a key bound statically on a state shadows the same key coming from
 that state's provider — silently, since a shadowed provided edge is not
 an error. Any surface that mints labels per Visit therefore needs a
 **plane rule**: a disjoint split between the keys the provider may hand
-out and the keys the screen binds. Both shipped jump surfaces put labels
-on lowercase and the named surface on capitals — see
-[herdr-jump-navigation](../specs/herdr-jump-navigation.md) ("Plane rule")
-and [libraries.md](libraries.md#the-plane-rule) for paneru's. Overlap is
-the trap; which disjoint split you pick is free.
+out and the keys the screen binds. The
+[herdr screen](../specs/herdr-jump-navigation.md) reserves lowercase
+letters for jump labels, with exceptions for commands such as Copy mode.
+The VSCode example uses
+[`jump-list-compose-providers`](libraries.md#modaliser-jump-list)
+to detect collisions between panels and with static bindings.
 
 ## Lowering and the façade
 

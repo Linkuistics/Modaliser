@@ -76,11 +76,8 @@ final class WindowLibrary: NativeLibrary {
         let windowId = SchemeAlistLookup.lookupFixnum(choice, key: "windowId") ?? 0
         let title = SchemeAlistLookup.lookupString(choice, key: "text") ?? ""
 
-        if windowId == 0 {
-            WindowManipulator.activateApp(ownerPID: pid_t(pid))
-        } else {
-            WindowManipulator.focusWindow(
-                ownerPID: pid_t(pid), windowId: CGWindowID(windowId), title: title)
+        context.withFocusCommands {
+            $0.window(pid: pid_t(pid), id: CGWindowID(windowId), title: title)
         }
         return .void
     }

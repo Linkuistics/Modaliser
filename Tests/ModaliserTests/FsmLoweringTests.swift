@@ -471,9 +471,8 @@ struct FsmLoweringTests {
         try engine.evaluate("(modal-exit)")
     }
 
-    // The motivating shape (docs/specs/paneru-window-management.md decision
-    // 4): a two-key jump label needs a narrowing PREFIX state, whose id and
-    // 'up edge are both derived from the owner id the provider is handed.
+    // A two-key jump label needs a narrowing prefix state. The provider
+    // derives both its id and its 'up edge from the supplied owner id.
     // Nothing else in the graph can supply them. Mirrors herdr.sld's
     // jump-prefix-state, including its own 'provider re-minting the terminal
     // targets — landing on a provided RESTING state begins a new Visit,

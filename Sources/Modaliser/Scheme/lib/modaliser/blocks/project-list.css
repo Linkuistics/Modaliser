@@ -17,10 +17,8 @@
  * the same left edge — and so does an unlabelled tail row, which emits an
  * empty keycap rather than collapsing its column.
  *
- * The name takes 1fr with no fourth column competing for it, which is the
- * point of this block existing beside blocks/paneru-strip: a worktree
- * folder name runs long (past forty characters is ordinary here), so it
- * gets the whole remaining width and ellipsizes only at the panel edge. */
+ * Long worktree names get the full remaining width and ellipsize
+ * only at the panel edge. */
 .block-project-list .pl-row {
   display: grid;
   grid-template-columns: 3ch auto 1fr;

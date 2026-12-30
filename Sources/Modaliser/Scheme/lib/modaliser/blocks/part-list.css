@@ -1,9 +1,5 @@
-/* part-list.css — a window part listing (vscode-part-panels-k7). Mirrors
-   blocks/paneru-strip.css's row grid, which decision 6 of
-   docs/specs/vscode-window-parts.md predicted it would: both of this
-   block's callers draw a short name with a longer path trailing it, which
-   is the four-column shape rather than blocks/project-list's full-width
-   one.
+/* part-list.css — Terminal and editor rows each show a jump label,
+   arrow, short name and longer path.
 
    The .current row marks the part VSCode itself calls active. Display-only
    — no selection cursor. */
@@ -57,9 +53,7 @@
   margin-left: 8px;
 }
 
-/* The active part: bolder name and a leading marker on the key, matching
- * blocks/paneru-strip.css's and blocks/herdr-list.css's .current
- * treatment. */
+/* Mark the active part with a bold name and a dot after the key. */
 .block-part-list .pt-row.current .entry-label { font-weight: 700; }
 .block-part-list .pt-row.current .entry-key::after {
   content: " ●";

@@ -124,22 +124,12 @@ struct ModaliserJsonLibraryTests {
                 == .makeString(#"{"k":"\#(expected)"}"#))
     }
 
-    /// Truncated input **raises** — it does not spin. `peek` answers `#\x0`
-    /// past the end of the string rather than an end sentinel, and
-    /// `parse-string`'s scan advances on any character that is not `"` or
-    /// `\`, so an unterminated literal used to loop forever consing NULs.
-    ///
-    /// The distinction is the whole point. Every caller wraps `json-parse` in
-    /// a `guard` and degrades to no data on a raise; none of them can catch a
-    /// hang. `(modaliser wms paneru)`'s strip parse runs at come-to-rest — on
-    /// the main thread, between one keypress and the next — so a truncated
-    /// payload there would wedge the modal rather than show an empty listing.
-    ///
-    /// The cases are ordered by *where* the input stops: mid-key, mid-value,
-    /// and immediately after the opening quote. All three enter the same scan.
+    /// A caller can catch a parse error with `guard`. A scan that never
+    /// terminates would block input on the dispatch path. Exercise a
+    /// partial key, a partial value, an opening quote and an array element.
     @Test(arguments: [
-        #"{\"virtual_workspaces\":[{\"act"#,
-        #"{\"app_name\":\"iTerm"#,
+        #"{\"items\":[{\"na"#,
+        #"{\"name\":\"sample"#,
         #"{\"k\":\""#,
         #"[\"unterminated"#,
     ])
@@ -170,7 +160,7 @@ struct ModaliserJsonLibraryTests {
     /// `parse-number` are pinned as guardable.
     @Test(arguments: [
         "",
-        "paneru: command not found",
+        "program: command not found",
         "<html>",
         "1.2.3",
     ])

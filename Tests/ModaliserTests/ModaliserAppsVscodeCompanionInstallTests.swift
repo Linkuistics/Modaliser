@@ -43,10 +43,8 @@ struct ModaliserAppsVscodeCompanionInstallTests {
     }
 
     /// An engine with the library imported and a recording shell runner
-    /// installed. Import first, runner second — the paneru/grove
-    /// ordering: `(modaliser terminal)` derives its tool path from a
-    /// login-shell spawn at import time, and installing the runner first
-    /// would feed that derivation this canned value.
+    /// installed. Import first so `(modaliser terminal)` derives its tool
+    /// path before the runner can supply the canned answer.
     private func engine(answer: String = "no\n") throws -> SchemeEngine {
         let engine = try SchemeEngine()
         try engine.evaluate("""

@@ -377,20 +377,16 @@ Not decoration: the two share one key space and a static edge is matched
 first, so an overlapping label is silently unreachable rather than an error.
 Every jump surface needs one; which split is free.
 
-Both shipped surfaces put labels on lowercase and the named surface on
-capitals. **herdr's** is the top level's discipline: lowercase letters belong
-to the jump space (plus `b` Jump-to-Blocked — itself a jump); every named
-operation or drill moves to a capital (`P` Panes, `T` Tabs, `S` Spaces,
+On the **herdr** screen, lowercase letters at the top level belong
+to the jump space (including `b` Jump-to-Blocked). Capitals open drills
+or run named operations (`P` Panes, `T` Tabs, `S` Spaces,
 `W` Worktrees, `A` Agents, `Q` Quit). Digits stay list-row selectors inside
 drills, out of the jump space. One deliberate exception: the `c` **Copy mode
 (herdr)** / `C` **Scrollback (herdr)** pair — a lowercase key that is not a jump
 label and a capital that is not a drill — kept as a case pair because the two
 ops are each other's nearest neighbour and are reached for together. `c` is
 consequently excluded from the jump label pools; a capital needs no such
-exclusion (the pools are lowercase-only). **Paneru's** is wholly the user's,
-since the library authors neither plane (ADR-0021): the **Strip listing**'s
-labels come from the config's alphabets and the **Paneru ops** from its keys,
-and nothing checks that they are disjoint.
+exclusion (the pools are lowercase-only).
 
 **Mini-chip** — the compact chip variant painted over a herdr sidebar entry
 (at the end of the entry's row) or a tab title (just above it); sibling of
@@ -648,6 +644,14 @@ already used by the window-layout ops (`focusedWindowAndFrame`). The
 (`ownerPid`, `windowId`, frame) to Scheme. _Avoid_ conflating with **Focused
 pane** — a split *inside* a terminal window, a different granularity.
 
+**Window or application focus command** — an explicit request through
+Modaliser to bring a particular window or app to the front, even if the
+**Focused window** stays the same. The **Chooser** returning to the
+previous app when it closes is an incidental focus change.
+
+“Does selecting Mail twice count as two focus commands?” “Yes, even if
+the same Mail window stayed in front.”
+
 **Window chip** — the digit-label overlay painted over an on-screen
 *window* (not a terminal pane) so the user can focus that window by
 typing its digit. Same overlay machinery as the pane **Chip** above
@@ -675,10 +679,10 @@ that focuses that window. Top-level: it replaced a chooser row, because with one
 window per worktree the list is short and stable, so a label beats fuzzy-matching
 a forty-character folder name. Display-only, and it renders the assignment its
 **Edge provider** already took rather than querying, so rows and live labels
-cannot disagree — the same contract the **Strip listing** has, and the two share
-the lowering that mints their edges (`jump-list.sld`) while keeping separate
-renderers. _Avoid_ calling it a window list: it lists projects, and that a
-project is reached by focusing its window is mechanism, not meaning. Source:
+cannot disagree. It shares the jump logic in `jump-list.sld` with the
+**Editor listing** and **Terminal listing**.
+_Avoid_ calling it a window list. Users select a project and Modaliser
+focuses its window. Source:
 `apps/vscode.sld` (`project-provider`, `project-listing`),
 `blocks/project-list.sld`.
 
@@ -701,10 +705,9 @@ overlay rows on the F17 VSCode screen, in tab-strip order, each carrying a
 **Jump label** that activates that tab. The sibling of the **Project listing**
 one level in: that one lists windows, this one lists what is open inside one.
 Display-only, and it renders the assignment its **Edge provider** already took,
-so rows and live labels cannot disagree — the same contract the **Project
-listing** and the **Strip listing** hold, and all three share the lowering
-(`jump-list.sld`). Every input kind is actionable, including editor-grid terminals;
-selection checks the saved strip position and name within the originating group.
+so rows and live labels cannot disagree. Every input kind is actionable,
+including editor-grid terminals. Selection checks the saved strip position
+and name within the originating group.
 _Avoid_ ordering it by anything but strip order: unlike the
 **Project listing**, whose enumeration returns stacking order and therefore had
 to be sorted to be learnable, the tab strip's order is the order the user sees.
@@ -1110,67 +1113,6 @@ the Electron-only, intermittent, per-app symptom. Resolving the frontmost app
 via `NSWorkspace.frontmostApplication` (a window-server API, a11y-independent)
 + the app element's `kAXFocusedWindow` works regardless of a11y state.
 Source: `WindowManipulator.focusedWindowAndFrame`.
-
-## Paneru-window-management domain
-
-**Paneru** — the external sliding/tiling window manager Modaliser drives
-(`karinushka/paneru`): windows live on an infinite horizontal **strip**, and
-opening a window never resizes its neighbours. A daemon owns the strip; the
-`paneru` binary talks to it over a Unix socket. Modaliser is a *client* of it,
-never a reimplementation. _Avoid_: calling it a "tiling layout" — it does not
-tile a bounded screen, which is exactly why its ops do not map onto the
-**Window-layout op** vocabulary.
-
-**Column** — one horizontal slot on the strip, holding one window or a
-**stack** of them. Columns are numbered 1-based from the left and are the only
-thing `window focus <n>` can target. No paneru query payload reports a
-window's column, so a column number is never derivable from a window — the
-gap that rules out position-arithmetic targeting.
-
-**Paneru op** — a 0-arg thunk wrapping one `paneru send-cmd …` invocation
-(`window focus east`, `window swap west`, `window grow`, `window center`, …).
-A **facility**, not a decision (ADR-0021): its correctness is fixed by
-paneru's own CLI. Which ops reach which keys is the user's `config.scm`.
-Fire-and-forget: the daemon acknowledges nothing and silently discards an
-unrecognised command, so a wrong wire form fails invisibly. _Avoid_: the
-underscored spelling (`window_focus_east`) — that is the *TOML binding name*
-in `paneru.toml`, not the send-cmd wire form, which is space-separated.
-
-**Paneru-installed composition** — the load-time branch that decides whether
-the user's window screen is composed from **Paneru ops** or from
-**Window-layout ops**. It tests *installation* (`command -v paneru`,
-ADR-0017), never daemon liveness, so it cannot race Modaliser's launch against
-paneru's. A daemon that is down degrades to the established empty-output path
-(ADR-0023) rather than flipping what a key does. _Avoid_: "is paneru running?"
-— liveness is precisely what this must not ask.
-
-**Strip listing** — the window rows the paneru screen shows, sourced from
-`paneru query state --json` (strip order, titles, app names, `window_id`) and
-joined on `windowId` against Modaliser's own window enumeration to recover the
-`ownerPid` that `focus-window` requires. Paneru contributes the *ordering and
-membership*; Modaliser contributes the *focusing*. Deliberately renders as
-overlay rows with jump labels and paints no **Chip**. It renders the **Strip
-snapshot** rather than querying — the rows and the live jump labels are the
-same data, so they cannot disagree.
-
-**Strip target** — one row of the **Strip listing**, in strip order: the
-paneru window's id, app name, title, focused and floating flags, plus the
-`ownerPid` the id join recovered — or `#f` when the join found no match.
-An unmatched target still occupies its place and still consumes a jump label
-(so a transient join miss costs one dead key rather than renumbering every
-label below it), but it gets no dispatch edge.
-
-The **Plane rule** (Jump-navigation domain) applies to this screen and is
-entirely the user's to keep here: the library authors neither the labels nor
-the op keys, so nothing can check that the two planes stay disjoint.
-
-**Strip snapshot** — the per-**Visit** gather → join → label-assign result:
-the **Strip targets** paired with their assigned labels. Taken by the strip
-**Edge provider** at come-to-rest and read by the **Strip listing** at render.
-The provider always runs first, so a label pressed faster than the overlay
-appears still dispatches. _Avoid_: re-querying paneru inside the block —
-that reintroduces the two-sources-can-disagree bug the snapshot exists to
-prevent.
 
 ## Press-diagnostics domain
 

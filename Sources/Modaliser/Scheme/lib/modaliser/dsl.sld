@@ -950,10 +950,8 @@
 ;; — see `group`'s docstring) ride straight through to `group`, same as
 ;; on-enter/on-leave, and so does 'provider (an FSM edge provider — see
 ;; `group`'s docstring again), landing on the group's own 'provider slot
-;; exactly as `screen` threads one onto a tree root. A sub-drill whose
-;; content is per-Visit dynamic — paneru's Strip listing is the first —
-;; declares it here rather than dropping to the bare `group` form
-;; (provider-state-id-k9; before it, `open` dropped the slot).
+;; exactly as `screen` threads one onto a tree root. This lets a sub-drill
+;; supply its own edges on each Visit.
 (define (open key label . args)
   (let loop ((rest args)
              (on-enter #f) (on-leave #f) (exit-unk #f) (provider #f)

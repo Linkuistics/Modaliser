@@ -846,13 +846,6 @@
     ;; above: the scope symbol is MACHINERY, not preference — `wiring`'s
     ;; context entry names the same 'herdr tree, so a screen authored under
     ;; another scope is a load-time closure error (ADR-0021).
-    ;;
-    ;; A provider is now handed its owner's id (provider-state-id-k9), which
-    ;; makes this constant redundant in principle — herdr could read the
-    ;; scope instead of asserting it. It is left as-is deliberately: it is
-    ;; correct today, and `wiring`'s context entry pins the same 'herdr tree
-    ;; either way, so the swap buys nothing this workstream needs
-    ;; (docs/specs/paneru-window-management.md "Out of scope").
     (define herdr-jump-scope "herdr")
 
     ;; The plane rule (plane-rule-capitals-k23) frees every lowercase

@@ -24,38 +24,13 @@
 ;;                 blocks answering to `part-list` are ambiguous.
 ;;                 Default: none, so the block answers to its 'type.
 ;;
-;; **This block never queries.** Its render hook reads a cell; the gather
-;; and the label assignment both happened in the Edge provider at
-;; come-to-rest, before any render — the same inversion blocks/paneru-strip
-;; and blocks/project-list describe, and for the same reason: the rows
-;; drawn must be the exact assignment the keypress dispatches through.
+;; Like blocks/project-list, this block renders the Edge provider's
+;; snapshot. The provider handles dispatch and assigns the labels before
+;; the overlay appears.
 ;;
-;; Display-only, mirroring its two peers: it dispatches nothing and mutates
-;; nothing. The jump labels reach the keyboard as provider edges, not as a
-;; block key-range — so a label rendered here is a picture of an edge that
-;; already exists.
-;;
-;; ─── Why ONE block for two panels ───────────────────────────────────
-;;
-;; k4 recorded the rule this follows: **share machinery, duplicate
-;; presentation** — duplicated machinery drifts silently, duplicated
-;; presentation drifts visibly. That rule bought blocks/project-list its
-;; own existence beside blocks/paneru-strip, because a Project row is one
-;; long name in the full width and a Strip row is four competing columns.
-;;
-;; It buys the opposite here, and for the same reason read the other way: a
-;; **Terminal listing** row is a short name plus a cwd, and an **Editor
-;; listing** row is a filename plus a workspace-relative path. That is not
-;; two presentations, it is one presentation with two callers — so writing
-;; it twice would be duplicating presentation that is not different, which
-;; the rule never asked for. What each panel supplies is the CONTENT of
-;; `text` and `detail`; the grid is the same grid.
-;;
-;; It is closer to blocks/paneru-strip's four-column shape than to
-;; blocks/project-list's full-width one, which decision 6 predicted, and it
-;; is a separate block rather than a parameterisation of paneru's because
-;; paneru's spec, DOM class names and shipped CSS are its own and renaming
-;; them for a caller that renders different content is churn.
+;; The Terminal and Editor listings share a grid. Both supply `text` and
+;; `detail`, either a terminal name and working directory or a filename
+;; and path. The Project listing gives the name the full remaining width.
 ;;
 ;; ─── Two kinds of row that render and do not dispatch ───────────────
 ;;
@@ -64,15 +39,8 @@
 ;; exhaustion. The listing is a picture of what is open, and a part that
 ;; outran the alphabet is still open.
 ;;
-;; An INERT entry — 'inert true — is the case this block has that its peers
-;; do not, and it is normal use rather than a race: a tab of a kind with no
-;; specified activation is listed with no token at all (spec decision 1), so
-;; it has a label and nothing behind it. It renders with its label and
-;; without an arrow, exactly as an unlabelled row does, because an arrow
-;; pointing out of a keycap that does nothing is the one thing worse than
-;; no arrow. Listing it and refusing to act is honest; omitting it would
-;; make the panel disagree with the tab strip the user is looking at, and
-;; would renumber every label below it.
+;; An INERT entry ('inert true) keeps its label but has no arrow or
+;; action. Keeping it in place preserves the labels of the rows below it.
 
 (define-library (modaliser blocks part-list)
   (export make-part-list-block

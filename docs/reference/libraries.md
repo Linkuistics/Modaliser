@@ -20,7 +20,6 @@ apart, the recommended import style is **prefix-style**:
         (prefix (modaliser apps vscode)     code:)
         (prefix (modaliser muxes herdr)     herdr:)
         (prefix (modaliser muxes zellij)    zellij:)
-        (prefix (modaliser wms paneru)      paneru:)
         (prefix (modaliser tools grove)     grove:)
         (prefix (modaliser window-actions)  window:)
         (prefix (modaliser launchers)       launcher:)
@@ -327,8 +326,8 @@ window-actions)` internally; user configs typically import for
 
 | Export | Signature | Description |
 |---|---|---|
-| `list-windows` | `(list-windows)` | List visible windows as alists with `title`, `app`, `id`, etc. |
-| `focus-window` | `(focus-window window)` | Bring the window to the front and focus it. |
+| `list-windows` | `(list-windows)` | List windows as alists with `text`, `subText`, `ownerPid` and `windowId`. |
+| `focus-window` | `(focus-window window)` | Bring the window forward and [highlight the pointer](#pointer-feedback-on-focus). |
 | `move-window` | `(move-window x y w h)` | Reposition the focused window to the given screen fraction. |
 | `center-window` | `(center-window)` | Centre the focused window. |
 | `restore-window` | `(restore-window)` | Restore the focused window's previous frame. |
@@ -338,6 +337,31 @@ window-actions)` internally; user configs typically import for
 
 (Native library — exact surface is implemented in Swift. See the source
 under `Sources/Modaliser/` for the canonical list.)
+
+#### Pointer feedback on focus
+
+When you select a window, Modaliser leaves the pointer where it is if
+it’s inside the window. Otherwise it moves the pointer to the window’s
+centre, even on another display. The [default ring](#modaliser-cursor)
+flashes once at the final position. Its small nudge reveals a hidden
+pointer and returns it to the same spot without clicking.
+
+This works with the numbered window list, window chooser, VSCode project
+listing and custom calls to `focus-window`. Selecting the same window
+again repeats the check. A nonzero `windowId` requires that exact window
+to have focus. If the ID is zero or absent, Modaliser uses the focused
+window of the app identified by `ownerPid`.
+
+The same rule applies to `(launch-app name-or-bundle-id)` and
+`(activate-app choice)` from `(modaliser app)` when the app is already
+running. The chooser uses the choice’s `bundleId` and falls back to its
+`path`. Starting an app skips the wait, movement, nudge and ring entirely.
+
+Modaliser checks for focus and current window bounds for up to 500 ms
+while you keep typing. If it can’t confirm both in time, it flashes the
+ring in place once and stops. A newer window or app command cancels any
+pending feedback, even when it starts an app. Closing a chooser, clicking
+or using ⌘Tab alone gives no feedback.
 
 ---
 
@@ -369,187 +393,6 @@ corner is `'corner` (default `'top-right`).
 | `display-list-block` | `(display-list-block 'chips? #t ['labels '(…)] ['corner 'top-right])` | Display-chip block carrying its move/focus dispatch keys. |
 | `move-focused-window-to-display` | `(move-focused-window-to-display id)` | Proportional move of the focused window to display `id`. |
 | `remap-frame` | `(remap-frame win src tgt)` | Pure: `(newX newY newW newH)` for the proportional remap (exported for tests). |
-
----
-
-### `(modaliser wms paneru)`
-
-Keyboard control of [paneru](https://github.com/karinushka/paneru), an
-**external** sliding window manager: windows live on an infinite
-horizontal strip and opening one never resizes its neighbours. A daemon
-owns the strip; the `paneru` binary talks to it over a Unix socket, and
-Modaliser is a *client* of it. paneru ships no keyboard layer of its own
-(its `paneru.toml` `[bindings]` section is empty), so this library is
-how it gets one.
-
-`wms/` is a category peer to `apps/`, `muxes/` and `tools/`. Unlike a
-mux, paneru sits behind **no façade**: no backend record, no `wiring`,
-no Terminal-context-map entry — it owns the desktop rather than living
-inside a pane, so there is nothing for a façade to dispatch to.
-
-Its ops do **not** map onto `(modaliser window-actions)`'s geometry ops
-and are not a backend for them: absolute rects on a bounded screen and
-relative motion along an unbounded strip are different vocabularies.
-When paneru drives the desktop you compose the window screen from
-*these* ops instead — see **the composition** below.
-
-**Imports:**
-
-```scheme
-(import (prefix (modaliser wms paneru) paneru:))
-```
-
-**Exports:**
-
-| Export | Signature | Description |
-|---|---|---|
-| `focus-west` / `focus-east` | `(focus-west)` | Move focus one column along the strip. |
-| `swap-west` / `swap-east` | `(swap-west)` | Move the focused window one column along the strip. |
-| `grow` / `shrink` | `(grow)` | Next / previous entry in paneru's own `preset_column_widths`. |
-| `center` | `(center)` | Scroll the strip to centre the focused window. |
-| `installed?` | `(installed?)` → boolean | `command -v paneru` on the derived tool path (ADR-0017). The composition predicate. |
-| `strip-provider` | `(strip-provider [keyword value]...)` → 1-arg proc | The **Edge provider** for a state's `'provider` slot; mints this Visit's jump labels. |
-| `strip-listing` | `(strip-listing)` → block spec | The **Strip listing** block, drawing the provider's snapshot. |
-| `parse-strip-windows` | `(parse-strip-windows text)` → rows | Pure. Query payload → the active workspace's rows, in strip order (exported for tests). |
-| `join-strip-targets` | `(join-strip-targets rows enumeration)` → targets | Pure. Recovers each row's `ownerPid` by id join (exported for tests). |
-| `strip-focus-choice` | `(strip-focus-choice target)` → alist | Pure. One target → the choice alist `focus-window` reads (exported for tests). |
-| `strip-provider-result` | `(strip-provider-result assigned owner-id panel-label)` → alist | Pure. A label assignment → `'edges` + `'states` (exported for tests). Since the VSCode project panel wanted the same shape over a different row source, the lowering itself lives in [`(modaliser jump-list)`](#modaliser-jump-list) and this composes it, injecting the three things that are paneru's: how a target is named, what pressing it does, and what the narrowed listing draws. The signature is unchanged. |
-
-**Seven ops, not twenty.** The rest of paneru's surface — `resize`,
-`fullwidth`, `stack`/`unstack`, `equalize`, `balance`, `manage`, the
-workspace verbs, the display verbs, `focus first`/`last`/`<n>` — is
-deliberately absent. Each further op is one line here when someone wants
-it, rather than speculative surface. Every op is fire-and-forget: the
-daemon acknowledges nothing and **silently discards** an unrecognised
-command, so a wrong wire form fails invisibly (which is why each op's
-exact command string is pinned by a test).
-
-#### The Strip listing
-
-The paneru screen carries the active virtual workspace's windows as
-overlay rows, in strip order, each reachable by a **jump label**. Rows
-come from paneru; focusing comes from Modaliser, joined on window id —
-paneru knows the strip's membership and order, Modaliser holds the
-`ownerPid` that `focus-window` needs, and neither has the other's half
-(**ADR-0024**; `window focus <n>` is *not* used, because a column number
-is not derivable from a listed window and stacked columns make position
-arithmetic silently wrong).
-
-Dispatch is **provider-minted**, not a static key range: `strip-provider`
-runs at come-to-rest — before any render — and returns exactly the edges
-this Visit's strip earns. A one-key label edges straight to its window; a
-two-key label narrows into a prefix state whose second keys finish the
-jump and whose backspace un-narrows. The block draws the *same* snapshot
-the provider took, so the rows and the live labels cannot disagree, and a
-label pressed faster than the overlay appears still dispatches.
-
-**`strip-provider` options:**
-
-| Keyword | Default | Description |
-|---|---|---|
-| `'single-alphabet` | `'()` | Ordered one-char strings: the one-key labels. |
-| `'leader-alphabet` | `'()` | First key of a two-key label, once the singles run out. |
-| `'second-alphabet` | `'()` | Second key of a two-key label. |
-| `'panel-label` | `""` | Panel label for the **narrowed** listing a leader drills into. |
-| `'enumerate` | `list-current-space-windows` | 0-arg thunk supplying the window enumeration the id join reads. A test seam; leave it alone otherwise. |
-
-`'enumerate` is **not** a performance knob. Swapping in the wider,
-cached, staler `list-windows` was measured at 13 ms against the default's
-14 — inside the noise, same tail. It is a lever on the join's *hit rate*,
-should that ever prove a problem in practice, and nothing else.
-
-All three alphabets come from **you**. Jump labels are keys and no
-library file may author a key (ADR-0021), so none is defaulted — an
-omitted alphabet yields fewer labels, never a library-chosen letter.
-Escalation is automatic and minimal ([`(modaliser
-jump-labels)`](#modaliser-jump-labels)): a strip no longer than
-`'single-alphabet` never touches the leaders, and past that only the
-minimum number of leaders is promoted. Past *both* pools the tail renders
-with a blank key and no dispatch, the existing list-block convention.
-
-#### The plane rule
-
-**Provider edges and static edges share one key space, and static edges
-match first.** So any key you bind to an op is silently unreachable as a
-jump label — no error, no warning, just a label drawn on a row that does
-nothing. The library authors neither side, so it cannot enforce this: the
-split is yours to keep. `examples/paneru.scm` splits the way herdr's jump
-space does — **labels on lowercase, ops on capitals**. Any disjoint split
-works; overlap is the trap.
-
-#### The composition
-
-One `if` at config load (ADR-0018), choosing between two `open` bodies —
-`open` is a procedure, so a whole drill-down is a value you can name and
-splice:
-
-```scheme
-(define windows-screen
-  (if (paneru:installed?)
-      (open "w" "Windows"
-        'provider (paneru:strip-provider
-                    'single-alphabet '("h" "j" "k" "l" "n" "m" "u" "i" "o" "p")
-                    'leader-alphabet '("a" "s" "d" "f")
-                    'second-alphabet '("h" "j" "k" "l" "n" "m" "u" "i" "o" "p")
-                    'panel-label     "Jump")
-        (panel "Move"
-          (key "H" "Focus West" paneru:focus-west)
-          (key "L" "Focus East" paneru:focus-east)
-          (key "S" "Swap West"  paneru:swap-west)
-          (key "D" "Swap East"  paneru:swap-east))
-        (panel "Size"
-          (key "G" "Grow"   paneru:grow)
-          (key "R" "Shrink" paneru:shrink)
-          (key "C" "Center" paneru:center))
-        (panel "Strip"
-          (paneru:strip-listing)))
-
-      (open "w" "Windows"
-        (panel #f (window:default-layout-block))
-        (panel "Windows" (window:list-block 'chips? #t)))))
-```
-
-The predicate tests **installation, not liveness**. A liveness test would
-make the meaning of `"w"` depend on whether Modaliser or the paneru
-daemon won the startup race; installation cannot race. A daemon that is
-down degrades quietly instead — the query answers nothing, the listing is
-empty, no label dispatches — which is the established empty-output path
-(ADR-0017, ADR-0023). Under `swift test` no shell runner is installed, so
-the predicate is false and the paneru screen never composes at all.
-
-`examples/paneru.scm` is the complete, working version of the above —
-never loaded, mirrored into
-`~/.config/modaliser/sys/scheme/examples/` for you to copy from.
-
-#### What `'next 'self` costs here
-
-The provider runs on the **dispatch path**: every come-to-rest re-runs
-it, a cyclic `'next 'self` re-arm included. So binding the relative-motion
-ops with `'next 'self` — which re-arms the screen in place, the natural
-shape for a run of moves — makes each press pay the whole pipeline
-synchronously, before the next key is handled. Measured on an
-eleven-window strip in a **release** build:
-
-| Stage | Median |
-|---|---|
-| `paneru query state --json` | 14 ms |
-| Window enumeration (AX sweep) | 13 ms |
-| `parse-strip-windows` | 5 ms |
-| `join-strip-targets` | 2 ms |
-| **Come-to-rest total** | **≈34 ms** |
-
-Per *deliberate* press that is a bargain: re-entering the screen runs the
-same provider, so `'next 'self` pays the same ≈34 ms and saves two
-keystrokes. What keeps it out of the reference composition is the
-**tail** — the AX sweep ranges 8–29 ms warm and past 200 ms cold, and
-Modaliser does not filter auto-repeat, so *holding* Focus West queues
-work faster than it drains and the strip keeps sliding after release.
-Add `'next 'self` if you press deliberately; leave it off if you hold
-keys down. Full table, method and ruling:
-[paneru-window-management spec](../specs/paneru-window-management.md)
-decision 4. (Re-running the measurement requires `-c release` — a debug
-build inflates the interpreted stages 2–5× and misattributes the cost to
-the JSON read.)
 
 ---
 
@@ -1305,41 +1148,13 @@ Block constructor behind `(display:display-list-block …)` from
 Paints one round display chip per display into the `'displays` hint group and
 renders one overlay row per display.
 
-### `(modaliser blocks paneru-strip)`
-
-Renderer for the **Strip listing**. Reach for
-[`(paneru:strip-listing)`](#modaliser-wms-paneru) rather than this
-directly — that wrapper closes the block over the strip Edge provider's
-snapshot, which is the whole point of it.
-
-Display-only, mirroring `(modaliser blocks herdr-jump-legend)`: it
-dispatches nothing, because the jump labels reach the keyboard as
-provider edges. **It never queries** — its render hook reads a cell the
-provider already filled, which inverts `window-list`'s contract (whose
-`on-render-fn` *is* its data source) and is the main reason this is a
-separate block rather than a parameterised `window-list`. It paints no
-chips: paneru scrolls the strip under animation, so a chip's rect is
-stale the moment it is drawn.
-
 ### `(modaliser blocks project-list)`
 
-Renderer for the **Project listing**. Reach for
-[`(code:project-listing)`](#modaliser-apps-vscode) rather than this
-directly — that wrapper closes the block over the project Edge
-provider's snapshot, which is the whole point of it.
-
-Display-only and never-querying, on the same terms as `paneru-strip`.
-One row per project: jump label, arrow, name — three columns, with the
-name taking the full remaining width.
-
-**Why this is not `paneru-strip`.** The two share the *subtle* half —
-grouping, prefix states, re-minting — and share it properly, in
-[`(modaliser jump-list)`](#modaliser-jump-list). What is duplicated is
-presentation, and the asymmetry is deliberate: duplicated machinery
-drifts silently, duplicated presentation drifts visibly. The content
-differs too — a Strip row is an app name plus a window title in four
-columns, a Project row is one long name (worktree folders run past forty
-characters) that wants the whole width and an ellipsis.
+Use [`(code:project-listing)`](#modaliser-apps-vscode) to display the
+project provider's snapshot. Each row shows a jump label, an arrow and
+a project name. Long worktree names get the full remaining width and
+end in an ellipsis when they exceed it. The provider handles dispatch
+through [`(modaliser jump-list)`](#modaliser-jump-list).
 
 | Export | Signature | Description |
 |---|---|---|
@@ -1354,40 +1169,22 @@ the **Editor listing** both. Reach for
 rather than this directly; those wrappers close the block over each Edge
 provider's own snapshot.
 
-Display-only and never-querying, on the same terms as its two peers.
-Four columns: jump label, arrow, name, and a dimmed trailing detail —
-closer to `paneru-strip`'s grid than to `project-list`'s full width.
-
-**Why ONE block for two panels.** k4's rule is *share machinery,
-duplicate presentation*, and it cuts both ways. It bought `project-list`
-its own existence beside `paneru-strip` because the content really
-differed. Here it does not: a Terminal row is a short name plus a cwd
-and an Editor row is a filename plus a workspace-relative path — one
-presentation with two callers, so writing it twice would duplicate
-presentation that is not different. Each caller supplies the *content*
-of `text` and `detail`; the grid is the same grid.
+Both panels use the same four columns. The jump label and arrow precede
+a name and a dimmed detail. A terminal supplies its name and working
+directory. An editor supplies its filename and path.
 
 **Two panels on one screen means two explicit `'id`s.** A panel's block
 reference resolves through `block-ref-id` — the block's `'id` when it
 has one, its `'type` otherwise — so two blocks both answering to
 `part-list` are ambiguous and `resolve-display` raises.
 
-**A row that renders and does not dispatch** is normal here, unlike in
-either peer: a tab of a kind with no specified activation arrives with
-no token at all, so it has a label and nothing behind it. It renders
-dimmed and without an arrow. Listing it is honest — omitting it would
-make the panel disagree with the tab strip the user is looking at, and
-would renumber every label below it.
+**Inert rows** keep their labels but render dimmed and without an arrow.
+Keeping the row in place preserves the labels of the rows below it.
 
 | Export | Signature | Description |
 |---|---|---|
 | `make-part-list-block` | `(make-part-list-block ['assigned-fn THUNK] ['id SYMBOL])` | Block spec of `'type 'part-list`. Each target may carry `'text`, `'detail`, `'current`, `'dirty` and `'inert`. `'id` is emitted only when given, because `block-ref-id` prefers it over `'type`. |
 | `part-list-rows` | `(part-list-rows assigned)` | Pure assignment → row payload (`label`, `name`, `detail`, `current`, `dirty`, `inert`). Same length and order, nothing filtered. |
-
-| Export | Description |
-|---|---|
-| `make-paneru-strip-block` | `(make-paneru-strip-block ['assigned-fn THUNK])` — the thunk returns the `((label . target) …)` snapshot. Rows are threaded in rather than imported, so this block knows nothing of paneru. |
-| `paneru-strip-rows` | Pure snapshot → row payload (`label`, `app`, `title`, `focused`), exported for tests. |
 
 ### `(modaliser blocks window-diagram)`
 
@@ -1620,9 +1417,8 @@ every caller, and **fails silently when it is wrong**: a prefix state
 minted with the wrong id garbles a breadcrumb, one minted without its
 own provider makes a second key resolve to a state nobody minted, and
 one minted without a payload narrows into a blank screen. None of those
-raise. Extracted from `(modaliser wms paneru)`'s strip provider when the
-VSCode project panel needed the same shape over a different row source;
-both compose it now.
+raise. The VSCode project, terminal and editor providers all use this
+lowering.
 
 | Export | Signature | Description |
 |---|---|---|
@@ -1811,10 +1607,15 @@ it again mid-animation restarts cleanly at the new location.
 | `highlight-cursor` | `(highlight-cursor ['color hex] ['size px] ['thickness px] ['glow px] ['duration secs] ['nudge bool])` | Flash a converging ring at the pointer. Every keyword is optional. |
 
 ```scheme
-(key " " "Highlight Cursor" (λ () (highlight-cursor)))
 (key " " "Highlight Cursor"
      (λ () (highlight-cursor 'color "#FF0000" 'duration 1 'thickness 16)))
 ```
+
+The bundled configuration uses this binding for `F18 Space`. It flashes
+a red ring in place without changing focus. To use the default ring
+instead, replace the call inside the lambda with `(highlight-cursor)`.
+[Automatic pointer feedback](#pointer-feedback-on-focus) always uses
+the defaults below, independent of this binding.
 
 | Keyword | Default | Meaning |
 |---|---|---|
@@ -1842,7 +1643,7 @@ the same names).
 
 | Library | What it provides |
 |---|---|
-| `(modaliser app)` | Process / app management: `launch-app`, `activate-app`, `find-installed-apps`, `app-display-name`, `reveal-in-finder`, `open-with`, etc. |
+| `(modaliser app)` | [Switch to or start an app](#pointer-feedback-on-focus) with `launch-app` or `activate-app`. Also provides `find-installed-apps`, `app-display-name`, `reveal-in-finder`, `open-with`, etc. |
 | `(modaliser keyboard)` | Keycode constants (`F18`, `F17`, …), modifier symbols. |
 | `(modaliser input)` | Keystroke synthesis: `send-keystroke`, `send-key-down`, `send-key-up`; media buttons: `send-media-key` — documented above under [`(modaliser input)`](#modaliser-input). |
 | `(modaliser shell-native)` | The raw `/bin/zsh -c` spawn: `run-shell-native`, `run-shell-async-native` (non-blocking; ADR-0014). **Not the library to import** — the tree shells out through the portable [`(modaliser shell)`](#modaliser-shell) seam documented above, and `scripts/check-portable-surface.sh` fails the build on a `lib/modaliser` import of this one (ADR-0023). |

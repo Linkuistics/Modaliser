@@ -79,12 +79,7 @@ final class AppLibrary: NativeLibrary {
         let bundleId = SchemeAlistLookup.lookupString(choice, key: "bundleId")
         let path = SchemeAlistLookup.lookupString(choice, key: "path")
 
-        if let bundleId, !bundleId.isEmpty,
-           let appURL = NSWorkspace.shared.urlForApplication(withBundleIdentifier: bundleId) {
-            NSWorkspace.shared.openApplication(at: appURL, configuration: NSWorkspace.OpenConfiguration())
-        } else if let path {
-            NSWorkspace.shared.open(URL(fileURLWithPath: path))
-        }
+        context.withFocusCommands { $0.activate(bundleID: bundleId, path: path) }
         return .void
     }
 
@@ -101,7 +96,7 @@ final class AppLibrary: NativeLibrary {
     private func openWithFunction(_ appName: Expr, _ path: Expr) throws -> Expr {
         let app = try appName.asString()
         let filePath = try path.asString()
-        guard let appURL = resolveApplicationURL(app) else { return .void }
+        guard let appURL = Self.resolveApplicationURL(app) else { return .void }
         NSWorkspace.shared.open(
             [URL(fileURLWithPath: filePath)],
             withApplicationAt: appURL,
@@ -115,8 +110,7 @@ final class AppLibrary: NativeLibrary {
     /// Resolves via Launch Services (bundle ID) or Spotlight (display name).
     private func launchAppFunction(_ name: Expr) throws -> Expr {
         let appName = try name.asString()
-        guard let appURL = resolveApplicationURL(appName) else { return .void }
-        NSWorkspace.shared.openApplication(at: appURL, configuration: NSWorkspace.OpenConfiguration())
+        context.withFocusCommands { $0.launch(appName) }
         return .void
     }
 
@@ -281,7 +275,7 @@ final class AppLibrary: NativeLibrary {
 
     /// Resolves an application name or bundle identifier to a Launch Services URL.
     /// Tries bundle ID lookup first, then Spotlight query by display name.
-    private func resolveApplicationURL(_ nameOrId: String) -> URL? {
+    static func resolveApplicationURL(_ nameOrId: String) -> URL? {
         // Try as bundle identifier first
         if let url = NSWorkspace.shared.urlForApplication(withBundleIdentifier: nameOrId) {
             return url

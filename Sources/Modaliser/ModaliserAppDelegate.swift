@@ -13,7 +13,7 @@ final class ModaliserAppDelegate: NSObject, NSApplicationDelegate {
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSLog("Modaliser starting (pid=%d, bundle=%@)", ProcessInfo.processInfo.processIdentifier, Bundle.main.bundlePath)
         do {
-            let engine = try SchemeEngine()
+            let engine = try SchemeEngine(focus: FocusCommands(desktop: MacFocusDesktop()))
             schemeEngine = engine
             try engine.loadRootSchemeFile()
             try bootConfiguration(engine)

@@ -33,10 +33,8 @@ struct ModaliserAppsVscodeProjectPanelTests {
     ///
     /// - **Four VSCode windows**, whose titles are shaped exactly as VSCode
     ///   writes them under the default profile — `<file> — <folder>`, and a
-    ///   bare `<folder>` when no editor is open. The folder names are long on
-    ///   purpose: the human runs one worktree per window and they routinely
-    ///   run past forty characters, which is the case the listing block was
-    ///   split from `paneru-strip` to render.
+    ///   bare `<folder>` when no editor is open. Long folder names exercise
+    ///   the full-width project rows used for worktrees.
     /// - **Deliberately not in alphabetical order**, so a provider that took
     ///   the enumeration's order — which is front-to-back stacking order, and
     ///   therefore changes every time a window is focused — is red here.

@@ -654,11 +654,9 @@
     ;;
     ;; The same windows `window-source` lists, but reached by a JUMP LABEL
     ;; on a top-level panel rather than by fuzzy-matching inside a chooser.
-    ;; Two halves, the shape (modaliser wms paneru)'s Strip listing
-    ;; established: `project-provider` mints the edges at come-to-rest, and
-    ;; `project-listing` draws the snapshot that same call took — so the
-    ;; rows on screen and the live labels cannot disagree, and a label
-    ;; pressed faster than the overlay appears still dispatches.
+    ;; At come-to-rest, `project-provider` creates the jump edges and saves
+    ;; the assignment for `project-listing`. A label works even before the
+    ;; overlay appears, and the rows show exactly those live labels.
     ;;
     ;; Everything subtle about the lowering — leader escalation, the
     ;; narrowing prefix states and their re-minting providers — belongs to
@@ -666,10 +664,7 @@
     ;; is how a project is named as a state, what pressing it does, and what
     ;; the narrowed listing draws.
 
-    ;; The per-Visit assignment, written by the provider at come-to-rest and
-    ;; read once the overlay's show delay elapses. One cell, for the same
-    ;; reason paneru has one: the listing must render the exact assignment
-    ;; the keypress dispatches through, never a re-query.
+    ;; The overlay reads the per-Visit assignment after the show delay.
     (define *current-projects-assigned* '())
 
     (define (set-current-projects-assigned! assigned)
@@ -716,14 +711,10 @@
     ;; over by the engine (provider-state-id-k9). It is the parent of every
     ;; prefix state minted below and their up-edge target.
     ;;
-    ;; **This runs on the dispatch path**, re-run at every come-to-rest. It
-    ;; is materially cheaper than paneru's — enumeration, filter, sort and
-    ;; assign, with no subprocess spawn in it — but the enumeration is the
-    ;; same 8-29ms warm and past 200ms cold accessibility sweep, and
-    ;; KeyboardCapture filters no auto-repeat. So compose the ops on this
-    ;; screen WITHOUT `'next 'self`, exactly as the paneru reference
-    ;; composition does and for the same reason: a held key would queue
-    ;; sweeps faster than they drain.
+    ;; Each return to rest repeats the accessibility sweep on the dispatch
+    ;; path. Omit `'next 'self` on this screen because KeyboardCapture
+    ;; passes through auto-repeat. A held key could queue sweeps faster
+    ;; than they drain.
     (define (project-provider . opts)
       (let* ((alist       (apply props->alist opts))
              (single      (alist-ref alist 'single-alphabet '()))
@@ -1556,12 +1547,9 @@
     ;; of one reply; the literal prefixes namespace these against the
     ;; other jump listings that may be alive in the same Visit.
     ;;
-    ;; Three namespaces were taken before these — vscode-project-target/,
-    ;; paneru-strip-target/, herdr-jump-target/ — enumerated out of the
-    ;; library tree rather than recalled. Enumerate them again before
-    ;; adding a sixth: a collision here is silently last-wins in the
-    ;; engine, which is precisely what jump-list-compose-providers now
-    ;; refuses at the merge.
+    ;; Check existing prefixes before adding another. The engine silently
+    ;; keeps the last state with a given id, so jump-list-compose-providers
+    ;; rejects collisions when it merges the panels.
     ;;
     ;; Only ever called on a target whose action answered non-#f, so the
     ;; token is known to be a number here.

@@ -2,18 +2,15 @@ import Testing
 
 @testable import Modaliser
 
-/// Tests for `(modaliser jump-list)` (jump-list-k4) — the lowering of a jump
-/// label assignment onto FSM edges and provided states, extracted from
-/// `(modaliser wms paneru)`'s strip provider when the VSCode project panel
-/// needed the same shape over a different row source.
+/// Tests for `(modaliser jump-list)`, which turns a jump label assignment
+/// into FSM edges and provided states.
 ///
 /// **This suite exists because the machinery it covers fails silently.** A
 /// prefix state minted with the wrong id garbles a breadcrumb, one minted
 /// without its own provider makes a second key resolve to a state nobody
 /// minted, and one minted without a payload narrows into a blank screen. None
-/// of those raise. Paneru's own suite pins them through paneru's composition;
-/// this one pins them through a *synthetic* one, so the properties are stated
-/// once against the machinery itself rather than only against a caller.
+/// of those raise. A synthetic provider tests these properties independently
+/// of any application.
 ///
 /// **Nothing here reaches outward and nothing needs a seam.**
 /// `jump-list-provider-result` is a pure function: it *constructs* states

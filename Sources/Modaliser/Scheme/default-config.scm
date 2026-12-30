@@ -104,10 +104,9 @@
       (key "e" "Edit"   (λ () (settings:open-config-dir! 'editor "Zed")))
       (key "r" "Reload" relaunch!))
 
-    ;; Find the mouse cursor (F18 → space): a glowing ring converges on the
-    ;; pointer, and a 1px nudge reveals a cursor an app left idle-hidden.
-    ;; From the bundled (modaliser cursor) library. Every keyword arg is
-    ;; optional; bare (highlight-cursor) uses the defaults shown here:
+    ;; F18 → Space flashes a red ring at the pointer without changing focus.
+    ;; The options on this key apply only to the manual highlight. Window
+    ;; and app switches use the same defaults as a bare (highlight-cursor):
     ;;   'color     "#FFCC33"  ring + glow colour, hex string ("#RGB" or "#RRGGBB")
     ;;   'size      240        starting ring diameter, px (it converges inward)
     ;;   'thickness 6          ring stroke width, px
@@ -154,7 +153,10 @@
          (("m"))                                   ; maximise (full cell)
          (center "c")))                            ; centre (inward arrows)
 
-      ;; Window actions that aren't geometry presets.
+      ;; After F18 → w, press s to choose a window by name or type its
+      ;; digit from the list below. Both call focus-window. If the pointer
+      ;; is outside the selected window, Modaliser moves it to the centre.
+      ;; Either way, the default ring flashes once at the final position.
       (panel "Select"
         (key "s" "Select Window"
              (selector 'prompt "Select window by name…"
@@ -178,6 +180,9 @@
       (panel "Displays"
         (display:display-list-block 'chips? #t)))
 
+    ;; Switch to a running app with a shortcut (e.g. F18 → m for Mail)
+    ;; or the Applications chooser (F18 → a). Both give the same pointer
+    ;; feedback as selecting a window. Starting an app skips it entirely.
     (panel "Applications"
       (key "b" "Browser"      (λ () (launch-app "Dia")))
       (key "c" "ChatGPT"      (λ () (launch-app "ChatGPT")))

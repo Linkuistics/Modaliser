@@ -207,9 +207,8 @@
 ;; The switch is a FILE, not an environment variable, because the build
 ;; that matters is the installed .app: it is launched from Finder with a
 ;; stripped environment (the same fact ADR-0017's PATH derivation exists
-;; for), so an env var could not reach it — and a release build is the
-;; only valid place to take this measurement, a debug number having
-;; misattributed this exact cost once already (strip-parse-cost-k10).
+;; for), so an env var could not reach it. Measure a release build because
+;; debug builds inflate the time spent in interpreted Scheme.
 ;; `touch ~/.config/modaliser/instrument` + relaunch turns it on; deleting
 ;; the file + relaunch turns it off. No in-place reload, by doctrine
 ;; (ADR-0018).

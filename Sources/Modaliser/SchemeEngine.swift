@@ -72,10 +72,13 @@ private func locateLispKitLibrariesFallback() -> String? {
 /// fence (LispKit's own precondition still guards genuine reentrancy).
 final class ModaliserContext: Context {
     let evalLock = NSRecursiveLock()
+    let focus: FocusCommands?
 
     init(delegate: ContextDelegate,
+         focus: FocusCommands?,
          implementationName: String,
          implementationVersion: String) {
+        self.focus = focus
         super.init(delegate: delegate,
                    implementationName: implementationName,
                    implementationVersion: implementationVersion,
@@ -91,6 +94,13 @@ final class ModaliserContext: Context {
 }
 
 extension Context {
+    /// Live Scheme entry points run on the main thread. A bare engine has no
+    /// desktop, so it can evaluate the same commands on any test thread.
+    func withFocusCommands(_ action: @MainActor (FocusCommands) -> Void) {
+        guard let focus = (self as? ModaliserContext)?.focus else { return }
+        MainActor.assumeIsolated { action(focus) }
+    }
+
     /// Run `body` holding the per-engine evaluation fence, blocking until
     /// it is free. For synchronous evaluator entries (SchemeEngine's
     /// evaluate/evaluateFile). Must NOT be used on the main thread for
@@ -136,10 +146,11 @@ final class SchemeEngine {
     /// The resolved path to the Scheme directory, if found.
     private(set) var schemeDirectoryPath: String?
 
-    init(userConfigDir: String? = nil) throws {
+    init(userConfigDir: String? = nil, focus: FocusCommands? = nil) throws {
         let delegate = ModaliserContextDelegate()
         context = ModaliserContext(
             delegate: delegate,
+            focus: focus,
             implementationName: "Modaliser",
             implementationVersion: "0.1"
         )

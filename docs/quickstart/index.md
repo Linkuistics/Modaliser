@@ -61,7 +61,7 @@ F18 is the default global leader. Tap it once — the overlay appears.
 Read it like a reference card. The seeded global screen opens with a
 handful of **loose rows** at the top — rendered bare, with no card:
 
-- `1..` Switch Space, `,` Settings, `␣` Highlight Cursor, and `w ›`
+- `1..` Switch Space, `,` Settings, `␣` Highlight Cursor, `p` Play/Pause and `w ›`
   Windows (a drill-down into its own screen).
 
 Below them sits a grid of banded **panels**, one card per group:
@@ -78,9 +78,23 @@ Type one of those keys to fire its action (or, on a `›` row, descend
 into the sub-screen). Press <kbd>Escape</kbd> at any time to dismiss
 the modal.
 
-The overlay appears after a short delay (0.3 s in the seeded config)
-so muscle-memory keypresses produce no UI at all — the modal still
-captures and dispatches the key, the user just never sees a flash.
+The overlay waits 0.3 seconds before appearing. If you finish a
+sequence during that delay, the command runs without showing the menu.
+
+### Find the pointer after a switch
+
+Press `F18 w` and type a window’s digit, or press `F18 w s` to choose
+one by name. If the pointer is already inside the selected window, it
+stays put. Otherwise it moves to the window’s centre. A yellow ring
+flashes once at the final position.
+
+Switching to a running app with a shortcut such as `F18 m` for Mail or
+the `F18 a` app chooser gives the same
+[pointer feedback](../reference/libraries.md#pointer-feedback-on-focus).
+Starting an app leaves the pointer alone and skips the ring.
+
+To find the pointer without switching windows, press `F18 Space`.
+The bundled configuration uses a red ring for this manual highlight.
 
 ## 4. Edit one binding
 

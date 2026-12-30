@@ -118,12 +118,6 @@
     ;; and `list->string`. Only a literal that actually carries a backslash
     ;; falls back to consing (`parse-escaped-string`).
     ;;
-    ;; Measured on `(modaliser wms paneru)`'s 1689-byte payload, release
-    ;; build: **6.9 ms → 3.9 ms**, producing an `equal?` tree. That matters
-    ;; because paneru's parse runs at come-to-rest, on the main thread,
-    ;; between one keypress and the next — see
-    ;; `docs/specs/paneru-window-management.md` decision 4.
-    ;;
     ;; What did NOT help, so nobody re-tries it: a native substring search
     ;; to find the closing quote. LispKit has one, but it lives in a host
     ;; library this tree may not import, and the SRFI that re-exports the
@@ -224,11 +218,8 @@
         ;; object and array scanners test it explicitly), so this is the one
         ;; loop in the reader that could run away.
         ;;
-        ;; A truncated payload is not hypothetical: json-parse's callers feed
-        ;; it whatever a CLI printed, and (modaliser wms paneru)'s parse runs
-        ;; at come-to-rest — on the main thread, between a keypress and the
-        ;; next one. Raising degrades (callers already wrap this in `guard`);
-        ;; spinning does not.
+        ;; A truncated reply must raise so callers can recover with `guard`.
+        ;; A stalled scan on the dispatch path blocks keyboard input.
         (define (parse-string k)
           (let scan ((j k))
             (if (>= j n)
@@ -239,9 +230,7 @@
                     ;; One backslash anywhere in the literal and the whole
                     ;; thing is re-read character at a time — the escape
                     ;; decoding has to build a string that is not a substring
-                    ;; of the source. Rare enough in practice (paneru and
-                    ;; herdr payloads carry none) that the re-scan is cheaper
-                    ;; than making the fast path carry the machinery.
+                    ;; of the source. Only escaped strings pay for a second scan.
                     ((char=? c #\\) (parse-escaped-string k))
                     (else (scan (+ j 1))))))))
 
@@ -303,7 +292,7 @@
         ;; parse-value falls through to here for ANY character that does not
         ;; start an object, array, string or literal — so this is where every
         ;; piece of non-JSON input lands, not just a bad number. Shell noise
-        ;; ("paneru: command not found") arrives with the cursor on a
+        ;; ("program: command not found") arrives with the cursor on a
         ;; character that consumes no number token at all; empty output never
         ;; reaches here, having already been caught by parse-value's own
         ;; end-of-input clause.

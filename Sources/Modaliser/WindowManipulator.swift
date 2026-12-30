@@ -297,7 +297,7 @@ enum WindowManipulator {
         return "\(pid):\(title)"
     }
 
-    private static func focusedWindowAndFrame() -> (AXUIElement, CGRect)? {
+    private static func focusedWindowAndFrame(allowMain: Bool = true) -> (AXUIElement, CGRect)? {
         // Resolve the target app via NSWorkspace.frontmostApplication — a
         // window-server API independent of the target app's accessibility
         // state — rather than AXUIElementCreateSystemWide() +
@@ -315,7 +315,7 @@ enum WindowManipulator {
         // a Chromium app is cold (010 evidence); the system-wide attribute is
         // the only one that does not.
         guard let windowObj = axAttribute(appElement, kAXFocusedWindowAttribute)
-                ?? axAttribute(appElement, kAXMainWindowAttribute) else {
+                ?? (allowMain ? axAttribute(appElement, kAXMainWindowAttribute) : nil) else {
             return nil
         }
         let window = windowObj as! AXUIElement
@@ -335,9 +335,9 @@ enum WindowManipulator {
     /// case (list-cursor-window-focus-k28). Coordinates are AX top-left
     /// origin, matching `list-current-space-windows`, so the matcher can
     /// compare frame origins directly against the window-list rows.
-    static func focusedWindowIdentity()
+    static func focusedWindowIdentity(allowMain: Bool = true)
         -> (ownerPid: pid_t, windowId: CGWindowID, frame: CGRect)? {
-        guard let (window, frame) = focusedWindowAndFrame() else { return nil }
+        guard let (window, frame) = focusedWindowAndFrame(allowMain: allowMain) else { return nil }
         var pid: pid_t = 0
         AXUIElementGetPid(window, &pid)
         var windowId: CGWindowID = 0

@@ -5,10 +5,8 @@
 ;; ((label . target) …) shape in, one **Edge provider result** out —
 ;; 'edges and 'states, ready for a provided state's provider slot.
 ;;
-;; This is the half of a labelled listing that is NOT about what is being
-;; listed. Gathering the rows, joining them against a live enumeration and
-;; choosing the alphabets all happen in the caller; what happens here is the
-;; part that is subtle in the same way for every caller:
+;; The caller gathers rows and chooses the alphabets. The VSCode project,
+;; editor and terminal panels share the same dispatch rules.
 ;;
 ;;   - a single-key label becomes a direct edge to a Terminal state;
 ;;   - a two-key label is grouped under its leader, and each leader becomes
@@ -16,15 +14,9 @@
 ;;   - a label with nothing behind it is dropped from the edge set and from
 ;;     nothing else, so the listing still shows the row.
 ;;
-;; Extracted from (modaliser wms paneru)'s strip-provider, which was its
-;; first caller and now composes it. The extraction was deliberate rather
-;; than tidy-up: this machinery fails SILENTLY when it is wrong — a
-;; mis-shaped prefix-state id garbles a breadcrumb, a missing re-mint makes
-;; a second key resolve to a state nobody minted, an absent payload narrows
-;; into a blank screen — and a second copy of it would drift without
-;; anything going red. Presentation duplicated between two listings is
-;; visible; this is not, which is why this is shared and the row renderers
-;; are not.
+;; A malformed prefix id garbles a breadcrumb. A missing provider leaves
+;; the second key without a target. A missing payload leaves the narrowed
+;; screen blank. Keep those rules here so each renderer only draws rows.
 ;;
 ;; ─── What the caller injects ────────────────────────────────────────
 ;;
@@ -38,23 +30,13 @@
 ;;              a caller says a row is not actionable — the two are the same
 ;;              question, so they are one function (see below).
 ;;   'block     PAIRS → BLOCK-SPEC. The narrowed listing's block, given the
-;;              ((second-key . target) …) survivors of one leader. Its own
-;;              'type is read back out to reference it from the panel, so a
-;;              caller never restates the type it just constructed.
-;;
-;; **Why 'action folds in the focusability predicate.** The first caller
-;; carried a separate `strip-target-focusable?`, and a second caller would
-;; have carried its own — two predicates that each had to agree with their
-;; own action function about which targets are live. Folding them makes that
-;; agreement structural: the target with no action IS the target with no
-;; edge, because it is the same call.
+;;              ((second-key . target) …) survivors of one leader.
+;;              The panel references it by block-ref-id, which honours
+;;              an explicit id when several blocks share a type.
 ;;
 ;; ─── Portable, and free of decisions ────────────────────────────────
 ;;
-;; Imports only (scheme base), (modaliser util) and two FSM primitives, so
-;; the portable surface stays clean. No key, label or alphabet is authored
-;; here: the labels arrive already assigned, and PANEL-LABEL rides in from
-;; the user (ADR-0021) exactly as it did in paneru.
+;; Labels arrive already assigned. The user supplies PANEL-LABEL (ADR-0021).
 
 (define-library (modaliser jump-list)
   (export ;; (jump-list-provider-result ASSIGNED OWNER-ID PANEL-LABEL
@@ -232,8 +214,7 @@
     ;; Two kinds of target are dropped from the edge set and from nothing
     ;; else — both still render as rows:
     ;;   - UNLABELLED (#f): past both label pools' exhaustion.
-    ;;   - INERT: the caller's 'action answered #f, so there is nothing to
-    ;;     fire. (paneru's case: the join found no owner-pid to focus.)
+    ;;   - INERT: 'action answered #f, e.g. a project missing its window id.
     ;; Dropping an inert target here rather than during ASSIGNMENT is the
     ;; deliberate choice: skipping it earlier would renumber every label below
     ;; it on a single transient miss, and the labels are muscle memory. A miss

@@ -14,41 +14,17 @@
 ;;                 composes this block, never the reverse.
 ;;                 Default: a thunk returning '() (an empty listing).
 ;;
-;; **This block never queries.** Its render hook reads a cell; the gather
-;; and the label assignment both happened in the Edge provider at
-;; come-to-rest, before any render — the same inversion blocks/paneru-strip
-;; describes, and for the same reason: the rows drawn must be the exact
-;; assignment the keypress dispatches through.
-;;
-;; Display-only, mirroring blocks/paneru-strip and blocks/herdr-jump-legend:
-;; it dispatches nothing and mutates nothing. The jump labels reach the
-;; keyboard as provider edges, not as a block key-range — so a label
-;; rendered here is a picture of an edge that already exists.
+;; The Edge provider assigns labels and creates the dispatch edges at
+;; come-to-rest. This block renders that snapshot without querying again,
+;; so each label on screen matches the key that reaches the project.
 ;;
 ;; An UNLABELLED (#f) entry is NOT dropped: it renders with a blank key and
 ;; no dispatch, the list-block convention for a tail past the label pools'
 ;; exhaustion. The listing is a picture of what is open, and a project that
 ;; outran the alphabet is still open.
 ;;
-;; ─── Why this is not blocks/paneru-strip ────────────────────────────
-;;
-;; The two are close and were weighed against each other when this was
-;; written (jump-list-k4). What they share is the SUBTLE half — grouping,
-;; prefix states, re-minting — and that half is shared, in
-;; (modaliser jump-list), by both callers. What is duplicated here is
-;; presentation: a row grid and forty lines of DOM building.
-;;
-;; The asymmetry is deliberate. Duplicated machinery drifts silently — a
-;; prefix state minted the wrong way narrows into a blank screen and no
-;; test goes red. Duplicated presentation drifts VISIBLY: you are looking
-;; at it. So the machinery is shared and the renderers are not, which also
-;; keeps paneru's shipped block, spec and DOM class names untouched rather
-;; than renaming them for a caller that renders different content anyway.
-;;
-;; The content really is different. A Strip row is app name plus window
-;; title in four columns; a Project row is ONE long name — the human's
-;; worktree folders run past forty characters — which wants the full width
-;; and an ellipsis, not a 1fr column with a title competing for the rest.
+;; The project name uses all the space after the label and arrow. Long
+;; worktree names can then extend to the panel edge before truncation.
 
 (define-library (modaliser blocks project-list)
   (export make-project-list-block

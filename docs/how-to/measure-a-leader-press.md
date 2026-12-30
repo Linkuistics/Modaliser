@@ -22,9 +22,8 @@ GUI-launched `.app` inherits a stripped environment and would never see one
 Modaliser: press instrument ENABLED (~/.config/modaliser/instrument)
 ```
 
-**Measure a release build.** `swift run` and `.build/debug/Modaliser` will
-give you a number, and it will be the wrong number attributed to the wrong
-place — that has already happened once (`strip-parse-cost-k10`). Use
+**Measure a release build.** Debug builds inflate the time spent in
+interpreted Scheme and can make the wrong step look slow. Use
 `./scripts/install.sh` and measure `/Applications/Modaliser.app`.
 
 ## Press once, then read

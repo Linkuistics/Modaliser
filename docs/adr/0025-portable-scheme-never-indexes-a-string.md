@@ -36,11 +36,8 @@ scanner —
 pass. At 4 KB that is a few milliseconds and invisible. It is a cliff, not a
 constant factor, and portable Scheme is where the tree does its scanning.
 
-**It has bitten twice, both times on the same file.** `strip-parse-cost-k10`
-rewrote `(modaliser json)`'s cursor discipline for a 1.7 KB paneru payload and
-recorded the win in milliseconds — the reader stayed index-based, because at
-that size nothing said it mattered. Then `measure-hot-scan-k2` instrumented a
-leader press against a live herdr and read the cliff off the log: herdr's
+A 1.7 KB JSON sample hid the cost of indexing. On a live herdr session,
+`measure-hot-scan-k2` recorded a much larger payload. The
 `pane.process_info` reply was **97 360 characters** (one foreground process
 carried a 47 KB command line), and `json-parse` spent **26 205 ms** on it —
 twice per press, synchronously, on the thread that owns the CGEvent tap. A
@@ -48,8 +45,7 @@ leader press held the keyboard for ~53 s. That is ADR-0014's stalled-tap hazard
 arriving from inside the portable tree, where ADR-0014's own instrument (a
 bounded socket timeout) cannot see it.
 
-The second bite is what makes this a rule rather than a bug report. The cost is
-a property of the *host's string representation*, not of JSON: it applies
+The cost comes from the *host's string representation*. It applies
 identically to `string-index-of`, `string-split`, `string-trim`, and to whatever
 scanner the next library writes. And nothing about the payload was exotic —
 it was a command line.
@@ -107,10 +103,10 @@ code either way.
    process's command line. The size is not ours to bound.
 
 2. **A native scanner behind a seam.** Rejected as the opening move, kept as the
-   documented fallback. `strip-parse-cost-k10` already established that
-   LispKit's native substring search lives in a host library `lib/modaliser` may
-   not import (`check-portable-surface.sh`), and that the SRFI re-exporting the
-   name is backed by a Scheme KMP loop — slower than an inline scan. Reaching
+   documented fallback. LispKit's native substring search lives in a host
+   library `lib/modaliser` may not import (`check-portable-surface.sh`).
+   The SRFI that exports the same name uses a Scheme KMP loop that runs
+   slower than an inline scan. Reaching
    for a `…-native` library would also re-open ADR-0023's quarantine for a
    reason that has nothing to do with outward reach. Measurement says portable
    Scheme gets there: **27 851 ms → 186 ms** on a 97 371-character payload,
